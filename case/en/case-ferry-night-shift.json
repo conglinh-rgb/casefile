@@ -1,0 +1,2260 @@
+{
+  "id": "ferry-night-shift",
+  "title": "The Ferry Night Shift",
+  "language": "en",
+  "voices": {
+    "Dennis Cole": {"gender": "male"},
+    "Mom": {"gender": "female"},
+    "Ms. Dunn": {"gender": "female"},
+    "Nora Brandt": {"gender": "female"},
+    "Owen": {"gender": "male"},
+    "Tessa Marlow": {"gender": "female"},
+    "Unknown woman's voice": {"gender": "female"},
+    "Victor Shaw": {"gender": "male"},
+    "Wes Dalton": {"gender": "male"}
+  },
+  "narrator": {
+    "name": "Owen Hale",
+    "role": "Insurance investigator",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "calls",
+      "contact": "Nora Brandt – Hollins Crossing ferry landing ticket office",
+      "attempts": 4,
+      "answered": true,
+      "answeredBy": "Unknown woman's voice",
+      "thoughts": [
+        "6:40 AM, March 15. Hollins Crossing landing reports an off-schedule ferry trip last night.",
+        "The ticket seller on that night shift was Nora Brandt. It rang until it cut off.",
+        "The landing says that when the morning shift arrived at 5:50 AM, the duty room was empty.",
+        "7:52 AM. Fourth try."
+      ],
+      "audioFile": "intro_call.m4a",
+      "lines": [
+        {
+          "t": 0.4,
+          "speaker": "Ms. Dunn",
+          "text": "Hello? This phone's been ringing in the duty room locker all this time."
+        },
+        {
+          "t": 5.0,
+          "speaker": "Owen",
+          "text": "This is Owen, from the freight insurer. Is Nora there?"
+        },
+        {
+          "t": 8.3,
+          "speaker": "Ms. Dunn",
+          "text": "No. I'm Rhoda Dunn, the manager of Hollins Crossing landing."
+        },
+        {
+          "t": 11.9,
+          "speaker": "Ms. Dunn",
+          "text": "When the morning shift came in, the duty room was empty. Nora's lunchbox was still untouched on the desk."
+        },
+        {
+          "t": 17.7,
+          "speaker": "Ms. Dunn",
+          "text": "Nora kept this phone in her locker. If the insurer comes to collect it, I'll draw up a handover report."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "On the morning of March 15, the phone ringing in that locker was Nora's second phone. At 8:30 AM that same day, Ms. Dunn handed it over to me with a signed report."
+    },
+    {
+      "type": "text",
+      "text": "I'm Owen Hale, a freight insurance investigator. Nora Brandt sold tickets on the night shift at Hollins Crossing ferry landing and has been missing since the night of March 14."
+    },
+    {
+      "type": "text",
+      "text": "The landing's initial conclusion: Nora let a truck cross on the ferry off-schedule at midnight, then walked off."
+    },
+    {
+      "type": "text",
+      "text": "One detail doesn't fit: the ticket stubs on the duty desk were dry and neatly lined up, yet it rained the entire shift that night."
+    },
+    {
+      "type": "text",
+      "text": "I've notified the police. The file requires a second person to read the phone independently, so I'm not opening this phone myself."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "How closely do I need to read it?",
+          "replies": [
+            "Down to every hour and minute and every piece of evidence on the phone. If I'm wrong, say so: the file needs the truth, not comfort."
+          ]
+        },
+        {
+          "text": "Fine. But I'll tell you straight whatever I see.",
+          "replies": [
+            "Exactly what I need. Every hour and minute, every piece of evidence; the file needs the truth, not comfort."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "The calendar on the phone has one task for today: 4:00 PM, pick up Ivy from art class."
+    },
+    {
+      "type": "text",
+      "text": "The very first task is small: open the Photos app and look at the ferry timetable photo taken on the evening of March 14."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "The phone is open on the Photos app. The ferry timetable photo from the evening of March 14 is the one to look at first.",
+      "prompt": "What time does the timetable list for the last trip?",
+      "accepted": [
+        "10.30 PM",
+        "10.30 pm",
+        "1030",
+        "1030 PM",
+        "1030 pm",
+        "1030PM",
+        "1030pm",
+        "10:30",
+        "10:30 PM",
+        "10:30 pm",
+        "10:30PM",
+        "10:30pm",
+        "22.30",
+        "2230",
+        "22:30",
+        "22:30 sharp",
+        "22h30",
+        "half past ten",
+        "half past ten pm",
+        "ten thirty",
+        "ten thirty pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "6:00 PM",
+          "reply": "That's the afternoon trip. Read the last-trip line."
+        },
+        {
+          "answer": "6 PM",
+          "reply": "That's the afternoon trip. Read the last-trip line."
+        },
+        {
+          "answer": "18:00",
+          "reply": "That's the afternoon trip. Read the last-trip line."
+        },
+        {
+          "answer": "12:00 PM",
+          "reply": "That's the noon trip. Read the last-trip line."
+        },
+        {
+          "answer": "noon",
+          "reply": "That's the noon trip. Read the last-trip line."
+        },
+        {
+          "answer": "12:00",
+          "reply": "That's the noon trip. Read the last-trip line."
+        }
+      ],
+      "correctReply": "Correct, the timetable lists the last trip at 10:30 PM. This time doesn't say who ran any trip after that.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Check the Photos app, the ferry timetable photo.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the ferry timetable photo and read the last line.",
+          "appId": "photos",
+          "itemId": "p01"
+        },
+        {
+          "level": 3,
+          "text": "The last-trip line is in the fourth row of the table.",
+          "appId": "photos",
+          "itemId": "p01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "The last scheduled trip time is known. Nora's note mentions the night-duty ferry for March 14.",
+      "prompt": "What code is the night-duty ferry for March 14 listed under?",
+      "accepted": [
+        "F-07",
+        "F07",
+        "f 07",
+        "f7",
+        "F-7",
+        "code F-07",
+        "ferry F-07",
+        "ferry F07"
+      ],
+      "nearMisses": [
+        {
+          "answer": "F-03",
+          "reply": "That's the backup ferry. Find the night-duty ferry for March 14."
+        }
+      ],
+      "correctReply": "Correct, the night-duty ferry on March 14 is code F-07. This code doesn't say who piloted the ferry at midnight.",
+      "unlocks": {
+        "apps": [
+          "calendar"
+        ],
+        "items": [
+          {
+            "id": "photos.p03",
+            "label": "Photo of the truck at the waiting yard"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Read the notes about the duty shift.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "Open the note for the March 14 night shift.",
+          "appId": "notes",
+          "itemId": "n2"
+        },
+        {
+          "level": 3,
+          "text": "The ferry code starts with the letter F and is on the first line of the note.",
+          "appId": "notes",
+          "itemId": "n2"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "mediaOnly": true,
+      "context": "The calendar shows Tessa's cargo trip on the morning of March 14. The photo of the truck at the waiting yard has just appeared in the Photos app.",
+      "prompt": "What's the license plate on the truck in that photo?",
+      "accepted": [
+        "6HTP 271",
+        "6HTP271",
+        "6htp-271",
+        "6HTP-271",
+        "plate 6HTP 271",
+        "license plate 6HTP 271",
+        "license plate 6HTP271",
+        "plate 6HTP271"
+      ],
+      "nearMisses": [
+        {
+          "answer": "271",
+          "reply": "You're missing the first part of the plate. Read the whole plate."
+        },
+        {
+          "answer": "6HTP 217",
+          "reply": "The last two digits are swapped. Read the plate again."
+        },
+        {
+          "answer": "6HTP217",
+          "reply": "The last two digits are swapped. Read the plate again."
+        }
+      ],
+      "correctReply": "Correct, the plate in the photo is 6HTP 271. This plate doesn't say when the truck crossed on the ferry.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Check the Photos app, the photo of the truck at the waiting yard.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the truck photo and zoom in on the cargo bed.",
+          "appId": "photos",
+          "itemId": "p03"
+        },
+        {
+          "level": 3,
+          "text": "The plate starts with 6H, then two more letters, then three digits.",
+          "appId": "photos",
+          "itemId": "p03"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "The truck's plate is known. The statement shows two payments from Tessa for cargo fees.",
+      "prompt": "What do Tessa's two payments add up to?",
+      "accepted": [
+        "2200",
+        "2,200",
+        "$2,200",
+        "$2200",
+        "2.2k",
+        "2.2 k",
+        "twenty-two hundred",
+        "twenty two hundred",
+        "two thousand two hundred",
+        "2200 dollars",
+        "2,200 dollars",
+        "2,200 bucks"
+      ],
+      "nearMisses": [
+        {
+          "answer": "1360",
+          "reply": "That's the second payment. Add the first installment."
+        },
+        {
+          "answer": "1,360",
+          "reply": "That's the second payment. Add the first installment."
+        },
+        {
+          "answer": "$1,360",
+          "reply": "That's the second payment. Add the first installment."
+        },
+        {
+          "answer": "840",
+          "reply": "That's the first installment. Add the second payment."
+        },
+        {
+          "answer": "$840",
+          "reply": "That's the first installment. Add the second payment."
+        }
+      ],
+      "correctReply": "Correct, the two payments add up to $2,200. This amount doesn't say who carried the extra cargo.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Check the bank statement and find the money received from Tessa.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "Tessa's second payment is in the March 13 transaction.",
+          "appId": "bank",
+          "itemId": "t-tessa-2"
+        },
+        {
+          "level": 3,
+          "text": "Add $840 and $1,360.",
+          "appId": "bank",
+          "itemId": "t-tessa-2"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "Tessa's payments are totaled. The Voice Memos app has Wes's voicemail from the night of March 14.",
+      "prompt": "What time does Wes say the ferry bell rang?",
+      "accepted": [
+        "0.40",
+        "00.40",
+        "0040",
+        "00:40",
+        "00h40",
+        "0:40",
+        "0h40",
+        "12.40 AM",
+        "12.40 am",
+        "1240",
+        "1240 AM",
+        "1240 am",
+        "1240AM",
+        "1240am",
+        "12:40",
+        "12:40 AM",
+        "12:40 am",
+        "12:40 at night",
+        "12:40AM",
+        "12:40am",
+        "forty minutes past midnight",
+        "forty past midnight",
+        "twelve forty",
+        "twelve forty am",
+        "twelve forty in the morning",
+        "twenty to one",
+        "twenty to one am"
+      ],
+      "nearMisses": [
+        {
+          "answer": "12:47 AM",
+          "reply": "That's the time the voicemail was recorded. Listen for the sentence where Wes gives the time of the bell."
+        },
+        {
+          "answer": "12:47",
+          "reply": "That's the time the voicemail was recorded. Listen for the sentence where Wes gives the time of the bell."
+        },
+        {
+          "answer": "00:47",
+          "reply": "That's the time the voicemail was recorded. Listen for the sentence where Wes gives the time of the bell."
+        },
+        {
+          "answer": "12:47 am",
+          "reply": "That's the time the voicemail was recorded. Listen for the sentence where Wes gives the time of the bell."
+        }
+      ],
+      "correctReply": "Correct, Wes says the ferry bell rang at 12:40 AM. This time doesn't say who ran the ferry.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Listen to the voicemails in Voice Memos.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Open Wes's voicemail from the night of March 14.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "Wes gives the time of the bell in the second sentence of the voicemail.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "The ferry bell time is known. The cargo declaration states the number of crates Tessa declared, and Nora's note states the number of crates counted at the waiting yard.",
+      "prompt": "How many surplus crates are at the waiting yard?",
+      "accepted": [
+        "42",
+        "42 crates",
+        "forty-two",
+        "forty two",
+        "forty-two crates",
+        "forty two crates"
+      ],
+      "nearMisses": [
+        {
+          "answer": "126",
+          "reply": "That's the counted number. Subtract the declared number from it."
+        },
+        {
+          "answer": "84",
+          "reply": "That's the declared number. Subtract it from the counted number."
+        }
+      ],
+      "correctReply": "Correct, there are 42 surplus crates at the waiting yard. This surplus doesn't say who carried those crates.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Read the cargo declaration and the crate-count note.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "The cargo declaration states the declared crate count. The crate-count note states the counted number.",
+          "appId": "mail",
+          "itemId": "m1"
+        },
+        {
+          "level": 3,
+          "text": "Take 126 minus 84.",
+          "appId": "mail",
+          "itemId": "m1"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "The surplus crate count is known. The Files app is open; the passcode is built from two pieces already on the phone.",
+      "prompt": "Which watch code does the fuel log list at 12:40 AM?",
+      "accepted": [
+        "W-3",
+        "W3",
+        "w 3",
+        "W 3",
+        "watch W-3",
+        "code W-3",
+        "watch code W-3",
+        "watch W3"
+      ],
+      "nearMisses": [
+        {
+          "answer": "W-1",
+          "reply": "That's the watch code that went out at 9:50 PM. Find the 12:40 AM line."
+        },
+        {
+          "answer": "W-2",
+          "reply": "That's the watch code that came in at 10:05 PM. Find the 12:40 AM line."
+        }
+      ],
+      "correctReply": "Correct, the fuel log lists watch code W-3 at 12:40 AM. This watch code doesn't say whose watch it is.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p12",
+            "label": "Photo of the duty desk"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Open the Files app. The passcode combines the house number in Mom's message and the day of Ivy's birthday in the Calendar.",
+          "appId": "files"
+        },
+        {
+          "level": 2,
+          "text": "Open the March 14 night fuel log in the Files app.",
+          "appId": "files",
+          "itemId": "d1"
+        },
+        {
+          "level": 3,
+          "text": "The 12:40 AM line lists a watch code starting with W-.",
+          "appId": "files",
+          "itemId": "d1"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "The watch code at 12:40 AM is known. The duty desk photo has just appeared in the Photos app.",
+      "prompt": "What object is the W-3 tag next to in that photo?",
+      "accepted": [
+        "raincoat",
+        "rain coat",
+        "yellow raincoat",
+        "yellow raincoat with white stripes",
+        "raincoat with white stripes",
+        "rain jacket",
+        "yellow rain jacket",
+        "rain jacket with white stripes",
+        "yellow rain jacket with white stripes",
+        "slicker",
+        "yellow slicker"
+      ],
+      "nearMisses": [
+        {
+          "answer": "duty log",
+          "reply": "The duty log is below the tag. Look at the large object right beside the W-3 tag, on its left."
+        },
+        {
+          "answer": "flashlight",
+          "reply": "The flashlight is in the left corner of the photo. Look at the large object right beside the W-3 tag, on its left."
+        },
+        {
+          "answer": "water bottle",
+          "reply": "The water bottle is in the right corner of the photo. Look at the large object right beside the W-3 tag, on its left."
+        },
+        {
+          "answer": "tag W-1",
+          "reply": "The other tag is above. Look at the large object right beside the W-3 tag, on its left."
+        }
+      ],
+      "correctReply": "Correct, the W-3 tag is next to a raincoat. This object doesn't say who wore it at midnight.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-marcus",
+            "label": "Message from driver Marcus"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Check the Photos app, the duty desk photo.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the duty desk photo and find the W-3 tag.",
+          "appId": "photos",
+          "itemId": "p12"
+        },
+        {
+          "level": 3,
+          "text": "The object you're looking for is something worn in the rain, right beside the left of the W-3 tag.",
+          "appId": "photos",
+          "itemId": "p12"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "mediaOnly": true,
+      "context": "The object next to the W-3 tag is known. Driver Marcus's conversation has just appeared, with an attached photo.",
+      "prompt": "What time does the clock in the photo driver Marcus sent show?",
+      "accepted": [
+        "0.55",
+        "00.55",
+        "0055",
+        "00:55",
+        "00h55",
+        "0:55",
+        "0h55",
+        "12.55 AM",
+        "12.55 am",
+        "1255",
+        "1255 AM",
+        "1255 am",
+        "1255AM",
+        "1255am",
+        "12:55",
+        "12:55 AM",
+        "12:55 am",
+        "12:55AM",
+        "12:55am",
+        "five minutes to one",
+        "five to one",
+        "five to one am",
+        "twelve fifty five",
+        "twelve fifty five am",
+        "twelve fifty-five",
+        "twelve fifty-five am"
+      ],
+      "nearMisses": [
+        {
+          "answer": "1:02 AM",
+          "reply": "That's the time the message was sent. Look at the clock in the photo."
+        },
+        {
+          "answer": "1:02",
+          "reply": "That's the time the message was sent. Look at the clock in the photo."
+        },
+        {
+          "answer": "01:02",
+          "reply": "That's the time the message was sent. Look at the clock in the photo."
+        },
+        {
+          "answer": "12:40 AM",
+          "reply": "That's the ferry bell time. Look at the clock in the photo driver Marcus sent."
+        },
+        {
+          "answer": "12:40",
+          "reply": "That's the ferry bell time. Look at the clock in the photo driver Marcus sent."
+        },
+        {
+          "answer": "00:40",
+          "reply": "That's the ferry bell time. Look at the clock in the photo driver Marcus sent."
+        }
+      ],
+      "correctReply": "Correct, the clock in the photo driver Marcus sent shows 12:55 AM. This time doesn't say who piloted the ferry.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Ferry bridge video"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Read driver Marcus's conversation in Messages.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Open the attached photo in driver Marcus's conversation.",
+          "appId": "messages",
+          "itemId": "c-marcus"
+        },
+        {
+          "level": 3,
+          "text": "The minute hand points exactly at 11, and the hour hand is near 1.",
+          "appId": "messages",
+          "itemId": "c-marcus"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "mediaOnly": true,
+      "context": "The time on the clock in the photo driver Marcus sent is known. The ferry bridge video has just appeared in the Photos app.",
+      "prompt": "What time does the timestamp show when the first truck appears in the video?",
+      "accepted": [
+        "0.41",
+        "00.41",
+        "0041",
+        "00:41",
+        "00:41:01",
+        "00h41",
+        "0:41",
+        "0h41",
+        "12.41 AM",
+        "12.41 am",
+        "1241",
+        "1241 AM",
+        "1241 am",
+        "1241AM",
+        "1241am",
+        "12:41",
+        "12:41 AM",
+        "12:41 am",
+        "12:41:01 AM",
+        "12:41:01 am",
+        "12:41AM",
+        "12:41am",
+        "twelve forty one",
+        "twelve forty one am",
+        "twelve forty-one",
+        "twelve forty-one am"
+      ],
+      "nearMisses": [
+        {
+          "answer": "12:40 AM",
+          "reply": "That's the minute the recording started. Keep watching until the truck enters the frame."
+        },
+        {
+          "answer": "12:40",
+          "reply": "That's the minute the recording started. Keep watching until the truck enters the frame."
+        },
+        {
+          "answer": "00:40",
+          "reply": "That's the minute the recording started. Keep watching until the truck enters the frame."
+        },
+        {
+          "answer": "12:40:55 AM",
+          "reply": "That's the minute the recording started. Keep watching until the truck enters the frame."
+        },
+        {
+          "answer": "12:55 AM",
+          "reply": "That's the time on the bus station clock. Look at the video's timestamp."
+        },
+        {
+          "answer": "12:55",
+          "reply": "That's the time on the bus station clock. Look at the video's timestamp."
+        },
+        {
+          "answer": "00:55",
+          "reply": "That's the time on the bus station clock. Look at the video's timestamp."
+        }
+      ],
+      "correctReply": "Correct, the first truck appears at timestamp 12:41 AM. This time doesn't say who let the truck onto the ferry.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "voiceMemos.r5",
+            "label": "New voicemail"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Watch the ferry bridge video in the Photos app.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the ferry bridge video and watch to the end of the recording.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "The truck appears at the seventh second of the recording.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "The time the truck appears in the video is known. A new voicemail has just appeared in Voice Memos.",
+      "prompt": "The new voicemail mentions a delivery meeting place. Where is it?",
+      "accepted": [
+        "sandbank",
+        "the sandbank",
+        "at the sandbank",
+        "riverside sandbank",
+        "the riverside sandbank",
+        "sandbar",
+        "the sandbar",
+        "at the sandbar",
+        "sand bar",
+        "riverside sandbar"
+      ],
+      "nearMisses": [
+        {
+          "answer": "ferry landing",
+          "reply": "The ferry landing is a different place. Listen again to the delivery-meeting sentence in the voicemail."
+        }
+      ],
+      "correctReply": "Correct, the voicemail mentions the sandbank as the delivery meeting place. This place doesn't say whose W-3 it is.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p15",
+            "label": "Photo of the shift roster"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Listen to the new voicemail in Voice Memos.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Open Dennis's voicemail.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        },
+        {
+          "level": 3,
+          "text": "The delivery meeting place is stated in the third sentence of the voicemail.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "context": "The delivery meeting place is known. The shift roster photo has just appeared in the Photos app.",
+      "prompt": "Whose name is next to code W-3 on the roster?",
+      "accepted": [
+        "Gordon",
+        "Gordon Hayes",
+        "Captain Gordon Hayes",
+        "Captain Gordon",
+        "Captain Hayes",
+        "Mr. Gordon",
+        "Mr. Hayes",
+        "Hayes",
+        "Mr. Gordon Hayes"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Frank Tully",
+          "reply": "That's the W-1 line. Find the W-3 line."
+        },
+        {
+          "answer": "Frank",
+          "reply": "That's the W-1 line. Find the W-3 line."
+        },
+        {
+          "answer": "Wes Dalton",
+          "reply": "That's the W-2 line. Find the W-3 line."
+        },
+        {
+          "answer": "Wes",
+          "reply": "That's the W-2 line. Find the W-3 line."
+        }
+      ],
+      "correctReply": "Correct, the roster lists code W-3 next to Gordon Hayes. This name closes the chain of facts on the phone.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Check the Photos app, the shift roster photo.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the shift roster photo and find the W-3 line.",
+          "appId": "photos",
+          "itemId": "p15"
+        },
+        {
+          "level": 3,
+          "text": "The W-3 line is in the third row of the table.",
+          "appId": "photos",
+          "itemId": "p15"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Not right. Look at the facts on the phone again.",
+    "Doesn't match. Try re-reading the item you just opened.",
+    "Not right. The fact you need is still on the phone.",
+    "Doesn't match. Check the times and numbers on the phone again."
+  ],
+  "finalePrompt": "That's all the facts on the phone. Going by those facts, who ran the night cargo trip?",
+  "phone": {
+    "ownerName": "Nora Brandt",
+    "clock": "07:30",
+    "today": "2026-03-21",
+    "wallpaperColor": "#2E4A66",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#4A7BA6",
+        "symbol": "ferry.fill",
+        "caption": "Hollins Crossing ferry landing",
+        "imageFile": "p02.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 3,
+        "markedDays": [
+          13,
+          14,
+          15,
+          21
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Messages",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "No messages yet",
+        "placeholderCaption": "Nora's messages",
+        "badgeCount": 2
+      },
+      {
+        "id": "photos",
+        "name": "Photos",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "No photos yet",
+        "placeholderCaption": "Photos on the phone",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notes",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "No notes yet",
+        "placeholderCaption": "Nora's notes",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Voice Memos",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "No recordings yet",
+        "placeholderCaption": "Recordings and voicemails",
+        "badgeCount": 0
+      },
+      {
+        "id": "bank",
+        "name": "Bank",
+        "symbol": "building.columns.fill",
+        "color": "#007AFF",
+        "unlockedAtStart": false,
+        "emptyMessage": "No transactions yet",
+        "placeholderCaption": "Nora's statement",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "Mail",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "No mail yet",
+        "placeholderCaption": "Nora's mail",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "Calendar",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": false,
+        "emptyMessage": "No events yet",
+        "placeholderCaption": "Nora's calendar",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "Files",
+        "symbol": "folder.fill",
+        "color": "#8E8E93",
+        "unlockedAtStart": false,
+        "emptyMessage": "No files yet",
+        "placeholderCaption": "Passcode-protected files",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-mom",
+      "name": "Mom",
+      "color": "#C97B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-10T07:12",
+          "text": "Nora, Mom lives at 18 Millrace Street. Drop by for a meal when you have time."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-10T07:20",
+          "text": "Okay Mom. I'll come by this weekend. I can handle my own night-shift meals."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-14T17:02",
+          "text": "Remember to eat on duty tonight, dear."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-14T17:09",
+          "text": "Yes, I brought my lunchbox, Mom."
+        }
+      ]
+    },
+    {
+      "id": "c-gordon",
+      "name": "Gordon Hayes",
+      "color": "#7BC95A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-13T09:15",
+          "text": "This week's ferry schedule stays the same. Nora, don't worry."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T09:22",
+          "text": "Okay. On the morning of March 14 there's Tessa's cargo trip."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-14T19:00",
+          "text": "It's raining tonight. Nora, check the ferry ramp before the last trip."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-14T19:06",
+          "text": "Okay. I've finished checking."
+        }
+      ]
+    },
+    {
+      "id": "c-victor",
+      "name": "Victor Shaw",
+      "color": "#C95A7B",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-14T22:10",
+          "text": "Why is the motorcycle fare priced like this? I take this trip all the time."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-14T22:14",
+          "text": "The fare is on the price board at the counter. Please take a look."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-14T22:16",
+          "text": "I won't accept this price."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-14T22:20",
+          "text": "I charge exactly the posted price. Please take the last trip, sir."
+        }
+      ]
+    },
+    {
+      "id": "c-tessa",
+      "name": "Tessa Marlow",
+      "color": "#B45AC9",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-13T09:02",
+          "text": "I sent the cargo declaration, ma'am. My truck is waiting in the yard."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T09:10",
+          "text": "Received. On the morning of March 14 the truck crosses on the first ferry."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T16:40",
+          "text": "I've paid the cargo fee, ma'am."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T16:47",
+          "text": "Okay. Get your truck into the warehouse early for me."
+        }
+      ]
+    },
+    {
+      "id": "c-frank",
+      "name": "Frank Tully",
+      "color": "#5A7BC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-13T20:14",
+          "text": "The ferry engine is running fine. Tomorrow night you're on engine duty."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T20:20",
+          "text": "Okay. If anything comes up, call me in the duty room."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-14T23:20",
+          "text": "I'm going over to the workshop on the other bank to fix the generator. Wes stays at the landing."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-14T23:26",
+          "text": "Okay. I've written it in the duty log."
+        }
+      ]
+    },
+    {
+      "id": "c-landing",
+      "name": "Hollins Crossing ferry landing",
+      "color": "#5AC9B4",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-12T08:00",
+          "text": "Wes: The ferry ramp is slippery in the rain. Everyone go slowly."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-12T08:05",
+          "text": "Right. I'll remind passengers to cross the ramp slowly."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T16:30",
+          "text": "Rhoda: On the morning of March 14 there's Tessa's cargo trip."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-14T17:45",
+          "text": "Gordon: It's raining on tonight's shift. Everyone do your best."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-14T17:50",
+          "text": "Okay. I start my shift at 6:00 PM."
+        }
+      ]
+    },
+    {
+      "id": "c-rhoda",
+      "name": "Ms. Dunn",
+      "color": "#C9A65A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-11T10:00",
+          "text": "Nora, this week you're on the Saturday night shift."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-11T10:06",
+          "text": "Yes, ma'am. Can I swap shifts with Wes?"
+        },
+        {
+          "from": "them",
+          "time": "2026-03-11T10:12",
+          "text": "Wes is on backup duty with you. You keep the main shift."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-11T10:18",
+          "text": "Okay. I'll pack my lunchbox."
+        }
+      ]
+    },
+    {
+      "id": "c-marcus",
+      "name": "Driver Marcus",
+      "color": "#8A6BC9",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-13T15:40",
+          "text": "Ms. Brandt, the bus is packed with passengers tonight."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T15:47",
+          "text": "Okay. Drive carefully."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-15T01:02",
+          "text": "I saw Victor at the bus station tonight. I took a photo and sent it here.",
+          "imageFile": "chat01.jpg"
+        }
+      ],
+      "availableAfterQuestion": 8
+    }
+  ],
+  "photos": [
+    {
+      "id": "p15",
+      "fileName": "IMG_5201.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2026-03-08T09:00",
+      "location": "Duty room",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Board hanging in the duty room",
+      "description": "The ferry landing's shift roster has four lines: Nora Brandt W-4, Frank Tully W-1, Gordon Hayes W-3, Wes Dalton W-2.",
+      "availableAfterQuestion": 11
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_5210.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2026-03-09T19:15",
+      "location": "Nora's home",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Dinner",
+      "description": "A family dinner of five small dishes on a round serving plate."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_5220.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2026-03-10T06:50",
+      "location": "Ferry landing",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Morning river",
+      "description": "The river in the morning with a ferry in the distance and early sunlight."
+    },
+    {
+      "id": "p18",
+      "fileName": "IMG_5230.HEIC",
+      "imageFile": "p18.jpg",
+      "takenAt": "2026-03-10T08:30",
+      "location": "Duty room",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Duty log",
+      "description": "The duty log lists the night shift at 6:00 PM, handover at 6:00 AM, ferry ramp inspection, and logging after each trip."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_5241.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2026-03-11T09:12",
+      "location": "Ticket counter",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Ticket rolls at the counter",
+      "description": "Three ticket rolls and a ticket stamp at the ticket counter."
+    },
+    {
+      "id": "p17",
+      "fileName": "IMG_5255.HEIC",
+      "imageFile": "p17.jpg",
+      "takenAt": "2026-03-11T17:45",
+      "location": "Ferry landing",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Afternoon ferry",
+      "description": "The ferry leaves the landing in the afternoon on the river."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_5263.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2026-03-12T17:30",
+      "location": "Duty room",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Items hanging in the duty room",
+      "description": "A yellow raincoat with white stripes hanging on a hook in the duty room."
+    },
+    {
+      "id": "p16",
+      "fileName": "IMG_5270.HEIC",
+      "imageFile": "p16.jpg",
+      "takenAt": "2026-03-12T12:10",
+      "location": "Ferry landing",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Cat at the ferry landing",
+      "description": "A cat lying at the ferry landing."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_5280.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2026-03-13T07:20",
+      "location": "Ferry landing",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Ferry docking",
+      "description": "The ferry docking in daylight on the river."
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_5288.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2026-03-13T08:25",
+      "location": "Ticket counter",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Papers at the ticket counter",
+      "description": "The cargo declaration lists the declaration date March 13, 2026, cargo owner Tessa Marlow, agricultural produce, all papers received."
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_5295.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2026-03-13T13:05",
+      "location": "Engine room",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Monitor in the engine room",
+      "description": "The ferry engine gauge screen shows the number 418."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_5302.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2026-03-14T16:40",
+      "location": "Waiting yard",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Truck at the waiting yard",
+      "description": "A truck carrying crates at the waiting yard, plate 6HTP 271.",
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_5310.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2026-03-14T18:10",
+      "location": "Duty room",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Start-of-shift duty desk",
+      "description": "A lunchbox on the duty desk at the start of the night shift."
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_5318.HEIC",
+      "imageFile": "p12.jpg",
+      "takenAt": "2026-03-14T19:20",
+      "location": "Duty room",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Duty desk",
+      "description": "The duty desk has three watch tags W-1, W-2, W-3, a duty log, a flashlight, a water bottle, and a yellow raincoat with white stripes right to the left of the W-3 tag.",
+      "availableAfterQuestion": 7
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_5325.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2026-03-14T20:30",
+      "location": "Workshop on the other bank",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Repair workshop",
+      "description": "A generator in the repair workshop on the other bank."
+    },
+    {
+      "id": "p01",
+      "fileName": "IMG_5333.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-03-14T21:35",
+      "location": "Duty room",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Ferry timetable",
+      "description": "The timetable lists the first trip 5:30 AM, noon trip 12:00 PM, afternoon trip 6:00 PM, last trip 10:30 PM."
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_5340.HEIC",
+      "imageFile": "p11.jpg",
+      "takenAt": "2026-03-14T23:40",
+      "location": "Ferry ramp",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Rain on the ferry ramp",
+      "description": "Rain falling on the ferry ramp at night."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_5347.HEIC",
+      "imageFile": "p13.jpg",
+      "takenAt": "2026-03-15T05:55",
+      "location": "Duty room",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Morning duty desk",
+      "description": "Dry, neatly lined-up ticket stubs on the duty desk, bearing the name Victor Shaw."
+    }
+  ],
+  "videos": [
+    {
+      "id": "v02",
+      "fileName": "VID_2010.MOV",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2026-03-13T15:00",
+      "durationSec": 8,
+      "location": "Ferry landing",
+      "caption": "Ferry landing camera",
+      "description": "The ferry landing camera in daytime records the ferry docking, timestamp March 13, 2026 3:00 PM."
+    },
+    {
+      "id": "v01",
+      "fileName": "VID_2021.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2026-03-15T00:40",
+      "durationSec": 8,
+      "location": "Ferry ramp",
+      "caption": "Ferry ramp camera",
+      "description": "Night camera at the ferry ramp. The first frame shows only the ramp and the ferry. At timestamp 12:41:01 AM, a truck carrying crates drives onto the ferry, and a person in a yellow raincoat with white stripes stands beside the truck.",
+      "availableAfterQuestion": 9
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Things to remember",
+      "modifiedAt": "2026-03-08T08:00",
+      "body": "Files app passcode: Mom's house number, then the day of Ivy's birthday.\nStart night shift at 6:00 PM.\nLunchbox goes on the duty desk."
+    },
+    {
+      "id": "n2",
+      "title": "Shift March 14",
+      "modifiedAt": "2026-03-14T18:05",
+      "body": "Night-duty ferry March 14: F-07.\nBackup ferry: F-03.\nStart shift at 6:00 PM."
+    },
+    {
+      "id": "n3",
+      "title": "Crate count March 14",
+      "modifiedAt": "2026-03-14T23:08",
+      "body": "Waiting yard counted 126 crates.\nFinished counting at 11:08 PM.\nRain the whole shift."
+    },
+    {
+      "id": "n4",
+      "title": "Night shift ticket money",
+      "modifiedAt": "2026-03-12T21:00",
+      "body": "Motorcycle ticket: $4 each.\nNight shift sold 30 motorcycle tickets.\nTotal $120."
+    },
+    {
+      "id": "n5",
+      "title": "Shift meal money",
+      "modifiedAt": "2026-03-10T12:00",
+      "body": "Shift meal money: 6 people, $7 each.\nTotal $42.\nSplit evenly after the shift."
+    },
+    {
+      "id": "n6",
+      "title": "Rainy-day tasks",
+      "modifiedAt": "2026-03-11T18:00",
+      "body": "Check the ferry ramp before the last trip.\nTell passengers to walk slowly on the ramp.\nWipe the duty desk dry after the shift."
+    },
+    {
+      "id": "n7",
+      "title": "Work schedule",
+      "modifiedAt": "2026-03-09T08:00",
+      "body": "Nora: night shift ticket sales.\nWes: help at the landing and ramp.\nFrank: ferry engine duty.\nGordon: pilot the ferry per schedule."
+    },
+    {
+      "id": "n8",
+      "title": "Household chores",
+      "modifiedAt": "2026-03-10T20:00",
+      "body": "Ivy has art class Saturday afternoon.\nBuy more groceries for Mom.\nWash the lunchbox after the night shift."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Tessa Marlow",
+      "address": "tessa@marlowfarms.example",
+      "to": "Nora Brandt",
+      "subject": "Cargo declaration, 84 crates",
+      "time": "2026-03-13T09:00",
+      "unread": false,
+      "body": "Nora,\nI'm declaring 84 crates of agricultural produce for the morning trip on March 14.\nMy truck is waiting at the waiting yard.\nI'm paying the cargo fee in two installments.\nTessa. Phone (555) 013-2714.",
+      "attachments": [
+        {
+          "name": "cargo-declaration.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "from": "Riverbend Savings",
+      "address": "notices@riverbendsavings.example",
+      "to": "Nora Brandt",
+      "subject": "Savings interest rate notice",
+      "time": "2026-03-11T09:00",
+      "unread": false,
+      "body": "Dear customer,\nRiverbend Savings announces the 6-month term savings interest rate.\nDetails at the service counter.",
+      "attachments": []
+    },
+    {
+      "id": "m3",
+      "from": "Ms. Dunn",
+      "address": "rdunn@hollinslanding.example",
+      "to": "Nora Brandt",
+      "subject": "This week's duty schedule",
+      "time": "2026-03-11T10:30",
+      "unread": false,
+      "body": "Nora,\nThis week you're on the Saturday night shift.\nWes is on backup duty with you at the ramp.\nRhoda.",
+      "attachments": []
+    },
+    {
+      "id": "m4",
+      "from": "Harlan Fuel Supply",
+      "address": "billing@harlanfuel.example",
+      "to": "Nora Brandt",
+      "subject": "March fuel invoice",
+      "time": "2026-03-12T08:00",
+      "unread": false,
+      "body": "Dear ferry landing,\nThe March fuel invoice is attached.\nPlease pay within the week.\nHarlan Fuel Supply.",
+      "attachments": []
+    },
+    {
+      "id": "m5",
+      "from": "Eastbank Repair Workshop",
+      "address": "service@eastbankworks.example",
+      "to": "Nora Brandt",
+      "subject": "Generator repair slip",
+      "time": "2026-03-15T02:30",
+      "unread": false,
+      "body": "Dear ferry landing,\nMechanic Frank Tully repaired the generator at the workshop from 11:50 PM on March 14 to 1:10 AM on March 15.\nThe generator is running normally again.\nEastbank Workshop.",
+      "attachments": []
+    },
+    {
+      "id": "m6",
+      "from": "Hollins Crossing Warehouse",
+      "address": "dispatch@hollinswarehouse.example",
+      "to": "Nora Brandt",
+      "subject": "Truck has entered the warehouse",
+      "time": "2026-03-14T23:15",
+      "unread": true,
+      "body": "Hello Nora,\nCargo owner Tessa Marlow's truck entered the warehouse at 11:15 PM.\nThe cargo has been fully unloaded into the warehouse.\nHollins Crossing Warehouse.",
+      "attachments": []
+    }
+  ],
+  "bank": {
+    "bankName": "Riverbend Savings",
+    "accountName": "Nora Brandt",
+    "accountNumber": "7315",
+    "balance": 8928,
+    "transactions": [
+      {
+        "id": "t-tickets-4",
+        "direction": "in",
+        "counterparty": "Morning shift ticket sales",
+        "memo": "MORNING SHIFT TICKET SALES",
+        "amount": 196,
+        "date": "2026-03-15",
+        "status": "completed"
+      },
+      {
+        "id": "t-rope",
+        "direction": "out",
+        "counterparty": "Mooring rope supplier",
+        "memo": "MOORING ROPE PURCHASE",
+        "amount": 1400,
+        "date": "2026-03-14",
+        "status": "declined"
+      },
+      {
+        "id": "t-gas",
+        "direction": "out",
+        "counterparty": "Harlan Gas Station",
+        "memo": "LANDING VEHICLE FUEL",
+        "amount": 90,
+        "date": "2026-03-14",
+        "status": "completed"
+      },
+      {
+        "id": "t-water",
+        "direction": "out",
+        "counterparty": "Hollins Crossing Water Supply",
+        "memo": "LANDING WATER BILL",
+        "amount": 108,
+        "date": "2026-03-14",
+        "status": "completed"
+      },
+      {
+        "id": "t-tickets-3",
+        "direction": "in",
+        "counterparty": "Night shift ticket sales",
+        "memo": "NIGHT SHIFT TICKET SALES",
+        "amount": 144,
+        "date": "2026-03-14",
+        "status": "completed"
+      },
+      {
+        "id": "t-dock-fee",
+        "direction": "out",
+        "counterparty": "Landing management office",
+        "memo": "LANDING DOCK FEE MARCH",
+        "amount": 900,
+        "date": "2026-03-13",
+        "status": "completed"
+      },
+      {
+        "id": "t-tessa-2",
+        "direction": "in",
+        "counterparty": "Tessa Marlow",
+        "memo": "CARGO FEE INSTALLMENT TWO",
+        "amount": 1360,
+        "date": "2026-03-13",
+        "status": "completed"
+      },
+      {
+        "id": "t-tessa-1",
+        "direction": "in",
+        "counterparty": "Tessa Marlow",
+        "memo": "CARGO FEE INSTALLMENT ONE",
+        "amount": 840,
+        "date": "2026-03-13",
+        "status": "completed"
+      },
+      {
+        "id": "t-repair",
+        "direction": "out",
+        "counterparty": "Eastbank Repair Workshop",
+        "memo": "GENERATOR REPAIR",
+        "amount": 640,
+        "date": "2026-03-10",
+        "status": "completed"
+      },
+      {
+        "id": "t-tickets-2",
+        "direction": "in",
+        "counterparty": "Day shift ticket sales",
+        "memo": "DAY SHIFT TICKET SALES",
+        "amount": 490,
+        "date": "2026-03-09",
+        "status": "completed"
+      },
+      {
+        "id": "t-fuel",
+        "direction": "out",
+        "counterparty": "Harlan Fuel Supply",
+        "memo": "FERRY FUEL",
+        "amount": 1960,
+        "date": "2026-03-07",
+        "status": "completed"
+      },
+      {
+        "id": "t-tickets-1",
+        "direction": "in",
+        "counterparty": "Night shift ticket sales",
+        "memo": "NIGHT SHIFT TICKET SALES",
+        "amount": 120,
+        "date": "2026-03-06",
+        "status": "completed"
+      },
+      {
+        "id": "t-crew-pay",
+        "direction": "out",
+        "counterparty": "Night shift crew",
+        "memo": "NIGHT SHIFT PAY",
+        "amount": 2200,
+        "date": "2026-03-05",
+        "status": "completed"
+      },
+      {
+        "id": "t-groceries",
+        "direction": "out",
+        "counterparty": "Hartley's Grocery",
+        "memo": "GROCERIES FOR MOM",
+        "amount": 76,
+        "date": "2026-03-03",
+        "status": "completed"
+      },
+      {
+        "id": "t-electric",
+        "direction": "out",
+        "counterparty": "Hollins Crossing Electricity",
+        "memo": "ELECTRIC BILL FEBRUARY",
+        "amount": 248,
+        "date": "2026-03-02",
+        "status": "completed"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Landing meeting, start of week",
+      "start": "2026-03-09T08:00",
+      "allDay": false,
+      "color": "#4A7BA6",
+      "end": "2026-03-09T09:00",
+      "location": "Duty room"
+    },
+    {
+      "id": "e2",
+      "title": "Ferry maintenance",
+      "start": "2026-03-10T13:00",
+      "allDay": false,
+      "color": "#4A7BA6",
+      "end": "2026-03-10T15:00",
+      "location": "Ferry landing",
+      "note": "Engine check"
+    },
+    {
+      "id": "e3",
+      "title": "Collect cargo declaration",
+      "start": "2026-03-13T09:00",
+      "allDay": false,
+      "color": "#4A7BA6",
+      "end": "2026-03-13T09:30",
+      "location": "Ticket counter",
+      "note": "Tessa's cargo"
+    },
+    {
+      "id": "e4",
+      "title": "Morning cargo trip",
+      "start": "2026-03-14T05:30",
+      "allDay": false,
+      "color": "#4A7BA6",
+      "end": "2026-03-14T06:30",
+      "location": "Ferry landing",
+      "note": "Tessa's truck"
+    },
+    {
+      "id": "e5",
+      "title": "Start night shift",
+      "start": "2026-03-14T18:00",
+      "allDay": false,
+      "color": "#4A7BA6",
+      "end": "2026-03-14T18:15",
+      "location": "Duty room"
+    },
+    {
+      "id": "e6",
+      "title": "Morning shift handover",
+      "start": "2026-03-15T06:00",
+      "allDay": false,
+      "color": "#4A7BA6",
+      "end": "2026-03-15T06:30",
+      "location": "Duty room"
+    },
+    {
+      "id": "e7",
+      "title": "Market run for Mom",
+      "start": "2026-03-16T07:00",
+      "allDay": false,
+      "color": "#4A7BA6",
+      "end": "2026-03-16T08:00",
+      "location": "Hollins Crossing Market"
+    },
+    {
+      "id": "e8",
+      "title": "Ferry ramp inspection",
+      "start": "2026-03-17T16:00",
+      "allDay": false,
+      "color": "#4A7BA6",
+      "end": "2026-03-17T17:00",
+      "location": "Ferry ramp"
+    },
+    {
+      "id": "e9",
+      "title": "Landing safety meeting",
+      "start": "2026-03-19T08:00",
+      "allDay": false,
+      "color": "#4A7BA6",
+      "end": "2026-03-19T09:30",
+      "location": "Duty room"
+    },
+    {
+      "id": "e10",
+      "title": "Ivy's birthday",
+      "start": "2026-06-09",
+      "allDay": true,
+      "color": "#4A7BA6",
+      "location": "Nora's home",
+      "note": "Ivy turns 9"
+    },
+    {
+      "id": "e11",
+      "title": "Pay shift meal money",
+      "start": "2026-03-15T12:00",
+      "allDay": false,
+      "color": "#4A7BA6",
+      "end": "2026-03-15T12:30",
+      "location": "Duty room"
+    },
+    {
+      "id": "e12",
+      "title": "Pick up Ivy from art class",
+      "start": "2026-03-21T16:00",
+      "allDay": false,
+      "color": "#4A7BA6",
+      "end": "2026-03-21T16:30",
+      "location": "Community Arts Center"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r6",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-12T07:40",
+      "durationSec": 16,
+      "audioFile": "r6.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Mom",
+          "text": "Nora, it's Mom."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Mom",
+          "text": "Remember to eat while on night duty, dear."
+        },
+        {
+          "t": 4.1,
+          "speaker": "Mom",
+          "text": "I left some soup at home for you."
+        },
+        {
+          "t": 6.0,
+          "speaker": "Mom",
+          "text": "Come over this weekend for a meal with me."
+        },
+        {
+          "t": 8.0,
+          "speaker": "Mom",
+          "text": "I'm making pot roast."
+        },
+        {
+          "t": 9.5,
+          "speaker": "Mom",
+          "text": "Remember to bring little Ivy along."
+        },
+        {
+          "t": 11.4,
+          "speaker": "Mom",
+          "text": "If it rains, go slowly."
+        },
+        {
+          "t": 13.1,
+          "speaker": "Mom",
+          "text": "I'll be waiting for you this weekend."
+        }
+      ],
+      "caller": "Mom"
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-13T17:05",
+      "durationSec": 16,
+      "audioFile": "r4.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Tessa Marlow",
+          "text": "Ms. Brandt, it's Tessa."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Tessa Marlow",
+          "text": "I confirm the cargo is fully declared."
+        },
+        {
+          "t": 3.9,
+          "speaker": "Tessa Marlow",
+          "text": "I've paid the cargo fee, ma'am."
+        },
+        {
+          "t": 5.5,
+          "speaker": "Tessa Marlow",
+          "text": "My truck is waiting at the waiting yard."
+        },
+        {
+          "t": 7.4,
+          "speaker": "Tessa Marlow",
+          "text": "Tomorrow morning the truck crosses on the first ferry."
+        },
+        {
+          "t": 9.1,
+          "speaker": "Tessa Marlow",
+          "text": "My cargo is agricultural produce."
+        },
+        {
+          "t": 10.6,
+          "speaker": "Tessa Marlow",
+          "text": "Please check the papers for me."
+        },
+        {
+          "t": 12.0,
+          "speaker": "Tessa Marlow",
+          "text": "Thank you so much."
+        },
+        {
+          "t": 13.5,
+          "speaker": "Tessa Marlow",
+          "text": "I'll stop by the landing early tomorrow."
+        }
+      ],
+      "caller": "Tessa Marlow"
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-14T22:25",
+      "durationSec": 16,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Victor Shaw",
+          "text": "Ms. Brandt, it's Victor."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Victor Shaw",
+          "text": "The motorcycle fare is too high."
+        },
+        {
+          "t": 3.7,
+          "speaker": "Victor Shaw",
+          "text": "I take this trip all the time."
+        },
+        {
+          "t": 5.2,
+          "speaker": "Victor Shaw",
+          "text": "Please look at the fare again for me."
+        },
+        {
+          "t": 6.6,
+          "speaker": "Victor Shaw",
+          "text": "I'm taking the last trip now."
+        },
+        {
+          "t": 8.0,
+          "speaker": "Victor Shaw",
+          "text": "I still have to go to the bus station."
+        },
+        {
+          "t": 9.5,
+          "speaker": "Victor Shaw",
+          "text": "Call me back."
+        },
+        {
+          "t": 10.8,
+          "speaker": "Victor Shaw",
+          "text": "I'll wait at the ticket counter."
+        },
+        {
+          "t": 12.2,
+          "speaker": "Victor Shaw",
+          "text": "It's pouring, ma'am."
+        },
+        {
+          "t": 13.5,
+          "speaker": "Victor Shaw",
+          "text": "I'm heading home, ma'am."
+        }
+      ],
+      "caller": "Victor Shaw"
+    },
+    {
+      "id": "r1",
+      "kind": "memo",
+      "recordedAt": "2026-03-15T00:20",
+      "durationSec": 19,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.3,
+          "speaker": "Nora Brandt",
+          "text": "Finished counting crates at the waiting yard."
+        },
+        {
+          "t": 2.9,
+          "speaker": "Nora Brandt",
+          "text": "Rain the whole night shift."
+        },
+        {
+          "t": 5.2,
+          "speaker": "Nora Brandt",
+          "text": "The ramp is slippery, passengers walking slowly."
+        },
+        {
+          "t": 8.4,
+          "speaker": "Nora Brandt",
+          "text": "The lunchbox is still on the duty desk."
+        },
+        {
+          "t": 10.6,
+          "speaker": "Nora Brandt",
+          "text": "The second phone is in the locker."
+        },
+        {
+          "t": 13.1,
+          "speaker": "Nora Brandt",
+          "text": "Tomorrow morning the shift handover is at six."
+        },
+        {
+          "t": 16.0,
+          "speaker": "Nora Brandt",
+          "text": "Remember to log after each trip."
+        }
+      ],
+      "title": "Duty tasks, night of March 14"
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-15T00:47",
+      "durationSec": 15,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Wes Dalton",
+          "text": "Ms. Brandt, it's Wes."
+        },
+        {
+          "t": 2.3,
+          "speaker": "Wes Dalton",
+          "text": "The ferry bell rang at twelve forty."
+        },
+        {
+          "t": 4.2,
+          "speaker": "Wes Dalton",
+          "text": "I'm at the head of the ferry ramp."
+        },
+        {
+          "t": 5.8,
+          "speaker": "Wes Dalton",
+          "text": "It's pouring, ma'am."
+        },
+        {
+          "t": 7.4,
+          "speaker": "Wes Dalton",
+          "text": "I called you but you didn't pick up."
+        },
+        {
+          "t": 9.1,
+          "speaker": "Wes Dalton",
+          "text": "I'm heading back to the duty room."
+        },
+        {
+          "t": 10.4,
+          "speaker": "Wes Dalton",
+          "text": "Tomorrow morning I'll hand over the shift."
+        },
+        {
+          "t": 12.1,
+          "speaker": "Wes Dalton",
+          "text": "If you hear this, call me back."
+        }
+      ],
+      "caller": "Wes Dalton"
+    },
+    {
+      "id": "r5",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-16T09:15",
+      "durationSec": 15,
+      "audioFile": "r5.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Dennis Cole",
+          "text": "Ms. Brandt, it's Dennis."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Dennis Cole",
+          "text": "Mr. Hayes offered me a few crates of goods."
+        },
+        {
+          "t": 4.0,
+          "speaker": "Dennis Cole",
+          "text": "Mr. Hayes arranged to deliver at the sandbank tomorrow night."
+        },
+        {
+          "t": 5.9,
+          "speaker": "Dennis Cole",
+          "text": "I'm calling to double-check."
+        },
+        {
+          "t": 7.5,
+          "speaker": "Dennis Cole",
+          "text": "I buy goods to resell."
+        },
+        {
+          "t": 9.1,
+          "speaker": "Dennis Cole",
+          "text": "Mr. Hayes's price is cheaper than the landing's."
+        },
+        {
+          "t": 10.9,
+          "speaker": "Dennis Cole",
+          "text": "It seemed odd so I called to ask you."
+        },
+        {
+          "t": 12.7,
+          "speaker": "Dennis Cole",
+          "text": "Call me back, ma'am."
+        }
+      ],
+      "caller": "Dennis Cole",
+      "availableAfterQuestion": 10
+    }
+  ],
+  "files": {
+    "passcode": "1809",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "Fuel log Mar 14.pdf",
+        "type": "pdf",
+        "date": "2026-03-14",
+        "size": "82 KB",
+        "textBody": "FUEL LOG — NIGHT OF March 14, 2026\n9:50 PM  W-1  out\n10:05 PM  W-2  in\n12:40 AM  W-3  engine on\n2:10 AM  W-3  engine off",
+        "description": "Log of watch codes and engine run times for the night of March 14."
+      },
+      {
+        "id": "d2",
+        "name": "Cargo declaration Mar 13.pdf",
+        "type": "pdf",
+        "date": "2026-03-13",
+        "size": "94 KB",
+        "textBody": "CARGO DECLARATION\nDeclaration date: March 13, 2026\nCargo owner: Tessa Marlow\nCrates: 84\nCargo: agricultural produce\nPaper recipient: Nora Brandt",
+        "description": "Cargo declaration from cargo owner Tessa."
+      },
+      {
+        "id": "d3",
+        "name": "Ticket stub log Mar 14.txt",
+        "type": "text",
+        "date": "2026-03-14",
+        "size": "11 KB",
+        "textBody": "TICKET STUB LOG — March 14, 2026\nTK-8810  sold\nTK-8811  sold\nTK-8812  sold\nTK-8813  unsold",
+        "description": "Log of ticket stub numbers for March 14."
+      },
+      {
+        "id": "d4",
+        "name": "Crate inventory Mar 15.txt",
+        "type": "text",
+        "date": "2026-03-15",
+        "size": "10 KB",
+        "textBody": "CRATE INVENTORY — MORNING OF March 15, 2026\nEmpty crates returned to yard: 42 crates\nDamaged crates: 6 crates\nInventory logged.",
+        "description": "Crate inventory slip, morning of March 15."
+      },
+      {
+        "id": "d5",
+        "name": "Ferry landing rules.pdf",
+        "type": "pdf",
+        "date": "2026-01-05",
+        "size": "110 KB",
+        "textBody": "FERRY LANDING RULES\nThe ferry runs only on the published schedule.\nCargo crossing by ferry must have a cargo declaration.\nDuty shifts log after each trip.",
+        "description": "Landing operating rules."
+      }
+    ]
+  },
+  "suspects": [
+    {
+      "id": "gordon",
+      "name": "Gordon Hayes",
+      "role": "Captain",
+      "color": "#7BC95A",
+      "symbol": "ferry.fill"
+    },
+    {
+      "id": "victor",
+      "name": "Victor Shaw",
+      "role": "Passenger",
+      "color": "#C95A7B",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "frank",
+      "name": "Frank Tully",
+      "role": "Ferry mechanic",
+      "color": "#5A7BC9",
+      "symbol": "wrench.fill"
+    },
+    {
+      "id": "tessa",
+      "name": "Tessa Marlow",
+      "role": "Agricultural produce owner",
+      "color": "#B45AC9",
+      "symbol": "bag.fill"
+    }
+  ],
+  "culpritId": "gordon",
+  "ending": {
+    "truth": [
+      "On March 13, Tessa declared 84 crates and paid the full $2,200 cargo fee, recorded in the cargo declaration and the statement. The timetable lists the last trip at 10:30 PM, yet the ferry bell rang at 12:40 AM.",
+      "On the night of March 14, Nora counted 126 crates at the waiting yard, 42 more than the 84 declared. The fuel log lists watch code W-3 running the engine at 12:40 AM and shutting it off at 2:10 AM.",
+      "The ferry ramp camera records the truck boarding the ferry at timestamp 12:41 AM, with a person in a yellow raincoat with white stripes standing beside the truck. The duty desk photo shows the W-3 tag next to that raincoat.",
+      "Victor argued about a ticket at 10:10 PM, but driver Marcus's photo shows the bus station clock at 12:55 AM. Frank was repairing the generator at the workshop on the other bank from 11:50 PM to 1:10 AM, and Tessa's declared truck entered the warehouse at 11:15 PM.",
+      "The roster lists code W-3 next to Gordon Hayes, and Dennis's voicemail shows Gordon offered to carry cargo off the manifest, arranging delivery at the sandbank. Nora got home safely on the morning of March 21.",
+      "Thank you for reading this entire phone. The lunchbox on the duty desk — this morning Nora took it home to wash."
+    ],
+    "wrongVerdictNote": "Wrong person. Compare the fuel log with the shift roster again, and compare the time on the clock in driver Marcus's photo with the time the truck boarded the ferry in the video."
+  }
+}

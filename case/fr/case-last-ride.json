@@ -1,0 +1,1780 @@
+{
+  "id": "last-ride",
+  "title": "La Dernière Course",
+  "language": "fr",
+  "voices": {
+    "Caleb": {
+      "gender": "male"
+    },
+    "Maman": {
+      "gender": "female"
+    },
+    "Russ": {
+      "gender": "male"
+    }
+  },
+  "narrator": {
+    "name": "Theo Marsh",
+    "role": "Le frère cadet de Caleb",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "text",
+      "text": "Bonjour. Je suis Theo, le frère cadet de Caleb. Merci d'avoir accepté de m'aider."
+    },
+    {
+      "type": "text",
+      "text": "Le samedi 10 octobre au soir, Caleb est parti faire des photos de nuit aux abords d'Ashby Falls et n'est jamais revenu. Je n'arrive plus à le joindre depuis."
+    },
+    {
+      "type": "image",
+      "color": "#2B3A35",
+      "symbol": "smartphone",
+      "caption": "Le téléphone de Caleb, posé face contre le gravier d'un parking près d'une cascade, l'écran fissuré dans un coin."
+    },
+    {
+      "type": "text",
+      "text": "Ce matin, j'ai retrouvé son téléphone sur un parking près d'une cascade. Il a encore de la batterie et pas de code."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Tu as prévenu la police ?",
+          "replies": [
+            "Oui. Ils m'ont dit qu'un adulte injoignable depuis seulement deux jours, il fallait attendre et voir."
+          ]
+        },
+        {
+          "text": "Il part souvent photographier seul ?",
+          "replies": [
+            "Tout le temps. Mais dès qu'il est en retard, il envoie toujours un message à Maman. Cette fois, rien."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Ces derniers jours, Caleb semblait tendu, il s'arrêtait au milieu de ses phrases. Je crois qu'il savait quelque chose."
+    },
+    {
+      "type": "text",
+      "text": "Je ne suis pas doué pour ce genre de choses. Mais il doit bien y avoir quelque chose dans ce téléphone qui explique sa disparition."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Montre-moi le téléphone.",
+          "replies": [
+            "Tiens. Je vais te poser les questions une par une, et ensemble on va comprendre ce qui s'est passé cette nuit-là."
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "context": "Le calendrier de Caleb mentionne la séance photo de cette nuit-là. Commençons par là.",
+      "prompt": "Où Caleb est-il allé faire ses photos le samedi 10 octobre au soir ?",
+      "accepted": [
+        "Larch Hill",
+        "vignobles de Larch Hill",
+        "vignoble de Larch Hill",
+        "les vignobles",
+        "vignobles",
+        "vignoble",
+        "les vignes",
+        "vignes",
+        "Larch Hill vineyards",
+        "Larch Hill vineyard",
+        "the vineyards",
+        "vineyards",
+        "the vineyard",
+        "vineyard"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Ashby Falls",
+          "reply": "C'est bien à Ashby Falls, mais où exactement ?"
+        },
+        {
+          "answer": "Ashby",
+          "reply": "C'est bien à Ashby Falls, mais où exactement ?"
+        }
+      ],
+      "correctReply": "Exact, les vignobles de Larch Hill. Il y va souvent faire des photos quand la brume tombe.",
+      "unlocks": {
+        "apps": [
+          "photos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Caleb note chaque séance photo dans son Calendrier. Regarde le samedi 10 octobre au soir.",
+          "appId": "calendar"
+        },
+        {
+          "level": 2,
+          "text": "L'événement de 19 h 00 à 22 h 00 le 10 octobre indique le lieu de la séance de nuit.",
+          "appId": "calendar",
+          "itemId": "e01"
+        },
+        {
+          "level": 3,
+          "text": "L'événement « Séance de nuit » indique le lieu : vignobles de Larch Hill, portail ouest.",
+          "appId": "calendar",
+          "itemId": "e01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "La séance de cette nuit-là n'était pas une sortie pour le plaisir. Caleb avait accepté un contrat pour une cliente.",
+      "prompt": "Pour qui était cette séance photo ?",
+      "accepted": [
+        "Hannah Brooks",
+        "Hannah",
+        "Brooks",
+        "Mme Brooks",
+        "Madame Brooks",
+        "Mlle Brooks",
+        "Ms. Brooks",
+        "Miss Brooks",
+        "Ms Brooks"
+      ],
+      "nearMisses": [
+        {
+          "answer": "mariée",
+          "reply": "Oui, une mariée. Comment s'appelle-t-elle ?"
+        }
+      ],
+      "correctReply": "Hannah Brooks. Une séance de mariage de nuit, exactement le genre de contrat que Caleb aime accepter.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Quelqu'un a écrit à Caleb au sujet de l'horaire de la séance de mariage et de l'acompte.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Lis la conversation avec la mariée : ils ont fixé une heure de rendez-vous aux vignobles.",
+          "appId": "messages",
+          "itemId": "hannah"
+        },
+        {
+          "level": 3,
+          "text": "La séance de mariage de cette nuit-là était pour Hannah Brooks.",
+          "appId": "messages",
+          "itemId": "hannah"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "context": "Il y a d'étranges messages vocaux sur le téléphone. L'un d'eux ressemble à une menace.",
+      "prompt": "Qui a laissé le message vocal exigeant que Caleb efface la carte mémoire ?",
+      "accepted": [
+        "Russ Callaway",
+        "Russ",
+        "Callaway",
+        "M. Callaway",
+        "Monsieur Callaway",
+        "Russell Callaway",
+        "Russell",
+        "Mr. Callaway",
+        "Mr Callaway"
+      ],
+      "nearMisses": [
+        {
+          "answer": "propriétaire du lodge",
+          "reply": "Bon rôle. Comment s'appelle-t-il ?"
+        }
+      ],
+      "correctReply": "Russ Callaway, propriétaire du Misthill Lodge. Pourquoi s'intéresserait-il à la carte mémoire de ton frère ?",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Écoute les messages vocaux laissés dans la nuit du 10 octobre.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Le message vocal de 21 h 10, d'une durée de 42 secondes. L'appelant donne son nom dès la première phrase.",
+          "appId": "voiceMemos",
+          "itemId": "r1"
+        },
+        {
+          "level": 3,
+          "text": "La personne qui exige l'effacement de la carte mémoire est Russ Callaway, propriétaire du Misthill Lodge.",
+          "appId": "voiceMemos",
+          "itemId": "r1"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "Le compte de Caleb montre deux grosses sommes, une entrée et une sortie, à moins d'un jour d'intervalle.",
+      "prompt": "Combien d'argent Caleb a-t-il renvoyé ?",
+      "accepted": [
+        "4000",
+        "4 000",
+        "4 000 $",
+        "4000 $",
+        "4k",
+        "quatre mille",
+        "4000 dollars",
+        "quatre mille dollars",
+        "4,000",
+        "$4,000",
+        "4.0k",
+        "$4k",
+        "four thousand",
+        "4,000 dollars",
+        "4000 usd",
+        "four thousand dollars"
+      ],
+      "nearMisses": [
+        {
+          "answer": "4",
+          "reply": "Presque, 4 quoi ?"
+        }
+      ],
+      "correctReply": "Quatre mille dollars. Quelqu'un voulait acheter son silence, et Caleb a refusé.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Vérifie les transactions de la nuit du 10 octobre dans l'appli Banque.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "Il y a un dépôt à 20 h 58 et un virement sortant à 21 h 31 vers la même personne.",
+          "appId": "bank",
+          "itemId": "t01"
+        },
+        {
+          "level": 3,
+          "text": "Le virement de 21 h 31 à Russ Callaway, avec le libellé « Je ne te vends rien », correspond à la somme que Caleb a renvoyée : 4 000 $.",
+          "appId": "bank",
+          "itemId": "t01"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "Maintenant qu'il avait rendu l'argent, que comptait-il faire de ces photos ?",
+      "prompt": "À qui comptait-il envoyer les photos ?",
+      "accepted": [
+        "Nina Okafor",
+        "Nina",
+        "Okafor",
+        "Mme Okafor",
+        "Madame Okafor",
+        "la journaliste Nina",
+        "Ms. Okafor",
+        "Ms Okafor",
+        "the journalist Nina",
+        "reporter Nina"
+      ],
+      "nearMisses": [
+        {
+          "answer": "journaliste",
+          "reply": "Oui, une journaliste. Comment s'appelle-t-elle ?"
+        },
+        {
+          "answer": "reporter",
+          "reply": "Oui, une journaliste. Comment s'appelle-t-elle ?"
+        }
+      ],
+      "correctReply": "Nina Okafor, journaliste au Highland Courier. Caleb comptait tout rendre public.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Caleb échangeait des mails avec une journaliste.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Le mail « Re : Photos du camion de bois à Larch Hill » montre qui attendait les photos.",
+          "appId": "mail",
+          "itemId": "m2"
+        },
+        {
+          "level": 3,
+          "text": "Celle qui attendait les photos, c'est la journaliste Nina Okafor du Highland Courier.",
+          "appId": "messages",
+          "itemId": "nina"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "Caleb ne comptait pas rester à Ashby Falls cette nuit-là. Il avait réservé un billet pour rentrer.",
+      "prompt": "À quelle heure partait le bus que Caleb avait réservé pour Kestrel City ?",
+      "accepted": [
+        "23:30",
+        "23h30",
+        "2330",
+        "23 h 30",
+        "23.30",
+        "11h30 du soir",
+        "onze heures et demie",
+        "vingt-trois heures trente",
+        "11:30 pm",
+        "11:30pm",
+        "1130pm",
+        "1130 pm",
+        "11.30 pm",
+        "11:30 p.m.",
+        "half past eleven",
+        "11 30 pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "11",
+          "reply": "Presque, sois précis à la minute."
+        },
+        {
+          "answer": "23h",
+          "reply": "Presque, sois précis à la minute."
+        },
+        {
+          "answer": "23 h",
+          "reply": "Presque, sois précis à la minute."
+        },
+        {
+          "answer": "23:00",
+          "reply": "Presque, sois précis à la minute."
+        },
+        {
+          "answer": "23h00",
+          "reply": "Presque, sois précis à la minute."
+        },
+        {
+          "answer": "23",
+          "reply": "Presque, sois précis à la minute."
+        }
+      ],
+      "correctReply": "Le trajet de 23 h 30 de Fernline Express. Et pourtant, il n'est jamais monté dans le bus.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": [
+          {
+            "id": "messages.dale",
+            "label": "Conversation avec Dale Whitaker"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Cherche le billet électronique dans la boîte de réception.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Le mail de Fernline Express indique l'heure de départ directement dans l'objet.",
+          "appId": "mail",
+          "itemId": "m3"
+        },
+        {
+          "level": 3,
+          "text": "Le dernier bus pour Kestrel City part à 23 h 30.",
+          "appId": "mail",
+          "itemId": "m3"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "Le dossier verrouillé contient une photo zoomée, prise de loin vers l'arrière du lodge.",
+      "prompt": "Que montre la photo zoomée du dossier verrouillé : que transporte le camion dans l'entrepôt ?",
+      "accepted": [
+        "bois",
+        "pin",
+        "bois de pin",
+        "bois illégal",
+        "pin illégal",
+        "grumes",
+        "rondins",
+        "troncs de pin",
+        "wood",
+        "timber",
+        "lumber",
+        "pine",
+        "pine wood",
+        "pine timber",
+        "illegal timber",
+        "illegal wood",
+        "illegal pine",
+        "illegal pine timber",
+        "illegal pine wood",
+        "logs",
+        "pine logs",
+        "illegal logs"
+      ],
+      "nearMisses": [
+        {
+          "answer": "arbres",
+          "reply": "Presque, quoi exactement ?"
+        },
+        {
+          "answer": "arbre",
+          "reply": "Presque, quoi exactement ?"
+        }
+      ],
+      "correctReply": "Du pin abattu illégalement. Voilà ce que Caleb a photographié par hasard cette nuit-là.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "La note « Fichiers importants » indique sur quoi est basé le code du dossier Fichiers.",
+          "appId": "notes",
+          "itemId": "n1"
+        },
+        {
+          "level": 2,
+          "text": "L'anniversaire de Maman est le 7 avril dans le Calendrier, donc le code est 0407 (mois + jour).",
+          "appId": "calendar",
+          "itemId": "e11"
+        },
+        {
+          "level": 3,
+          "text": "La photo zoomée IMG_4467 montre un camion chargé de bois de pin qui recule dans l'entrepôt.",
+          "appId": "files",
+          "itemId": "d1"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "context": "À 22 h 45, quelqu'un a donné rendez-vous à Caleb sur le parking. Éliminons les suspects un par un.",
+      "prompt": "Qui n'a pas pu être sur le parking à 22 h 45 parce qu'elle était à l'aéroport ?",
+      "accepted": [
+        "Vivian Shaw",
+        "Vivian",
+        "Viv",
+        "Shaw",
+        "Mme Shaw",
+        "Madame Shaw",
+        "Ms. Shaw",
+        "Ms Shaw"
+      ],
+      "nearMisses": [],
+      "correctReply": "Vivian était à l'aéroport, sa carte d'embarquement indique clairement l'heure. Ce n'était pas elle.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.2251",
+            "label": "Photo de 22 h 51"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Une personne a quitté Ashby Falls cette nuit-là. Regarde qui a parlé d'un vol par message.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "La conversation avec Vivian Shaw contient une photo de carte d'embarquement à 22 h 20.",
+          "appId": "messages",
+          "itemId": "vivian"
+        },
+        {
+          "level": 3,
+          "text": "À 22 h 45, Vivian Shaw était à l'aéroport régional d'Ashby Falls, elle ne pouvait donc pas être sur le parking.",
+          "appId": "messages",
+          "itemId": "vivian"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "context": "Une nouvelle photo vient d'apparaître, prise à 22h51. C'est la dernière du téléphone.",
+      "prompt": "À qui appartient le véhicule sur la dernière photo, prise à 22h51 ?",
+      "accepted": [
+        "Russ Callaway",
+        "Russ",
+        "Callaway",
+        "M. Callaway",
+        "Misthill Lodge",
+        "Misthill",
+        "Mist Hill Lodge",
+        "pick-up du Misthill Lodge",
+        "Mr. Callaway",
+        "Mist Hill",
+        "the lodge",
+        "Misthill Lodge pickup"
+      ],
+      "nearMisses": [
+        {
+          "answer": "camionnette",
+          "reply": "C'est le bon type de véhicule. Mais à qui est-il ?"
+        },
+        {
+          "answer": "pick-up",
+          "reply": "C'est le bon type de véhicule. Mais à qui est-il ?"
+        },
+        {
+          "answer": "pick-up noir",
+          "reply": "C'est le bon type de véhicule. Mais à qui est-il ?"
+        }
+      ],
+      "correctReply": "Un pick-up portant le logo du Misthill Lodge. C'est le véhicule de Russ Callaway.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "La dernière photo du téléphone a été prise à 22h51.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Regardez attentivement le logo sur la portière du pick-up.",
+          "appId": "photos",
+          "itemId": "2251"
+        },
+        {
+          "level": 3,
+          "text": "Le logo représentant une colline voilée de brume est celui du Misthill Lodge, l'établissement de Russ Callaway.",
+          "appId": "photos",
+          "itemId": "2251"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Pas tout à fait. Fouillez encore les applis.",
+    "Ce n'est pas ça. L'indice se trouve peut-être ailleurs dans le téléphone.",
+    "Ça ne colle pas. Relisez tout une fois de plus.",
+    "Je ne crois pas. Essayez de recouper la chronologie."
+  ],
+  "finalePrompt": "Assez. Il est temps de nommer le coupable.",
+  "phone": {
+    "ownerName": "Caleb",
+    "clock": "22:58",
+    "wallpaperColor": "#141A24",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#33463C",
+        "symbol": "mountain.2.fill",
+        "caption": "Les vignes de Larch Hill sous la brume qui descend, une photo que Caleb avait mise en fond de widget"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 10,
+        "markedDays": [
+          10
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Messages",
+        "symbol": "message.fill",
+        "color": "#2F7BF6",
+        "unlockedAtStart": true,
+        "emptyMessage": "Aucun message",
+        "placeholderCaption": "Conversations sur le téléphone de Caleb",
+        "badgeCount": 2
+      },
+      {
+        "id": "photos",
+        "name": "Photos",
+        "symbol": "photo.fill",
+        "color": "#F2C94C",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aucune photo pour l'instant",
+        "placeholderCaption": "Photothèque de clichés nocturnes d'Ashby Falls",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notes",
+        "symbol": "note.text",
+        "color": "#E8B931",
+        "unlockedAtStart": true,
+        "emptyMessage": "Aucune note",
+        "placeholderCaption": "Carnet de travail de Caleb",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Dictaphone",
+        "symbol": "mic.fill",
+        "color": "#F0544F",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aucun enregistrement",
+        "placeholderCaption": "Messages vocaux et enregistrements",
+        "badgeCount": 0
+      },
+      {
+        "id": "bank",
+        "name": "Banque",
+        "symbol": "building.columns.fill",
+        "color": "#D8B56A",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aucune transaction",
+        "placeholderCaption": "Historique du compte et des transactions",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "Mail",
+        "symbol": "envelope.fill",
+        "color": "#3D9BF0",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aucun mail",
+        "placeholderCaption": "Boîte de réception de Caleb",
+        "badgeCount": 3
+      },
+      {
+        "id": "calendar",
+        "name": "Calendrier",
+        "symbol": "calendar",
+        "color": "#E5484D",
+        "unlockedAtStart": true,
+        "emptyMessage": "Aucun événement",
+        "placeholderCaption": "Rendez-vous d'octobre",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "Fichiers",
+        "symbol": "folder.fill",
+        "color": "#4FA3F7",
+        "unlockedAtStart": false,
+        "emptyMessage": "Le dossier est vide",
+        "placeholderCaption": "Dossier de documents verrouillé",
+        "badgeCount": 0
+      }
+    ],
+    "today": "2026-10-10"
+  },
+  "messages": [
+    {
+      "id": "dale",
+      "name": "Dale Whitaker",
+      "color": "#7A5AF8",
+      "unread": true,
+      "availableAfterQuestion": 6,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-10-09T20:15",
+          "text": "Bonjour Caleb, je suis Dale, le chauffeur du bus Fernline de 23h30 demain soir. La compagnie m'a demandé de confirmer que vous voyagez seul, place A07, c'est bien ça ?"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-09T20:22",
+          "text": "C'est ça, juste moi, place A07. J'ai un sac photo assez volumineux."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-09T20:24",
+          "text": "Pas de souci, je vous garderai de la place dans la soute."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T22:40",
+          "text": "Le bus part de la Fernline Station à 23h30, merci d'arriver 15 minutes en avance."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T22:47",
+          "text": "Je viens de passer devant le parking près de la cascade, il y a un pick-up garé tous feux éteints, avec un logo de colline et de brume sur la portière. Vous êtes là-bas ?"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T22:56",
+          "text": "Caleb, je n'arrive pas à vous joindre. Vous serez là pour le bus ?"
+        }
+      ]
+    },
+    {
+      "id": "hannah",
+      "name": "Hannah Brooks",
+      "color": "#D9467A",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-10-02T10:00",
+          "text": "Bonjour Caleb, je suis Hannah. J'aimerais réserver une séance photo de mariage de nuit dans les vignes de Larch Hill, le samedi soir 10 octobre, ça vous va ?"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-02T10:30",
+          "text": "Bien sûr. Je demande un acompte de 30 %, le reste est réglé à la livraison des photos."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-05T14:12",
+          "text": "Je vais avoir un peu de retard pour l'acompte, cette semaine a été tellement chargée."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-08T10:02",
+          "text": "J'ai envoyé l'acompte. Voici la robe que je compte porter.",
+          "image": {
+            "color": "#4A3440",
+            "symbol": "tshirt.fill",
+            "caption": "Photo d'une robe de mariée blanche en dentelle à manches longues, suspendue à un cintre dans une chambre d'hôtel"
+          }
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T18:50",
+          "text": "On est aux vignes, vous êtes arrivé ?"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-10T19:02",
+          "text": "Je suis là, j'installe les éclairages sur le flanc ouest de la colline."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T22:02",
+          "text": "Merci infiniment ! Je vous envoie le solde plus tard 🙏"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-10T22:31",
+          "text": "D'accord. Je vous envoie les photos par mail la semaine prochaine. Je rentre à Kestrel City ce soir."
+        }
+      ]
+    },
+    {
+      "id": "vivian",
+      "name": "Vivian Shaw",
+      "color": "#2BA889",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-10-03T19:20",
+          "text": "Tu as toujours ma veste en laine grise ? Il me la faut avant de partir."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-03T19:45",
+          "text": "Oui. Tu passes la chercher quand ?"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-04T08:02",
+          "text": "Laisse tomber, je demanderai à une amie de la récupérer. Mieux vaut qu'on ne se revoie pas."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-10T18:30",
+          "text": "Tu pars vraiment à Port Calder ?"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T18:41",
+          "text": "Oui, vol ce soir. Nouveau boulot là-bas."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T22:20",
+          "image": {
+            "color": "#2E3A4F",
+            "symbol": "airplane.departure",
+            "caption": "Carte d'embarquement de Vivian Shaw : Ashby Falls Regional → Port Calder, porte 3, embarquement à 22h20, 10 octobre 2026"
+          }
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T22:21",
+          "text": "Je suis dans l'avion. Prends soin de toi."
+        }
+      ]
+    },
+    {
+      "id": "russ",
+      "name": "Russ Callaway",
+      "color": "#C9822B",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-10-08T09:12",
+          "text": "Bonjour Caleb. Je suis Russ, propriétaire du Misthill Lodge. Il nous faut une série de photos promotionnelles, ça vous intéresse ?"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-08T09:40",
+          "text": "Bonjour. Samedi soir j'ai une séance de mariage dans les vignes, et ensuite je rentre directement à Kestrel City."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T21:05",
+          "text": "Vous faites des photos dans les vignes derrière chez moi ce soir, hein ? Il est vraiment long, votre téléobjectif."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T21:12",
+          "text": "Je viens de vous laisser un message. Écoutez-le."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-10T21:32",
+          "text": "Je vous ai renvoyé l'argent. Je ne vends pas les photos."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T22:05",
+          "text": "Vous êtes trop têtu. Rejoignez-moi au parking près de la cascade à 22h45. Donnez-moi la carte et on sera quittes."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-10T22:09",
+          "text": "Je n'ai que 15 minutes avant de devoir aller prendre le bus."
+        }
+      ]
+    },
+    {
+      "id": "nina",
+      "name": "Nina Okafor",
+      "color": "#3D7FD9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "me",
+          "time": "2026-10-09T16:20",
+          "text": "Nina, je suis Caleb, photographe. J'ai des photos qui devraient vous intéresser, au sujet du bois de Larch Hill."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-09T16:45",
+          "text": "J'ai lu votre mail. Envoyez-les à l'adresse de la rédaction, et n'envoyez pas les originaux par SMS."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-10T21:40",
+          "text": "Je rentre à Kestrel City ce soir, et lundi j'apporterai la carte mémoire originale à la rédaction."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T21:48",
+          "text": "D'accord. Soyez prudent, Caleb. Appelez-moi tout de suite s'il se passe quoi que ce soit."
+        }
+      ]
+    },
+    {
+      "id": "fernlineCoach",
+      "name": "Fernline Express",
+      "color": "#5B6B7F",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-10-06T15:02",
+          "text": "FERNLINE EXPRESS : Le passager CALEB MARSH a réservé un billet Ashby Falls - Kestrel City, 23h30 le 10 octobre 2026, place A07. Code billet FE-231010."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T20:00",
+          "text": "FERNLINE EXPRESS : Départ du bus à 23h30 à la Fernline Station, 12 Alder Street. Merci d'arriver 15 minutes en avance."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-10T20:05",
+          "text": "Ok"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T20:06",
+          "text": "Ceci est un message automatique, merci de ne pas répondre."
+        }
+      ]
+    },
+    {
+      "id": "me",
+      "name": "Maman",
+      "color": "#B4513F",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-10-01T07:30",
+          "text": "Tu as pris ton petit-déj ? Il fait froid à Ashby Falls ces temps-ci, pense à bien te couvrir."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-01T12:10",
+          "text": "J'ai mangé, Maman. Tout va bien."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-07T20:00",
+          "text": "Le mois prochain, c'est l'anniversaire de la mort de Papi, et on fait un dîner de famille. Essaie de t'arranger pour rentrer un jour plus tôt, d'accord ? Je l'ai dit à Theo mais il repousse toujours, et tu es l'aîné alors rappelle-le-lui pour moi. Et arrête de veiller tard tout le temps pour tes photos, tes yeux baissent déjà. Si tu pars loin, envoie-moi un message pour que je sois tranquille, tu m'entends ?"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-07T20:15",
+          "text": "Oui, je n'oublie pas. Après la séance de samedi, je rentre directement à Kestrel City."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T17:00",
+          "text": "Envoie-moi un message quand tu seras rentré, d'accord."
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "p01",
+      "fileName": "IMG_4310.HEIC",
+      "takenAt": "2026-10-01T06:12",
+      "location": "Lac Pinewater, Ashby Falls",
+      "color": "#2F4A5A",
+      "symbol": "water.waves",
+      "caption": "Brume matinale sur le lac",
+      "description": "La surface du lac couverte d'une fine brume, une rangée de pins qui se reflète dans l'eau, une petite barque en bois amarrée au ponton."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_4318.HEIC",
+      "takenAt": "2026-10-03T07:40",
+      "location": "Marché fermier d'Ashby Falls",
+      "color": "#5A3E2F",
+      "symbol": "cup.and.saucer.fill",
+      "caption": "Café au marché",
+      "description": "Un gobelet en carton de latte chaud sur une table de pique-nique, avec les étals de produits du matin en arrière-plan."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_4322.HEIC",
+      "takenAt": "2026-10-03T16:20",
+      "color": "#3B3B48",
+      "symbol": "camera.fill",
+      "caption": "Téléobjectif tout juste loué",
+      "description": "Un téléobjectif 70–200 mm sur une table en bois, à côté de son étui et du contrat de location."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_4323.HEIC",
+      "takenAt": "2026-10-03T16:25",
+      "location": "Ashby Falls",
+      "color": "#44403A",
+      "symbol": "doc.text.fill",
+      "caption": "Contrat de location de l'objectif",
+      "description": "Première page du contrat de location du téléobjectif chez Ashby Lens Rental, retour prévu le 12 octobre."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_4340.HEIC",
+      "takenAt": "2026-10-05T10:05",
+      "location": "Vignes de Larch Hill",
+      "color": "#33463C",
+      "symbol": "leaf.fill",
+      "caption": "Repérage dans les vignes",
+      "description": "Des rangées de vignes courant le long du coteau ; au loin, derrière une ligne de pins, le toit en tôle d'un grand entrepôt."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_4341.HEIC",
+      "takenAt": "2026-10-05T10:30",
+      "location": "Vignes de Larch Hill",
+      "color": "#2E3B33",
+      "symbol": "map.fill",
+      "caption": "Angle de prise de vue prévu",
+      "description": "Vue depuis le flanc ouest de la colline, indiquant l'emplacement des éclairages et la direction du lever de lune."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_4344.HEIC",
+      "takenAt": "2026-10-05T11:00",
+      "location": "Misthill Lodge, Larch Hill",
+      "color": "#3A2F2A",
+      "symbol": "house.fill",
+      "caption": "Portail du Misthill Lodge",
+      "description": "Le portail en bois du Misthill Lodge, avec une enseigne représentant une colline et de la brume ; derrière, un chemin de terre mène à l'entrepôt."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_4360.HEIC",
+      "takenAt": "2026-10-08T14:00",
+      "color": "#4A3A2A",
+      "symbol": "person.2.fill",
+      "caption": "Photo d'exemple envoyée à Hannah",
+      "description": "Une photo d'exemple d'un couple debout au milieu des vignes au crépuscule, pour aider Hannah à choisir un style."
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_4362.HEIC",
+      "takenAt": "2026-10-08T14:05",
+      "location": "Ashby Falls",
+      "color": "#3E3550",
+      "symbol": "sparkles",
+      "caption": "Test des projecteurs LED",
+      "description": "Deux projecteurs LED installés pour un test dans la cour de la maison d'hôtes, une lumière chaude projetée sur le mur."
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_4371.HEIC",
+      "takenAt": "2026-10-09T17:30",
+      "location": "Gare de Fernline, Ashby Falls",
+      "color": "#2F3E4F",
+      "symbol": "bus.fill",
+      "caption": "Horaires à la gare",
+      "description": "Le tableau des horaires de la gare de Fernline, la ligne Ashby Falls – Kestrel City de 23 h 30 entourée au stylo rouge."
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_4372.HEIC",
+      "takenAt": "2026-10-09T18:10",
+      "location": "Ashby Falls",
+      "color": "#3A3A3A",
+      "symbol": "ticket.fill",
+      "caption": "Billet pour le dernier bus",
+      "description": "Billet Fernline Express imprimé : Ashby Falls → Kestrel City, 23 h 30 le 10 octobre, siège A07.",
+      "imageFile": "IMG_4372.jpg"
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_4401.HEIC",
+      "takenAt": "2026-10-10T19:05",
+      "location": "Vignobles de Larch Hill",
+      "color": "#2C3A2E",
+      "symbol": "moon.stars.fill",
+      "caption": "Installation des projecteurs dans les vignes",
+      "description": "La lune qui vient de se lever au-dessus des vignes, deux projecteurs LED déjà installés au bout des rangs de vigne."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_4430.HEIC",
+      "takenAt": "2026-10-10T19:48",
+      "location": "Vignobles de Larch Hill",
+      "color": "#3A2E3A",
+      "symbol": "heart.fill",
+      "caption": "Les mariés sous la lune",
+      "description": "Hannah Brooks et le marié debout entre deux rangs de vigne, éclairés par la gauche."
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_4467.HEIC",
+      "takenAt": "2026-10-10T20:37",
+      "location": "Vignobles de Larch Hill",
+      "color": "#2A3340",
+      "symbol": "truck.box.fill",
+      "caption": "Camion au bord du cadre",
+      "description": "Une photo de nuit prise au téléobjectif : au bord droit du cadre, un camion bâché roule sans phares vers l'entrepôt derrière le lodge.",
+      "imageFile": "IMG_4467.jpg"
+    },
+    {
+      "id": "p15",
+      "fileName": "IMG_4469.HEIC",
+      "takenAt": "2026-10-10T20:41",
+      "location": "Vignobles de Larch Hill",
+      "color": "#2A2F3A",
+      "symbol": "viewfinder",
+      "caption": "Nouvelle photo de la porte de l'entrepôt",
+      "description": "La porte de l'entrepôt derrière le lodge est entrouverte, un faisceau de lampe torche à l'intérieur ; la photo est légèrement floue."
+    },
+    {
+      "id": "p16",
+      "fileName": "IMG_4475.PNG",
+      "takenAt": "2026-10-10T21:20",
+      "color": "#3A3030",
+      "symbol": "phone.down.fill",
+      "caption": "Capture d'écran des appels manqués",
+      "description": "Capture d'écran : « Russ Callaway – 3 appels manqués » entre 21 h 08 et 21 h 10."
+    },
+    {
+      "id": "p17",
+      "fileName": "IMG_4478.HEIC",
+      "takenAt": "2026-10-10T22:38",
+      "location": "Route de la cascade, Ashby Falls",
+      "color": "#23303A",
+      "symbol": "road.lanes",
+      "caption": "La route qui descend vers la cascade",
+      "description": "Une route sombre et raide qui descend vers le parking de la cascade, avec un seul lampadaire jaune au loin."
+    },
+    {
+      "id": "2251",
+      "fileName": "IMG_4480.HEIC",
+      "takenAt": "2026-10-10T22:51",
+      "location": "Parking de la cascade, Ashby Falls",
+      "color": "#2B2B33",
+      "symbol": "car.side.fill",
+      "caption": "Le pick-up dans la nuit",
+      "description": "Une photo floue, prise à la hâte en pleine nuit : un pick-up sombre portant sur sa portière le logo colline-et-brume du Misthill Lodge ; les phares éblouissent droit dans l'objectif.",
+      "availableAfterQuestion": 8,
+      "imageFile": "IMG_4480.jpg"
+    }
+  ],
+  "videos": [
+    {
+      "id": "v01",
+      "fileName": "IMG_4468.MOV",
+      "videoFile": "IMG_4468.mp4",
+      "posterFile": "IMG_4468_poster.jpg",
+      "recordedAt": "2026-10-10T20:39",
+      "durationSec": 6,
+      "location": "Vignobles de Larch Hill",
+      "caption": "Le camion qui entre dans l'entrepôt",
+      "description": "Une séquence de 6 secondes au téléobjectif : le camion bâché traverse les vignes sans phares en direction d'un entrepôt dont l'enseigne indique « WAREHOUSE · MISTHILL LODGE ».",
+      "color": "#2A3340",
+      "symbol": "video.fill"
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Fichiers importants",
+      "modifiedAt": "2026-10-09T23:10",
+      "body": "J'ai déplacé les photos originales dans le dossier Fichiers et je l'ai verrouillé.\nLe code, c'est l'anniversaire de Maman (mois + jour).\n\n- Ne pas sauvegarder dans le cloud\n- Deuxième copie : carte mémoire n° 3 dans le sac photo"
+    },
+    {
+      "id": "n2",
+      "title": "",
+      "modifiedAt": "2026-10-10T20:45",
+      "body": "Le camion roulait sans phares à 20 h 37, en direction de l'entrepôt derrière le Misthill Lodge.\nPlaque d'immatriculation cachée par la bâche.\nDemander à Nina si quelqu'un l'a déjà signalé."
+    },
+    {
+      "id": "n3",
+      "title": "Planning du shooting de mariage d'Hannah Brooks",
+      "modifiedAt": "2026-10-08T21:00",
+      "body": "Samedi 10 octobre, 19 h 00 – 22 h 00\nVignobles de Larch Hill, portail ouest\n\n- 2 projecteurs LED + batterie de rechange\n- Télé 70–200 pour les plans éloignés\n- Reste 70 % à payer (1 680 $)"
+    },
+    {
+      "id": "n4",
+      "title": "Liste des affaires à rapporter à Kestrel City",
+      "modifiedAt": "2026-10-09T08:30",
+      "body": "- Boîtier + 3 objectifs\n- 4 cartes mémoire\n- Veste en laine (la rendre à Viv ?)\n- Chargeur, câbles, disque dur"
+    },
+    {
+      "id": "n5",
+      "title": "Dépenses d'octobre",
+      "modifiedAt": "2026-10-06T15:10",
+      "body": "Location du téléobjectif : 180 $\nBillet du bus de 23 h 30 : 38 $\nEssence : 45 $\nFrais de scolarité pour Theo : 300 $"
+    },
+    {
+      "id": "n6",
+      "title": "Idées pour une série photo dans la brume",
+      "modifiedAt": "2026-10-03T22:20",
+      "body": "Shooter entre 5 h 30 et 6 h 15, tant que la brume est encore épaisse.\n- Pinewater Lake\n- Vignobles de Larch Hill\n- Pinède sur la route qui descend vers la cascade"
+    },
+    {
+      "id": "n7",
+      "title": "Numéros à retenir",
+      "modifiedAt": "2026-10-02T09:00",
+      "body": "Nina (Highland Courier) : (555) 012-0145\nFernline Express : (555) 013-8221\nTheo : (555) 011-0212"
+    },
+    {
+      "id": "n8",
+      "title": "Cadeau pour Maman",
+      "modifiedAt": "2026-03-28T19:00",
+      "body": "Maman aime les orchidées papillon blanches.\nCommander le gâteau à la boutique habituelle de Willow Street, 2 jours à l'avance.\nPenser à appeler Maman le matin."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Ashby Federal",
+      "address": "alerts@ashbyfederal.example",
+      "to": "caleb.marsh.photo@postbox.example",
+      "subject": "Mouvement sur le compte •••• 2210",
+      "time": "2026-10-10T21:33",
+      "unread": true,
+      "attachments": [],
+      "body": "Cher client CALEB MARSH,\n\nLe compte •••• 2210 a enregistré un mouvement de -4 000 $ à 21 h 31 le 10 octobre 2026.\nLibellé : Je ne te vends rien\nBénéficiaire : RUSS CALLAWAY\n\nSolde actuel : 2 845 $\n\nCeci est un e-mail automatique, merci de ne pas y répondre."
+    },
+    {
+      "id": "m2",
+      "from": "Nina Okafor",
+      "address": "nina.okafor@highlandcourier.example",
+      "to": "caleb.marsh.photo@postbox.example",
+      "subject": "Re: Photos du camion de bois à Larch Hill",
+      "time": "2026-10-09T15:30",
+      "unread": true,
+      "attachments": [],
+      "body": "Salut Caleb,\n\nJ'ai regardé les aperçus que tu m'as envoyés. Si c'est bien ce que tu décris, c'est énorme : du bois de pin introduit en contrebande dans l'entrepôt derrière le Misthill Lodge.\n\nGarde précieusement la carte mémoire originale, et n'envoie surtout pas les originaux par Internet. Quand tu rentreras à Kestrel City, apporte-les-moi directement à la rédaction.\n\nNina\nJournaliste, Highland Courier"
+    },
+    {
+      "id": "m3",
+      "from": "Fernline Express",
+      "address": "tickets@fernlineexpress.example",
+      "to": "caleb.marsh.photo@postbox.example",
+      "subject": "Billet électronique : Fernline Express 23 h 30, 10 oct.",
+      "time": "2026-10-06T15:00",
+      "unread": true,
+      "attachments": [
+        {
+          "name": "Ticket-FE-231010.pdf",
+          "type": "pdf"
+        }
+      ],
+      "body": "Cher client CALEB MARSH,\n\nMerci pour votre réservation.\n\nTrajet : Ashby Falls → Kestrel City\nDépart : 23 h 30, samedi 10 octobre 2026\nGare : Fernline Station, 12 Alder Street\nSiège : A07\nTarif : 38 $\nCode du billet : FE-231010\n\nMerci de vous présenter 15 minutes avant le départ."
+    },
+    {
+      "id": "m4",
+      "from": "Rédaction du Highland Courier",
+      "address": "newsroom@highlandcourier.example",
+      "to": "caleb.marsh.photo@postbox.example",
+      "subject": "Votre signalement a bien été reçu",
+      "time": "2026-10-08T18:02",
+      "unread": false,
+      "attachments": [],
+      "body": "Bonjour,\n\nLa rédaction a bien reçu votre signalement concernant des transports de bois dans le secteur de Larch Hill. Il a été transmis à la journaliste Nina Okafor, chargée de la rubrique environnement.\n\nCordialement,\nLa rédaction du Highland Courier"
+    },
+    {
+      "id": "m5",
+      "from": "Hannah Brooks",
+      "address": "hannah.brooks.wedding@postbox.example",
+      "to": "caleb.marsh.photo@postbox.example",
+      "subject": "Idées de tenues pour le shooting de nuit",
+      "time": "2026-10-07T21:15",
+      "unread": false,
+      "attachments": [
+        {
+          "name": "wedding-moodboard.jpg",
+          "type": "image"
+        },
+        {
+          "name": "schedule-10-10.docx",
+          "type": "text"
+        }
+      ],
+      "body": "Salut Caleb,\n\nJe t'envoie la planche d'inspiration pour les tenues et le planning de samedi soir. On sera aux vignes à 18 h 45.\n\nJe te vire l'acompte cette semaine.\n\nHannah"
+    },
+    {
+      "id": "m6",
+      "from": "Ashby Lens Rental",
+      "address": "hello@ashbylens.example",
+      "to": "caleb.marsh.photo@postbox.example",
+      "subject": "Contrat de location du téléobjectif 70–200",
+      "time": "2026-10-03T09:00",
+      "unread": false,
+      "attachments": [
+        {
+          "name": "Telephoto-Rental-Contract.pdf",
+          "type": "pdf"
+        }
+      ],
+      "body": "Bonjour Caleb,\n\nVeuillez trouver ci-joint le contrat de location de l'objectif 70–200 mm du 3 au 12 octobre 2026. Les frais de location de 180 $ ont été réglés.\n\nMerci de votre fidélité."
+    }
+  ],
+  "bank": {
+    "bankName": "Ashby Federal",
+    "accountName": "Compte courant",
+    "accountNumber": "2210",
+    "balance": 2845,
+    "transactions": [
+      {
+        "id": "t01",
+        "direction": "out",
+        "counterparty": "RUSS CALLAWAY",
+        "memo": "Je ne te vends rien",
+        "amount": -4000,
+        "date": "2026-10-10T21:31",
+        "status": "completed"
+      },
+      {
+        "id": "t02",
+        "direction": "in",
+        "counterparty": "RUSS CALLAWAY",
+        "memo": "Rachat de la carte mémoire",
+        "amount": 4000,
+        "date": "2026-10-10T20:58",
+        "status": "completed"
+      },
+      {
+        "id": "t03",
+        "direction": "out",
+        "counterparty": "LARCH HILL DINER",
+        "amount": -11,
+        "date": "2026-10-10T12:05",
+        "status": "completed"
+      },
+      {
+        "id": "t04",
+        "direction": "out",
+        "counterparty": "ASHBY LENS RENTAL",
+        "memo": "Prolongation location objectif 2 jours",
+        "amount": -40,
+        "date": "2026-10-09T19:40",
+        "status": "declined"
+      },
+      {
+        "id": "t05",
+        "direction": "out",
+        "counterparty": "PINE & MAIN CONVENIENCE",
+        "memo": "Piles AA, bouteilles d'eau",
+        "amount": -17,
+        "date": "2026-10-09T08:15",
+        "status": "completed"
+      },
+      {
+        "id": "t06",
+        "direction": "in",
+        "counterparty": "HANNAH BROOKS",
+        "memo": "Acompte 30 % shooting mariage",
+        "amount": 720,
+        "date": "2026-10-08T10:00",
+        "status": "completed"
+      },
+      {
+        "id": "t07",
+        "direction": "out",
+        "counterparty": "THEO MARSH",
+        "memo": "Je t'envoie tes frais de scolarité",
+        "amount": -300,
+        "date": "2026-10-07T22:10",
+        "status": "completed"
+      },
+      {
+        "id": "t08",
+        "direction": "out",
+        "counterparty": "FERNLINE EXPRESS",
+        "memo": "Billet FE-231010",
+        "amount": -38,
+        "date": "2026-10-06T15:00",
+        "status": "completed"
+      },
+      {
+        "id": "t09",
+        "direction": "out",
+        "counterparty": "STATION-SERVICE DE LARCH HILL",
+        "memo": "Essence",
+        "amount": -45,
+        "date": "2026-10-05T09:30",
+        "status": "completed"
+      },
+      {
+        "id": "t10",
+        "direction": "in",
+        "counterparty": "BRIGHT DAY EVENTS",
+        "memo": "Paiement série photos événement",
+        "amount": 900,
+        "date": "2026-10-04T18:00",
+        "status": "completed"
+      },
+      {
+        "id": "t11",
+        "direction": "out",
+        "counterparty": "ASHBY LENS RENTAL",
+        "memo": "Location téléobjectif 70-200",
+        "amount": -180,
+        "date": "2026-10-03T09:05",
+        "status": "completed"
+      },
+      {
+        "id": "t12",
+        "direction": "out",
+        "counterparty": "NORTHLINE MOBILE",
+        "memo": "Recharge téléphone",
+        "amount": -25,
+        "date": "2026-10-02T20:00",
+        "status": "completed"
+      },
+      {
+        "id": "t13",
+        "direction": "out",
+        "counterparty": "FRAIS DE SERVICE",
+        "amount": -2,
+        "date": "2026-10-01T23:59",
+        "status": "completed"
+      },
+      {
+        "id": "t14",
+        "direction": "in",
+        "counterparty": "HIGHLAND COURIER",
+        "memo": "Cachet photo de septembre",
+        "amount": 560,
+        "date": "2026-10-01T07:45",
+        "status": "completed"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e01",
+      "title": "Shooting de nuit : vignobles de Larch Hill",
+      "start": "2026-10-10T19:00",
+      "end": "2026-10-10T22:00",
+      "allDay": false,
+      "location": "Vignobles de Larch Hill, portail ouest",
+      "note": "Photos de mariage pour Hannah Brooks. Prendre le télé 70–200 et 2 projecteurs LED. Finir avant 22 h 00 pour attraper le bus.",
+      "color": "#4CC38A"
+    },
+    {
+      "id": "e02",
+      "title": "RDV avec R.",
+      "start": "2026-10-10T22:45",
+      "end": "2026-10-10T23:00",
+      "allDay": false,
+      "location": "Parking près de la cascade",
+      "note": "Il veut discuter. Ne PAS apporter la carte mémoire originale.",
+      "color": "#E5484D"
+    },
+    {
+      "id": "e03",
+      "title": "Bus pour Kestrel City",
+      "start": "2026-10-10T23:30",
+      "end": "2026-10-11T05:30",
+      "allDay": false,
+      "location": "Fernline Station, 12 Alder Street",
+      "note": "Fernline Express, siège A07. Arriver avant 23 h 15.",
+      "color": "#2F7BF6"
+    },
+    {
+      "id": "e04",
+      "title": "Envoyer les aperçus à Nina",
+      "start": "2026-10-09T15:00",
+      "end": "2026-10-09T15:30",
+      "allDay": false,
+      "note": "Envoyer seulement 3 photos en basse résolution. Apporter les originaux à la rédaction.",
+      "color": "#F5B83D"
+    },
+    {
+      "id": "e05",
+      "title": "Rappeler à Hannah d'envoyer l'acompte",
+      "start": "2026-10-08",
+      "allDay": true,
+      "color": "#D9467A"
+    },
+    {
+      "id": "e06",
+      "title": "Repérage dans les vignes",
+      "start": "2026-10-05T09:00",
+      "end": "2026-10-05T11:30",
+      "allDay": false,
+      "location": "Larch Hill",
+      "note": "Trouver un angle de prise de vue avec la lune. Demander pour l'accès derrière le Misthill Lodge.",
+      "color": "#4CC38A"
+    },
+    {
+      "id": "e07",
+      "title": "Louer un téléobjectif",
+      "start": "2026-10-03T09:00",
+      "end": "2026-10-03T09:30",
+      "allDay": false,
+      "location": "Location d'objectifs Ashby, Granite Street",
+      "color": "#A1A1AA"
+    },
+    {
+      "id": "e08",
+      "title": "Rendre le téléobjectif",
+      "start": "2026-10-12T10:00",
+      "end": "2026-10-12T10:30",
+      "allDay": false,
+      "location": "Ashby Lens Rental (envoi par coursier)",
+      "color": "#A1A1AA"
+    },
+    {
+      "id": "e09",
+      "title": "Réunion à la rédaction du Highland Courier",
+      "start": "2026-10-12T14:00",
+      "end": "2026-10-12T15:00",
+      "allDay": false,
+      "location": "Rédaction, Midtown, Kestrel City",
+      "note": "Apporter la carte mémoire n°3 (originaux). Voir Nina.",
+      "color": "#F5B83D"
+    },
+    {
+      "id": "e10",
+      "title": "Dîner en mémoire de Papy",
+      "start": "2026-11-15",
+      "allDay": true,
+      "location": "Chez les grands-parents maternels, Alder Creek",
+      "note": "Rentrer un jour plus tôt. Prévenir Theo.",
+      "color": "#8E6FD8"
+    },
+    {
+      "id": "e11",
+      "title": "Anniversaire de Maman 🎂",
+      "start": "2026-04-07",
+      "allDay": true,
+      "location": "Maison, Kestrel City",
+      "note": "Commander des orchidées papillon blanches. Appeler Maman le matin.",
+      "color": "#E5484D"
+    },
+    {
+      "id": "e12",
+      "title": "Anniversaire de Theo",
+      "start": "2026-02-14",
+      "allDay": true,
+      "note": "Lui offrir le vieil appareil argentique.",
+      "color": "#2BA889"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r1",
+      "kind": "voicemail",
+      "caller": "Russ Callaway",
+      "recordedAt": "2026-10-10T21:10",
+      "durationSec": 42,
+      "transcript": [
+        {
+          "t": 0,
+          "speaker": "Russ",
+          "text": "Caleb, c'est Russ."
+        },
+        {
+          "t": 4,
+          "speaker": "Russ",
+          "text": "Je sais ce que t'as photographié ce soir derrière chez moi."
+        },
+        {
+          "t": 11,
+          "speaker": "Russ",
+          "text": "Efface la carte mémoire. Efface tout, ce soir."
+        },
+        {
+          "t": 18,
+          "speaker": "Russ",
+          "text": "Je t'ai envoyé une somme d'argent, considère que je te rachète ces photos."
+        },
+        {
+          "t": 27,
+          "speaker": "Russ",
+          "text": "Fais pas de bêtises avec les journaux."
+        },
+        {
+          "t": 35,
+          "speaker": "Russ",
+          "text": "Rappelle-moi. Je le dirai pas deux fois."
+        }
+      ],
+      "audioFile": "r1.m4a"
+    },
+    {
+      "id": "r2",
+      "kind": "memo",
+      "title": "Note rapide sur les vignes",
+      "recordedAt": "2026-10-10T20:39",
+      "durationSec": 25,
+      "transcript": [
+        {
+          "t": 0,
+          "speaker": "Caleb",
+          "text": "Vingt heures trente-sept. Un camion arrive par la route forestière, tous feux éteints."
+        },
+        {
+          "t": 8,
+          "speaker": "Caleb",
+          "text": "Bâché, chargé de bois, il file droit vers l'entrepôt derrière le Misthill Lodge."
+        },
+        {
+          "t": 17,
+          "speaker": "Caleb",
+          "text": "Le télé a même chopé l'enseigne. Je dois mettre cette carte à l'abri."
+        }
+      ],
+      "audioFile": "r2.m4a"
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "caller": "Fernline Express",
+      "recordedAt": "2026-10-10T20:30",
+      "durationSec": 15,
+      "audioFile": "r3_coach_line.m4a",
+      "transcript": [
+        {
+          "t": 0,
+          "speaker": "Compagnie de bus",
+          "text": "Fernline Express vous rappelle votre trajet de ce soir à 23h30."
+        },
+        {
+          "t": 7,
+          "speaker": "Compagnie de bus",
+          "text": "Merci de vous présenter à la gare routière 15 minutes à l'avance. Merci."
+        }
+      ]
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "caller": "Maman",
+      "recordedAt": "2026-10-09T19:02",
+      "durationSec": 18,
+      "transcript": [
+        {
+          "t": 0,
+          "speaker": "Maman",
+          "text": "Caleb, c'est Maman. Pourquoi tu ne décroches jamais quand j'appelle ?"
+        },
+        {
+          "t": 7,
+          "speaker": "Maman",
+          "text": "Quand tu rentres samedi, envoie-moi un texto. Et couvre-toi bien, d'accord ?"
+        }
+      ],
+      "audioFile": "r4.m4a"
+    },
+    {
+      "id": "r5",
+      "kind": "memo",
+      "title": "Idées pour la série photo de brume",
+      "recordedAt": "2026-10-03T22:15",
+      "durationSec": 31,
+      "transcript": [
+        {
+          "t": 0,
+          "speaker": "Caleb",
+          "text": "Série brume : trois lieux, prises de vue dès cinq heures et demie du matin."
+        },
+        {
+          "t": 10,
+          "speaker": "Caleb",
+          "text": "D'abord le lac Pinewater, puis les vignes, et enfin la pinède sur la route qui descend à la cascade."
+        },
+        {
+          "t": 22,
+          "speaker": "Caleb",
+          "text": "Il faut que je loue un autre téléobjectif."
+        }
+      ],
+      "audioFile": "r5.m4a"
+    },
+    {
+      "id": "r6",
+      "kind": "memo",
+      "title": "Test micro",
+      "recordedAt": "2026-10-03T16:30",
+      "durationSec": 3,
+      "transcript": []
+    }
+  ],
+  "files": {
+    "passcode": "0407",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "IMG_4467_zoomed.jpg",
+        "type": "image",
+        "date": "2026-10-10T21:50",
+        "size": "4.8 MB",
+        "color": "#2A3038",
+        "symbol": "truck.box.fill",
+        "description": "Photo zoomée au téléobjectif : un camion bâché chargé de pin scié recule vers la porte de l'entrepôt derrière le Misthill Lodge. Un homme en veste épaisse le guide."
+      },
+      {
+        "id": "d2",
+        "name": "IMG_4469_sign.jpg",
+        "type": "image",
+        "date": "2026-10-10T21:52",
+        "size": "4.1 MB",
+        "color": "#33302A",
+        "symbol": "signpost.right.fill",
+        "description": "L'enseigne du Misthill Lodge sur le portail de l'entrepôt, avec le logo colline et brume, photographiée depuis les vignes à environ 300 m."
+      },
+      {
+        "id": "d3",
+        "name": "Original-photo-list.txt",
+        "type": "text",
+        "date": "2026-10-10T21:55",
+        "size": "2 KB",
+        "textBody": "Carte mémoire n°3 – séance du 10 octobre\n\nIMG_4401–4466 : photos du mariage de Hannah Brooks\nIMG_4467–4475 : camion, entrepôt, enseigne (ORIGINAUX)\n\nAperçu de 3 photos envoyé à Nina.\nOriginaux à apporter à la rédaction le 12 octobre.",
+        "description": "Liste des photos originales de la carte mémoire n°3."
+      },
+      {
+        "id": "d4",
+        "name": "Misthill-warehouse-map.pdf",
+        "type": "pdf",
+        "date": "2026-10-09T22:40",
+        "size": "860 KB",
+        "color": "#2F3A33",
+        "symbol": "map.fill",
+        "description": "Un plan dessiné à la main : les vignes à gauche, un chemin de terre à travers la pinède, l'entrepôt derrière le Misthill Lodge ; une flèche indique « camion arrive vers 20h30 »."
+      },
+      {
+        "id": "d5",
+        "name": "Draft-to-Nina.txt",
+        "type": "text",
+        "date": "2026-10-09T23:05",
+        "size": "3 KB",
+        "textBody": "Nina,\n\nLe soir du 10 octobre, je ferai des photos dans les vignes de Larch Hill. Si le camion entre encore dans l'entrepôt, je le photographierai au télé et je rapporterai les originaux.\n\nSi tu n'arrives pas à me joindre après 23h30, préviens mon petit frère Theo, s'il te plaît.\n\nCaleb",
+        "description": "Brouillon de mail à la journaliste Nina Okafor."
+      }
+    ]
+  },
+  "suspects": [
+    {
+      "id": "russ",
+      "name": "Russ Callaway",
+      "role": "Propriétaire du Misthill Lodge",
+      "color": "#4A3B2E",
+      "symbol": "house.fill"
+    },
+    {
+      "id": "vivian",
+      "name": "Vivian Shaw",
+      "role": "Ex-petite amie, styliste",
+      "color": "#4A2E3D",
+      "symbol": "scissors"
+    },
+    {
+      "id": "dale",
+      "name": "Dale Whitaker",
+      "role": "Chauffeur du car de nuit Fernline",
+      "color": "#2E3A4A",
+      "symbol": "bus.fill"
+    },
+    {
+      "id": "hannah",
+      "name": "Hannah Brooks",
+      "role": "Cliente des photos de mariage",
+      "color": "#3D2E4A",
+      "symbol": "heart.fill"
+    }
+  ],
+  "culpritId": "russ",
+  "ending": {
+    "truth": [
+      "Le soir du 10 octobre, pendant le shooting du mariage de Hannah Brooks dans les vignes de Larch Hill, le téléobjectif de Caleb a capturé par hasard un camion chargé de pin abattu illégalement reculant dans l'entrepôt derrière le Misthill Lodge.",
+      "Russ Callaway l'a découvert. À 21h10, il a laissé un message vocal exigeant que Caleb efface la carte mémoire, puis lui a viré 4 000 $ pour « acheter » les photos. Caleb a renvoyé la totalité de la somme et s'est arrangé pour transmettre les photos à la journaliste Nina Okafor.",
+      "Caleb avait acheté un billet pour le dernier bus de 23h30 vers Kestrel City. Russ lui a donné rendez-vous par texto sur le parking près de la cascade à 22h45, promettant : « donne-moi la carte et on sera quittes ». Là, les hommes de Russ ont maîtrisé Caleb ; le téléphone est tombé pendant la lutte.",
+      "La dernière photo du téléphone, prise à 22h51, montre le pick-up portant le logo du Misthill Lodge, phares braqués droit sur l'objectif.",
+      "Theo a apporté toutes les preuves à la police. Le lendemain matin, Caleb a été retrouvé dans l'entrepôt du lodge, légèrement blessé mais sain et sauf. La carte mémoire n°3 était toujours dans le sac photo."
+    ],
+    "wrongVerdictNote": "Le vrai coupable est Russ Callaway, propriétaire du Misthill Lodge."
+  }
+}

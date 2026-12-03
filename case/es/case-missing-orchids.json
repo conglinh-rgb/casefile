@@ -1,0 +1,2154 @@
+{
+  "id": "missing-orchids",
+  "title": "Las orquídeas desaparecidas",
+  "language": "es",
+  "voices": {
+    "Marcus Doyle": {
+      "gender": "male"
+    },
+    "Maya Linden": {
+      "gender": "female"
+    },
+    "Mamá": {
+      "gender": "female"
+    },
+    "Nora": {
+      "gender": "female"
+    },
+    "Owen": {
+      "gender": "male"
+    },
+    "Tessa Brooks": {
+      "gender": "female"
+    }
+  },
+  "narrator": {
+    "name": "Dan Hartley",
+    "role": "Esposo de Nora",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "voicemail",
+      "from": "Nora",
+      "receivedAt": "2026-01-12T21:59",
+      "audioFile": "intro_voicemail.m4a",
+      "transcript": [
+        {
+          "t": 0.9,
+          "speaker": "Nora",
+          "text": "Cariño, soy yo. Estoy en el invernadero."
+        },
+        {
+          "t": 4.3,
+          "speaker": "Nora",
+          "text": "Volví a contar la sección A. El número de macetas no coincide con el registro."
+        },
+        {
+          "t": 8.7,
+          "speaker": "Nora",
+          "text": "No puedo hablar de esto por teléfono."
+        },
+        {
+          "t": 11.8,
+          "speaker": "Nora",
+          "text": "No me esperes para cenar esta noche."
+        },
+        {
+          "t": 14.4,
+          "speaker": "Nora",
+          "text": "Mañana a las siete, ¿podrías ir a regar la orquídea de Mamá por mí?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Nora me dejó ese mensaje a las 9:59 p. m. del 12 de enero. Mi teléfono estaba cargando en la cocina, así que no lo escuché a tiempo."
+    },
+    {
+      "type": "text",
+      "text": "Soy Dan, el esposo de Nora. Nora lleva un pequeño jardín de orquídeas en Fernvale, y no ha vuelto a casa en los seis días que han pasado desde aquella noche."
+    },
+    {
+      "type": "text",
+      "text": "Cuando le devolví la llamada, sonó y nadie contestó. La mañana del 13 de enero fui al jardín y encontré el teléfono de Nora en el cajón de la oficina."
+    },
+    {
+      "type": "text",
+      "text": "La gente dice que Nora huyó por las deudas del jardín. Pero esa noche todavía tenía pendiente una entrega de orquídeas para una clienta a las 6:30 de la mañana siguiente."
+    },
+    {
+      "type": "text",
+      "text": "Lo denuncié a la policía. Tomaron nota, pero nadie ha revisado este teléfono a fondo. Tengo mala vista; no alcanzo a leer la letra pequeña."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "\"No coincide con el registro\": ¿qué significa eso?",
+          "replies": [
+            "Yo tampoco lo sé. Por eso hay que empezar por lo último que hizo Nora en el jardín esa noche."
+          ]
+        },
+        {
+          "text": "¿Y por dónde empezamos?",
+          "replies": [
+            "Por lo último que hizo Nora en el jardín esa noche. No sé nada más que eso."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Cada mañana voy a regar la orquídea de Mamá, a las siete en punto, tal como me pidió Nora."
+    },
+    {
+      "type": "text",
+      "text": "Necesito la verdad, no consuelo. Si me equivoco, dímelo sin rodeos."
+    },
+    {
+      "type": "text",
+      "text": "El primer paso es pequeño: abre la app Fotos y mira la foto del invernadero tomada la noche del 12 de enero."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "El teléfono está abierto en la app Fotos. La foto del invernadero tomada la noche del 12 de enero es la más reciente del teléfono.",
+      "prompt": "¿Qué hora marca el reloj de pared en esa foto?",
+      "accepted": [
+        "21:47",
+        "2147",
+        "21.47",
+        "9:47",
+        "9:47 pm",
+        "9:47 p. m.",
+        "nueve cuarenta y siete",
+        "diez menos trece",
+        "21 47",
+        "947 pm",
+        "947pm",
+        "9.47 pm",
+        "9:47 p.m.",
+        "9:47 in the evening",
+        "21:47 hours",
+        "nine forty-seven",
+        "nine forty seven",
+        "twenty-one forty-seven",
+        "thirteen minutes to ten"
+      ],
+      "nearMisses": [
+        {
+          "answer": "21:52",
+          "reply": "Esa es la hora que el teléfono registró para la foto. Fíjate en las manecillas del reloj de la imagen."
+        },
+        {
+          "answer": "21:45",
+          "reply": "Casi. El minutero está un poco pasado de la marca de 45."
+        }
+      ],
+      "correctReply": "Correcto, el reloj de la foto marca las 21:47. Esta hora todavía no dice quién estaba en el jardín en ese momento.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Busca en la app Fotos la foto del invernadero de la noche del 12 de enero.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abre la foto del invernadero y amplía la parte superior de la imagen.",
+          "appId": "photos",
+          "itemId": "p01"
+        },
+        {
+          "level": 3,
+          "text": "La aguja de las horas está justo antes del 10 y el minutero, justo pasado el 9. Lee la hora a partir de esas dos agujas.",
+          "appId": "photos",
+          "itemId": "p01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Ya tienes la hora del reloj del invernadero. La nota de Nora menciona un lote aparte de orquídeas en la sección A.",
+      "prompt": "¿Con qué código está etiquetado el lote de la sección A?",
+      "accepted": [
+        "PH-07",
+        "PH07",
+        "PH 07",
+        "lote PH-07",
+        "batch PH-07",
+        "lot PH-07"
+      ],
+      "nearMisses": [
+        {
+          "answer": "PH-03",
+          "reply": "Ese es el lote de la sección B. Busca el lote de la sección A."
+        }
+      ],
+      "correctReply": "Correcto, el lote de la sección A está etiquetado como PH-07. Este código todavía no dice cuántas macetas quedan.",
+      "unlocks": {
+        "apps": [
+          "calendar"
+        ],
+        "items": [
+          {
+            "id": "photos.p03",
+            "label": "Foto del camión de reparto"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lee las notas sobre el conteo de macetas.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "Abre la nota del conteo de macetas del 12 de enero.",
+          "appId": "notes",
+          "itemId": "n2"
+        },
+        {
+          "level": 3,
+          "text": "El código empieza por PH y está en la línea de la sección A.",
+          "appId": "notes",
+          "itemId": "n2"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "mediaOnly": true,
+      "context": "El calendario muestra una entrega para Maya la mañana del 13 de enero. La foto del camión de reparto acaba de aparecer en la app Fotos.",
+      "prompt": "¿Cuál es la matrícula del camión en esa foto?",
+      "accepted": [
+        "7KXR 214",
+        "7KXR214",
+        "7KXR-214",
+        "matrícula 7KXR 214",
+        "placa 7KXR 214",
+        "patente 7KXR 214",
+        "plate 7KXR 214",
+        "license plate 7KXR 214",
+        "license plate 7KXR214"
+      ],
+      "nearMisses": [
+        {
+          "answer": "214",
+          "reply": "Te falta la primera parte de la matrícula. Léela completa."
+        },
+        {
+          "answer": "7KXR 241",
+          "reply": "Los dos últimos dígitos están invertidos. Vuelve a leer la matrícula."
+        }
+      ],
+      "correctReply": "Correcto, la matrícula de la foto es 7KXR 214. Esta matrícula todavía no dice quién conducía el camión la noche del 12 de enero.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Busca en la app Fotos la foto del camión cargado de plantas en el patio.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abre la foto del camión de reparto y amplía la parte inferior de la carrocería.",
+          "appId": "photos",
+          "itemId": "p03"
+        },
+        {
+          "level": 3,
+          "text": "La matrícula empieza por 7K y termina con tres dígitos.",
+          "appId": "photos",
+          "itemId": "p03"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "Ya tienes la matrícula del camión de reparto. El extracto muestra dos transferencias de Maya antes de la fecha de entrega.",
+      "prompt": "¿Cuánto suman las dos transferencias de Maya?",
+      "accepted": [
+        "1700",
+        "1,700",
+        "1.700",
+        "$1,700",
+        "$1700",
+        "1700 dólares",
+        "mil setecientos",
+        "mil setecientos dólares",
+        "1700 dollars",
+        "1.7k",
+        "1.7 k",
+        "17 hundred",
+        "seventeen hundred",
+        "one thousand seven hundred",
+        "one thousand seven hundred dollars"
+      ],
+      "nearMisses": [
+        {
+          "answer": "1200",
+          "reply": "Esa es la segunda transferencia. Súmale también el anticipo."
+        },
+        {
+          "answer": "500",
+          "reply": "Ese es el anticipo. Súmale también la segunda transferencia."
+        },
+        {
+          "answer": "mil doscientos",
+          "reply": "Esa es la segunda transferencia. Súmale también el anticipo."
+        },
+        {
+          "answer": "quinientos",
+          "reply": "Ese es el anticipo. Súmale también la segunda transferencia."
+        }
+      ],
+      "correctReply": "Correcto, las dos transferencias suman $1,700. Esta cantidad todavía no dice quién se llevó las orquídeas.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Revisa el extracto bancario y busca los pagos recibidos de Maya.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "La segunda transferencia de Maya está en el movimiento del 10 de enero.",
+          "appId": "bank",
+          "itemId": "t-maya-2"
+        },
+        {
+          "level": 3,
+          "text": "Suma $500 y $1,200.",
+          "appId": "bank",
+          "itemId": "t-maya-2"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "Ya sumaste las transferencias de Maya. En Notas de voz está el mensaje de voz de Marcus de la noche del 12 de enero.",
+      "prompt": "¿A qué hora dice Marcus que llegó a la puerta del almacén?",
+      "accepted": [
+        "22:05",
+        "2205",
+        "22.05",
+        "10:05 pm",
+        "10:05 p. m.",
+        "diez y cinco",
+        "diez y cinco de la noche",
+        "veintidós cero cinco",
+        "1005pm",
+        "10.05 pm",
+        "10:05 p.m.",
+        "22:05 hours",
+        "ten oh five",
+        "ten oh five pm",
+        "ten five pm",
+        "five past ten",
+        "five past ten at night",
+        "five minutes past ten"
+      ],
+      "nearMisses": [
+        {
+          "answer": "22:00",
+          "reply": "Casi. Vuelve a escuchar la frase en la que Marcus dice a qué hora llegó a la puerta."
+        }
+      ],
+      "correctReply": "Correcto, Marcus dice que llegó a la puerta del almacén a las 22:05. Esta hora todavía no dice quién estaba dentro del almacén.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Escucha los mensajes de voz en Notas de voz.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Abre el mensaje de voz de Marcus de la noche del 12 de enero.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "Marcus dice la hora a la que llegó a la puerta en la segunda frase del mensaje.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "Ya tienes la hora a la que Marcus llegó a la puerta del almacén. El correo del proveedor indica cuántas macetas del lote PH-07 se entregaron, y la nota de Nora indica cuántas se contaron en la sección A.",
+      "prompt": "¿Cuántas macetas faltan en la sección A?",
+      "accepted": [
+        "39",
+        "39 macetas",
+        "treinta y nueve",
+        "treinta y nueve macetas",
+        "treintainueve",
+        "39 pots",
+        "thirty-nine",
+        "thirty nine",
+        "thirty-nine pots",
+        "thirty nine pots"
+      ],
+      "nearMisses": [
+        {
+          "answer": "141",
+          "reply": "Esa es la cantidad contada. Réstala de la cantidad entregada."
+        },
+        {
+          "answer": "180",
+          "reply": "Esa es la cantidad entregada. Réstale la cantidad contada."
+        }
+      ],
+      "correctReply": "Correcto, faltan 39 macetas en la sección A. Este faltante todavía no dice quién se llevó las macetas.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lee el correo del proveedor y la nota del conteo de macetas.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "El correo del proveedor indica cuántas macetas se entregaron. La nota del conteo indica cuántas se contaron.",
+          "appId": "mail",
+          "itemId": "m1"
+        },
+        {
+          "level": 3,
+          "text": "Resta 141 de 180.",
+          "appId": "mail",
+          "itemId": "m1"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "Ya sabes cuántas macetas faltan. La app Archivos está abierta; el código de acceso se forma con dos datos que ya están en el teléfono.",
+      "prompt": "¿Qué tarjeta registra el control de acceso entrando al almacén a las 22:20?",
+      "accepted": [
+        "ST-04",
+        "ST04",
+        "ST 04",
+        "tarjeta ST-04",
+        "tarjeta de empleado ST-04",
+        "card ST-04",
+        "staff card ST-04"
+      ],
+      "nearMisses": [
+        {
+          "answer": "ST-02",
+          "reply": "Esa es la tarjeta que salió a las 21:15. Busca la línea de entrada de las 22:20."
+        },
+        {
+          "answer": "ST-05",
+          "reply": "Esa es la tarjeta que salió a las 21:10. Busca la línea de entrada de las 22:20."
+        }
+      ],
+      "correctReply": "Correcto, el control de acceso registra la tarjeta ST-04 entrando al almacén a las 22:20. Este código todavía no dice de quién es la tarjeta.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p12",
+            "label": "Foto del escritorio de la oficina"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Abre la app Archivos. El código de acceso se forma con el número de casa del mensaje de Mamá y el cumpleaños del Calendario.",
+          "appId": "files"
+        },
+        {
+          "level": 2,
+          "text": "Abre en la app Archivos el control de acceso de la puerta del almacén del 12 de enero.",
+          "appId": "files",
+          "itemId": "d1"
+        },
+        {
+          "level": 3,
+          "text": "La línea de las 22:20 muestra un código de tarjeta que empieza por ST-0.",
+          "appId": "files",
+          "itemId": "d1"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "Ya tienes el código de la tarjeta de la entrada al almacén de las 22:20. La foto del escritorio de la oficina acaba de aparecer en la app Fotos.",
+      "prompt": "¿Junto a qué está la tarjeta ST-04 en esa foto?",
+      "accepted": [
+        "casco",
+        "casco rojo",
+        "casco rojo y blanco",
+        "casco rojo con rayas blancas",
+        "casco de seguridad",
+        "casco de obra",
+        "casco de moto",
+        "casco rojo de moto",
+        "helmet",
+        "red helmet",
+        "red and white helmet",
+        "red helmet with white stripes",
+        "red striped helmet",
+        "red-and-white helmet",
+        "safety helmet",
+        "hard hat",
+        "red hard hat",
+        "motorcycle helmet",
+        "red motorcycle helmet",
+        "red and white motorcycle helmet"
+      ],
+      "nearMisses": [
+        {
+          "answer": "libreta",
+          "reply": "La libreta está más lejos de la tarjeta. Mira el objeto grande justo a la izquierda de la tarjeta ST-04."
+        },
+        {
+          "answer": "botella de agua",
+          "reply": "La botella de agua está en la esquina derecha de la foto. Mira el objeto grande justo a la izquierda de la tarjeta ST-04."
+        },
+        {
+          "answer": "tarjeta ST-02",
+          "reply": "Las otras tarjetas están arriba. Mira el objeto grande justo a la izquierda de la tarjeta ST-04."
+        },
+        {
+          "answer": "botella",
+          "reply": "La botella de agua está en la esquina derecha de la foto. Mira el objeto grande justo a la izquierda de la tarjeta ST-04."
+        }
+      ],
+      "correctReply": "Correcto, la tarjeta ST-04 está junto a un casco. Este objeto aún no dice quién lo llevaba la noche del 12 de enero.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-marcus",
+            "label": "Mensajes de Marcus"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Busca en la app Fotos, la foto del escritorio de la oficina.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abre la foto del escritorio de la oficina y busca la tarjeta ST-04.",
+          "appId": "photos",
+          "itemId": "p12"
+        },
+        {
+          "level": 3,
+          "text": "El objeto que buscas se lleva en la cabeza y está justo a la izquierda de la tarjeta ST-04.",
+          "appId": "photos",
+          "itemId": "p12"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "mediaOnly": true,
+      "context": "Ya sabes qué objeto está junto a la tarjeta ST-04. Acaba de aparecer la conversación de Marcus, con una foto adjunta.",
+      "prompt": "¿Qué hora marca el reloj en la foto que envió Marcus?",
+      "accepted": [
+        "21:40",
+        "2140",
+        "21.40",
+        "9:40",
+        "9:40 pm",
+        "9:40 p. m.",
+        "nueve y cuarenta",
+        "diez menos veinte",
+        "940pm",
+        "9.40 pm",
+        "9:40 p.m.",
+        "21:40 hours",
+        "nine forty",
+        "twenty to ten",
+        "twenty minutes to ten"
+      ],
+      "nearMisses": [
+        {
+          "answer": "21:44",
+          "reply": "Esa es la hora en que se envió el mensaje. Mira el reloj de la foto."
+        },
+        {
+          "answer": "21:47",
+          "reply": "Ese es el reloj del invernadero. Mira el reloj de la foto que envió Marcus."
+        }
+      ],
+      "correctReply": "Correcto, el reloj de la foto que envió Marcus marca las 21:40. Esta hora aún no dice quién entró en el almacén.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Video de la puerta del almacén"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lee la conversación de Marcus en Mensajes.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Abre la foto adjunta en la conversación de Marcus.",
+          "appId": "messages",
+          "itemId": "c-marcus"
+        },
+        {
+          "level": 3,
+          "text": "El minutero apunta exactamente al 8 y la aguja de las horas está cerca del 10.",
+          "appId": "messages",
+          "itemId": "c-marcus"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "mediaOnly": true,
+      "context": "Ya tienes la hora del reloj de la foto de Marcus. El video de la puerta del almacén acaba de aparecer en la app Fotos.",
+      "prompt": "¿Qué marca de tiempo aparece cuando surge la primera persona en el video?",
+      "accepted": [
+        "22:31",
+        "2231",
+        "22.31",
+        "22:31:01",
+        "10:31 pm",
+        "10:31 p. m.",
+        "diez y treinta y uno",
+        "veintidós treinta y uno",
+        "1031pm",
+        "10.31 pm",
+        "10:31:01 pm",
+        "22:31 hours",
+        "ten thirty-one",
+        "ten thirty one",
+        "ten thirty-one pm",
+        "twenty-two thirty-one"
+      ],
+      "nearMisses": [
+        {
+          "answer": "22:30",
+          "reply": "Ese es el minuto en que empieza la grabación. Sigue mirando hasta que alguien entre en el encuadre."
+        },
+        {
+          "answer": "22:20",
+          "reply": "Esa es la hora del registro de la puerta. Mira la marca de tiempo del video."
+        }
+      ],
+      "correctReply": "Correcto, la primera persona aparece en la marca de tiempo 22:31. Esta hora aún no dice quién es esa persona.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "voiceMemos.r5",
+            "label": "Nuevo mensaje de voz"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Mira el video de la puerta del almacén en la app Fotos.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abre el video de la puerta del almacén y míralo hasta el final de la grabación.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "La persona aparece en el séptimo segundo de la grabación.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "Ya tienes la hora en que apareció la persona en el video. Acaba de aparecer un nuevo mensaje de voz en Notas de voz.",
+      "prompt": "El nuevo mensaje de voz menciona un lugar para entregar las orquídeas. ¿Dónde es?",
+      "accepted": [
+        "estación de autobuses",
+        "en la estación de autobuses",
+        "terminal de autobuses",
+        "terminal de buses",
+        "estación de buses",
+        "central de autobuses",
+        "terminal",
+        "bus station",
+        "the bus station",
+        "at the bus station",
+        "coach station",
+        "bus terminal",
+        "the bus terminal"
+      ],
+      "nearMisses": [
+        {
+          "answer": "almacén del jardín",
+          "reply": "El almacén del jardín es otro lugar. Vuelve a escuchar la frase sobre la entrega en el mensaje de voz."
+        },
+        {
+          "answer": "almacén",
+          "reply": "El almacén del jardín es otro lugar. Vuelve a escuchar la frase sobre la entrega en el mensaje de voz."
+        }
+      ],
+      "correctReply": "Correcto, el mensaje de voz menciona que el lugar de entrega de las orquídeas es la estación de autobuses. Este lugar aún no dice de quién es la tarjeta ST-04.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p15",
+            "label": "Foto del tablero del personal"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Escucha el nuevo mensaje de voz en Notas de voz.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Abre el mensaje de voz de Owen.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        },
+        {
+          "level": 3,
+          "text": "El lugar de entrega se menciona en la tercera frase del mensaje de voz.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "context": "Ya tienes el lugar de entrega de las orquídeas. La foto del tablero del personal acaba de aparecer en la app Fotos.",
+      "prompt": "En el tablero del personal, ¿qué nombre aparece junto a la tarjeta ST-04?",
+      "accepted": [
+        "Greg",
+        "Greg Mallory",
+        "Mallory",
+        "señor Greg",
+        "señor Mallory",
+        "Sr. Mallory",
+        "Mr. Greg",
+        "Mr Greg",
+        "Mr. Mallory",
+        "Mr Mallory"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Marcus Doyle",
+          "reply": "Esa es la línea de ST-02. Busca la línea de ST-04."
+        },
+        {
+          "answer": "Tessa Brooks",
+          "reply": "Esa es la línea de ST-05. Busca la línea de ST-04."
+        }
+      ],
+      "correctReply": "Correcto, el tablero del personal registra la tarjeta ST-04 junto al nombre Greg Mallory. Este nombre cierra la cadena de pruebas del teléfono.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Busca en la app Fotos, la foto del tablero del personal.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abre la foto del tablero del personal y busca la línea de ST-04.",
+          "appId": "photos",
+          "itemId": "p15"
+        },
+        {
+          "level": 3,
+          "text": "La línea de ST-04 está en la tercera fila del tablero.",
+          "appId": "photos",
+          "itemId": "p15"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "No es correcto. Vuelve a revisar las pruebas del teléfono.",
+    "No coincide. Vuelve a leer el elemento que acabas de abrir.",
+    "No es correcto. El detalle que necesitas sigue en el teléfono.",
+    "No coincide. Vuelve a revisar las horas y los números del teléfono."
+  ],
+  "finalePrompt": "Ya tienes todas las pruebas del teléfono. Según ellas, ¿quién se llevó las orquídeas del jardín?",
+  "phone": {
+    "ownerName": "Nora Hartley",
+    "clock": "08:15",
+    "today": "2026-01-18",
+    "wallpaperColor": "#3E5C4B",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#7BA05B",
+        "symbol": "leaf.fill",
+        "caption": "La orquídea de Mamá",
+        "imageFile": "p04.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 1,
+        "markedDays": [
+          5,
+          12,
+          13,
+          17
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Mensajes",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "Aún no hay mensajes",
+        "placeholderCaption": "Mensajes de Nora",
+        "badgeCount": 2
+      },
+      {
+        "id": "photos",
+        "name": "Fotos",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "Aún no hay fotos",
+        "placeholderCaption": "Fotos del teléfono",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notas",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aún no hay notas",
+        "placeholderCaption": "Notas de Nora",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Notas de voz",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aún no hay grabaciones",
+        "placeholderCaption": "Grabaciones y buzón de voz",
+        "badgeCount": 0
+      },
+      {
+        "id": "bank",
+        "name": "Banco",
+        "symbol": "building.columns.fill",
+        "color": "#007AFF",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aún no hay movimientos",
+        "placeholderCaption": "Estado de cuenta de Nora",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "Correo",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aún no hay correos",
+        "placeholderCaption": "Correo de Nora",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "Calendario",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aún no hay eventos",
+        "placeholderCaption": "Calendario de Nora",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "Archivos",
+        "symbol": "folder.fill",
+        "color": "#8E8E93",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aún no hay archivos",
+        "placeholderCaption": "Archivos protegidos con código",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-mom",
+      "name": "Mamá",
+      "color": "#C97B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-01-06T07:12",
+          "text": "Nora, estoy en el 27 de Magnolia Street. Ven a comer cuando tengas tiempo."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-06T07:20",
+          "text": "Sí, mamá. Te visito este fin de semana. Ya regué tu orquídea."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-12T18:02",
+          "text": "Solo me quedan 10 pastillas de mi medicina. Acuérdate de comprarme más."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-12T18:09",
+          "text": "Sí, mañana la compro. Toma 2 pastillas al día, mamá."
+        }
+      ]
+    },
+    {
+      "id": "c-dan",
+      "name": "Dan",
+      "color": "#5A7BC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-01-11T20:14",
+          "text": "Mañana arreglo la instalación eléctrica en casa de un cliente. Esta noche llego tarde."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-11T20:20",
+          "text": "Vale. Estaré en el jardín hasta la tarde. La cena está en la nevera."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-12T19:31",
+          "text": "Ya llegué. ¿Ya comiste?"
+        },
+        {
+          "from": "me",
+          "time": "2026-01-12T19:40",
+          "text": "Ya comí. Estoy volviendo a contar las macetas de la sección A y luego me voy a casa."
+        }
+      ]
+    },
+    {
+      "id": "c-tessa",
+      "name": "Tessa Brooks",
+      "color": "#C95A7B",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-01-11T19:40",
+          "text": "Sra. Hartley, ¿podría darme un adelanto de $500 de mi sueldo?"
+        },
+        {
+          "from": "me",
+          "time": "2026-01-11T19:52",
+          "text": "Este mes el jardín anda corto de dinero para plántulas. Déjame revisar el libro de cuentas."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-11T19:55",
+          "text": "Ya se lo he pedido varias veces. De verdad lo necesito con urgencia."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-11T20:03",
+          "text": "Te respondo mañana. Por favor, no mandes tantos mensajes seguidos."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-12T20:50",
+          "text": "Sra. Hartley, internaron a mi madre en el hospital. Esta noche me voy temprano."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-12T20:57",
+          "text": "De acuerdo, ve. Yo misma riego la sección A."
+        }
+      ]
+    },
+    {
+      "id": "c-greg",
+      "name": "Greg Mallory",
+      "color": "#7BC95A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-01-10T09:15",
+          "text": "Esta vez me encargo yo del camión de reparto. No te preocupes."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-10T09:22",
+          "text": "Vale. Entrega a Maya la mañana del 13 de enero a las 6:30."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-12T19:00",
+          "text": "Mañana entrega a Maya a las 6:30, yo me encargo del camión. Descansa temprano."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-12T19:06",
+          "text": "Vale. Acuérdate de revisar las cajas de plantas antes de salir."
+        }
+      ]
+    },
+    {
+      "id": "c-maya",
+      "name": "Maya Linden",
+      "color": "#B45AC9",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-01-05T09:02",
+          "text": "Ya transferí el anticipo. El pedido es de 40 macetas del nuevo lote."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-05T09:10",
+          "text": "Recibido. $45 por maceta, $1,800 en total."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-10T14:20",
+          "text": "Ya transferí otra parte. El resto lo pago a la entrega."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-12T20:05",
+          "text": "Mañana a las 6:30 a. m. recibo las plantas en mi tienda. Por favor, lleguen puntuales."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-12T20:12",
+          "text": "De acuerdo, el camión estará en tu tienda a las 6:30 a. m."
+        }
+      ]
+    },
+    {
+      "id": "c-group",
+      "name": "Fernvale Orchid Garden",
+      "color": "#5AC9B4",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-01-08T08:00",
+          "text": "Tessa: Llegó el fertilizante, señora Hartley. Lo apilé en el almacén."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-08T08:05",
+          "text": "Bien. 15 sacos, cuéntalos otra vez por favor."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-09T16:30",
+          "text": "Marcus: Terminé de entregarle las plantas al cliente minorista esta tarde."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-11T17:45",
+          "text": "Greg: El calendario de entregas está algo apretado esta semana. Aguanten todos."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-11T17:50",
+          "text": "Bien. Si alguien está cansado, avísenme con tiempo."
+        }
+      ]
+    },
+    {
+      "id": "c-marcus",
+      "name": "Marcus Doyle",
+      "color": "#C9A65A",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-01-10T15:40",
+          "text": "Señora Hartley, ya terminé de cargar las plantas en el camión."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-10T15:47",
+          "text": "Bien. Maneja despacio."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-12T21:44",
+          "text": "Esta noche vi a Tessa en la entrada del hospital. Le tomé una foto, te la mando por aquí.",
+          "imageFile": "chat01.jpg"
+        }
+      ],
+      "availableAfterQuestion": 8
+    }
+  ],
+  "photos": [
+    {
+      "id": "p15",
+      "fileName": "IMG_4401.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2026-01-04T09:00",
+      "location": "Oficina del vivero",
+      "color": "#7BA05B",
+      "symbol": "leaf.fill",
+      "caption": "Tablero colgado en la oficina",
+      "description": "El tablero del personal del vivero tiene cuatro líneas: Nora Hartley ST-07, Marcus Doyle ST-02, Greg Mallory ST-04, Tessa Brooks ST-05.",
+      "availableAfterQuestion": 11
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_4410.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2026-01-05T08:25",
+      "location": "Oficina del vivero",
+      "color": "#7BA05B",
+      "symbol": "leaf.fill",
+      "caption": "Papeles de entrega de plántulas",
+      "description": "Recibo de entrega de plántulas con fecha del 5 de enero de 2026, entregado por el Tío Ray, recibido por Nora Hartley, mercancía recibida completa."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_4430.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2026-01-06T19:15",
+      "location": "Casa de Nora",
+      "color": "#7BA05B",
+      "symbol": "leaf.fill",
+      "caption": "Cena",
+      "description": "Una cena familiar con cinco platillos en platos redondos: pollo asado, ejotes, puré de papas, una ensalada y panecillos."
+    },
+    {
+      "id": "p18",
+      "fileName": "IMG_4422.HEIC",
+      "imageFile": "p18.jpg",
+      "takenAt": "2026-01-06T08:30",
+      "location": "Oficina del vivero",
+      "color": "#7BA05B",
+      "symbol": "leaf.fill",
+      "caption": "Registro de riego",
+      "description": "El registro de riego indica: mañana 6:30 a. m., tarde 4:00 p. m., primero se riega la sección A y después la sección B."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_4441.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2026-01-07T06:50",
+      "location": "Mercado de flores",
+      "color": "#7BA05B",
+      "symbol": "leaf.fill",
+      "caption": "Mercado de flores por la mañana",
+      "description": "Un mercado de flores matutino con puestos cubiertos con lonas y macetas de orquídeas en exhibición."
+    },
+    {
+      "id": "p17",
+      "fileName": "IMG_4455.HEIC",
+      "imageFile": "p17.jpg",
+      "takenAt": "2026-01-07T17:45",
+      "location": "Embarcadero del río",
+      "color": "#7BA05B",
+      "symbol": "leaf.fill",
+      "caption": "Embarcadero del río por la tarde",
+      "description": "Un bote de madera en el río por la tarde, un embarcadero tranquilo."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_4463.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2026-01-08T09:12",
+      "location": "Almacén del vivero",
+      "color": "#7BA05B",
+      "symbol": "leaf.fill",
+      "caption": "Sacos de fertilizante en el almacén",
+      "description": "Seis sacos de fertilizante apilados, cada uno con la etiqueta \"20 kg\"."
+    },
+    {
+      "id": "p16",
+      "fileName": "IMG_4470.HEIC",
+      "imageFile": "p16.jpg",
+      "takenAt": "2026-01-08T12:10",
+      "location": "Patio del vivero",
+      "color": "#7BA05B",
+      "symbol": "leaf.fill",
+      "caption": "Gato en el patio del vivero",
+      "description": "Un gato echado junto a una maceta de orquídea en el patio del vivero."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_4488.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2026-01-09T17:30",
+      "location": "Patio del vivero",
+      "color": "#7BA05B",
+      "symbol": "leaf.fill",
+      "caption": "Motocicleta en el patio del vivero",
+      "description": "Una motocicleta en el patio del vivero, con un casco rojo con franjas blancas sobre el asiento."
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_4480.HEIC",
+      "imageFile": "p11.jpg",
+      "takenAt": "2026-01-09T15:40",
+      "location": "Invernadero",
+      "color": "#7BA05B",
+      "symbol": "leaf.fill",
+      "caption": "Lluvia sobre el techo del invernadero",
+      "description": "Lluvia cayendo sobre el techo del invernadero: las barras del techo y las gotas."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_4495.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2026-01-10T07:05",
+      "location": "Casa de Mamá",
+      "color": "#7BA05B",
+      "symbol": "leaf.fill",
+      "caption": "Orquídea junto a la ventana",
+      "description": "Una maceta con una orquídea morada en el alféizar de la ventana."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_4502.HEIC",
+      "imageFile": "p13.jpg",
+      "takenAt": "2026-01-10T11:30",
+      "location": "Invernadero",
+      "color": "#7BA05B",
+      "symbol": "leaf.fill",
+      "caption": "Flores de orquídea en el invernadero",
+      "description": "Primer plano de flores de orquídea moradas en el invernadero."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_4510.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2026-01-11T07:20",
+      "location": "Invernadero",
+      "color": "#7BA05B",
+      "symbol": "leaf.fill",
+      "caption": "Hileras de orquídeas en el invernadero",
+      "description": "Hileras de macetas de orquídeas moradas alineadas en el invernadero."
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_4518.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2026-01-11T13:05",
+      "location": "Invernadero",
+      "color": "#7BA05B",
+      "symbol": "leaf.fill",
+      "caption": "Pantalla del invernadero",
+      "description": "La pantalla del termómetro del invernadero marca 24.5 °C."
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_4525.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2026-01-11T16:45",
+      "location": "Almacén del vivero",
+      "color": "#7BA05B",
+      "symbol": "leaf.fill",
+      "caption": "Estantes del almacén",
+      "description": "Estantes del almacén con macetas de orquídeas apiladas en tres niveles."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_4533.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2026-01-12T16:40",
+      "location": "Patio del vivero",
+      "color": "#7BA05B",
+      "symbol": "leaf.fill",
+      "caption": "Camión de plantas en el patio",
+      "description": "Un camión pequeño cargado con macetas de orquídeas en el patio del vivero, placa 7KXR 214.",
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_4540.HEIC",
+      "imageFile": "p12.jpg",
+      "takenAt": "2026-01-12T18:20",
+      "location": "Oficina del vivero",
+      "color": "#7BA05B",
+      "symbol": "leaf.fill",
+      "caption": "Escritorio de la oficina",
+      "description": "Un escritorio de oficina con tres tarjetas de personal ST-02, ST-04, ST-05, un cuaderno, una botella de agua y un casco rojo con franjas blancas justo a la izquierda de la tarjeta ST-04.",
+      "availableAfterQuestion": 7
+    },
+    {
+      "id": "p01",
+      "fileName": "IMG_4547.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-01-12T21:52",
+      "location": "Invernadero",
+      "color": "#7BA05B",
+      "symbol": "leaf.fill",
+      "caption": "El invernadero de noche",
+      "description": "El invernadero de noche, con hileras de macetas de orquídeas y un reloj de pared que marca las 9:47 p. m."
+    }
+  ],
+  "videos": [
+    {
+      "id": "v02",
+      "fileName": "VID_1020.MOV",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2026-01-10T15:00",
+      "durationSec": 8,
+      "location": "Patio del vivero",
+      "caption": "Cámara del patio del vivero",
+      "description": "La cámara del patio del vivero graba de día a una persona cargando macetas de orquídeas en un camión pequeño, marca de tiempo 2026-01-10 15:00:00."
+    },
+    {
+      "id": "v01",
+      "fileName": "VID_1031.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2026-01-12T22:30",
+      "durationSec": 8,
+      "location": "Puerta del almacén",
+      "caption": "Cámara de la puerta del almacén",
+      "description": "Cámara de la puerta del almacén de noche. El primer fotograma muestra solo la puerta del almacén y las macetas de orquídeas. En la marca de tiempo 22:31:01, una persona con un casco rojo con franjas blancas sale cargando una maceta de orquídea atada con un listón amarillo.",
+      "availableAfterQuestion": 9
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Cosas que recordar",
+      "modifiedAt": "2026-01-03T08:00",
+      "body": "Contraseña de la app Archivos: el número de la casa de Mamá y luego el cumpleaños de Lily.\nRegar la sección A a las 6:30 a. m.\nRegar la orquídea de Mamá a las 7 de la mañana."
+    },
+    {
+      "id": "n2",
+      "title": "Conteo de macetas 12 de enero",
+      "modifiedAt": "2026-01-12T21:58",
+      "body": "Sección A: lote PH-07, se contaron 141 macetas.\nSección B: lote PH-03, se contaron 96 macetas.\nTerminé de contar a las 9:58 p. m."
+    },
+    {
+      "id": "n3",
+      "title": "Fertilizante",
+      "modifiedAt": "2026-01-08T09:30",
+      "body": "Fertilizante de esta tanda: 15 sacos, 20 kg cada uno.\nTotal 300 kg.\nGuardado en el almacén, cerca de la puerta."
+    },
+    {
+      "id": "n4",
+      "title": "Pedidos de San Valentín",
+      "modifiedAt": "2026-01-11T10:00",
+      "body": "Maya: 40 macetas, entregar la mañana del 13 de enero.\nCliente minorista: 12 macetas, entregar el 15 de enero.\nHotel: pide precio por 20 macetas, sin confirmar."
+    },
+    {
+      "id": "n5",
+      "title": "Medicina de Mamá",
+      "modifiedAt": "2026-01-03T09:00",
+      "body": "Compré una caja de 30 pastillas el 3 de enero.\nMamá toma 2 pastillas al día.\nSe acaban el 17 de enero."
+    },
+    {
+      "id": "n6",
+      "title": "Preparación de entregas",
+      "modifiedAt": "2026-01-12T17:00",
+      "body": "Usar el camión del vivero para entregarle a Maya.\nRevisar las cajas de plantas antes de salir.\nForrar el fondo de las macetas con papel.\nLlevar amarres de repuesto."
+    },
+    {
+      "id": "n7",
+      "title": "Horario de trabajo",
+      "modifiedAt": "2026-01-06T08:00",
+      "body": "Tessa: cuidar las orquídeas de la sección A, mañana y tarde.\nMarcus: entregar plantas en cada viaje.\nGreg: encargarse del camión y del calendario de entregas."
+    },
+    {
+      "id": "n8",
+      "title": "Pendientes",
+      "modifiedAt": "2026-01-07T20:00",
+      "body": "Lily tiene clase de dibujo el sábado por la tarde.\nComprar más té para Mamá.\nDejar la orquídea de Mamá cerca de la ventana."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Tío Ray",
+      "address": "ray@kellerseedlings.example",
+      "to": "Nora Hartley",
+      "subject": "Recibo de entrega de plántulas, lote PH-07",
+      "time": "2026-01-05T08:40",
+      "unread": false,
+      "body": "Querida Nora:\nEsta mañana entregué 180 macetas del lote PH-07.\nTotal $5,400. Ya habías transferido un anticipo de $2,000.\nHe recibido el saldo restante completo.\nTío Ray. Teléfono (555) 013-8421.",
+      "attachments": [
+        {
+          "name": "recibo.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "from": "Maya Linden",
+      "address": "maya@lindenblooms.example",
+      "to": "Nora Hartley",
+      "subject": "Confirmación de pedido: 40 macetas",
+      "time": "2026-01-05T10:15",
+      "unread": false,
+      "body": "Señora Hartley:\nConfirmo el pedido de 40 macetas a $45 cada una.\nTotal $1,800. Pagaré en dos partes.\nMaya.",
+      "attachments": []
+    },
+    {
+      "id": "m3",
+      "from": "Fernvale Savings Bank",
+      "address": "notices@fernvalesavings.example",
+      "to": "Nora Hartley",
+      "subject": "Aviso de tasa de interés de ahorro",
+      "time": "2026-01-07T09:00",
+      "unread": false,
+      "body": "Estimado cliente:\nFernvale Savings Bank informa la tasa de interés para plazos de ahorro a 6 meses.\nMás detalles en ventanilla.",
+      "attachments": []
+    },
+    {
+      "id": "m4",
+      "from": "Walt Pruitt",
+      "address": "walt@pruittstorage.example",
+      "to": "Nora Hartley",
+      "subject": "Renta del almacén de enero",
+      "time": "2026-01-09T08:00",
+      "unread": false,
+      "body": "Querida Nora:\nLa renta del almacén de enero es de $1,500.\nPor favor, transfiéremela esta semana.\nTío Walt.",
+      "attachments": []
+    },
+    {
+      "id": "m5",
+      "from": "Tío Ray",
+      "address": "ray@kellerseedlings.example",
+      "to": "Nora Hartley",
+      "subject": "Lista de precios de plántulas para San Valentín",
+      "time": "2026-01-11T07:30",
+      "unread": false,
+      "body": "Querida Nora:\nTe envío la lista de precios de plántulas para San Valentín.\nLos precios del nuevo lote se mantienen hasta fin de mes.\nTío Ray.",
+      "attachments": []
+    },
+    {
+      "id": "m6",
+      "from": "Hotel Willowbrook",
+      "address": "reservations@willowbrookhotel.example",
+      "to": "Nora Hartley",
+      "subject": "Consulta de precio: orquídeas decorativas para San Valentín",
+      "time": "2026-01-12T10:00",
+      "unread": true,
+      "body": "Hola, vivero de orquídeas:\nEl hotel desea saber el precio de 20 macetas de orquídeas decorativas para San Valentín.\nPor favor, envíennos una cotización.\nRecepción del hotel.",
+      "attachments": []
+    }
+  ],
+  "bank": {
+    "bankName": "Fernvale Savings Bank",
+    "accountName": "Nora Hartley",
+    "accountNumber": "4821",
+    "balance": 1204,
+    "transactions": [
+      {
+        "id": "t-pots",
+        "direction": "out",
+        "counterparty": "Proveedor de macetas",
+        "memo": "COMPRA DE MACETAS",
+        "amount": 1900,
+        "date": "2026-01-12",
+        "status": "declined"
+      },
+      {
+        "id": "t-fuel",
+        "direction": "out",
+        "counterparty": "Gasolinera Maple",
+        "memo": "COMBUSTIBLE CAMIÓN DE REPARTO",
+        "amount": 65,
+        "date": "2026-01-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-water",
+        "direction": "out",
+        "counterparty": "Fernvale Water Supply",
+        "memo": "RECIBO DE AGUA DE RIEGO",
+        "amount": 64,
+        "date": "2026-01-11",
+        "status": "completed"
+      },
+      {
+        "id": "t-retail-2",
+        "direction": "in",
+        "counterparty": "Cliente minorista",
+        "memo": "VENTA MINORISTA DE ORQUÍDEAS",
+        "amount": 275,
+        "date": "2026-01-11",
+        "status": "completed"
+      },
+      {
+        "id": "t-rent",
+        "direction": "out",
+        "counterparty": "Walt Pruitt",
+        "memo": "RENTA ALMACÉN ENERO",
+        "amount": 1500,
+        "date": "2026-01-10",
+        "status": "completed"
+      },
+      {
+        "id": "t-maya-2",
+        "direction": "in",
+        "counterparty": "Maya Linden",
+        "memo": "TRANSFERENCIA ADICIONAL 40 MACETAS DE ORQUÍDEAS",
+        "amount": 1200,
+        "date": "2026-01-10",
+        "status": "completed"
+      },
+      {
+        "id": "t-retail-1",
+        "direction": "in",
+        "counterparty": "Cliente minorista",
+        "memo": "VENTA MINORISTA DE ORQUÍDEAS",
+        "amount": 360,
+        "date": "2026-01-09",
+        "status": "completed"
+      },
+      {
+        "id": "t-fertilizer",
+        "direction": "out",
+        "counterparty": "Proveedor de fertilizantes Greenfield",
+        "memo": "FERTILIZANTE 15 BOLSAS",
+        "amount": 1350,
+        "date": "2026-01-08",
+        "status": "completed"
+      },
+      {
+        "id": "t-truck",
+        "direction": "out",
+        "counterparty": "Marcus Doyle",
+        "memo": "PAGO CAMIÓN DE REPARTO",
+        "amount": 240,
+        "date": "2026-01-07",
+        "status": "completed"
+      },
+      {
+        "id": "t-salary",
+        "direction": "out",
+        "counterparty": "Tessa Brooks",
+        "memo": "SALARIO DE DICIEMBRE",
+        "amount": 2100,
+        "date": "2026-01-06",
+        "status": "completed"
+      },
+      {
+        "id": "t-seedlings-2",
+        "direction": "out",
+        "counterparty": "Tío Ray",
+        "memo": "PAGO FINAL PLÁNTULAS PH07",
+        "amount": 3400,
+        "date": "2026-01-06",
+        "status": "completed"
+      },
+      {
+        "id": "t-maya-1",
+        "direction": "in",
+        "counterparty": "Maya Linden",
+        "memo": "ANTICIPO 40 MACETAS DE ORQUÍDEAS",
+        "amount": 500,
+        "date": "2026-01-05",
+        "status": "completed"
+      },
+      {
+        "id": "t-seedlings-deposit",
+        "direction": "out",
+        "counterparty": "Tío Ray",
+        "memo": "ANTICIPO PLÁNTULAS PH07",
+        "amount": 2000,
+        "date": "2026-01-04",
+        "status": "completed"
+      },
+      {
+        "id": "t-medicine",
+        "direction": "out",
+        "counterparty": "Farmacia Harlow",
+        "memo": "MEDICINA DE MAMÁ",
+        "amount": 42,
+        "date": "2026-01-03",
+        "status": "completed"
+      },
+      {
+        "id": "t-electric",
+        "direction": "out",
+        "counterparty": "Fernvale Electric",
+        "memo": "FACTURA DE LUZ DE DICIEMBRE",
+        "amount": 185,
+        "date": "2026-01-02",
+        "status": "completed"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Comprar la medicina de Mamá",
+      "start": "2026-01-03T09:00",
+      "allDay": false,
+      "color": "#7BA05B",
+      "end": "2026-01-03T09:30",
+      "location": "Farmacia Harlow",
+      "note": "Caja de 30 pastillas"
+    },
+    {
+      "id": "e2",
+      "title": "Recibir plántulas de orquídea",
+      "start": "2026-01-05T08:10",
+      "allDay": false,
+      "color": "#7BA05B",
+      "end": "2026-01-05T09:00",
+      "location": "Jardín de orquídeas",
+      "note": "Las entrega el Tío Ray"
+    },
+    {
+      "id": "e3",
+      "title": "Pagar salarios del personal",
+      "start": "2026-01-06T10:00",
+      "allDay": false,
+      "color": "#7BA05B",
+      "end": "2026-01-06T10:30",
+      "location": "Oficina del jardín"
+    },
+    {
+      "id": "e4",
+      "title": "Recibir fertilizante",
+      "start": "2026-01-08T09:12",
+      "allDay": false,
+      "color": "#7BA05B",
+      "end": "2026-01-08T10:00",
+      "location": "Almacén del jardín",
+      "note": "15 bolsas"
+    },
+    {
+      "id": "e5",
+      "title": "Entregar plantas a Maya, primera tanda",
+      "start": "2026-01-10T15:00",
+      "allDay": false,
+      "color": "#7BA05B",
+      "end": "2026-01-10T16:00",
+      "location": "Tienda de Maya"
+    },
+    {
+      "id": "e6",
+      "title": "Ir al mercado de flores",
+      "start": "2026-01-11T06:30",
+      "allDay": false,
+      "color": "#7BA05B",
+      "end": "2026-01-11T08:00",
+      "location": "Mercado de flores de Fernvale"
+    },
+    {
+      "id": "e7",
+      "title": "Videollamada con Maya",
+      "start": "2026-01-12T21:00",
+      "allDay": false,
+      "color": "#7BA05B",
+      "end": "2026-01-12T21:20",
+      "location": "Invernadero",
+      "note": "Confirmar hora de entrega"
+    },
+    {
+      "id": "e8",
+      "title": "Entregar plantas a Maya",
+      "start": "2026-01-13T06:30",
+      "allDay": false,
+      "color": "#7BA05B",
+      "end": "2026-01-13T07:30",
+      "location": "Tienda de Maya",
+      "note": "40 macetas"
+    },
+    {
+      "id": "e9",
+      "title": "Se acaba la medicina de Mamá",
+      "start": "2026-01-17",
+      "allDay": true,
+      "color": "#7BA05B",
+      "location": "Casa de Mamá",
+      "note": "La caja de 30 pastillas alcanza hasta hoy"
+    },
+    {
+      "id": "e10",
+      "title": "Feria de flores",
+      "start": "2026-01-20T08:00",
+      "allDay": false,
+      "color": "#7BA05B",
+      "end": "2026-01-20T11:00",
+      "location": "Mercado de flores de Fernvale"
+    },
+    {
+      "id": "e11",
+      "title": "Regar la orquídea de Mamá",
+      "start": "2026-01-12T07:00",
+      "allDay": false,
+      "color": "#7BA05B",
+      "end": "2026-01-12T07:15",
+      "location": "Casa de Mamá"
+    },
+    {
+      "id": "e12",
+      "title": "Cumpleaños de Lily",
+      "start": "2026-05-14",
+      "allDay": true,
+      "color": "#7BA05B",
+      "location": "Casa de Nora",
+      "note": "Lily cumple 10"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r6",
+      "kind": "voicemail",
+      "recordedAt": "2026-01-09T07:40",
+      "durationSec": 16,
+      "audioFile": "r6.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Mamá",
+          "text": "Nora, soy Mamá."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Mamá",
+          "text": "Ya casi no me queda medicina."
+        },
+        {
+          "t": 3.9,
+          "speaker": "Mamá",
+          "text": "Acuérdate de comprarme más."
+        },
+        {
+          "t": 5.7,
+          "speaker": "Mamá",
+          "text": "La orquídea que me regalaste ya floreció."
+        },
+        {
+          "t": 8.0,
+          "speaker": "Mamá",
+          "text": "Tengo la orquídea junto a la ventana."
+        },
+        {
+          "t": 9.9,
+          "speaker": "Mamá",
+          "text": "Ven a comer conmigo este fin de semana."
+        },
+        {
+          "t": 11.9,
+          "speaker": "Mamá",
+          "text": "Voy a hacer sopa de pollo con bolitas de masa."
+        },
+        {
+          "t": 13.7,
+          "speaker": "Mamá",
+          "text": "Acuérdate de traer a la pequeña Lily."
+        }
+      ],
+      "caller": "Mamá"
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "recordedAt": "2026-01-10T16:05",
+      "durationSec": 15,
+      "audioFile": "r4.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Maya Linden",
+          "text": "Señora Hartley, soy Maya."
+        },
+        {
+          "t": 2.3,
+          "speaker": "Maya Linden",
+          "text": "Le confirmo el pedido de cuarenta macetas."
+        },
+        {
+          "t": 4.0,
+          "speaker": "Maya Linden",
+          "text": "Ya le transferí más dinero."
+        },
+        {
+          "t": 5.6,
+          "speaker": "Maya Linden",
+          "text": "Le pago el resto cuando entreguen las plantas."
+        },
+        {
+          "t": 7.3,
+          "speaker": "Maya Linden",
+          "text": "Mi tienda abre a las seis de la mañana."
+        },
+        {
+          "t": 9.2,
+          "speaker": "Maya Linden",
+          "text": "Por favor, hágame la entrega temprano."
+        },
+        {
+          "t": 10.8,
+          "speaker": "Maya Linden",
+          "text": "Mis clientes no paran de preguntar por las orquídeas de San Valentín."
+        },
+        {
+          "t": 12.6,
+          "speaker": "Maya Linden",
+          "text": "Muchísimas gracias."
+        }
+      ],
+      "caller": "Maya Linden"
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "recordedAt": "2026-01-11T20:15",
+      "durationSec": 15,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Tessa Brooks",
+          "text": "Señora Hartley, soy Tessa."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Tessa Brooks",
+          "text": "Le pido un adelanto de quinientos dólares de mi salario."
+        },
+        {
+          "t": 3.9,
+          "speaker": "Tessa Brooks",
+          "text": "De verdad lo necesito con urgencia."
+        },
+        {
+          "t": 5.3,
+          "speaker": "Tessa Brooks",
+          "text": "Ya lo he pedido varias veces y no me lo han dado."
+        },
+        {
+          "t": 6.8,
+          "speaker": "Tessa Brooks",
+          "text": "Por favor, revíselo esta vez."
+        },
+        {
+          "t": 8.2,
+          "speaker": "Tessa Brooks",
+          "text": "Mañana llego temprano a trabajar como siempre."
+        },
+        {
+          "t": 9.7,
+          "speaker": "Tessa Brooks",
+          "text": "Ya terminé de regar la sección A."
+        },
+        {
+          "t": 11.4,
+          "speaker": "Tessa Brooks",
+          "text": "Por favor, devuélvame la llamada."
+        },
+        {
+          "t": 12.8,
+          "speaker": "Tessa Brooks",
+          "text": "Muchísimas gracias."
+        }
+      ],
+      "caller": "Tessa Brooks"
+    },
+    {
+      "id": "r1",
+      "kind": "memo",
+      "recordedAt": "2026-01-12T20:30",
+      "durationSec": 21,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.3,
+          "speaker": "Nora",
+          "text": "Terminé de regar la sección A a las siete de la tarde."
+        },
+        {
+          "t": 3.4,
+          "speaker": "Nora",
+          "text": "La maceta de Mamá está aparte, junto a la ventana."
+        },
+        {
+          "t": 6.7,
+          "speaker": "Nora",
+          "text": "Mañana a las seis y media, entregar plantas a Maya."
+        },
+        {
+          "t": 9.6,
+          "speaker": "Nora",
+          "text": "Las cajas de plantas están forradas con papel."
+        },
+        {
+          "t": 11.9,
+          "speaker": "Nora",
+          "text": "Regar la sección B mañana por la mañana."
+        },
+        {
+          "t": 14.3,
+          "speaker": "Nora",
+          "text": "Comprar más medicina para Mamá mañana."
+        },
+        {
+          "t": 17.6,
+          "speaker": "Nora",
+          "text": "Acordarme de cerrar con llave el portón del almacén antes de irme a casa."
+        }
+      ],
+      "title": "Tareas de riego, noche del 12 de enero"
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "recordedAt": "2026-01-12T22:06",
+      "durationSec": 16,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Marcus Doyle",
+          "text": "Señora Hartley, soy Marcus."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Marcus Doyle",
+          "text": "Llegué al portón del almacén a las diez y cinco de la noche."
+        },
+        {
+          "t": 4.2,
+          "speaker": "Marcus Doyle",
+          "text": "El portón estaba cerrado por fuera, llamé y nadie contestó."
+        },
+        {
+          "t": 6.2,
+          "speaker": "Marcus Doyle",
+          "text": "Me voy a regresar, mañana paso temprano."
+        },
+        {
+          "t": 7.9,
+          "speaker": "Marcus Doyle",
+          "text": "Dejé mi bici un rato afuera del portón."
+        },
+        {
+          "t": 9.5,
+          "speaker": "Marcus Doyle",
+          "text": "Dentro del almacén está oscurísimo, no pude ver a nadie."
+        },
+        {
+          "t": 11.5,
+          "speaker": "Marcus Doyle",
+          "text": "Mañana a las cinco voy al jardín."
+        },
+        {
+          "t": 13.2,
+          "speaker": "Marcus Doyle",
+          "text": "Si escucha esto, devuélvame la llamada."
+        }
+      ],
+      "caller": "Marcus Doyle"
+    },
+    {
+      "id": "r5",
+      "kind": "voicemail",
+      "recordedAt": "2026-01-14T09:30",
+      "durationSec": 15,
+      "audioFile": "r5.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Owen",
+          "text": "Señora Hartley, soy Owen."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Owen",
+          "text": "Greg me ofreció unas orquídeas moradas."
+        },
+        {
+          "t": 4.0,
+          "speaker": "Owen",
+          "text": "Greg quedó en entregármelas mañana en la noche en la estación de autobuses."
+        },
+        {
+          "t": 6.0,
+          "speaker": "Owen",
+          "text": "La llamo para preguntarle otra vez y estar seguro."
+        },
+        {
+          "t": 7.6,
+          "speaker": "Owen",
+          "text": "Compro orquídeas para venderlas en San Valentín."
+        },
+        {
+          "t": 9.3,
+          "speaker": "Owen",
+          "text": "El precio que me ofreció Greg es más barato que el del jardín."
+        },
+        {
+          "t": 11.2,
+          "speaker": "Owen",
+          "text": "Me pareció raro, por eso la llamo para preguntarle."
+        },
+        {
+          "t": 12.9,
+          "speaker": "Owen",
+          "text": "Por favor, devuélvame la llamada."
+        }
+      ],
+      "caller": "Owen",
+      "availableAfterQuestion": 10
+    }
+  ],
+  "files": {
+    "passcode": "2714",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "Registro portón almacén 12 ene.pdf",
+        "type": "pdf",
+        "date": "2026-01-12",
+        "size": "84 KB",
+        "textBody": "REGISTRO DEL PORTÓN DEL ALMACÉN — 12 de enero de 2026\n20:40  ST-05  entrada\n21:10  ST-05  salida\n21:15  ST-02  salida\n22:20  ST-04  entrada\n23:05  ST-04  salida",
+        "description": "Registro de horas de entrada y salida de las tarjetas del personal el 12 de enero."
+      },
+      {
+        "id": "d2",
+        "name": "Recibo plántulas 5 ene.pdf",
+        "type": "pdf",
+        "date": "2026-01-05",
+        "size": "96 KB",
+        "textBody": "RECIBO DE ENTREGA DE PLÁNTULAS\nFecha de entrega: 5 de enero de 2026\nLote de plántulas: PH-07\nNúmero de macetas: 180\nTotal: $5,400\nEntregado por: Tío Ray\nRecibido por: Nora Hartley",
+        "description": "Recibo de entrega de plántulas de orquídea con fecha del 5 de enero."
+      },
+      {
+        "id": "d3",
+        "name": "Contrato de arrendamiento del almacén.pdf",
+        "type": "pdf",
+        "date": "2025-12-20",
+        "size": "120 KB",
+        "textBody": "CONTRATO DE ARRENDAMIENTO DEL ALMACÉN\nArrendador: Walt Pruitt\nArrendataria: Nora Hartley\nRenta: $1,500 al mes\nPlazo: 12 meses",
+        "description": "El contrato de arrendamiento del almacén del jardín."
+      },
+      {
+        "id": "d4",
+        "name": "Lista de precios orquídeas San Valentín.txt",
+        "type": "text",
+        "date": "2026-01-11",
+        "size": "12 KB",
+        "textBody": "LISTA DE PRECIOS DE ORQUÍDEAS DE SAN VALENTÍN\nOrquídea mariposa morada: $45 por maceta\nOrquídea blanca: $38 por maceta\nLos precios se mantienen hasta fin de enero.",
+        "description": "La lista de precios de orquídeas de San Valentín del jardín."
+      },
+      {
+        "id": "d5",
+        "name": "Registro de riego sección A.txt",
+        "type": "text",
+        "date": "2026-01-10",
+        "size": "9 KB",
+        "textBody": "REGISTRO DE RIEGO DE LA SECCIÓN A\nMañana: 6:30 a. m.\nTarde: 4:00 p. m.\nLos días de lluvia no se riega por la tarde.",
+        "description": "Registro de horarios de riego de la sección A."
+      }
+    ]
+  },
+  "suspects": [
+    {
+      "id": "greg",
+      "name": "Greg Mallory",
+      "role": "Socio comercial",
+      "color": "#7BC95A",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "tessa",
+      "name": "Tessa Brooks",
+      "role": "Cuidadora de orquídeas",
+      "color": "#C95A7B",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "marcus",
+      "name": "Marcus Doyle",
+      "role": "Repartidor",
+      "color": "#C9A65A",
+      "symbol": "car.fill"
+    },
+    {
+      "id": "maya",
+      "name": "Maya Linden",
+      "role": "Comprador mayorista",
+      "color": "#B45AC9",
+      "symbol": "bag.fill"
+    }
+  ],
+  "culpritId": "greg",
+  "ending": {
+    "truth": [
+      "El 5 de enero, el jardín recibió 180 macetas del lote PH-07, según consta en el recibo de la app Archivos y en el correo del proveedor. En las semanas siguientes, Greg cambió orquídeas auténticas por macetas comunes para venderlas por su cuenta, sin registrarlas.",
+      "La noche del 12 de enero, Nora fotografió el invernadero cuando el reloj de pared marcaba las 9:47 p. m. y anotó un conteo de 141 macetas en la sección A: 39 menos que las 180 entregadas. Nora salió del jardín hacia la casa de su hermana y dejó olvidado su teléfono en la oficina.",
+      "La noche del 12 de enero, el registro del portón muestra que la tarjeta ST-04 entró al almacén a las 10:20 p. m. y salió a las 11:05 p. m. La cámara del portón del almacén grabó a una persona con casco rojo de franjas blancas sacando una orquídea a las 22:31, y la foto del escritorio de la oficina muestra la tarjeta ST-04 junto a ese casco.",
+      "Tessa salió temprano del jardín porque internaron a su madre; la foto que envió Marcus muestra el reloj de la entrada del hospital a las 9:40 p. m. Maya ya había pagado $1,700 de su pedido de $1,800 e hizo una videollamada con Nora a las 9:00 p. m. del 12 de enero, mientras que Marcus llegó al portón del almacén a las 10:05 p. m. y lo encontró cerrado por fuera.",
+      "El tablero del personal muestra la tarjeta ST-04 junto al nombre de Greg Mallory, y el mensaje de voz de Owen revela que Greg ofrecía orquídeas sin registrar y acordó entregarlas en la estación de autobuses. Nora regresó a casa sana y salva la mañana del 18 de enero.",
+      "Gracias por revisar este teléfono de principio a fin. La orquídea de la mamá de Nora: esta mañana Nora volvió a regarla a las 7."
+    ],
+    "wrongVerdictNote": "Persona equivocada. Compara el registro del portón del almacén con el tablero del personal, y compara la hora del reloj en la foto que envió Marcus con la hora de entrada de la tarjeta al almacén."
+  }
+}

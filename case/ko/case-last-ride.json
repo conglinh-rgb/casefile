@@ -1,0 +1,1789 @@
+{
+  "id": "last-ride",
+  "title": "마지막 여정",
+  "language": "ko",
+  "voices": {
+    "Caleb": {
+      "gender": "male"
+    },
+    "엄마": {
+      "gender": "female"
+    },
+    "Russ": {
+      "gender": "male"
+    }
+  },
+  "narrator": {
+    "name": "Theo Marsh",
+    "role": "Caleb의 남동생",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "text",
+      "text": "안녕하세요. 저는 Theo, Caleb의 남동생이에요. 도와주시겠다고 해서 정말 고마워요."
+    },
+    {
+      "type": "text",
+      "text": "10월 10일 토요일 밤, Caleb은 Ashby Falls 외곽으로 야경 사진을 찍으러 나갔다가 돌아오지 않았어요. 그 뒤로 연락이 전혀 안 돼요."
+    },
+    {
+      "type": "image",
+      "color": "#2B3A35",
+      "symbol": "smartphone",
+      "caption": "폭포 근처 주차장 자갈 위에 엎어져 있는 Caleb의 휴대폰. 화면 한쪽 모서리가 깨져 있다."
+    },
+    {
+      "type": "text",
+      "text": "오늘 아침 폭포 근처 주차장에서 형의 휴대폰을 찾았어요. 배터리도 남아 있고 잠금도 안 걸려 있어요."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "경찰에는 신고했나요?",
+          "replies": [
+            "했죠. 성인이 연락 끊긴 지 이틀밖에 안 됐으니 일단 기다려 보라더군요."
+          ]
+        },
+        {
+          "text": "형이 혼자 촬영하러 자주 나가나요?",
+          "replies": [
+            "늘 그래요. 그래도 늦을 때면 꼭 엄마한테 문자를 했어요. 이번엔 아무 말도 없었어요."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "요 며칠 Caleb은 잔뜩 긴장해 있었고, 말을 하다 말고 멈추곤 했어요. 뭔가 알고 있었던 것 같아요."
+    },
+    {
+      "type": "text",
+      "text": "전 이런 일엔 영 소질이 없어요. 하지만 저 휴대폰 안에 형이 왜 사라졌는지 알려줄 뭔가가 분명 있을 거예요."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "휴대폰을 보여 주세요.",
+          "replies": [
+            "여기요. 제가 하나씩 질문할 테니, 그날 밤 무슨 일이 있었는지 같이 밝혀내요."
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "context": "Caleb의 캘린더에 그날 밤 촬영 일정이 적혀 있어요. 거기서부터 시작해요.",
+      "prompt": "10월 10일 토요일 밤, Caleb은 어디로 촬영하러 갔을까요?",
+      "accepted": [
+        "Larch Hill",
+        "Larch Hill 포도밭",
+        "라치 힐",
+        "라치힐",
+        "라치 힐 포도밭",
+        "포도밭",
+        "포도원",
+        "Larch Hill 포도원",
+        "Larch Hill vineyards",
+        "Larch Hill vineyard",
+        "the vineyards",
+        "vineyards",
+        "the vineyard",
+        "vineyard"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Ashby Falls",
+          "reply": "Ashby Falls는 맞는데, 정확히 어디죠?"
+        },
+        {
+          "answer": "Ashby",
+          "reply": "Ashby Falls는 맞는데, 정확히 어디죠?"
+        }
+      ],
+      "correctReply": "맞아요, Larch Hill 포도밭이에요. 안개가 내려앉을 때면 형이 자주 촬영하러 가던 곳이죠.",
+      "unlocks": {
+        "apps": [
+          "photos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Caleb은 모든 촬영을 캘린더에 기록해요. 10월 10일 토요일 밤을 보세요.",
+          "appId": "calendar"
+        },
+        {
+          "level": 2,
+          "text": "10월 10일 오후 7:00 – 오후 10:00 일정에 야간 촬영 장소가 적혀 있어요.",
+          "appId": "calendar",
+          "itemId": "e01"
+        },
+        {
+          "level": 3,
+          "text": "'야간 촬영' 일정의 장소는 Larch Hill 포도밭, 서쪽 출입문이에요.",
+          "appId": "calendar",
+          "itemId": "e01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "그날 밤 촬영은 취미가 아니었어요. Caleb은 의뢰인의 일을 맡았죠.",
+      "prompt": "그 촬영은 누구를 위한 것이었나요?",
+      "accepted": [
+        "Hannah Brooks",
+        "Hannah",
+        "Brooks",
+        "해나 브룩스",
+        "한나 브룩스",
+        "해나",
+        "한나",
+        "브룩스",
+        "Ms. Brooks",
+        "Miss Brooks",
+        "Ms Brooks"
+      ],
+      "nearMisses": [
+        {
+          "answer": "신부",
+          "reply": "네, 신부예요. 이름이 뭐죠?"
+        }
+      ],
+      "correctReply": "Hannah Brooks예요. 야간 웨딩 촬영, 딱 Caleb이 좋아하는 일이었죠.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "누군가 웨딩 촬영 시간과 계약금에 대해 Caleb에게 문자를 보냈어요.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "신부와의 대화를 읽어 보세요. 포도밭에서 만날 시간을 정했어요.",
+          "appId": "messages",
+          "itemId": "hannah"
+        },
+        {
+          "level": 3,
+          "text": "그날 밤 웨딩 촬영의 의뢰인은 Hannah Brooks예요.",
+          "appId": "messages",
+          "itemId": "hannah"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "context": "휴대폰에 이상한 음성 메시지가 몇 개 있어요. 그중 하나는 협박처럼 들려요.",
+      "prompt": "Caleb에게 메모리 카드를 지우라고 요구하는 음성 메시지를 남긴 사람은 누구죠?",
+      "accepted": [
+        "Russ Callaway",
+        "Russ",
+        "Callaway",
+        "러스 캘러웨이",
+        "러스",
+        "캘러웨이",
+        "Russell Callaway",
+        "러셀 캘러웨이",
+        "Mr. Callaway",
+        "Mr Callaway",
+        "Russell"
+      ],
+      "nearMisses": [
+        {
+          "answer": "산장 주인",
+          "reply": "역할은 맞아요. 이름이 뭐죠?"
+        }
+      ],
+      "correctReply": "Russ Callaway, Misthill Lodge의 주인이에요. 그 사람이 왜 형의 메모리 카드에 신경을 쓰는 걸까요?",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "10월 10일 밤에 남겨진 음성 메시지를 들어 보세요.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "오후 9:10에 남겨진 42초짜리 음성 메시지예요. 발신자가 첫 문장에서 자기 이름을 밝혀요.",
+          "appId": "voiceMemos",
+          "itemId": "r1"
+        },
+        {
+          "level": 3,
+          "text": "메모리 카드를 지우라고 요구한 사람은 Misthill Lodge의 주인 Russ Callaway예요.",
+          "appId": "voiceMemos",
+          "itemId": "r1"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "Caleb의 계좌에 하루도 안 되는 사이에 큰돈이 한 번 들어오고 한 번 나갔어요.",
+      "prompt": "Caleb이 돌려보낸 돈은 얼마인가요?",
+      "accepted": [
+        "4000",
+        "4,000",
+        "$4,000",
+        "4000달러",
+        "4,000달러",
+        "사천 달러",
+        "4천 달러",
+        "4천달러",
+        "4k",
+        "4.0k",
+        "$4k",
+        "four thousand",
+        "4000 dollars",
+        "4,000 dollars",
+        "4000 usd",
+        "four thousand dollars"
+      ],
+      "nearMisses": [
+        {
+          "answer": "4",
+          "reply": "거의 다 왔어요, 4 뭐죠?"
+        }
+      ],
+      "correctReply": "4,000달러요. 누군가 형의 입을 돈으로 막으려 했지만, Caleb은 거절했어요.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "은행 앱에서 10월 10일 밤의 거래 내역을 확인해 보세요.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "오후 8:58에 입금이 있고, 오후 9:31에 같은 사람에게 송금한 내역이 있어요.",
+          "appId": "bank",
+          "itemId": "t01"
+        },
+        {
+          "level": 3,
+          "text": "오후 9:31에 Russ Callaway에게 보낸 송금, 메모 '당신한테는 안 팝니다'가 Caleb이 돌려준 금액이에요: $4,000.",
+          "appId": "bank",
+          "itemId": "t01"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "돈을 돌려줬으니, 그 사진들은 어떻게 할 생각이었을까요?",
+      "prompt": "그는 사진을 누구에게 보낼 생각이었나요?",
+      "accepted": [
+        "Nina Okafor",
+        "Nina",
+        "Okafor",
+        "니나 오카포",
+        "니나",
+        "오카포",
+        "기자 니나",
+        "니나 기자",
+        "Ms. Okafor",
+        "Ms Okafor",
+        "the journalist Nina",
+        "reporter Nina"
+      ],
+      "nearMisses": [
+        {
+          "answer": "기자",
+          "reply": "네, 기자예요. 이름이 뭐죠?"
+        },
+        {
+          "answer": "신문기자",
+          "reply": "네, 기자예요. 이름이 뭐죠?"
+        }
+      ],
+      "correctReply": "Nina Okafor, Highland Courier 기자예요. Caleb은 모든 걸 세상에 알릴 생각이었어요.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Caleb은 한 기자와 메일을 주고받고 있었어요.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "'Re: Larch Hill 목재 트럭 사진' 메일을 보면 누가 사진을 기다리고 있었는지 알 수 있어요.",
+          "appId": "mail",
+          "itemId": "m2"
+        },
+        {
+          "level": 3,
+          "text": "사진을 기다리던 사람은 Highland Courier의 기자 Nina Okafor예요.",
+          "appId": "messages",
+          "itemId": "nina"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "Caleb은 그날 밤 Ashby Falls에 머물 생각이 없었어요. 집으로 가는 표를 예매해 뒀거든요.",
+      "prompt": "Caleb이 예매한 Kestrel City행 버스는 몇 시였나요?",
+      "accepted": [
+        "23:30",
+        "2330",
+        "오후 11:30",
+        "오후 11시 30분",
+        "밤 11시 30분",
+        "11시 30분",
+        "밤 11시 반",
+        "23시 30분",
+        "11:30 pm",
+        "11:30pm",
+        "1130pm",
+        "1130 pm",
+        "11.30 pm",
+        "11:30 p.m.",
+        "half past eleven",
+        "11 30 pm",
+        "23.30"
+      ],
+      "nearMisses": [
+        {
+          "answer": "11",
+          "reply": "거의 맞았어요, 분 단위까지 정확히요."
+        },
+        {
+          "answer": "오후 11시",
+          "reply": "거의 맞았어요, 분 단위까지 정확히요."
+        },
+        {
+          "answer": "밤 11시",
+          "reply": "거의 맞았어요, 분 단위까지 정확히요."
+        },
+        {
+          "answer": "23:00",
+          "reply": "거의 맞았어요, 분 단위까지 정확히요."
+        },
+        {
+          "answer": "오후 11:00",
+          "reply": "거의 맞았어요, 분 단위까지 정확히요."
+        },
+        {
+          "answer": "23",
+          "reply": "거의 맞았어요, 분 단위까지 정확히요."
+        }
+      ],
+      "correctReply": "Fernline Express 오후 11:30 차편이에요. 그런데 형은 그 버스를 타지 않았어요.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": [
+          {
+            "id": "messages.dale",
+            "label": "Dale Whitaker와의 대화"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "받은 메일함에서 전자 승차권을 찾아보세요.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Fernline Express에서 온 메일 제목에 출발 시간이 바로 나와 있어요.",
+          "appId": "mail",
+          "itemId": "m3"
+        },
+        {
+          "level": 3,
+          "text": "Kestrel City행 막차는 오후 11:30에 출발해요.",
+          "appId": "mail",
+          "itemId": "m3"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "잠긴 폴더 안에 멀리서 산장 뒤편을 향해 확대해 찍은 사진이 있어요.",
+      "prompt": "잠긴 폴더 속 확대 사진에서 트럭이 창고 안으로 싣고 들어가는 것은 무엇인가요?",
+      "accepted": [
+        "목재",
+        "나무",
+        "소나무",
+        "소나무 목재",
+        "원목",
+        "통나무",
+        "불법 목재",
+        "불법 벌목 소나무",
+        "wood",
+        "timber",
+        "lumber",
+        "pine",
+        "pine wood",
+        "pine timber",
+        "illegal timber",
+        "illegal wood",
+        "illegal pine",
+        "illegal pine timber",
+        "illegal pine wood",
+        "logs",
+        "pine logs",
+        "illegal logs"
+      ],
+      "nearMisses": [
+        {
+          "answer": "나무들",
+          "reply": "거의 맞았어요, 정확히 뭐죠?"
+        },
+        {
+          "answer": "수목",
+          "reply": "거의 맞았어요, 정확히 뭐죠?"
+        }
+      ],
+      "correctReply": "불법으로 벌목한 소나무예요. 그날 밤 Caleb이 우연히 찍게 된 게 바로 그거였어요.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "'중요한 파일' 메모에 파일 폴더 비밀번호가 무엇을 바탕으로 하는지 적혀 있어요.",
+          "appId": "notes",
+          "itemId": "n1"
+        },
+        {
+          "level": 2,
+          "text": "캘린더에 엄마 생일이 4월 7일로 되어 있으니, 비밀번호는 0407(월 + 일)이에요.",
+          "appId": "calendar",
+          "itemId": "e11"
+        },
+        {
+          "level": 3,
+          "text": "확대 사진 IMG_4467에는 소나무 목재를 실은 트럭이 후진해 창고로 들어가는 모습이 찍혀 있어요.",
+          "appId": "files",
+          "itemId": "d1"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "context": "오후 10:45에 누군가 Caleb과 주차장에서 만나기로 했어요. 한 명씩 용의선상에서 지워 봐요.",
+      "prompt": "공항에 있었기 때문에 오후 10:45에 주차장에 있을 수 없었던 여자는 누구죠?",
+      "accepted": [
+        "Vivian Shaw",
+        "Vivian",
+        "Viv",
+        "Shaw",
+        "비비안 쇼",
+        "비비안",
+        "쇼",
+        "Ms. Shaw",
+        "Ms Shaw"
+      ],
+      "nearMisses": [],
+      "correctReply": "Vivian은 공항에 있었어요. 탑승권에 시간이 분명히 찍혀 있죠. 그녀는 아니에요.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.2251",
+            "label": "오후 10:51 사진"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "그날 밤 Ashby Falls를 떠난 사람이 한 명 있어요. 누가 비행기 얘기를 문자로 했는지 보세요.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Vivian Shaw와의 대화에 오후 10:20에 보낸 탑승권 사진이 있어요.",
+          "appId": "messages",
+          "itemId": "vivian"
+        },
+        {
+          "level": 3,
+          "text": "오후 10:45에 Vivian Shaw는 Ashby Falls 지역 공항에 있었으니, 주차장에 있을 수 없었어요.",
+          "appId": "messages",
+          "itemId": "vivian"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "context": "방금 새 사진이 나타났다. 오후 10시 51분에 찍힌 사진이다. 휴대폰에 남은 마지막 사진이다.",
+      "prompt": "오후 10시 51분에 찍힌 마지막 사진 속 차량은 누구의 것인가?",
+      "accepted": [
+        "Russ Callaway",
+        "Russ",
+        "Callaway",
+        "Misthill Lodge",
+        "Misthill",
+        "러스 캘러웨이",
+        "로지",
+        "Misthill Lodge 픽업트럭",
+        "Mr. Callaway",
+        "Mist Hill Lodge",
+        "Mist Hill",
+        "the lodge",
+        "Misthill Lodge pickup"
+      ],
+      "nearMisses": [
+        {
+          "answer": "트럭",
+          "reply": "차종은 맞다. 그런데 누구의 차일까?"
+        },
+        {
+          "answer": "픽업",
+          "reply": "차종은 맞다. 그런데 누구의 차일까?"
+        },
+        {
+          "answer": "픽업트럭",
+          "reply": "차종은 맞다. 그런데 누구의 차일까?"
+        }
+      ],
+      "correctReply": "Misthill Lodge 로고가 박힌 픽업트럭. Russ Callaway의 차다.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "휴대폰의 마지막 사진은 오후 10시 51분에 찍혔다.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "픽업트럭 문에 있는 로고를 자세히 살펴보자.",
+          "appId": "photos",
+          "itemId": "2251"
+        },
+        {
+          "level": 3,
+          "text": "언덕과 안개 로고는 Russ Callaway의 Misthill Lodge 것이다.",
+          "appId": "photos",
+          "itemId": "2251"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "그건 아니다. 앱들을 다시 살펴보자.",
+    "그게 아니다. 단서는 휴대폰의 다른 곳에 있을지도 모른다.",
+    "맞지 않는다. 모든 걸 한 번 더 읽어 보자.",
+    "아닌 것 같다. 타임라인을 대조해 보자."
+  ],
+  "finalePrompt": "이제 됐다. 배후의 인물을 지목할 시간이다.",
+  "phone": {
+    "ownerName": "Caleb",
+    "clock": "22:58",
+    "wallpaperColor": "#141A24",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#33463C",
+        "symbol": "mountain.2.fill",
+        "caption": "안개가 내려앉는 Larch Hill 포도밭. Caleb이 위젯 배경으로 설정한 사진"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 10,
+        "markedDays": [
+          10
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "메시지",
+        "symbol": "message.fill",
+        "color": "#2F7BF6",
+        "unlockedAtStart": true,
+        "emptyMessage": "메시지 없음",
+        "placeholderCaption": "Caleb의 휴대폰 속 대화",
+        "badgeCount": 2
+      },
+      {
+        "id": "photos",
+        "name": "사진",
+        "symbol": "photo.fill",
+        "color": "#F2C94C",
+        "unlockedAtStart": false,
+        "emptyMessage": "아직 사진 없음",
+        "placeholderCaption": "Ashby Falls의 야경 사진 보관함",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "메모",
+        "symbol": "note.text",
+        "color": "#E8B931",
+        "unlockedAtStart": true,
+        "emptyMessage": "메모 없음",
+        "placeholderCaption": "Caleb의 작업 노트",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "음성 메모",
+        "symbol": "mic.fill",
+        "color": "#F0544F",
+        "unlockedAtStart": false,
+        "emptyMessage": "녹음 없음",
+        "placeholderCaption": "음성사서함과 음성 녹음",
+        "badgeCount": 0
+      },
+      {
+        "id": "bank",
+        "name": "은행",
+        "symbol": "building.columns.fill",
+        "color": "#D8B56A",
+        "unlockedAtStart": false,
+        "emptyMessage": "거래 내역 없음",
+        "placeholderCaption": "계좌 및 거래 내역",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "메일",
+        "symbol": "envelope.fill",
+        "color": "#3D9BF0",
+        "unlockedAtStart": false,
+        "emptyMessage": "메일 없음",
+        "placeholderCaption": "Caleb의 받은편지함",
+        "badgeCount": 3
+      },
+      {
+        "id": "calendar",
+        "name": "캘린더",
+        "symbol": "calendar",
+        "color": "#E5484D",
+        "unlockedAtStart": true,
+        "emptyMessage": "일정 없음",
+        "placeholderCaption": "10월 일정",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "파일",
+        "symbol": "folder.fill",
+        "color": "#4FA3F7",
+        "unlockedAtStart": false,
+        "emptyMessage": "폴더가 비어 있음",
+        "placeholderCaption": "잠긴 문서 폴더",
+        "badgeCount": 0
+      }
+    ],
+    "today": "2026-10-10"
+  },
+  "messages": [
+    {
+      "id": "dale",
+      "name": "Dale Whitaker",
+      "color": "#7A5AF8",
+      "unread": true,
+      "availableAfterQuestion": 6,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-10-09T20:15",
+          "text": "안녕하세요 Caleb 씨, 내일 밤 11시 30분 Fernline 버스 기사 Dale입니다. 회사에서 혼자 타시는 게 맞는지 확인해 달라고 해서요. 좌석 A07 맞죠?"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-09T20:22",
+          "text": "네, 저 혼자고 좌석 A07이에요. 카메라 가방이 좀 큽니다."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-09T20:24",
+          "text": "괜찮습니다, 짐칸에 자리 비워 둘게요."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T22:40",
+          "text": "버스는 밤 11시 30분에 Fernline Station에서 출발합니다. 15분 일찍 와 주세요."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T22:47",
+          "text": "방금 폭포 옆 주차장을 지나가는데 불 끈 픽업트럭이 서 있더라고요. 문에 언덕이랑 안개 로고가 있던데. 거기 계세요?"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T22:56",
+          "text": "Caleb 씨, 전화가 안 되네요. 버스 시간 맞춰 오실 수 있어요?"
+        }
+      ]
+    },
+    {
+      "id": "hannah",
+      "name": "Hannah Brooks",
+      "color": "#D9467A",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-10-02T10:00",
+          "text": "안녕하세요 Caleb 씨, Hannah예요. Larch Hill 포도밭에서 야간 웨딩 촬영을 예약하고 싶은데요, 10월 10일 토요일 밤 괜찮으세요?"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-02T10:30",
+          "text": "네, 가능해요. 계약금 30% 먼저 받고, 잔금은 사진 전달할 때 받습니다."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-05T14:12",
+          "text": "계약금은 좀 늦게 보낼게요, 이번 주가 너무 정신없어서요."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-08T10:02",
+          "text": "계약금 보냈어요. 이게 입을 드레스예요.",
+          "image": {
+            "color": "#4A3440",
+            "symbol": "tshirt.fill",
+            "caption": "호텔 방 옷걸이에 걸린 긴소매 흰색 레이스 웨딩드레스 사진"
+          }
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T18:50",
+          "text": "저희 포도밭 도착했어요, 오셨어요?"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-10T19:02",
+          "text": "왔어요, 언덕 서쪽 끝에서 조명 세팅 중이에요."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T22:02",
+          "text": "정말 감사해요! 잔금은 나중에 보낼게요 🙏"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-10T22:31",
+          "text": "알겠어요. 사진은 다음 주에 메일로 보낼게요. 저는 오늘 밤 Kestrel City로 돌아가요."
+        }
+      ]
+    },
+    {
+      "id": "vivian",
+      "name": "Vivian Shaw",
+      "color": "#2BA889",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-10-03T19:20",
+          "text": "내 회색 울 재킷 아직 갖고 있어? 떠나기 전에 돌려받아야 해."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-03T19:45",
+          "text": "있어. 언제 가지러 올래?"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-04T08:02",
+          "text": "됐어, 친구한테 가져다 달라고 할게. 우리 다시 안 만나는 게 낫겠어."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-10T18:30",
+          "text": "정말 Port Calder로 가는 거야?"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T18:41",
+          "text": "응, 오늘 밤 비행기. 거기서 새 일 시작해."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T22:20",
+          "image": {
+            "color": "#2E3A4F",
+            "symbol": "airplane.departure",
+            "caption": "Vivian Shaw의 탑승권: Ashby Falls Regional → Port Calder, 3번 게이트, 탑승 시각 오후 10시 20분, 2026년 10월 10일"
+          }
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T22:21",
+          "text": "비행기 탔어. 몸 잘 챙겨."
+        }
+      ]
+    },
+    {
+      "id": "russ",
+      "name": "Russ Callaway",
+      "color": "#C9822B",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-10-08T09:12",
+          "text": "안녕하세요 Caleb 씨. Misthill Lodge 주인 Russ입니다. 홍보용 사진이 좀 필요한데, 맡아 주시겠습니까?"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-08T09:40",
+          "text": "안녕하세요. 토요일 밤에 포도밭에서 웨딩 촬영이 있고, 끝나면 바로 Kestrel City로 돌아갑니다."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T21:05",
+          "text": "오늘 밤 우리 집 뒤 포도밭에서 촬영하시죠? 망원 렌즈가 참 길더군요."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T21:12",
+          "text": "방금 메시지 남겼습니다. 들어 보세요."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-10T21:32",
+          "text": "돈은 돌려보냈습니다. 사진은 안 팝니다."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T22:05",
+          "text": "고집이 너무 세시군. 밤 10시 45분에 폭포 옆 주차장에서 봅시다. 메모리 카드 넘기면 없던 일로 하죠."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-10T22:09",
+          "text": "버스 타러 가기 전까지 15분밖에 없습니다."
+        }
+      ]
+    },
+    {
+      "id": "nina",
+      "name": "Nina Okafor",
+      "color": "#3D7FD9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "me",
+          "time": "2026-10-09T16:20",
+          "text": "Nina 씨, 사진작가 Caleb입니다. 관심 가지실 만한 사진이 있어요. Larch Hill 목재에 관한 겁니다."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-09T16:45",
+          "text": "메일 읽었어요. 편집국 주소로 보내 주세요. 원본은 문자로 보내지 마시고요."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-10T21:40",
+          "text": "오늘 밤 Kestrel City로 돌아가서 월요일에 원본 메모리 카드를 편집국에 가져갈게요."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T21:48",
+          "text": "알겠어요. 조심하세요, Caleb 씨. 무슨 일 생기면 바로 전화 주세요."
+        }
+      ]
+    },
+    {
+      "id": "fernlineCoach",
+      "name": "Fernline Express",
+      "color": "#5B6B7F",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-10-06T15:02",
+          "text": "FERNLINE EXPRESS: CALEB MARSH 승객님, 2026년 10월 10일 오후 11시 30분 Ashby Falls - Kestrel City 승차권이 예매되었습니다. 좌석 A07. 승차권 코드 FE-231010."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T20:00",
+          "text": "FERNLINE EXPRESS: 버스는 오후 11시 30분 Fernline Station(12 Alder Street)에서 출발합니다. 15분 일찍 도착해 주세요."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-10T20:05",
+          "text": "네"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T20:06",
+          "text": "자동 발송 메시지입니다. 회신하지 마십시오."
+        }
+      ]
+    },
+    {
+      "id": "me",
+      "name": "엄마",
+      "color": "#B4513F",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-10-01T07:30",
+          "text": "아침은 먹었니? 요즘 Ashby Falls 춥다더라, 옷 따뜻하게 입어."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-01T12:10",
+          "text": "먹었어요, 엄마. 저 괜찮아요."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-07T20:00",
+          "text": "다음 달이 할아버지 기일이라 가족끼리 저녁 먹기로 했어. 하루 일찍 집에 올 수 있게 해 봐, 알았지? Theo한테도 말했는데 자꾸 미루네. 네가 형이니까 엄마 대신 좀 챙겨 줘. 그리고 맨날 밤늦게까지 사진 찍지 좀 마, 안 그래도 눈 나빠지는데. 멀리 가면 엄마 안심하게 문자 해, 알았지?"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-07T20:15",
+          "text": "네, 기억하고 있어요. 토요일 촬영 끝나면 바로 Kestrel City로 돌아갈게요."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T17:00",
+          "text": "도착하면 문자 해, 알았지."
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "p01",
+      "fileName": "IMG_4310.HEIC",
+      "takenAt": "2026-10-01T06:12",
+      "location": "Ashby Falls, Pinewater Lake",
+      "color": "#2F4A5A",
+      "symbol": "water.waves",
+      "caption": "호수 위 아침 안개",
+      "description": "옅은 안개에 덮인 호수 수면, 물에 비친 소나무 행렬, 선착장에 묶인 작은 나무 보트."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_4318.HEIC",
+      "takenAt": "2026-10-03T07:40",
+      "location": "Ashby Falls 파머스 마켓",
+      "color": "#5A3E2F",
+      "symbol": "cup.and.saucer.fill",
+      "caption": "시장에서 마신 커피",
+      "description": "피크닉 테이블 위 따뜻한 라테 종이컵, 뒤로 아침 농산물 노점들."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_4322.HEIC",
+      "takenAt": "2026-10-03T16:20",
+      "color": "#3B3B48",
+      "symbol": "camera.fill",
+      "caption": "새로 빌린 망원 렌즈",
+      "description": "나무 테이블 위 70–200 mm 망원 렌즈, 옆에 렌즈 케이스와 대여 계약서."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_4323.HEIC",
+      "takenAt": "2026-10-03T16:25",
+      "location": "Ashby Falls",
+      "color": "#44403A",
+      "symbol": "doc.text.fill",
+      "caption": "렌즈 대여 계약서",
+      "description": "Ashby Lens Rental의 망원 렌즈 대여 계약서 첫 페이지, 반납 기한 10월 12일."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_4340.HEIC",
+      "takenAt": "2026-10-05T10:05",
+      "location": "Larch Hill 포도밭",
+      "color": "#33463C",
+      "symbol": "leaf.fill",
+      "caption": "포도밭 사전 답사",
+      "description": "언덕을 따라 늘어선 포도나무 줄. 멀리 소나무 줄 너머로 커다란 창고의 양철 지붕이 보인다."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_4341.HEIC",
+      "takenAt": "2026-10-05T10:30",
+      "location": "Larch Hill 포도밭",
+      "color": "#2E3B33",
+      "symbol": "map.fill",
+      "caption": "촬영 구도 계획",
+      "description": "언덕 서쪽 끝에서 본 풍경. 조명 놓을 위치와 달이 뜨는 방향을 표시해 두었다."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_4344.HEIC",
+      "takenAt": "2026-10-05T11:00",
+      "location": "Larch Hill, Misthill Lodge",
+      "color": "#3A2F2A",
+      "symbol": "house.fill",
+      "caption": "Misthill Lodge 정문",
+      "description": "언덕과 안개가 그려진 간판이 달린 Misthill Lodge의 나무 정문. 그 뒤로 흙길이 창고까지 이어진다."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_4360.HEIC",
+      "takenAt": "2026-10-08T14:00",
+      "color": "#4A3A2A",
+      "symbol": "person.2.fill",
+      "caption": "Hannah에게 보낸 샘플 사진",
+      "description": "해 질 녘 포도밭 사이에 서 있는 커플의 샘플 사진. Hannah가 스타일을 고를 수 있도록 보낸 것이다."
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_4362.HEIC",
+      "takenAt": "2026-10-08T14:05",
+      "location": "Ashby Falls",
+      "color": "#3E3550",
+      "symbol": "sparkles",
+      "caption": "LED 조명 테스트",
+      "description": "게스트하우스 마당에 테스트로 설치한 LED 조명 두 개. 벽에 따뜻한 빛이 비친다."
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_4371.HEIC",
+      "takenAt": "2026-10-09T17:30",
+      "location": "Fernline 정류장, Ashby Falls",
+      "color": "#2F3E4F",
+      "symbol": "bus.fill",
+      "caption": "정류장 시간표",
+      "description": "Fernline 정류장의 시간표 게시판. 오후 11시 30분 Ashby Falls – Kestrel City 노선에 빨간 펜으로 동그라미가 쳐져 있다."
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_4372.HEIC",
+      "takenAt": "2026-10-09T18:10",
+      "location": "Ashby Falls",
+      "color": "#3A3A3A",
+      "symbol": "ticket.fill",
+      "caption": "막차 버스표",
+      "description": "출력한 Fernline Express 승차권: Ashby Falls → Kestrel City, 10월 10일 오후 11시 30분, 좌석 A07.",
+      "imageFile": "IMG_4372.jpg"
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_4401.HEIC",
+      "takenAt": "2026-10-10T19:05",
+      "location": "Larch Hill 포도밭",
+      "color": "#2C3A2E",
+      "symbol": "moon.stars.fill",
+      "caption": "포도밭에서 조명 설치",
+      "description": "포도밭 위로 막 떠오른 달. 포도나무 줄 끝에 LED 조명 두 개가 이미 설치되어 있다."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_4430.HEIC",
+      "takenAt": "2026-10-10T19:48",
+      "location": "Larch Hill 포도밭",
+      "color": "#3A2E3A",
+      "symbol": "heart.fill",
+      "caption": "달빛 아래 신랑 신부",
+      "description": "포도나무 두 줄 사이에 선 Hannah Brooks와 신랑. 왼쪽에서 빛이 비친다."
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_4467.HEIC",
+      "takenAt": "2026-10-10T20:37",
+      "location": "Larch Hill 포도밭",
+      "color": "#2A3340",
+      "symbol": "truck.box.fill",
+      "caption": "프레임 끝에 걸린 트럭",
+      "description": "망원 렌즈로 찍은 야간 사진: 프레임 오른쪽 끝에서 방수포를 덮은 트럭이 전조등을 끈 채 산장 뒤 창고 쪽으로 움직이고 있다.",
+      "imageFile": "IMG_4467.jpg"
+    },
+    {
+      "id": "p15",
+      "fileName": "IMG_4469.HEIC",
+      "takenAt": "2026-10-10T20:41",
+      "location": "Larch Hill 포도밭",
+      "color": "#2A2F3A",
+      "symbol": "viewfinder",
+      "caption": "창고 문 다시 찍기",
+      "description": "산장 뒤 창고 문이 살짝 열려 있고 안쪽에 손전등 불빛이 보인다. 사진이 약간 흔들렸다."
+    },
+    {
+      "id": "p16",
+      "fileName": "IMG_4475.PNG",
+      "takenAt": "2026-10-10T21:20",
+      "color": "#3A3030",
+      "symbol": "phone.down.fill",
+      "caption": "부재중 전화 스크린샷",
+      "description": "스크린샷: 오후 9시 8분부터 9시 10분 사이 \"Russ Callaway – 부재중 전화 3통\"."
+    },
+    {
+      "id": "p17",
+      "fileName": "IMG_4478.HEIC",
+      "takenAt": "2026-10-10T22:38",
+      "location": "폭포 길, Ashby Falls",
+      "color": "#23303A",
+      "symbol": "road.lanes",
+      "caption": "폭포로 내려가는 길",
+      "description": "폭포 옆 주차장으로 이어지는 어둡고 가파른 내리막길. 멀리 노란 가로등 하나만 켜져 있다."
+    },
+    {
+      "id": "2251",
+      "fileName": "IMG_4480.HEIC",
+      "takenAt": "2026-10-10T22:51",
+      "location": "폭포 주차장, Ashby Falls",
+      "color": "#2B2B33",
+      "symbol": "car.side.fill",
+      "caption": "밤의 픽업트럭",
+      "description": "밤에 급하게 찍은 흐릿한 사진: 문에 Misthill Lodge의 언덕과 안개 로고가 있는 어두운 색 픽업트럭. 전조등이 렌즈를 정면으로 비추고 있다.",
+      "availableAfterQuestion": 8,
+      "imageFile": "IMG_4480.jpg"
+    }
+  ],
+  "videos": [
+    {
+      "id": "v01",
+      "fileName": "IMG_4468.MOV",
+      "videoFile": "IMG_4468.mp4",
+      "posterFile": "IMG_4468_poster.jpg",
+      "recordedAt": "2026-10-10T20:39",
+      "durationSec": 6,
+      "location": "Larch Hill 포도밭",
+      "caption": "창고로 들어가는 트럭 촬영",
+      "description": "6초짜리 망원 영상: 방수포를 덮은 트럭이 전조등을 끈 채 포도밭을 가로질러 \"WAREHOUSE · MISTHILL LODGE\"라는 간판이 붙은 창고로 향한다.",
+      "color": "#2A3340",
+      "symbol": "video.fill"
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "중요한 파일",
+      "modifiedAt": "2026-10-09T23:10",
+      "body": "원본 사진을 파일 폴더로 옮기고 잠가 뒀다.\n비밀번호는 엄마 생일(월 + 일).\n\n- 클라우드에 저장하지 말 것\n- 두 번째 사본: 카메라 가방 속 메모리 카드 3번"
+    },
+    {
+      "id": "n2",
+      "title": "",
+      "modifiedAt": "2026-10-10T20:45",
+      "body": "오후 8시 37분, 트럭이 전조등을 끄고 달려서 Misthill Lodge 뒤 창고로 들어감.\n번호판은 방수포로 가려져 있음.\nNina한테 신고한 사람이 있는지 물어볼 것."
+    },
+    {
+      "id": "n3",
+      "title": "Hannah Brooks 웨딩 촬영 일정",
+      "modifiedAt": "2026-10-08T21:00",
+      "body": "10월 10일 토요일, 오후 7:00–10:00\nLarch Hill 포도밭, 서쪽 문\n\n- LED 조명 2개 + 예비 배터리\n- 원거리 촬영용 망원 70–200\n- 잔금 70% 미수 ($1,680)"
+    },
+    {
+      "id": "n4",
+      "title": "Kestrel City로 챙겨 갈 물건 목록",
+      "modifiedAt": "2026-10-09T08:30",
+      "body": "- 카메라 바디 + 렌즈 3개\n- 메모리 카드 4개\n- 울 재킷 (Viv한테 돌려줄까?)\n- 충전기, 케이블, 하드 드라이브"
+    },
+    {
+      "id": "n5",
+      "title": "10월 지출",
+      "modifiedAt": "2026-10-06T15:10",
+      "body": "망원 렌즈 대여: $180\n오후 11시 30분 버스표: $38\n주유: $45\nTheo 학비 송금: $300"
+    },
+    {
+      "id": "n6",
+      "title": "안개 사진 시리즈 아이디어",
+      "modifiedAt": "2026-10-03T22:20",
+      "body": "안개가 아직 짙은 오전 5:30–6:15에 촬영.\n- Pinewater 호수\n- Larch Hill 포도밭\n- 폭포로 내려가는 길의 소나무 숲"
+    },
+    {
+      "id": "n7",
+      "title": "기억해 둘 전화번호",
+      "modifiedAt": "2026-10-02T09:00",
+      "body": "Nina (Highland Courier): (555) 012-0145\nFernline Express: (555) 013-8221\nTheo: (555) 011-0212"
+    },
+    {
+      "id": "n8",
+      "title": "엄마 선물",
+      "modifiedAt": "2026-03-28T19:00",
+      "body": "엄마는 흰 호접란을 좋아하심.\n케이크는 Willow Street 단골 가게에서, 2일 전에 주문.\n아침에 엄마한테 전화하는 거 잊지 말기."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Ashby Federal",
+      "address": "alerts@ashbyfederal.example",
+      "to": "caleb.marsh.photo@postbox.example",
+      "subject": "계좌 잔액 변동 •••• 2210",
+      "time": "2026-10-10T21:33",
+      "unread": true,
+      "attachments": [],
+      "body": "CALEB MARSH 고객님께,\n\n2026년 10월 10일 오후 9시 31분, 계좌 •••• 2210에서 -$4,000의 변동이 있었습니다.\n메모: 너한테 안 팔아\n받는 분: RUSS CALLAWAY\n\n현재 잔액: $2,845\n\n본 메일은 자동 발송 메일이므로 회신하지 마십시오."
+    },
+    {
+      "id": "m2",
+      "from": "Nina Okafor",
+      "address": "nina.okafor@highlandcourier.example",
+      "to": "caleb.marsh.photo@postbox.example",
+      "subject": "Re: Larch Hill 목재 트럭 사진",
+      "time": "2026-10-09T15:30",
+      "unread": true,
+      "attachments": [],
+      "body": "Caleb 씨,\n\n보내 주신 미리보기 사진 확인했어요. 말씀하신 대로라면 이건 큰 건이에요. 소나무 목재가 Misthill Lodge 뒤 창고로 밀반입되고 있다는 거니까요.\n\n원본 메모리 카드는 아주 조심해서 보관하시고, 원본은 절대 인터넷으로 보내지 마세요. Kestrel City에 돌아오시면 곧장 편집국으로 가져와 주세요.\n\nNina\nHighland Courier 기자"
+    },
+    {
+      "id": "m3",
+      "from": "Fernline Express",
+      "address": "tickets@fernlineexpress.example",
+      "to": "caleb.marsh.photo@postbox.example",
+      "subject": "전자 승차권: Fernline Express 10월 10일 오후 11:30",
+      "time": "2026-10-06T15:00",
+      "unread": true,
+      "attachments": [
+        {
+          "name": "Ticket-FE-231010.pdf",
+          "type": "pdf"
+        }
+      ],
+      "body": "CALEB MARSH 고객님께,\n\n예매해 주셔서 감사합니다.\n\n노선: Ashby Falls → Kestrel City\n출발 시각: 2026년 10월 10일 토요일 오후 11시 30분\n정류장: Fernline 정류장, 12 Alder Street\n좌석: A07\n요금: $38\n승차권 코드: FE-231010\n\n출발 15분 전까지 도착해 주십시오."
+    },
+    {
+      "id": "m4",
+      "from": "Highland Courier 편집국",
+      "address": "newsroom@highlandcourier.example",
+      "to": "caleb.marsh.photo@postbox.example",
+      "subject": "제보가 접수되었습니다",
+      "time": "2026-10-08T18:02",
+      "unread": false,
+      "attachments": [],
+      "body": "안녕하세요.\n\nLarch Hill 지역의 목재 운송 활동에 관한 귀하의 제보가 편집국에 접수되었습니다. 환경 분야를 담당하는 Nina Okafor 기자에게 전달되었습니다.\n\nHighland Courier 편집부 드림"
+    },
+    {
+      "id": "m5",
+      "from": "Hannah Brooks",
+      "address": "hannah.brooks.wedding@postbox.example",
+      "to": "caleb.marsh.photo@postbox.example",
+      "subject": "야간 촬영 의상 아이디어",
+      "time": "2026-10-07T21:15",
+      "unread": false,
+      "attachments": [
+        {
+          "name": "wedding-moodboard.jpg",
+          "type": "image"
+        },
+        {
+          "name": "schedule-10-10.docx",
+          "type": "text"
+        }
+      ],
+      "body": "Caleb 씨,\n\n의상 무드보드랑 토요일 밤 일정표 보내 드려요. 저희는 오후 6시 45분에 포도밭에 도착할 거예요.\n\n계약금은 이번 주 안에 이체할게요.\n\nHannah"
+    },
+    {
+      "id": "m6",
+      "from": "Ashby Lens Rental",
+      "address": "hello@ashbylens.example",
+      "to": "caleb.marsh.photo@postbox.example",
+      "subject": "70–200 망원 렌즈 대여 계약서",
+      "time": "2026-10-03T09:00",
+      "unread": false,
+      "attachments": [
+        {
+          "name": "Telephoto-Rental-Contract.pdf",
+          "type": "pdf"
+        }
+      ],
+      "body": "Caleb 님, 안녕하세요.\n\n2026년 10월 3일부터 10월 12일까지의 70–200 mm 렌즈 대여 계약서를 첨부해 드립니다. 대여료 $180는 결제 완료되었습니다.\n\n저희 가게를 이용해 주셔서 감사합니다."
+    }
+  ],
+  "bank": {
+    "bankName": "Ashby Federal",
+    "accountName": "입출금 계좌",
+    "accountNumber": "2210",
+    "balance": 2845,
+    "transactions": [
+      {
+        "id": "t01",
+        "direction": "out",
+        "counterparty": "RUSS CALLAWAY",
+        "memo": "너한테 안 팔아",
+        "amount": -4000,
+        "date": "2026-10-10T21:31",
+        "status": "completed"
+      },
+      {
+        "id": "t02",
+        "direction": "in",
+        "counterparty": "RUSS CALLAWAY",
+        "memo": "메모리 카드 되사는 값",
+        "amount": 4000,
+        "date": "2026-10-10T20:58",
+        "status": "completed"
+      },
+      {
+        "id": "t03",
+        "direction": "out",
+        "counterparty": "LARCH HILL DINER",
+        "amount": -11,
+        "date": "2026-10-10T12:05",
+        "status": "completed"
+      },
+      {
+        "id": "t04",
+        "direction": "out",
+        "counterparty": "ASHBY LENS RENTAL",
+        "memo": "렌즈 대여 2일 연장",
+        "amount": -40,
+        "date": "2026-10-09T19:40",
+        "status": "declined"
+      },
+      {
+        "id": "t05",
+        "direction": "out",
+        "counterparty": "PINE & MAIN 편의점",
+        "memo": "AA 건전지, 생수",
+        "amount": -17,
+        "date": "2026-10-09T08:15",
+        "status": "completed"
+      },
+      {
+        "id": "t06",
+        "direction": "in",
+        "counterparty": "HANNAH BROOKS",
+        "memo": "웨딩 촬영 계약금 30%",
+        "amount": 720,
+        "date": "2026-10-08T10:00",
+        "status": "completed"
+      },
+      {
+        "id": "t07",
+        "direction": "out",
+        "counterparty": "THEO MARSH",
+        "memo": "학비 보낸다",
+        "amount": -300,
+        "date": "2026-10-07T22:10",
+        "status": "completed"
+      },
+      {
+        "id": "t08",
+        "direction": "out",
+        "counterparty": "FERNLINE EXPRESS",
+        "memo": "승차권 FE-231010",
+        "amount": -38,
+        "date": "2026-10-06T15:00",
+        "status": "completed"
+      },
+      {
+        "id": "t09",
+        "direction": "out",
+        "counterparty": "LARCH HILL 주유소",
+        "memo": "주유",
+        "amount": -45,
+        "date": "2026-10-05T09:30",
+        "status": "completed"
+      },
+      {
+        "id": "t10",
+        "direction": "in",
+        "counterparty": "BRIGHT DAY EVENTS",
+        "memo": "행사 사진 세트 대금",
+        "amount": 900,
+        "date": "2026-10-04T18:00",
+        "status": "completed"
+      },
+      {
+        "id": "t11",
+        "direction": "out",
+        "counterparty": "ASHBY LENS RENTAL",
+        "memo": "70-200 망원 렌즈 대여",
+        "amount": -180,
+        "date": "2026-10-03T09:05",
+        "status": "completed"
+      },
+      {
+        "id": "t12",
+        "direction": "out",
+        "counterparty": "NORTHLINE MOBILE",
+        "memo": "휴대폰 요금 충전",
+        "amount": -25,
+        "date": "2026-10-02T20:00",
+        "status": "completed"
+      },
+      {
+        "id": "t13",
+        "direction": "out",
+        "counterparty": "서비스 수수료",
+        "amount": -2,
+        "date": "2026-10-01T23:59",
+        "status": "completed"
+      },
+      {
+        "id": "t14",
+        "direction": "in",
+        "counterparty": "HIGHLAND COURIER",
+        "memo": "9월 사진 촬영비",
+        "amount": 560,
+        "date": "2026-10-01T07:45",
+        "status": "completed"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e01",
+      "title": "야간 촬영: Larch Hill 포도밭",
+      "start": "2026-10-10T19:00",
+      "end": "2026-10-10T22:00",
+      "allDay": false,
+      "location": "Larch Hill 포도밭, 서쪽 문",
+      "note": "Hannah Brooks 웨딩 사진. 70–200 망원 렌즈와 LED 조명 2개 챙길 것. 버스 타려면 오후 10시 전에 끝내기.",
+      "color": "#4CC38A"
+    },
+    {
+      "id": "e02",
+      "title": "R. 만나기",
+      "start": "2026-10-10T22:45",
+      "end": "2026-10-10T23:00",
+      "allDay": false,
+      "location": "폭포 근처 주차장",
+      "note": "얘기하자고 함. 원본 메모리 카드는 절대 가져가지 말 것.",
+      "color": "#E5484D"
+    },
+    {
+      "id": "e03",
+      "title": "Kestrel City행 버스",
+      "start": "2026-10-10T23:30",
+      "end": "2026-10-11T05:30",
+      "allDay": false,
+      "location": "Fernline 정류장, 12 Alder Street",
+      "note": "Fernline Express, 좌석 A07. 오후 11시 15분 전까지 도착.",
+      "color": "#2F7BF6"
+    },
+    {
+      "id": "e04",
+      "title": "Nina에게 미리보기 사진 보내기",
+      "start": "2026-10-09T15:00",
+      "end": "2026-10-09T15:30",
+      "allDay": false,
+      "note": "저해상도 사진 3장만 보낼 것. 원본은 편집국으로 가져가기.",
+      "color": "#F5B83D"
+    },
+    {
+      "id": "e05",
+      "title": "Hannah에게 계약금 보내라고 알려주기",
+      "start": "2026-10-08",
+      "allDay": true,
+      "color": "#D9467A"
+    },
+    {
+      "id": "e06",
+      "title": "포도밭 답사",
+      "start": "2026-10-05T09:00",
+      "end": "2026-10-05T11:30",
+      "allDay": false,
+      "location": "Larch Hill",
+      "note": "달이 들어오는 촬영 각도 찾기. Misthill Lodge 뒤쪽 진입로 물어보기.",
+      "color": "#4CC38A"
+    },
+    {
+      "id": "e07",
+      "title": "망원 렌즈 대여",
+      "start": "2026-10-03T09:00",
+      "end": "2026-10-03T09:30",
+      "allDay": false,
+      "location": "Ashby 렌즈 대여점, Granite 거리",
+      "color": "#A1A1AA"
+    },
+    {
+      "id": "e08",
+      "title": "망원 렌즈 반납",
+      "start": "2026-10-12T10:00",
+      "end": "2026-10-12T10:30",
+      "allDay": false,
+      "location": "Ashby Lens Rental (택배로 발송)",
+      "color": "#A1A1AA"
+    },
+    {
+      "id": "e09",
+      "title": "Highland Courier 편집국 회의",
+      "start": "2026-10-12T14:00",
+      "end": "2026-10-12T15:00",
+      "allDay": false,
+      "location": "편집국, Midtown, Kestrel City",
+      "note": "메모리 카드 #3 (원본) 챙기기. Nina 만나기.",
+      "color": "#F5B83D"
+    },
+    {
+      "id": "e10",
+      "title": "할아버지 추모 저녁 식사",
+      "start": "2026-11-15",
+      "allDay": true,
+      "location": "외갓집, Alder Creek",
+      "note": "하루 일찍 집에 가기. Theo한테 알려주기.",
+      "color": "#8E6FD8"
+    },
+    {
+      "id": "e11",
+      "title": "엄마 생신 🎂",
+      "start": "2026-04-07",
+      "allDay": true,
+      "location": "집, Kestrel City",
+      "note": "흰색 호접란 주문하기. 아침에 엄마한테 전화하기.",
+      "color": "#E5484D"
+    },
+    {
+      "id": "e12",
+      "title": "Theo 생일",
+      "start": "2026-02-14",
+      "allDay": true,
+      "note": "그 오래된 필름 카메라 선물하기.",
+      "color": "#2BA889"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r1",
+      "kind": "voicemail",
+      "caller": "Russ Callaway",
+      "recordedAt": "2026-10-10T21:10",
+      "durationSec": 42,
+      "transcript": [
+        {
+          "t": 0,
+          "speaker": "Russ",
+          "text": "Caleb, 나 Russ야."
+        },
+        {
+          "t": 4,
+          "speaker": "Russ",
+          "text": "오늘 밤 네가 우리 집 뒤에서 뭘 찍었는지 다 알아."
+        },
+        {
+          "t": 11,
+          "speaker": "Russ",
+          "text": "메모리 카드 지워. 전부 다, 오늘 밤 안에."
+        },
+        {
+          "t": 18,
+          "speaker": "Russ",
+          "text": "돈 좀 보냈다. 그 사진들 사들이는 값이라고 생각해."
+        },
+        {
+          "t": 27,
+          "speaker": "Russ",
+          "text": "신문사 쪽으로 멍청한 짓 하지 마."
+        },
+        {
+          "t": 35,
+          "speaker": "Russ",
+          "text": "다시 전화해. 두 번 말 안 한다."
+        }
+      ],
+      "audioFile": "r1.m4a"
+    },
+    {
+      "id": "r2",
+      "kind": "memo",
+      "title": "포도밭 관련 짧은 메모",
+      "recordedAt": "2026-10-10T20:39",
+      "durationSec": 25,
+      "transcript": [
+        {
+          "t": 0,
+          "speaker": "Caleb",
+          "text": "8시 37분. 숲길에서 트럭 한 대가 전조등도 끈 채 들어오고 있다."
+        },
+        {
+          "t": 8,
+          "speaker": "Caleb",
+          "text": "방수포를 덮고 목재를 실은 채, Misthill Lodge 뒤 창고로 곧장 들어간다."
+        },
+        {
+          "t": 17,
+          "speaker": "Caleb",
+          "text": "망원으로 간판까지 찍혔어. 이 카드는 꼭 지켜야 해."
+        }
+      ],
+      "audioFile": "r2.m4a"
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "caller": "Fernline Express",
+      "recordedAt": "2026-10-10T20:30",
+      "durationSec": 15,
+      "audioFile": "r3_coach_line.m4a",
+      "transcript": [
+        {
+          "t": 0,
+          "speaker": "버스 회사",
+          "text": "Fernline Express입니다. 오늘 밤 11시 30분 운행편을 안내드립니다."
+        },
+        {
+          "t": 7,
+          "speaker": "버스 회사",
+          "text": "출발 15분 전까지 정류장에 도착해 주시기 바랍니다. 감사합니다."
+        }
+      ]
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "caller": "엄마",
+      "recordedAt": "2026-10-09T19:02",
+      "durationSec": 18,
+      "transcript": [
+        {
+          "t": 0,
+          "speaker": "엄마",
+          "text": "Caleb, 엄마야. 넌 왜 엄마가 전화하면 한 번을 안 받니?"
+        },
+        {
+          "t": 7,
+          "speaker": "엄마",
+          "text": "토요일에 집에 도착하면 문자 줘. 옷 따뜻하게 입는 거 잊지 말고, 알았지?"
+        }
+      ],
+      "audioFile": "r4.m4a"
+    },
+    {
+      "id": "r5",
+      "kind": "memo",
+      "title": "안개 사진 시리즈 아이디어",
+      "recordedAt": "2026-10-03T22:15",
+      "durationSec": 31,
+      "transcript": [
+        {
+          "t": 0,
+          "speaker": "Caleb",
+          "text": "안개 시리즈: 장소 세 곳, 새벽 5시 30분부터 촬영."
+        },
+        {
+          "t": 10,
+          "speaker": "Caleb",
+          "text": "먼저 Pinewater Lake, 다음은 포도밭, 마지막으로 폭포로 내려가는 길의 소나무 숲."
+        },
+        {
+          "t": 22,
+          "speaker": "Caleb",
+          "text": "망원 렌즈를 하나 더 빌려야겠어."
+        }
+      ],
+      "audioFile": "r5.m4a"
+    },
+    {
+      "id": "r6",
+      "kind": "memo",
+      "title": "마이크 테스트",
+      "recordedAt": "2026-10-03T16:30",
+      "durationSec": 3,
+      "transcript": []
+    }
+  ],
+  "files": {
+    "passcode": "0407",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "IMG_4467_zoomed.jpg",
+        "type": "image",
+        "date": "2026-10-10T21:50",
+        "size": "4.8 MB",
+        "color": "#2A3038",
+        "symbol": "truck.box.fill",
+        "description": "망원으로 확대한 사진: 방수포를 덮고 켜낸 소나무 목재를 실은 트럭이 Misthill Lodge 뒤 창고 문으로 후진해 들어가고 있다. 두꺼운 재킷을 입은 남자가 서서 유도하고 있다."
+      },
+      {
+        "id": "d2",
+        "name": "IMG_4469_sign.jpg",
+        "type": "image",
+        "date": "2026-10-10T21:52",
+        "size": "4.1 MB",
+        "color": "#33302A",
+        "symbol": "signpost.right.fill",
+        "description": "창고 정문에 걸린 언덕과 안개 로고의 Misthill Lodge 간판. 약 300m 떨어진 포도밭에서 촬영했다."
+      },
+      {
+        "id": "d3",
+        "name": "Original-photo-list.txt",
+        "type": "text",
+        "date": "2026-10-10T21:55",
+        "size": "2 KB",
+        "textBody": "메모리 카드 #3 – 10월 10일 촬영분\n\nIMG_4401–4466: Hannah Brooks 웨딩 사진\nIMG_4467–4475: 트럭, 창고, 간판 (원본)\n\nNina에게 사진 3장 미리보기 전송함.\n원본은 10월 12일 편집국에 가져갈 것.",
+        "description": "메모리 카드 #3에 담긴 원본 사진 목록."
+      },
+      {
+        "id": "d4",
+        "name": "Misthill-warehouse-map.pdf",
+        "type": "pdf",
+        "date": "2026-10-09T22:40",
+        "size": "860 KB",
+        "color": "#2F3A33",
+        "symbol": "map.fill",
+        "description": "손으로 그린 지도: 왼쪽에 포도밭, 소나무 숲을 가로지르는 흙길, Misthill Lodge 뒤의 창고. 화살표 옆에 \"트럭 도착 ~오후 8:30\"이라고 적혀 있다."
+      },
+      {
+        "id": "d5",
+        "name": "Draft-to-Nina.txt",
+        "type": "text",
+        "date": "2026-10-09T23:05",
+        "size": "3 KB",
+        "textBody": "Nina에게,\n\n10월 10일 밤에 Larch Hill 포도밭에서 촬영할 예정입니다. 트럭이 또 창고로 들어가면 망원으로 찍어서 원본을 가져갈게요.\n\n밤 11시 30분 이후에도 제가 연락이 안 되면, 제 남동생 Theo에게 꼭 알려 주세요.\n\nCaleb",
+        "description": "기자 Nina Okafor에게 보낼 이메일 초안."
+      }
+    ]
+  },
+  "suspects": [
+    {
+      "id": "russ",
+      "name": "Russ Callaway",
+      "role": "Misthill Lodge 소유주",
+      "color": "#4A3B2E",
+      "symbol": "house.fill"
+    },
+    {
+      "id": "vivian",
+      "name": "Vivian Shaw",
+      "role": "전 여자친구, 스타일리스트",
+      "color": "#4A2E3D",
+      "symbol": "scissors"
+    },
+    {
+      "id": "dale",
+      "name": "Dale Whitaker",
+      "role": "Fernline 심야 버스 기사",
+      "color": "#2E3A4A",
+      "symbol": "bus.fill"
+    },
+    {
+      "id": "hannah",
+      "name": "Hannah Brooks",
+      "role": "웨딩 촬영 의뢰인",
+      "color": "#3D2E4A",
+      "symbol": "heart.fill"
+    }
+  ],
+  "culpritId": "russ",
+  "ending": {
+    "truth": [
+      "10월 10일 밤, Larch Hill 포도밭에서 Hannah Brooks의 웨딩 촬영을 하던 중, Caleb의 망원 렌즈에 불법 소나무 목재를 실은 트럭이 Misthill Lodge 뒤 창고로 후진해 들어가는 장면이 우연히 찍혔다.",
+      "Russ Callaway가 이 사실을 알아챘다. 그는 밤 9시 10분에 메모리 카드를 지우라고 요구하는 음성 메시지를 남긴 뒤, 사진을 \"사들이려고\" $4,000를 송금했다. Caleb은 그 돈을 전액 돌려보내고, 사진을 기자 Nina Okafor에게 보낼 준비를 했다.",
+      "Caleb은 Kestrel City행 밤 11시 30분 막차 버스표를 사 두었다. Russ는 \"카드만 넘기면 없던 일로 하겠다\"며 밤 10시 45분에 폭포 옆 주차장에서 만나자고 문자를 보냈다. 그곳에서 Russ의 부하들이 Caleb을 붙잡았고, 몸싸움 중에 휴대폰이 떨어졌다.",
+      "밤 10시 51분에 찍힌 휴대폰 속 마지막 사진에는 Misthill Lodge 로고가 박힌 픽업트럭이 렌즈를 향해 전조등을 정면으로 비추는 모습이 담겨 있었다.",
+      "Theo는 모든 증거를 경찰에 가져갔다. 다음 날 아침, Caleb은 산장 창고에서 가벼운 부상만 입은 채 무사히 발견되었다. 메모리 카드 #3는 여전히 카메라 가방 안에 있었다."
+    ],
+    "wrongVerdictNote": "진범은 Misthill Lodge의 소유주 Russ Callaway입니다."
+  }
+}

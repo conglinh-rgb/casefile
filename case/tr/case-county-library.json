@@ -1,0 +1,2038 @@
+{
+  "id": "county-library",
+  "title": "İlçe Kütüphanesi",
+  "language": "tr",
+  "voices": {
+    "Carl Mercer": {
+      "gender": "male"
+    },
+    "Frank Doyle": {
+      "gender": "male"
+    },
+    "Ivy": {
+      "gender": "female"
+    },
+    "Naomi": {
+      "gender": "female"
+    },
+    "Priya Shah": {
+      "gender": "female"
+    },
+    "Walter Bishop": {
+      "gender": "male"
+    }
+  },
+  "narrator": null,
+  "intro": [
+    {
+      "type": "title",
+      "text": "İlçe Kütüphanesi",
+      "subtitle": "18 Mayıs 2026. Nadir eserler kütüphanecisinin telefonunun bir kopyası, çapraz kontrol için yeniden açıldı."
+    },
+    {
+      "type": "document",
+      "title": "Kayıp Belge Tutanağı",
+      "kind": "report",
+      "imageFile": "intro_report.jpg",
+      "stamp": "SONUÇSUZ",
+      "body": "Fenwick İlçe Kütüphanesi, nadir eserler kasası. No.: RB-07.\n10 Mayıs 2026 tarihinde, nadir eserler sayımı sırasında düzenlenmiştir.\n1. Sayım sonucu: Raflarda 121 cilt.\n2. Raftan eksik olan eser: Fen River Gazetteer, 1 nüsha, koyu kırmızı kapaklı. Konum: nadir eserler rafındaki boş bir yuva, sayım günü fotoğraflanmıştır.\n3. Kütüphanenin ilk sonucu: stajyer kasayı toparlarken yanlış yere koymuştur.\n4. İlçe Miras Komisyonu'nun görüşü: imzasız. Herhangi bir sonuca varılmadan önce nadir eserler kasasından sorumlu kütüphanecinin telefon verilerinin bir kopyasının çapraz kontrol edilmesini talep etmektedir.\n5. Fenwick Polisi bilgilendirilmiştir. Polis, çapraz kontrol sonuçlarını beklemektedir.\n6. Kopyayı çapraz kontrol eden kişi: kütüphane dışından, 18 Mayıs 2026 tarihinde davet edilen biri.\nSayım ekibi (imzalı). İlçe Miras Komisyonu (imzasız).\nEkli yapışkan not: Kütüphanecinin masa çekmecesinde hâlâ 1998'den kalma elle yazılmış ödünç kartları duruyor. Kimse onları atmaya kıyamadı."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "10 Mayıs 2026 sayımında Fen River Gazetteer'in nadir eserler rafında olmadığı görüldü; ilk sonuca göre stajyer onu yanlış yere koymuştu. Bu, kasa kütüphanecisi Naomi Ellis'in telefonunun çapraz kontrol için yeniden açılmış bir kopyası. Telefon Fotoğraflar uygulamasında açık: sayım günü çekilen nadir eserler rafı fotoğrafı telefondaki en yeni fotoğraf.",
+      "prompt": "O fotoğraftaki boş raf yuvasının etiketinde hangi kod yazıyor?",
+      "accepted": [
+        "SH-1962",
+        "SH1962",
+        "sh 1962",
+        "1962",
+        "kod SH-1962",
+        "etiket SH-1962",
+        "code SH-1962",
+        "label SH-1962"
+      ],
+      "nearMisses": [
+        {
+          "answer": "SH-1961",
+          "reply": "Bu soldaki yuvanın etiketi. Boş yuvanın etiketine bak."
+        },
+        {
+          "answer": "SH-1963",
+          "reply": "Bu sağdaki yuvanın etiketi. Boş yuvanın etiketine bak."
+        }
+      ],
+      "correctReply": "Doğru, boş yuvadaki etikette SH-1962 yazıyor. Bu kod kitabın nereye gittiğini henüz söylemiyor.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Fotoğraflar uygulamasına, sayım günündeki nadir eserler rafı fotoğrafına bak.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Nadir eserler rafı fotoğrafını aç ve boş yuvanın altındaki etiket sırasını yakınlaştır.",
+          "appId": "photos",
+          "itemId": "p01"
+        },
+        {
+          "level": 3,
+          "text": "Aradığın etiket, SH-1961 ve SH-1963 etiketlerinin arasında.",
+          "appId": "photos",
+          "itemId": "p01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Boş raf yuvasının kodunu buldun. Kütüphanecinin sayım notunda belirli bir nadir kitaptan söz ediliyor.",
+      "prompt": "Sayım notundaki nadir kitabın kayıt kodu nedir?",
+      "accepted": [
+        "BK-14",
+        "BK14",
+        "bk 14",
+        "14",
+        "kod BK-14",
+        "code BK-14"
+      ],
+      "nearMisses": [
+        {
+          "answer": "BK-09",
+          "reply": "Bu, notta geçen başka bir kitabın kodu. Kayıp nadir kitabı bul."
+        },
+        {
+          "answer": "BK-21",
+          "reply": "Bu, notta geçen başka bir kitabın kodu. Kayıp nadir kitabı bul."
+        }
+      ],
+      "correctReply": "Doğru, nadir kitabın kayıt kodu BK-14. Bu kod kitabı kimin ödünç aldığını henüz söylemiyor.",
+      "unlocks": {
+        "apps": [
+          "calendar"
+        ],
+        "items": [
+          {
+            "id": "photos.p03",
+            "label": "Ödünç kartı fotoğrafı"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Nadir eserler sayımıyla ilgili notları oku.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "Nadir eserler sayım notunu aç.",
+          "appId": "notes",
+          "itemId": "n2"
+        },
+        {
+          "level": 3,
+          "text": "Kayıt kodu BK ile başlıyor ve nadir kitap satırında yer alıyor.",
+          "appId": "notes",
+          "itemId": "n2"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "mediaOnly": true,
+      "context": "Takvim, kütüphanecinin 14 Ekim'de ödünç verme masasında görevli olduğunu gösteriyor. Ödünç kartı fotoğrafı Fotoğraflar uygulamasında yeni belirdi.",
+      "prompt": "O fotoğraftaki ödünç kartında iade tarihi damgası hangi tarihi gösteriyor?",
+      "accepted": [
+        "28.10.2025",
+        "28/10/2025",
+        "28-10-2025",
+        "10/28/2025",
+        "28.10",
+        "28 Ekim 2025",
+        "28 Ekim",
+        "10-28-2025",
+        "10.28.2025",
+        "10/28",
+        "10-28",
+        "October 28, 2025",
+        "October 28 2025",
+        "28 October 2025",
+        "October 28",
+        "Oct 28",
+        "Oct 28, 2025",
+        "28 October"
+      ],
+      "nearMisses": [
+        {
+          "answer": "10/14/2025",
+          "reply": "Bu ödünç alma tarihi. İade tarihi satırına bak."
+        },
+        {
+          "answer": "10/21/2025",
+          "reply": "Bu yenileme satırı. İade tarihi satırına bak."
+        }
+      ],
+      "correctReply": "Doğru, iade tarihi damgasında 28 Ekim 2025 yazıyor. Bu tarih kitabın iade edilip edilmediğini henüz söylemiyor.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Fotoğraflar uygulamasına, ödünç kartı fotoğrafına bak.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Ödünç kartı fotoğrafını aç ve kartın orta kısmını yakınlaştır.",
+          "appId": "photos",
+          "itemId": "p03"
+        },
+        {
+          "level": 3,
+          "text": "İade tarihi, ödünç alma tarihinden iki hafta sonradır.",
+          "appId": "photos",
+          "itemId": "p03"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "İade tarihini buldun. Hesap özeti, kütüphanecinin bir kitap kapağının onarımı için yaptığı iki ödemeyi gösteriyor.",
+      "prompt": "İki kitap kapağı onarım ödemesinin toplamı nedir?",
+      "accepted": [
+        "1200",
+        "1.200",
+        "$1,200",
+        "$1.200",
+        "bin iki yüz",
+        "1200 dolar",
+        "1.200 dolar",
+        "1,200",
+        "1.2k",
+        "1.2 thousand",
+        "twelve hundred",
+        "one thousand two hundred",
+        "1200 dollars",
+        "1,200 dollars"
+      ],
+      "nearMisses": [
+        {
+          "answer": "450",
+          "reply": "Bu, kapak onarımı için verilen kapora. Diğer ödemeyi de ekle."
+        },
+        {
+          "answer": "750",
+          "reply": "Bu son ödeme. Kaporayı da ekle."
+        }
+      ],
+      "correctReply": "Doğru, iki kapak onarımı ödemesinin toplamı $1,200. Bu tutar kitabı kimin aldığını henüz söylemiyor.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Banka hesap özetine bak ve kitap kapağı onarımı ödemelerini bul.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "Son ödeme 27 Eylül tarihli işlemde.",
+          "appId": "bank",
+          "itemId": "t-cover-2"
+        },
+        {
+          "level": 3,
+          "text": "$450 ile $750'yi topla.",
+          "appId": "bank",
+          "itemId": "t-cover-2"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "Kapak onarımı toplamı tamam. Sesli Notlar'da güvenlik görevlisinden, iade tarihinin öğleden sonrasına ait bir sesli mesaj var.",
+      "prompt": "Görevli kitap iade kutusunu saat kaçta açtığını söylüyor?",
+      "accepted": [
+        "16:40",
+        "16.40",
+        "4:40",
+        "akşam 4:40",
+        "beşe yirmi var",
+        "1640",
+        "dördü kırk geçe",
+        "4:40 pm",
+        "4:40pm",
+        "forty minutes past four",
+        "4:40 p.m.",
+        "twenty to five"
+      ],
+      "nearMisses": [
+        {
+          "answer": "16:30",
+          "reply": "Yaklaştın. Görevlinin kutuyu açtığı saati söylediği satırı tekrar dinle."
+        }
+      ],
+      "correctReply": "Doğru, görevli kitap iade kutusunu 16:40'ta açtığını söylüyor. Bu saat kitabı kutuya kimin attığını henüz söylemiyor.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Sesli Notlar'daki sesli mesajları dinle.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Görevlinin iade tarihi öğleden sonrasına ait sesli mesajını aç.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "Görevli kutuyu açtığı saati sesli mesajın ikinci satırında söylüyor.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "İade kutusunun açıldığı saati buldun. Kütüphane sisteminin e-postası gecikme bildirimi sayısını, kütüphanecinin notu ise hatırlatmadan sonra iade edilen kitap sayısını veriyor.",
+      "prompt": "Hatırlatmadan sonra kaç kitap hâlâ gecikmiş durumdaydı?",
+      "accepted": [
+        "17",
+        "17 kitap",
+        "on yedi",
+        "on yedi kitap",
+        "17 books",
+        "seventeen",
+        "seventeen books"
+      ],
+      "nearMisses": [
+        {
+          "answer": "36",
+          "reply": "Bu gecikme bildirimi sayısı. Hatırlatmadan sonra iade edilenleri çıkar."
+        },
+        {
+          "answer": "19",
+          "reply": "Bu hatırlatmadan sonra iade edilenlerin sayısı. Bildirim sayısından çıkar."
+        }
+      ],
+      "correctReply": "Doğru, hatırlatmadan sonra 17 kitap hâlâ gecikmişti. Bu sayı nadir kitabın nerede olduğunu henüz söylemiyor.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Kütüphane sisteminin e-postasını ve sayım notunu oku.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Sistem e-postası gecikme bildirimi sayısını veriyor. Sayım notu hatırlatmadan sonra iade edilenlerin sayısını veriyor.",
+          "appId": "mail",
+          "itemId": "m1"
+        },
+        {
+          "level": 3,
+          "text": "36'dan 19'u çıkar.",
+          "appId": "mail",
+          "itemId": "m1"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "Kaç kitabın hâlâ gecikmiş olduğunu biliyorsun. Dosyalar uygulaması açık; parolası telefonda daha önce bulunan iki parçadan oluşuyor.",
+      "prompt": "Ödünç defteri, BK-14'ün 14 Ekim'de hangi okuyucu kartıyla ödünç alındığını gösteriyor?",
+      "accepted": [
+        "LC-318",
+        "LC318",
+        "lc 318",
+        "318",
+        "kart LC-318",
+        "card LC-318"
+      ],
+      "nearMisses": [
+        {
+          "answer": "LC-104",
+          "reply": "Bu kart başka bir kitabı ödünç almış. BK-14 satırını bul."
+        },
+        {
+          "answer": "LC-267",
+          "reply": "Bu kart başka bir kitabı ödünç almış. BK-14 satırını bul."
+        }
+      ],
+      "correctReply": "Doğru, defter BK-14'ü LC-318 kartının ödünç aldığını gösteriyor. Bu kart kodu kartın kime ait olduğunu henüz söylemiyor.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p12",
+            "label": "İade kutusu fotoğrafı"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Dosyalar uygulamasını aç. Parola, nadir eserler kasasının açıldığı günü (Takvim'de) ve okuma salonu numarasını (Mesajlar'da) birleştiriyor.",
+          "appId": "files"
+        },
+        {
+          "level": 2,
+          "text": "Dosyalar uygulamasındaki Ekim ödünç defterini aç.",
+          "appId": "files",
+          "itemId": "d1"
+        },
+        {
+          "level": 3,
+          "text": "BK-14 satırında LC-3 ile başlayan bir kart kodu var.",
+          "appId": "files",
+          "itemId": "d1"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "BK-14'ü ödünç alan kartın kodunu buldun. İade kutusu fotoğrafı Fotoğraflar uygulamasında yeni belirdi.",
+      "prompt": "İade kutusundaki kitabın üstünde duran tuhaf nesne nedir?",
+      "accepted": [
+        "bronz yaprak ayraç",
+        "bronz yaprak ayraç klipsi",
+        "bronz yaprak klips",
+        "yaprak ayraç",
+        "yaprak biçimli ayraç",
+        "bronz ayraç",
+        "yaprak klips",
+        "bronz yaprak",
+        "ayraç",
+        "yaprak",
+        "kuru yaprak",
+        "preslenmiş yaprak",
+        "kahverengi yaprak",
+        "sarı yaprak",
+        "bronze leaf bookmark",
+        "bronze leaf bookmark clip",
+        "bronze leaf clip",
+        "leaf bookmark",
+        "leaf-shaped bookmark",
+        "bronze bookmark",
+        "leaf bookmark clip",
+        "leaf clip",
+        "bronze leaf",
+        "bookmark",
+        "leaf",
+        "dried leaf",
+        "pressed leaf",
+        "brown leaf",
+        "yellow leaf",
+        "dry leaf"
+      ],
+      "nearMisses": [
+        {
+          "answer": "kalem",
+          "reply": "Kalem fotoğrafın sol köşesinde. Kitabın üstünde duran nesneye bak."
+        },
+        {
+          "answer": "zarf",
+          "reply": "Zarf fotoğrafın sağ köşesinde. Kitabın üstünde duran nesneye bak."
+        }
+      ],
+      "correctReply": "Doğru, kitabın üstündeki tuhaf nesne bronz yaprak biçimli bir ayraç klipsi. Bu nesne kitabı kutuya kimin attığını henüz söylemiyor.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-guard",
+            "label": "Görevlinin mesajları"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Fotoğraflar uygulamasına, iade kutusu fotoğrafına bak.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "İade kutusu fotoğrafını aç ve karenin ortasındaki kitaba bak.",
+          "appId": "photos",
+          "itemId": "p12"
+        },
+        {
+          "level": 3,
+          "text": "Aradığın nesne, tam kitap kapağının üstünde duran yaprak biçimli bir kitap klipsi.",
+          "appId": "photos",
+          "itemId": "p12"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "mediaOnly": true,
+      "context": "İade kutusundaki tuhaf nesneyi biliyorsunuz. Güvenlik görevlisinin yazışması, ekinde bir fotoğrafla birlikte yeni belirdi.",
+      "prompt": "Güvenlik görevlisinin gönderdiği fotoğraftaki saat kaçı gösteriyor?",
+      "accepted": [
+        "15:10",
+        "3:10",
+        "03:10",
+        "15.10",
+        "üçü on geçe",
+        "3'ü 10 geçe",
+        "3:10 pm",
+        "3:10pm",
+        "ten past three"
+      ],
+      "nearMisses": [
+        {
+          "answer": "15:14",
+          "reply": "Bu, mesajın gönderildiği saat. Fotoğraftaki saate bakın."
+        },
+        {
+          "answer": "16:40",
+          "reply": "Bu, iade kutusunun açıldığı saat. Güvenlik görevlisinin gönderdiği fotoğraftaki saate bakın."
+        }
+      ],
+      "correctReply": "Doğru, güvenlik görevlisinin fotoğrafındaki saat 15:10'u gösteriyor. Bu saat, nadir kitabı kimin ödünç aldığını henüz söylemiyor.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "İade masası videosu"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Mesajlar'daki güvenlik görevlisinin yazışmasını okuyun.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Güvenlik görevlisinin yazışmasındaki ekli fotoğrafı açın.",
+          "appId": "messages",
+          "itemId": "c-guard"
+        },
+        {
+          "level": 3,
+          "text": "Yelkovan tam 2'yi gösteriyor, akrep ise 3'ü az geçmiş.",
+          "appId": "messages",
+          "itemId": "c-guard"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "mediaOnly": true,
+      "context": "Güvenlik görevlisinin fotoğrafındaki saati öğrendiniz. İade masası videosu Fotoğraflar uygulamasında yeni belirdi.",
+      "prompt": "Videoda ilk kişi göründüğünde zaman damgası nedir?",
+      "accepted": [
+        "16:37",
+        "16:37:01",
+        "4:37",
+        "04:37",
+        "16.37",
+        "4:37 pm",
+        "4:37pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "16:36",
+          "reply": "Bu, kaydın başladığı dakika. Biri kadraja girene kadar izlemeye devam edin."
+        },
+        {
+          "answer": "16:40",
+          "reply": "Bu, güvenlik görevlisinin kutuyu açtığı saat. Videodaki zaman damgasına bakın."
+        }
+      ],
+      "correctReply": "Doğru, ilk kişi 16:37 zaman damgasında görünüyor. Bu saat, o kişinin kim olduğunu henüz söylemiyor.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "voiceMemos.r5",
+            "label": "Yeni sesli mesaj"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Fotoğraflar uygulamasındaki iade masası videosunu izleyin.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "İade masası videosunu açın ve kaydın sonuna kadar izleyin.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "Kişi kaydın yedinci saniyesinde görünüyor.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "Kişinin videoda göründüğü saati öğrendiniz. Sesli Notlar'da yeni bir sesli mesaj belirdi.",
+      "prompt": "Yeni sesli mesajda kitabın teslim edileceği bir yerden söz ediliyor. Neresi?",
+      "accepted": [
+        "okul kapısı",
+        "okulun kapısı",
+        "okul kapısında",
+        "okul giriş kapısı",
+        "school gate",
+        "the school gate",
+        "at the school gate"
+      ],
+      "nearMisses": [
+        {
+          "answer": "kütüphane",
+          "reply": "Kütüphane başka bir yer. Sesli mesajdaki teslimatla ilgili cümleyi yeniden dinleyin."
+        }
+      ],
+      "correctReply": "Doğru, sesli mesajda teslim yeri olarak okul kapısı geçiyor. Bu yer, LC-318 kartının kime ait olduğunu henüz söylemiyor.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p15",
+            "label": "Okuyucu kartları fotoğrafı"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Sesli Notlar'daki yeni sesli mesajı dinleyin.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "İkinci el kitap alıcısından gelen sesli mesajı açın.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        },
+        {
+          "level": 3,
+          "text": "Teslim yeri sesli mesajın üçüncü cümlesinde geçiyor.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "context": "Teslim yerini öğrendiniz. Okuyucu kartları fotoğrafı Fotoğraflar uygulamasında yeni belirdi.",
+      "prompt": "LC-318 numaralı okuyucu kartında kimin adı yazıyor?",
+      "accepted": [
+        "Julian Marsh",
+        "Julian",
+        "Marsh",
+        "Bay Marsh",
+        "Bay Julian Marsh",
+        "Mr. Marsh",
+        "Mr Julian Marsh",
+        "Mr. Julian Marsh"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Walter Bishop",
+          "reply": "O LC-104 numaralı kart. LC-318 numaralı kartı bulun."
+        },
+        {
+          "answer": "Margaret Quinn",
+          "reply": "O LC-267 numaralı kart. LC-318 numaralı kartı bulun."
+        }
+      ],
+      "correctReply": "Doğru, LC-318 numaralı kartta Julian Marsh adı yazıyor. Bu isim, telefondaki kanıt zincirini tamamlıyor.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Fotoğraflar uygulamasındaki okuyucu kartları fotoğrafına bakın.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Okuyucu kartları fotoğrafını açın ve LC-318 numaralı kartı bulun.",
+          "appId": "photos",
+          "itemId": "p15"
+        },
+        {
+          "level": 3,
+          "text": "LC-318 numaralı kart tablonun ikinci satırında.",
+          "appId": "photos",
+          "itemId": "p15"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Yanlış. Telefondaki kanıtları gözden geçirin.",
+    "Uyuşmuyor. Az önce açtığınız öğeyi yeniden okumayı deneyin.",
+    "Yanlış. İhtiyacınız olan kanıt hâlâ telefonda.",
+    "Uyuşmuyor. Telefondaki tarihleri ve kodları yeniden kontrol edin."
+  ],
+  "finalePrompt": "Artık telefonda yeterli kanıtınız var. Buna dayanarak, kütüphanenin nadir kitabını kim aldı?",
+  "phone": {
+    "ownerName": "Naomi Ellis",
+    "clock": "08:00",
+    "today": "2026-05-18",
+    "wallpaperColor": "#5C4A35",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#8A6D4B",
+        "symbol": "books.vertical.fill",
+        "caption": "Kütüphane okuma salonu",
+        "imageFile": "p02.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 5,
+        "markedDays": [
+          10,
+          18
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Mesajlar",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "Henüz mesaj yok",
+        "placeholderCaption": "Naomi'nin mesajları",
+        "badgeCount": 2
+      },
+      {
+        "id": "photos",
+        "name": "Fotoğraflar",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "Henüz fotoğraf yok",
+        "placeholderCaption": "Telefondaki fotoğraflar",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notlar",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "Henüz not yok",
+        "placeholderCaption": "Naomi'nin notları",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Sesli Notlar",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "Henüz kayıt yok",
+        "placeholderCaption": "Kayıtlar ve sesli mesajlar",
+        "badgeCount": 0
+      },
+      {
+        "id": "bank",
+        "name": "Banka",
+        "symbol": "building.columns.fill",
+        "color": "#007AFF",
+        "unlockedAtStart": false,
+        "emptyMessage": "Henüz işlem yok",
+        "placeholderCaption": "Naomi'nin hesap özeti",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "Priyal",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "Henüz e-posta yok",
+        "placeholderCaption": "Naomi'nin e-postaları",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "Takvim",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": false,
+        "emptyMessage": "Henüz etkinlik yok",
+        "placeholderCaption": "Naomi'nin takvimi",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "Dosyalar",
+        "symbol": "folder.fill",
+        "color": "#8E8E93",
+        "unlockedAtStart": false,
+        "emptyMessage": "Henüz dosya yok",
+        "placeholderCaption": "Parolayla korunan dosyalar",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-julian",
+      "name": "Julian Marsh",
+      "color": "#5A7BC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2025-10-13T09:12",
+          "text": "Bayan Ellis, yarın araştırma için Fen River Gazetteer'ı ödünç almaya geleceğim."
+        },
+        {
+          "from": "me",
+          "time": "2025-10-13T09:20",
+          "text": "Tamam. O kitap nadir eserler kasasında, o yüzden okuyucu kartınızı getirin."
+        },
+        {
+          "from": "them",
+          "time": "2025-10-20T15:02",
+          "text": "Bayan Ellis, okumayı bitiremedim. Birkaç gün daha isteyebilir miyim?"
+        },
+        {
+          "from": "me",
+          "time": "2025-10-20T15:12",
+          "text": "Uzatmanızı not ettim. Zamanında iade etmeyi unutmayın."
+        }
+      ]
+    },
+    {
+      "id": "c-priya",
+      "name": "Priya Shah",
+      "color": "#C95A7B",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2025-10-24T08:15",
+          "text": "Bayan Ellis, bu sabah nadir eserler kasasındaki kitapları rafa yerleştirdim."
+        },
+        {
+          "from": "me",
+          "time": "2025-10-24T08:22",
+          "text": "Tamam. Raf etiketlerindeki koda göre yerleştirin."
+        },
+        {
+          "from": "them",
+          "time": "2025-10-27T16:05",
+          "text": "Bayan Ellis, yarın öğleden sonra eğitimim var."
+        },
+        {
+          "from": "me",
+          "time": "2025-10-27T16:12",
+          "text": "Tamam. Siz eğitime gidin, nadir eserler kasasına ben kendim bakarım."
+        }
+      ]
+    },
+    {
+      "id": "c-walter",
+      "name": "Walter Bishop",
+      "color": "#7BC95A",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2025-10-12T10:05",
+          "text": "Bayan Ellis, yerel tarih kitabını evde okumak için ödünç alıyorum."
+        },
+        {
+          "from": "me",
+          "time": "2025-10-12T10:14",
+          "text": "Elbette. Lütfen son teslim tarihinden önce iade etmeyi unutmayın."
+        },
+        {
+          "from": "them",
+          "time": "2025-10-21T09:30",
+          "text": "O kitabı dün iade ettim. Benim için kontrol edebilir misiniz?"
+        },
+        {
+          "from": "me",
+          "time": "2025-10-21T09:38",
+          "text": "Evet, iadeyi kaydettim."
+        }
+      ]
+    },
+    {
+      "id": "c-dana",
+      "name": "Dana Kowalski",
+      "color": "#B45AC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2025-10-06T07:45",
+          "text": "Bayan Ellis, 08 numaralı okuma salonu bugün akşam 5'e kadar açık."
+        },
+        {
+          "from": "me",
+          "time": "2025-10-06T07:52",
+          "text": "Tamam. Bu öğleden sonra çocuk odası sizin sorumluluğunuzda."
+        },
+        {
+          "from": "them",
+          "time": "2025-10-28T14:20",
+          "text": "Bayan Ellis, bu öğleden sonra çocuk odasında çocuklara hikâye okuyorum."
+        },
+        {
+          "from": "me",
+          "time": "2025-10-28T14:27",
+          "text": "Tamam. Vardiyanız bitene kadar çocuk odasında kalın."
+        }
+      ]
+    },
+    {
+      "id": "c-staff",
+      "name": "Kütüphane Personeli",
+      "color": "#5AC9B4",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2025-10-08T08:00",
+          "text": "Dana: Çocuk odasına daha fazla küçük sandalye lazım."
+        },
+        {
+          "from": "me",
+          "time": "2025-10-08T08:06",
+          "text": "Tamam. Satın alma defterine ekleyeceğim."
+        },
+        {
+          "from": "them",
+          "time": "2025-10-15T17:10",
+          "text": "Priya: Tarih bölümünü rafa yerleştirmeyi bitirdim, Bayan Ellis."
+        },
+        {
+          "from": "them",
+          "time": "2025-10-22T17:20",
+          "text": "Frank: Kütüphane kapısı her zamanki gibi 17:30'da kapanıyor."
+        },
+        {
+          "from": "me",
+          "time": "2025-10-22T17:26",
+          "text": "Tamam. Geç çıkan güvenlik görevlisine haber versin."
+        }
+      ]
+    },
+    {
+      "id": "c-ivy",
+      "name": "Ivy",
+      "color": "#C9A65A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2025-10-05T19:12",
+          "text": "Anne, bu hafta sonu akşam yemeğine eve geliyorum."
+        },
+        {
+          "from": "me",
+          "time": "2025-10-05T19:20",
+          "text": "Tamam. Tavuklu şehriye çorbası yaparım."
+        },
+        {
+          "from": "them",
+          "time": "2025-10-19T20:05",
+          "text": "İlaçlarını düzenli almayı unutma anne."
+        },
+        {
+          "from": "me",
+          "time": "2025-10-19T20:12",
+          "text": "Unutmam. Merak etme, sen derslerine bak."
+        }
+      ]
+    },
+    {
+      "id": "c-guard",
+      "name": "Frank Doyle",
+      "color": "#8E8E93",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2025-10-20T17:32",
+          "text": "Bayan Ellis, kütüphane kapısı kapandı."
+        },
+        {
+          "from": "me",
+          "time": "2025-10-20T17:40",
+          "text": "Tamam. Teşekkürler Frank."
+        },
+        {
+          "from": "them",
+          "time": "2025-10-28T15:14",
+          "text": "Bunu bu öğleden sonra eğitim odasının kapısında çektim.",
+          "imageFile": "chat01.jpg"
+        }
+      ],
+      "availableAfterQuestion": 8
+    }
+  ],
+  "photos": [
+    {
+      "id": "p04",
+      "fileName": "IMG_5101.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2025-09-10T09:00",
+      "location": "Kütüphaneci masası",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Çekmecedeki eski kartlar",
+      "description": "1998 tarihli, altında boş çizgili satırlar bulunan el yazısı bir ödünç alma kartı."
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_5108.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2025-09-12T08:30",
+      "location": "Kütüphane kapısı",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Sabahları kütüphane kapısı",
+      "description": "Üzerinde FENWICK COUNTY LIBRARY yazan tabelası ve eğimli arduvaz çatısı olan ilçe kütüphanesi kapısı."
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_5115.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2025-09-15T10:20",
+      "location": "Katalog odası",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Kart katalog dolabı",
+      "description": "On iki küçük çekmeceli ahşap bir kart katalog dolabı."
+    },
+    {
+      "id": "p15",
+      "fileName": "IMG_5122.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2025-09-18T09:40",
+      "location": "Ödünç verme masası",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Masadaki kart panosu",
+      "description": "Dört satırlı bir okuyucu kartı panosu: Walter Bishop LC-104, Julian Marsh LC-318, Margaret Quinn LC-267, Owen Pike LC-402.",
+      "availableAfterQuestion": 11
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_5130.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2025-09-20T15:00",
+      "location": "Kitap rafları",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Depodaki raflar",
+      "description": "Kütüphane depolarında iki uzun kitaplık sırası."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_5138.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2025-09-25T08:45",
+      "location": "Okuma salonu",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Sabahları okuma salonu",
+      "description": "Arkada kitaplıkların, önde üç okuma masasının bulunduğu bir okuma salonu."
+    },
+    {
+      "id": "p18",
+      "fileName": "IMG_5145.HEIC",
+      "imageFile": "p18.jpg",
+      "takenAt": "2025-09-28T07:50",
+      "location": "Kütüphaneci masası",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Okuma çizelgesi defteri",
+      "description": "Okuma salonunun sabah ve öğleden sonra açılış saatlerini gösteren bir okuma programı defteri."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_5152.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2025-10-02T09:15",
+      "location": "Çocuk odası",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Çocuk okuma köşesi",
+      "description": "Dört renkli kitap ve yuvarlak bir halı bulunan çocuk okuma köşesi."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_5160.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2025-10-05T16:20",
+      "location": "Kütüphaneci masası",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Çalışma masası",
+      "description": "Üzerinde iki kitap ve bir fincan çay bulunan kütüphaneci masası."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_5167.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2025-10-07T11:00",
+      "location": "Kitap onarım masası",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Onarılan kitap kapağı",
+      "description": "Masanın üzerinde onarılmakta olan eski, kırmızı bir kitap kapağı."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_5174.HEIC",
+      "imageFile": "p13.jpg",
+      "takenAt": "2025-10-09T10:10",
+      "location": "Nadir eserler kasası",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Nadir eserler kasasındaki kitap kapağı",
+      "description": "Nadir eserler kasasında duran Fen River Gazetteer'in koyu kırmızı kapağı."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_5181.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2025-10-11T17:05",
+      "location": "Okuma salonu",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Okuma salonundaki sandalye",
+      "description": "Okuma salonunda, üzerinde beyaz çizgili mavi yün bir atkı bulunan ahşap bir sandalye."
+    },
+    {
+      "id": "p17",
+      "fileName": "IMG_5188.HEIC",
+      "imageFile": "p17.jpg",
+      "takenAt": "2025-10-13T17:40",
+      "location": "Kütüphanenin önü",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Kütüphanenin önündeki sokak",
+      "description": "Öğleden sonra kütüphanenin önündeki sokak; iki sıra alçak, bindirme tahta kaplamalı evle çevrili."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_5195.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2025-10-14T09:35",
+      "location": "Ödünç verme masası",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Masanın üzerindeki ödünç kartı",
+      "description": "Ödünç alma tarihi 14 Ekim 2025, iade tarihi 28 Ekim 2025, yenileme tarihi 21 Ekim 2025 olan ve ÖDÜNÇ VERİLDİ damgası taşıyan bir ödünç kartı.",
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "p16",
+      "fileName": "IMG_5202.HEIC",
+      "imageFile": "p16.jpg",
+      "takenAt": "2025-10-16T12:10",
+      "location": "Kütüphane avlusu",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Kütüphane avlusundaki kedi",
+      "description": "Kütüphane avlusunda iki kitabın yanında yatan bir kedi."
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_5210.HEIC",
+      "imageFile": "p11.jpg",
+      "takenAt": "2025-10-20T15:30",
+      "location": "Okuma salonu",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Pencerenin dışındaki yağmur",
+      "description": "Okuma salonunun penceresinin dışında yağan yağmur."
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_5218.HEIC",
+      "imageFile": "p12.jpg",
+      "takenAt": "2025-10-28T16:45",
+      "location": "İade masası",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Kitap iade kutusu",
+      "description": "Kitap iade kutusunda, kapağında bronz yaprak şeklinde bir ayraç klipsi olan mavi kapaklı bir kitap; yanında bir kalem ve bir zarf duruyor.",
+      "availableAfterQuestion": 7
+    },
+    {
+      "id": "p01",
+      "fileName": "IMG_5226.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-05-10T09:20",
+      "location": "Nadir eserler kasası",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Sayım gününde nadir eserler rafı",
+      "description": "Nadir eserler rafında boş bir yuva var; boş yuvanın altındaki etikette SH-1962 yazıyor, iki yandaki etiketlerde ise SH-1961 ve SH-1963 yazıyor."
+    }
+  ],
+  "videos": [
+    {
+      "id": "v02",
+      "fileName": "VID_3010.MOV",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2025-10-28T16:30",
+      "durationSec": 8,
+      "location": "Çocuk odası",
+      "caption": "Çocuk odası kamerası",
+      "description": "Çocuk odası kamerası, bir personelin dört küçük çocuğa kitap okuduğunu gösteriyor, zaman damgası 10/28/2025 16:30."
+    },
+    {
+      "id": "v01",
+      "fileName": "VID_3020.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2025-10-28T16:36",
+      "durationSec": 8,
+      "location": "İade masası",
+      "caption": "İade masası kamerası",
+      "description": "İade masası kamerası. İlk karede yalnızca masa ve kitap iade kutusu görünüyor. 16:37:01 zaman damgasında beyaz çizgili mavi yün atkılı biri elinde mavi kapaklı bir kitapla içeri girip kitabı iade kutusuna bırakıyor.",
+      "availableAfterQuestion": 9
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Hatırlanacaklar",
+      "modifiedAt": "2025-09-13T08:00",
+      "body": "Dosyalar uygulaması şifresi: nadir eserler kasasının açıldığı gün, ardından okuma salonu numarası.\nNadir eserler kasası programa göre açılır.\n1998'den kalma el yazısı kartlar çekmecede saklanıyor."
+    },
+    {
+      "id": "n2",
+      "title": "Nadir eserler sayımı",
+      "modifiedAt": "2026-05-10T10:30",
+      "body": "Kasadaki sayım 121 cilt çıktı.\nKayıp nadir eserin kayıt kodu BK-14.\nGecikme hatırlatmalarından sonra 19 kitap iade edildi."
+    },
+    {
+      "id": "n3",
+      "title": "Kitap kapağı onarımı",
+      "modifiedAt": "2025-09-27T11:00",
+      "body": "Fen River Gazetteer'in kapağı onarıldı.\nCiltin sırtında alt köşede hâlâ küçük bir yırtık var.\nYapıştırıcının bir gün kurumasına izin ver."
+    },
+    {
+      "id": "n4",
+      "title": "Okuma kulübü",
+      "modifiedAt": "2025-09-25T09:00",
+      "body": "Okuma kulübü Perşembe öğleden sonraları toplanıyor.\nHer oturumda bir bölüm okuyoruz.\nYaşlı okurlar için çay hazırla."
+    },
+    {
+      "id": "n5",
+      "title": "Ev işleri",
+      "modifiedAt": "2025-10-05T20:00",
+      "body": "Ivy'nin harcı: $450.\nHafta sonu market alışverişi yap.\nHer akşam 1 hap al."
+    },
+    {
+      "id": "n6",
+      "title": "Nöbet çizelgesi",
+      "modifiedAt": "2025-10-06T08:00",
+      "body": "Dana: öğleden sonra çocuk odası.\nPriya: sabah raflara yerleştirme.\nFrank: kütüphane kapısı."
+    },
+    {
+      "id": "n7",
+      "title": "İade hatırlatmaları",
+      "modifiedAt": "2025-10-24T09:00",
+      "body": "Gecikmiş okurlara iade hatırlatmaları gönder.\nHatırlatmadan sonra kaç kitabın iade edildiğini kaydet.\nBu deftere isim yazma."
+    },
+    {
+      "id": "n8",
+      "title": "Yeni kitaplar",
+      "modifiedAt": "2025-10-02T10:00",
+      "body": "24 yeni çocuk kitabı geldi.\nOnları çocuk odasına yerleştir.\nRaflara koymadan önce etiketle."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Kütüphane sistemi",
+      "address": "system@fenwicklibrary.example",
+      "to": "Naomi",
+      "subject": "Ekim ayı gecikme bildirimleri",
+      "time": "2025-10-29T08:00",
+      "unread": false,
+      "body": "Sayın Kütüphaneci,\nSistem Ekim ayında 36 gecikme bildirimi gönderdi.\nLütfen hatırlatmalardan sonra kaç kitabın iade edildiğini kütüphanede çapraz kontrol ettirin.\nKütüphane sistemi.",
+      "attachments": []
+    },
+    {
+      "id": "m2",
+      "from": "Harlan Ciltevi",
+      "address": "bindery@harlanbindery.example",
+      "to": "Naomi",
+      "subject": "Kitap kapağı onarım faturası",
+      "time": "2025-09-27T12:00",
+      "unread": false,
+      "body": "Sayın Naomi,\nDükkân Fen River Gazetteer'in kapağının onarımını tamamladı.\nÖdemenin tamamını iki taksitte yaptınız.\nHarlan Ciltevi. Telefon (555) 010-2743.",
+      "attachments": []
+    },
+    {
+      "id": "m3",
+      "from": "Eğitim Merkezi",
+      "address": "training@staffcenter.example",
+      "to": "Naomi",
+      "subject": "Kasım eğitim programı",
+      "time": "2025-10-26T09:00",
+      "unread": false,
+      "body": "Sayın Kütüphane,\nMerkez, personel için Kasım eğitim programını gönderiyor.\nAyrıntılar ekte.\nEğitim Merkezi.",
+      "attachments": [
+        {
+          "name": "training-schedule.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "from": "Walter Bishop",
+      "address": "walter@readers.example",
+      "to": "Naomi",
+      "subject": "Yerel tarih kitapları hakkında soru",
+      "time": "2025-10-09T10:00",
+      "unread": false,
+      "body": "Sayın Bayan Ellis,\nKütüphanenin yerel tarih kitaplarından daha fazlasını sormak istiyorum.\nŞu anda ödünç aldığım kitabı zamanında iade edeceğim.\nWalter Bishop.",
+      "attachments": []
+    },
+    {
+      "id": "m5",
+      "from": "Kütüphane Yönetim Kurulu",
+      "address": "board@fenwicklibrary.example",
+      "to": "Naomi",
+      "subject": "Nadir eserler kasası sayımı",
+      "time": "2026-05-08T08:30",
+      "unread": true,
+      "body": "Sayın Naomi,\nYönetim Kurulu, 10 Mayıs 2026'da nadir eserler kasasının sayımını talep etmektedir.\nLütfen Ekim 2025 ödünç defteriyle çapraz kontrol yapın.\nKütüphane Yönetim Kurulu.",
+      "attachments": []
+    },
+    {
+      "id": "m6",
+      "from": "Fen River Yayınevi",
+      "address": "books@fenriverpress.example",
+      "to": "Naomi",
+      "subject": "Yeni kitap kataloğu",
+      "time": "2025-10-15T09:30",
+      "unread": false,
+      "body": "Sayın Kütüphane,\nYayınevi, 4. çeyrek yeni kitap kataloğunu gönderiyor.\nKütüphane daha fazla çocuk kitabı sipariş edebilir.\nFen River Yayınevi.",
+      "attachments": []
+    }
+  ],
+  "bank": {
+    "bankName": "Fenwick Federal",
+    "accountName": "Naomi Ellis",
+    "accountNumber": "7318",
+    "balance": 6420,
+    "transactions": [
+      {
+        "id": "t-donation",
+        "direction": "out",
+        "counterparty": "Çocuk Kitapları Fonu",
+        "memo": "ÇOCUK KİTABI BAĞIŞI",
+        "amount": 75,
+        "date": "2025-11-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-salary-11",
+        "direction": "in",
+        "counterparty": "Fenwick İlçe Kütüphanesi",
+        "memo": "KASIM MAAŞI",
+        "amount": 3800,
+        "date": "2025-11-05",
+        "status": "completed"
+      },
+      {
+        "id": "t-declined",
+        "direction": "out",
+        "counterparty": "Pageturner İkinci El Kitap",
+        "memo": "İKİNCİ EL KİTAP ALIMI",
+        "amount": 900,
+        "date": "2025-10-25",
+        "status": "declined"
+      },
+      {
+        "id": "t-bus",
+        "direction": "out",
+        "counterparty": "Fenwick Ulaşım",
+        "memo": "OTOBÜS KARTI",
+        "amount": 45,
+        "date": "2025-10-22",
+        "status": "completed"
+      },
+      {
+        "id": "t-pharmacy",
+        "direction": "out",
+        "counterparty": "Maple Street Eczanesi",
+        "memo": "İLAÇ ALIMI",
+        "amount": 38,
+        "date": "2025-10-18",
+        "status": "completed"
+      },
+      {
+        "id": "t-interest",
+        "direction": "in",
+        "counterparty": "Fenwick Federal",
+        "memo": "BİRİKİM FAİZİ",
+        "amount": 12,
+        "date": "2025-10-15",
+        "status": "completed"
+      },
+      {
+        "id": "t-water",
+        "direction": "out",
+        "counterparty": "Fenwick Su İdaresi",
+        "memo": "SU FATURASI",
+        "amount": 54,
+        "date": "2025-10-10",
+        "status": "completed"
+      },
+      {
+        "id": "t-tuition",
+        "direction": "out",
+        "counterparty": "Ivy'nin Okulu",
+        "memo": "OKUL HARCI",
+        "amount": 450,
+        "date": "2025-10-06",
+        "status": "completed"
+      },
+      {
+        "id": "t-advance",
+        "direction": "in",
+        "counterparty": "Kütüphane Personeli Sendikası",
+        "memo": "AVANS",
+        "amount": 1200,
+        "date": "2025-10-03",
+        "status": "completed"
+      },
+      {
+        "id": "t-cover-2",
+        "direction": "out",
+        "counterparty": "Harlan Ciltevi",
+        "memo": "KİTAP KAPAĞI ONARIMI SON ÖDEME",
+        "amount": 750,
+        "date": "2025-09-27",
+        "status": "completed"
+      },
+      {
+        "id": "t-cover-1",
+        "direction": "out",
+        "counterparty": "Harlan Ciltevi",
+        "memo": "KİTAP KAPAĞI ONARIMI KAPARO",
+        "amount": 450,
+        "date": "2025-09-20",
+        "status": "completed"
+      },
+      {
+        "id": "t-grocery",
+        "direction": "out",
+        "counterparty": "Fenwick Market",
+        "memo": "MARKET ALIŞVERİŞİ",
+        "amount": 95,
+        "date": "2025-09-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-electric",
+        "direction": "out",
+        "counterparty": "Fenwick Elektrik",
+        "memo": "ELEKTRİK FATURASI",
+        "amount": 85,
+        "date": "2025-09-08",
+        "status": "completed"
+      },
+      {
+        "id": "t-salary-9",
+        "direction": "in",
+        "counterparty": "Fenwick İlçe Kütüphanesi",
+        "memo": "EYLÜL MAAŞI",
+        "amount": 3800,
+        "date": "2025-09-05",
+        "status": "completed"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Nadir eserler kasası açılıyor",
+      "start": "2025-09-14T08:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2025-09-14T09:00",
+      "location": "Nadir eserler kasası"
+    },
+    {
+      "id": "e2",
+      "title": "Onarılan kitabı al",
+      "start": "2025-09-20T10:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2025-09-20T11:00",
+      "location": "Ödünç verme masası"
+    },
+    {
+      "id": "e3",
+      "title": "Okuma kulübü toplantısı",
+      "start": "2025-09-25T15:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2025-09-25T16:30",
+      "location": "Okuma salonu"
+    },
+    {
+      "id": "e4",
+      "title": "Çocuk odası",
+      "start": "2025-10-02T14:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2025-10-02T16:00",
+      "location": "Çocuk odası"
+    },
+    {
+      "id": "e5",
+      "title": "Kitap kapağını kontrol et",
+      "start": "2025-10-07T09:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2025-10-07T10:00",
+      "location": "Kitap onarım masası"
+    },
+    {
+      "id": "e6",
+      "title": "Okuma salonu nöbeti",
+      "start": "2025-10-11T08:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2025-10-11T11:30",
+      "location": "Okuma salonu"
+    },
+    {
+      "id": "e7",
+      "title": "Ödünç verme masası nöbeti",
+      "start": "2025-10-14T08:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2025-10-14T11:30",
+      "location": "Ödünç verme masası"
+    },
+    {
+      "id": "e8",
+      "title": "Öğrenci grubunu karşıla",
+      "start": "2025-10-16T09:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2025-10-16T10:30",
+      "location": "Çocuk odası"
+    },
+    {
+      "id": "e9",
+      "title": "Bilgilendirme toplantısı",
+      "start": "2025-10-20T08:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2025-10-20T09:00",
+      "location": "Toplantı odası"
+    },
+    {
+      "id": "e10",
+      "title": "Kitap raflarını düzenle",
+      "start": "2025-10-24T08:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2025-10-24T11:00",
+      "location": "Kitap rafları"
+    },
+    {
+      "id": "e11",
+      "title": "Nadir eserler sayımı",
+      "start": "2026-05-10T08:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2026-05-10T11:00",
+      "location": "Nadir eserler kasası"
+    },
+    {
+      "id": "e12",
+      "title": "Müfettişlerle toplantı",
+      "start": "2026-05-18T08:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2026-05-18T09:00",
+      "location": "Toplantı odası"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r6",
+      "kind": "voicemail",
+      "recordedAt": "2025-10-05T19:30",
+      "durationSec": 16,
+      "audioFile": "r6.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Ivy",
+          "text": "Anne, ben Ivy."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Ivy",
+          "text": "Bu hafta sonu akşam yemeğine eve geliyorum."
+        },
+        {
+          "t": 3.6,
+          "speaker": "Ivy",
+          "text": "Anne, tavuklu şehriye çorbası yap, olur mu?"
+        },
+        {
+          "t": 5.4,
+          "speaker": "Ivy",
+          "text": "Biraz da meyve alırım."
+        },
+        {
+          "t": 6.7,
+          "speaker": "Ivy",
+          "text": "İlaçlarını düzenli almayı unutma."
+        },
+        {
+          "t": 8.1,
+          "speaker": "Ivy",
+          "text": "Ders çalışmayı bitirdim anne."
+        },
+        {
+          "t": 9.4,
+          "speaker": "Ivy",
+          "text": "Beni geri ara anne."
+        },
+        {
+          "t": 10.8,
+          "speaker": "Ivy",
+          "text": "Seni çok seviyorum anne."
+        },
+        {
+          "t": 12.2,
+          "speaker": "Ivy",
+          "text": "Bu hafta sonu eve erken geleceğim."
+        },
+        {
+          "t": 13.6,
+          "speaker": "Ivy",
+          "text": "Sağlığına dikkat et anne."
+        }
+      ],
+      "caller": "Ivy"
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "recordedAt": "2025-10-21T09:45",
+      "durationSec": 18,
+      "audioFile": "r4.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Walter Bishop",
+          "text": "Bayan Ellis, ben Walter."
+        },
+        {
+          "t": 2.4,
+          "speaker": "Walter Bishop",
+          "text": "Kitabı dün iade ettim."
+        },
+        {
+          "t": 4.2,
+          "speaker": "Walter Bishop",
+          "text": "Lütfen benim için kontrol edin."
+        },
+        {
+          "t": 5.7,
+          "speaker": "Walter Bishop",
+          "text": "Kitabı iade masasına bıraktım."
+        },
+        {
+          "t": 7.4,
+          "speaker": "Walter Bishop",
+          "text": "Kitabın kapağı hâlâ sağlam."
+        },
+        {
+          "t": 9.1,
+          "speaker": "Walter Bishop",
+          "text": "Çok teşekkür ederim."
+        },
+        {
+          "t": 10.5,
+          "speaker": "Walter Bishop",
+          "text": "Haftaya kütüphaneye uğrayacağım."
+        },
+        {
+          "t": 12.1,
+          "speaker": "Walter Bishop",
+          "text": "Lütfen beni geri arayın."
+        },
+        {
+          "t": 13.6,
+          "speaker": "Walter Bishop",
+          "text": "Tarih kitapları okumayı severim."
+        },
+        {
+          "t": 15.2,
+          "speaker": "Walter Bishop",
+          "text": "Kütüphanemiz çok sessiz."
+        }
+      ],
+      "caller": "Walter Bishop"
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "recordedAt": "2025-10-24T17:05",
+      "durationSec": 16,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Priya Shah",
+          "text": "Bayan Ellis, ben Priya."
+        },
+        {
+          "t": 2.3,
+          "speaker": "Priya Shah",
+          "text": "Bu sabah raflara yerleştirmeyi bitirdim."
+        },
+        {
+          "t": 3.9,
+          "speaker": "Priya Shah",
+          "text": "Tarih bölümü baştan sona derli toplu."
+        },
+        {
+          "t": 5.4,
+          "speaker": "Priya Shah",
+          "text": "Yarın bir eğitim oturumum var."
+        },
+        {
+          "t": 6.8,
+          "speaker": "Priya Shah",
+          "text": "Öğleden sonraki vardiyamı değiştirmek istiyorum."
+        },
+        {
+          "t": 8.3,
+          "speaker": "Priya Shah",
+          "text": "Lütfen benim için bir göz atın."
+        },
+        {
+          "t": 9.5,
+          "speaker": "Priya Shah",
+          "text": "Çok teşekkür ederim."
+        },
+        {
+          "t": 10.9,
+          "speaker": "Priya Shah",
+          "text": "Lütfen beni geri arayın."
+        },
+        {
+          "t": 12.1,
+          "speaker": "Priya Shah",
+          "text": "Kütüphanede çok şey öğreniyorum."
+        },
+        {
+          "t": 13.9,
+          "speaker": "Priya Shah",
+          "text": "Yarın size yardım etmek için erken geleceğim."
+        }
+      ],
+      "caller": "Priya Shah"
+    },
+    {
+      "id": "r1",
+      "kind": "memo",
+      "recordedAt": "2025-10-14T11:40",
+      "durationSec": 15,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.3,
+          "speaker": "Naomi",
+          "text": "Nadir eserler kasası bu sabah zamanında açıldı."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Naomi",
+          "text": "Fen River Gazetteer ödünç verildi."
+        },
+        {
+          "t": 4.1,
+          "speaker": "Naomi",
+          "text": "Ödünç kartı kitabın cebinde."
+        },
+        {
+          "t": 5.6,
+          "speaker": "Naomi",
+          "text": "Kapakta hâlâ küçük bir yırtık var."
+        },
+        {
+          "t": 7.4,
+          "speaker": "Naomi",
+          "text": "Okuma salonu akşam beşe kadar açık."
+        },
+        {
+          "t": 9.1,
+          "speaker": "Naomi",
+          "text": "Bu öğleden sonra ödünç masası nöbetindeyim."
+        },
+        {
+          "t": 10.7,
+          "speaker": "Naomi",
+          "text": "Kart kataloğu dolabını kilitlemeyi unutma."
+        },
+        {
+          "t": 12.2,
+          "speaker": "Naomi",
+          "text": "Bin dokuz yüz doksan sekiz kartlarını ayrı tut."
+        }
+      ],
+      "title": "Nadir eserler kasası görevleri"
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "recordedAt": "2025-10-28T16:42",
+      "durationSec": 15,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Frank Doyle",
+          "text": "Bayan Ellis, ben Frank."
+        },
+        {
+          "t": 2.3,
+          "speaker": "Frank Doyle",
+          "text": "Kitap iade kutusunu öğleden sonra dördü kırk geçe açtım."
+        },
+        {
+          "t": 4.8,
+          "speaker": "Frank Doyle",
+          "text": "Kutuda mavi kapaklı bir kitap vardı."
+        },
+        {
+          "t": 6.5,
+          "speaker": "Frank Doyle",
+          "text": "Kutuyu iade masasında bıraktım."
+        },
+        {
+          "t": 8.1,
+          "speaker": "Frank Doyle",
+          "text": "Kütüphanenin kapısı kapanmak üzere."
+        },
+        {
+          "t": 9.5,
+          "speaker": "Frank Doyle",
+          "text": "Avluya baktım."
+        },
+        {
+          "t": 11.0,
+          "speaker": "Frank Doyle",
+          "text": "Bunu duyunca geri ara."
+        },
+        {
+          "t": 12.6,
+          "speaker": "Frank Doyle",
+          "text": "Vardiyam bitti, eve gidiyorum."
+        }
+      ],
+      "caller": "Frank Doyle"
+    },
+    {
+      "id": "r5",
+      "kind": "voicemail",
+      "recordedAt": "2025-11-02T10:15",
+      "durationSec": 15,
+      "audioFile": "r5.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Carl Mercer",
+          "text": "Bayan Ellis, ben Carl."
+        },
+        {
+          "t": 2.3,
+          "speaker": "Carl Mercer",
+          "text": "Julian bana Fen River Gazetteer'ın bir kopyasını teklif etti."
+        },
+        {
+          "t": 4.5,
+          "speaker": "Carl Mercer",
+          "text": "Julian teslimi yarın akşam okul kapısında yapmayı ayarladı."
+        },
+        {
+          "t": 6.4,
+          "speaker": "Carl Mercer",
+          "text": "Emin olmak için arıyorum."
+        },
+        {
+          "t": 7.9,
+          "speaker": "Carl Mercer",
+          "text": "Yeniden satmak için ikinci el kitap alırım."
+        },
+        {
+          "t": 9.5,
+          "speaker": "Carl Mercer",
+          "text": "Julian'ın teklif ettiği fiyat piyasa fiyatından daha ucuz."
+        },
+        {
+          "t": 11.4,
+          "speaker": "Carl Mercer",
+          "text": "Tuhaf geldi, bu yüzden size sormak için arıyorum."
+        },
+        {
+          "t": 13.0,
+          "speaker": "Carl Mercer",
+          "text": "Lütfen beni geri arayın."
+        }
+      ],
+      "caller": "Carl Mercer",
+      "availableAfterQuestion": 10
+    }
+  ],
+  "files": {
+    "passcode": "1408",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "Ekim ödünç defteri.pdf",
+        "type": "pdf",
+        "date": "2025-10-31",
+        "size": "92 KB",
+        "textBody": "ÖDÜNÇ DEFTERİ — EKİM 2025\n12 Eki  LC-104  BK-09  iade 20 Eki\n14 Eki  LC-318  BK-14  iade —\n16 Eki  LC-267  BK-21  iade 22 Eki\n18 Eki  LC-402  BK-05  iade 25 Eki",
+        "description": "Ekim ayına ait kart kodları ve kitap kodlarının defteri."
+      },
+      {
+        "id": "d2",
+        "name": "Nadir eserler kasası envanter raporu.pdf",
+        "type": "pdf",
+        "date": "2026-05-10",
+        "size": "110 KB",
+        "textBody": "NADİR ESERLER KASASI ENVANTER RAPORU\nEnvanter tarihi: 10 Mayıs 2026\nSayılan cilt: 121\nBK-14 numaralı cilt rafta değil.\nSayımı yapan: Naomi Ellis",
+        "description": "Nadir eserler kasasının envanter raporu."
+      },
+      {
+        "id": "d3",
+        "name": "Ödünç alma kuralları.txt",
+        "type": "text",
+        "date": "2025-09-01",
+        "size": "10 KB",
+        "textBody": "ÖDÜNÇ ALMA KURALLARI\nNadir eserler en fazla 14 gün ödünç alınabilir.\nUzatmalar ödünç kartına kaydedilir.\nİade edilen kitaplar kitap iade kutusuna konur.",
+        "description": "Kütüphanenin ödünç alma kuralları."
+      },
+      {
+        "id": "d4",
+        "name": "Kapak onarım faturası.pdf",
+        "type": "pdf",
+        "date": "2025-09-27",
+        "size": "88 KB",
+        "textBody": "KİTAP KAPAĞI ONARIM FATURASI\nKitap: Fen River Gazetteer\nKapora: $450\nKalan: $750\nHarlan Ciltevi",
+        "description": "Nadir eserin kapak onarımına ait fatura."
+      },
+      {
+        "id": "d5",
+        "name": "Okuma salonu programı.txt",
+        "type": "text",
+        "date": "2025-10-01",
+        "size": "8 KB",
+        "textBody": "OKUMA SALONU PROGRAMI\nSabah: 7:30 - 11:30\nÖğleden sonra: 14:00 - 17:00\nÇocuk odası öğleden sonra açılır.",
+        "description": "Kütüphanenin okuma salonu açılış programı."
+      }
+    ]
+  },
+  "suspects": [
+    {
+      "id": "julian",
+      "name": "Julian Marsh",
+      "role": "Kitap ödünç alan kişi",
+      "color": "#5A7BC9",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "priya",
+      "name": "Priya Shah",
+      "role": "Stajyer",
+      "color": "#C95A7B",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "walter",
+      "name": "Walter Bishop",
+      "role": "Kitap koleksiyoncusu",
+      "color": "#7BC95A",
+      "symbol": "book.fill"
+    },
+    {
+      "id": "dana",
+      "name": "Dana Kowalski",
+      "role": "Kitapları iade eden personel",
+      "color": "#B45AC9",
+      "symbol": "person.fill"
+    }
+  ],
+  "culpritId": "julian",
+  "ending": {
+    "truth": [
+      "14 Ekim 2025'te ödünç defteri, LC-318 numaralı kartın BK-14 kodlu Fen River Gazetteer'ı ödünç aldığını gösteriyor ve ödünç kartında son teslim tarihi 28 Ekim 2025 olarak yazıyor. Kitap defterde hiçbir zaman iade edildi olarak kaydedilmemiş.",
+      "28 Ekim 2025 öğleden sonra iade masası kamerası, beyaz çizgili mavi yün atkılı bir kişinin saat 16:37'de kutuya mavi kapaklı bir kitap bıraktığını kaydetti; güvenlik görevlisi kutuyu 16:40'ta açtı. İade kutusu fotoğrafında mavi kapaklı kitap ve bronz yaprak şeklinde bir ayraç klipsi görünüyor, nadir eser değil.",
+      "Güvenlik görevlisinin gönderdiği fotoğraf, eğitim odasındaki saati 15:10 olarak gösteriyor; bu da stajyerin son teslim gününün öğleden sonrasında eğitim odasında olduğunu kanıtlıyor. Defter, koleksiyoncunun kartıyla aldığı kitabı 20 Ekim'de iade ettiğini gösteriyor; çocuk odası kamerası ise kitapları iade eden personelin 16:30'da çocuklara hikâye okuduğunu kaydetti.",
+      "İkinci el kitap alıcısının sesli mesajı, Julian'ın Fen River Gazetteer'ı satışa çıkardığını ve teslimi okul kapısında ayarladığını gösteriyor. Okuyucu kartı panosunda LC-318 numaralı kart Julian Marsh adının yanında yer alıyor ve bu, defterdeki BK-14 ödünç satırıyla eşleşiyor.",
+      "Çapraz kontrol tamamlandıktan sonra nadir eser ikinci el kitap alıcısından geri alındı. Stajyer hakkındaki ilk sonuç geri çekildi.",
+      "Dava kapandı: Fen River Gazetteer nadir eserler rafına geri dönüyor ve stajyerin adı kayıp belge raporundan çıkarılıyor. 1998'den kalma el yazısı ödünç kartları hâlâ kütüphanecinin masa çekmecesinde duruyor."
+    ],
+    "wrongVerdictNote": "Yanlış kişi. Ödünç defterini okuyucu kartı panosuyla karşılaştırın, ayrıca güvenlik görevlisinin fotoğrafındaki saati kişinin videoda göründüğü saatle karşılaştırın."
+  }
+}

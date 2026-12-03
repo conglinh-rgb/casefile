@@ -1,0 +1,2142 @@
+{
+  "id": "bakery-at-4am",
+  "title": "De bakkerij om 4 uur 's nachts",
+  "language": "nl",
+  "voices": {
+    "Hank Pruitt": {
+      "gender": "male"
+    },
+    "Holly Barnes": {
+      "gender": "female"
+    },
+    "Kyle Rourke": {
+      "gender": "male"
+    },
+    "Lena": {
+      "gender": "female"
+    },
+    "Mevr. Tate": {
+      "gender": "female"
+    },
+    "Nora Whitfield": {
+      "gender": "female"
+    }
+  },
+  "narrator": {
+    "name": "Nate Brooks",
+    "role": "Ingehuurde broodkoerier",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "news",
+      "channel": "Zesuurjournaal · Elmsworth Channel 6",
+      "headline": "Bakkerij aan het eind van Alder Lane gebruikte ondermaats meel",
+      "videoFile": "intro_news.mp4",
+      "posterFile": "intro_news_poster.jpg",
+      "durationSec": 19,
+      "lines": [
+        {
+          "t": 0.8,
+          "text": "Ochtendbulletin, dinsdag 17 maart."
+        },
+        {
+          "t": 4.3,
+          "text": "De gemeentelijke gezondheidsdienst heeft vastgesteld dat een bakkerij aan het eind van Alder Lane ondermaats meel gebruikte."
+        },
+        {
+          "t": 8.5,
+          "text": "Alle 4 meelmonsters uit de opslagruimte zijn afgekeurd."
+        },
+        {
+          "t": 11.6,
+          "text": "De dienst ontving 27 klachten over zuur, plat brood."
+        },
+        {
+          "t": 15.7,
+          "text": "De eigenaar is niet verschenen om tekst en uitleg te geven."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "De bakkerij uit het bericht is die van mevrouw Whitfield. Haar telefoon is bij mij."
+    },
+    {
+      "type": "text",
+      "text": "Ik ben Nate Brooks, ingehuurde broodkoerier voor de ochtendronde. Om 4:20 uur op 14 maart raapte ik deze telefoon op van de stoep bij de bakkerij."
+    },
+    {
+      "type": "text",
+      "text": "Sinds die ochtend heb ik mevrouw Whitfield niet meer gezien. Het oordeel is geveld, maar degene die het moet uitleggen is vermist."
+    },
+    {
+      "type": "text",
+      "text": "De telefoon van de eigenaar viel om 4 uur 's nachts voor de winkel, en daarna kwam de eigenaar nooit meer terug. Daarover zegt het bericht niets."
+    },
+    {
+      "type": "text",
+      "text": "Ik heb de telefoon aangegeven bij de politie van Elmsworth. Ze hebben hem geregistreerd, maar niemand heeft hem bekeken."
+    },
+    {
+      "type": "text",
+      "text": "Mijn ronde begint om 4 uur 's nachts en ik heb geen tijd om de telefoon door te nemen. Ik heb een buitenstaander nodig die dat voor me doet; ik stel steeds één vraag tegelijk."
+    },
+    {
+      "type": "text",
+      "text": "Ik wil de waarheid, geen troost. Als ik ernaast zit, zeg het dan gewoon."
+    },
+    {
+      "type": "text",
+      "text": "Elke ochtend legt mevrouw Whitfield het eerste brood apart voor het oude dametje aan het eind van de straat. De afgelopen ochtenden zat ze nog steeds voor de deur te wachten."
+    },
+    {
+      "type": "text",
+      "text": "De eerste opdracht is een kleine: open de app Foto's en bekijk de foto van de oven die op de ochtend van 14 maart is genomen."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "De telefoon staat open op de app Foto's. De foto van de oven van de ochtend van 14 maart is de nieuwste foto op de telefoon.",
+      "prompt": "Welke tijd staat er op het display van de oven op die foto?",
+      "accepted": [
+        "04:07",
+        "4:07",
+        "407",
+        "0407",
+        "4.07",
+        "zeven over vier",
+        "7 over 4",
+        "4 07",
+        "4:07 AM",
+        "4:07am",
+        "four oh seven",
+        "seven past four",
+        "7 past 4"
+      ],
+      "nearMisses": [
+        {
+          "answer": "04:09",
+          "reply": "Dat is de tijd die de telefoon op de foto heeft gezet. Kijk naar het display van de oven in beeld."
+        },
+        {
+          "answer": "04:00",
+          "reply": "Bijna. Het display van de oven staat een paar minuten na 4 uur."
+        }
+      ],
+      "correctReply": "Klopt, het display van de oven op de foto geeft 04:07 aan. Deze tijd zegt nog niet wie er toen in de winkel was.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Kijk in de app Foto's, bij de foto van de oven van de ochtend van 14 maart.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de foto van de oven en zoom in op het display.",
+          "appId": "photos",
+          "itemId": "p01"
+        },
+        {
+          "level": 3,
+          "text": "Het display begint met het cijfer 4, en de minuten bestaan uit één cijfer.",
+          "appId": "photos",
+          "itemId": "p01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Je hebt de tijd op het display van de oven. In Nora's notities staat een aparte partij meel in de opslagruimte.",
+      "prompt": "Onder welke code staat de partij meel in de opslagruimte geregistreerd?",
+      "accepted": [
+        "WF-01",
+        "WF01",
+        "WF 01",
+        "partij WF-01",
+        "partij WF01",
+        "code WF-01",
+        "batch WF-01",
+        "batch WF01"
+      ],
+      "nearMisses": [
+        {
+          "answer": "WF-02",
+          "reply": "Dat is de oude partij meel. Zoek de partij die in de opslagruimte wordt bewaard."
+        }
+      ],
+      "correctReply": "Klopt, de partij meel in de opslagruimte heeft code WF-01. Deze code zegt nog niet hoeveel zakken er over zijn.",
+      "unlocks": {
+        "apps": [
+          "calendar"
+        ],
+        "items": [
+          {
+            "id": "photos.p03",
+            "label": "Foto van meelzakken in de opslagruimte"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lees de notities over het tellen van de meelzakken.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "Open de notitie over de telling van de meelzakken van 13 maart.",
+          "appId": "notes",
+          "itemId": "n2"
+        },
+        {
+          "level": 3,
+          "text": "De code begint met WF en staat op de regel van de binnenste opslagruimte.",
+          "appId": "notes",
+          "itemId": "n2"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "mediaOnly": true,
+      "context": "De agenda toont een meellevering op 10 maart. De foto van de meelzakken in de opslagruimte is net verschenen in de app Foto's.",
+      "prompt": "Welke lotcode staat er op de meelzak vooraan op die foto?",
+      "accepted": [
+        "2407",
+        "lot 2407",
+        "lotcode 2407",
+        "lotnummer 2407",
+        "partijnummer 2407",
+        "#2407",
+        "lot #2407",
+        "lot code 2407",
+        "lot number 2407",
+        "lot no 2407"
+      ],
+      "nearMisses": [
+        {
+          "answer": "50",
+          "reply": "Dat is het gewicht dat op de achterste zak staat. Kijk naar de zak vooraan."
+        },
+        {
+          "answer": "50 lb",
+          "reply": "Dat is het gewicht van de zak. Kijk naar de grote letters op de voorste zak."
+        }
+      ],
+      "correctReply": "Klopt, op de voorste meelzak staat lotcode 2407. Deze lotcode zegt nog niet wie het meel heeft meegenomen.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Kijk in de app Foto's, bij de foto van de opgestapelde meelzakken in de opslagruimte.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de foto van de meelzakken en zoom in op de voorste zak.",
+          "appId": "photos",
+          "itemId": "p03"
+        },
+        {
+          "level": 3,
+          "text": "De lotcode bestaat uit vier cijfers en begint met 2.",
+          "appId": "photos",
+          "itemId": "p03"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "Je hebt de lotcode van de meelzak. Een notitie vermeldt Hanks onbetaalde broodrekening, en het rekeningafschrift laat zien wat Hank heeft betaald.",
+      "prompt": "Hoeveel is Hank na de al gedane betaling nog schuldig?",
+      "accepted": [
+        "200",
+        "200.00",
+        "$200",
+        "$200.00",
+        "200 dollar",
+        "tweehonderd",
+        "tweehonderd dollar",
+        "200 usd",
+        "200 dollars",
+        "two hundred",
+        "two hundred dollars",
+        "200 bucks"
+      ],
+      "nearMisses": [
+        {
+          "answer": "320",
+          "reply": "Dat is de oorspronkelijke schuld. Trek af wat Hank heeft betaald."
+        },
+        {
+          "answer": "120",
+          "reply": "Dat is wat Hank heeft betaald. Trek dat af van de oorspronkelijke schuld."
+        }
+      ],
+      "correctReply": "Klopt, Hank is nog $200 schuldig. Deze schuld zegt nog niet wie het meel heeft meegenomen.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lees de notitie over de schuld en het rekeningafschrift.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "Hanks betaling staat bij de transactie van 12 maart.",
+          "appId": "bank",
+          "itemId": "t-hank-1"
+        },
+        {
+          "level": 3,
+          "text": "Reken $320 min $120.",
+          "appId": "bank",
+          "itemId": "t-hank-1"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "De resterende schuld is uitgerekend. In Dictafoon staat een voicemail van Kyle van de ochtend van 14 maart.",
+      "prompt": "Hoe laat zegt Kyle dat hij bij de winkel aankwam?",
+      "accepted": [
+        "03:40",
+        "3:40",
+        "340",
+        "0340",
+        "3.40",
+        "twintig voor vier",
+        "20 voor 4",
+        "3 40",
+        "3:40 AM",
+        "3:40am",
+        "three forty",
+        "twenty to four",
+        "20 to 4",
+        "3 40 am"
+      ],
+      "nearMisses": [
+        {
+          "answer": "03:41",
+          "reply": "Dat is het tijdstip waarop de voicemail is opgenomen. Luister naar de zin waarin Kyle zegt wanneer hij aankwam."
+        }
+      ],
+      "correctReply": "Klopt, Kyle zegt dat hij om 03:40 bij de winkel aankwam. Deze tijd zegt nog niet wie er om 4 uur in de opslagruimte was.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Luister naar de voicemails in Dictafoon.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Open Kyles voicemail van de ochtend van 14 maart.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "Kyle noemt zijn aankomsttijd in de tweede zin van de voicemail.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "Je weet hoe laat Kyle aankwam. De mail van de leverancier vermeldt het aantal geleverde meelzakken, en Nora's notitie het aantal gebruikte en getelde zakken.",
+      "prompt": "Hoeveel pond meel ontbreekt er in de opslagruimte?",
+      "accepted": [
+        "300 lb",
+        "300lb",
+        "300 lbs",
+        "300",
+        "300 pond",
+        "driehonderd",
+        "driehonderd pond",
+        "300lbs",
+        "300 pounds",
+        "three hundred",
+        "three hundred pounds",
+        "300 lb."
+      ],
+      "nearMisses": [
+        {
+          "answer": "31 zakken",
+          "reply": "Dat is het aantal getelde zakken. Bereken eerst het aantal ontbrekende zakken."
+        },
+        {
+          "answer": "40 zakken",
+          "reply": "Dat is het aantal geleverde zakken. Trek het aantal gebruikte en getelde zakken eraf."
+        },
+        {
+          "answer": "6 zakken",
+          "reply": "Dat is het aantal ontbrekende zakken. Reken om naar pond, 50 lb per zak."
+        }
+      ],
+      "correctReply": "Klopt, er ontbreekt 300 lb meel. Dit tekort zegt nog niet wie het meel heeft meegenomen.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lees de mail van de meelleverancier en de notitie over de telling van de zakken.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "De mail van de leverancier vermeldt de geleverde zakken. De notitie over de telling vermeldt het aantal gebruikte en getelde zakken.",
+          "appId": "mail",
+          "itemId": "m1"
+        },
+        {
+          "level": 3,
+          "text": "Reken 40 min 3 min 31, en vermenigvuldig dat met 50 lb.",
+          "appId": "mail",
+          "itemId": "m1"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "Het ontbrekende meel is bekend. De app Bestanden is open; de toegangscode bestaat uit twee gegevens die al op de telefoon staan.",
+      "prompt": "Aan wie zijn volgens het uitgifteregister om 04:12 6 zakken meel uitgegeven?",
+      "accepted": [
+        "Kyle",
+        "Kyle Rourke",
+        "Rourke",
+        "meneer Rourke",
+        "dhr. Rourke",
+        "meneer Kyle",
+        "Mr. Kyle",
+        "Mr. Rourke",
+        "Mr. Kyle Rourke"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Wade",
+          "reply": "Die naam staat niet op de regel van 04:12. Lees de uitgifteregel van 04:12 nog eens."
+        },
+        {
+          "answer": "Holly",
+          "reply": "Die naam staat niet op de regel van 04:12. Lees de uitgifteregel van 04:12 nog eens."
+        }
+      ],
+      "correctReply": "Klopt, volgens het register zijn er 6 zakken meel aan Kyle uitgegeven. Deze regel zegt nog niet wie hem heeft geschreven.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p12",
+            "label": "Foto van de motor voor de winkel"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Open de app Bestanden. De toegangscode combineert het huisnummer uit het bericht van Mevr. Tate met de dag van de maand van de trouwdatum in de Agenda.",
+          "appId": "files"
+        },
+        {
+          "level": 2,
+          "text": "Open het uitgifteregister in de app Bestanden.",
+          "appId": "files",
+          "itemId": "d1"
+        },
+        {
+          "level": 3,
+          "text": "Op de regel van 04:12 staat een ontvanger wiens naam met een K begint.",
+          "appId": "files",
+          "itemId": "d1"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "Je hebt de naam in het register. De foto van de motor voor de winkel is net verschenen in Foto's.",
+      "prompt": "Welk voorwerp ligt op het zadel van de motor op die foto?",
+      "accepted": [
+        "pet",
+        "honkbalpet",
+        "baseballpet",
+        "gestreepte pet",
+        "blauwe pet",
+        "blauwe honkbalpet",
+        "pet met witte strepen",
+        "blauwe pet met witte strepen",
+        "cap",
+        "a cap",
+        "baseball cap",
+        "a baseball cap",
+        "ball cap",
+        "striped cap",
+        "white-striped cap",
+        "striped baseball cap",
+        "white-striped baseball cap",
+        "blue cap",
+        "blue baseball cap",
+        "blue striped cap",
+        "blue hat",
+        "blue cap with white stripes",
+        "hat"
+      ],
+      "nearMisses": [
+        {
+          "answer": "notitieboekje",
+          "reply": "Het notitieboekje ligt in de linkerhoek van de foto. Kijk wat er op het zadel van de motor ligt."
+        },
+        {
+          "answer": "meelzak",
+          "reply": "De meelzak staat rechts van de motor. Kijk wat er op het zadel van de motor ligt."
+        }
+      ],
+      "correctReply": "Klopt, er ligt een honkbalpet op het zadel van de motor. Dit voorwerp zegt nog niet wie hem droeg op de ochtend van 14 maart.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-rosa",
+            "label": "Bericht van Rosa"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Kijk in Foto's, bij de foto van de motor voor de winkel.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de foto van de motor en zoek het zadel.",
+          "appId": "photos",
+          "itemId": "p12"
+        },
+        {
+          "level": 3,
+          "text": "Het voorwerp dat je zoekt is hoofddeksel, en ligt precies op het zadel.",
+          "appId": "photos",
+          "itemId": "p12"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "mediaOnly": true,
+      "context": "Je weet welk voorwerp op het zadel van de motor ligt. Het gesprek met Rosa is net verschenen, met een bijgevoegde foto.",
+      "prompt": "Hoe laat geeft de klok aan op de foto die Rosa stuurde?",
+      "accepted": [
+        "04:10",
+        "4:10",
+        "410",
+        "0410",
+        "4.10",
+        "4 10",
+        "tien over vier",
+        "10 over 4",
+        "4:10 AM",
+        "4:10am",
+        "ten past four",
+        "10 past 4",
+        "four ten"
+      ],
+      "nearMisses": [
+        {
+          "answer": "04:14",
+          "reply": "Dat is het tijdstip waarop het bericht is verstuurd. Kijk naar de klok op de foto."
+        },
+        {
+          "answer": "04:07",
+          "reply": "Dat is het display van de oven. Kijk naar de klok op de foto die Rosa stuurde."
+        }
+      ],
+      "correctReply": "Klopt, de klok op Rosa's foto staat op 04:10. Dit tijdstip zegt nog niet wie de meelzak naar de motor droeg.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Video voor de winkel"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lees het gesprek met Rosa in Berichten.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Open de bijgevoegde foto in het gesprek met Rosa.",
+          "appId": "messages",
+          "itemId": "c-rosa"
+        },
+        {
+          "level": 3,
+          "text": "De grote wijzer staat precies op de 2 en de kleine wijzer net voorbij de 4.",
+          "appId": "messages",
+          "itemId": "c-rosa"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "mediaOnly": true,
+      "context": "Je hebt de tijd op de klok in Rosa's foto. De video voor de winkel is net verschenen in Foto's.",
+      "prompt": "Wat is de tijdcode waarop de persoon met de meelzak in de video verschijnt?",
+      "accepted": [
+        "04:13",
+        "4:13",
+        "413",
+        "0413",
+        "04:13:01",
+        "4:13:01",
+        "4 13",
+        "dertien over vier",
+        "4:13 AM",
+        "4:13am",
+        "thirteen past four",
+        "13 past 4",
+        "four thirteen"
+      ],
+      "nearMisses": [
+        {
+          "answer": "04:12",
+          "reply": "Dat is de tijd in het uitgifteregister. Kijk naar de tijdcode van de video."
+        },
+        {
+          "answer": "04:10",
+          "reply": "Dat is de klok bij de poort van de markt. Kijk naar de tijdcode van de video."
+        }
+      ],
+      "correctReply": "Klopt, de persoon met de meelzak verschijnt op tijdcode 04:13. Dit tijdstip zegt nog niet wie die persoon is.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "voiceMemos.r5",
+            "label": "Nieuwe voicemail"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Bekijk de video voor de winkel in Foto's.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de video voor de winkel en kijk de clip tot het einde.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "De persoon verschijnt in de zevende seconde van de clip.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "Je hebt het tijdstip waarop de draagster of drager van de zak verschijnt. Er is net een nieuwe voicemail verschenen in Dictafoon.",
+      "prompt": "In de nieuwe voicemail wordt een ontmoetingsplek genoemd voor een overdracht van meel. Waar is dat?",
+      "accepted": [
+        "groothandelsmarkt",
+        "op de groothandelsmarkt",
+        "groothandel",
+        "groothandelmarkt",
+        "Elmsworth groothandelsmarkt",
+        "groothandelsmarkt Elmsworth",
+        "wholesale market",
+        "the wholesale market",
+        "at the wholesale market",
+        "wholesale",
+        "the wholesale",
+        "Elmsworth wholesale market"
+      ],
+      "nearMisses": [
+        {
+          "answer": "opslagruimte winkel",
+          "reply": "De opslagruimte van de winkel is een andere plek. Luister nog eens naar de zin over de overdracht in de voicemail."
+        }
+      ],
+      "correctReply": "Klopt, de voicemail noemt de groothandelsmarkt als plek voor de overdracht van het meel. Deze plek zegt nog niet wie de meelzak naar de motor droeg.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p15",
+            "label": "Foto van de personeelskluisjes"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Luister naar de nieuwe voicemail in Dictafoon.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Open de voicemail van Lena.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        },
+        {
+          "level": 3,
+          "text": "De plek van de overdracht wordt in de derde zin van de voicemail genoemd.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "context": "Je hebt de plek van de overdracht van het meel. De foto van de personeelskluisjes is net verschenen in Foto's.",
+      "prompt": "In wiens kluisje hangt op die foto het schort met de witte zak?",
+      "accepted": [
+        "Wade",
+        "Wade Calloway",
+        "Calloway",
+        "meneer Calloway",
+        "meneer Wade",
+        "dhr. Calloway",
+        "Mr. Wade",
+        "Mr. Calloway",
+        "Mr. Wade Calloway"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Holly Barnes",
+          "reply": "In dat kluisje hangt geen schort met een witte zak. Zoek het kluisje met het schort met de witte zak."
+        },
+        {
+          "answer": "Kyle Rourke",
+          "reply": "In dat kluisje hangt geen schort met een witte zak. Zoek het kluisje met het schort met de witte zak."
+        }
+      ],
+      "correctReply": "Klopt, het schort met de witte zak hangt in het kluisje van Wade Calloway. Met deze naam is de reeks feiten op de telefoon rond.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Kijk in Foto's, bij de foto van de personeelskluisjes.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de foto van de personeelskluisjes en zoek het schort met de witte zak.",
+          "appId": "photos",
+          "itemId": "p15"
+        },
+        {
+          "level": 3,
+          "text": "Het schort met de witte zak staat in de derde rij van de foto.",
+          "appId": "photos",
+          "itemId": "p15"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Niet juist. Bekijk de feiten op de telefoon nog eens.",
+    "Dat klopt niet. Lees het item dat je net hebt geopend nog eens.",
+    "Niet juist. Het feit dat je zoekt staat nog op de telefoon.",
+    "Dat klopt niet. Controleer de tijden en getallen op de telefoon nog eens."
+  ],
+  "finalePrompt": "De telefoon heeft genoeg feiten prijsgegeven. Wie heeft op basis van die feiten de meelzakken van de winkel meegenomen?",
+  "phone": {
+    "ownerName": "Nora Whitfield",
+    "clock": "07:00",
+    "today": "2026-03-18",
+    "wallpaperColor": "#8A5A33",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#C98A4B",
+        "symbol": "birthday.cake.fill",
+        "caption": "Het eerste brood",
+        "imageFile": "p04.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 3,
+        "markedDays": [
+          9,
+          10,
+          14,
+          30
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Berichten",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "Geen berichten",
+        "placeholderCaption": "Nora's berichten",
+        "badgeCount": 2
+      },
+      {
+        "id": "photos",
+        "name": "Foto's",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "Geen foto's",
+        "placeholderCaption": "Foto's op de telefoon",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notities",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "Geen notities",
+        "placeholderCaption": "Nora's notities",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Dictafoon",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "Geen opnames",
+        "placeholderCaption": "Opnames en voicemail",
+        "badgeCount": 0
+      },
+      {
+        "id": "bank",
+        "name": "Bank",
+        "symbol": "building.columns.fill",
+        "color": "#007AFF",
+        "unlockedAtStart": false,
+        "emptyMessage": "Geen transacties",
+        "placeholderCaption": "Nora's afschrift",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "Mail",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "Geen mail",
+        "placeholderCaption": "Nora's mail",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "Agenda",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": false,
+        "emptyMessage": "Geen afspraken",
+        "placeholderCaption": "Nora's agenda",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "Bestanden",
+        "symbol": "folder.fill",
+        "color": "#8E8E93",
+        "unlockedAtStart": false,
+        "emptyMessage": "Geen bestanden",
+        "placeholderCaption": "Met toegangscode beveiligde bestanden",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-tate",
+      "name": "Mevr. Tate",
+      "color": "#C97B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-08T06:12",
+          "text": "Nora, ik woon op nummer 18 aan het eind van het steegje. Ik zit elke ochtend voor de deur."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-08T06:20",
+          "text": "Ja, mevrouw. Ik leg het eerste brood voor u apart."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T06:05",
+          "text": "Het brood was heerlijk vanochtend, lieverd."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T06:12",
+          "text": "Dank u. Morgen leg ik het uwe weer apart, zoals altijd."
+        }
+      ]
+    },
+    {
+      "id": "c-zoe",
+      "name": "Zoe",
+      "color": "#5A7BC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-11T20:14",
+          "text": "Mam, ik heb morgen vroeg college. Vergeet je medicijnen niet."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-11T20:20",
+          "text": "Ja. Ik heb genoeg medicijnen tot het eind van de maand."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T20:31",
+          "text": "Mam, ben je klaar met het tellen van de meelzakken?"
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T20:40",
+          "text": "Ik heb ze geteld. Morgen controleer ik het nog een keer."
+        }
+      ]
+    },
+    {
+      "id": "c-wade",
+      "name": "Wade Calloway",
+      "color": "#7BC95A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-12T09:15",
+          "text": "Mevrouw Whitfield, ik ben klaar met het kneden van het deeg."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-12T09:22",
+          "text": "Oké. Kijk jij even in de opslagruimte voor me?"
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T19:00",
+          "text": "Ik kom morgen vroeg, om 4 uur. Gaat u maar rusten."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T19:06",
+          "text": "Oké. Vergeet het uitgifteregister niet bij te werken."
+        }
+      ]
+    },
+    {
+      "id": "c-hank",
+      "name": "Hank Pruitt",
+      "color": "#C95A7B",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-10T08:40",
+          "text": "Mevrouw Whitfield, mijn café neemt zoals gewoonlijk brood af. Ik betaal aan het eind van de week."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-10T08:52",
+          "text": "Oké. Betaal wel op tijd."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-12T10:15",
+          "text": "Ik heb een deel overgemaakt. De rest betaal ik later."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-12T10:24",
+          "text": "Begrepen. Wacht er niet te lang mee."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T17:30",
+          "text": "Blijf het brood nou maar leveren. Ik laat je heus niet zitten."
+        }
+      ]
+    },
+    {
+      "id": "c-holly",
+      "name": "Holly Barnes",
+      "color": "#B45AC9",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-12T18:00",
+          "text": "Mevrouw Whitfield, ik draai morgen zoals gewoonlijk de ochtenddienst in de verkoop."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-12T18:08",
+          "text": "Oké. Wil je het kleingeld voor me tellen?"
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T18:20",
+          "text": "Mevrouw Whitfield, mag ik de 14e en 15e vrij nemen om naar mijn geboorteplaats te gaan?"
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T18:28",
+          "text": "Natuurlijk, ga maar. Die twee dagen doe ik de verkoop zelf."
+        }
+      ]
+    },
+    {
+      "id": "c-kyle",
+      "name": "Kyle Rourke",
+      "color": "#C9A65A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-10T07:30",
+          "text": "Mevrouw Whitfield, ik heb het meel bij de winkel afgeleverd."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-10T07:38",
+          "text": "Oké. Wil je het in de binnenste opslagruimte opstapelen?"
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T16:30",
+          "text": "Ik breng morgenochtend vroeg de gist."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T16:38",
+          "text": "Oké. Zorg dat je hier voor 4 uur bent."
+        }
+      ]
+    },
+    {
+      "id": "c-group",
+      "name": "Whitfield's Bakery",
+      "color": "#5AC9B4",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-11T08:00",
+          "text": "Holly: Het brood was vanochtend al vroeg uitverkocht, mevrouw Whitfield."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-11T08:05",
+          "text": "Oké. Morgen bakken we een extra lading."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-12T16:30",
+          "text": "Wade: Ik ben klaar met het schoonmaken van de oven."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T17:45",
+          "text": "Kyle: Ik breng de gist morgenochtend voor 4 uur."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T17:50",
+          "text": "Oké. Als iemand moe is, zeg het me op tijd."
+        }
+      ]
+    },
+    {
+      "id": "c-rosa",
+      "name": "Rosa Delgado",
+      "color": "#8A6BC9",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-12T06:20",
+          "text": "Mevrouw Whitfield, de groenten zijn vanochtend heel vers."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-12T06:28",
+          "text": "Oké. Ik kom morgen even langs bij je kraam."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-14T04:14",
+          "text": "Hank heeft vanochtend groenten bij mijn kraam gekocht. Hier is een foto die ik van de marktpoort heb gemaakt.",
+          "imageFile": "chat01.jpg"
+        }
+      ],
+      "availableAfterQuestion": 8
+    }
+  ],
+  "photos": [
+    {
+      "id": "p15",
+      "fileName": "IMG_3101.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2026-03-09T08:00",
+      "location": "Bakkerij",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Kluisjes in de winkel",
+      "description": "De personeelskluisjes hebben vier vakken met de namen Nora Whitfield, Holly Barnes, Wade Calloway, Kyle Rourke. In het vak van Wade Calloway hangt een schort met een grote witte zak.",
+      "availableAfterQuestion": 11
+    },
+    {
+      "id": "p18",
+      "fileName": "IMG_3110.HEIC",
+      "imageFile": "p18.jpg",
+      "takenAt": "2026-03-09T09:30",
+      "location": "Bakkerij",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Bakschema",
+      "description": "In het receptenboek staat: deeg kneden om 3:00, bakken om 4:00, ochtendverkoop om 5:30, middagbrood om 15:00."
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_3130.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2026-03-10T07:45",
+      "location": "Bakkerij",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Leveringspapieren meel",
+      "description": "Op de leveringsfactuur van het meel staat: leverdatum 10 maart 2026, geleverd door Dale Hutchins, ontvangen door Nora Whitfield, goederen volledig ontvangen."
+    },
+    {
+      "id": "p17",
+      "fileName": "IMG_3122.HEIC",
+      "imageFile": "p17.jpg",
+      "takenAt": "2026-03-10T05:40",
+      "location": "Straat voor de winkel",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Straat bij dageraad",
+      "description": "De straat voor de winkel bij dageraad, met daken en een lege weg."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_3141.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2026-03-10T19:00",
+      "location": "Huis van Nora",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Avondeten",
+      "description": "Een familiemaaltijd met vijf gerechten op ronde borden."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_3155.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2026-03-11T06:00",
+      "location": "Boerenmarkt",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Boerenmarkt",
+      "description": "De boerenmarkt met overdekte kramen en uitgestalde groenten."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_3163.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2026-03-11T09:15",
+      "location": "Opslagruimte van de winkel",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Meelzakken in de opslagruimte",
+      "description": "Zes opgestapelde meelzakken, elk bedrukt met 50 lb."
+    },
+    {
+      "id": "p16",
+      "fileName": "IMG_3170.HEIC",
+      "imageFile": "p16.jpg",
+      "takenAt": "2026-03-11T12:00",
+      "location": "Voor de winkel",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Kat voor de winkel",
+      "description": "Een kat die naast een brood voor de winkel ligt."
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_3180.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2026-03-12T08:20",
+      "location": "Bakkerij",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Display in de winkel",
+      "description": "Het display van de meelweegschaal geeft 50.0 lb aan."
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_3188.HEIC",
+      "imageFile": "p11.jpg",
+      "takenAt": "2026-03-12T15:30",
+      "location": "Bakkerij",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Regen op het dak van de winkel",
+      "description": "Regen die op het dak van de winkel valt, regendruppels en dakpannen."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_3195.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2026-03-12T16:40",
+      "location": "Voor de winkel",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Motor voor de winkel",
+      "description": "Een motor voor de winkel, met een honkbalpet met witte streep op het zadel."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_3202.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2026-03-13T05:30",
+      "location": "Bakkerij",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Brood op een bord",
+      "description": "Een brood op een rond bord."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_3210.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2026-03-13T06:10",
+      "location": "Bakkerij",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Vitrine met ochtendbrood",
+      "description": "De vitrine met ochtendbrood, met broden op drie planken."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_3218.HEIC",
+      "imageFile": "p13.jpg",
+      "takenAt": "2026-03-13T07:00",
+      "location": "Bakkerij",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Brood in de winkel",
+      "description": "Een close-up van een brood in de winkel."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_3225.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2026-03-13T17:20",
+      "location": "Opslagruimte van de winkel",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Opgestapelde meelzakken in de opslagruimte",
+      "description": "Drie opgestapelde meelzakken in de opslagruimte. Op de voorste zak staat LOT 2407 en WHEAT FLOUR.",
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_3233.HEIC",
+      "imageFile": "p12.jpg",
+      "takenAt": "2026-03-14T03:30",
+      "location": "Voor de winkel",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Motor voor de winkel",
+      "description": "Een motor voor de winkel in het donker, met een meelzak ernaast, een honkbalpet met witte streep op het zadel en een notitieboekje in de linkerhoek.",
+      "availableAfterQuestion": 7
+    },
+    {
+      "id": "p01",
+      "fileName": "IMG_3240.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-03-14T04:09",
+      "location": "Bakkerij",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Oven in de ochtend",
+      "description": "De oven van de winkel; het display geeft 04:07 aan en er liggen broden in."
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_3247.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2026-03-14T10:00",
+      "location": "Huis op het platteland",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Erf op het platteland",
+      "description": "Een erf op het platteland met een dak en groene bomen."
+    }
+  ],
+  "videos": [
+    {
+      "id": "v02",
+      "fileName": "VID_2010.MOV",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2026-03-13T15:00",
+      "durationSec": 8,
+      "location": "Bakkerij",
+      "caption": "Camera in de winkel",
+      "description": "Een dagcamera in de winkel legt vast hoe iemand langs de broodvitrine loopt, tijdstempel 13 maart 2026 15:00."
+    },
+    {
+      "id": "v01",
+      "fileName": "VID_2021.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2026-03-14T04:12",
+      "durationSec": 8,
+      "location": "Voor de winkel",
+      "caption": "Camera voor de winkel",
+      "description": "Nachtcamera voor de winkel. Het eerste beeld toont alleen de winkeldeur en een meelzak. Op tijdstempel 04:13:01 stapt iemand met een honkbalpet met witte streep en een schort met een witte zak naar buiten, met een meelzak in de handen.",
+      "availableAfterQuestion": 9
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Niet vergeten",
+      "modifiedAt": "2026-03-02T08:00",
+      "body": "Toegangscode app Bestanden: huisnummer van Mevr. Tate, daarna de dag van onze trouwdag (twee cijfers).\nDeeg kneden om 3 uur 's nachts.\nHet eerste brood apart leggen voor Mevr. Tate."
+    },
+    {
+      "id": "n2",
+      "title": "Telling meelzakken 13 maart",
+      "modifiedAt": "2026-03-13T21:30",
+      "body": "Binnenste opslagruimte: partij WF-01 geteld: 31 zakken.\n3 zakken gebruikt van 11 t/m 13 maart.\nVan de oude partij WF-02 zijn nog 4 zakken over."
+    },
+    {
+      "id": "n3",
+      "title": "Meel en gist",
+      "modifiedAt": "2026-03-10T09:30",
+      "body": "Deze lading meel: 40 zakken van elk 50 lb.\nIn totaal 2,000 lb.\nOpgestapeld in de binnenste opslagruimte, bij de deur."
+    },
+    {
+      "id": "n4",
+      "title": "Broodschuld",
+      "modifiedAt": "2026-03-10T09:00",
+      "body": "Hank is $320 schuldig voor brood.\nHank heeft beloofd eind van de week te betalen.\nHet café neemt elke ochtend brood af."
+    },
+    {
+      "id": "n5",
+      "title": "Medicijnen van Nora",
+      "modifiedAt": "2026-03-01T09:00",
+      "body": "Op 1 maart een doosje met 30 pillen gekocht.\n1 pil per dag innemen.\nOp 30 maart zijn ze op."
+    },
+    {
+      "id": "n6",
+      "title": "Voorbereiding bakken",
+      "modifiedAt": "2026-03-13T17:00",
+      "body": "De motor van de winkel wordt gebruikt voor het bezorgen van het ochtendbrood.\nDe gist controleren voor het kneden.\nDe broodbakken met papier bekleden."
+    },
+    {
+      "id": "n7",
+      "title": "Werkrooster",
+      "modifiedAt": "2026-03-06T08:00",
+      "body": "Holly: ochtendverkoop.\nWade: deeg kneden en het uitgifteregister bijhouden.\nKyle: meel en gist per rit leveren."
+    },
+    {
+      "id": "n8",
+      "title": "Huishoudelijke klusjes",
+      "modifiedAt": "2026-03-07T20:00",
+      "body": "Zoe heeft maandag vroeg les.\nMeer rijst kopen voor thuis.\nHet brood van Mevr. Tate apart houden, bij de deur."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Dale Hutchins",
+      "address": "dale@hutchinsmill.example",
+      "to": "Nora Whitfield",
+      "subject": "Leveringsbewijs meelpartij WF-01",
+      "time": "2026-03-10T08:40",
+      "unread": false,
+      "body": "Mevrouw Whitfield,\nVanochtend heb ik 40 zakken meel uit partij WF-01 geleverd.\nTotaal $760. Ik heb het volledig ontvangen.\nDale Hutchins. Telefoon (555) 010-2748.",
+      "attachments": [
+        {
+          "name": "bon.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "from": "Hank Pruitt",
+      "address": "hank@pruittscafe.example",
+      "to": "Nora Whitfield",
+      "subject": "Bevestiging dagelijkse broodafname",
+      "time": "2026-03-09T10:15",
+      "unread": false,
+      "body": "Mevrouw Whitfield,\nMijn café neemt elke ochtend 30 broden af.\nDe prijs is $4 per brood. Ik betaal wekelijks.\nHank.",
+      "attachments": []
+    },
+    {
+      "id": "m3",
+      "from": "Elmsworth Federal",
+      "address": "notices@elmsworthfed.example",
+      "to": "Nora Whitfield",
+      "subject": "Mededeling spaarrente",
+      "time": "2026-03-08T09:00",
+      "unread": false,
+      "body": "Geachte klant,\nElmsworth Federal maakt de rente bekend voor sparen met een looptijd van 6 maanden.\nMeer informatie is verkrijgbaar aan de servicebalie.",
+      "attachments": []
+    },
+    {
+      "id": "m4",
+      "from": "Frank Mercer",
+      "address": "frank@mercerproperties.example",
+      "to": "Nora Whitfield",
+      "subject": "Huur bedrijfspand maart",
+      "time": "2026-03-09T08:00",
+      "unread": false,
+      "body": "Beste Nora,\nDe huur van het bedrijfspand voor maart is $2,400.\nWil je die deze week aan mij overmaken?\nOom Frank.",
+      "attachments": []
+    },
+    {
+      "id": "m5",
+      "from": "Dale Hutchins",
+      "address": "dale@hutchinsmill.example",
+      "to": "Nora Whitfield",
+      "subject": "Prijslijst meel maart",
+      "time": "2026-03-12T07:30",
+      "unread": false,
+      "body": "Mevrouw Whitfield,\nHierbij de prijslijst voor meel van maart.\nDe meelprijzen blijven gelijk tot het einde van de maand.\nDale Hutchins.",
+      "attachments": []
+    },
+    {
+      "id": "m6",
+      "from": "Maple Grove Hotel",
+      "address": "bookings@maplegrove.example",
+      "to": "Nora Whitfield",
+      "subject": "Prijsaanvraag ontbijtbrood",
+      "time": "2026-03-13T10:00",
+      "unread": true,
+      "body": "Beste bakkerij,\nHet hotel vraagt een prijs voor 100 ontbijtbroden per dag.\nWilt u ons een offerte sturen?\nReceptie van het hotel.",
+      "attachments": []
+    }
+  ],
+  "bank": {
+    "bankName": "Elmsworth Federal",
+    "accountName": "Nora Whitfield",
+    "accountNumber": "7315",
+    "balance": 12480,
+    "transactions": [
+      {
+        "id": "t-sales-5",
+        "direction": "in",
+        "counterparty": "Inloopklanten",
+        "memo": "VERKOOP OCHTENDBROOD",
+        "amount": 596,
+        "date": "2026-03-14",
+        "status": "completed"
+      },
+      {
+        "id": "t-bags",
+        "direction": "out",
+        "counterparty": "Verpakkingsleverancier",
+        "memo": "AANKOOP BROODZAKKEN",
+        "amount": 240,
+        "date": "2026-03-13",
+        "status": "declined"
+      },
+      {
+        "id": "t-water",
+        "direction": "out",
+        "counterparty": "Elmsworth Water Utility",
+        "memo": "WATERREKENING",
+        "amount": 85,
+        "date": "2026-03-13",
+        "status": "completed"
+      },
+      {
+        "id": "t-yeast",
+        "direction": "out",
+        "counterparty": "Dale Hutchins",
+        "memo": "GIST",
+        "amount": 65,
+        "date": "2026-03-13",
+        "status": "completed"
+      },
+      {
+        "id": "t-sales-4",
+        "direction": "in",
+        "counterparty": "Inloopklanten",
+        "memo": "VERKOOP OCHTENDBROOD",
+        "amount": 590,
+        "date": "2026-03-13",
+        "status": "completed"
+      },
+      {
+        "id": "t-rent",
+        "direction": "out",
+        "counterparty": "Frank Mercer",
+        "memo": "HUUR BEDRIJFSPAND MAART",
+        "amount": 2400,
+        "date": "2026-03-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-sales-3",
+        "direction": "in",
+        "counterparty": "Inloopklanten",
+        "memo": "VERKOOP OCHTENDBROOD",
+        "amount": 610,
+        "date": "2026-03-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-gas",
+        "direction": "out",
+        "counterparty": "Harlan Gas & Fuel",
+        "memo": "GAS OVEN",
+        "amount": 180,
+        "date": "2026-03-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-hank-1",
+        "direction": "in",
+        "counterparty": "Hank Pruitt",
+        "memo": "BETALING BROODSCHULD",
+        "amount": 120,
+        "date": "2026-03-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-pay-wade",
+        "direction": "out",
+        "counterparty": "Wade Calloway",
+        "memo": "SALARIS FEBRUARI",
+        "amount": 2750,
+        "date": "2026-03-11",
+        "status": "completed"
+      },
+      {
+        "id": "t-pay-holly",
+        "direction": "out",
+        "counterparty": "Holly Barnes",
+        "memo": "SALARIS FEBRUARI",
+        "amount": 3000,
+        "date": "2026-03-11",
+        "status": "completed"
+      },
+      {
+        "id": "t-sales-2",
+        "direction": "in",
+        "counterparty": "Inloopklanten",
+        "memo": "VERKOOP OCHTENDBROOD",
+        "amount": 580,
+        "date": "2026-03-10",
+        "status": "completed"
+      },
+      {
+        "id": "t-flour",
+        "direction": "out",
+        "counterparty": "Dale Hutchins",
+        "memo": "BETALING MEEL WF01",
+        "amount": 760,
+        "date": "2026-03-10",
+        "status": "completed"
+      },
+      {
+        "id": "t-sales-1",
+        "direction": "in",
+        "counterparty": "Inloopklanten",
+        "memo": "VERKOOP OCHTENDBROOD",
+        "amount": 600,
+        "date": "2026-03-08",
+        "status": "completed"
+      },
+      {
+        "id": "t-medicine",
+        "direction": "out",
+        "counterparty": "Dunmore Apotheek",
+        "memo": "BLOEDDRUKMEDICIJNEN",
+        "amount": 38,
+        "date": "2026-03-01",
+        "status": "completed"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Bloeddrukmedicijnen kopen",
+      "start": "2026-03-01T09:00",
+      "allDay": false,
+      "color": "#C98A4B",
+      "end": "2026-03-01T09:30",
+      "location": "Dunmore Apotheek",
+      "note": "Doosje met 30 pillen"
+    },
+    {
+      "id": "e2",
+      "title": "Trouwdag",
+      "start": "2026-03-09",
+      "allDay": true,
+      "color": "#C98A4B",
+      "location": "Huis van Nora",
+      "note": "Huwelijksverjaardag"
+    },
+    {
+      "id": "e3",
+      "title": "Tarwebloem ontvangen",
+      "start": "2026-03-10T07:30",
+      "allDay": false,
+      "color": "#C98A4B",
+      "end": "2026-03-10T08:30",
+      "location": "Bakkerij",
+      "note": "Geleverd door Dale Hutchins"
+    },
+    {
+      "id": "e4",
+      "title": "Personeelslonen betalen",
+      "start": "2026-03-11T10:00",
+      "allDay": false,
+      "color": "#C98A4B",
+      "end": "2026-03-11T10:30",
+      "location": "Bakkerij"
+    },
+    {
+      "id": "e5",
+      "title": "Middagbaksel",
+      "start": "2026-03-12T15:00",
+      "allDay": false,
+      "color": "#C98A4B",
+      "end": "2026-03-12T16:00",
+      "location": "Bakkerij"
+    },
+    {
+      "id": "e6",
+      "title": "Naar de boerenmarkt",
+      "start": "2026-03-13T05:30",
+      "allDay": false,
+      "color": "#C98A4B",
+      "end": "2026-03-13T06:30",
+      "location": "Boerenmarkt"
+    },
+    {
+      "id": "e7",
+      "title": "Meelzakken tellen",
+      "start": "2026-03-13T21:30",
+      "allDay": false,
+      "color": "#C98A4B",
+      "end": "2026-03-13T21:50",
+      "location": "Opslagruimte winkel"
+    },
+    {
+      "id": "e8",
+      "title": "Gistlevering",
+      "start": "2026-03-14",
+      "allDay": true,
+      "color": "#C98A4B",
+      "location": "Bakkerij",
+      "note": "Geleverd door Kyle"
+    },
+    {
+      "id": "e9",
+      "title": "Holly naar haar geboortedorp",
+      "start": "2026-03-14",
+      "allDay": true,
+      "color": "#C98A4B",
+      "location": "Geboortedorp van Holly",
+      "note": "Twee dagen vrij, 14 en 15 maart"
+    },
+    {
+      "id": "e10",
+      "title": "Medicijnen op",
+      "start": "2026-03-30",
+      "allDay": true,
+      "color": "#C98A4B",
+      "location": "Huis van Nora",
+      "note": "Doosje van 30 pillen gaat mee tot vandaag"
+    },
+    {
+      "id": "e11",
+      "title": "Brood van Mevr. Tate apart leggen",
+      "start": "2026-03-14T05:30",
+      "allDay": false,
+      "color": "#C98A4B",
+      "end": "2026-03-14T05:45",
+      "location": "Einde van het laantje"
+    },
+    {
+      "id": "e12",
+      "title": "Buurtvergadering",
+      "start": "2026-03-20T19:00",
+      "allDay": false,
+      "color": "#C98A4B",
+      "end": "2026-03-20T20:00",
+      "location": "Buurthuis"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r6",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-14T06:35",
+      "durationSec": 15,
+      "audioFile": "r6.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Mevr. Tate",
+          "text": "Nora, met Mevr. Tate."
+        },
+        {
+          "t": 2.0,
+          "speaker": "Mevr. Tate",
+          "text": "Vanochtend zag ik het brood niet."
+        },
+        {
+          "t": 3.9,
+          "speaker": "Mevr. Tate",
+          "text": "Ik zit al sinds vroeg te wachten."
+        },
+        {
+          "t": 5.5,
+          "speaker": "Mevr. Tate",
+          "text": "Gaat het wel goed met je, kind?"
+        },
+        {
+          "t": 6.8,
+          "speaker": "Mevr. Tate",
+          "text": "Ik heb wat rijstpudding voor je bewaard."
+        },
+        {
+          "t": 8.6,
+          "speaker": "Mevr. Tate",
+          "text": "Kom even langs als je terug bent."
+        },
+        {
+          "t": 10.5,
+          "speaker": "Mevr. Tate",
+          "text": "Ik woon in het huis aan het einde van het laantje."
+        },
+        {
+          "t": 12.2,
+          "speaker": "Mevr. Tate",
+          "text": "Bel me terug, kind."
+        }
+      ],
+      "caller": "Mevr. Tate"
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-13T18:30",
+      "durationSec": 17,
+      "audioFile": "r4.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Holly Barnes",
+          "text": "Mevrouw Whitfield, met Holly."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Holly Barnes",
+          "text": "Ik wil graag twee dagen vrij om naar mijn geboortedorp te gaan."
+        },
+        {
+          "t": 3.7,
+          "speaker": "Holly Barnes",
+          "text": "Ik ga terug voor de herdenkingsdienst van mijn opa."
+        },
+        {
+          "t": 5.2,
+          "speaker": "Holly Barnes",
+          "text": "Kunt u mijn ochtenddienst overnemen?"
+        },
+        {
+          "t": 6.7,
+          "speaker": "Holly Barnes",
+          "text": "Ik heb het kleingeld in de la gelegd."
+        },
+        {
+          "t": 8.4,
+          "speaker": "Holly Barnes",
+          "text": "Heel erg bedankt."
+        },
+        {
+          "t": 9.6,
+          "speaker": "Holly Barnes",
+          "text": "Op de zestiende ben ik weer aan het werk."
+        },
+        {
+          "t": 11.2,
+          "speaker": "Holly Barnes",
+          "text": "Belt u me alstublieft terug."
+        },
+        {
+          "t": 12.6,
+          "speaker": "Holly Barnes",
+          "text": "Ik heb de sleutel bij de toonbank gelaten."
+        },
+        {
+          "t": 14.2,
+          "speaker": "Holly Barnes",
+          "text": "Pas goed op uw gezondheid."
+        }
+      ],
+      "caller": "Holly Barnes"
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-12T19:40",
+      "durationSec": 17,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Hank Pruitt",
+          "text": "Mevrouw Whitfield, met Hank."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Hank Pruitt",
+          "text": "Ik wil graag wat meer tijd voor de resterende schuld."
+        },
+        {
+          "t": 3.9,
+          "speaker": "Hank Pruitt",
+          "text": "Het is deze week een beetje stil in mijn café."
+        },
+        {
+          "t": 5.6,
+          "speaker": "Hank Pruitt",
+          "text": "Ik laat u heus niet zitten."
+        },
+        {
+          "t": 6.9,
+          "speaker": "Hank Pruitt",
+          "text": "Blijft u alstublieft gewoon brood leveren."
+        },
+        {
+          "t": 8.5,
+          "speaker": "Hank Pruitt",
+          "text": "Aan het eind van de week betaal ik meer af."
+        },
+        {
+          "t": 9.8,
+          "speaker": "Hank Pruitt",
+          "text": "Heel erg bedankt."
+        },
+        {
+          "t": 11.4,
+          "speaker": "Hank Pruitt",
+          "text": "Belt u me alstublieft terug."
+        },
+        {
+          "t": 13.0,
+          "speaker": "Hank Pruitt",
+          "text": "Ik kom morgen vroeg langs de winkel."
+        },
+        {
+          "t": 14.5,
+          "speaker": "Hank Pruitt",
+          "text": "Ik haal het brood zoals gewoonlijk op."
+        }
+      ],
+      "caller": "Hank Pruitt"
+    },
+    {
+      "id": "r1",
+      "kind": "memo",
+      "recordedAt": "2026-03-13T21:40",
+      "durationSec": 22,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.3,
+          "speaker": "Nora Whitfield",
+          "text": "Vanavond om half tien klaar met het tellen van de opslagruimte."
+        },
+        {
+          "t": 3.7,
+          "speaker": "Nora Whitfield",
+          "text": "Er zijn nog eenendertig zakken nieuw meel over."
+        },
+        {
+          "t": 6.5,
+          "speaker": "Nora Whitfield",
+          "text": "Morgen het uitgifteregister nog eens controleren."
+        },
+        {
+          "t": 9.4,
+          "speaker": "Nora Whitfield",
+          "text": "Het brood van Mevr. Tate apart bij de deur laten liggen."
+        },
+        {
+          "t": 12.6,
+          "speaker": "Nora Whitfield",
+          "text": "Om drie uur 's nachts het deeg kneden."
+        },
+        {
+          "t": 15.3,
+          "speaker": "Nora Whitfield",
+          "text": "Niet vergeten mijn medicijnen in te nemen voor het slapengaan."
+        },
+        {
+          "t": 18.1,
+          "speaker": "Nora Whitfield",
+          "text": "Het hek van de opslagruimte op slot doen voor ik naar huis ga."
+        }
+      ],
+      "title": "Meelzakken tellen"
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-14T03:41",
+      "durationSec": 15,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Kyle Rourke",
+          "text": "Mevrouw Whitfield, met Kyle."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Kyle Rourke",
+          "text": "Ik was om twintig voor vier bij de winkel."
+        },
+        {
+          "t": 4.0,
+          "speaker": "Kyle Rourke",
+          "text": "Ik heb de gist afgeleverd."
+        },
+        {
+          "t": 5.7,
+          "speaker": "Kyle Rourke",
+          "text": "Ik heb de leveringsbon voor de gist getekend."
+        },
+        {
+          "t": 7.5,
+          "speaker": "Kyle Rourke",
+          "text": "Ik ga er alvast vandoor; morgen kom ik vroeg langs."
+        },
+        {
+          "t": 9.3,
+          "speaker": "Kyle Rourke",
+          "text": "Mijn fiets stond een tijdje buiten bij het hek."
+        },
+        {
+          "t": 11.0,
+          "speaker": "Kyle Rourke",
+          "text": "Als u dit hoort, belt u me dan terug."
+        },
+        {
+          "t": 12.7,
+          "speaker": "Kyle Rourke",
+          "text": "Heel erg bedankt."
+        }
+      ],
+      "caller": "Kyle Rourke"
+    },
+    {
+      "id": "r5",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-15T09:15",
+      "durationSec": 15,
+      "audioFile": "r5.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Lena",
+          "text": "Mevrouw Whitfield, met Lena."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Lena",
+          "text": "Wade bood me een paar zakken tarwebloem aan."
+        },
+        {
+          "t": 3.8,
+          "speaker": "Lena",
+          "text": "Wade wil morgenavond leveren op de groothandelsmarkt."
+        },
+        {
+          "t": 5.9,
+          "speaker": "Lena",
+          "text": "Ik bel even om het na te checken."
+        },
+        {
+          "t": 7.3,
+          "speaker": "Lena",
+          "text": "Ik koop meel om brood te bakken."
+        },
+        {
+          "t": 8.8,
+          "speaker": "Lena",
+          "text": "Wade is goedkoper dan de leverancier."
+        },
+        {
+          "t": 10.8,
+          "speaker": "Lena",
+          "text": "Het leek me vreemd, dus ik bel u even."
+        },
+        {
+          "t": 12.5,
+          "speaker": "Lena",
+          "text": "Belt u me alstublieft terug."
+        }
+      ],
+      "caller": "Lena",
+      "availableAfterQuestion": 10
+    }
+  ],
+  "files": {
+    "passcode": "1809",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "Uitgifteregister.pdf",
+        "type": "pdf",
+        "date": "2026-03-14",
+        "size": "84 KB",
+        "textBody": "UITGIFTEREGISTER — WEEK VAN 10 MAART 2026\n11 maart  1 zak uitgegeven — bakken\n12 maart  1 zak uitgegeven — bakken\n13 maart  1 zak uitgegeven — bakken\n14 maart 04:12  6 zakken uitgegeven — geleverd aan Kyle",
+        "description": "Register van de meelzakken die deze week zijn uitgegeven."
+      },
+      {
+        "id": "d2",
+        "name": "Leveringsbon gist 14-03.pdf",
+        "type": "pdf",
+        "date": "2026-03-14",
+        "size": "72 KB",
+        "textBody": "LEVERINGSBON GIST\nLeveringsdatum: 14 maart 2026\nAankomsttijd winkel: 03:40\nLevering voltooid: 03:55\nGeleverd door: Kyle Rourke\nOntvangen door: Nora Whitfield",
+        "description": "Leveringsbon voor de gist op de ochtend van 14 maart."
+      },
+      {
+        "id": "d3",
+        "name": "Huurcontract bedrijfspand.pdf",
+        "type": "pdf",
+        "date": "2026-01-15",
+        "size": "120 KB",
+        "textBody": "HUURCONTRACT BEDRIJFSPAND\nVerhuurder: Frank Mercer\nHuurder: Nora Whitfield\nHuur: $2,400 per maand\nLooptijd: 12 maanden",
+        "description": "Huurcontract voor het pand van de bakkerij."
+      },
+      {
+        "id": "d4",
+        "name": "Prijslijst brood.txt",
+        "type": "text",
+        "date": "2026-03-05",
+        "size": "9 KB",
+        "textBody": "PRIJSLIJST BROOD\nGewoon brood: $4 per stuk\nSpeciaal brood: $6 per stuk\nPrijzen ongewijzigd tot eind maart.",
+        "description": "De broodprijslijst van de winkel."
+      },
+      {
+        "id": "d5",
+        "name": "Bakschema.txt",
+        "type": "text",
+        "date": "2026-03-06",
+        "size": "8 KB",
+        "textBody": "BAKSCHEMA\nDeeg kneden: 3:00\nBrood bakken: 4:00\nOchtendverkoop: 5:30\nMiddagbrood: 15:00",
+        "description": "Het dagelijkse bakschema van de winkel."
+      }
+    ]
+  },
+  "suspects": [
+    {
+      "id": "wade",
+      "name": "Wade Calloway",
+      "role": "Hulpbakker",
+      "color": "#7BC95A",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "hank",
+      "name": "Hank Pruitt",
+      "role": "Klant met schuld",
+      "color": "#C95A7B",
+      "symbol": "cup.and.saucer.fill"
+    },
+    {
+      "id": "holly",
+      "name": "Holly Barnes",
+      "role": "Verkoopster",
+      "color": "#B45AC9",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "kyle",
+      "name": "Kyle Rourke",
+      "role": "Bezorger van het meel",
+      "color": "#C9A65A",
+      "symbol": "car.fill"
+    }
+  ],
+  "culpritId": "wade",
+  "ending": {
+    "truth": [
+      "Op 10 maart ontving de winkel 40 zakken meel uit partij WF-01, vastgelegd in de e-mail van de leverancier en in Nora's notities. In de dagen daarna verving Wade het goede meel door goedkoop meel en verkocht hij het goede meel aan andere winkels.",
+      "Op de avond van 13 maart telde Nora nog 31 zakken in de opslagruimte, na er 3 te hebben gebruikt: 6 zakken oftewel 300 lb minder dan de 40 geleverde. Op de ochtend van 14 maart ging Nora kijken en liet ze haar telefoon vallen voor de winkel.",
+      "Het register vermeldt 6 zakken meel uitgegeven aan Kyle om 04:12, maar de leveringsbon voor de gist toont dat Kyle de winkel om 03:55 verliet. De camera voor de winkel legde om 04:13 iemand vast met een wit gestreepte baseballpet en een schort met een wit zakje, die een meelzak naar de fiets droeg.",
+      "Hank is nog $200 schuldig voor brood, maar de foto van de klok bij de marktpoort om 04:10 plaatst Hank op de ochtend van 14 maart op de markt. Volgens Nora's agenda was Holly op 14 en 15 maart vrij en in haar geboortedorp.",
+      "De foto van de personeelskluisjes toont het schort met het witte zakje in het kluisje van Wade Calloway, en Lena's voicemail laat zien dat Wade meel te koop aanbood met levering op de groothandelsmarkt. Nora keerde op de ochtend van 18 maart veilig terug naar de winkel.",
+      "Bedankt dat je deze telefoon helemaal hebt doorgelezen. Vanochtend legde Nora opnieuw het eerste brood apart voor de oude dame aan het einde van het laantje."
+    ],
+    "wrongVerdictNote": "Verkeerde persoon. Vergelijk het uitgifteregister nog eens met de leveringsbon voor de gist, en vergelijk de tijd op de klok bij de marktpoort met het moment waarop de drager van de zak in de video verschijnt."
+  }
+}

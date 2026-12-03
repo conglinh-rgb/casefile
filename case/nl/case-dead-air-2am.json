@@ -1,0 +1,1813 @@
+{
+  "id": "dead-air-2am",
+  "title": "Dead Air om 2 uur 's nachts",
+  "language": "nl",
+  "voices": {
+    "Beller": {
+      "gender": "male",
+      "pitch": 0.7,
+      "rate": 0.9
+    },
+    "Diane": {
+      "gender": "female"
+    },
+    "Hannah": {
+      "gender": "female"
+    },
+    "Helen": {
+      "gender": "female"
+    },
+    "Jingle": {
+      "rate": 1.1
+    },
+    "Kelsey": {
+      "gender": "female"
+    },
+    "Marcus": {
+      "gender": "male"
+    },
+    "Geluidseffect": {
+      "mute": true
+    }
+  },
+  "narrator": {
+    "name": "Hannah Doyle",
+    "role": "Geluidstechnicus",
+    "avatarSymbol": "waveform"
+  },
+  "intro": [
+    {
+      "type": "news",
+      "channel": "Glenmoor 7 News",
+      "headline": "Radiopresentator stort live in de uitzending in",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "durationSec": 8,
+      "lines": [
+        {
+          "t": 0.5,
+          "speaker": "Presentator",
+          "text": "Radiopresentator Marcus Bell is vannacht om 2:07 uur live in de uitzending ingestort."
+        },
+        {
+          "t": 4.5,
+          "speaker": "Presentator",
+          "text": "Luisteraars hoorden een kopje breken, daarna stilte. Volgens de politie is de koffie mogelijk vergiftigd."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "De nacht van 27 op 28 februari. Studio A van Riverbend 97.5 FM. Negen uur lang kon niemand zeggen wie er in de ruimte was geweest."
+    },
+    {
+      "type": "calls",
+      "contact": "Glenmoor General Hospital, verpleegpost IC",
+      "attempts": 2,
+      "answered": true,
+      "answeredBy": "Verpleegkundige Alder",
+      "thoughts": [
+        "8:50 uur, 28 februari. Marcus ligt op de IC en zijn telefoon zit nog in de zak met zijn spullen.",
+        "Ik ben zijn geluidstechnicus. De politie heeft hem gefotografeerd, meer niet."
+      ],
+      "audioFile": "intro_call.m4a",
+      "lines": [
+        {
+          "t": 0.4,
+          "speaker": "Verpleegkundige Alder",
+          "text": "IC, met Alder."
+        },
+        {
+          "t": 2.8,
+          "speaker": "Hannah",
+          "text": "Met Hannah, de geluidstechnicus van Marcus. Hoe gaat het met hem?"
+        },
+        {
+          "t": 6.5,
+          "speaker": "Verpleegkundige Alder",
+          "text": "Stabiel. Oleander, zeggen de artsen. Hij is niet bij bewustzijn."
+        },
+        {
+          "t": 11.0,
+          "speaker": "Hannah",
+          "text": "Zijn telefoon? Daar staat zijn hele leven op."
+        },
+        {
+          "t": 14.2,
+          "speaker": "Verpleegkundige Alder",
+          "text": "De politie heeft niets gekopieerd. U kunt hem ophalen en doorlezen."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Ik ben Hannah Doyle, de geluidstechnicus van het programma. Ik heb de ambulance gebeld."
+    },
+    {
+      "type": "text",
+      "text": "Marcus ligt op de IC. De politie denkt dat hij zichzelf heeft vergiftigd voor de kijkcijfers. Ik zat aan de andere kant van het glas. Hij heeft het niet gedaan."
+    },
+    {
+      "type": "text",
+      "text": "Volgens het deurlogboek van de studio is er niemand anders binnengekomen. De nachtstagiaire zette zijn koffie. Iedereen heeft een motief en een alibi."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Waarom de telefoon vertrouwen?",
+          "replies": [
+            "Omdat op die telefoon de uitzending, het geld en de berichten staan. Lees elke tijd, elk getal."
+          ]
+        },
+        {
+          "text": "Goed. Ik zeg je eerlijk wat ik zie.",
+          "replies": [
+            "Meer vraag ik niet. Elke tijd, elk getal, elk geluid."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "In de agenda van Marcus staan vandaag twee afspraken. De eerste opdracht is klein: open Foto's en bekijk de studiofoto van 2:08 uur."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "Volgens het nieuws stortte Marcus in de vroege uren van 28 februari live in de uitzending in. Op de telefoon staat een foto die direct daarna in Studio A is gemaakt.",
+      "prompt": "Hoe laat stortte Marcus in tijdens de uitzending?",
+      "accepted": [
+        "2:07",
+        "02:07",
+        "2.07",
+        "0207",
+        "207",
+        "2:07 uur",
+        "zeven over twee",
+        "7 over 2",
+        "2:07 AM",
+        "02.07",
+        "2:07am",
+        "207am",
+        "2 07",
+        "seven past two",
+        "7 past 2",
+        "seven minutes past two",
+        "two oh seven",
+        "2:07 in the morning",
+        "2.07 AM"
+      ],
+      "nearMisses": [
+        {
+          "answer": "2:00",
+          "reply": "Om 2:00 uur liep de uitzending al. Kijk nog eens naar de studioklok."
+        },
+        {
+          "answer": "1:58",
+          "reply": "Dat is het laatste telefoontje van de beller. Zoek het moment waarop hij instortte."
+        }
+      ],
+      "correctReply": "Klopt, hij stortte om 2:07 uur in. De klok zegt niet wie het gif erin heeft gedaan.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-kelsey",
+            "label": "Gesprek met Kelsey, nacht van 27 februari"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Kijk in de app Foto's, naar de studiofoto die vlak na het instorten is gemaakt.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de foto van Studio A en lees de wandklok af.",
+          "appId": "photos",
+          "itemId": "p01"
+        },
+        {
+          "level": 3,
+          "text": "De klok staat op zeven minuten over twee.",
+          "appId": "photos",
+          "itemId": "p01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "De berichten van Kelsey staan open. Zij is de stagiaire die de koffie zet.",
+      "prompt": "Hoe laat zei Kelsey dat ze de pantry verliet?",
+      "accepted": [
+        "1:30",
+        "01:30",
+        "1.30",
+        "0130",
+        "130",
+        "1:30 uur",
+        "half twee",
+        "half 2",
+        "1:30 AM",
+        "01.30",
+        "1:30am",
+        "130am",
+        "1 30",
+        "half past one",
+        "half one",
+        "1:30 in the morning",
+        "one thirty"
+      ],
+      "nearMisses": [
+        {
+          "answer": "1:36",
+          "reply": "Toen zei ze dat ze terug was. Zoek wanneer ze wegging."
+        },
+        {
+          "answer": "1:12",
+          "reply": "Dat is een ander tijdstip die nacht. Zoek haar bericht over het verlaten van de pantry."
+        }
+      ],
+      "correctReply": "Klopt, Kelsey verliet de pantry om 1:30 uur. Dan stond de pantry onbewaakt, maar wie er binnenliep weten we nog niet.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lees de app Berichten, het gesprek met Kelsey.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Open het gesprek met Kelsey en lees haar bericht van de nacht van 27 februari.",
+          "appId": "messages",
+          "itemId": "c-kelsey"
+        },
+        {
+          "level": 3,
+          "text": "In haar bericht staat dat ze naar de wc gaat en over 5 minuten terug is, verstuurd in de kleine uurtjes van 28 februari, kort voor het instorten.",
+          "appId": "messages",
+          "itemId": "c-kelsey"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "context": "De notities van Marcus staan open. Volgens de politie was de koffie vergiftigd; één notitie zegt welke beker echt van hem was.",
+      "prompt": "Welke kleur heeft het deksel van Marcus' eigen thermosfles?",
+      "accepted": [
+        "geel",
+        "gele",
+        "geel deksel",
+        "gele deksel",
+        "gele dop",
+        "gele thermosfles",
+        "felgeel",
+        "yellow",
+        "yellow lid",
+        "a yellow lid",
+        "yellow thermos",
+        "the yellow lid",
+        "yellow one",
+        "yellow cap",
+        "bright yellow",
+        "a yellow cap",
+        "the yellow cap",
+        "yellow top"
+      ],
+      "nearMisses": [
+        {
+          "answer": "wit",
+          "reply": "Wit is de mok van de stagiaire, niet de thermosfles van Marcus."
+        },
+        {
+          "answer": "rood",
+          "reply": "Let op hoe de notitie het deksel van de thermosfles beschrijft."
+        }
+      ],
+      "correctReply": "Klopt, het deksel is geel. Die thermosfles was het enige wat niemand anders mocht aanraken.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lees de app Notities, het lijstje met wat Marcus bij elke uitzending nodig heeft.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "Open de notitie 'Wat ik bij elke uitzending nodig heb'.",
+          "appId": "notes",
+          "itemId": "n1"
+        },
+        {
+          "level": 3,
+          "text": "Bij de thermosfles staat een kleur van het deksel, ook te zien op de foto van de thermosfles.",
+          "appId": "notes",
+          "itemId": "n1"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "Opname r2 is een fragment uit de uitzending van vorige week, het telefoontje waarmee de ellende begon.",
+      "prompt": "Waaruit bekende 'Ouwe Lloyd' in het fragment van vorige week geld te hebben gepakt?",
+      "accepted": [
+        "kapelfonds",
+        "kapel",
+        "collectebus van de kapel",
+        "collectebus",
+        "kapelgeld",
+        "kerkfonds",
+        "kerk",
+        "giften van de kapel",
+        "chapel fund",
+        "the chapel",
+        "chapel",
+        "a chapel",
+        "chapel donations",
+        "the chapel donation fund",
+        "chapel donation box",
+        "donation box",
+        "chapel money",
+        "the chapel's donation fund",
+        "church fund",
+        "the church",
+        "a church",
+        "church",
+        "the chapel fund",
+        "chapel collection"
+      ],
+      "nearMisses": [
+        {
+          "answer": "goed doel",
+          "reply": "Hij noemt een specifieke plek. Luister nog eens."
+        },
+        {
+          "answer": "de zender",
+          "reply": "Hij heeft het over een gebedshuis, niet over de zender."
+        }
+      ],
+      "correctReply": "Klopt, hij pakte geld uit een kapelfonds. Zijn echte naam gaf hij nooit.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Kijk in de app Dictafoon, de opname van de uitzending van 20 februari.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Speel het fragment van de uitzending van 20 februari met de beller af.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "De beller zegt dat hij de collectebus van een bepaald gebedshuis beheerde.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "Zelfde fragment: Marcus antwoordt de beller aan het eind.",
+      "prompt": "Wat belooft Marcus in de volgende uitzending te doen?",
+      "accepted": [
+        "zijn naam onthullen",
+        "zijn naam noemen",
+        "zijn naam op de radio noemen",
+        "naam van de beller noemen",
+        "naam van de beller onthullen",
+        "zijn identiteit onthullen",
+        "zeggen wie hij is",
+        "zijn naam live noemen",
+        "reveal his name",
+        "say his name",
+        "say his name on air",
+        "reveal the caller's name",
+        "say the caller's name",
+        "name him on air",
+        "reveal his identity",
+        "tell his name",
+        "reveal who he is",
+        "name him",
+        "say the name",
+        "say his name live"
+      ],
+      "nearMisses": [
+        {
+          "answer": "hem vergeven",
+          "reply": "Hij geeft een week om het geld terug te geven. Wat belooft hij daarna?"
+        },
+        {
+          "answer": "de politie bellen",
+          "reply": "Niet de politie. Luister naar wat hij live zou zeggen."
+        }
+      ],
+      "correctReply": "Klopt, Marcus beloofde de naam van de beller in de uitzending te noemen. Iemand had een week om dat te voorkomen.",
+      "unlocks": {
+        "apps": [
+          "calendar"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Kijk in de app Dictafoon, de opname van de uitzending van 20 februari.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Luister naar het laatste derde deel van het fragment van 20 februari.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "Marcus zegt dat hij in de volgende uitzending live iets met de naam van de beller gaat doen.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "Dylan had Marcus in de uitzending bedreigd. De agenda en zijn foto in de berichten zeggen allebei waar hij die nacht was.",
+      "prompt": "Welk evenement presenteerde Dylan om 2 uur 's nachts?",
+      "accepted": [
+        "bruiloft",
+        "ceremoniemeester bruiloft",
+        "bruiloft in Port Calder",
+        "ceremoniemeester",
+        "trouwfeest",
+        "presentator bruiloft",
+        "bruiloftsfeest",
+        "huwelijksfeest",
+        "wedding",
+        "wedding mc",
+        "a wedding",
+        "wedding in port calder",
+        "mc at a wedding",
+        "hosting a wedding",
+        "wedding party",
+        "mc a wedding",
+        "wedding mc in port calder",
+        "wedding reception",
+        "a wedding in port calder",
+        "emcee at a wedding",
+        "wedding emcee",
+        "wedding host"
+      ],
+      "nearMisses": [
+        {
+          "answer": "optreden",
+          "reply": "Wat voor evenement? Lees de agenda-afspraak."
+        },
+        {
+          "answer": "radioprogramma",
+          "reply": "Hij was niet bij de zender. Lees de agenda-afspraak van 27 februari."
+        }
+      ],
+      "correctReply": "Klopt, Dylan was ceremoniemeester op een bruiloft in Port Calder. Dat is ver weg van Studio A.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Kijk in de app Agenda, de afspraak voor de nacht van 27 februari.",
+          "appId": "calendar"
+        },
+        {
+          "level": 2,
+          "text": "Open de afspraak over Dylan op 27 februari, en daarna de foto die hij om 1:58 uur stuurde.",
+          "appId": "calendar",
+          "itemId": "e5"
+        },
+        {
+          "level": 3,
+          "text": "Dylan werkte die nacht op een bruiloft in Port Calder.",
+          "appId": "calendar",
+          "itemId": "e5"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "De mail van Marcus staat open. De stationsmanager had ook reden om boos te zijn.",
+      "prompt": "Hoeveel bood de stationsmanager per maand voor het nieuwe contract?",
+      "accepted": [
+        "3600",
+        "3.600",
+        "$3,600",
+        "$3600",
+        "3600 dollar",
+        "3.600 dollar",
+        "drieduizend zeshonderd",
+        "3600 per maand",
+        "3,600",
+        "3.6k",
+        "$3.6k",
+        "3600 dollars",
+        "3,600 dollars",
+        "thirty-six hundred",
+        "thirty six hundred",
+        "three thousand six hundred",
+        "three thousand six hundred dollars",
+        "3.6 thousand",
+        "3600 usd",
+        "3600 a month",
+        "3,600 a month",
+        "$3,600 a month",
+        "$3,600 per month",
+        "3600 per month",
+        "3600 monthly"
+      ],
+      "nearMisses": [
+        {
+          "answer": "5,200",
+          "reply": "Dat is zijn huidige salaris. Zoek het nieuwe aanbod."
+        },
+        {
+          "answer": "2,400",
+          "reply": "Lees de mail met het contractaanbod nog eens."
+        }
+      ],
+      "correctReply": "Klopt, $3,600 per maand. Dat is een wrok, geen alibi-breker; Diane zat in een vliegtuig.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p10",
+            "label": "Foto van het deurlogboek van de studio"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lees de app Mail, de e-mail van de stationsmanager.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Open 'Contractverlenging – definitief aanbod'.",
+          "appId": "mail",
+          "itemId": "m-contract"
+        },
+        {
+          "level": 3,
+          "text": "Het maandbedrag staat in de tweede alinea, in dollars.",
+          "appId": "mail",
+          "itemId": "m-contract"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "De foto van het deurlogboek is net verschenen. Volgens de politie bewijst het logboek dat niemand binnenkwam.",
+      "prompt": "Op welk tijdstip staat de enige vermelding na 1:00 uur in de foto van het deurlogboek?",
+      "accepted": [
+        "1:12",
+        "01:12",
+        "1.12",
+        "01.12",
+        "0112",
+        "1:12 uur",
+        "twaalf over een",
+        "12 over 1",
+        "1:12 AM",
+        "112",
+        "1:12am",
+        "112am",
+        "1 12",
+        "twelve past one",
+        "12 past 1",
+        "twelve minutes past one",
+        "one twelve",
+        "1:12 in the morning"
+      ],
+      "nearMisses": [
+        {
+          "answer": "1:30",
+          "reply": "Dat is Kelseys sms, geen vermelding in het logboek. Lees het blad zelf."
+        },
+        {
+          "answer": "2:00",
+          "reply": "Dat is de afsluitende regel van de pagina. Zoek de enige echte vermelding na 1:00 uur."
+        }
+      ],
+      "correctReply": "Klopt, 1:12 uur: Kelsey komt terug van haar rookpauze. Daarna blijft het logboek leeg.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Camerabeelden gang, 1:31 uur"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Kijk in de app Foto's, bij de foto van het handgeschreven logboekblad.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de foto van het logboek en lees de regels na middernacht.",
+          "appId": "photos",
+          "itemId": "p10"
+        },
+        {
+          "level": 3,
+          "text": "Eén regel na 01:00: een naam en IN, een paar minuten nadat Kelseys rookpauze begon.",
+          "appId": "photos",
+          "itemId": "p10"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "mediaOnly": true,
+      "context": "De camerabeelden van de gang achter de pantry zijn nu af te spelen. Volgens het logboek kwam niemand binnen; de camera zegt iets anders.",
+      "prompt": "Wat draagt de persoon op de camerabeelden van de gang om 1:31 uur?",
+      "accepted": [
+        "zaklamp",
+        "zaklantaarn",
+        "lamp",
+        "zaklampje",
+        "handlamp",
+        "lantaarn",
+        "zaklantaren",
+        "flashlight",
+        "torch",
+        "a flashlight",
+        "a torch",
+        "flash light",
+        "a flash light",
+        "electric torch",
+        "hand torch",
+        "a hand torch",
+        "the flashlight",
+        "a handheld flashlight",
+        "small flashlight",
+        "pocket torch"
+      ],
+      "nearMisses": [
+        {
+          "answer": "tas",
+          "reply": "Let op de hand, niet op de schouder."
+        },
+        {
+          "answer": "dienblad",
+          "reply": "Zoek naar een lichtbron in de donkere gang."
+        }
+      ],
+      "correctReply": "Klopt, een zaklamp. Iemand in uniform loopt in het donker naar de pantry.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Open de app Foto's en speel de beelden van de gang af.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Speel de gangbeelden van 1:31 uur af en let op de rechterhand van de figuur.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "De figuur houdt een lamp vast die over de vloer van de gang zwaait.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "context": "Marcus' bankafschrift staat open, en één storting valt op.",
+      "prompt": "Marcus kreeg een overboeking van $1,000 van 'L.V. Nolan'. Wat stond er in de omschrijving?",
+      "accepted": [
+        "voor je zwijgen",
+        "zwijgen",
+        "je zwijgen",
+        "voor uw zwijgen",
+        "voor jouw zwijgen",
+        "voor het zwijgen",
+        "zwijggeld",
+        "voor je stilte",
+        "for your silence",
+        "silence",
+        "your silence",
+        "for silence",
+        "for his silence",
+        "keep silence",
+        "payment for your silence",
+        "for ur silence",
+        "for your silence."
+      ],
+      "nearMisses": [
+        {
+          "answer": "donatie",
+          "reply": "Lees de omschrijving precies zoals ze er staat."
+        },
+        {
+          "answer": "terugbetaling",
+          "reply": "Lees de omschrijving van de overboeking nog eens."
+        }
+      ],
+      "correctReply": "Klopt, de omschrijving luidt 'VOOR JE ZWIJGEN'. Iemand probeerde de presentator om te kopen.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "voiceMemos.r5",
+            "label": "Voicemail van de penningmeester van de kapel"
+          },
+          {
+            "id": "notes.n3",
+            "label": "Notitie van Marcus na de overboeking"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Kijk in de app Bank, bij inkomende overboekingen op 22 februari.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "Open de storting van $1,000 van L.V. NOLAN.",
+          "appId": "bank",
+          "itemId": "t-lloyd"
+        },
+        {
+          "level": 3,
+          "text": "De omschrijving bestaat uit een paar woorden, in hoofdletters.",
+          "appId": "bank",
+          "itemId": "t-lloyd"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "De voicemail van de penningmeester van de kapel is nu vrijgegeven. Ze noemt twee verschillende tekorten.",
+      "prompt": "Hoeveel heeft Lloyd in totaal van de kapel weggesluisd, volgens de voicemail van de penningmeester?",
+      "accepted": [
+        "68000",
+        "68,000",
+        "68.000",
+        "$68,000",
+        "68k",
+        "68 duizend",
+        "achtenzestigduizend",
+        "68000 dollar",
+        "$68k",
+        "68 thousand",
+        "sixty-eight thousand",
+        "sixty eight thousand",
+        "68000 dollars",
+        "68,000 dollars",
+        "sixty-eight thousand dollars",
+        "sixty eight thousand dollars",
+        "68 grand",
+        "$68 thousand"
+      ],
+      "nearMisses": [
+        {
+          "answer": "44,000",
+          "reply": "Dat is alleen het tekort van vorig jaar. Tel dat van dit jaar erbij op."
+        },
+        {
+          "answer": "24,000",
+          "reply": "Dat is alleen dat van dit jaar. Tel dat van vorig jaar erbij op."
+        }
+      ],
+      "correctReply": "Klopt, $44,000 + $24,000 = $68,000. Genoeg om voor te moorden om het stil te houden.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p14",
+            "label": "Foto van het raam van de portiersloge"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Kijk in de app Dictafoon, bij de voicemail van de penningmeester van de kapel.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Speel de voicemail van Helen Prescott af en noteer beide bedragen.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        },
+        {
+          "level": 3,
+          "text": "Het ene tekort is $44,000, het andere $24,000; tel ze op.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "mediaOnly": true,
+      "context": "De foto van de portiersloge is net verschenen. Er ligt een plant te drogen op de vensterbank.",
+      "prompt": "Welke plant ligt er op de foto van de portiersloge te drogen op de vensterbank?",
+      "accepted": [
+        "oleander",
+        "oleanders",
+        "roze oleander",
+        "nerium oleander",
+        "oleanderbloemen",
+        "oleanderplant",
+        "oleanderbloesem",
+        "oleanderbloem",
+        "pink oleander",
+        "the oleander",
+        "oleander flowers",
+        "oleander plant",
+        "oleander blossoms",
+        "oleander flower",
+        "pink oleanders",
+        "an oleander",
+        "the oleander plant"
+      ],
+      "nearMisses": [
+        {
+          "answer": "jasmijn",
+          "reply": "Kijk naar het kaartje naast de bloemen."
+        },
+        {
+          "answer": "thee",
+          "reply": "Welke plant? Lees het kaartje op de vensterbank."
+        }
+      ],
+      "correctReply": "Klopt, oleander. De artsen vonden oleander in Marcus' thermosfles.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Kijk in de app Foto's, bij de foto van het raam van de portiersloge.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de foto van de portiersloge en lees het kaartje bij de bloemen.",
+          "appId": "photos",
+          "itemId": "p14"
+        },
+        {
+          "level": 3,
+          "text": "Roze bloemen; op het kaartje staat oleander, dezelfde plant als het gif.",
+          "appId": "photos",
+          "itemId": "p14"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Niet goed. Bekijk de feiten op de telefoon nog eens.",
+    "Klopt niet. Lees het item dat je net hebt geopend nog eens.",
+    "Niet goed. Het feit dat je nodig hebt, staat nog op de telefoon.",
+    "Klopt niet. Controleer de tijden en getallen op de telefoon nog eens."
+  ],
+  "finalePrompt": "Dat is alles wat er op de telefoon staat. Op basis van die feiten: wie heeft Marcus' thermosfles vergiftigd?",
+  "phone": {
+    "ownerName": "Marcus Bell",
+    "clock": "9:15 AM",
+    "today": "2026-02-28",
+    "wallpaperColor": "#2B1D2E",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#3C2A4A",
+        "symbol": "waveform",
+        "caption": "Gefluister",
+        "imageFile": "p05.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 2,
+        "markedDays": [
+          20,
+          23,
+          27,
+          28
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Berichten",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "Nog geen berichten",
+        "placeholderCaption": "Berichten van Marcus"
+      },
+      {
+        "id": "photos",
+        "name": "Foto's",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "Nog geen foto's",
+        "placeholderCaption": "Foto's op de telefoon"
+      },
+      {
+        "id": "notes",
+        "name": "Notities",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nog geen notities",
+        "placeholderCaption": "Notities van Marcus"
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Dictafoon",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nog geen opnames",
+        "placeholderCaption": "Opnames en voicemails"
+      },
+      {
+        "id": "bank",
+        "name": "Bank",
+        "symbol": "building.columns.fill",
+        "color": "#007AFF",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nog geen transacties",
+        "placeholderCaption": "Afschrift van Marcus"
+      },
+      {
+        "id": "mail",
+        "name": "Mail",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nog geen mail",
+        "placeholderCaption": "Mail van Marcus"
+      },
+      {
+        "id": "calendar",
+        "name": "Agenda",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nog geen afspraken",
+        "placeholderCaption": "Agenda van Marcus"
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-hannah",
+      "name": "Hannah",
+      "color": "#5CC8D7",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-02-27T22:40",
+          "text": "Microfooncheck om 0:45. En eet alsjeblieft iets."
+        },
+        {
+          "from": "me",
+          "time": "2026-02-27T22:47",
+          "text": "Doe ik. Diane vliegt vannacht weg. Eindelijk eens een rustige nacht."
+        },
+        {
+          "from": "them",
+          "time": "2026-02-27T22:50",
+          "text": "Zeg dat nou niet hardop."
+        },
+        {
+          "from": "them",
+          "time": "2026-02-28T04:30",
+          "text": "Voorlopige labuitslag: de mok is schoon, de thermosfles is positief. De politie denkt dat je het voor de kijkcijfers deed. Ik weet dat dat niet zo is. Ik laat dit niet rusten."
+        },
+        {
+          "from": "them",
+          "time": "2026-02-28T04:35",
+          "text": "Lloyd zegt dat de recorder van de gangcamera 'kapot' is. Grappig dat dat net nu zo is."
+        }
+      ]
+    },
+    {
+      "id": "c-kelsey",
+      "name": "Kelsey",
+      "color": "#C97B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-02-27T17:05",
+          "text": "Marcus, gemberthee voor het eerste uur? Witte mok is voor gasten, ik weet het."
+        },
+        {
+          "from": "me",
+          "time": "2026-02-27T17:12",
+          "text": "Gewoon koffie in een witte kop, Kelsey. De thermosfles is van mij."
+        },
+        {
+          "from": "them",
+          "time": "2026-02-28T01:30",
+          "text": "Marcus, ik ga nu de pantry uit, wc, ben over 5 min terug. Je koffie staat op het dienblad in de witte kop."
+        },
+        {
+          "from": "them",
+          "time": "2026-02-28T01:36",
+          "text": "Terug. Thermosfles staat nog op het aanrecht, mok op het dienblad."
+        },
+        {
+          "from": "me",
+          "time": "2026-02-28T01:38",
+          "text": "Kom even bijvullen uit de thermosfles."
+        },
+        {
+          "from": "them",
+          "time": "2026-02-28T02:09",
+          "text": "MARCUS!!!"
+        }
+      ],
+      "availableAfterQuestion": 1
+    },
+    {
+      "id": "c-dylan",
+      "name": "Dylan",
+      "color": "#B45AC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-02-27T19:40",
+          "text": "Geniet van de laatste vrijdag van het 2-uur-slot. Na vannacht draagt Diane het aan mij over. Ik ben tot laat ceremoniemeester op de bruiloft van Parker–Reyes in Port Calder, ik luister mee in de auto. Maak alsjeblieft een fout."
+        },
+        {
+          "from": "me",
+          "time": "2026-02-27T19:44",
+          "text": "Een slot moet je verdienen, Dylan."
+        },
+        {
+          "from": "them",
+          "time": "2026-02-28T01:59",
+          "text": "Kijk maar waar ik om 2 uur sta. Huil maar harder."
+        },
+        {
+          "from": "them",
+          "time": "2026-02-28T02:31",
+          "text": "Marcus? Zeg dat het een grap is. Bel me."
+        }
+      ]
+    },
+    {
+      "id": "c-mom",
+      "name": "Mam",
+      "color": "#C95A7B",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-02-27T20:00",
+          "text": "Drink warm water en blijf niet de hele nacht op."
+        },
+        {
+          "from": "me",
+          "time": "2026-02-27T20:05",
+          "text": "Het komt goed, mam. Hou van je."
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "p01",
+      "fileName": "IMG_4007.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-02-28T02:08",
+      "location": "Studio A",
+      "color": "#7A1F2B",
+      "symbol": "clock.fill",
+      "caption": "Studio A, direct erna",
+      "description": "Studio A. De wandklok wijst 02:07 aan. De stoel van de presentator is naar achteren geschoven en Marcus ligt voorovergezakt over de mengtafel onder het rode ON AIR-lampje. Gemaakt door Hannah met de telefoon van Marcus."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_4014.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2026-02-26T19:02",
+      "location": "Pantry",
+      "color": "#B9962E",
+      "symbol": "cup.and.saucer.fill",
+      "caption": "Mijn thermosfles",
+      "description": "Marcus' stalen thermosfles op het aanrecht van de pantry. Het deksel is felgeel, met afplakband waarop MARCUS – NIET AANKOMEN staat. Ernaast staat een doos Jasmine Tea."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_4021.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2026-02-28T03:25",
+      "location": "Tafel van de politie",
+      "color": "#8A8F99",
+      "symbol": "cup.and.saucer.fill",
+      "caption": "Kelseys witte mok",
+      "description": "Een witte keramische mok met een koffiekring, met een bewijslabel van de politie aan het oor."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_4028.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2026-02-28T03:30",
+      "location": "Keukentje",
+      "color": "#5C6B73",
+      "symbol": "building.2.fill",
+      "caption": "Keukentje",
+      "description": "Het keukentje: een aanrecht, een waterkoker, een koelkast. In de rechtermuur een eenvoudige deur met het opschrift SERVICE CORRIDOR – STAFF ONLY, zonder kaartlezer."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_4035.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2026-01-10",
+      "location": "Lobby studio",
+      "color": "#3C2A4A",
+      "symbol": "waveform",
+      "caption": "Poster van Whispers",
+      "description": "De poster van Whispers: Marcus met een microfoon en de slogan 'De geheimen die je aan niemand anders kunt vertellen.'"
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_4042.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2026-02-12",
+      "location": "Straat",
+      "color": "#C97A2B",
+      "symbol": "person.fill",
+      "caption": "Billboard van Dylan",
+      "description": "Een billboard voor Dylan Reeves' programma Sunrise Drive, 3:00 tot 5:00 uur 's nachts, 97.5 FM."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_4049.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2026-02-24",
+      "location": "Kantoor van de manager",
+      "color": "#5A4A3A",
+      "symbol": "briefcase.fill",
+      "caption": "Kantoor van Diane",
+      "description": "Het kantoor van de manager. Op een naambordje staat DIANE WHITFIELD – STATION MANAGER. Op de onderlegger ligt een contractverlenging."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_4056.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2026-02-28T01:58",
+      "location": "Harbor Hall, Port Calder",
+      "color": "#C9507A",
+      "symbol": "camera.fill",
+      "caption": "Dylan op de bruiloft",
+      "description": "Opgeslagen uit Dylans bericht. Dylan in een donker pak met een microfoon naast een bruidstaart. Op het spandoek staat PARKER ♥ REYES – HARBOR HALL, PORT CALDER. Een wandklok wijst 1:58 uur 's nachts aan."
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_4063.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2026-02-28T00:58",
+      "location": "Laadperron",
+      "color": "#4A5A6A",
+      "symbol": "person.fill",
+      "caption": "Rookpauze van Kelsey",
+      "description": "Kelsey op de trap van het laadperron met een sigaret, het licht van de straat achter haar, een INTERN-badge aan haar keycord. Het tijdstempel van de telefoon toont 0:58 uur."
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_4070.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2026-02-28T03:40",
+      "location": "Bewakerspost",
+      "color": "#8A7A4A",
+      "symbol": "doc.text.fill",
+      "caption": "Deurlogboek",
+      "description": "Het handgeschreven deurlogboek, pagina van 22:00 tot 2:00 uur: 22:05 Hannah IN; 22:20 Kelsey IN; 23:45 Marcus IN; 0:55 Kelsey UIT (roken); 1:12 Kelsey IN. Daaronder een getrokken streep: 'pagina gesloten 2:00 – LVN'. De regel van 1:12 uur is de enige invoer na 1:00 uur.",
+      "availableAfterQuestion": 7
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_4077.HEIC",
+      "imageFile": "p11.jpg",
+      "takenAt": "2026-02-20",
+      "location": "Servicegang",
+      "color": "#3A4A4A",
+      "symbol": "building.2.fill",
+      "caption": "Gang achter het keukentje",
+      "description": "Een smalle gang van de achterdeur van het keukentje naar de bewakerspost en het laadperron. Eén CCTV-koepel aan het plafond. Eén kale gloeilamp."
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_4084.HEIC",
+      "imageFile": "p12.jpg",
+      "takenAt": "2026-02-28T07:20",
+      "location": "Glenmoor General Hospital",
+      "color": "#4A6A7A",
+      "symbol": "cross.case.fill",
+      "caption": "Gang van de IC",
+      "description": "Een ziekenhuisgang bij de IC, met een verpleegkar en een bord 'Intensive Care – IC'."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_4091.HEIC",
+      "imageFile": "p13.jpg",
+      "takenAt": "2026-02-14",
+      "location": "Studiotafel",
+      "color": "#7A5A4A",
+      "symbol": "envelope.fill",
+      "caption": "Fanbrieven",
+      "description": "Een stapel handgeschreven brieven van luisteraars met een elastiekje erom, naast een koffiekring."
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_4098.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2026-02-26T15:40",
+      "location": "Bewakerspost",
+      "color": "#A04A6A",
+      "symbol": "leaf.fill",
+      "caption": "Lloyds vensterbank",
+      "description": "De vensterbank van de bewakerspost: een bakje roze bloemen dat in de zon ligt te drogen, met ernaast een handgeschreven kaartje: 'OLEANDER'.",
+      "availableAfterQuestion": 11
+    },
+    {
+      "id": "p15",
+      "fileName": "IMG_4105.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2026-02-23T10:15",
+      "location": "Linden Hill Chapel",
+      "color": "#8A6A3A",
+      "symbol": "building.columns.fill",
+      "caption": "Collectebus",
+      "description": "Een houten collectebus met een gebarsten hangslot en een handgeschilderd bordje 'Kapelfonds'."
+    }
+  ],
+  "videos": [
+    {
+      "id": "v01",
+      "fileName": "VID_5001.MOV",
+      "recordedAt": "2026-02-28T01:31",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "durationSec": 8,
+      "location": "Servicegang",
+      "caption": "CCTV gang, cloudback-up",
+      "description": "Korrelige gangcamera, tijdstempel 02/28/2026 1:31:08 tot 1:31:16 uur 's nachts. Een figuur in een grijs bewakingsuniform met pet, gezicht onzichtbaar, loopt naar de achterdeur van het keukentje en zwaait met een zaklamp over de vloer. Om 8:50 uur verstuurd door het gebouwbeheer.",
+      "availableAfterQuestion": 8,
+      "color": "#1F2630"
+    },
+    {
+      "id": "v02",
+      "fileName": "VID_5002.MOV",
+      "recordedAt": "2026-02-28T06:30",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "durationSec": 8,
+      "location": "Tv-nieuws",
+      "caption": "Ochtendjournaal",
+      "description": "Ochtendbulletin van Glenmoor 7 News: nachtpresentator Marcus Bell is om 2:07 uur live in de uitzending ingestort en ligt op de intensive care.",
+      "color": "#1F2630"
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Wat ik elke uitzending nodig heb",
+      "modifiedAt": "2026-02-10T20:00",
+      "body": "Warme gemberthee in mijn thermosfles. Geel dopje. Van mij. Niemand komt eraan.\nWitte mokken zijn van Kelsey, voor gasten.\nTelefoon op stil.\nOm 23:30 de gastenlijst aan Hannah doorgeven."
+    },
+    {
+      "id": "n2",
+      "title": "Draaiboek Whispers, 27 februari",
+      "modifiedAt": "2026-02-27T18:00",
+      "body": "0:45 thermosfles op het aanrecht in het keukentje.\n1:00 in de lucht.\n1:58 lijn drie: Old Lloyd belt misschien terug.\nAls hij om 2:45 het kapelgeld niet heeft teruggegeven, noem ik zijn naam."
+    },
+    {
+      "id": "n3",
+      "title": "Na de 22e",
+      "modifiedAt": "2026-02-23T09:00",
+      "body": "$1,000 binnengekomen van L.V. Nolan. De omschrijving zegt genoeg.\nIk kom niet aan dat geld.\nIk denk dat ik weet wie hij is. De penningmeester van de kapel zal het bevestigen.\nIk heb het Hannah nog niet verteld.",
+      "availableAfterQuestion": 10
+    }
+  ],
+  "mail": [
+    {
+      "id": "m-contract",
+      "from": "Diane Whitfield",
+      "address": "diane@riverbend975.example",
+      "to": "Marcus Bell",
+      "subject": "Contractverlenging – laatste bod",
+      "time": "2026-02-24T16:10",
+      "body": "Marcus,\nHet bestuur verlengt niet tegen je huidige salaris van $5,200.\nLaatste bod: $3,600 per maand voor 12 maanden, en Whispers verhuist van het tijdslot van 2 uur 's nachts.\nTeken uiterlijk maandag.\nDiane",
+      "unread": false
+    },
+    {
+      "id": "m-flight",
+      "from": "Diane Whitfield",
+      "address": "diane@riverbend975.example",
+      "to": "Marcus Bell",
+      "subject": "Vlucht naar Kestrel City vannacht",
+      "time": "2026-02-27T21:15",
+      "body": "Marcus,\nIk zit op de vlucht van 23:55 naar Kestrel City voor de bestuursvergadering, landing 2:05 uur.\nIk ben vannacht nergens in de buurt van het station.\nDiane",
+      "attachments": [
+        {
+          "name": "boarding-pass.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m-icu",
+      "from": "Glenmoor General Hospital",
+      "address": "icu@glenmoorgeneral.example",
+      "to": "Hannah (contactpersoon)",
+      "subject": "Patiënt Marcus Bell – update IC",
+      "time": "2026-02-28T08:10",
+      "body": "Dhr. Marcus Bell is stabiel maar ligt op de intensive care. Toxicologisch onderzoek toont oleandrine aan. Bewaar de persoonlijke bezittingen zorgvuldig voor de politie.",
+      "unread": true
+    },
+    {
+      "id": "m-fan",
+      "from": "Een luisteraar",
+      "address": "jo.listener@example.com",
+      "to": "Marcus Bell",
+      "subject": "Bedankt voor Whispers",
+      "time": "2026-02-22T23:40",
+      "body": "Marcus, jouw stem om 2 uur 's nachts heeft me door de winter geholpen. Stop er nooit mee."
+    }
+  ],
+  "bank": {
+    "bankName": "Riverside Federal",
+    "accountName": "Marcus Bell",
+    "accountNumber": "4821",
+    "balance": 5862,
+    "transactions": [
+      {
+        "id": "t-sal",
+        "direction": "in",
+        "counterparty": "Riverbend 97.5 FM",
+        "memo": "SALARIS FEB",
+        "amount": 5200,
+        "date": "2026-02-05"
+      },
+      {
+        "id": "t-rent",
+        "direction": "out",
+        "counterparty": "Huisbaas",
+        "memo": "HUUR",
+        "amount": 1700,
+        "date": "2026-02-06"
+      },
+      {
+        "id": "t-mom",
+        "direction": "out",
+        "counterparty": "Mam",
+        "memo": "VOOR MAM",
+        "amount": 600,
+        "date": "2026-02-10"
+      },
+      {
+        "id": "t-lloyd",
+        "direction": "in",
+        "counterparty": "L.V. NOLAN",
+        "memo": "VOOR JE ZWIJGEN",
+        "amount": 1000,
+        "date": "2026-02-22"
+      },
+      {
+        "id": "t-food",
+        "direction": "out",
+        "counterparty": "Birch Street Eetcafé",
+        "memo": "DINER",
+        "amount": 38,
+        "date": "2026-02-26"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Whispers, uitzending van 20 februari",
+      "start": "2026-02-21T01:00",
+      "end": "2026-02-21T03:00",
+      "location": "Studio A",
+      "color": "#FF2D55"
+    },
+    {
+      "id": "e2",
+      "title": "Bezoek kapel, Linden Hill",
+      "start": "2026-02-23T10:00",
+      "end": "2026-02-23T11:00",
+      "location": "Linden Hill Chapel",
+      "color": "#E8B04A"
+    },
+    {
+      "id": "e3",
+      "title": "Afspraak met Diane",
+      "start": "2026-02-27T17:00",
+      "end": "2026-02-27T17:45",
+      "location": "Kantoor van de manager",
+      "color": "#4A7BA6"
+    },
+    {
+      "id": "e4",
+      "title": "Diane, vlucht naar Kestrel City",
+      "start": "2026-02-27T23:55",
+      "end": "2026-02-28T02:05",
+      "location": "Glenmoor Airport",
+      "color": "#8E8E93"
+    },
+    {
+      "id": "e5",
+      "title": "Dylan, presentator op bruiloft",
+      "start": "2026-02-27T20:00",
+      "end": "2026-02-28T02:30",
+      "location": "Harbor Hall, Port Calder",
+      "note": "Dylan schepte op: bruiloft Parker ♥ Reyes, de hele nacht geboekt.",
+      "color": "#C9507A"
+    },
+    {
+      "id": "e6",
+      "title": "Whispers, uitzending van 27 februari",
+      "start": "2026-02-28T01:00",
+      "end": "2026-02-28T03:00",
+      "location": "Studio A",
+      "color": "#FF2D55"
+    },
+    {
+      "id": "e7",
+      "title": "Met Hannah praten over de $1,000",
+      "start": "2026-03-02T10:00",
+      "end": "2026-03-02T10:30",
+      "color": "#34C759"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r1",
+      "kind": "memo",
+      "title": "In de lucht 1:58 tot 2:07 uur, uitzending van 27 februari",
+      "recordedAt": "2026-02-28T01:58",
+      "durationSec": 90,
+      "transcript": [
+        {
+          "t": 0.5,
+          "speaker": "Jingle",
+          "text": "Riverbend, zeven-en-negentig-punt-vijf FM. Whispers."
+        },
+        {
+          "t": 3.2,
+          "speaker": "Marcus",
+          "text": "Twee minuten voor twee, Glenmoor. Je zit bij Whispers. Lijn drie, je bent live. Met wie spreek ik?"
+        },
+        {
+          "t": 9.0,
+          "speaker": "Beller",
+          "text": "Met Old Lloyd, Marcus. Heb je me gemist?"
+        },
+        {
+          "t": 12.2,
+          "speaker": "Marcus",
+          "text": "Old Lloyd. Vorige week legde je hier een geheim op tafel, en veel mensen hebben het er nog steeds over."
+        },
+        {
+          "t": 18.5,
+          "speaker": "Beller",
+          "text": "Sommige geheimen zijn zwaar. Je zei dat je er een voor me zou bewaren."
+        },
+        {
+          "t": 23.0,
+          "speaker": "Marcus",
+          "text": "Ik zei dat ik de waarheid zou vertellen, Lloyd. Vannacht, voor drieën. Je naam. Die belofte blijft staan."
+        },
+        {
+          "t": 29.5,
+          "speaker": "Beller",
+          "text": "Drink dan iets warms, Marcus. Het is koud vannacht."
+        },
+        {
+          "t": 33.0,
+          "speaker": "Geluidseffect",
+          "text": "Klik. De lijn valt stil."
+        },
+        {
+          "t": 35.0,
+          "speaker": "Marcus",
+          "text": "Hij heeft opgehangen. Oké. Even ademhalen. Hier is een nummer."
+        },
+        {
+          "t": 38.5,
+          "speaker": "Geluidseffect",
+          "text": "Stationsjingle. Een pianoballade zwelt aan en sterft weg."
+        },
+        {
+          "t": 47.0,
+          "speaker": "Marcus",
+          "text": "Welkom terug. Het is zeven over twee 's nachts, je luistert naar Riverbend."
+        },
+        {
+          "t": 54.0,
+          "speaker": "Marcus",
+          "text": "Whispers. Ik... mijn handen voelen raar. Sorry. Geef me even."
+        },
+        {
+          "t": 61.0,
+          "speaker": "Marcus",
+          "text": "Hannah? De kamer... de kamer..."
+        },
+        {
+          "t": 65.0,
+          "speaker": "Geluidseffect",
+          "text": "Een kopje valt en spat uiteen. Een zware plof. Een stoel klettert om."
+        },
+        {
+          "t": 68.0,
+          "speaker": "Hannah",
+          "text": "Marcus? Marcus! Kelsey, bel een ambulance!"
+        },
+        {
+          "t": 72.0,
+          "speaker": "Kelsey",
+          "text": "O god, Marcus!"
+        },
+        {
+          "t": 75.5,
+          "speaker": "Hannah",
+          "text": "Zet de microfoon niet uit. Laat hem aanstaan. Laat hem aanstaan!"
+        },
+        {
+          "t": 80.0,
+          "speaker": "Geluidseffect",
+          "text": "Geruis van een open microfoon, een sirene in de verte, dan niets."
+        }
+      ],
+      "audioFile": "r1.m4a"
+    },
+    {
+      "id": "r2",
+      "kind": "memo",
+      "title": "Whispers, uitzending van 20 februari: fragment beller",
+      "recordedAt": "2026-02-21T02:20",
+      "durationSec": 74,
+      "transcript": [
+        {
+          "t": 0.5,
+          "speaker": "Jingle",
+          "text": "Whispers. De geheimen die je aan niemand anders kunt vertellen."
+        },
+        {
+          "t": 3.5,
+          "speaker": "Marcus",
+          "text": "Twintig over twee op een vrijdagnacht. Op lijn één een beller die Old Lloyd genoemd wil worden. Ga je gang, Lloyd."
+        },
+        {
+          "t": 10.0,
+          "speaker": "Beller",
+          "text": "Ik heb dit nooit aan iemand verteld. Ik beheerde geld voor een kapel. Het collectefonds, voor de gepensioneerde geestelijken. Twee jaar lang nam ik een beetje. Daarna niet meer zo'n beetje."
+        },
+        {
+          "t": 22.0,
+          "speaker": "Beller",
+          "text": "Ik hield mezelf voor dat ik het terug zou leggen. Dat heb ik nooit gedaan. De kapel denkt dat er een dief van buiten heeft ingebroken."
+        },
+        {
+          "t": 30.0,
+          "speaker": "Marcus",
+          "text": "Waarom vertel je het nu?"
+        },
+        {
+          "t": 32.5,
+          "speaker": "Beller",
+          "text": "Omdat mijn borst 's nachts pijn doet. Omdat de dominee me vorige maand bedankte."
+        },
+        {
+          "t": 39.0,
+          "speaker": "Marcus",
+          "text": "Lloyd, dat is het geld van de kapel. Het geld van de gepensioneerde geestelijken. Ik ga je niet in de uitzending vergeven. Ik geef je één week om het terug te geven en zelf naar de dominee te gaan."
+        },
+        {
+          "t": 50.0,
+          "speaker": "Beller",
+          "text": "En als ik dat niet kan?"
+        },
+        {
+          "t": 52.0,
+          "speaker": "Marcus",
+          "text": "Dan noem ik in de volgende uitzending je naam. Ik ken die stem, Lloyd. Ik heb hem eerder gehoord. Volgende week, 2 uur 's nachts. Je naam, live."
+        },
+        {
+          "t": 63.0,
+          "speaker": "Beller",
+          "text": "Dat zou je een oude man aandoen."
+        },
+        {
+          "t": 66.0,
+          "speaker": "Geluidseffect",
+          "text": "Klik. De lijn valt dood."
+        },
+        {
+          "t": 68.5,
+          "speaker": "Marcus",
+          "text": "Lijn gesloten. Whispers gaat verder na het nieuws."
+        }
+      ],
+      "audioFile": "r2.m4a"
+    },
+    {
+      "id": "r3",
+      "kind": "memo",
+      "title": "Hannah, aantekeningen voor de politie",
+      "recordedAt": "2026-02-28T04:12",
+      "durationSec": 40,
+      "transcript": [
+        {
+          "t": 0.5,
+          "speaker": "Hannah",
+          "text": "Met Hannah, 4:12 uur 's nachts op de achtentwintigste. Voor de duidelijkheid."
+        },
+        {
+          "t": 5.0,
+          "speaker": "Hannah",
+          "text": "Marcus zakte om 2:07 uur in elkaar. Kelsey had koffie voor hem gezet in de witte mok, en volgens de politie is die mok schoon."
+        },
+        {
+          "t": 12.0,
+          "speaker": "Hannah",
+          "text": "Maar ik zag hem rond 1:40 uur bijschenken uit zijn thermosfles. Die met het gele dopje. Niemand komt daaraan."
+        },
+        {
+          "t": 19.5,
+          "speaker": "Hannah",
+          "text": "Volgens het deurlogboek is er na 1:12 uur niemand meer binnengekomen. Lloyd houdt dat logboek bij en tekent het zelf af."
+        },
+        {
+          "t": 26.0,
+          "speaker": "Hannah",
+          "text": "De pantry heeft een achterdeur naar de dienstgang. Geen kaartlezer. Geen logboek."
+        },
+        {
+          "t": 33.0,
+          "speaker": "Hannah",
+          "text": "Wie dit gedaan heeft, kende die deur. Ik ga die camerabeelden vinden, al kost het me de hele dag."
+        }
+      ],
+      "audioFile": "r3.m4a"
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "caller": "Diane Whitfield",
+      "recordedAt": "2026-02-27T22:10",
+      "durationSec": 20,
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Diane",
+          "text": "Marcus, met Diane. Ik zit in de auto naar Glenmoor Airport. Laatste vlucht naar Kestrel City, bestuursvergadering om acht uur."
+        },
+        {
+          "t": 8.0,
+          "speaker": "Diane",
+          "text": "Die zesendertighonderd is definitief. Teken vóór maandag, anders gaat het tijdslot van twee uur naar Dylan."
+        },
+        {
+          "t": 15.5,
+          "speaker": "Diane",
+          "text": "Ik kan de uitzending van vannacht niet horen. Zet me niet voor schut in de uitzending."
+        }
+      ],
+      "audioFile": "r4.m4a"
+    },
+    {
+      "id": "r5",
+      "kind": "voicemail",
+      "caller": "Helen Prescott",
+      "recordedAt": "2026-02-27T18:40",
+      "durationSec": 38,
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Helen",
+          "text": "Marcus, met Helen Prescott, penningmeester van Linden Hill Chapel. Na je bezoek op de drieëntwintigste heb ik opnieuw geteld."
+        },
+        {
+          "t": 9.0,
+          "speaker": "Helen",
+          "text": "Het fonds van de Harvest Appeal van vorig jaar komt vierenveertigduizend dollar tekort."
+        },
+        {
+          "t": 15.0,
+          "speaker": "Helen",
+          "text": "En sinds januari is er nog eens vierentwintigduizend dollar verdwenen."
+        },
+        {
+          "t": 21.5,
+          "speaker": "Helen",
+          "text": "Maar twee mensen hebben 's nachts de sleutels van de collectekamer. De ene ben ik. De andere is onze vrijwillige beheerder, Lloyd Nolan."
+        },
+        {
+          "t": 31.0,
+          "speaker": "Helen",
+          "text": "Lloyd is ook de nachtbewaker in jouw gebouw. Bel me alsjeblieft. Ik ben bang voor de dominee."
+        }
+      ],
+      "audioFile": "r5.m4a",
+      "availableAfterQuestion": 10
+    }
+  ],
+  "suspects": [
+    {
+      "id": "diane",
+      "name": "Diane Whitfield",
+      "role": "Stationsmanager",
+      "color": "#C97A2B",
+      "symbol": "briefcase.fill",
+      "imageFile": "s-diane.jpg"
+    },
+    {
+      "id": "dylan",
+      "name": "Dylan Reeves",
+      "role": "Rivaliserende presentator",
+      "color": "#B45AC9",
+      "symbol": "person.fill",
+      "imageFile": "s-dylan.jpg"
+    },
+    {
+      "id": "kelsey",
+      "name": "Kelsey Marsh",
+      "role": "Nachtstagiair",
+      "color": "#5CC8D7",
+      "symbol": "cup.and.saucer.fill",
+      "imageFile": "s-kelsey.jpg"
+    },
+    {
+      "id": "lloyd",
+      "name": "Lloyd Nolan",
+      "role": "Nachtbewaker",
+      "color": "#7BC95A",
+      "symbol": "person.badge.key.fill",
+      "imageFile": "s-lloyd.jpg"
+    }
+  ],
+  "culpritId": "lloyd",
+  "ending": {
+    "truth": [
+      "Lloyd was de beller 'Old Lloyd'. In de uitzending van 20 februari bekende hij geld te hebben gestolen uit het collectefonds van Linden Hill Chapel, en Marcus, die de stem herkende, beloofde zijn naam in de volgende uitzending te noemen.",
+      "Lloyd probeerde Marcus om te kopen met $1,000: in de omschrijving staat 'FOR YOUR SILENCE'. De telling van de penningmeester van de kapel toont $44,000 plus $24,000, in totaal $68,000.",
+      "Als nachtbewaker hield Lloyd het deurlogboek bij en schreef hij het zelf, dus het toont alleen Kelseys terugkomst om 1:12 uur. Maar de pantry heeft een achterdeur naar de dienstgang die het logboek niet dekt.",
+      "Om 1:30 uur verliet Kelsey de pantry om naar de wc te gaan. Om 1:31 uur legde de gangcamera een geüniformeerde figuur met een zaklamp vast die naar binnen liep, en Lloyd goot oleander, gedroogd op zijn eigen vensterbank in de bewakerspost, in Marcus' thermosfles met het gele dopje. Kelseys witte mok bleek schoon.",
+      "Diane's bod van $3,600 was een wrok, geen motief; zij zat op de vlucht van 23:55 uur naar Kestrel City. Dylan was om 1:58 uur ceremoniemeester op een bruiloft in Port Calder. Kelsey was slechts een stagiaire met een wc-pauze; haar mok bleek schoon.",
+      "Marcus werd op de derde dag wakker. Zijn eerste woorden in de uitzending een maand later waren de naam die hij had beloofd te noemen."
+    ],
+    "wrongVerdictNote": "Twee aanwijzingen geven de doorslag: de gangcamera om 1:31 uur en de oleander op de vensterbank van de bewakerspost."
+  }
+}

@@ -1,0 +1,2125 @@
+{
+  "id": "night-gas-station",
+  "title": "Het nachtelijke tankstation",
+  "language": "nl",
+  "voices": {
+    "Jason Pratt": {
+      "gender": "male"
+    },
+    "Marcus Doyle": {
+      "gender": "male"
+    },
+    "Mama": {
+      "gender": "female"
+    },
+    "Dhr. Grant": {
+      "gender": "male"
+    },
+    "Owen Hartley": {
+      "gender": "male"
+    },
+    "Zus Claire": {
+      "gender": "female"
+    }
+  },
+  "narrator": {
+    "name": "Dot Whitaker",
+    "role": "IJstheeverkoopster tegenover het tankstation",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "text",
+      "text": "Deze telefoon lag onder een plastic stoel bij mijn theekraampje. Ik vond hem pas op 13 maart om 6:10 uur 's ochtends."
+    },
+    {
+      "type": "text",
+      "text": "De eigenaar is de nachtmedewerker van het tankstation aan de overkant. Sinds die ochtend is hij niet meer teruggekomen."
+    },
+    {
+      "type": "text",
+      "text": "Vannacht bleef de telefoon maar trillen. Iemand heeft een bericht ingesproken."
+    },
+    {
+      "type": "voicemail",
+      "from": "Zus Claire",
+      "receivedAt": "2026-03-14T20:40",
+      "audioFile": "intro_voicemail.m4a",
+      "transcript": [
+        {
+          "t": 1.0,
+          "speaker": "Zus Claire",
+          "text": "Owen, met je zus Claire."
+        },
+        {
+          "t": 3.2,
+          "speaker": "Zus Claire",
+          "text": "Ik kan je sinds gisterochtend niet bereiken."
+        },
+        {
+          "t": 6.3,
+          "speaker": "Zus Claire",
+          "text": "Mama vraagt steeds naar je."
+        },
+        {
+          "t": 8.2,
+          "speaker": "Zus Claire",
+          "text": "Als je dit hoort, bel me terug, al is het maar één keer."
+        },
+        {
+          "t": 11.6,
+          "speaker": "Zus Claire",
+          "text": "Ik wacht op je."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Ik verkoop ijsthee tegenover het tankstation Milepost 9. Mijn naam is Dot Whitaker."
+    },
+    {
+      "type": "text",
+      "text": "Op het station zegt iedereen dat Owen er met het brandstofgeld vandoor is. Toch staat Owens auto nog achter het station geparkeerd."
+    },
+    {
+      "type": "text",
+      "text": "Ik heb het gemeld bij het sheriffkantoor van de county. Ze hebben het genoteerd, maar niemand heeft de telefoon opengemaakt om hem te lezen."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Waarom geef je de telefoon niet aan het station?",
+          "replies": [
+            "Op het station zeggen ze dat Owen het geld heeft gepakt. Ik wil dat een buitenstaander de telefoon eerst leest."
+          ]
+        },
+        {
+          "text": "Wat moet ik eerst lezen?",
+          "replies": [
+            "Rustig aan. Ik wil dat een buitenstaander de telefoon eerst leest, daarna beslissen we."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Mijn ogen zijn slecht, kleine letters kan ik niet lezen. Ik stel je vraag voor vraag, en jij antwoordt precies wat de telefoon laat zien."
+    },
+    {
+      "type": "text",
+      "text": "Ik wil de waarheid, geen troost. Als ik het mis heb, zeg dat dan."
+    },
+    {
+      "type": "text",
+      "text": "De kan ijsthee die Owen voor de nachtklanten had gevuld, staat nog op de tafel van het kraampje. Ik heb het niet over mijn hart kunnen verkrijgen hem leeg te gieten."
+    },
+    {
+      "type": "image",
+      "color": "#2E4A6B",
+      "symbol": "cup.and.saucer.fill",
+      "caption": "De kan thee op de tafel van het kraampje",
+      "imageFile": "p04.jpg"
+    },
+    {
+      "type": "text",
+      "text": "De eerste taak is klein: open de app Foto's en bekijk de pompfoto die aan het begin van de nachtdienst is gemaakt."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "De telefoon staat open op de app Foto's. De pompfoto van het begin van de nachtdienst moet je als eerste bekijken.",
+      "prompt": "Hoeveel liter geeft de totaalteller op die foto aan?",
+      "accepted": [
+        "48.210,6",
+        "48210,6",
+        "48 210,6",
+        "482106",
+        "48.210,6 liter",
+        "48210,6 liter",
+        "48210,6 l",
+        "48.210,6 l",
+        "48,210.6",
+        "48210.6",
+        "48 210.6",
+        "48,210.6 liters",
+        "48210.6 liters",
+        "48210.6 l",
+        "48,210.6 l"
+      ],
+      "nearMisses": [
+        {
+          "answer": "1.50",
+          "reply": "Dat is de prijs per liter. Kijk naar het getal in het vakje van de totaalteller."
+        },
+        {
+          "answer": "0.00",
+          "reply": "Dat is het getal van die ene tankbeurt. Kijk naar het getal in het vakje van de totaalteller."
+        }
+      ],
+      "correctReply": "Klopt, de totaalteller staat op 48.210,6 liter. Dit getal zegt nog niet hoeveel brandstof er echt uit de tank is gegaan.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Kijk in de app Foto's, bij de pompfoto van het begin van de dienst.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de pompfoto en zoom in op het vakje met het getal bovenaan.",
+          "appId": "photos",
+          "itemId": "p01"
+        },
+        {
+          "level": 3,
+          "text": "Het getal dat je zoekt staat in het vakje met het label totaalteller.",
+          "appId": "photos",
+          "itemId": "p01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Je hebt de stand van de totaalteller bij het begin van de dienst. Owens notitie noemt de tank van pomp 2.",
+      "prompt": "Welke code staat er bij de opslagtank van pomp 2?",
+      "accepted": [
+        "T2-07",
+        "T207",
+        "t2 07",
+        "code T2-07",
+        "tank T2-07"
+      ],
+      "nearMisses": [
+        {
+          "answer": "T1-03",
+          "reply": "Dat is de tank van een andere pomp. Zoek de tank van pomp 2."
+        }
+      ],
+      "correctReply": "Klopt, de tank van pomp 2 heeft code T2-07. Deze code zegt nog niets over het brandstofniveau in de tank.",
+      "unlocks": {
+        "apps": [
+          "calendar"
+        ],
+        "items": [
+          {
+            "id": "photos.p03",
+            "label": "Pompfoto aan het einde van de dienst"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lees de notities over de tankmetingen.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "Open de notitie met de tankmeting van 12 maart.",
+          "appId": "notes",
+          "itemId": "n2"
+        },
+        {
+          "level": 3,
+          "text": "De code begint met B2 en staat op de eerste regel van de dienst.",
+          "appId": "notes",
+          "itemId": "n2"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "mediaOnly": true,
+      "context": "Je hebt de tankcode van pomp 2. De pompfoto van het einde van de dienst is net in de app Foto's verschenen.",
+      "prompt": "Met hoeveel liter is de totaalteller tijdens de dienst gestegen?",
+      "accepted": [
+        "402",
+        "402 liter",
+        "402,0",
+        "402,00",
+        "402,0 liter",
+        "402 l",
+        "vierhonderdtwee",
+        "vierhonderdtwee liter",
+        "402 liters",
+        "402.0",
+        "402.00",
+        "402.0 liters",
+        "402.00 liters",
+        "four hundred two",
+        "four hundred two liters",
+        "four hundred and two liters",
+        "four hundred and two"
+      ],
+      "nearMisses": [
+        {
+          "answer": "48,612.6",
+          "reply": "Dat is de stand aan het einde van de dienst. Trek de beginstand af van de eindstand."
+        },
+        {
+          "answer": "48,210.6",
+          "reply": "Dat is de stand aan het begin van de dienst. Trek de beginstand af van de eindstand."
+        }
+      ],
+      "correctReply": "Klopt, de totaalteller is 402 liter gestegen. Deze stijging zegt nog niet hoeveel brandstof er echt uit de tank is gegaan.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Kijk in de app Foto's, bij de pompfoto van het einde van de dienst.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de pompfoto van het einde van de dienst en vergelijk die met de foto van het begin.",
+          "appId": "photos",
+          "itemId": "p03"
+        },
+        {
+          "level": 3,
+          "text": "Trek de beginstand af van de eindstand.",
+          "appId": "photos",
+          "itemId": "p03"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "Je weet met hoeveel liter de totaalteller is gestegen. Het bankafschrift toont twee overboekingen van Claire vóór de nachtdienst.",
+      "prompt": "Hoeveel zijn de twee overboekingen van Claire samen?",
+      "accepted": [
+        "1200",
+        "1.200",
+        "$1.200",
+        "$1200",
+        "1200 dollar",
+        "1.200 dollar",
+        "twaalfhonderd",
+        "twaalfhonderd dollar",
+        "1,200",
+        "$1,200",
+        "1.2k",
+        "1200 dollars",
+        "1,200 dollars",
+        "twelve hundred",
+        "twelve hundred dollars",
+        "one thousand two hundred",
+        "1200 usd",
+        "1200 bucks"
+      ],
+      "nearMisses": [
+        {
+          "answer": "700",
+          "reply": "Dat is de eerste overboeking. Tel de tweede erbij op."
+        },
+        {
+          "answer": "500",
+          "reply": "Dat is de tweede overboeking. Tel de eerste erbij op."
+        }
+      ],
+      "correctReply": "Klopt, de twee overboekingen zijn samen $1.200. Dit bedrag zegt nog niet wie er met de pompteller heeft geknoeid.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Bekijk het bankafschrift en zoek de binnenkomende overboekingen van Claire.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "De tweede overboeking is op 10 maart.",
+          "appId": "bank",
+          "itemId": "t-claire-2"
+        },
+        {
+          "level": 3,
+          "text": "Tel $700 en $500 bij elkaar op.",
+          "appId": "bank",
+          "itemId": "t-claire-2"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "Je hebt de overboekingen van Claire opgeteld. In Dictafoon staat een voicemail van Marcus tijdens de nachtdienst.",
+      "prompt": "Hoeveel liter staat er volgens Marcus op de pomp?",
+      "accepted": [
+        "20,80",
+        "20,8",
+        "20,80 liter",
+        "20,8 liter",
+        "20,80 l",
+        "twintig komma acht nul",
+        "twintig komma acht",
+        "twintig komma acht liter",
+        "20.80",
+        "20.8",
+        "20.80 liters",
+        "20.8 liters",
+        "20.80 l",
+        "twenty point eight zero",
+        "twenty point eight",
+        "twenty point eight zero liters",
+        "twenty point eight liters",
+        "twenty point eight oh",
+        "twenty and eight tenths"
+      ],
+      "nearMisses": [
+        {
+          "answer": "20 liter",
+          "reply": "Bijna. Luister nog eens naar het stuk waar Marcus de liters op de pomp noemt."
+        }
+      ],
+      "correctReply": "Klopt, volgens Marcus staat er 20,80 liter op de pomp. Dit getal zegt nog niet wie er met de pompteller heeft geknoeid.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Luister naar de voicemails in Dictafoon.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Open de voicemail van Marcus uit de nachtdienst.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "Marcus noemt de liters in de tweede zin van de voicemail.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "Je hebt de liters die Marcus noemde. De mail van de leverancier bevestigt dat er die nacht geen extra brandstof is geleverd, en de notitie met de tankmeting bevat een begin- en eindstand.",
+      "prompt": "Hoeveel liter brandstof is er tijdens de dienst echt uit de tank gegaan?",
+      "accepted": [
+        "386",
+        "386 liter",
+        "386 l",
+        "driehonderdzesentachtig",
+        "driehonderdzesentachtig liter",
+        "drie honderd zesentachtig",
+        "386 liters",
+        "three hundred eighty-six",
+        "three hundred eighty six",
+        "three hundred and eighty six",
+        "three hundred eighty-six liters",
+        "three hundred and eighty-six liters"
+      ],
+      "nearMisses": [
+        {
+          "answer": "3,248",
+          "reply": "Dat is het tankniveau aan het begin van de dienst. Trek het eindniveau af van het beginniveau."
+        },
+        {
+          "answer": "2,862",
+          "reply": "Dat is het tankniveau aan het einde van de dienst. Trek het eindniveau af van het beginniveau."
+        }
+      ],
+      "correctReply": "Klopt, er is echt 386 liter brandstof uit de tank gegaan. Dit getal zegt nog niet wie er met de pompteller heeft geknoeid.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lees de mail van de leverancier en de notitie met de tankmeting.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "De mail van de leverancier bevestigt dat er geen extra brandstof is geleverd. De notitie met de tankmeting vermeldt twee standen.",
+          "appId": "mail",
+          "itemId": "m1"
+        },
+        {
+          "level": 3,
+          "text": "Trek 2.862 af van 3.248.",
+          "appId": "mail",
+          "itemId": "m1"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "Je weet hoeveel brandstof er echt uit de tank is gegaan. De app Bestanden staat open; het wachtwoord bestaat uit twee gegevens die al op de telefoon staan.",
+      "prompt": "Welke personeelscode heeft volgens het onderhoudslogboek om 01:35 de kast van pomp 2 geopend?",
+      "accepted": [
+        "MG-02",
+        "MG02",
+        "mg 02",
+        "code MG-02",
+        "personeelscode MG-02",
+        "staff code MG-02"
+      ],
+      "nearMisses": [
+        {
+          "answer": "ST-11",
+          "reply": "Dat is de code op de regel van de inspectie bij het begin van de dienst. Zoek de regel van 01:35."
+        },
+        {
+          "answer": "ST-14",
+          "reply": "Dat is de code op de regel van de overdracht. Zoek de regel van 01:35."
+        }
+      ],
+      "correctReply": "Klopt, het onderhoudslogboek toont code MG-02 om 01:35. Deze code zegt nog niet van wie hij is.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p12",
+            "label": "Foto van de kast van pomp 2"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Open de app Bestanden. Het wachtwoord bestaat uit het huisnummer in de berichten van Mama en de geboortedatum in de Agenda.",
+          "appId": "files"
+        },
+        {
+          "level": 2,
+          "text": "Open het onderhoudslogboek van de pomp in de app Bestanden.",
+          "appId": "files",
+          "itemId": "d1"
+        },
+        {
+          "level": 3,
+          "text": "Op de regel van 01:35 staat een code die begint met MG-0.",
+          "appId": "files",
+          "itemId": "d1"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "Je hebt de personeelscode van 01:35. De foto van de kast van pomp 2 is net verschenen in de app Foto's.",
+      "prompt": "Welke code staat er op de veiligheidszegel op die foto?",
+      "accepted": [
+        "S-918",
+        "S918",
+        "s 918",
+        "code S-918",
+        "zegel S-918",
+        "zegelcode S-918",
+        "seal S-918",
+        "seal code S-918"
+      ],
+      "nearMisses": [
+        {
+          "answer": "S-731",
+          "reply": "Dat is de zegel van de eerdere foto. Kijk naar de zegel op de foto van de kast die net is verschenen."
+        },
+        {
+          "answer": "sleutelkaart",
+          "reply": "De sleutelkaart ligt naast de zegel. Lees de code die op de veiligheidszegel staat."
+        }
+      ],
+      "correctReply": "Juist, op de veiligheidszegel staat code S-918. Deze code zegt nog niet aan wie de zegel is uitgegeven.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-dispatch",
+            "label": "Berichten Transportcentrale"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Kijk in de app Foto's, bij de foto van de kast van pomp 2.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de foto van de kast van pomp 2 en zoom in op het midden van het beeld.",
+          "appId": "photos",
+          "itemId": "p12"
+        },
+        {
+          "level": 3,
+          "text": "De code staat op de ovale zegel in het midden van de foto.",
+          "appId": "photos",
+          "itemId": "p12"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "mediaOnly": true,
+      "context": "Je hebt de code op de veiligheidszegel. Het gesprek met de Transportcentrale is verschenen, met een bijgevoegde foto.",
+      "prompt": "Welke tijd geeft de klok aan op de foto die de Transportcentrale heeft gestuurd?",
+      "accepted": [
+        "01:10",
+        "1:10",
+        "110",
+        "0110",
+        "1.10",
+        "tien over een",
+        "tien over één",
+        "01.10",
+        "1:10 am",
+        "01:10 am",
+        "1:10am",
+        "ten past one",
+        "ten after one",
+        "10 past 1",
+        "1h10",
+        "01h10"
+      ],
+      "nearMisses": [
+        {
+          "answer": "01:14",
+          "reply": "Dat is het tijdstip waarop het bericht is verstuurd. Kijk naar de klok op de foto."
+        },
+        {
+          "answer": "00:47",
+          "reply": "Dat is het tijdstip waarop Marcus tankte. Kijk naar de klok op de foto van de Transportcentrale."
+        }
+      ],
+      "correctReply": "Juist, de klok op de foto van de Transportcentrale geeft 01:10 aan. Deze tijd zegt nog niet wie de pompkast heeft geopend.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Video pomp 2"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lees het gesprek met de Transportcentrale in Berichten.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Open de bijgevoegde foto in het gesprek met de Transportcentrale.",
+          "appId": "messages",
+          "itemId": "c-dispatch"
+        },
+        {
+          "level": 3,
+          "text": "De grote wijzer staat precies op de 2 en de kleine wijzer net voorbij de 1.",
+          "appId": "messages",
+          "itemId": "c-dispatch"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "mediaOnly": true,
+      "context": "Je hebt de tijd op de klok van de foto van de Transportcentrale. De video van pomp 2 is verschenen in de app Foto's.",
+      "prompt": "Wat is de tijdcode op het moment dat de eerste persoon in de video verschijnt?",
+      "accepted": [
+        "01:37",
+        "1:37",
+        "137",
+        "0137",
+        "01.37",
+        "1.37",
+        "01:37:01",
+        "1:37:01",
+        "1:37 am",
+        "01:37 am",
+        "1:37am",
+        "1h37",
+        "01h37",
+        "twenty-three to two",
+        "1:37 a.m."
+      ],
+      "nearMisses": [
+        {
+          "answer": "01:36",
+          "reply": "Dat is de minuut waarop de opname begint. Blijf kijken tot er iemand in beeld stapt."
+        },
+        {
+          "answer": "01:35",
+          "reply": "Dat is de tijd in het onderhoudslogboek. Kijk naar de tijdcode op de video."
+        }
+      ],
+      "correctReply": "Juist, de eerste persoon verschijnt op tijdcode 01:37. Deze tijd zegt nog niet wie die persoon is.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "voiceMemos.r5",
+            "label": "Nieuwe voicemail"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Bekijk de video van pomp 2 in de app Foto's.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de video van pomp 2 en kijk tot het einde van de opname.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "De persoon verschijnt in de zevende seconde van de opname.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "Je hebt het tijdstip waarop de persoon in de video verschijnt. Er staat een nieuwe voicemail in Dictafoon.",
+      "prompt": "Aan welke afdeling is de nieuwe veiligheidszegel volgens de monteur uitgegeven?",
+      "accepted": [
+        "directiekantoor",
+        "directie",
+        "kantoor van de manager",
+        "managerskantoor",
+        "bedrijfsleiding",
+        "management",
+        "kantoor van de bedrijfsleiding",
+        "managementkantoor",
+        "management office",
+        "the management office",
+        "manager's office",
+        "managers office",
+        "the manager's office",
+        "management department",
+        "the management department"
+      ],
+      "nearMisses": [
+        {
+          "answer": "dienstbalie",
+          "reply": "De dienstbalie is een andere plek. Luister nog eens waar de monteur zegt dat de zegel is uitgegeven."
+        }
+      ],
+      "correctReply": "Juist, de monteur zegt dat de nieuwe zegel is uitgegeven aan het directiekantoor. Deze plek zegt nog niet van wie code MG-02 is.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p15",
+            "label": "Foto van het indelingsbord"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Luister naar de nieuwe voicemail in Dictafoon.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Open de voicemail van de monteur.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        },
+        {
+          "level": 3,
+          "text": "Waar de zegel is uitgegeven, hoor je in de derde zin van de voicemail.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "context": "Je weet waar de nieuwe zegel is uitgegeven. De foto van het indelingsbord is verschenen in de app Foto's.",
+      "prompt": "Welke naam staat er naast code MG-02 op het indelingsbord?",
+      "accepted": [
+        "Victor",
+        "Victor Hale",
+        "Hale",
+        "Dhr. Hale",
+        "Dhr. Victor Hale",
+        "meneer Hale",
+        "meneer Victor Hale",
+        "Mr. Victor",
+        "Mr. Hale",
+        "Mr. Victor Hale",
+        "Mister Hale",
+        "Mister Victor Hale"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Jason Pratt",
+          "reply": "Dat is de regel van ST-11. Zoek de regel van MG-02."
+        },
+        {
+          "answer": "Tanya Brooks",
+          "reply": "Dat is de regel van AC-03. Zoek de regel van MG-02."
+        }
+      ],
+      "correctReply": "Juist, op het indelingsbord staat MG-02 naast Victor Hale. Deze naam sluit de keten van feiten op de telefoon.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Kijk in de app Foto's, bij de foto van het indelingsbord.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de foto van het indelingsbord en zoek de regel van MG-02.",
+          "appId": "photos",
+          "itemId": "p15"
+        },
+        {
+          "level": 3,
+          "text": "De regel van MG-02 staat in de derde rij van het bord.",
+          "appId": "photos",
+          "itemId": "p15"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Niet juist. Bekijk de feiten op de telefoon nog eens.",
+    "Klopt niet. Lees het item dat je net hebt geopend nog eens.",
+    "Niet juist. Het feit dat je nodig hebt staat nog op de telefoon.",
+    "Klopt niet. Controleer de tijden en getallen op de telefoon nog eens."
+  ],
+  "finalePrompt": "De telefoon bevat nu genoeg feiten. Wie heeft op basis daarvan met de pompmeter geknoeid?",
+  "phone": {
+    "ownerName": "Owen Hartley",
+    "clock": "07:20",
+    "today": "2026-03-15",
+    "wallpaperColor": "#22354F",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#2E4A6B",
+        "symbol": "fuelpump.fill",
+        "caption": "Kan ijsthee",
+        "imageFile": "p04.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 3,
+        "markedDays": [
+          12,
+          13,
+          16
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Berichten",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "Nog geen berichten",
+        "placeholderCaption": "Berichten van Owen",
+        "badgeCount": 2
+      },
+      {
+        "id": "photos",
+        "name": "Foto's",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "Nog geen foto's",
+        "placeholderCaption": "Foto's op de telefoon",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notities",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nog geen notities",
+        "placeholderCaption": "Notities van Owen",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Dictafoon",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nog geen opnames",
+        "placeholderCaption": "Spraakmemo's en voicemails",
+        "badgeCount": 0
+      },
+      {
+        "id": "bank",
+        "name": "Bank",
+        "symbol": "building.columns.fill",
+        "color": "#007AFF",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nog geen transacties",
+        "placeholderCaption": "Afschrift van Owen",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "Mail",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nog geen mail",
+        "placeholderCaption": "Mail van Owen",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "Agenda",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nog geen afspraken",
+        "placeholderCaption": "Agenda van Owen",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "Bestanden",
+        "symbol": "folder.fill",
+        "color": "#8E8E93",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nog geen bestanden",
+        "placeholderCaption": "Bestanden met een wachtwoord",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-mom",
+      "name": "Mama",
+      "color": "#C97B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-06T07:10",
+          "text": "Owen, mama woont op 42 Alder Lane. Kom eens eten als je tijd hebt."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-06T07:18",
+          "text": "Ja mam. Ik kom dit weekend langs. Ik werk 's nachts, dus overdag slaap ik."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-11T18:02",
+          "text": "Je hebt nog maar 4 pillen van je moeder over. Denk eraan nieuwe te kopen."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-11T18:09",
+          "text": "Oké, ik koop ze morgen. Neem 2 pillen per dag, mam."
+        }
+      ]
+    },
+    {
+      "id": "c-claire",
+      "name": "Zus Claire",
+      "color": "#5A7BC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-09T20:14",
+          "text": "Owen, hoe gaat het op het tankstation?"
+        },
+        {
+          "from": "me",
+          "time": "2026-03-09T20:21",
+          "text": "Ik noteer de cijfers van een paar diensten. Maak je geen zorgen."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-10T08:20",
+          "text": "Ik heb de eerste overboeking gedaan."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-10T15:45",
+          "text": "Ik heb de tweede overboeking gedaan. Regel jij de verificatie maar."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-10T15:52",
+          "text": "Bedankt, zus. Als het klaar is bel ik je."
+        }
+      ]
+    },
+    {
+      "id": "c-marcus",
+      "name": "Marcus Doyle",
+      "color": "#C95A7B",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-11T23:20",
+          "text": "Owen, mijn truck komt om middernacht langs het station. Kenteken 4TVD 827."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-11T23:27",
+          "text": "Prima, stop bij pomp 2. Ik sta er de hele nacht."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T00:52",
+          "text": "De liters op de pomp zien er raar uit. Kun je het even nakijken?"
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T00:58",
+          "text": "Genoteerd. Rij maar door, ik kijk er later naar."
+        }
+      ]
+    },
+    {
+      "id": "c-victor",
+      "name": "Victor Hale",
+      "color": "#7BC95A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-10T09:15",
+          "text": "Owen, vergeet niet alle overdrachtscijfers van de nachtdienst te noteren."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-10T09:22",
+          "text": "Ja, ik schrijf ze elke dienst in het dienstlogboek."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-12T19:00",
+          "text": "Veel langeafstandsklanten vannacht. Let goed op de kassa."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-12T19:06",
+          "text": "Ja, ik tel de kas bij de overdracht."
+        }
+      ]
+    },
+    {
+      "id": "c-tanya",
+      "name": "Tanya Brooks",
+      "color": "#B45AC9",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-11T10:05",
+          "text": "Owen, morgenochtend stuur ik het kasrapport van de nachtdienst."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-11T10:12",
+          "text": "Oké, stuur het graag na 6 uur 's ochtends."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-12T17:40",
+          "text": "Vanavond zit ik bij een training. Ik stuur het rapport morgenochtend."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-12T17:47",
+          "text": "Oké, ik laat de cijfers op de dienstbalie liggen."
+        }
+      ]
+    },
+    {
+      "id": "c-group",
+      "name": "Dienst tankstation",
+      "color": "#5AC9B4",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-08T08:00",
+          "text": "Jason: De tankwagen is klaar met het lossen van de brandstof, Owen."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-08T08:05",
+          "text": "Ja. Ik heb het in het dienstlogboek gezet."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-09T16:30",
+          "text": "Tanya: De brandstofprijzen blijven deze week gelijk."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-11T17:45",
+          "text": "Victor: Iedereen, vul het onderhoudslogboek volledig in."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-11T17:50",
+          "text": "Ja, ik vul het in elke keer dat ik een pomp controleer."
+        }
+      ]
+    },
+    {
+      "id": "c-dispatch",
+      "name": "Transportcentrale",
+      "color": "#C9A65A",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-12T20:10",
+          "text": "Owen, de truck van Marcus rijdt de nachtroute. Laat het weten als er iets is."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-12T20:17",
+          "text": "Ja, de truck van Marcus komt om middernacht langs."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T01:14",
+          "text": "Marcus' truck is net de parkeerplaats gepasseerd. Ik stuur de foto van het bonnetje hierheen.",
+          "imageFile": "chat01.jpg"
+        }
+      ],
+      "availableAfterQuestion": 8
+    }
+  ],
+  "photos": [
+    {
+      "id": "p15",
+      "fileName": "IMG_5110.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2026-03-09T08:30",
+      "location": "Kantoor tankstation",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Bord aan de muur in het kantoor",
+      "description": "Op het takenbord staan vier regels: Owen Hartley ST-14, Jason Pratt ST-11, Victor Hale MG-02, Tanya Brooks AC-03. Rechts van het bord staat een silhouet in een reflecterend hesje met een rechthoekige badge op de linkerborstzak, met een vierkante blauwe sleutelkaart in de hand.",
+      "availableAfterQuestion": 11
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_5101.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2026-03-08T09:20",
+      "location": "Terrein tankstation",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Tankwagen op het terrein",
+      "description": "Een tankwagen lost brandstof in de opslagtank op het terrein van het tankstation."
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_5122.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2026-03-10T09:10",
+      "location": "Tankstation",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Prijsbord bij het tankstation",
+      "description": "Op het prijsbord voor Regular staat $1.50 per liter."
+    },
+    {
+      "id": "p16",
+      "fileName": "IMG_5130.HEIC",
+      "imageFile": "p16.jpg",
+      "takenAt": "2026-03-10T12:15",
+      "location": "IJsthee-kraampje",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Kat bij het theekraampje",
+      "description": "Een kat ligt naast een stoel bij het ijsthee-kraampje."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_5170.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2026-03-11T21:30",
+      "location": "Pomp 2",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Pompkast",
+      "description": "Pompkast van pomp 2 met de oude verzegeling met code S-731."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_5141.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2026-03-11T15:20",
+      "location": "Tankstation",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Truck bij de pomp",
+      "description": "Een truck tankt overdag bij de pomp."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_5155.HEIC",
+      "imageFile": "p13.jpg",
+      "takenAt": "2026-03-11T16:40",
+      "location": "Pomp 2",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Tankpistool",
+      "description": "Close-up van het tankpistool."
+    },
+    {
+      "id": "p18",
+      "fileName": "IMG_5163.HEIC",
+      "imageFile": "p18.jpg",
+      "takenAt": "2026-03-11T20:15",
+      "location": "Dienstbalie",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Dienstlogboek",
+      "description": "Het dienstlogboek toont de middagdienst van 14:00 tot 22:00 en de nachtdienst van 22:00 tot 6:00, met overdracht aan de dienstbalie."
+    },
+    {
+      "id": "p17",
+      "fileName": "IMG_5180.HEIC",
+      "imageFile": "p17.jpg",
+      "takenAt": "2026-03-12T05:40",
+      "location": "Snelweg",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Snelweg bij zonsopgang",
+      "description": "Snelweg bij zonsopgang met een truck in de verte."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_5188.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2026-03-12T21:50",
+      "location": "Tankstation",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Tankstation 's avonds",
+      "description": "Tankstation 's avonds met twee pompen onder de overkapping."
+    },
+    {
+      "id": "p01",
+      "fileName": "IMG_5195.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-03-12T22:00",
+      "location": "Pomp 2",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Pomp bij begin dienst",
+      "description": "Display van pomp 2 bij begin dienst: totaalteller 48.210,6 liter, tankbeurt 0,00 liter, prijs $1.50 per liter."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_5202.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2026-03-12T22:20",
+      "location": "Pomp 2",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Maatkan onder het tankpistool",
+      "description": "De maatkan onder het tankpistool is gevuld tot de 5-literstreep, en de pomp geeft 5,20 liter aan voor de tankbeurt."
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_5210.HEIC",
+      "imageFile": "p11.jpg",
+      "takenAt": "2026-03-12T23:05",
+      "location": "Tankstation",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Regen op de overkapping",
+      "description": "'s Nachts valt er regen op de overkapping van het tankstation."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_5218.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2026-03-12T23:15",
+      "location": "IJsthee-kraampje",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "De kan thee op de tafel van het kraampje",
+      "description": "Een volle kan ijsthee op de tafel van het theekraampje."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_5225.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2026-03-12T23:40",
+      "location": "Dienstbalie",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Lunchtrommel op de dienstbalie",
+      "description": "Een lunchtrommel op de dienstbalie van de nachtdienst."
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_5233.HEIC",
+      "imageFile": "p12.jpg",
+      "takenAt": "2026-03-13T02:10",
+      "location": "Pomp 2",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Pompkast na middernacht",
+      "description": "Pompkast van pomp 2 na middernacht: de nieuwe verzegeling heeft code S-918, naast de verzegeling ligt een vierkante blauwe sleutelkaart, en daaronder een paar schone handschoenen, netjes neergelegd.",
+      "availableAfterQuestion": 7
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_5240.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2026-03-13T05:58",
+      "location": "Pomp 2",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Pomp bij einde dienst",
+      "description": "Display van pomp 2 bij einde dienst: totaalteller 48.612,6 liter, tankbeurt 0,00 liter, prijs $1.50 per liter.",
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_5247.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2026-03-13T06:00",
+      "location": "Dienstbalie",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Dienstbalie bij einde dienst",
+      "description": "Dienstbalie bij einde dienst met een rapportformulier en een glas water."
+    }
+  ],
+  "videos": [
+    {
+      "id": "v02",
+      "fileName": "VID_2010.MOV",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2026-03-11T15:20",
+      "durationSec": 8,
+      "location": "Terrein tankstation",
+      "caption": "Camera terrein tankstation",
+      "description": "De camera op het terrein filmt overdag een truck die bij de pomp tankt, tijdstempel 03/11/2026 15:20."
+    },
+    {
+      "id": "v01",
+      "fileName": "VID_2021.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2026-03-13T01:36",
+      "durationSec": 8,
+      "location": "Pomp 2",
+      "caption": "Camera pomp 2",
+      "description": "Camera van pomp 2 's nachts. Het eerste beeld toont alleen de pomp en de kast. Op tijdstempel 01:37:01 loopt een persoon in een reflecterend hesje met een rechthoekige badge op de linkerborstzak, met een vierkante blauwe sleutelkaart in de hand, naar de kast en opent die.",
+      "availableAfterQuestion": 9
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Niet vergeten",
+      "modifiedAt": "2026-03-04T08:00",
+      "body": "App-wachtwoord voor Bestanden: huisnummer van Mama, dan Mama's geboortedatum.\nTank meten bij de dienstoverdracht.\nIJstheekan vullen om 23:00."
+    },
+    {
+      "id": "n2",
+      "title": "Tankmeting 12 maart",
+      "modifiedAt": "2026-03-13T06:05",
+      "body": "Tank T2-07 bij begin dienst: 3.248 liter.\nTank T2-07 bij einde dienst: 2.862 liter.\nTank T1-03 bij begin dienst: 2.410 liter.\nMeting klaar om 6:05."
+    },
+    {
+      "id": "n3",
+      "title": "Maatkan",
+      "modifiedAt": "2026-03-09T10:30",
+      "body": "Maatkan van 5 liter gekocht op 9 maart.\nKan testen bij begin dienst.\nPompstand noteren na elke test."
+    },
+    {
+      "id": "n4",
+      "title": "Weekrooster diensten",
+      "modifiedAt": "2026-03-09T09:00",
+      "body": "Jason: middagdienst tot 22:00.\nOwen: nachtdienst vanaf 22:00.\nTanya: rapport versturen na 6 uur 's ochtends."
+    },
+    {
+      "id": "n5",
+      "title": "Medicijnen Mama",
+      "modifiedAt": "2026-03-04T09:00",
+      "body": "Doosje met 20 pillen gekocht op 4 maart.\nMama neemt 2 pillen per dag.\nOp 13 maart zijn ze op."
+    },
+    {
+      "id": "n6",
+      "title": "Taken dienstbalie",
+      "modifiedAt": "2026-03-12T21:30",
+      "body": "Kas tellen bij overdracht.\nNoteren in het onderhoudslogboek bij controle van een pomp.\nPompkast afsluiten voordat je de balie verlaat."
+    },
+    {
+      "id": "n7",
+      "title": "Personeelscodes",
+      "modifiedAt": "2026-03-05T08:00",
+      "body": "ST-11: Jason Pratt, middagdienst.\nST-14: Owen Hartley, nachtdienst.\nAC-03: Tanya Brooks, boekhouder."
+    },
+    {
+      "id": "n8",
+      "title": "Klusjes thuis",
+      "modifiedAt": "2026-03-07T20:00",
+      "body": "In het weekend bij Mama langs.\nMeer rijst kopen voor Mama.\nLampje op de veranda vervangen."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Brandstofleverancier",
+      "address": "orders@ridgelinefuel.example",
+      "to": "Owen Hartley",
+      "subject": "Leveringsschema brandstof deze week",
+      "time": "2026-03-12T16:00",
+      "unread": false,
+      "body": "Beste tankstation,\nDe levering per tankwagen van 8 maart is afgerond.\nIn de nacht van 12 maart is er geen extra brandstof geleverd.\nDe volgende levering is op de ochtend van 14 maart.\nLeveringscentrale. Tel. (555) 014-8193.",
+      "attachments": []
+    },
+    {
+      "id": "m2",
+      "from": "Tanya Brooks",
+      "address": "tanya@milepostfuel.example",
+      "to": "Owen Hartley",
+      "subject": "Kasrapport nachtdienst",
+      "time": "2026-03-13T06:20",
+      "unread": true,
+      "body": "Owen,\nHet kasrapport van de nachtdienst is verstuurd.\nTotale kas per pomp is $603.\nTanya.",
+      "attachments": []
+    },
+    {
+      "id": "m3",
+      "from": "Opleidingscentrum",
+      "address": "training@fenwicksafety.example",
+      "to": "Owen Hartley",
+      "subject": "Bevestiging aanwezigheid opleiding",
+      "time": "2026-03-13T07:05",
+      "unread": true,
+      "body": "Geacht tankstation,\nCursist Tanya Brooks heeft op de avond van 12 maart van 19:00 tot 22:30 de opleiding gevolgd.\nHet centrum bevestigt dit ten behoeve van de administratie van het tankstation.",
+      "attachments": []
+    },
+    {
+      "id": "m4",
+      "from": "Fenwick County Bank",
+      "address": "notices@fenwickcounty.example",
+      "to": "Owen Hartley",
+      "subject": "Mededeling spaarrente",
+      "time": "2026-03-09T09:00",
+      "unread": false,
+      "body": "Geachte klant,\nFenwick County Bank maakt de rente bekend voor spaartermijnen van 6 maanden.\nMeer informatie is verkrijgbaar aan de balie.",
+      "attachments": []
+    },
+    {
+      "id": "m5",
+      "from": "Exploitant tankstation",
+      "address": "operations@milepostfuel.example",
+      "to": "Owen Hartley",
+      "subject": "Dienstrooster deze week",
+      "time": "2026-03-09T08:00",
+      "unread": false,
+      "body": "Beste dienstpersoneel,\nDe middagdienst eindigt om 22:00.\nDe nachtdienst begint om 22:00.\nOverdracht aan de dienstbalie.",
+      "attachments": []
+    },
+    {
+      "id": "m6",
+      "from": "IJkwezen",
+      "address": "intake@fenwickwm.example",
+      "to": "Owen Hartley",
+      "subject": "Afspraak ijking pomp",
+      "time": "2026-03-12T10:00",
+      "unread": true,
+      "body": "Beste Owen,\nHet bureau heeft het verzoek tot ijking van de pomp ontvangen.\nLaat de pomp in de huidige staat tot de ijking plaatsvindt.\nAfdeling Ontvangst.",
+      "attachments": []
+    }
+  ],
+  "bank": {
+    "bankName": "Fenwick County Bank",
+    "accountName": "Owen Hartley",
+    "accountNumber": "7319",
+    "balance": 4209,
+    "transactions": [
+      {
+        "id": "t-tea",
+        "direction": "out",
+        "counterparty": "IJsthee-kraampje",
+        "memo": "IJSTHEE NACHT",
+        "amount": 4,
+        "date": "2026-03-13",
+        "status": "completed"
+      },
+      {
+        "id": "t-repair",
+        "direction": "out",
+        "counterparty": "Reparatiewerkplaats",
+        "memo": "AUTOREPARATIE",
+        "amount": 850,
+        "date": "2026-03-12",
+        "status": "declined"
+      },
+      {
+        "id": "t-water",
+        "direction": "out",
+        "counterparty": "Waterbedrijf",
+        "memo": "WATERREKENING KAMER",
+        "amount": 35,
+        "date": "2026-03-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-groceries",
+        "direction": "out",
+        "counterparty": "Hartwell Grocery",
+        "memo": "RIJST VOOR MAMA",
+        "amount": 85,
+        "date": "2026-03-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-oil",
+        "direction": "out",
+        "counterparty": "Reparatiewerkplaats",
+        "memo": "OLIE VERVERSEN AUTO",
+        "amount": 60,
+        "date": "2026-03-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-phone",
+        "direction": "out",
+        "counterparty": "Mobiele provider",
+        "memo": "BELTEGOED OPWAARDEREN",
+        "amount": 25,
+        "date": "2026-03-11",
+        "status": "completed"
+      },
+      {
+        "id": "t-meal",
+        "direction": "out",
+        "counterparty": "Eddie's Diner",
+        "memo": "NACHTMAALTIJD",
+        "amount": 12,
+        "date": "2026-03-11",
+        "status": "completed"
+      },
+      {
+        "id": "t-fee",
+        "direction": "out",
+        "counterparty": "IJkwezen",
+        "memo": "IJKKOSTEN",
+        "amount": 150,
+        "date": "2026-03-11",
+        "status": "completed"
+      },
+      {
+        "id": "t-claire-2",
+        "direction": "in",
+        "counterparty": "Claire Hartley",
+        "memo": "BIJDRAGE IJKING",
+        "amount": 500,
+        "date": "2026-03-10",
+        "status": "completed"
+      },
+      {
+        "id": "t-claire-1",
+        "direction": "in",
+        "counterparty": "Claire Hartley",
+        "memo": "BIJDRAGE IJKING",
+        "amount": 700,
+        "date": "2026-03-10",
+        "status": "completed"
+      },
+      {
+        "id": "t-can",
+        "direction": "out",
+        "counterparty": "Harlow Hardware & Supply",
+        "memo": "MAATKAN 5 L",
+        "amount": 30,
+        "date": "2026-03-09",
+        "status": "completed"
+      },
+      {
+        "id": "t-rent",
+        "direction": "out",
+        "counterparty": "Huisbaas",
+        "memo": "KAMERHUUR MAART",
+        "amount": 1100,
+        "date": "2026-03-06",
+        "status": "completed"
+      },
+      {
+        "id": "t-salary",
+        "direction": "in",
+        "counterparty": "Exploitant tankstation",
+        "memo": "SALARIS FEBRUARI",
+        "amount": 3100,
+        "date": "2026-03-05",
+        "status": "completed"
+      },
+      {
+        "id": "t-medicine",
+        "direction": "out",
+        "counterparty": "Greenleaf Apotheek",
+        "memo": "MEDICIJNEN MAMA",
+        "amount": 90,
+        "date": "2026-03-04",
+        "status": "completed"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Medicijnen Mama gekocht",
+      "start": "2026-03-04T09:00",
+      "allDay": false,
+      "color": "#2E4A6B",
+      "end": "2026-03-04T09:30",
+      "location": "Greenleaf Apotheek",
+      "note": "Doosje met 20 pillen"
+    },
+    {
+      "id": "e2",
+      "title": "Brandstof ontvangen van tankwagen",
+      "start": "2026-03-08T09:20",
+      "allDay": false,
+      "color": "#2E4A6B",
+      "end": "2026-03-08T10:10",
+      "location": "Terrein tankstation"
+    },
+    {
+      "id": "e3",
+      "title": "Maatkan gekocht",
+      "start": "2026-03-09T10:05",
+      "allDay": false,
+      "color": "#2E4A6B",
+      "end": "2026-03-09T10:40",
+      "location": "Winkel voor benodigdheden"
+    },
+    {
+      "id": "e4",
+      "title": "IJkkosten betaald",
+      "start": "2026-03-11T09:00",
+      "allDay": false,
+      "color": "#2E4A6B",
+      "end": "2026-03-11T09:30",
+      "location": "IJkwezen"
+    },
+    {
+      "id": "e5",
+      "title": "Dienstoverdracht met Jason",
+      "start": "2026-03-12T21:45",
+      "allDay": false,
+      "color": "#2E4A6B",
+      "end": "2026-03-12T22:00",
+      "location": "Dienstbalie"
+    },
+    {
+      "id": "e6",
+      "title": "Nachtdienst pomp 2",
+      "start": "2026-03-12T22:00",
+      "allDay": false,
+      "color": "#2E4A6B",
+      "end": "2026-03-13T06:00",
+      "location": "Milepost 9 Tankstation"
+    },
+    {
+      "id": "e7",
+      "title": "Tankmeting bij einde dienst",
+      "start": "2026-03-13T06:05",
+      "allDay": false,
+      "color": "#2E4A6B",
+      "end": "2026-03-13T06:15",
+      "location": "Tank T2-07"
+    },
+    {
+      "id": "e8",
+      "title": "Medicijnen Mama op",
+      "start": "2026-03-13",
+      "allDay": true,
+      "color": "#2E4A6B",
+      "location": "Huis van mama",
+      "note": "Doosje van 20 pillen is tot vandaag op"
+    },
+    {
+      "id": "e9",
+      "title": "Mama bezoeken",
+      "start": "2026-03-14T16:00",
+      "allDay": false,
+      "color": "#2E4A6B",
+      "end": "2026-03-14T18:00",
+      "location": "Huis van mama"
+    },
+    {
+      "id": "e10",
+      "title": "IJking pomp",
+      "start": "2026-03-16T09:00",
+      "allDay": false,
+      "color": "#2E4A6B",
+      "end": "2026-03-16T11:00",
+      "location": "Milepost 9 Tankstation"
+    },
+    {
+      "id": "e11",
+      "title": "IJstheekan bijvullen",
+      "start": "2026-03-12T23:00",
+      "allDay": false,
+      "color": "#2E4A6B",
+      "end": "2026-03-12T23:10",
+      "location": "IJsthee-kraampje"
+    },
+    {
+      "id": "e12",
+      "title": "Mama jarig",
+      "start": "2026-06-18",
+      "allDay": true,
+      "color": "#2E4A6B",
+      "location": "Huis van mama",
+      "note": "Mama wordt 68"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r6",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-11T07:30",
+      "durationSec": 15,
+      "audioFile": "r6.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Mama",
+          "text": "Owen, met mama."
+        },
+        {
+          "t": 2.0,
+          "speaker": "Mama",
+          "text": "Denk eraan dat je goed eet tijdens je nachtdienst."
+        },
+        {
+          "t": 4.2,
+          "speaker": "Mama",
+          "text": "De pillen van je moeder zijn bijna op."
+        },
+        {
+          "t": 6.0,
+          "speaker": "Mama",
+          "text": "Kom dit weekend bij me eten."
+        },
+        {
+          "t": 8.0,
+          "speaker": "Mama",
+          "text": "Ik maak kippensoep."
+        },
+        {
+          "t": 9.7,
+          "speaker": "Mama",
+          "text": "Rij rustig op de wegen 's nachts."
+        },
+        {
+          "t": 11.4,
+          "speaker": "Mama",
+          "text": "Mama wacht dit weekend op je."
+        },
+        {
+          "t": 12.9,
+          "speaker": "Mama",
+          "text": "Vergeet mama niet te bellen, hè?"
+        }
+      ],
+      "caller": "Mama"
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-10T16:00",
+      "durationSec": 20,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Zus Claire",
+          "text": "Owen, met je zus Claire."
+        },
+        {
+          "t": 3.2,
+          "speaker": "Zus Claire",
+          "text": "Ik heb de volle twaalfhonderd dollar overgemaakt."
+        },
+        {
+          "t": 5.4,
+          "speaker": "Zus Claire",
+          "text": "Ga die ijking maar regelen."
+        },
+        {
+          "t": 7.7,
+          "speaker": "Zus Claire",
+          "text": "Als er iets gebeurt, bel me meteen."
+        },
+        {
+          "t": 10.1,
+          "speaker": "Zus Claire",
+          "text": "Blijf niet meerdere nachten achter elkaar de hele nacht op."
+        },
+        {
+          "t": 12.6,
+          "speaker": "Zus Claire",
+          "text": "Ik ga dit weekend bij mama langs."
+        },
+        {
+          "t": 14.6,
+          "speaker": "Zus Claire",
+          "text": "Zorg dat je goed eet."
+        },
+        {
+          "t": 16.9,
+          "speaker": "Zus Claire",
+          "text": "Ik wacht op je bericht."
+        }
+      ],
+      "caller": "Zus Claire"
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-12T21:20",
+      "durationSec": 17,
+      "audioFile": "r4.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Jason Pratt",
+          "text": "Owen, met Jason."
+        },
+        {
+          "t": 1.9,
+          "speaker": "Jason Pratt",
+          "text": "De middagdienst zit er bijna op."
+        },
+        {
+          "t": 3.3,
+          "speaker": "Jason Pratt",
+          "text": "Ik draag vanavond om tien uur over."
+        },
+        {
+          "t": 4.9,
+          "speaker": "Jason Pratt",
+          "text": "Ik laat het dienstlogboek bij de balie liggen."
+        },
+        {
+          "t": 6.4,
+          "speaker": "Jason Pratt",
+          "text": "Veel langeafstandsklanten vannacht."
+        },
+        {
+          "t": 8.0,
+          "speaker": "Jason Pratt",
+          "text": "Na de overdracht ga ik naar huis."
+        },
+        {
+          "t": 9.5,
+          "speaker": "Jason Pratt",
+          "text": "Morgen draai ik gewoon weer de middagdienst."
+        },
+        {
+          "t": 11.1,
+          "speaker": "Jason Pratt",
+          "text": "Bel me als er iets is."
+        },
+        {
+          "t": 12.5,
+          "speaker": "Jason Pratt",
+          "text": "Ik heb de baliesleutel in de la gelegd."
+        },
+        {
+          "t": 14.1,
+          "speaker": "Jason Pratt",
+          "text": "Vergeet niet laat nog iets te eten tijdens je nachtdienst."
+        }
+      ],
+      "caller": "Jason Pratt"
+    },
+    {
+      "id": "r1",
+      "kind": "memo",
+      "recordedAt": "2026-03-12T22:30",
+      "durationSec": 21,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.3,
+          "speaker": "Owen Hartley",
+          "text": "Tankmeting klaar om tien uur 's avonds."
+        },
+        {
+          "t": 3.0,
+          "speaker": "Owen Hartley",
+          "text": "Test de maatkan voor de spits."
+        },
+        {
+          "t": 5.7,
+          "speaker": "Owen Hartley",
+          "text": "Noteer de totale meterstand in het logboek."
+        },
+        {
+          "t": 8.6,
+          "speaker": "Owen Hartley",
+          "text": "Meet aan het eind van de dienst de tank nog een keer."
+        },
+        {
+          "t": 11.7,
+          "speaker": "Owen Hartley",
+          "text": "Bewaar het overdrachtsrapport bij de balie."
+        },
+        {
+          "t": 14.5,
+          "speaker": "Owen Hartley",
+          "text": "Vul om elf uur de ijstheekan bij."
+        },
+        {
+          "t": 17.7,
+          "speaker": "Owen Hartley",
+          "text": "Sluit de pompkast af voordat je de balie verlaat."
+        }
+      ],
+      "title": "Tankmeting op de avond van 12 maart"
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-13T00:47",
+      "durationSec": 15,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Marcus Doyle",
+          "text": "Owen, met Marcus."
+        },
+        {
+          "t": 2.0,
+          "speaker": "Marcus Doyle",
+          "text": "De pomp geeft twintig komma tachtig liter aan."
+        },
+        {
+          "t": 3.9,
+          "speaker": "Marcus Doyle",
+          "text": "Dat getal vind ik echt raar."
+        },
+        {
+          "t": 5.5,
+          "speaker": "Marcus Doyle",
+          "text": "Mijn vrachtwagen zit op de nachtroute."
+        },
+        {
+          "t": 7.2,
+          "speaker": "Marcus Doyle",
+          "text": "Ik moet doorrijden om mijn schema te halen."
+        },
+        {
+          "t": 8.8,
+          "speaker": "Marcus Doyle",
+          "text": "Kun je de pomp voor me controleren?"
+        },
+        {
+          "t": 10.6,
+          "speaker": "Marcus Doyle",
+          "text": "Ik kom morgen bij het station langs om er meer over te vragen."
+        },
+        {
+          "t": 12.2,
+          "speaker": "Marcus Doyle",
+          "text": "Bel je me terug?"
+        }
+      ],
+      "caller": "Marcus Doyle"
+    },
+    {
+      "id": "r5",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-14T09:15",
+      "durationSec": 17,
+      "audioFile": "r5.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Dhr. Grant",
+          "text": "Owen, met Grant van de apparatuur."
+        },
+        {
+          "t": 2.3,
+          "speaker": "Dhr. Grant",
+          "text": "Ik heb het uitgifteregister van de zegels nagekeken."
+        },
+        {
+          "t": 4.1,
+          "speaker": "Dhr. Grant",
+          "text": "Het nieuwe veiligheidszegel is uitgegeven aan het managementkantoor."
+        },
+        {
+          "t": 6.2,
+          "speaker": "Dhr. Grant",
+          "text": "Het oude zegel staat nog in de inspectiegegevens."
+        },
+        {
+          "t": 8.2,
+          "speaker": "Dhr. Grant",
+          "text": "De maatkan van vijf liter is de standaardreferentie."
+        },
+        {
+          "t": 10.1,
+          "speaker": "Dhr. Grant",
+          "text": "Als de pomp meer aangeeft dan de kan, moet hij geijkt worden."
+        },
+        {
+          "t": 12.3,
+          "speaker": "Dhr. Grant",
+          "text": "Laat de pomp alsjeblieft precies zoals hij nu is."
+        },
+        {
+          "t": 14.2,
+          "speaker": "Dhr. Grant",
+          "text": "Bel me terug als er iets is."
+        }
+      ],
+      "caller": "Dhr. Grant",
+      "availableAfterQuestion": 10
+    }
+  ],
+  "files": {
+    "passcode": "4218",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "Onderhoudslogboek pomp.pdf",
+        "type": "pdf",
+        "date": "2026-03-13",
+        "size": "88 KB",
+        "textBody": "ONDERHOUDSLOGBOEK POMP — NACHT VAN 12 MAART 2026\n21:50  ST-11  pomp 2 geïnspecteerd\n22:00  ST-14  dienstoverdracht\n01:35  MG-02  pompkast 2 geopend\n01:52  MG-02  pompkast 2 gesloten",
+        "description": "Een logboek met inspectietijden en openingen van de pompkast tijdens de nachtdienst."
+      },
+      {
+        "id": "d2",
+        "name": "Overdrachtsrapport dienst.pdf",
+        "type": "pdf",
+        "date": "2026-03-13",
+        "size": "92 KB",
+        "textBody": "OVERDRACHTSRAPPORT NACHTDIENST\nAfgedrukt: 01:12 op 13 maart 2026\nKas volgens pomp: $603\nGetelde kas: $579\nVerschil: $24\nHandtekening nachtmedewerker: ............",
+        "description": "Overdrachtsrapport van de nachtdienst met de handtekeningregel nog leeg."
+      },
+      {
+        "id": "d3",
+        "name": "Keuringscertificaat pomp 2.pdf",
+        "type": "pdf",
+        "date": "2026-02-20",
+        "size": "104 KB",
+        "textBody": "KEURINGSCERTIFICAAT POMP 2\nKeuringsdatum: 20 februari 2026\nVeiligheidszegel: S-731\nResultaat: goedgekeurd op het moment van keuring",
+        "description": "Keuringscertificaat van pomp 2 van vorige maand."
+      },
+      {
+        "id": "d4",
+        "name": "Omrekentabel tank.txt",
+        "type": "text",
+        "date": "2026-02-28",
+        "size": "9 KB",
+        "textBody": "OMREKENTABEL TANK\nTank T2-07: één centimeter brandstofniveau staat gelijk aan 38,6 liter\nTank T1-03: één centimeter brandstofniveau staat gelijk aan 31,2 liter",
+        "description": "Tabel om het tankniveau om te rekenen naar liters."
+      },
+      {
+        "id": "d5",
+        "name": "Regels nachtdienst.txt",
+        "type": "text",
+        "date": "2026-02-28",
+        "size": "8 KB",
+        "textBody": "REGELS NACHTDIENST\nHet openen van een pompkast moet worden genoteerd in het onderhoudslogboek.\nMeet de tank bij de dienstoverdracht.\nDe kas wordt geteld bij de dienstbalie.",
+        "description": "De regels voor de nachtdienst van het tankstation."
+      }
+    ]
+  },
+  "suspects": [
+    {
+      "id": "victor",
+      "name": "Victor Hale",
+      "role": "Stationsmanager",
+      "color": "#7BC95A",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "marcus",
+      "name": "Marcus Doyle",
+      "role": "Langeafstandschauffeur",
+      "color": "#C95A7B",
+      "symbol": "car.fill"
+    },
+    {
+      "id": "jason",
+      "name": "Jason Pratt",
+      "role": "Medewerker middagdienst",
+      "color": "#C9A65A",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "tanya",
+      "name": "Tanya Brooks",
+      "role": "Boekhouder van het station",
+      "color": "#B45AC9",
+      "symbol": "doc.text.fill"
+    }
+  ],
+  "culpritId": "victor",
+  "ending": {
+    "truth": [
+      "Aan het begin van de nachtdienst op 12 maart stond de totale meter van pomp 2 op 48.210,6 liter en zat er 3.248 liter in tank T2-07. Aan het eind van de dienst stond de totale meter op 48.612,6 liter, 402 liter meer, terwijl de tank maar zakte tot 2.862 liter. Er ging dus in werkelijkheid 386 liter uit de tank, en die nacht leverde geen tankwagen extra brandstof.",
+      "Owen testte de maatkan van 5 liter en de pomp gaf 5,20 liter aan; Marcus sprak ook een voicemail in dat de pomp 20,80 liter aangaf. Beide metingen kloppen met het verschil van 16 liter over de dienst, en het bijbehorende kasbedrag is $24.",
+      "Het rapport over het kastekort werd om 01:12 afgedrukt, vóór het einde van de nachtdienst, en de handtekeningregel van de nachtmedewerker is leeg. Het onderhoudslogboek toont dat MG-02 om 01:35 de kast van pomp 2 opende, op de camera verschijnt om 01:37 iemand in een hesje met een embleem op de linkerzak, en het veiligheidszegel is vervangen van S-731 door S-918.",
+      "Marcus' vrachtwagen werd om 01:10 geregistreerd bij de parkeerplaats, Jason droeg zijn dienst om 22:00 over en Tanya volgde op de avond van 12 maart een training en verstuurde haar rapport om 06:20. De monteur zei dat het nieuwe zegel was uitgegeven aan het managementkantoor, en op het takenbord staat MG-02 naast Victor Hale.",
+      "Victor knoeide met de pompmeter om het kasverschil op te strijken en zette het tekortrapport in scène om Owen de schuld te geven. Owen nam op de ochtend van 15 maart contact op met zijn familie en wacht nu op de ijking van de pomp.",
+      "Bedankt dat je deze hele telefoon hebt gelezen. De ijstheekan bij het kraampje — vanochtend heeft Owen hem weer gevuld voor de nachtklanten."
+    ],
+    "wrongVerdictNote": "Verkeerde persoon. Vergelijk het onderhoudslogboek met het takenbord, en vergelijk de tijd op de klok in de foto van de transportcentrale met het tijdstip waarop de kast werd geopend."
+  }
+}

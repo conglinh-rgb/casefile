@@ -1,0 +1,2017 @@
+{
+  "id": "cold-storage",
+  "title": "The Cold Storage at Season's End",
+  "language": "en",
+  "voices": {
+    "Ben Ortiz": {"gender": "male"},
+    "Daniel Hale": {"gender": "male"},
+    "Frank Moretti": {"gender": "male"},
+    "Holly Nakamura": {"gender": "female"},
+    "Megan": {"gender": "female"},
+    "Mom": {"gender": "female"}
+  },
+  "narrator": {
+    "name": "Claire Whitmore",
+    "role": "Insurance investigator",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "title",
+      "text": "Sixteen months later",
+      "subtitle": "The Room B shrimp lot file is reopened"
+    },
+    {
+      "type": "document",
+      "title": "Loss assessment findings",
+      "kind": "report",
+      "imageFile": "intro_findings.jpg",
+      "body": "CALDER MUTUAL INSURANCE – CARGO ASSESSMENT DEPARTMENT\nLOSS ASSESSMENT FINDINGS\nDate: June 6, 2025\n\nInsured party: Northpoint Seafood Company.\nGoods: frozen shrimp lot stored in cold room B, shipped November 13, 2024.\n\nIncident: on November 15, 2024 the buyer refused to accept the lot. The temperature log for the evening shift of November 12, 2024 records -18.2 °C at 11:00 PM.\n\nPerson on duty: Mr. Hale, storekeeper, on duty alone for the evening shift of November 12, 2024.\n\nFindings: the warehouse warmed up during the evening shift of November 12, 2024 because the person on duty failed to maintain storage temperature. The fault lies with the person on duty.\n\nDocuments attached to the file: evening shift temperature log; the buyer's rejection letter; backup of Mr. Hale's phone (seized December 2, 2024, not extracted). Phone returned to the party when the file was closed.",
+      "stamp": "FILE CLOSED"
+    },
+    {
+      "type": "text",
+      "text": "That finding cost Mr. Hale his job. I'm Claire Whitmore, an investigator at Calder Mutual Insurance, and this morning I was assigned to reopen the file."
+    },
+    {
+      "type": "text",
+      "text": "The findings state clearly: the backup of Mr. Hale's phone was never extracted. I only skimmed it, and already the photo of the temperature screen from that evening doesn't match the log."
+    },
+    {
+      "type": "text",
+      "text": "The police won't reopen this case without new evidence. I need the truth, not comfort."
+    },
+    {
+      "type": "text",
+      "text": "I'm cross-checking the paper files at the warehouse office. Please pull data from the phone, one question at a time."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "In what order should I pull it?",
+          "replies": [
+            "By the timeline of the evening shift of November 12, 2024. One question, one fact, read exactly as it appears on the phone."
+          ]
+        },
+        {
+          "text": "All right, ask one question at a time.",
+          "replies": [
+            "I'll ask by the timeline of the evening shift of November 12, 2024. One question, one fact, read exactly as it appears on the phone."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Mr. Hale's boots had a torn toe, patched with a cable tie. He wore those same boots through the whole shift that evening."
+    },
+    {
+      "type": "text",
+      "text": "The first task is a small one: open the Photos app and look at the temperature screen photo taken on the evening of November 12, 2024."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "The phone is open on the Photos app. The temperature screen photo from the evening of November 12, 2024 is the most recent photo on the phone.",
+      "prompt": "What does the temperature screen in that photo show?",
+      "accepted": [
+        "-22.5",
+        "-22.5°C",
+        "-22.5 C",
+        "-22.5 degrees",
+        "-22.5 degrees C",
+        "-22.5 celsius",
+        "-22.5 degrees celsius",
+        "minus 22.5",
+        "minus 22.5 degrees",
+        "22.5 below zero",
+        "22.5 degrees below zero",
+        "minus 22 point 5",
+        "minus twenty-two point five"
+      ],
+      "nearMisses": [
+        {
+          "answer": "-18.2",
+          "reply": "That number isn't on the screen in the photo. Look at the large number in the middle of the screen."
+        },
+        {
+          "answer": "-22.4",
+          "reply": "Close. Read the decimal digit on the screen again."
+        }
+      ],
+      "correctReply": "Correct, the screen in the photo shows -22.5 degrees. This number doesn't say who altered the warehouse records.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Check the Photos app, the temperature screen photo from the evening of November 12, 2024.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the temperature screen photo and zoom in on the middle of the frame.",
+          "appId": "photos",
+          "itemId": "p01"
+        },
+        {
+          "level": 3,
+          "text": "The large number in the middle of the screen has 5 as its decimal.",
+          "appId": "photos",
+          "itemId": "p01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Got the temperature on the screen. Mr. Hale's note mentions a lot in Room B.",
+      "prompt": "What code is the lot in Room B labeled with?",
+      "accepted": [
+        "TS-2409",
+        "TS2409",
+        "ts 2409",
+        "code TS-2409",
+        "lot TS-2409"
+      ],
+      "nearMisses": [
+        {
+          "answer": "TS-2403",
+          "reply": "That's the lot in Room A. Find the lot in Room B."
+        }
+      ],
+      "correctReply": "Correct, the lot in Room B is labeled TS-2409. This code doesn't say how many cartons remain.",
+      "unlocks": {
+        "apps": [
+          "calendar"
+        ],
+        "items": [
+          {
+            "id": "photos.p03",
+            "label": "Pallet label photo"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Read the notes about counting cartons.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "Open the carton count note from November 12.",
+          "appId": "notes",
+          "itemId": "n2"
+        },
+        {
+          "level": 3,
+          "text": "The code starts with TS and is on the Room B line.",
+          "appId": "notes",
+          "itemId": "n2"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "mediaOnly": true,
+      "context": "The calendar shows a shipment of the lot to the buyer on November 13. A pallet label photo has just appeared in the Photos app.",
+      "prompt": "What lot code is printed on the front pallet label in the photo?",
+      "accepted": [
+        "TS-2311",
+        "TS2311",
+        "ts 2311",
+        "code TS-2311",
+        "lot TS-2311"
+      ],
+      "nearMisses": [
+        {
+          "answer": "TS-2409",
+          "reply": "That's the label on the rear pallet. Read the front pallet label."
+        }
+      ],
+      "correctReply": "Correct, the front pallet label is printed with TS-2311. This code doesn't say who stuck the label on.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Check the Photos app, the photo of two pallets in the warehouse.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the pallet label photo and zoom in on the front pallet.",
+          "appId": "photos",
+          "itemId": "p03"
+        },
+        {
+          "level": 3,
+          "text": "The code on the front label starts with TS-23.",
+          "appId": "photos",
+          "itemId": "p03"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "Got the lot code on the front pallet label. The bank statement shows Mr. Hale's salary and night-shift allowance for November.",
+      "prompt": "What do the November salary and night-shift allowance add up to?",
+      "accepted": [
+        "3800",
+        "3,800",
+        "$3,800",
+        "$3800",
+        "3.8k",
+        "3800 dollars",
+        "3800 usd",
+        "thirty-eight hundred",
+        "three thousand eight hundred"
+      ],
+      "nearMisses": [
+        {
+          "answer": "3200",
+          "reply": "That's the salary. Add the night-shift allowance."
+        },
+        {
+          "answer": "600",
+          "reply": "That's the night-shift allowance. Add the salary."
+        }
+      ],
+      "correctReply": "Correct, salary and allowance add up to $3,800. This amount doesn't say who re-stuck the label.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Check the bank statement and look for deposits from the company.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "The night-shift allowance is in the transaction of November 6.",
+          "appId": "bank",
+          "itemId": "t-allowance"
+        },
+        {
+          "level": 3,
+          "text": "Add $3,200 and $600.",
+          "appId": "bank",
+          "itemId": "t-allowance"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "Salary and allowance are added up. In Voice Memos there is a voicemail from Mr. Moretti on the evening of November 12.",
+      "prompt": "What time does Mr. Moretti say the warehouse door alarm went off?",
+      "accepted": [
+        "9:40 pm",
+        "9:40",
+        "940 pm",
+        "940",
+        "9:40pm",
+        "21:40",
+        "2140",
+        "9.40 pm",
+        "nine forty",
+        "nine forty pm",
+        "nine forty in the evening",
+        "9:40 in the evening",
+        "twenty to ten",
+        "twenty to ten pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "9:46 PM",
+          "reply": "That's the time the voicemail was recorded. Listen for the time Mr. Moretti says the alarm sounded."
+        }
+      ],
+      "correctReply": "Correct, Mr. Moretti says the warehouse door alarm went off at 9:40 PM. This time doesn't say who was inside the warehouse.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Listen to the voicemails in Voice Memos.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Open Mr. Moretti's voicemail from the evening of November 12.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "The time the alarm sounded is said in the second sentence of the voicemail.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "Got the time the warehouse door alarm sounded. The supplier's email gives the number of cartons of lot TS-2409 delivered, and Mr. Hale's note gives the number of cartons counted in Room B.",
+      "prompt": "How many cartons are missing from Room B?",
+      "accepted": [
+        "54",
+        "54 cartons",
+        "fifty-four",
+        "fifty-four cartons"
+      ],
+      "nearMisses": [
+        {
+          "answer": "1186",
+          "reply": "That's the number counted. Subtract it from the number delivered."
+        },
+        {
+          "answer": "1240",
+          "reply": "That's the number delivered. Subtract the number counted from it."
+        }
+      ],
+      "correctReply": "Correct, Room B is short by 54 cartons. This shortfall doesn't say who took the cartons.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Read the supplier's email and the carton count note.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "The supplier's email gives the number of cartons delivered. The carton count note gives the number counted.",
+          "appId": "mail",
+          "itemId": "m1"
+        },
+        {
+          "level": 3,
+          "text": "Subtract 1186 from 1240.",
+          "appId": "mail",
+          "itemId": "m1"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "Got the number of missing cartons. The Files app is open, and its passcode is made of two pieces already on the phone.",
+      "prompt": "Which device code does the temperature log record?",
+      "accepted": [
+        "NL-07",
+        "NL07",
+        "nl 07",
+        "device NL-07"
+      ],
+      "nearMisses": [
+        {
+          "answer": "NL-09",
+          "reply": "That's the backup device. Find the device that recorded the readings in the log."
+        }
+      ],
+      "correctReply": "Correct, the temperature log records device code NL-07. This code doesn't say whose device it is.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p12",
+            "label": "Inspection table photo"
+          },
+          {
+            "id": "mail.m4",
+            "label": "Training attendance list email"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Open the Files app. The passcode is made from the house number in the message from Mr. Hale's wife and the memorial day in the Calendar.",
+          "appId": "files"
+        },
+        {
+          "level": 2,
+          "text": "Open the Room B temperature log in the Files app.",
+          "appId": "files",
+          "itemId": "d1"
+        },
+        {
+          "level": 3,
+          "text": "The device code is on the first line of the log, starting with NL-0.",
+          "appId": "files",
+          "itemId": "d1"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "Got the device code that recorded the temperature. The inspection table photo has just appeared in the Photos app.",
+      "prompt": "What is the object right next to the right of the label printer in the photo?",
+      "accepted": [
+        "a stamp",
+        "stamp",
+        "a red stamp",
+        "red stamp",
+        "an inspection stamp"
+      ],
+      "nearMisses": [
+        {
+          "answer": "a label roll",
+          "reply": "The label roll is farther to the right. Look at the object immediately to the right of the label printer."
+        },
+        {
+          "answer": "a notebook",
+          "reply": "The notebook is at the bottom of the photo. Look at the object immediately to the right of the label printer."
+        },
+        {
+          "answer": "a pen",
+          "reply": "The pen is at the bottom of the photo. Look at the object immediately to the right of the label printer."
+        }
+      ],
+      "correctReply": "Correct, the object immediately to the right of the label printer is a stamp. This object doesn't say who used it.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-kyle",
+            "label": "Dispatcher's messages"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Check the Photos app, the inspection table photo.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the inspection table photo and find the label printer.",
+          "appId": "photos",
+          "itemId": "p12"
+        },
+        {
+          "level": 3,
+          "text": "The object you need has a wooden handle and sits right next to the label printer.",
+          "appId": "photos",
+          "itemId": "p12"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "mediaOnly": true,
+      "context": "Got the object next to the label printer. The dispatcher's conversation has appeared, with one attached photo.",
+      "prompt": "What time does the clock in the photo the dispatcher sent show?",
+      "accepted": [
+        "10:45 pm",
+        "10:45",
+        "1045 pm",
+        "1045",
+        "10:45pm",
+        "22:45",
+        "2245",
+        "10.45 pm",
+        "quarter to eleven",
+        "a quarter to eleven",
+        "quarter to eleven pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "10:47 PM",
+          "reply": "That's the time the message was sent. Look at the clock in the photo."
+        },
+        {
+          "answer": "9:40 PM",
+          "reply": "That's the time of the warehouse door alarm. Look at the clock in the photo the dispatcher sent."
+        }
+      ],
+      "correctReply": "Correct, the clock in the dispatcher's photo shows 10:45 PM. This time doesn't say who was inside the warehouse.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Warehouse camera video"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Read the dispatcher's conversation in Messages.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Open the attached photo in the dispatcher's conversation.",
+          "appId": "messages",
+          "itemId": "c-kyle"
+        },
+        {
+          "level": 3,
+          "text": "The minute hand points exactly at 9, the hour hand is near 11.",
+          "appId": "messages",
+          "itemId": "c-kyle"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "mediaOnly": true,
+      "context": "Got the time on the clock in the dispatcher's photo. The warehouse camera video has just appeared in the Photos app.",
+      "prompt": "What is the timestamp when the first person appears in the video?",
+      "accepted": [
+        "10:51 pm",
+        "10:51",
+        "1051 pm",
+        "1051",
+        "10:51pm",
+        "22:51",
+        "2251",
+        "10:51:02",
+        "10:51:02 pm",
+        "22:51:02",
+        "ten fifty-one",
+        "ten fifty one pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "10:50 PM",
+          "reply": "That's the minute the recording starts. Keep watching until someone steps into the frame."
+        },
+        {
+          "answer": "10:45 PM",
+          "reply": "That's the time on the toll station clock. Look at the timestamp on the video."
+        }
+      ],
+      "correctReply": "Correct, the first person appears at timestamp 10:51 PM. This time doesn't say who that person is.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "voiceMemos.r5",
+            "label": "New voicemail"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Check the warehouse camera video in the Photos app.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the warehouse camera video and watch to the end of the clip.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "The person appears at the fifth second of the clip.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "Got the time the person appears in the video. A new voicemail has just appeared in Voice Memos.",
+      "prompt": "The new voicemail mentions a meeting place for a delivery. Where is it?",
+      "accepted": [
+        "fish market",
+        "the fish market",
+        "at the fish market",
+        "pier 9 fish market",
+        "the pier 9 fish market",
+        "pier 9",
+        "pier nine",
+        "pier nine fish market"
+      ],
+      "nearMisses": [
+        {
+          "answer": "cold storage",
+          "reply": "Cold storage is a different place. Listen again for the delivery meeting place in the voicemail."
+        }
+      ],
+      "correctReply": "Correct, the voicemail mentions the Pier 9 fish market as the delivery meeting place. This place doesn't say whose device NL-07 is.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p15",
+            "label": "Assignment board photo"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Listen to the new voicemail in Voice Memos.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Open Ben Ortiz's voicemail.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        },
+        {
+          "level": 3,
+          "text": "The delivery meeting place is said in the third sentence of the voicemail.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "context": "Got the delivery meeting place. The assignment board photo has just appeared in the Photos app.",
+      "prompt": "Next to whose name does the assignment board list device NL-07?",
+      "accepted": [
+        "Gwen",
+        "Gwen Mercer",
+        "Mercer",
+        "Ms Mercer",
+        "Ms. Mercer",
+        "Miss Mercer"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Holly Nakamura",
+          "reply": "That's the line for device NL-05. Find the line for device NL-07."
+        },
+        {
+          "answer": "Daniel Hale",
+          "reply": "That's the line for device NL-03. Find the line for device NL-07."
+        }
+      ],
+      "correctReply": "Correct, the assignment board lists device NL-07 next to the name Gwen. This name closes the chain of facts on the phone.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Check the Photos app, the device assignment board photo.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the assignment board photo and find the line for device NL-07.",
+          "appId": "photos",
+          "itemId": "p15"
+        },
+        {
+          "level": 3,
+          "text": "The line for device NL-07 is in the third row of the board.",
+          "appId": "photos",
+          "itemId": "p15"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Not correct. Review the facts on the phone.",
+    "Doesn't match. Try rereading the item you just opened.",
+    "Not correct. The fact you need is still on the phone.",
+    "Doesn't match. Check the times and numbers on the phone again."
+  ],
+  "finalePrompt": "Enough facts are on the phone. According to those facts, who re-labeled the lot?",
+  "phone": {
+    "ownerName": "Daniel Hale",
+    "clock": "09:05",
+    "today": "2026-03-16",
+    "wallpaperColor": "#2E4A63",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#4A6B8A",
+        "symbol": "snowflake",
+        "caption": "Cold room B",
+        "imageFile": "p02.jpg"
+      },
+      "calendar": {
+        "year": 2024,
+        "month": 11,
+        "markedDays": [
+          9,
+          12,
+          13
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Messages",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "No messages yet",
+        "placeholderCaption": "Daniel's messages",
+        "badgeCount": 2
+      },
+      {
+        "id": "photos",
+        "name": "Photos",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "No photos yet",
+        "placeholderCaption": "Photos on the phone",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notes",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "No notes yet",
+        "placeholderCaption": "Daniel's notes",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Voice Memos",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "No recordings yet",
+        "placeholderCaption": "Recordings and voicemails",
+        "badgeCount": 0
+      },
+      {
+        "id": "bank",
+        "name": "Bank",
+        "symbol": "building.columns.fill",
+        "color": "#007AFF",
+        "unlockedAtStart": false,
+        "emptyMessage": "No transactions yet",
+        "placeholderCaption": "Daniel's statement",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "Mail",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "No emails yet",
+        "placeholderCaption": "Daniel's email",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "Calendar",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": false,
+        "emptyMessage": "No events yet",
+        "placeholderCaption": "Daniel's calendar",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "Files",
+        "symbol": "folder.fill",
+        "color": "#8E8E93",
+        "unlockedAtStart": false,
+        "emptyMessage": "No files yet",
+        "placeholderCaption": "Passcode-protected files",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-megan",
+      "name": "Megan (wife)",
+      "color": "#C97B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2024-11-06T07:12",
+          "text": "Honey, Mom's house is at number 45 Wharf Lane. This weekend let's visit her."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-06T07:20",
+          "text": "Yes. I'm on evening shift all this week."
+        },
+        {
+          "from": "them",
+          "time": "2024-11-12T18:02",
+          "text": "Dad's medicine has 10 pills left. Remember to buy more."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-12T18:09",
+          "text": "Yes, I'll buy it tomorrow. Dad takes 2 pills a day."
+        }
+      ]
+    },
+    {
+      "id": "c-mom",
+      "name": "Mom",
+      "color": "#A65AC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2024-11-09T08:00",
+          "text": "Daniel, today is Grandpa's memorial day. Can you come home early?"
+        },
+        {
+          "from": "me",
+          "time": "2024-11-09T08:10",
+          "text": "I'll be home before my shift, Mom, don't worry."
+        }
+      ]
+    },
+    {
+      "id": "c-gwen",
+      "name": "Gwen Mercer",
+      "color": "#5AC98A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2024-11-11T09:15",
+          "text": "Daniel, tomorrow I'll check the Room B temperature at 9:00 PM."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-11T09:22",
+          "text": "Okay. I'll leave the temperature log on the desk."
+        },
+        {
+          "from": "them",
+          "time": "2024-11-12T19:00",
+          "text": "Tonight I'll check a little earlier. You just keep working as usual."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-12T19:06",
+          "text": "Okay. Please write it in the log for me when you're done."
+        }
+      ]
+    },
+    {
+      "id": "c-curtis",
+      "name": "Curtis",
+      "color": "#C95A5A",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2024-11-11T20:14",
+          "text": "Daniel, tomorrow I'm running the evening trip. Please stack the pallets early for me."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-11T20:20",
+          "text": "If I stack early the warehouse door stays open long. Just arrive on time as agreed."
+        },
+        {
+          "from": "them",
+          "time": "2024-11-11T20:25",
+          "text": "I drive long distances, a little late and I'll be stuck at the port gate."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-11T20:31",
+          "text": "I'll stack part of it first. I'll stack the rest when you arrive."
+        }
+      ]
+    },
+    {
+      "id": "c-frank",
+      "name": "Frank Moretti",
+      "color": "#5A7BC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2024-11-12T17:40",
+          "text": "Daniel, tonight I'm going to training. You'll be on the evening shift alone."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-12T17:47",
+          "text": "Yes sir. I'll record the temperature fully."
+        },
+        {
+          "from": "them",
+          "time": "2024-11-13T07:15",
+          "text": "This morning a customer reported a problem with the lot. Keep the records as they are."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-13T07:22",
+          "text": "Yes. I'll keep everything in the warehouse untouched."
+        }
+      ]
+    },
+    {
+      "id": "c-holly",
+      "name": "Holly Nakamura",
+      "color": "#C9B45A",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2024-11-12T16:30",
+          "text": "Daniel, I've finished the paperwork for the Room B lot."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-12T16:38",
+          "text": "Okay. Please double-check the lot code for me."
+        },
+        {
+          "from": "them",
+          "time": "2024-11-12T16:44",
+          "text": "I checked. The lot code matches the receipt."
+        }
+      ]
+    },
+    {
+      "id": "c-group",
+      "name": "Northpoint Cold Storage",
+      "color": "#5AC9B4",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2024-11-12T17:35",
+          "text": "Frank: Holly went home at 5:30 PM. Daniel is on the evening shift tonight."
+        },
+        {
+          "from": "them",
+          "time": "2024-11-12T20:05",
+          "text": "Curtis: I'm stacking pallets in the warehouse yard."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-12T20:12",
+          "text": "Okay. When you're done, please close the warehouse door for me."
+        },
+        {
+          "from": "them",
+          "time": "2024-11-12T20:40",
+          "text": "Curtis: I'm done stacking, I'm off on the evening trip."
+        }
+      ]
+    },
+    {
+      "id": "c-kyle",
+      "name": "Kyle (dispatcher)",
+      "color": "#8A5AC9",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2024-11-11T15:40",
+          "text": "Daniel, Curtis's truck runs the evening trip tomorrow."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-11T15:47",
+          "text": "Okay. I'll tell Curtis to arrive on time as agreed."
+        },
+        {
+          "from": "them",
+          "time": "2024-11-12T22:47",
+          "text": "Curtis's truck passed the toll station, I took a photo and sent it here. The station is a 40-minute drive from the warehouse.",
+          "imageFile": "chat01.jpg"
+        }
+      ],
+      "availableAfterQuestion": 8
+    }
+  ],
+  "photos": [
+    {
+      "id": "p15",
+      "fileName": "IMG_5101.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2024-11-04T09:00",
+      "location": "Warehouse office",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Board hanging in the office",
+      "description": "The device assignment board has four lines: Daniel Hale NL-03, Holly Nakamura NL-05, Gwen Mercer NL-07, Frank Moretti NL-09.",
+      "availableAfterQuestion": 11
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_5110.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2024-11-08T08:25",
+      "location": "Warehouse office",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Delivery paperwork",
+      "description": "The delivery receipt is dated November 8, 2024, delivered by Gus Ferrell, received by Daniel Hale, goods received in full."
+    },
+    {
+      "id": "p17",
+      "fileName": "IMG_5118.HEIC",
+      "imageFile": "p17.jpg",
+      "takenAt": "2024-11-09T06:40",
+      "location": "Harbor",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Harbor in the morning",
+      "description": "Fishing boats moored along the docks at dawn, a quiet harbor."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_5125.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2024-11-09T19:10",
+      "location": "Daniel's home",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Dinner",
+      "description": "A family dinner on a wooden table: roast chicken, mashed potatoes, green beans, a salad and a basket of bread rolls."
+    },
+    {
+      "id": "p18",
+      "fileName": "IMG_5132.HEIC",
+      "imageFile": "p18.jpg",
+      "takenAt": "2024-11-10T08:00",
+      "location": "Warehouse office",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Duty logbook",
+      "description": "The duty log records the evening shift from 6:00 PM to 6:00 AM, checking the warehouse door every hour, recording temperature in the log, and shift handover at 6:00 AM."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_5140.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2024-11-10T10:15",
+      "location": "Cold storage",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Cartons in the warehouse",
+      "description": "White cartons stacked in rows in the cold storage."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_5148.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2024-11-10T17:20",
+      "location": "Warehouse yard",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Boots in the warehouse yard",
+      "description": "Torn green work boots patched with a white cable tie."
+    },
+    {
+      "id": "p16",
+      "fileName": "IMG_5155.HEIC",
+      "imageFile": "p16.jpg",
+      "takenAt": "2024-11-11T12:00",
+      "location": "Warehouse yard",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Cat in the warehouse yard",
+      "description": "A cat lying next to cartons in the warehouse yard."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_5163.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2024-11-11T14:30",
+      "location": "Warehouse yard",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Forklift in the warehouse yard",
+      "description": "An orange forklift lifting a carton in the warehouse yard."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_5170.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2024-11-11T16:00",
+      "location": "Cold room B",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Pallets in cold storage",
+      "description": "Three pallets of cartons stacked in cold room B."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_5177.HEIC",
+      "imageFile": "p13.jpg",
+      "takenAt": "2024-11-11T18:20",
+      "location": "Cold storage",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Shrimp in cold storage",
+      "description": "Close-up of pink-orange frozen shrimp."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_5184.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2024-11-12T09:10",
+      "location": "Cold room B",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Evaporator in the warehouse",
+      "description": "The evaporator in the warehouse with frost on its underside."
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_5191.HEIC",
+      "imageFile": "p11.jpg",
+      "takenAt": "2024-11-12T13:30",
+      "location": "Cold room B",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Cold storage door",
+      "description": "A light gray cold storage door, tightly closed."
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_5198.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2024-11-12T15:45",
+      "location": "Cold storage",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Pallet jack",
+      "description": "A red hand pallet jack lifting a pallet of cartons."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_5205.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2024-11-12T17:50",
+      "location": "Cold room B",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Pallet in the warehouse",
+      "description": "Two pallets of cartons in cold storage. The front pallet label is printed TS-2311, the rear pallet label is printed TS-2409.",
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_5212.HEIC",
+      "imageFile": "p12.jpg",
+      "takenAt": "2024-11-12T18:20",
+      "location": "Inspection table",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Work desk",
+      "description": "The inspection table has a label printer, a wooden-handled hand stamp right next to the right of the label printer, a label roll, a notebook and a pen.",
+      "availableAfterQuestion": 7
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_5219.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2024-11-12T20:30",
+      "location": "Warehouse yard",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Cold storage in the evening",
+      "description": "Evening at the cold storage loading bay: a red pallet jack and stacked cartons, with the warehouse lights on in the background."
+    },
+    {
+      "id": "p01",
+      "fileName": "IMG_5226.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2024-11-12T22:47",
+      "location": "Cold room B",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Screen in the cold storage",
+      "description": "The temperature screen of cold room B shows -22.5 °C, with a row of cartons below it."
+    }
+  ],
+  "videos": [
+    {
+      "id": "v02",
+      "fileName": "VID_2010.MOV",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2024-11-11T15:00",
+      "durationSec": 8,
+      "location": "Warehouse yard",
+      "caption": "Warehouse yard camera",
+      "description": "Daytime warehouse yard camera records a person loading cartons onto a truck, timestamp November 11, 2024 3:00 PM."
+    },
+    {
+      "id": "v01",
+      "fileName": "VID_2022.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2024-11-12T22:50",
+      "durationSec": 8,
+      "location": "Cold room B",
+      "caption": "Cold storage camera",
+      "description": "Cold storage camera at night. The first frame shows only the warehouse door and pallets of cartons. At timestamp 10:51:02 PM, a person in a white cap and a yellow shirt with horizontal stripes steps out, carrying a roll of labels.",
+      "availableAfterQuestion": 9
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Things to remember",
+      "modifiedAt": "2024-11-03T08:00",
+      "body": "Files app passcode: Mom's house number, then Grandpa's memorial day.\nCheck the warehouse door every hour.\nRecord the temperature in the log at shift handover."
+    },
+    {
+      "id": "n2",
+      "title": "Carton count November 12",
+      "modifiedAt": "2024-11-12T21:58",
+      "body": "Room B: lot TS-2409 counted 1186 cartons.\nRoom A: lot TS-2403 counted 940 cartons.\nCount finished at 9:58 PM."
+    },
+    {
+      "id": "n3",
+      "title": "Defrost schedule",
+      "modifiedAt": "2024-11-05T09:00",
+      "body": "The evaporator defrosts at 9:40 PM every evening.\nThe warehouse door alarm sounds during defrost.\nAfter defrost, write it in the duty log."
+    },
+    {
+      "id": "n4",
+      "title": "Boots",
+      "modifiedAt": "2024-11-10T17:30",
+      "body": "Boots torn at the toe.\nPatched with a cable tie, make do until the end of this season.\nBuy new boots when paid."
+    },
+    {
+      "id": "n5",
+      "title": "Dad's medicine",
+      "modifiedAt": "2024-11-03T09:00",
+      "body": "Bought a box of 28 pills on November 3.\nDad takes 2 pills a day, starting November 4.\nThey last until November 17."
+    },
+    {
+      "id": "n6",
+      "title": "Shipment preparation",
+      "modifiedAt": "2024-11-12T17:00",
+      "body": "The company's refrigerated truck is used to ship the Room B lot.\nCheck carton seals before loading.\nBring spare ties."
+    },
+    {
+      "id": "n7",
+      "title": "Work schedule",
+      "modifiedAt": "2024-11-06T08:00",
+      "body": "Daniel: evening shift in Room B.\nCurtis: drive the refrigerated truck by trip.\nHolly: prepare shipping paperwork."
+    },
+    {
+      "id": "n8",
+      "title": "Chores",
+      "modifiedAt": "2024-11-07T20:00",
+      "body": "Kid's tutoring session Saturday afternoon.\nBuy more groceries for Mom.\nFix the porch roof in front of the house."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Gus Ferrell",
+      "address": "gus@ferrellseafood.example",
+      "to": "Daniel Hale",
+      "subject": "Delivery receipt for lot TS-2409",
+      "time": "2024-11-08T08:40",
+      "unread": false,
+      "body": "Dear Daniel,\nThis morning I delivered 1240 cartons of lot TS-2409.\nTotal $62,000, the company has paid.\nGus Ferrell. Phone (555) 013-8421.",
+      "attachments": [
+        {
+          "name": "receipt.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "from": "Buyer",
+      "address": "purchasing@harborfoods.example",
+      "to": "Daniel Hale",
+      "subject": "Lot rejection notice",
+      "time": "2024-11-15T09:00",
+      "unread": false,
+      "body": "Dear company,\nThe lot delivered on November 13 was rejected.\nThe temperature log shows -18.2 degrees at 11:00 PM on November 12.\nPlease re-examine your storage process.",
+      "attachments": []
+    },
+    {
+      "id": "m3",
+      "from": "Calder Federal",
+      "address": "notices@calderfederal.example",
+      "to": "Daniel Hale",
+      "subject": "Savings interest rate notice",
+      "time": "2024-11-07T09:00",
+      "unread": false,
+      "body": "Dear customer,\nCalder Federal announces the savings interest rate for the 6-month term.\nDetails at the transaction counter.",
+      "attachments": []
+    },
+    {
+      "id": "m4",
+      "from": "Vocational Training Center",
+      "address": "training@harborvocational.example",
+      "to": "Daniel Hale",
+      "subject": "Training attendee list November 12",
+      "time": "2024-11-13T08:00",
+      "unread": true,
+      "body": "Dear company,\nThe attendee list for the cold storage safety training class on November 12 includes Frank Moretti.\nThe class ran from 6:00 PM to 10:00 PM at the center.\nVocational Training Center.",
+      "attachments": [],
+      "availableAfterQuestion": 7
+    },
+    {
+      "id": "m5",
+      "from": "Northpoint Seafood Company",
+      "address": "hr@northpoint.example",
+      "to": "Daniel Hale",
+      "subject": "Notice of lot investigation",
+      "time": "2024-11-18T08:00",
+      "unread": false,
+      "body": "Dear cold storage staff,\nThe company is investigating the lot rejected on November 13.\nStaff are to keep the records and related documents as they are.",
+      "attachments": []
+    },
+    {
+      "id": "m6",
+      "from": "Calder Power & Light",
+      "address": "billing@calderpower.example",
+      "to": "Daniel Hale",
+      "subject": "November electricity bill notice",
+      "time": "2024-11-10T09:00",
+      "unread": false,
+      "body": "Dear customer,\nThe household's November electricity bill is $145.\nPlease pay before November 20.",
+      "attachments": []
+    }
+  ],
+  "bank": {
+    "bankName": "Calder Federal",
+    "accountName": "Daniel Hale",
+    "accountNumber": "7315",
+    "balance": 9640,
+    "transactions": [
+      {
+        "id": "t-paperwork",
+        "direction": "out",
+        "counterparty": "Paperwork fee",
+        "memo": "PAPERWORK FEE",
+        "amount": 150,
+        "date": "2024-12-02",
+        "status": "completed"
+      },
+      {
+        "id": "t-fishsale",
+        "direction": "in",
+        "counterparty": "Retail customer",
+        "memo": "SMOKED FISH SALE",
+        "amount": 250,
+        "date": "2024-11-20",
+        "status": "completed"
+      },
+      {
+        "id": "t-meds2",
+        "direction": "out",
+        "counterparty": "Fairview Pharmacy",
+        "memo": "MEDICINE FOR DAD",
+        "amount": 120,
+        "date": "2024-11-18",
+        "status": "completed"
+      },
+      {
+        "id": "t-reimburse",
+        "direction": "in",
+        "counterparty": "Northpoint Seafood Company",
+        "memo": "EXPENSE REIMBURSEMENT",
+        "amount": 400,
+        "date": "2024-11-15",
+        "status": "completed"
+      },
+      {
+        "id": "t-declined",
+        "direction": "out",
+        "counterparty": "Cash withdrawal",
+        "memo": "CASH WITHDRAWAL",
+        "amount": 6500,
+        "date": "2024-11-13",
+        "status": "declined"
+      },
+      {
+        "id": "t-meal",
+        "direction": "out",
+        "counterparty": "Night-shift canteen",
+        "memo": "NIGHT SHIFT MEAL",
+        "amount": 30,
+        "date": "2024-11-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-water",
+        "direction": "out",
+        "counterparty": "Calder Water Works",
+        "memo": "WATER BILL",
+        "amount": 48,
+        "date": "2024-11-11",
+        "status": "completed"
+      },
+      {
+        "id": "t-repair",
+        "direction": "out",
+        "counterparty": "Repair shop",
+        "memo": "CAR REPAIR",
+        "amount": 280,
+        "date": "2024-11-10",
+        "status": "completed"
+      },
+      {
+        "id": "t-megan",
+        "direction": "in",
+        "counterparty": "Megan Hale",
+        "memo": "TRANSFER FROM MEGAN",
+        "amount": 650,
+        "date": "2024-11-09",
+        "status": "completed"
+      },
+      {
+        "id": "t-gas",
+        "direction": "out",
+        "counterparty": "Dockside Gas",
+        "memo": "GASOLINE",
+        "amount": 55,
+        "date": "2024-11-08",
+        "status": "completed"
+      },
+      {
+        "id": "t-tuition",
+        "direction": "out",
+        "counterparty": "Child's school",
+        "memo": "SCHOOL TUITION",
+        "amount": 3800,
+        "date": "2024-11-07",
+        "status": "completed"
+      },
+      {
+        "id": "t-allowance",
+        "direction": "in",
+        "counterparty": "Northpoint Seafood Company",
+        "memo": "NIGHT SHIFT ALLOWANCE",
+        "amount": 600,
+        "date": "2024-11-06",
+        "status": "completed"
+      },
+      {
+        "id": "t-salary",
+        "direction": "in",
+        "counterparty": "Northpoint Seafood Company",
+        "memo": "OCTOBER SALARY",
+        "amount": 3200,
+        "date": "2024-11-05",
+        "status": "completed"
+      },
+      {
+        "id": "t-meds",
+        "direction": "out",
+        "counterparty": "Fairview Pharmacy",
+        "memo": "MEDICINE FOR DAD",
+        "amount": 120,
+        "date": "2024-11-03",
+        "status": "completed"
+      },
+      {
+        "id": "t-electric",
+        "direction": "out",
+        "counterparty": "Calder Power & Light",
+        "memo": "OCTOBER ELECTRIC BILL",
+        "amount": 145,
+        "date": "2024-11-02",
+        "status": "completed"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Buy medicine for Dad",
+      "start": "2024-11-03T09:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-11-03T09:30",
+      "location": "Fairview Pharmacy",
+      "note": "Box of 28 pills"
+    },
+    {
+      "id": "e2",
+      "title": "Salary received",
+      "start": "2024-11-05T10:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-11-05T10:30",
+      "location": "Company"
+    },
+    {
+      "id": "e3",
+      "title": "Received goods from Gus Ferrell",
+      "start": "2024-11-08T08:10",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-11-08T09:00",
+      "location": "Cold storage"
+    },
+    {
+      "id": "e4",
+      "title": "Grandpa's memorial day",
+      "start": "2024-11-09",
+      "allDay": true,
+      "color": "#4A6B8A",
+      "location": "Mom's house"
+    },
+    {
+      "id": "e5",
+      "title": "Shipment batch 1",
+      "start": "2024-11-11T15:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-11-11T16:00",
+      "location": "Warehouse yard"
+    },
+    {
+      "id": "e6",
+      "title": "Evening shift Room B",
+      "start": "2024-11-12T18:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-11-13T06:00",
+      "location": "Cold room B",
+      "note": "On duty alone"
+    },
+    {
+      "id": "e7",
+      "title": "Ship lot TS-2409 to the buyer",
+      "start": "2024-11-13T06:30",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-11-13T07:30",
+      "location": "Warehouse yard"
+    },
+    {
+      "id": "e8",
+      "title": "Lot inspection meeting",
+      "start": "2024-11-14T09:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-11-14T10:00",
+      "location": "Warehouse office"
+    },
+    {
+      "id": "e9",
+      "title": "Dad's medicine runs out",
+      "start": "2024-11-17",
+      "allDay": true,
+      "color": "#4A6B8A",
+      "location": "Dad's house",
+      "note": "Box of 28 pills lasts until today"
+    },
+    {
+      "id": "e10",
+      "title": "Customer calls about the lot",
+      "start": "2024-11-20T09:30",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-11-20T10:00",
+      "location": "Warehouse office"
+    },
+    {
+      "id": "e11",
+      "title": "Hand phone over for investigation",
+      "start": "2024-12-02T09:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-12-02T10:00",
+      "location": "Warehouse office"
+    },
+    {
+      "id": "e12",
+      "title": "Phone returned",
+      "start": "2025-06-15T09:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2025-06-15T10:00",
+      "location": "Warehouse office",
+      "note": "File closed"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r6",
+      "kind": "voicemail",
+      "recordedAt": "2024-11-09T07:40",
+      "durationSec": 16,
+      "audioFile": "r6.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Mom",
+          "text": "Daniel, it's Mom."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Mom",
+          "text": "Today is Grandpa's memorial day."
+        },
+        {
+          "t": 3.8,
+          "speaker": "Mom",
+          "text": "Come home early and have dinner with me."
+        },
+        {
+          "t": 5.7,
+          "speaker": "Mom",
+          "text": "I'm cooking fish chowder."
+        },
+        {
+          "t": 7.4,
+          "speaker": "Mom",
+          "text": "Your dad has been taking his medicine regularly."
+        },
+        {
+          "t": 9.3,
+          "speaker": "Mom",
+          "text": "Remember to bring the kid with you."
+        },
+        {
+          "t": 11.0,
+          "speaker": "Mom",
+          "text": "It's cold, put on an extra layer."
+        },
+        {
+          "t": 13.0,
+          "speaker": "Mom",
+          "text": "Mom's waiting for you at home."
+        }
+      ],
+      "caller": "Mom"
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "recordedAt": "2024-11-10T16:05",
+      "durationSec": 22,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Megan",
+          "text": "Daniel, it's Megan."
+        },
+        {
+          "t": 3.2,
+          "speaker": "Megan",
+          "text": "I bought groceries for Mom."
+        },
+        {
+          "t": 5.8,
+          "speaker": "Megan",
+          "text": "The kid has a tutoring session Saturday afternoon."
+        },
+        {
+          "t": 8.2,
+          "speaker": "Megan",
+          "text": "On your evening shift, remember to eat."
+        },
+        {
+          "t": 11.2,
+          "speaker": "Megan",
+          "text": "I left dinner in the fridge."
+        },
+        {
+          "t": 13.4,
+          "speaker": "Megan",
+          "text": "Dad's medicine is almost out."
+        },
+        {
+          "t": 16.2,
+          "speaker": "Megan",
+          "text": "Remember to buy more for Dad."
+        },
+        {
+          "t": 18.8,
+          "speaker": "Megan",
+          "text": "I'll wait for you to come home tomorrow morning."
+        }
+      ],
+      "caller": "Megan"
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "recordedAt": "2024-11-12T17:10",
+      "durationSec": 15,
+      "audioFile": "r4.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Holly Nakamura",
+          "text": "Daniel, it's Holly."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Holly Nakamura",
+          "text": "I've finished the paperwork for the Room B lot."
+        },
+        {
+          "t": 4.0,
+          "speaker": "Holly Nakamura",
+          "text": "I double-checked the lot code."
+        },
+        {
+          "t": 5.7,
+          "speaker": "Holly Nakamura",
+          "text": "The lot code matches the receipt."
+        },
+        {
+          "t": 7.2,
+          "speaker": "Holly Nakamura",
+          "text": "I left at five thirty."
+        },
+        {
+          "t": 8.7,
+          "speaker": "Holly Nakamura",
+          "text": "I left the paperwork on the work desk."
+        },
+        {
+          "t": 10.4,
+          "speaker": "Holly Nakamura",
+          "text": "Tomorrow I'll submit the original to the company."
+        },
+        {
+          "t": 12.2,
+          "speaker": "Holly Nakamura",
+          "text": "Call me if you need anything."
+        }
+      ],
+      "caller": "Holly Nakamura"
+    },
+    {
+      "id": "r1",
+      "kind": "memo",
+      "recordedAt": "2024-11-12T21:15",
+      "durationSec": 15,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.3,
+          "speaker": "Daniel Hale",
+          "text": "Finish checking the warehouse door at nine in the evening."
+        },
+        {
+          "t": 2.3,
+          "speaker": "Daniel Hale",
+          "text": "Count the Room B cartons at ten in the evening."
+        },
+        {
+          "t": 4.3,
+          "speaker": "Daniel Hale",
+          "text": "The evaporator defrosts at nine forty."
+        },
+        {
+          "t": 6.2,
+          "speaker": "Daniel Hale",
+          "text": "The warehouse door alarm sounds during defrost."
+        },
+        {
+          "t": 8.0,
+          "speaker": "Daniel Hale",
+          "text": "Shift handover at six tomorrow morning."
+        },
+        {
+          "t": 10.0,
+          "speaker": "Daniel Hale",
+          "text": "The refrigerated truck ships at six thirty in the morning."
+        },
+        {
+          "t": 11.9,
+          "speaker": "Daniel Hale",
+          "text": "Record the temperature in the log before leaving."
+        }
+      ],
+      "title": "Duty tasks, evening of November 12"
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "recordedAt": "2024-11-12T21:46",
+      "durationSec": 16,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Frank Moretti",
+          "text": "Daniel, it's Frank."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Frank Moretti",
+          "text": "The warehouse door alarm sounded at nine forty in the evening."
+        },
+        {
+          "t": 4.5,
+          "speaker": "Frank Moretti",
+          "text": "The alarm sounds because the evaporator is defrosting."
+        },
+        {
+          "t": 6.4,
+          "speaker": "Frank Moretti",
+          "text": "Please write it in the duty log for me."
+        },
+        {
+          "t": 8.3,
+          "speaker": "Frank Moretti",
+          "text": "I'm at the training class."
+        },
+        {
+          "t": 9.9,
+          "speaker": "Frank Moretti",
+          "text": "Tomorrow morning I'll be back at the office."
+        },
+        {
+          "t": 11.6,
+          "speaker": "Frank Moretti",
+          "text": "Keep the records as they are, Daniel."
+        },
+        {
+          "t": 13.2,
+          "speaker": "Frank Moretti",
+          "text": "Call me if anything urgent comes up."
+        }
+      ],
+      "caller": "Frank Moretti"
+    },
+    {
+      "id": "r5",
+      "kind": "voicemail",
+      "recordedAt": "2024-11-20T09:30",
+      "durationSec": 25,
+      "audioFile": "r5.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Ben Ortiz",
+          "text": "Daniel, it's Ben."
+        },
+        {
+          "t": 3.0,
+          "speaker": "Ben Ortiz",
+          "text": "Gwen offered me a few cartons of shrimp."
+        },
+        {
+          "t": 5.9,
+          "speaker": "Ben Ortiz",
+          "text": "Gwen arranged to deliver at the fish market on Pier 9 tomorrow evening."
+        },
+        {
+          "t": 9.7,
+          "speaker": "Ben Ortiz",
+          "text": "I'll call back to be sure."
+        },
+        {
+          "t": 11.8,
+          "speaker": "Ben Ortiz",
+          "text": "I buy shrimp to resell at the end of the season."
+        },
+        {
+          "t": 14.8,
+          "speaker": "Ben Ortiz",
+          "text": "The price Gwen quoted is cheaper than the company's."
+        },
+        {
+          "t": 18.6,
+          "speaker": "Ben Ortiz",
+          "text": "It seemed strange so I'm calling to ask you."
+        },
+        {
+          "t": 21.3,
+          "speaker": "Ben Ortiz",
+          "text": "Call me back, please."
+        }
+      ],
+      "caller": "Ben Ortiz",
+      "availableAfterQuestion": 10
+    }
+  ],
+  "files": {
+    "passcode": "4509",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "Room B temperature log.pdf",
+        "type": "pdf",
+        "date": "2024-11-12",
+        "size": "92 KB",
+        "textBody": "ROOM B TEMPERATURE LOG — November 12, 2024\nRecording device: NL-07\nBackup device: NL-09\n9:30 PM  -22.4 degrees\n10:00 PM  -22.6 degrees\n10:30 PM  -22.4 degrees\n11:00 PM  -18.2 degrees\n11:30 PM  -22.6 degrees\n12:00 AM  -22.4 degrees",
+        "description": "Room B temperature log for November 12."
+      },
+      {
+        "id": "d2",
+        "name": "Lot receipt 11-08.pdf",
+        "type": "pdf",
+        "date": "2024-11-08",
+        "size": "88 KB",
+        "textBody": "DELIVERY RECEIPT\nDelivery date: November 8, 2024\nLot: TS-2409\nCartons: 1240\nDelivered by: Gus Ferrell\nReceived by: Daniel Hale",
+        "description": "Delivery receipt of November 8."
+      },
+      {
+        "id": "d3",
+        "name": "Evening shift temperature slip.pdf",
+        "type": "pdf",
+        "date": "2024-11-12",
+        "size": "76 KB",
+        "textBody": "EVENING SHIFT TEMPERATURE CHECK SLIP\nDate: November 12, 2024\nDevice: NL-07\nTemperature recorded at 11:00 PM: -18.2 degrees\nSigned by: evening shift",
+        "description": "Evening shift temperature check slip of November 12."
+      },
+      {
+        "id": "d4",
+        "name": "Cold storage rules.txt",
+        "type": "text",
+        "date": "2024-10-01",
+        "size": "14 KB",
+        "textBody": "COLD STORAGE RULES\nThe evaporator defrosts at 9:40 PM every evening.\nThe warehouse door alarm sounds during defrost.\nStaff on duty record the temperature every 30 minutes.",
+        "description": "Cold storage operating rules."
+      },
+      {
+        "id": "d5",
+        "name": "Seafood price list.txt",
+        "type": "text",
+        "date": "2024-11-01",
+        "size": "11 KB",
+        "textBody": "SEAFOOD PRICE LIST\nFrozen shrimp grade one: $9.50 per lb\nFrozen shrimp grade two: $7 per lb\nPrices unchanged until the end of November.",
+        "description": "The company's seafood price list."
+      }
+    ]
+  },
+  "suspects": [
+    {
+      "id": "gwen",
+      "name": "Gwen Mercer",
+      "role": "Quality inspector",
+      "color": "#5AC98A",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "curtis",
+      "name": "Curtis Doyle",
+      "role": "Refrigerated truck driver",
+      "color": "#C95A5A",
+      "symbol": "car.fill"
+    },
+    {
+      "id": "frank",
+      "name": "Frank Moretti",
+      "role": "Warehouse foreman",
+      "color": "#5A7BC9",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "holly",
+      "name": "Holly Nakamura",
+      "role": "Documentation clerk",
+      "color": "#C9B45A",
+      "symbol": "doc.fill"
+    }
+  ],
+  "culpritId": "gwen",
+  "ending": {
+    "truth": [
+      "On November 8, 2024 the warehouse received 1240 cartons of lot TS-2409, recorded in the receipt in the Files app and in the supplier's email. Days later, Gwen stuck the TS-2409 label onto cartons of the old lot TS-2311 in order to sell the real cartons off the books.",
+      "On the evening of November 12, Mr. Hale counted 1186 cartons in Room B, 54 short of the 1240 delivered. The temperature screen photo at 10:47 PM shows -22.5 degrees, while the temperature log records -18.2 degrees at 11:00 PM.",
+      "On the night of November 12, the warehouse camera recorded a person in a white cap and a yellow shirt with horizontal stripes carrying out a label roll at timestamp 10:51 PM. The inspection table photo shows the label printer and the stamp on the inspection desk.",
+      "Curtis passed the toll station at 10:45 PM, which is a 40-minute drive from the warehouse. Mr. Moretti was at the training class on the evening of November 12 according to the training center's list, and Holly left at 5:30 PM according to the warehouse group message.",
+      "The assignment board lists device NL-07 next to Gwen's name, and Ben Ortiz's voicemail shows Gwen offering shrimp off the books, arranging delivery at the Pier 9 fish market. The old file is reopened with these new facts.",
+      "Thank you for reading this entire phone. Mr. Hale's cable-tied boots still sit in the corner of the warehouse yard."
+    ],
+    "wrongVerdictNote": "Not the right person. Compare the temperature log against the device assignment board, and compare the time on the toll station clock with the time the person appears in the video."
+  }
+}

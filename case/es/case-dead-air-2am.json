@@ -1,0 +1,1809 @@
+{
+  "id": "dead-air-2am",
+  "title": "Silencio al aire a las 2 AM",
+  "language": "es",
+  "voices": {
+    "Persona que llama": {
+      "gender": "male",
+      "pitch": 0.7,
+      "rate": 0.9
+    },
+    "Diane": {
+      "gender": "female"
+    },
+    "Hannah": {
+      "gender": "female"
+    },
+    "Helen": {
+      "gender": "female"
+    },
+    "Jingle": {
+      "rate": 1.1
+    },
+    "Kelsey": {
+      "gender": "female"
+    },
+    "Marcus": {
+      "gender": "male"
+    },
+    "Efectos de sonido": {
+      "mute": true
+    }
+  },
+  "narrator": {
+    "name": "Hannah Doyle",
+    "role": "Ingeniera de sonido",
+    "avatarSymbol": "waveform"
+  },
+  "intro": [
+    {
+      "type": "news",
+      "channel": "Glenmoor 7 Noticias",
+      "headline": "Locutor de radio se desploma en pleno directo",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "durationSec": 8,
+      "lines": [
+        {
+          "t": 0.5,
+          "speaker": "Presentador",
+          "text": "El locutor de radio Marcus Bell se desplomó en pleno directo a las 2:07 AM de esta madrugada."
+        },
+        {
+          "t": 4.5,
+          "speaker": "Presentador",
+          "text": "Los oyentes oyeron romperse una taza y luego, silencio total. La policía dice que el café podría haber estado envenenado."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Noche del 27 al 28 de febrero. Estudio A de Riverbend 97.5 FM. Durante nueve horas, nadie supo decir quién había estado en la sala."
+    },
+    {
+      "type": "calls",
+      "contact": "Glenmoor General Hospital, puesto de enfermería de UCI",
+      "attempts": 2,
+      "answered": true,
+      "answeredBy": "Enfermera Alder",
+      "thoughts": [
+        "8:50 AM, 28 de febrero. Marcus está en la UCI y su teléfono sigue en la bolsa de pertenencias.",
+        "Soy su ingeniera de sonido. La policía lo ha fotografiado, nada más."
+      ],
+      "audioFile": "intro_call.m4a",
+      "lines": [
+        {
+          "t": 0.4,
+          "speaker": "Enfermera Alder",
+          "text": "UCI, habla Alder."
+        },
+        {
+          "t": 2.8,
+          "speaker": "Hannah",
+          "text": "Soy Hannah, la ingeniera de sonido de Marcus. ¿Cómo está?"
+        },
+        {
+          "t": 6.5,
+          "speaker": "Enfermera Alder",
+          "text": "Estable. Adelfa, dicen los médicos. No ha despertado."
+        },
+        {
+          "t": 11.0,
+          "speaker": "Hannah",
+          "text": "¿Y su teléfono? Ahí guarda toda su vida."
+        },
+        {
+          "t": 14.2,
+          "speaker": "Enfermera Alder",
+          "text": "La policía no ha copiado nada. Puede venir a recogerlo y leerlo."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Soy Hannah Doyle, la ingeniera de sonido del programa. Fui yo quien llamó a la ambulancia."
+    },
+    {
+      "type": "text",
+      "text": "Marcus está en la UCI. La policía cree que se envenenó a sí mismo por la audiencia. Yo estaba al otro lado del cristal. No lo hizo."
+    },
+    {
+      "type": "text",
+      "text": "El registro de la puerta del estudio dice que nadie más entró. La becaria del turno de noche le preparó el café. Todos tienen un motivo y una coartada."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "¿Por qué confiar en el teléfono?",
+          "replies": [
+            "Porque en el teléfono están el programa, el dinero y los mensajes. Lee cada hora, cada número."
+          ]
+        },
+        {
+          "text": "Bien. Te diré sin rodeos lo que vea.",
+          "replies": [
+            "Es todo lo que pido. Cada hora, cada número, cada sonido."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "El calendario de Marcus tiene dos entradas hoy. La primera tarea es sencilla: abre Fotos y mira la foto del estudio de las 2:08 AM."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "Las noticias dicen que Marcus se desplomó en pleno directo en la madrugada del 28 de febrero. En el teléfono hay una foto tomada en el Estudio A justo después.",
+      "prompt": "¿A qué hora se desplomó Marcus al aire?",
+      "accepted": [
+        "2:07 AM",
+        "2:07",
+        "02:07",
+        "0207",
+        "207",
+        "2.07",
+        "2:07am",
+        "dos y siete",
+        "02.07",
+        "207am",
+        "2 07",
+        "seven past two",
+        "7 past 2",
+        "seven minutes past two",
+        "two oh seven",
+        "2:07 in the morning",
+        "2.07 AM"
+      ],
+      "nearMisses": [
+        {
+          "answer": "2:00 AM",
+          "reply": "A las 2:00 AM el programa ya estaba en marcha. Vuelve a mirar el reloj del estudio."
+        },
+        {
+          "answer": "1:58 AM",
+          "reply": "Esa es la última llamada del oyente. Busca el momento en que se desplomó."
+        }
+      ],
+      "correctReply": "Correcto, se desplomó a las 2:07 AM. El reloj no dice quién puso el veneno.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-kelsey",
+            "label": "Conversación con Kelsey, noche del 27 de febrero"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Revisa la app Fotos, la foto del estudio tomada justo después del desplome.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abre la foto del Estudio A y lee el reloj de pared.",
+          "appId": "photos",
+          "itemId": "p01"
+        },
+        {
+          "level": 3,
+          "text": "El reloj marca las dos y siete minutos.",
+          "appId": "photos",
+          "itemId": "p01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Los mensajes de Kelsey están abiertos. Ella es la becaria que prepara el café.",
+      "prompt": "¿A qué hora dijo Kelsey que salía de la cocina?",
+      "accepted": [
+        "1:30 AM",
+        "1:30",
+        "01:30",
+        "0130",
+        "130",
+        "1.30",
+        "1:30am",
+        "una y media",
+        "01.30",
+        "130am",
+        "1 30",
+        "half past one",
+        "half one",
+        "1:30 in the morning",
+        "one thirty"
+      ],
+      "nearMisses": [
+        {
+          "answer": "1:36 AM",
+          "reply": "Esa es la hora en que dijo que había vuelto. Busca cuándo salió."
+        },
+        {
+          "answer": "1:12 AM",
+          "reply": "Esa es otra hora de la noche. Busca su mensaje sobre salir de la cocina."
+        }
+      ],
+      "correctReply": "Correcto, Kelsey salió de la cocina a las 1:30 AM. Eso deja la cocina sin vigilancia, pero no dice quién entró.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lee la app Mensajes, la conversación con Kelsey.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Abre la conversación con Kelsey y lee su mensaje de la noche del 27 de febrero.",
+          "appId": "messages",
+          "itemId": "c-kelsey"
+        },
+        {
+          "level": 3,
+          "text": "Su mensaje dice que va al baño y que vuelve en 5 minutos; lo envió de madrugada el 28 de febrero, poco antes del desplome.",
+          "appId": "messages",
+          "itemId": "c-kelsey"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "context": "Las notas de Marcus están abiertas. La policía dice que el café estaba envenenado; una nota indica qué vaso era realmente el suyo.",
+      "prompt": "¿De qué color es la tapa del termo de Marcus?",
+      "accepted": [
+        "amarillo",
+        "amarilla",
+        "tapa amarilla",
+        "termo amarillo",
+        "amarillo brillante",
+        "amarilla brillante",
+        "yellow",
+        "yellow lid",
+        "a yellow lid",
+        "yellow thermos",
+        "the yellow lid",
+        "yellow one",
+        "yellow cap",
+        "bright yellow",
+        "a yellow cap",
+        "the yellow cap",
+        "yellow top"
+      ],
+      "nearMisses": [
+        {
+          "answer": "blanca",
+          "reply": "La blanca es la taza de la becaria, no el termo de Marcus."
+        },
+        {
+          "answer": "roja",
+          "reply": "Fíjate en lo que dice la nota sobre la tapa del termo."
+        }
+      ],
+      "correctReply": "Correcto, la tapa es amarilla. El termo era lo único que nadie más debía tocar.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lee la app Notas, la lista de cosas que Marcus necesita en cada programa.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "Abre la nota llamada 'Cosas que necesito en cada programa'.",
+          "appId": "notes",
+          "itemId": "n1"
+        },
+        {
+          "level": 3,
+          "text": "La línea del termo menciona el color de la tapa, que también se ve en la foto del termo.",
+          "appId": "notes",
+          "itemId": "n1"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "La grabación r2 es un fragmento del programa de la semana pasada, la llamada con la que empezó el problema.",
+      "prompt": "En el fragmento del programa de la semana pasada, ¿de dónde confesó el 'Viejo Lloyd' haber sacado dinero?",
+      "accepted": [
+        "capilla",
+        "fondo de la capilla",
+        "donaciones de la capilla",
+        "caja de donaciones",
+        "dinero de la capilla",
+        "iglesia",
+        "fondo de la iglesia",
+        "colecta de la capilla",
+        "chapel fund",
+        "the chapel",
+        "chapel",
+        "a chapel",
+        "chapel donations",
+        "the chapel donation fund",
+        "chapel donation box",
+        "donation box",
+        "chapel money",
+        "the chapel's donation fund",
+        "church fund",
+        "the church",
+        "a church",
+        "church",
+        "the chapel fund",
+        "chapel collection"
+      ],
+      "nearMisses": [
+        {
+          "answer": "beneficencia",
+          "reply": "Nombra un lugar concreto. Vuelve a escuchar."
+        },
+        {
+          "answer": "la emisora",
+          "reply": "Habla de un lugar religioso, no de la emisora."
+        }
+      ],
+      "correctReply": "Correcto, sacó dinero del fondo de una capilla. Nunca dio su nombre real.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Revisa la app Notas de voz, la grabación del programa del 20 de febrero.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Reproduce el fragmento del programa del 20 de febrero con el oyente.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "El oyente dice que se encargaba de la caja de donaciones de cierto lugar de culto.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "Mismo fragmento: Marcus le responde al oyente al final.",
+      "prompt": "¿Qué promete hacer Marcus en el próximo programa?",
+      "accepted": [
+        "revelar su nombre",
+        "decir su nombre",
+        "decir su nombre al aire",
+        "revelar el nombre del oyente",
+        "revelar su identidad",
+        "decir quién es",
+        "nombrarlo al aire",
+        "decir su nombre en directo",
+        "reveal his name",
+        "say his name",
+        "say his name on air",
+        "reveal the caller's name",
+        "say the caller's name",
+        "name him on air",
+        "reveal his identity",
+        "tell his name",
+        "reveal who he is",
+        "name him",
+        "say the name",
+        "say his name live"
+      ],
+      "nearMisses": [
+        {
+          "answer": "perdonarlo",
+          "reply": "Le da una semana para devolver el dinero. ¿Y luego qué promete?"
+        },
+        {
+          "answer": "llamar a la policía",
+          "reply": "No a la policía. Escucha lo que diría en directo."
+        }
+      ],
+      "correctReply": "Correcto, Marcus prometió decir el nombre del oyente al aire. Alguien tenía una semana para impedirlo.",
+      "unlocks": {
+        "apps": [
+          "calendar"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Revisa la app Notas de voz, la grabación del programa del 20 de febrero.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Escucha el último tercio del fragmento del 20 de febrero.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "Marcus dice que en el próximo programa hará algo con el nombre del oyente, en directo.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "Dylan había amenazado a Marcus al aire. El calendario y la foto de su mensaje dicen dónde estaba esa noche.",
+      "prompt": "¿Qué evento estaba presentando Dylan a las 2 AM?",
+      "accepted": [
+        "boda",
+        "una boda",
+        "boda en Port Calder",
+        "presentador de boda",
+        "maestro de ceremonias de boda",
+        "animador de boda",
+        "banquete de boda",
+        "fiesta de boda",
+        "wedding",
+        "wedding mc",
+        "a wedding",
+        "wedding in port calder",
+        "mc at a wedding",
+        "hosting a wedding",
+        "wedding party",
+        "mc a wedding",
+        "wedding mc in port calder",
+        "wedding reception",
+        "a wedding in port calder",
+        "emcee at a wedding",
+        "wedding emcee",
+        "wedding host"
+      ],
+      "nearMisses": [
+        {
+          "answer": "un bolo",
+          "reply": "¿Qué tipo de evento? Lee la entrada del calendario."
+        },
+        {
+          "answer": "programa de radio",
+          "reply": "Estaba lejos de la emisora. Lee la entrada del calendario del 27 de febrero."
+        }
+      ],
+      "correctReply": "Correcto, Dylan era el maestro de ceremonias de una boda en Port Calder. Eso queda muy lejos del Estudio A.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Revisa la app Calendario, la entrada de la noche del 27 de febrero.",
+          "appId": "calendar"
+        },
+        {
+          "level": 2,
+          "text": "Abre la entrada sobre Dylan del 27 de febrero y luego la foto que envió a las 1:58 AM.",
+          "appId": "calendar",
+          "itemId": "e5"
+        },
+        {
+          "level": 3,
+          "text": "Dylan estaba trabajando en una boda en Port Calder esa noche.",
+          "appId": "calendar",
+          "itemId": "e5"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "El correo de Marcus está abierto. La directora de la emisora también tenía motivos para estar enfadada.",
+      "prompt": "¿Cuánto ofreció la directora de la emisora por el nuevo contrato, al mes?",
+      "accepted": [
+        "3600",
+        "3,600",
+        "3.600",
+        "$3,600",
+        "3600 dólares",
+        "tres mil seiscientos",
+        "tres mil seiscientos dólares",
+        "3600 al mes",
+        "3.6k",
+        "$3.6k",
+        "3600 dollars",
+        "3,600 dollars",
+        "thirty-six hundred",
+        "thirty six hundred",
+        "three thousand six hundred",
+        "three thousand six hundred dollars",
+        "3.6 thousand",
+        "3600 usd",
+        "3600 a month",
+        "3,600 a month",
+        "$3,600 a month",
+        "$3,600 per month",
+        "3600 per month",
+        "3600 monthly"
+      ],
+      "nearMisses": [
+        {
+          "answer": "5,200",
+          "reply": "Ese es su sueldo actual. Busca la nueva oferta."
+        },
+        {
+          "answer": "2,400",
+          "reply": "Vuelve a leer el correo con la oferta de contrato."
+        }
+      ],
+      "correctReply": "Correcto, $3,600 al mes. Eso es un rencor, no algo que rompa una coartada: Diane iba en un avión.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p10",
+            "label": "Foto del registro de la puerta del estudio"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lee la app Correo, el correo de la directora de la emisora.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Abre 'Renovación de contrato – oferta final'.",
+          "appId": "mail",
+          "itemId": "m-contract"
+        },
+        {
+          "level": 3,
+          "text": "La cifra mensual está en el segundo párrafo, en dólares.",
+          "appId": "mail",
+          "itemId": "m-contract"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "Acaba de aparecer la foto de la hoja de registro de la puerta. La policía dice que el registro demuestra que nadie entró.",
+      "prompt": "En la foto del registro de la puerta, ¿a qué hora es la única entrada escrita después de la 1:00 a. m.?",
+      "accepted": [
+        "1:12 a. m.",
+        "1:12",
+        "01:12",
+        "0112",
+        "1.12",
+        "1:12am",
+        "una y doce",
+        "1 y 12",
+        "1:12 AM",
+        "112",
+        "01.12",
+        "112am",
+        "1 12",
+        "twelve past one",
+        "12 past 1",
+        "twelve minutes past one",
+        "one twelve",
+        "1:12 in the morning"
+      ],
+      "nearMisses": [
+        {
+          "answer": "1:30 a. m.",
+          "reply": "Ese es el mensaje de Kelsey, no una entrada del registro. Lee la hoja en sí."
+        },
+        {
+          "answer": "2:00 a. m.",
+          "reply": "Esa es la línea de cierre de la hoja. Busca la única entrada real después de la 1:00 a. m."
+        }
+      ],
+      "correctReply": "Correcto, 1:12 a. m., Kelsey volviendo de su pausa para fumar. Después de eso, el registro se queda en silencio.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Clip de la cámara del pasillo, 1:31 a. m."
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Revisa la app Fotos, la foto de la hoja de registro escrita a mano.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abre la foto del registro y lee las líneas debajo de medianoche.",
+          "appId": "photos",
+          "itemId": "p10"
+        },
+        {
+          "level": 3,
+          "text": "Una línea después de la 01:00: un nombre y ENTRADA, pocos minutos después de que empezara la pausa para fumar de Kelsey.",
+          "appId": "photos",
+          "itemId": "p10"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "mediaOnly": true,
+      "context": "Ya se puede reproducir el clip de la cámara del pasillo detrás de la cocineta. El registro dice que nadie entró; la cámara dice lo contrario.",
+      "prompt": "En el clip de la cámara del pasillo a la 1:31 a. m., ¿qué lleva la persona?",
+      "accepted": [
+        "linterna",
+        "una linterna",
+        "lámpara",
+        "linterna de mano",
+        "foco",
+        "linterna pequeña",
+        "lámpara de mano",
+        "linterna de bolsillo",
+        "flashlight",
+        "torch",
+        "a flashlight",
+        "a torch",
+        "flash light",
+        "a flash light",
+        "electric torch",
+        "hand torch",
+        "a hand torch",
+        "the flashlight",
+        "a handheld flashlight",
+        "small flashlight",
+        "pocket torch"
+      ],
+      "nearMisses": [
+        {
+          "answer": "bolso",
+          "reply": "Fíjate en la mano, no en el hombro."
+        },
+        {
+          "answer": "bandeja",
+          "reply": "Busca una fuente de luz en el pasillo oscuro."
+        }
+      ],
+      "correctReply": "Correcto, una linterna. Una persona de uniforme, a oscuras, caminando hacia la cocineta.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Abre la app Fotos y reproduce el clip del pasillo.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Reproduce el clip del pasillo de la 1:31 a. m. y observa la mano derecha de la figura.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "La figura sostiene una luz que barre el suelo del pasillo.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "context": "El estado de cuenta de Marcus está abierto, y un depósito llama la atención.",
+      "prompt": "Marcus recibió una transferencia de $1,000 de 'L.V. Nolan'. ¿Qué decía el concepto?",
+      "accepted": [
+        "por tu silencio",
+        "silencio",
+        "tu silencio",
+        "por su silencio",
+        "por el silencio",
+        "pago por tu silencio",
+        "x tu silencio",
+        "for your silence",
+        "silence",
+        "your silence",
+        "for silence",
+        "for his silence",
+        "keep silence",
+        "payment for your silence",
+        "for ur silence",
+        "for your silence."
+      ],
+      "nearMisses": [
+        {
+          "answer": "donación",
+          "reply": "Lee el concepto exactamente como está escrito."
+        },
+        {
+          "answer": "reembolso",
+          "reply": "Vuelve a leer el concepto de la transferencia."
+        }
+      ],
+      "correctReply": "Correcto, el concepto dice 'POR TU SILENCIO'. Alguien intentó comprar al presentador.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "voiceMemos.r5",
+            "label": "Mensaje de voz de la tesorera de la capilla"
+          },
+          {
+            "id": "notes.n3",
+            "label": "Nota de Marcus después de la transferencia"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Revisa la app Banco, transferencias recibidas el 22 de febrero.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "Abre el depósito de $1,000 de L.V. NOLAN.",
+          "appId": "bank",
+          "itemId": "t-lloyd"
+        },
+        {
+          "level": 3,
+          "text": "El concepto tiene tres palabras, en mayúsculas.",
+          "appId": "bank",
+          "itemId": "t-lloyd"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "Ya está desbloqueado el mensaje de voz de la tesorera de la capilla. Ella cuenta dos faltantes distintos.",
+      "prompt": "Según el mensaje de voz de la tesorera, ¿cuánto desvió Lloyd de la capilla en total?",
+      "accepted": [
+        "68000",
+        "68,000",
+        "$68,000",
+        "68.000",
+        "68k",
+        "68 mil",
+        "sesenta y ocho mil",
+        "68000 dólares",
+        "$68k",
+        "68 thousand",
+        "sixty-eight thousand",
+        "sixty eight thousand",
+        "68000 dollars",
+        "68,000 dollars",
+        "sixty-eight thousand dollars",
+        "sixty eight thousand dollars",
+        "68 grand",
+        "$68 thousand"
+      ],
+      "nearMisses": [
+        {
+          "answer": "44,000",
+          "reply": "Ese es solo el faltante del año pasado. Súmale el de este año."
+        },
+        {
+          "answer": "24,000",
+          "reply": "Ese es solo el de este año. Súmale el del año pasado."
+        }
+      ],
+      "correctReply": "Correcto, $44,000 + $24,000 = $68,000. Suficiente para matar por mantenerlo en secreto.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p14",
+            "label": "Foto de la ventana de la caseta de vigilancia"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Revisa la app Notas de voz, el mensaje de voz de la tesorera de la capilla.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Reproduce el mensaje de voz de Helen Prescott y anota ambas cantidades.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        },
+        {
+          "level": 3,
+          "text": "Un faltante es de $44,000 y el otro de $24,000; súmalos.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "mediaOnly": true,
+      "context": "Acaba de aparecer la foto de la caseta de vigilancia. Hay una planta secándose en el alféizar.",
+      "prompt": "En la foto de la caseta de vigilancia, ¿qué planta se está secando en el alféizar?",
+      "accepted": [
+        "adelfa",
+        "adelfas",
+        "adelfa rosa",
+        "laurel rosa",
+        "baladre",
+        "nerium oleander",
+        "flores de adelfa",
+        "oleandro",
+        "oleander",
+        "oleanders",
+        "pink oleander",
+        "the oleander",
+        "oleander flowers",
+        "oleander plant",
+        "oleander blossoms",
+        "oleander flower",
+        "pink oleanders",
+        "an oleander",
+        "the oleander plant"
+      ],
+      "nearMisses": [
+        {
+          "answer": "jazmín",
+          "reply": "Mira la tarjeta junto a las flores."
+        },
+        {
+          "answer": "té",
+          "reply": "¿Qué planta? Lee la tarjeta del alféizar."
+        }
+      ],
+      "correctReply": "Correcto, adelfa. Los médicos encontraron adelfa en el termo de Marcus.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Revisa la app Fotos, la foto de la ventana de la caseta de vigilancia.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abre la foto de la caseta y lee la tarjeta junto a las flores.",
+          "appId": "photos",
+          "itemId": "p14"
+        },
+        {
+          "level": 3,
+          "text": "Flores rosadas; la tarjeta dice adelfa, la misma planta que el veneno.",
+          "appId": "photos",
+          "itemId": "p14"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "No es correcto. Vuelve a revisar los datos del teléfono.",
+    "No coincide. Vuelve a leer el elemento que acabas de abrir.",
+    "No es correcto. El dato que necesitas sigue en el teléfono.",
+    "No coincide. Vuelve a revisar las horas y los números del teléfono."
+  ],
+  "finalePrompt": "Eso es todo lo que hay en el teléfono. Según esos datos, ¿quién envenenó el termo de Marcus?",
+  "phone": {
+    "ownerName": "Marcus Bell",
+    "clock": "9:15 AM",
+    "today": "2026-02-28",
+    "wallpaperColor": "#2B1D2E",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#3C2A4A",
+        "symbol": "waveform",
+        "caption": "Susurros",
+        "imageFile": "p05.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 2,
+        "markedDays": [
+          20,
+          23,
+          27,
+          28
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Mensajes",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "Aún no hay mensajes",
+        "placeholderCaption": "Mensajes de Marcus"
+      },
+      {
+        "id": "photos",
+        "name": "Fotos",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "Aún no hay fotos",
+        "placeholderCaption": "Fotos del teléfono"
+      },
+      {
+        "id": "notes",
+        "name": "Notas",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aún no hay notas",
+        "placeholderCaption": "Notas de Marcus"
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Notas de voz",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aún no hay grabaciones",
+        "placeholderCaption": "Grabaciones y mensajes de voz"
+      },
+      {
+        "id": "bank",
+        "name": "Banco",
+        "symbol": "building.columns.fill",
+        "color": "#007AFF",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aún no hay movimientos",
+        "placeholderCaption": "Estado de cuenta de Marcus"
+      },
+      {
+        "id": "mail",
+        "name": "Correo",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aún no hay correos",
+        "placeholderCaption": "Correo de Marcus"
+      },
+      {
+        "id": "calendar",
+        "name": "Calendario",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aún no hay eventos",
+        "placeholderCaption": "Calendario de Marcus"
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-hannah",
+      "name": "Hannah",
+      "color": "#5CC8D7",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-02-27T22:40",
+          "text": "Prueba de micro a las 12:45 a. m. Y por favor come algo."
+        },
+        {
+          "from": "me",
+          "time": "2026-02-27T22:47",
+          "text": "Lo haré. Diane se va en avión esta noche. Noche tranquila, por fin."
+        },
+        {
+          "from": "them",
+          "time": "2026-02-27T22:50",
+          "text": "No lo digas, que se gafa."
+        },
+        {
+          "from": "them",
+          "time": "2026-02-28T04:30",
+          "text": "Laboratorio preliminar: la taza está limpia, el termo da positivo. La policía cree que lo hiciste tú por la audiencia. Yo sé que no. No pienso dejarlo pasar."
+        },
+        {
+          "from": "them",
+          "time": "2026-02-28T04:35",
+          "text": "Lloyd dice que el grabador de la cámara del pasillo está 'averiado'. Qué curioso que justo ahora lo esté."
+        }
+      ]
+    },
+    {
+      "id": "c-kelsey",
+      "name": "Kelsey",
+      "color": "#C97B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-02-27T17:05",
+          "text": "Marcus, ¿té de jengibre para la primera hora? La taza blanca es para invitados, ya sé."
+        },
+        {
+          "from": "me",
+          "time": "2026-02-27T17:12",
+          "text": "Solo café en una taza blanca, Kelsey. El termo es mío."
+        },
+        {
+          "from": "them",
+          "time": "2026-02-28T01:30",
+          "text": "Marcus, salgo de la cocineta, voy al baño, vuelvo en 5. Tu café está en la bandeja, en la taza blanca."
+        },
+        {
+          "from": "them",
+          "time": "2026-02-28T01:36",
+          "text": "Ya volví. El termo sigue en la encimera, la taza en la bandeja."
+        },
+        {
+          "from": "me",
+          "time": "2026-02-28T01:38",
+          "text": "Voy a rellenar del termo."
+        },
+        {
+          "from": "them",
+          "time": "2026-02-28T02:09",
+          "text": "¡¡¡MARCUS!!!"
+        }
+      ],
+      "availableAfterQuestion": 1
+    },
+    {
+      "id": "c-dylan",
+      "name": "Dylan",
+      "color": "#B45AC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-02-27T19:40",
+          "text": "Disfruta el último viernes del horario de las 2 AM. Después de esta noche Diane me lo pasa a mí. Soy el maestro de ceremonias de la boda Parker–Reyes en Port Calder hasta tarde, te escucho en el coche. Equivócate, por favor."
+        },
+        {
+          "from": "me",
+          "time": "2026-02-27T19:44",
+          "text": "Los horarios se ganan, Dylan."
+        },
+        {
+          "from": "them",
+          "time": "2026-02-28T01:59",
+          "text": "Mira dónde estoy parado a las 2 AM. Llora más."
+        },
+        {
+          "from": "them",
+          "time": "2026-02-28T02:31",
+          "text": "¿Marcus? Dime que es una broma. Llámame."
+        }
+      ]
+    },
+    {
+      "id": "c-mom",
+      "name": "Mamá",
+      "color": "#C95A7B",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-02-27T20:00",
+          "text": "Toma agua tibia, no te desveles toda la noche."
+        },
+        {
+          "from": "me",
+          "time": "2026-02-27T20:05",
+          "text": "Estaré bien, mamá. Te quiero."
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "p01",
+      "fileName": "IMG_4007.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-02-28T02:08",
+      "location": "Estudio A",
+      "color": "#7A1F2B",
+      "symbol": "clock.fill",
+      "caption": "Estudio A, justo después",
+      "description": "Estudio A. El reloj de pared marca las 02:07. La silla del presentador está echada hacia atrás y Marcus yace desplomado sobre la consola bajo la luz roja de ON AIR. Foto tomada por Hannah con el teléfono de Marcus."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_4014.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2026-02-26T19:02",
+      "location": "Cocineta",
+      "color": "#B9962E",
+      "symbol": "cup.and.saucer.fill",
+      "caption": "Mi termo",
+      "description": "El termo de acero de Marcus en la encimera de la cocineta. La tapa es amarillo brillante, con cinta de pintor que dice MARCUS – NO TOCAR. A su lado hay una caja de té de jazmín."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_4021.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2026-02-28T03:25",
+      "location": "Mesa de la policía",
+      "color": "#8A8F99",
+      "symbol": "cup.and.saucer.fill",
+      "caption": "La taza blanca de Kelsey",
+      "description": "Una taza blanca de cerámica con un cerco de café y una etiqueta de evidencia policial atada al asa."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_4028.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2026-02-28T03:30",
+      "location": "Cocineta",
+      "color": "#5C6B73",
+      "symbol": "building.2.fill",
+      "caption": "Cocineta",
+      "description": "La cocineta: una encimera, un hervidor, un refrigerador. En la pared derecha, una puerta sencilla con el letrero PASILLO DE SERVICIO – SOLO PERSONAL, sin lector de tarjetas."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_4035.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2026-01-10",
+      "location": "Vestíbulo del estudio",
+      "color": "#3C2A4A",
+      "symbol": "waveform",
+      "caption": "Póster de Whispers",
+      "description": "El póster de Whispers: Marcus con un micrófono y el eslogan «Los secretos que no puedes contarle a nadie más»."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_4042.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2026-02-12",
+      "location": "Calle",
+      "color": "#C97A2B",
+      "symbol": "person.fill",
+      "caption": "La valla publicitaria de Dylan",
+      "description": "Una valla publicitaria del programa de Dylan Reeves, Sunrise Drive, de 3:00 a. m. a 5:00 a. m., 97.5 FM."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_4049.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2026-02-24",
+      "location": "Oficina de la gerente",
+      "color": "#5A4A3A",
+      "symbol": "briefcase.fill",
+      "caption": "La oficina de Diane",
+      "description": "La oficina de la gerente. Una placa en el escritorio dice DIANE WHITFIELD – GERENTE DE LA EMISORA. Sobre el vade hay una renovación de contrato."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_4056.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2026-02-28T01:58",
+      "location": "Harbor Hall, Port Calder",
+      "color": "#C9507A",
+      "symbol": "camera.fill",
+      "caption": "Dylan en la boda",
+      "description": "Guardada del mensaje de Dylan. Dylan con traje oscuro y un micrófono junto a un pastel de bodas. La pancarta dice PARKER ♥ REYES – HARBOR HALL, PORT CALDER. Un reloj de pared marca la 1:58 a. m."
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_4063.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2026-02-28T00:58",
+      "location": "Muelle de carga",
+      "color": "#4A5A6A",
+      "symbol": "person.fill",
+      "caption": "El descanso para fumar de Kelsey",
+      "description": "Kelsey en los escalones del muelle de carga con un cigarrillo, el resplandor de la calle detrás de ella y una credencial de INTERN en el cordón. La marca de tiempo del teléfono indica las 12:58 a. m."
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_4070.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2026-02-28T03:40",
+      "location": "Caseta de vigilancia",
+      "color": "#8A7A4A",
+      "symbol": "doc.text.fill",
+      "caption": "Hoja de registro de la puerta",
+      "description": "El registro manuscrito de la puerta, página de 10:00 p. m. a 2:00 a. m.: 10:05 p. m. Hannah ENTRA; 10:20 p. m. Kelsey ENTRA; 11:45 p. m. Marcus ENTRA; 12:55 a. m. Kelsey SALE (a fumar); 1:12 a. m. Kelsey ENTRA. Debajo, una línea trazada de lado a lado: «página cerrada 2:00 a. m. – LVN». La línea de la 1:12 a. m. es la única entrada después de la 1:00 a. m.",
+      "availableAfterQuestion": 7
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_4077.HEIC",
+      "imageFile": "p11.jpg",
+      "takenAt": "2026-02-20",
+      "location": "Pasillo de servicio",
+      "color": "#3A4A4A",
+      "symbol": "building.2.fill",
+      "caption": "Pasillo detrás de la cocineta",
+      "description": "Un pasillo estrecho que va desde la puerta trasera de la cocineta hasta la caseta de vigilancia y el muelle de carga. Una cámara domo de CCTV en el techo. Una sola bombilla desnuda."
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_4084.HEIC",
+      "imageFile": "p12.jpg",
+      "takenAt": "2026-02-28T07:20",
+      "location": "Glenmoor General Hospital",
+      "color": "#4A6A7A",
+      "symbol": "cross.case.fill",
+      "caption": "Pasillo de la UCI",
+      "description": "Un pasillo de hospital frente a la UCI, con un carrito de enfermería y un letrero que dice «Unidad de Cuidados Intensivos – UCI»."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_4091.HEIC",
+      "imageFile": "p13.jpg",
+      "takenAt": "2026-02-14",
+      "location": "Escritorio del estudio",
+      "color": "#7A5A4A",
+      "symbol": "envelope.fill",
+      "caption": "Cartas de fans",
+      "description": "Un montón de cartas manuscritas de oyentes atadas con una liga, junto a un cerco de café."
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_4098.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2026-02-26T15:40",
+      "location": "Caseta de vigilancia",
+      "color": "#A04A6A",
+      "symbol": "leaf.fill",
+      "caption": "La ventana de Lloyd",
+      "description": "El alféizar de la caseta de vigilancia: una bandeja de flores rosadas secándose al sol y, a su lado, una tarjeta manuscrita que dice «ADELFA».",
+      "availableAfterQuestion": 11
+    },
+    {
+      "id": "p15",
+      "fileName": "IMG_4105.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2026-02-23T10:15",
+      "location": "Linden Hill Chapel",
+      "color": "#8A6A3A",
+      "symbol": "building.columns.fill",
+      "caption": "Caja de donativos",
+      "description": "Una caja de donativos de madera con un candado roto y un letrero pintado a mano: «Fondo de la capilla»."
+    }
+  ],
+  "videos": [
+    {
+      "id": "v01",
+      "fileName": "VID_5001.MOV",
+      "recordedAt": "2026-02-28T01:31",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "durationSec": 8,
+      "location": "Pasillo de servicio",
+      "caption": "CCTV del pasillo, copia en la nube",
+      "description": "Imagen granulada de la cámara del pasillo, marca de tiempo 02/28/2026 de 1:31:08 a. m. a 1:31:16 a. m. Una figura con uniforme gris de seguridad y gorra, con el rostro oculto, camina hasta la puerta trasera de la cocineta barriendo el suelo con una linterna. Enviado por la administración del edificio a las 8:50 a. m.",
+      "availableAfterQuestion": 8,
+      "color": "#1F2630"
+    },
+    {
+      "id": "v02",
+      "fileName": "VID_5002.MOV",
+      "recordedAt": "2026-02-28T06:30",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "durationSec": 8,
+      "location": "Noticiero de TV",
+      "caption": "Reportaje del noticiero matutino",
+      "description": "Boletín matutino de Glenmoor 7 News: el locutor nocturno Marcus Bell se desplomó en vivo al aire a las 2:07 a. m. y está en cuidados intensivos.",
+      "color": "#1F2630"
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Lo que necesito en cada programa",
+      "modifiedAt": "2026-02-10T20:00",
+      "body": "Té de jengibre caliente en mi termo. Tapa amarilla. Mío. Nadie lo toca.\nLas tazas blancas son de Kelsey, para los invitados.\nTeléfono en silencio.\nDecirle a Hannah la lista de invitados a las 11:30 p. m."
+    },
+    {
+      "id": "n2",
+      "title": "Guion de Whispers, 27 de febrero",
+      "modifiedAt": "2026-02-27T18:00",
+      "body": "12:45 a. m. termo en la encimera de la cocineta.\n1:00 a. m. al aire.\n1:58 a. m. línea tres: puede que Old Lloyd vuelva a llamar.\nSi no ha devuelto el dinero de la capilla para las 2:45 a. m., digo su nombre."
+    },
+    {
+      "id": "n3",
+      "title": "Después del 22",
+      "modifiedAt": "2026-02-23T09:00",
+      "body": "Llegaron $1,000 de L.V. Nolan. El concepto lo dice todo.\nNo voy a tocar ese dinero.\nCreo que sé quién es. El tesorero de la capilla lo confirmará.\nTodavía no se lo he dicho a Hannah.",
+      "availableAfterQuestion": 10
+    }
+  ],
+  "mail": [
+    {
+      "id": "m-contract",
+      "from": "Diane Whitfield",
+      "address": "diane@riverbend975.example",
+      "to": "Marcus Bell",
+      "subject": "Renovación de contrato – oferta final",
+      "time": "2026-02-24T16:10",
+      "body": "Marcus:\nLa junta no renovará con tu sueldo actual de $5,200.\nOferta final: $3,600 al mes durante 12 meses, y Whispers sale de la franja de las 2 a. m.\nFirma antes del lunes.\nDiane",
+      "unread": false
+    },
+    {
+      "id": "m-flight",
+      "from": "Diane Whitfield",
+      "address": "diane@riverbend975.example",
+      "to": "Marcus Bell",
+      "subject": "Vuelo a Kestrel City esta noche",
+      "time": "2026-02-27T21:15",
+      "body": "Marcus:\nTomo el vuelo de las 11:55 p. m. a Kestrel City para la reunión de la junta; aterrizo a las 2:05 a. m.\nNo estaré ni cerca de la emisora esta noche.\nDiane",
+      "attachments": [
+        {
+          "name": "tarjeta-de-embarque.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m-icu",
+      "from": "Glenmoor General Hospital",
+      "address": "icu@glenmoorgeneral.example",
+      "to": "Hannah (contacto de emergencia)",
+      "subject": "Paciente Marcus Bell – actualización de UCI",
+      "time": "2026-02-28T08:10",
+      "body": "El Sr. Marcus Bell está estable, pero en cuidados intensivos. La toxicología muestra oleandrina. Por favor, guarden sus pertenencias personales para la policía.",
+      "unread": true
+    },
+    {
+      "id": "m-fan",
+      "from": "Un oyente",
+      "address": "jo.listener@example.com",
+      "to": "Marcus Bell",
+      "subject": "Gracias por Whispers",
+      "time": "2026-02-22T23:40",
+      "body": "Marcus, tu voz a las 2 a. m. me ayudó a sobrevivir el invierno. No lo dejes nunca."
+    }
+  ],
+  "bank": {
+    "bankName": "Riverside Federal",
+    "accountName": "Marcus Bell",
+    "accountNumber": "4821",
+    "balance": 5862,
+    "transactions": [
+      {
+        "id": "t-sal",
+        "direction": "in",
+        "counterparty": "Riverbend 97.5 FM",
+        "memo": "SUELDO FEB",
+        "amount": 5200,
+        "date": "2026-02-05"
+      },
+      {
+        "id": "t-rent",
+        "direction": "out",
+        "counterparty": "Casero",
+        "memo": "ALQUILER",
+        "amount": 1700,
+        "date": "2026-02-06"
+      },
+      {
+        "id": "t-mom",
+        "direction": "out",
+        "counterparty": "Mamá",
+        "memo": "PARA MAMÁ",
+        "amount": 600,
+        "date": "2026-02-10"
+      },
+      {
+        "id": "t-lloyd",
+        "direction": "in",
+        "counterparty": "L.V. NOLAN",
+        "memo": "POR TU SILENCIO",
+        "amount": 1000,
+        "date": "2026-02-22"
+      },
+      {
+        "id": "t-food",
+        "direction": "out",
+        "counterparty": "Restaurante de Birch Street",
+        "memo": "CENA",
+        "amount": 38,
+        "date": "2026-02-26"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Whispers, programa del 20 de febrero",
+      "start": "2026-02-21T01:00",
+      "end": "2026-02-21T03:00",
+      "location": "Estudio A",
+      "color": "#FF2D55"
+    },
+    {
+      "id": "e2",
+      "title": "Visita a la capilla, Linden Hill",
+      "start": "2026-02-23T10:00",
+      "end": "2026-02-23T11:00",
+      "location": "Linden Hill Chapel",
+      "color": "#E8B04A"
+    },
+    {
+      "id": "e3",
+      "title": "Reunión con Diane",
+      "start": "2026-02-27T17:00",
+      "end": "2026-02-27T17:45",
+      "location": "Oficina de la gerente",
+      "color": "#4A7BA6"
+    },
+    {
+      "id": "e4",
+      "title": "Diane, vuelo a Kestrel City",
+      "start": "2026-02-27T23:55",
+      "end": "2026-02-28T02:05",
+      "location": "Aeropuerto de Glenmoor",
+      "color": "#8E8E93"
+    },
+    {
+      "id": "e5",
+      "title": "Dylan, animador de boda",
+      "start": "2026-02-27T20:00",
+      "end": "2026-02-28T02:30",
+      "location": "Harbor Hall, Port Calder",
+      "note": "Dylan presumió: boda Parker ♥ Reyes, contratado toda la noche.",
+      "color": "#C9507A"
+    },
+    {
+      "id": "e6",
+      "title": "Whispers, programa del 27 de febrero",
+      "start": "2026-02-28T01:00",
+      "end": "2026-02-28T03:00",
+      "location": "Estudio A",
+      "color": "#FF2D55"
+    },
+    {
+      "id": "e7",
+      "title": "Hablar con Hannah sobre los $1,000",
+      "start": "2026-03-02T10:00",
+      "end": "2026-03-02T10:30",
+      "color": "#34C759"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r1",
+      "kind": "memo",
+      "title": "Al aire de 1:58 a. m. a 2:07 a. m., programa del 27 de febrero",
+      "recordedAt": "2026-02-28T01:58",
+      "durationSec": 90,
+      "transcript": [
+        {
+          "t": 0.5,
+          "speaker": "Jingle",
+          "text": "Riverbend, noventa y siete punto cinco FM. Whispers."
+        },
+        {
+          "t": 3.2,
+          "speaker": "Marcus",
+          "text": "Faltan dos minutos para las dos, Glenmoor. Están en Whispers. Línea tres, estás al aire. ¿Quién habla?"
+        },
+        {
+          "t": 9.0,
+          "speaker": "Persona que llama",
+          "text": "Soy Old Lloyd, Marcus. ¿Me extrañaste?"
+        },
+        {
+          "t": 12.2,
+          "speaker": "Marcus",
+          "text": "Old Lloyd. La semana pasada dejaste un secreto sobre esta mesa, y mucha gente sigue hablando de él."
+        },
+        {
+          "t": 18.5,
+          "speaker": "Persona que llama",
+          "text": "Algunos secretos pesan. Dijiste que me guardarías uno."
+        },
+        {
+          "t": 23.0,
+          "speaker": "Marcus",
+          "text": "Dije que contaría la verdad, Lloyd. Esta noche, antes de las tres. Tu nombre. Esa promesa sigue en pie."
+        },
+        {
+          "t": 29.5,
+          "speaker": "Persona que llama",
+          "text": "Entonces bebe algo caliente, Marcus. Hace frío esta noche."
+        },
+        {
+          "t": 33.0,
+          "speaker": "Efectos de sonido",
+          "text": "Clic. La línea se corta."
+        },
+        {
+          "t": 35.0,
+          "speaker": "Marcus",
+          "text": "Colgó. Bien. Respiremos un momento. Aquí va una canción."
+        },
+        {
+          "t": 38.5,
+          "speaker": "Efectos de sonido",
+          "text": "Jingle de la emisora. Una balada de piano entra y se desvanece."
+        },
+        {
+          "t": 47.0,
+          "speaker": "Marcus",
+          "text": "Bienvenidos de nuevo. Son las dos y siete de la madrugada, están escuchando Riverbend."
+        },
+        {
+          "t": 54.0,
+          "speaker": "Marcus",
+          "text": "Whispers. Yo... siento las manos raras. Perdón. Denme un segundo."
+        },
+        {
+          "t": 61.0,
+          "speaker": "Marcus",
+          "text": "¿Hannah? La sala está... la sala está..."
+        },
+        {
+          "t": 65.0,
+          "speaker": "Efectos de sonido",
+          "text": "Una taza cae y se hace añicos. Un golpe sordo. Una silla se estrella."
+        },
+        {
+          "t": 68.0,
+          "speaker": "Hannah",
+          "text": "¿Marcus? ¡Marcus! ¡Kelsey, llama a una ambulancia!"
+        },
+        {
+          "t": 72.0,
+          "speaker": "Kelsey",
+          "text": "¡Dios mío, Marcus!"
+        },
+        {
+          "t": 75.5,
+          "speaker": "Hannah",
+          "text": "No cortes el micrófono. Déjalo encendido. ¡Déjalo encendido!"
+        },
+        {
+          "t": 80.0,
+          "speaker": "Efectos de sonido",
+          "text": "Siseo de micrófono abierto, una sirena a lo lejos y luego nada."
+        }
+      ],
+      "audioFile": "r1.m4a"
+    },
+    {
+      "id": "r2",
+      "kind": "memo",
+      "title": "Whispers, programa del 20 de febrero: fragmento de llamada",
+      "recordedAt": "2026-02-21T02:20",
+      "durationSec": 74,
+      "transcript": [
+        {
+          "t": 0.5,
+          "speaker": "Jingle",
+          "text": "Whispers. Los secretos que no puedes contarle a nadie más."
+        },
+        {
+          "t": 3.5,
+          "speaker": "Marcus",
+          "text": "Las dos y veinte de un viernes por la noche. En la línea uno, alguien que pide que lo llamemos Old Lloyd. Adelante, Lloyd."
+        },
+        {
+          "t": 10.0,
+          "speaker": "Persona que llama",
+          "text": "Nunca le he contado esto a nadie. Yo administraba el dinero de una capilla. El fondo de donativos, para el clero jubilado. Durante dos años tomé un poco. Luego, no tan poco."
+        },
+        {
+          "t": 22.0,
+          "speaker": "Persona que llama",
+          "text": "Me dije que lo devolvería. Nunca lo hice. La capilla cree que un ladrón entró desde fuera."
+        },
+        {
+          "t": 30.0,
+          "speaker": "Marcus",
+          "text": "¿Por qué contarlo ahora?"
+        },
+        {
+          "t": 32.5,
+          "speaker": "Persona que llama",
+          "text": "Porque me duele el pecho por las noches. Porque el pastor me dio las gracias el mes pasado."
+        },
+        {
+          "t": 39.0,
+          "speaker": "Marcus",
+          "text": "Lloyd, ese es el dinero de la capilla. El dinero del clero jubilado. No voy a perdonarte al aire. Te doy una semana para devolverlo y para que vayas tú mismo a hablar con el pastor."
+        },
+        {
+          "t": 50.0,
+          "speaker": "Persona que llama",
+          "text": "¿Y si no puedo?"
+        },
+        {
+          "t": 52.0,
+          "speaker": "Marcus",
+          "text": "Entonces, en el próximo programa, diré tu nombre al aire. Conozco esa voz, Lloyd. La he oído antes. La semana que viene, a las 2 AM. Tu nombre, en directo."
+        },
+        {
+          "t": 63.0,
+          "speaker": "Persona que llama",
+          "text": "Le harías eso a un anciano."
+        },
+        {
+          "t": 66.0,
+          "speaker": "Efectos de sonido",
+          "text": "Clic. La línea se corta."
+        },
+        {
+          "t": 68.5,
+          "speaker": "Marcus",
+          "text": "Línea cerrada. Whispers continúa después de las noticias."
+        }
+      ],
+      "audioFile": "r2.m4a"
+    },
+    {
+      "id": "r3",
+      "kind": "memo",
+      "title": "Hannah, notas para la policía",
+      "recordedAt": "2026-02-28T04:12",
+      "durationSec": 40,
+      "transcript": [
+        {
+          "t": 0.5,
+          "speaker": "Hannah",
+          "text": "Soy Hannah, 4:12 AM del día veintiocho. Para que conste."
+        },
+        {
+          "t": 5.0,
+          "speaker": "Hannah",
+          "text": "Marcus se desplomó a las 2:07 AM. Kelsey le preparó un café en la taza blanca, y la policía dice que la taza está limpia."
+        },
+        {
+          "t": 12.0,
+          "speaker": "Hannah",
+          "text": "Pero yo lo vi rellenar su termo hacia la 1:40 AM. El de la tapa amarilla. Nadie lo toca."
+        },
+        {
+          "t": 19.5,
+          "speaker": "Hannah",
+          "text": "El registro de la puerta dice que nadie entró después de la 1:12 AM. Lloyd lleva ese registro y lo firma él mismo."
+        },
+        {
+          "t": 26.0,
+          "speaker": "Hannah",
+          "text": "La cocineta tiene una puerta trasera que da al pasillo de servicio. Sin lector de tarjetas. Sin registro."
+        },
+        {
+          "t": 33.0,
+          "speaker": "Hannah",
+          "text": "Quien hizo esto conocía esa puerta. Voy a encontrar esas imágenes de la cámara aunque me lleve todo el día."
+        }
+      ],
+      "audioFile": "r3.m4a"
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "caller": "Diane Whitfield",
+      "recordedAt": "2026-02-27T22:10",
+      "durationSec": 20,
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Diane",
+          "text": "Marcus, soy Diane. Voy en el auto camino al aeropuerto de Glenmoor. Último vuelo a Kestrel City, reunión de la junta a las ocho."
+        },
+        {
+          "t": 8.0,
+          "speaker": "Diane",
+          "text": "Los tres mil seiscientos son la oferta final. Firma antes del lunes o el horario de las dos se lo queda Dylan."
+        },
+        {
+          "t": 15.5,
+          "speaker": "Diane",
+          "text": "No voy a escuchar el programa de esta noche. No me hagas pasar vergüenza al aire."
+        }
+      ],
+      "audioFile": "r4.m4a"
+    },
+    {
+      "id": "r5",
+      "kind": "voicemail",
+      "caller": "Helen Prescott",
+      "recordedAt": "2026-02-27T18:40",
+      "durationSec": 38,
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Helen",
+          "text": "Marcus, soy Helen Prescott, tesorera de Linden Hill Chapel. Después de tu visita del día veintitrés, volví a contar."
+        },
+        {
+          "t": 9.0,
+          "speaker": "Helen",
+          "text": "Al fondo de la Colecta de la Cosecha del año pasado le faltan cuarenta y cuatro mil dólares."
+        },
+        {
+          "t": 15.0,
+          "speaker": "Helen",
+          "text": "Y desde enero han desaparecido otros veinticuatro mil dólares."
+        },
+        {
+          "t": 21.5,
+          "speaker": "Helen",
+          "text": "Solo dos personas tienen las llaves del cuarto de donativos por la noche. Una soy yo. La otra es nuestro conserje voluntario, Lloyd Nolan."
+        },
+        {
+          "t": 31.0,
+          "speaker": "Helen",
+          "text": "Lloyd también es el guardia nocturno de tu edificio. Por favor, llámame. Temo por el pastor."
+        }
+      ],
+      "audioFile": "r5.m4a",
+      "availableAfterQuestion": 10
+    }
+  ],
+  "suspects": [
+    {
+      "id": "diane",
+      "name": "Diane Whitfield",
+      "role": "Directora de la emisora",
+      "color": "#C97A2B",
+      "symbol": "briefcase.fill",
+      "imageFile": "s-diane.jpg"
+    },
+    {
+      "id": "dylan",
+      "name": "Dylan Reeves",
+      "role": "Locutor rival",
+      "color": "#B45AC9",
+      "symbol": "person.fill",
+      "imageFile": "s-dylan.jpg"
+    },
+    {
+      "id": "kelsey",
+      "name": "Kelsey Marsh",
+      "role": "Becaria nocturna",
+      "color": "#5CC8D7",
+      "symbol": "cup.and.saucer.fill",
+      "imageFile": "s-kelsey.jpg"
+    },
+    {
+      "id": "lloyd",
+      "name": "Lloyd Nolan",
+      "role": "Guardia nocturno",
+      "color": "#7BC95A",
+      "symbol": "person.badge.key.fill",
+      "imageFile": "s-lloyd.jpg"
+    }
+  ],
+  "culpritId": "lloyd",
+  "ending": {
+    "truth": [
+      "Lloyd era el oyente que llamaba como 'Old Lloyd'. En el programa del 20 de febrero confesó haber robado del fondo de donativos de Linden Hill Chapel, y Marcus, que reconoció la voz, prometió decir su nombre en el siguiente programa.",
+      "Lloyd intentó comprar a Marcus con $1,000: el concepto dice 'POR TU SILENCIO'. El recuento de la tesorera de la capilla muestra $44,000 más $24,000, $68,000 en total.",
+      "Como guardia nocturno, Lloyd llevaba el registro de la puerta y lo escribía él mismo, así que solo muestra el regreso de Kelsey a la 1:12 AM. Pero la cocineta tiene una puerta trasera al pasillo de servicio que el registro no cubre.",
+      "A la 1:30 AM Kelsey salió de la cocineta para ir al baño. A la 1:31 AM la cámara del pasillo captó una figura uniformada con una linterna entrando, y Lloyd vertió adelfa, secada en el alféizar de su propia caseta de guardia, en el termo de tapa amarilla de Marcus. La taza blanca de Kelsey dio negativo.",
+      "La oferta de $3,600 de Diane era un resentimiento, no un móvil; ella iba en el vuelo de las 11:55 PM a Kestrel City. Dylan era maestro de ceremonias en una boda en Port Calder a la 1:58 AM. Kelsey solo era una becaria que fue al baño; su taza dio negativo.",
+      "Marcus despertó al tercer día. Sus primeras palabras al aire, un mes después, fueron el nombre que había prometido decir."
+    ],
+    "wrongVerdictNote": "Dos pistas lo deciden: la cámara del pasillo a la 1:31 AM y la adelfa en el alféizar de la caseta de guardia."
+  }
+}

@@ -1,0 +1,2120 @@
+{
+  "id": "ebike-repair-shop",
+  "title": "El taller de bicicletas eléctricas",
+  "language": "es",
+  "voices": {
+    "Brian Keane": {
+      "gender": "male"
+    },
+    "Carl Dixon": {
+      "gender": "male"
+    },
+    "Derek": {
+      "gender": "male"
+    },
+    "Gabe Thornton": {
+      "gender": "male"
+    },
+    "Marnie Sutter": {
+      "gender": "female"
+    },
+    "Mamá": {
+      "gender": "female"
+    }
+  },
+  "narrator": {
+    "name": "Laura Thornton",
+    "role": "Esposa de Gabe Thornton",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "calls",
+      "contact": "Gabe",
+      "attempts": 7,
+      "answered": false,
+      "thoughts": [
+        "22:15. Seguramente sigue contando baterías en el almacén.",
+        "22:50. Sonó y sonó. Nadie contestó.",
+        "00:10. Dejé encendida la luz del porche, esperando oír su bicicleta.",
+        "1:30. Sigue sonando. El teléfono todavía tiene batería.",
+        "5:20. Todavía no amanece. Sigo llamando.",
+        "6:35. Ya pasó la hora en que prometió entregarle las baterías al cliente.",
+        "7:15. Abro el taller y vuelvo a llamar. El teléfono suena dentro del cajón del escritorio y luego salta el buzón de voz."
+      ],
+      "audioFile": "intro_calls.m4a",
+      "lines": [
+        {
+          "t": 9.0,
+          "speaker": "Buzón de voz",
+          "text": "Su llamada está siendo transferida al buzón de voz."
+        },
+        {
+          "t": 12.8,
+          "speaker": "Buzón de voz",
+          "text": "Por favor, deje su mensaje después del tono."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "En esa llamada de las 7:15, el teléfono sonó justo dentro del cajón del escritorio del taller. El teléfono de Gabe estaba ahí, pero Gabe no."
+    },
+    {
+      "type": "text",
+      "text": "Soy Laura Thornton, la esposa de Gabe. La noche del 20 de enero, Gabe me escribió que iba a volver a contar las baterías del almacén y que después vendría a casa. Esa noche nunca llegó."
+    },
+    {
+      "type": "text",
+      "text": "La policía de Eastside concluyó que Gabe huyó porque un cliente lo acusó de vender baterías defectuosas. Yo no lo creo: la mañana del 21 de enero, Gabe todavía tenía programada una entrega de baterías a un cliente a las 6:30."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "¿La policía revisó el teléfono?",
+          "replies": [
+            "Hice la denuncia y les mostré el teléfono. Lo registraron, pero nadie lo ha leído completo."
+          ]
+        },
+        {
+          "text": "¿Hay algo más?",
+          "replies": [
+            "Hice la denuncia a la policía. Lo registraron, pero nadie ha revisado este teléfono de principio a fin."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Vendo en el mercado de la mañana a la noche y no alcanzo a leer la letra pequeña del teléfono. Necesito que alguien de fuera de la familia lo lea por mí; te haré una pregunta a la vez."
+    },
+    {
+      "type": "text",
+      "text": "Necesito la verdad, no consuelo. Si me equivoco, dímelo."
+    },
+    {
+      "type": "text",
+      "text": "El timbre de la bicicleta de la pequeña Tess sigue colgado en la pared del taller. Gabe le pidió a todos que no lo quitaran."
+    },
+    {
+      "type": "text",
+      "text": "La primera tarea es sencilla: abre la app Fotos y mira la foto del interior del taller tomada la noche del 20 de enero."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "El teléfono está abierto en la app Fotos. La foto del interior del taller de la noche del 20 de enero es la más reciente del teléfono.",
+      "prompt": "¿Qué hora marca el reloj de pared en esa foto?",
+      "accepted": [
+        "20:47",
+        "2047",
+        "20.47",
+        "20 47",
+        "8:47",
+        "8:47 pm",
+        "8:47 p.m.",
+        "ocho cuarenta y siete",
+        "8:47pm",
+        "8.47 pm",
+        "8 47 pm",
+        "eight forty-seven",
+        "eight forty seven",
+        "20 hours 47"
+      ],
+      "nearMisses": [
+        {
+          "answer": "20:52",
+          "reply": "Esa es la hora que el teléfono registró en la foto. Mira las manecillas del reloj en la imagen."
+        },
+        {
+          "answer": "20:45",
+          "reply": "Casi. El minutero está un poco más allá de la marca del 45."
+        },
+        {
+          "answer": "20:44",
+          "reply": "Casi. El minutero está un poco más allá de la marca del 45."
+        },
+        {
+          "answer": "20:43",
+          "reply": "Casi. Cuenta las marcas de minutos en el sentido del reloj desde el 12; el minutero pasa de la marca del 45."
+        }
+      ],
+      "correctReply": "Correcto, el reloj de la foto marca las 20:47. Esta hora todavía no dice quién estaba en el taller en ese momento.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Revisa la app Fotos, la foto del interior del taller de la noche del 20 de enero.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abre la foto del taller y amplía la parte superior de la imagen.",
+          "appId": "photos",
+          "itemId": "p01"
+        },
+        {
+          "level": 3,
+          "text": "La aguja de las horas está cerca del 9 y el minutero cerca del 10. Lee la hora con esas dos agujas.",
+          "appId": "photos",
+          "itemId": "p01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Ya tienes la hora del reloj del taller. Las notas de Gabe mencionan un lote de baterías aparte en el almacén.",
+      "prompt": "¿Con qué código está registrado el nuevo lote de baterías del almacén?",
+      "accepted": [
+        "LP-26",
+        "LP26",
+        "LP 26",
+        "lote LP-26",
+        "lote LP26",
+        "lote LP 26",
+        "lot LP-26",
+        "lot LP26"
+      ],
+      "nearMisses": [
+        {
+          "answer": "LP-19",
+          "reply": "Ese es el lote de baterías viejo. Busca el lote nuevo."
+        }
+      ],
+      "correctReply": "Correcto, el nuevo lote de baterías tiene el código LP-26. Este código todavía no dice cuántas baterías quedan.",
+      "unlocks": {
+        "apps": [
+          "calendar"
+        ],
+        "items": [
+          {
+            "id": "photos.p03",
+            "label": "Foto del vehículo de entrega de baterías"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lee las notas sobre el conteo de baterías.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "Abre la nota del conteo de baterías del 20 de enero.",
+          "appId": "notes",
+          "itemId": "n2"
+        },
+        {
+          "level": 3,
+          "text": "El código empieza con LP y está en la línea del lote nuevo de baterías.",
+          "appId": "notes",
+          "itemId": "n2"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "mediaOnly": true,
+      "context": "El calendario muestra una entrega de baterías a Marnie la mañana del 21 de enero. La foto del vehículo de entrega acaba de aparecer en la app Fotos.",
+      "prompt": "¿Cuál es la matrícula del vehículo de esa foto?",
+      "accepted": [
+        "6HTV 482",
+        "6HTV482",
+        "6HTV-482",
+        "matrícula 6HTV 482",
+        "placa 6HTV 482",
+        "patente 6HTV 482",
+        "plate 6HTV 482",
+        "license plate 6HTV 482"
+      ],
+      "nearMisses": [
+        {
+          "answer": "482",
+          "reply": "Te falta el inicio de la matrícula. Léela completa."
+        },
+        {
+          "answer": "6HTV 428",
+          "reply": "Los dos últimos dígitos están invertidos. Vuelve a leer la matrícula."
+        }
+      ],
+      "correctReply": "Correcto, la matrícula de la foto es 6HTV 482. Esta matrícula todavía no dice quién conducía el vehículo la noche del 20 de enero.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Revisa la app Fotos, la foto del camión de baterías en el patio.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abre la foto del vehículo de entrega y amplía la parte inferior del vehículo.",
+          "appId": "photos",
+          "itemId": "p03"
+        },
+        {
+          "level": 3,
+          "text": "La matrícula empieza con el dígito 6, seguido de tres letras y tres dígitos.",
+          "appId": "photos",
+          "itemId": "p03"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "Ya tienes la matrícula del vehículo de entrega. El estado de cuenta muestra dos pagos que Marnie transfirió antes de la fecha de entrega.",
+      "prompt": "¿Cuánto suman los dos pagos que transfirió Marnie?",
+      "accepted": [
+        "12000",
+        "12,000",
+        "12.000",
+        "$12,000",
+        "$12.000",
+        "12 mil",
+        "doce mil",
+        "12000 dólares",
+        "12k",
+        "$12k",
+        "12 grand",
+        "twelve thousand",
+        "12000 dollars",
+        "12,000 dollars",
+        "12000 usd"
+      ],
+      "nearMisses": [
+        {
+          "answer": "$9,000",
+          "reply": "Ese es el segundo pago. Súmale el anticipo."
+        },
+        {
+          "answer": "$3,000",
+          "reply": "Ese es el anticipo. Súmale el segundo pago."
+        }
+      ],
+      "correctReply": "Correcto, los dos pagos suman $12,000. Esta suma todavía no dice quién se llevó las baterías.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Revisa el estado de cuenta del banco y busca los pagos recibidos de Marnie.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "El segundo pago de Marnie está en la transacción del 17 de enero.",
+          "appId": "bank",
+          "itemId": "t-marnie-2"
+        },
+        {
+          "level": 3,
+          "text": "Suma $3,000 más $9,000.",
+          "appId": "bank",
+          "itemId": "t-marnie-2"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "Ya sumaste los pagos de Marnie. En Notas de voz hay un mensaje de voz de Brian de la noche del 20 de enero.",
+      "prompt": "¿A qué hora dice Brian que llegó al portón del taller?",
+      "accepted": [
+        "21:10",
+        "2110",
+        "21.10",
+        "21 10",
+        "9:10",
+        "9:10 pm",
+        "9:10 p.m.",
+        "nueve y diez",
+        "9:10pm",
+        "9 10 pm",
+        "nine ten",
+        "nine ten pm",
+        "ten past nine",
+        "ten past nine pm",
+        "21 hours 10"
+      ],
+      "nearMisses": [
+        {
+          "answer": "21:00",
+          "reply": "Casi. Vuelve a escuchar la parte en que Brian dice a qué hora llegó al portón."
+        }
+      ],
+      "correctReply": "Correcto, Brian dice que llegó al portón del taller a las 21:10. Esta hora todavía no dice quién estaba en el almacén.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Escucha los mensajes de voz en Notas de voz.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Abre el mensaje de voz de Brian de la noche del 20 de enero.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "Brian dice la hora en que llegó al portón en la segunda frase del mensaje.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "Ya tienes la hora en que Brian llegó al portón del taller. El correo del proveedor indica cuántas baterías LP-26 se entregaron, y la nota de Gabe indica cuántas baterías contó en el almacén.",
+      "prompt": "¿Cuántas baterías faltan en el almacén?",
+      "accepted": [
+        "23",
+        "23 baterías",
+        "veintitrés",
+        "veinte y tres",
+        "23 batteries",
+        "twenty-three",
+        "twenty three"
+      ],
+      "nearMisses": [
+        {
+          "answer": "97",
+          "reply": "Esa es la cantidad contada. Réstala de la cantidad entregada."
+        },
+        {
+          "answer": "120",
+          "reply": "Esa es la cantidad entregada. Réstale la cantidad contada."
+        }
+      ],
+      "correctReply": "Correcto, faltan 23 baterías en el almacén. Este faltante todavía no dice quién se llevó las baterías.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lee el correo del proveedor y la nota del conteo de baterías.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "El correo del proveedor indica cuántas baterías se entregaron. La nota del conteo indica cuántas se contaron.",
+          "appId": "mail",
+          "itemId": "m1"
+        },
+        {
+          "level": 3,
+          "text": "Calcula 120 menos 97.",
+          "appId": "mail",
+          "itemId": "m1"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "Ya se sabe cuántas baterías faltan. La app Archivos está abierta; su código se forma con dos datos que ya están en el teléfono.",
+      "prompt": "¿Qué credencial registra el control del portón entrando al almacén a las 21:20?",
+      "accepted": [
+        "ST-03",
+        "ST03",
+        "ST 03",
+        "credencial ST-03",
+        "tarjeta ST-03",
+        "gafete ST-03",
+        "badge ST-03"
+      ],
+      "nearMisses": [
+        {
+          "answer": "ST-02",
+          "reply": "Esa es la credencial que salió a las 20:15. Busca la entrada de las 21:20."
+        },
+        {
+          "answer": "ST-01",
+          "reply": "Esa credencial no tiene ninguna entrada por la noche. Busca la entrada de las 21:20."
+        }
+      ],
+      "correctReply": "Correcto, el control del portón registra la credencial ST-03 entrando al almacén a las 21:20. Este código todavía no dice de quién es la credencial.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p12",
+            "label": "Foto del escritorio del taller"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Abre la app Archivos. El código combina el número de casa del mensaje de Mamá con el cumpleaños del Calendario.",
+          "appId": "files"
+        },
+        {
+          "level": 2,
+          "text": "Abre en la app Archivos el registro del portón del almacén del 20 de enero.",
+          "appId": "files",
+          "itemId": "d1"
+        },
+        {
+          "level": 3,
+          "text": "La línea de las 21:20 registra un código de credencial que empieza con ST-0.",
+          "appId": "files",
+          "itemId": "d1"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "Tienes el código de la credencial que entró al almacén a las 21:20. La foto del escritorio del taller acaba de aparecer en la app Fotos.",
+      "prompt": "¿Junto a qué objeto está la credencial ST-03 en esa foto?",
+      "accepted": [
+        "casco",
+        "casco verde",
+        "casco verde y blanco",
+        "casco de seguridad",
+        "casco verde con rayas blancas",
+        "casco a rayas",
+        "casco de moto",
+        "casco de bicicleta",
+        "helmet",
+        "a helmet",
+        "green helmet",
+        "green and white helmet",
+        "green-and-white helmet",
+        "safety helmet",
+        "green striped helmet",
+        "green helmet with white stripes",
+        "green and white striped helmet",
+        "striped helmet",
+        "motorcycle helmet",
+        "bike helmet",
+        "hard hat",
+        "green and white hard hat"
+      ],
+      "nearMisses": [
+        {
+          "answer": "libreta",
+          "reply": "La libreta está más lejos de la credencial. Mira el objeto grande justo a la izquierda de la credencial ST-03."
+        },
+        {
+          "answer": "botella de agua",
+          "reply": "La botella de agua está en la esquina derecha de la foto. Mira el objeto grande justo a la izquierda de la credencial ST-03."
+        },
+        {
+          "answer": "credencial ST-01",
+          "reply": "La otra credencial está arriba. Mira el objeto grande justo a la izquierda de la credencial ST-03."
+        }
+      ],
+      "correctReply": "Correcto, la credencial ST-03 está junto a un casco. Este objeto aún no dice quién lo llevaba la noche del 20 de enero.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-brian",
+            "label": "Mensaje de Brian"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Revisa la app Fotos, la foto del escritorio del taller.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abre la foto del escritorio del taller y busca la credencial ST-03.",
+          "appId": "photos",
+          "itemId": "p12"
+        },
+        {
+          "level": 3,
+          "text": "El objeto que buscas se lleva en la cabeza y está justo a la izquierda de la credencial ST-03.",
+          "appId": "photos",
+          "itemId": "p12"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "mediaOnly": true,
+      "context": "Ya sabes qué objeto está junto a la credencial ST-03. Acaba de aparecer la conversación con Brian, con una foto adjunta.",
+      "prompt": "¿Qué hora marca el reloj de la foto que envió Brian?",
+      "accepted": [
+        "20:40",
+        "2040",
+        "20.40",
+        "20 40",
+        "8:40",
+        "8:40 pm",
+        "nueve menos veinte",
+        "ocho y cuarenta",
+        "8:40pm",
+        "8:40 p.m.",
+        "8 40 pm",
+        "eight forty",
+        "twenty to nine",
+        "twenty minutes to nine",
+        "20 hours 40"
+      ],
+      "nearMisses": [
+        {
+          "answer": "20:44",
+          "reply": "Esa es la hora en que se envió el mensaje. Mira el reloj de la foto."
+        },
+        {
+          "answer": "20:47",
+          "reply": "Ese es el reloj del taller. Mira el reloj de la foto que envió Brian."
+        }
+      ],
+      "correctReply": "Correcto, el reloj de la foto de Brian marca las 20:40. Esta hora aún no dice quién entró al almacén.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Video de la puerta del almacén"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lee la conversación con Brian en Mensajes.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Abre la foto adjunta en la conversación con Brian.",
+          "appId": "messages",
+          "itemId": "c-brian"
+        },
+        {
+          "level": 3,
+          "text": "El minutero apunta exactamente al 8 y la aguja de las horas está cerca del 9.",
+          "appId": "messages",
+          "itemId": "c-brian"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "mediaOnly": true,
+      "context": "Tienes la hora del reloj de la foto de Brian. El video de la puerta del almacén acaba de aparecer en la app Fotos.",
+      "prompt": "¿Qué marca de tiempo tiene el video cuando aparece la primera persona?",
+      "accepted": [
+        "21:31",
+        "2131",
+        "21:31:01",
+        "213101",
+        "21.31",
+        "21 31",
+        "9:31 pm",
+        "nueve y treinta y uno",
+        "9:31pm",
+        "9:31 p.m.",
+        "21 hours 31",
+        "nine thirty-one",
+        "nine thirty one"
+      ],
+      "nearMisses": [
+        {
+          "answer": "21:30",
+          "reply": "Ese es el minuto en que empieza el clip. Sigue mirando hasta que alguien entre en cuadro."
+        },
+        {
+          "answer": "21:20",
+          "reply": "Esa es la hora del registro de la puerta. Mira la marca de tiempo del video."
+        }
+      ],
+      "correctReply": "Correcto, la primera persona aparece en la marca de tiempo 21:31. Esta hora aún no dice quién es esa persona.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "voiceMemos.r5",
+            "label": "Nuevo mensaje de voz"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Mira el video de la puerta del almacén en la app Fotos.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abre el video de la puerta del almacén y míralo hasta el final.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "La persona aparece en el séptimo segundo del clip.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "Tienes la hora en que aparece la persona en el video. Un nuevo mensaje de voz acaba de aparecer en Notas de voz.",
+      "prompt": "El nuevo mensaje de voz menciona un lugar de encuentro para entregar baterías. ¿Dónde es?",
+      "accepted": [
+        "mercado nocturno",
+        "en el mercado nocturno",
+        "mercado nocturno del este",
+        "mercado de noche",
+        "tianguis nocturno",
+        "night market",
+        "the night market",
+        "at the night market",
+        "eastside night market"
+      ],
+      "nearMisses": [
+        {
+          "answer": "almacén del taller",
+          "reply": "El almacén del taller es otro lugar. Vuelve a escuchar la frase sobre la entrega en el mensaje de voz."
+        }
+      ],
+      "correctReply": "Correcto, el mensaje de voz señala el mercado nocturno como lugar de entrega de las baterías. Este lugar aún no dice de quién es la credencial ST-03.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p15",
+            "label": "Foto del tablero del personal"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Escucha el nuevo mensaje de voz en Notas de voz.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Abre el mensaje de voz de Derek.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        },
+        {
+          "level": 3,
+          "text": "El lugar de entrega se menciona en la tercera línea del mensaje de voz.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "context": "Tienes el lugar de entrega de las baterías. La foto del tablero del personal acaba de aparecer en la app Fotos.",
+      "prompt": "¿Qué nombre figura en el tablero del personal junto a la credencial ST-03?",
+      "accepted": [
+        "Travis",
+        "Travis Lowell",
+        "Lowell",
+        "Sr. Lowell",
+        "señor Lowell",
+        "Travis L",
+        "Mr. Lowell",
+        "Mr. Travis",
+        "Mr. Travis Lowell"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Gabe Thornton",
+          "reply": "Esa es la línea de la credencial ST-01. Busca la línea de la credencial ST-03."
+        },
+        {
+          "answer": "Laura Thornton",
+          "reply": "Esa es la línea de la credencial ST-02. Busca la línea de la credencial ST-03."
+        }
+      ],
+      "correctReply": "Correcto, el tablero del personal indica la credencial ST-03 junto al nombre Travis Lowell. Este nombre cierra la cadena de hechos del teléfono.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Revisa la app Fotos, la foto del tablero del personal.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abre la foto del tablero del personal y busca la línea de la credencial ST-03.",
+          "appId": "photos",
+          "itemId": "p15"
+        },
+        {
+          "level": 3,
+          "text": "La línea de la credencial ST-03 está en la tercera fila del tablero.",
+          "appId": "photos",
+          "itemId": "p15"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "No es correcto. Repasa los hechos del teléfono.",
+    "Eso no coincide. Vuelve a leer lo que acabas de abrir.",
+    "No es correcto. El dato que necesitas sigue en el teléfono.",
+    "Eso no coincide. Revisa otra vez las horas y los números del teléfono."
+  ],
+  "finalePrompt": "El teléfono ya ha revelado suficientes hechos. Según esos hechos, ¿quién se llevó las baterías del taller?",
+  "phone": {
+    "ownerName": "Gabe Thornton",
+    "clock": "08:15",
+    "today": "2026-01-25",
+    "wallpaperColor": "#3B4A5C",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#4A6B8A",
+        "symbol": "bicycle",
+        "caption": "La bicicleta de la pequeña Tess",
+        "imageFile": "p04.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 1,
+        "markedDays": [
+          12,
+          20,
+          21,
+          25
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Mensajes",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "No hay mensajes",
+        "placeholderCaption": "Mensajes de Gabe",
+        "badgeCount": 2
+      },
+      {
+        "id": "photos",
+        "name": "Fotos",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "No hay fotos",
+        "placeholderCaption": "Fotos del teléfono",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notas",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "No hay notas",
+        "placeholderCaption": "Notas de Gabe",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Notas de voz",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "No hay grabaciones",
+        "placeholderCaption": "Grabaciones y buzón de voz",
+        "badgeCount": 0
+      },
+      {
+        "id": "bank",
+        "name": "Banco",
+        "symbol": "building.columns.fill",
+        "color": "#007AFF",
+        "unlockedAtStart": false,
+        "emptyMessage": "No hay transacciones",
+        "placeholderCaption": "Estado de cuenta de Gabe",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "Correo",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "No hay correo",
+        "placeholderCaption": "Correo de Gabe",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "Calendario",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": false,
+        "emptyMessage": "No hay eventos",
+        "placeholderCaption": "Calendario de Gabe",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "Archivos",
+        "symbol": "folder.fill",
+        "color": "#8E8E93",
+        "unlockedAtStart": false,
+        "emptyMessage": "No hay archivos",
+        "placeholderCaption": "Archivos protegidos con código",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-mom",
+      "name": "Mamá",
+      "color": "#C97B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-01-14T07:12",
+          "text": "Gabe, estoy en el número 18 de Larkspur Street. Ven a comer conmigo cuando tengas tiempo."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-14T07:20",
+          "text": "Sí, mamá. Paso este fin de semana. Colgué el timbre de la bicicleta de Tess en el taller."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-20T18:02",
+          "text": "Me quedan 10 pastillas. Acuérdate de comprarme más."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-20T18:09",
+          "text": "Sí, mañana las compro. No olvides tomarte tus 2 pastillas cada día, mamá."
+        }
+      ]
+    },
+    {
+      "id": "c-laura",
+      "name": "Laura (esposa)",
+      "color": "#5A7BC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-01-19T20:14",
+          "text": "Mañana voy a estar vendiendo en el mercado todo el día. Esta noche llego tarde a casa."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-19T20:20",
+          "text": "Ok. Voy a estar en el taller hasta la noche. Te dejé la cena en el refri."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-20T19:31",
+          "text": "Ya llegué a casa. ¿Ya comiste?"
+        },
+        {
+          "from": "me",
+          "time": "2026-01-20T19:40",
+          "text": "Ya comí. Voy a volver a contar las baterías del almacén y luego voy a casa."
+        }
+      ]
+    },
+    {
+      "id": "c-carl",
+      "name": "Carl Dixon",
+      "color": "#C95A7B",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-01-19T18:40",
+          "text": "Gabe, la batería que me cambiaste rinde muy poco. La bici se apaga a mitad de camino."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-19T18:52",
+          "text": "Trae la bici al taller y te la reviso otra vez."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-19T18:55",
+          "text": "Te lo advierto: si esto no se arregla, te denuncio a la policía."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-19T19:03",
+          "text": "Solo trae la bici. La reviso delante de ti."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-20T19:50",
+          "text": "Pasé por el taller hace rato y no habías terminado de revisarla. Mañana vuelvo."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-20T19:57",
+          "text": "Pasa mañana y te la reviso a fondo."
+        }
+      ]
+    },
+    {
+      "id": "c-travis",
+      "name": "Travis Lowell",
+      "color": "#7BC95A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-01-17T09:15",
+          "text": "Yo me encargo del vehículo para esta entrega de baterías. No te preocupes."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-17T09:22",
+          "text": "Ok. Entrégale las baterías a Marnie a las 6:30 de la mañana del 21 de enero."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-20T19:00",
+          "text": "Mañana a las 6:30, entrega a Marnie, yo me encargo del vehículo. Tú descansa temprano."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-20T19:06",
+          "text": "Ok. Acuérdate de revisar la caja de baterías antes de salir."
+        }
+      ]
+    },
+    {
+      "id": "c-marnie",
+      "name": "Marnie Sutter",
+      "color": "#B45AC9",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-01-13T09:02",
+          "text": "Ya transferí el anticipo. El pedido es de 30 baterías nuevas."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-13T09:10",
+          "text": "Recibido. El precio es $600 cada una, $18,000 en total."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-17T14:20",
+          "text": "Ya transferí más. El resto lo pago contra entrega."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-20T20:05",
+          "text": "Mañana a las 6:30 de la mañana recibo las baterías en la tienda de abarrotes. Por favor, entreguen a tiempo."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-20T20:12",
+          "text": "OK, el vehículo llegará a las 6:30."
+        }
+      ]
+    },
+    {
+      "id": "c-group",
+      "name": "Thornton's E-Bike Repair",
+      "color": "#5AC9B4",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-01-15T08:00",
+          "text": "Travis: Ya llegaron las baterías nuevas, Gabe. Las apilé en el almacén."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-15T08:05",
+          "text": "OK. Vuelve a contarlas, por favor."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-16T16:30",
+          "text": "Brian: Terminé de entregar las baterías a los clientes minoristas esta tarde."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-19T17:45",
+          "text": "Travis: El calendario de entregas de baterías está bastante apretado esta semana. Ánimo a todos."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-19T17:50",
+          "text": "OK. Si alguien está cansado, avísenme con tiempo."
+        }
+      ]
+    },
+    {
+      "id": "c-brian",
+      "name": "Brian Keane",
+      "color": "#C9A65A",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-01-17T15:40",
+          "text": "Gabe, ya terminé de cargar las baterías en el vehículo."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-17T15:47",
+          "text": "OK. Maneja despacio."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-20T20:44",
+          "text": "Vi a Carl en la terminal de autobuses esta noche. Te mando una foto que tomé.",
+          "imageFile": "chat01.jpg"
+        }
+      ],
+      "availableAfterQuestion": 8
+    }
+  ],
+  "photos": [
+    {
+      "id": "p15",
+      "fileName": "IMG_5201.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2026-01-10T09:00",
+      "location": "Mostrador del taller",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Tablero colgado en el taller",
+      "description": "El tablero del personal del taller tiene tres líneas: Gabe Thornton ST-01, Laura Thornton ST-02, Travis Lowell ST-03.",
+      "availableAfterQuestion": 11
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_5210.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2026-01-12T08:25",
+      "location": "Mostrador del taller",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Documentos de entrega de baterías",
+      "description": "El recibo de entrega de baterías indica fecha 12 de enero de 2026, entregado por Walt Brennan, recibido por Gabe Thornton, mercancía recibida en su totalidad."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_5230.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2026-01-14T19:15",
+      "location": "Casa de Gabe",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Cena",
+      "description": "Una comida familiar con cinco platillos en platos redondos."
+    },
+    {
+      "id": "p18",
+      "fileName": "IMG_5222.HEIC",
+      "imageFile": "p18.jpg",
+      "takenAt": "2026-01-14T08:30",
+      "location": "Mostrador del taller",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Registro de reparaciones",
+      "description": "El registro de reparaciones indica que las bicicletas se reciben desde las 7:00, se devuelven antes de las 18:00, las bicicletas que esperan batería van en la zona B y el número de cuadro se anota al recibir la bicicleta."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_5241.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2026-01-15T06:50",
+      "location": "Mercado",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Mercado matutino",
+      "description": "El mercado matutino con puestos bajo toldos y bicicletas en exhibición."
+    },
+    {
+      "id": "p17",
+      "fileName": "IMG_5255.HEIC",
+      "imageFile": "p17.jpg",
+      "takenAt": "2026-01-15T17:45",
+      "location": "Muelle del río",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Muelle del río por la tarde",
+      "description": "Botes de madera en el río por la tarde, un muelle tranquilo a la orilla."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_5263.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2026-01-16T09:12",
+      "location": "Almacén del taller",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Cajas de baterías en el almacén",
+      "description": "Seis cajas de baterías de bicicleta eléctrica apiladas, cada una con la inscripción 48V."
+    },
+    {
+      "id": "p16",
+      "fileName": "IMG_5270.HEIC",
+      "imageFile": "p16.jpg",
+      "takenAt": "2026-01-16T12:10",
+      "location": "Patio del taller",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Gato en el patio del taller",
+      "description": "Un gato echado junto a una batería en el patio del taller."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_5288.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2026-01-17T17:30",
+      "location": "Patio del taller",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Vehículo en el patio del taller",
+      "description": "Una motoneta en el patio del taller, con un casco a rayas verdes y blancas sobre el asiento."
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_5280.HEIC",
+      "imageFile": "p11.jpg",
+      "takenAt": "2026-01-17T15:40",
+      "location": "Frente al taller",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Lluvia en la calle",
+      "description": "Lluvia cayendo en la calle frente al taller, con una bicicleta eléctrica estacionada cerca."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_5295.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2026-01-18T07:05",
+      "location": "Casa de Gabe",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "La bicicleta de la pequeña Tess",
+      "description": "La bicicleta de la pequeña Tess con un timbre amarillo pequeño en el manubrio."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_5302.HEIC",
+      "imageFile": "p13.jpg",
+      "takenAt": "2026-01-18T11:30",
+      "location": "Almacén del taller",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Batería en el almacén",
+      "description": "Un primer plano de una batería de bicicleta eléctrica de 48V en el almacén."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_5310.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2026-01-19T07:20",
+      "location": "Frente al taller",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Fachada del taller",
+      "description": "La fachada del taller de reparación de bicicletas eléctricas con su letrero y una bicicleta eléctrica al frente."
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_5318.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2026-01-19T13:05",
+      "location": "Mostrador del taller",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Pantalla del medidor de batería",
+      "description": "El medidor de voltaje de la batería marca 48.2V."
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_5325.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2026-01-19T16:45",
+      "location": "Almacén del taller",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Estante del almacén",
+      "description": "Un estante del almacén con baterías acomodadas en tres niveles."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_5333.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2026-01-20T16:40",
+      "location": "Patio del taller",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Camioneta de baterías en el patio",
+      "description": "Una camioneta pequeña cargada de baterías en el patio del taller, placa 6HTV 482.",
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_5340.HEIC",
+      "imageFile": "p12.jpg",
+      "takenAt": "2026-01-20T18:20",
+      "location": "Mostrador del taller",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Mostrador del taller",
+      "description": "En el mostrador del taller hay tres gafetes del personal ST-01, ST-02, ST-03, una libreta, una botella de agua y un casco a rayas verdes y blancas justo a la izquierda del gafete ST-03.",
+      "availableAfterQuestion": 7
+    },
+    {
+      "id": "p01",
+      "fileName": "IMG_5347.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-01-20T20:52",
+      "location": "Dentro del taller",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "El taller por la noche",
+      "description": "El taller por la noche con baterías en los estantes, el reloj de pared marcando las 20:47 y un pequeño timbre de bicicleta colgado en la pared."
+    }
+  ],
+  "videos": [
+    {
+      "id": "v02",
+      "fileName": "VID_2020.MOV",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2026-01-17T15:00",
+      "durationSec": 8,
+      "location": "Patio del taller",
+      "caption": "Cámara del patio del taller",
+      "description": "La cámara diurna del patio del taller graba a una persona cargando baterías en una camioneta pequeña, marca de tiempo 01/17/2026 15:00."
+    },
+    {
+      "id": "v01",
+      "fileName": "VID_2031.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2026-01-20T21:30",
+      "durationSec": 8,
+      "location": "Puerta del almacén",
+      "caption": "Cámara de la puerta del almacén",
+      "description": "Cámara nocturna de la puerta del almacén. El primer fotograma muestra solo la puerta del almacén y las baterías. En la marca de tiempo 21:31:01, una persona con un casco a rayas verdes y blancas sale cargando una batería.",
+      "availableAfterQuestion": 9
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Cosas que recordar",
+      "modifiedAt": "2026-01-10T08:00",
+      "body": "Código de la app Archivos: número de la casa de Mamá y luego el cumpleaños de Tess.\nRecibir bicicletas desde las 7:00.\nEl timbre de la bicicleta de Tess está colgado en la pared del taller."
+    },
+    {
+      "id": "n2",
+      "title": "Conteo de baterías 20 de enero",
+      "modifiedAt": "2026-01-20T21:05",
+      "body": "Existencias de baterías nuevas: lote LP-26, se contaron 97 unidades.\nExistencias de baterías viejas: lote LP-19, se contaron 45 unidades.\nTerminé de contar a las 21:05."
+    },
+    {
+      "id": "n3",
+      "title": "Baterías viejas",
+      "modifiedAt": "2026-01-16T09:30",
+      "body": "Baterías viejas pendientes de cambio: 45 unidades, 9 lb cada una.\n405 lb en total.\nApiladas en el almacén, cerca de la puerta."
+    },
+    {
+      "id": "n4",
+      "title": "Pedidos",
+      "modifiedAt": "2026-01-19T10:00",
+      "body": "Marnie: 30 baterías, entrega la mañana del 21 de enero.\nCliente minorista: 8 baterías, entrega el 23 de enero.\nTienda de abarrotes: pidió precio por 10 unidades, sin cerrar."
+    },
+    {
+      "id": "n5",
+      "title": "Medicina de Mamá",
+      "modifiedAt": "2026-01-11T09:00",
+      "body": "Compré una caja de 30 pastillas el 11 de enero.\nMamá toma 2 pastillas al día.\nSe acaban el 25 de enero."
+    },
+    {
+      "id": "n6",
+      "title": "Preparativos de entrega de baterías",
+      "modifiedAt": "2026-01-20T17:00",
+      "body": "El vehículo del taller se usa para entregar baterías a Marnie.\nRevisar la caja de baterías antes de salir.\nForrar el fondo de la caja con espuma.\nLlevar correas de amarre de repuesto."
+    },
+    {
+      "id": "n7",
+      "title": "Horario de trabajo",
+      "modifiedAt": "2026-01-13T08:00",
+      "body": "Travis: reparar bicicletas y encargarse del vehículo de entrega de baterías.\nBrian: entregar baterías por viaje.\nLaura: ventas y contabilidad."
+    },
+    {
+      "id": "n8",
+      "title": "Tareas de la casa",
+      "modifiedAt": "2026-01-15T20:00",
+      "body": "Tess tiene clase de dibujo el sábado por la tarde.\nComprar más arroz para Mamá.\nEl timbre de la bicicleta de Tess se queda en la pared del taller."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Walt Brennan",
+      "address": "walt@voltlinesupply.example",
+      "to": "Gabe Thornton",
+      "subject": "Recibo de entrega del lote de baterías LP-26",
+      "time": "2026-01-12T08:40",
+      "unread": false,
+      "body": "Estimado Gabe:\nEsta mañana entregué 120 baterías del lote LP-26.\nTotal $51,000. Ya transferiste un anticipo de $15,000.\nHe recibido el resto en su totalidad.\nWalt. Teléfono (555) 017-1542.",
+      "attachments": [
+        {
+          "name": "recibo-baterias.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "from": "Marnie Sutter",
+      "address": "marnie@sutterscorner.example",
+      "to": "Gabe Thornton",
+      "subject": "Confirmación de pedido de 30 baterías",
+      "time": "2026-01-13T10:15",
+      "unread": false,
+      "body": "Gabe:\nConfirmo el pedido de 30 baterías a $600 cada una.\nTotal $18,000. Pagaré en dos partes.\nMarnie.",
+      "attachments": []
+    },
+    {
+      "id": "m3",
+      "from": "Calder Federal",
+      "address": "notices@calderfederal.example",
+      "to": "Gabe Thornton",
+      "subject": "Aviso de tasa de interés de ahorro",
+      "time": "2026-01-15T09:00",
+      "unread": false,
+      "body": "Estimado cliente:\nCalder Federal informa su tasa de interés para ahorro a plazo de 6 meses.\nLos detalles están disponibles en ventanilla.",
+      "attachments": []
+    },
+    {
+      "id": "m4",
+      "from": "Ron Beckett",
+      "address": "ron@eastsideproperties.example",
+      "to": "Gabe Thornton",
+      "subject": "Renta del local T1",
+      "time": "2026-01-14T08:00",
+      "unread": false,
+      "body": "Estimado Gabe:\nLa renta del local del primer trimestre es de $6,000.\nPor favor, transfiéremela esta semana.\nRon.",
+      "attachments": []
+    },
+    {
+      "id": "m5",
+      "from": "Walt Brennan",
+      "address": "walt@voltlinesupply.example",
+      "to": "Gabe Thornton",
+      "subject": "Lista de precios de baterías de invierno",
+      "time": "2026-01-19T07:30",
+      "unread": false,
+      "body": "Estimado Gabe:\nTe envío la lista de precios de baterías de invierno.\nEl precio del lote nuevo se mantiene hasta fin de mes.\nWalt.",
+      "attachments": []
+    },
+    {
+      "id": "m6",
+      "from": "Greenfield Grocery",
+      "address": "info@greenfieldgrocery.example",
+      "to": "Gabe Thornton",
+      "subject": "Consulta de precio de baterías de invierno",
+      "time": "2026-01-20T10:00",
+      "unread": true,
+      "body": "Hola, taller de bicicletas:\nLa tienda de abarrotes pide precio por 10 baterías para el invierno.\nPor favor, envíennos una cotización.\nDueño de la tienda de abarrotes.",
+      "attachments": []
+    }
+  ],
+  "bank": {
+    "bankName": "Calder Federal",
+    "accountName": "Gabe Thornton",
+    "accountNumber": "7154",
+    "balance": 21220,
+    "transactions": [
+      {
+        "id": "t-spare",
+        "direction": "out",
+        "counterparty": "Vendedor de baterías",
+        "memo": "COMPRA DE BATERÍA DE REPUESTO",
+        "amount": 5500,
+        "date": "2026-01-20",
+        "status": "declined"
+      },
+      {
+        "id": "t-fuel",
+        "direction": "out",
+        "counterparty": "Gasolinera Ridgeway",
+        "memo": "COMBUSTIBLE VEHÍCULO DE ENTREGA DE BATERÍAS",
+        "amount": 60,
+        "date": "2026-01-20",
+        "status": "completed"
+      },
+      {
+        "id": "t-water",
+        "direction": "out",
+        "counterparty": "Kestrel City Water",
+        "memo": "RECIBO DE AGUA",
+        "amount": 85,
+        "date": "2026-01-19",
+        "status": "completed"
+      },
+      {
+        "id": "t-retail-2",
+        "direction": "in",
+        "counterparty": "Cliente sin cita",
+        "memo": "REPARACIÓN DE BICICLETA MINORISTA",
+        "amount": 325,
+        "date": "2026-01-19",
+        "status": "completed"
+      },
+      {
+        "id": "t-parts",
+        "direction": "out",
+        "counterparty": "Eastside Parts Supply",
+        "memo": "COMPRA DE REFACCIONES",
+        "amount": 3800,
+        "date": "2026-01-17",
+        "status": "completed"
+      },
+      {
+        "id": "t-marnie-2",
+        "direction": "in",
+        "counterparty": "Marnie Sutter",
+        "memo": "TRANSFERENCIA ADICIONAL 30 BATERÍAS",
+        "amount": 9000,
+        "date": "2026-01-17",
+        "status": "completed"
+      },
+      {
+        "id": "t-retail-1",
+        "direction": "in",
+        "counterparty": "Cliente sin cita",
+        "memo": "VENTA MINORISTA DE BATERÍAS",
+        "amount": 2400,
+        "date": "2026-01-16",
+        "status": "completed"
+      },
+      {
+        "id": "t-rent",
+        "direction": "out",
+        "counterparty": "Ron Beckett",
+        "memo": "RENTA DEL LOCAL T1",
+        "amount": 6000,
+        "date": "2026-01-15",
+        "status": "completed"
+      },
+      {
+        "id": "t-vehicle",
+        "direction": "out",
+        "counterparty": "Brian Keane",
+        "memo": "CUOTA VEHÍCULO DE ENTREGA DE BATERÍAS",
+        "amount": 280,
+        "date": "2026-01-15",
+        "status": "completed"
+      },
+      {
+        "id": "t-salary",
+        "direction": "out",
+        "counterparty": "Travis Lowell",
+        "memo": "SALARIO DE DICIEMBRE",
+        "amount": 2850,
+        "date": "2026-01-14",
+        "status": "completed"
+      },
+      {
+        "id": "t-battery-2",
+        "direction": "out",
+        "counterparty": "Walt Brennan",
+        "memo": "PAGO FINAL BATERÍAS LP26",
+        "amount": 36000,
+        "date": "2026-01-13",
+        "status": "completed"
+      },
+      {
+        "id": "t-marnie-1",
+        "direction": "in",
+        "counterparty": "Marnie Sutter",
+        "memo": "ANTICIPO 30 BATERÍAS",
+        "amount": 3000,
+        "date": "2026-01-13",
+        "status": "completed"
+      },
+      {
+        "id": "t-battery-dep",
+        "direction": "out",
+        "counterparty": "Walt Brennan",
+        "memo": "DEPÓSITO BATERÍAS LP26",
+        "amount": 15000,
+        "date": "2026-01-11",
+        "status": "completed"
+      },
+      {
+        "id": "t-medicine",
+        "direction": "out",
+        "counterparty": "Farmacia Larkin",
+        "memo": "MEDICINA PARA MAMÁ",
+        "amount": 42,
+        "date": "2026-01-11",
+        "status": "completed"
+      },
+      {
+        "id": "t-electric",
+        "direction": "out",
+        "counterparty": "Kestrel City Power",
+        "memo": "FACTURA DE LUZ DE DICIEMBRE",
+        "amount": 215,
+        "date": "2026-01-10",
+        "status": "completed"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Comprar medicina para Mamá",
+      "start": "2026-01-11T09:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2026-01-11T09:30",
+      "location": "Farmacia Larkin",
+      "note": "Caja de 30 pastillas"
+    },
+    {
+      "id": "e2",
+      "title": "Recibir baterías nuevas",
+      "start": "2026-01-12T08:20",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2026-01-12T09:00",
+      "location": "Taller de bicicletas",
+      "note": "Las entrega Walt Brennan"
+    },
+    {
+      "id": "e3",
+      "title": "Pagar sueldos del personal",
+      "start": "2026-01-14T10:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2026-01-14T10:30",
+      "location": "Escritorio del taller"
+    },
+    {
+      "id": "e4",
+      "title": "Recibir repuestos",
+      "start": "2026-01-17T09:12",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2026-01-17T10:00",
+      "location": "Almacén del taller"
+    },
+    {
+      "id": "e5",
+      "title": "Entrega de baterías a Marnie, lote 1",
+      "start": "2026-01-17T15:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2026-01-17T16:00",
+      "location": "Tienda de comestibles de Marnie"
+    },
+    {
+      "id": "e6",
+      "title": "Ir al mercado de repuestos",
+      "start": "2026-01-19T06:30",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2026-01-19T08:00",
+      "location": "Mercado Eastside"
+    },
+    {
+      "id": "e7",
+      "title": "Videollamada con Marnie",
+      "start": "2026-01-20T20:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2026-01-20T20:15",
+      "location": "Dentro del taller",
+      "note": "Cerrar la hora de entrega de las baterías"
+    },
+    {
+      "id": "e8",
+      "title": "Entrega de baterías a Marnie",
+      "start": "2026-01-21T06:30",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2026-01-21T07:30",
+      "location": "Tienda de comestibles de Marnie",
+      "note": "30 baterías"
+    },
+    {
+      "id": "e9",
+      "title": "Se acaba la medicina de Mamá",
+      "start": "2026-01-25",
+      "allDay": true,
+      "color": "#4A6B8A",
+      "location": "Casa de Mamá",
+      "note": "La caja de 30 pastillas alcanza hasta hoy"
+    },
+    {
+      "id": "e10",
+      "title": "Feria de bicicletas eléctricas",
+      "start": "2026-01-28T08:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2026-01-28T11:00",
+      "location": "Centro de ferias"
+    },
+    {
+      "id": "e11",
+      "title": "Llevar a Tess a la escuela",
+      "start": "2026-01-20T07:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2026-01-20T07:15",
+      "location": "Escuela de Tess"
+    },
+    {
+      "id": "e12",
+      "title": "Cumpleaños de la pequeña Tess",
+      "start": "2026-09-09",
+      "allDay": true,
+      "color": "#4A6B8A",
+      "location": "Casa de Gabe",
+      "note": "Tess cumple 9"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r6",
+      "kind": "voicemail",
+      "recordedAt": "2026-01-17T07:40",
+      "durationSec": 16,
+      "audioFile": "r6.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Mamá",
+          "text": "Gabe, soy Mamá."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Mamá",
+          "text": "Ya casi se me acaba la medicina."
+        },
+        {
+          "t": 4.0,
+          "speaker": "Mamá",
+          "text": "Acuérdate de comprarme más."
+        },
+        {
+          "t": 5.7,
+          "speaker": "Mamá",
+          "text": "La bicicleta de Tess ya anda bien."
+        },
+        {
+          "t": 7.7,
+          "speaker": "Mamá",
+          "text": "Dejé la bici junto a la ventana."
+        },
+        {
+          "t": 9.5,
+          "speaker": "Mamá",
+          "text": "Ven a comer conmigo este fin de semana."
+        },
+        {
+          "t": 11.5,
+          "speaker": "Mamá",
+          "text": "Voy a hacer sopa de pollo con fideos."
+        },
+        {
+          "t": 12.9,
+          "speaker": "Mamá",
+          "text": "Acuérdate de traer a la pequeña Tess."
+        }
+      ],
+      "caller": "Mamá"
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "recordedAt": "2026-01-17T16:05",
+      "durationSec": 23,
+      "audioFile": "r4.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Marnie Sutter",
+          "text": "Gabe, soy Marnie."
+        },
+        {
+          "t": 3.2,
+          "speaker": "Marnie Sutter",
+          "text": "Te confirmo el pedido de treinta baterías."
+        },
+        {
+          "t": 6.4,
+          "speaker": "Marnie Sutter",
+          "text": "Ya te transferí más dinero."
+        },
+        {
+          "t": 9.1,
+          "speaker": "Marnie Sutter",
+          "text": "El resto te lo pago cuando entregues las baterías."
+        },
+        {
+          "t": 12.1,
+          "speaker": "Marnie Sutter",
+          "text": "Mi tienda abre a las seis de la mañana."
+        },
+        {
+          "t": 14.8,
+          "speaker": "Marnie Sutter",
+          "text": "Por favor, entrega las baterías temprano."
+        },
+        {
+          "t": 17.2,
+          "speaker": "Marnie Sutter",
+          "text": "Mis clientes preguntan mucho por baterías para el invierno."
+        },
+        {
+          "t": 20.0,
+          "speaker": "Marnie Sutter",
+          "text": "Muchísimas gracias."
+        }
+      ],
+      "caller": "Marnie Sutter"
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "recordedAt": "2026-01-19T20:15",
+      "durationSec": 16,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Carl Dixon",
+          "text": "Gabe, soy Carl."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Carl Dixon",
+          "text": "La batería que me cambiaste está muy débil."
+        },
+        {
+          "t": 3.9,
+          "speaker": "Carl Dixon",
+          "text": "La bici se apaga a mitad de camino."
+        },
+        {
+          "t": 5.6,
+          "speaker": "Carl Dixon",
+          "text": "Mañana llevo la bici al taller."
+        },
+        {
+          "t": 7.1,
+          "speaker": "Carl Dixon",
+          "text": "Revísala delante de mí."
+        },
+        {
+          "t": 8.6,
+          "speaker": "Carl Dixon",
+          "text": "Si no queda arreglada, te denuncio a la policía."
+        },
+        {
+          "t": 10.3,
+          "speaker": "Carl Dixon",
+          "text": "Solo te aviso desde ya."
+        },
+        {
+          "t": 11.8,
+          "speaker": "Carl Dixon",
+          "text": "Devuélveme la llamada."
+        },
+        {
+          "t": 13.3,
+          "speaker": "Carl Dixon",
+          "text": "Espero tu respuesta."
+        }
+      ],
+      "caller": "Carl Dixon"
+    },
+    {
+      "id": "r1",
+      "kind": "memo",
+      "recordedAt": "2026-01-20T20:30",
+      "durationSec": 22,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.3,
+          "speaker": "Gabe Thornton",
+          "text": "Terminé de revisar las bicis en espera de batería a las siete de la tarde."
+        },
+        {
+          "t": 3.8,
+          "speaker": "Gabe Thornton",
+          "text": "El timbre de la bicicleta de Tess está colgado en la pared del taller."
+        },
+        {
+          "t": 6.9,
+          "speaker": "Gabe Thornton",
+          "text": "Entregar las baterías a Marnie mañana a las seis y media."
+        },
+        {
+          "t": 10.0,
+          "speaker": "Gabe Thornton",
+          "text": "La caja de baterías está forrada con espuma."
+        },
+        {
+          "t": 12.4,
+          "speaker": "Gabe Thornton",
+          "text": "Las bicis en espera de batería van en la zona B."
+        },
+        {
+          "t": 15.2,
+          "speaker": "Gabe Thornton",
+          "text": "Comprar más medicina para Mamá mañana."
+        },
+        {
+          "t": 18.0,
+          "speaker": "Gabe Thornton",
+          "text": "Acordarme de cerrar con llave la puerta del almacén antes de salir."
+        }
+      ],
+      "title": "Tareas del taller, noche del 20 de enero"
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "recordedAt": "2026-01-20T21:11",
+      "durationSec": 16,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Brian Keane",
+          "text": "Gabe, soy Brian."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Brian Keane",
+          "text": "Llegué a la puerta del taller a las nueve y diez de la noche."
+        },
+        {
+          "t": 4.2,
+          "speaker": "Brian Keane",
+          "text": "La puerta estaba cerrada por fuera y nadie contestó cuando llamé."
+        },
+        {
+          "t": 6.2,
+          "speaker": "Brian Keane",
+          "text": "Me voy yendo; mañana paso temprano."
+        },
+        {
+          "t": 7.9,
+          "speaker": "Brian Keane",
+          "text": "Dejé el vehículo un rato afuera de la puerta."
+        },
+        {
+          "t": 9.5,
+          "speaker": "Brian Keane",
+          "text": "El almacén estaba completamente a oscuras, no había nadie."
+        },
+        {
+          "t": 11.5,
+          "speaker": "Brian Keane",
+          "text": "Mañana paso por el taller a las cinco."
+        },
+        {
+          "t": 13.0,
+          "speaker": "Brian Keane",
+          "text": "Si recibes esto, por favor devuélveme la llamada."
+        }
+      ],
+      "caller": "Brian Keane"
+    },
+    {
+      "id": "r5",
+      "kind": "voicemail",
+      "recordedAt": "2026-01-22T09:30",
+      "durationSec": 15,
+      "audioFile": "r5.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Derek",
+          "text": "Gabe, soy Derek."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Derek",
+          "text": "Travis me ofreció unas baterías nuevas."
+        },
+        {
+          "t": 3.9,
+          "speaker": "Derek",
+          "text": "Travis quedó en entregarlas en el mercado nocturno mañana por la noche."
+        },
+        {
+          "t": 5.8,
+          "speaker": "Derek",
+          "text": "Te llamo para confirmar."
+        },
+        {
+          "t": 7.4,
+          "speaker": "Derek",
+          "text": "Estoy comprando baterías para vender en invierno."
+        },
+        {
+          "t": 8.9,
+          "speaker": "Derek",
+          "text": "El precio de Travis es más barato que el del taller."
+        },
+        {
+          "t": 10.8,
+          "speaker": "Derek",
+          "text": "Me pareció raro, así que te llamo para preguntarte."
+        },
+        {
+          "t": 12.5,
+          "speaker": "Derek",
+          "text": "Por favor, devuélveme la llamada."
+        }
+      ],
+      "caller": "Derek",
+      "availableAfterQuestion": 10
+    }
+  ],
+  "files": {
+    "passcode": "1809",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "Registro puerta almacén 20 ene.pdf",
+        "type": "pdf",
+        "date": "2026-01-20",
+        "size": "84 KB",
+        "textBody": "REGISTRO DE LA PUERTA DEL ALMACÉN — 20 de enero de 2026\n20:15  ST-02  salida\n21:20  ST-03  entrada\n22:05  ST-03  salida",
+        "description": "Registro de horas de entrada y salida de las credenciales del personal el 20 de enero."
+      },
+      {
+        "id": "d2",
+        "name": "Recibo baterías 12 ene.pdf",
+        "type": "pdf",
+        "date": "2026-01-12",
+        "size": "96 KB",
+        "textBody": "RECIBO DE ENTREGA DE BATERÍAS\nFecha de entrega: 12 de enero de 2026\nLote de baterías: LP-26\nUnidades: 120\nTotal: $51,000\nEntregado por: Walt Brennan\nRecibido por: Gabe Thornton",
+        "description": "Recibo de entrega de baterías del 12 de enero."
+      },
+      {
+        "id": "d3",
+        "name": "Contrato de arrendamiento del local.pdf",
+        "type": "pdf",
+        "date": "2025-12-20",
+        "size": "120 KB",
+        "textBody": "CONTRATO DE ARRENDAMIENTO DEL LOCAL\nArrendador: Ron Beckett\nArrendatario: Gabe Thornton\nAlquiler: $6,000 por trimestre\nPlazo: 12 meses",
+        "description": "El contrato de arrendamiento del local del taller."
+      },
+      {
+        "id": "d4",
+        "name": "Lista de precios baterías invierno.txt",
+        "type": "text",
+        "date": "2026-01-19",
+        "size": "12 KB",
+        "textBody": "LISTA DE PRECIOS DE BATERÍAS DE INVIERNO\nBatería nueva de 48V: $600 c/u\nCambio de batería usada de 48V: $225 c/u\nPrecios sin cambios hasta fin de enero.",
+        "description": "La lista de precios de baterías de invierno del taller."
+      },
+      {
+        "id": "d5",
+        "name": "Libro de garantías.txt",
+        "type": "text",
+        "date": "2026-01-18",
+        "size": "9 KB",
+        "textBody": "LIBRO DE GARANTÍAS\nLas baterías nuevas tienen 12 meses de garantía.\nAnotar el número de cuadro al recibir una bici en garantía.\nLas bicis en espera de servicio de garantía van en la zona B.",
+        "description": "El libro de políticas de garantía del taller."
+      }
+    ]
+  },
+  "suspects": [
+    {
+      "id": "travis",
+      "name": "Travis Lowell",
+      "role": "Mecánico ayudante del taller",
+      "color": "#7BC95A",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "carl",
+      "name": "Carl Dixon",
+      "role": "Cliente que se quejó",
+      "color": "#C95A7B",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "marnie",
+      "name": "Marnie Sutter",
+      "role": "Comprador de baterías",
+      "color": "#B45AC9",
+      "symbol": "bag.fill"
+    },
+    {
+      "id": "brian",
+      "name": "Brian Keane",
+      "role": "Repartidor de baterías",
+      "color": "#C9A65A",
+      "symbol": "car.fill"
+    }
+  ],
+  "culpritId": "travis",
+  "ending": {
+    "truth": [
+      "El 12 de enero, el taller recibió 120 baterías del lote LP-26, registradas en el recibo de la app Archivos y en el correo del proveedor. En las semanas siguientes, Travis cambió las baterías nuevas por otras viejas y gastadas, y vendió las nuevas por su cuenta, sin registrarlas.",
+      "La noche del 20 de enero, Gabe tomó una foto dentro del taller cuando el reloj de pared marcaba las 20:47 y anotó un conteo de 97 baterías nuevas en el almacén, 23 menos de las 120 entregadas. Gabe salió del taller hacia el depósito del proveedor para cuadrar el conteo de baterías y olvidó su teléfono en el cajón del escritorio del taller.",
+      "La noche del 20 de enero, el registro de la puerta muestra la credencial ST-03 entrando al almacén a las 21:20 y saliendo a las 22:05. La cámara de la puerta del almacén grabó a una persona con un casco de rayas verdes y blancas sacando una batería a las 21:31, y la foto del escritorio del taller muestra la credencial ST-03 junto a ese casco.",
+      "Carl salió temprano del taller la noche del 20 de enero; la foto que envió Brian muestra el reloj de la terminal de autobuses a las 20:40. Marnie había pagado el depósito completo de $12,000 e hizo una videollamada con Gabe a las 20:00 de la noche del 20 de enero, mientras que Brian llegó a la puerta del taller a las 21:10 y la encontró cerrada por fuera.",
+      "El tablero del personal muestra la credencial ST-03 junto al nombre Travis Lowell, y el mensaje de Derek en el buzón de voz revela que Travis ofrecía baterías sin registrar y quedaba en entregarlas en el mercado nocturno. Gabe volvió a casa sano y salvo la mañana del 25 de enero.",
+      "Gracias por revisar este teléfono hasta el final. El timbre de la bicicleta de la pequeña Tess sigue colgado en la pared del taller, y esta mañana Gabe volvió a limpiarlo antes de abrir."
+    ],
+    "wrongVerdictNote": "Persona equivocada. Vuelve a comparar el registro de la puerta del almacén con el tablero del personal, y compara la hora del reloj en la foto que envió Brian con la hora de entrada de la credencial."
+  }
+}

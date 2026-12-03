@@ -1,0 +1,2072 @@
+{
+  "id": "cold-storage",
+  "title": "La Chambre froide en fin de saison",
+  "language": "fr",
+  "voices": {
+    "Ben Ortiz": {
+      "gender": "male"
+    },
+    "Daniel Hale": {
+      "gender": "male"
+    },
+    "Frank Moretti": {
+      "gender": "male"
+    },
+    "Holly Nakamura": {
+      "gender": "female"
+    },
+    "Megan": {
+      "gender": "female"
+    },
+    "Maman": {
+      "gender": "female"
+    }
+  },
+  "narrator": {
+    "name": "Claire Whitmore",
+    "role": "Enquêtrice d'assurance",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "title",
+      "text": "Seize mois plus tard",
+      "subtitle": "Le dossier du lot de crevettes de la chambre B est rouvert"
+    },
+    {
+      "type": "document",
+      "title": "Conclusions de l'expertise du sinistre",
+      "kind": "report",
+      "imageFile": "intro_findings.jpg",
+      "body": "CALDER MUTUAL INSURANCE – SERVICE D'EXPERTISE MARCHANDISES\nCONCLUSIONS DE L'EXPERTISE DU SINISTRE\nDate : 6 juin 2025\n\nAssuré : Northpoint Seafood Company.\nMarchandises : lot de crevettes surgelées stocké en chambre froide B, expédié le 13 novembre 2024.\n\nIncident : le 15 novembre 2024, l'acheteur a refusé de réceptionner le lot. Le relevé de température de l'équipe du soir du 12 novembre 2024 indique -18,2 °C à 23 h 00.\n\nPersonne de garde : M. Hale, magasinier, seul de garde pendant l'équipe du soir du 12 novembre 2024.\n\nConclusions : l'entrepôt s'est réchauffé pendant l'équipe du soir du 12 novembre 2024, la personne de garde n'ayant pas maintenu la température de stockage. La faute incombe à la personne de garde.\n\nPièces jointes au dossier : relevé de température de l'équipe du soir ; lettre de refus de l'acheteur ; sauvegarde du téléphone de M. Hale (saisi le 2 décembre 2024, non exploité). Téléphone restitué à l'intéressé à la clôture du dossier.",
+      "stamp": "DOSSIER CLOS"
+    },
+    {
+      "type": "text",
+      "text": "Ces conclusions ont coûté son emploi à M. Hale. Je suis Claire Whitmore, enquêtrice chez Calder Mutual Insurance, et ce matin on m'a chargée de rouvrir le dossier."
+    },
+    {
+      "type": "text",
+      "text": "Les conclusions le disent noir sur blanc : la sauvegarde du téléphone de M. Hale n'a jamais été exploitée. Je l'ai à peine survolée, et déjà la photo de l'écran de température de ce soir-là ne correspond pas au relevé."
+    },
+    {
+      "type": "text",
+      "text": "La police ne rouvrira pas l'affaire sans nouvelles preuves. J'ai besoin de la vérité, pas d'être rassurée."
+    },
+    {
+      "type": "text",
+      "text": "Je recoupe les dossiers papier au bureau de l'entrepôt. Extrayez les données du téléphone, une question à la fois."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Dans quel ordre dois-je les extraire ?",
+          "replies": [
+            "En suivant la chronologie de l'équipe du soir du 12 novembre 2024. Une question, un fait, lu exactement tel qu'il apparaît sur le téléphone."
+          ]
+        },
+        {
+          "text": "D'accord, posez une question à la fois.",
+          "replies": [
+            "Je vais suivre la chronologie de l'équipe du soir du 12 novembre 2024. Une question, un fait, lu exactement tel qu'il apparaît sur le téléphone."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Les bottes de M. Hale avaient la pointe déchirée, rafistolée avec un collier de serrage. Il a porté ces mêmes bottes pendant toute son équipe ce soir-là."
+    },
+    {
+      "type": "text",
+      "text": "La première tâche est simple : ouvrez l'app Photos et regardez la photo de l'écran de température prise le soir du 12 novembre 2024."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "Le téléphone est ouvert sur l'app Photos. La photo de l'écran de température du soir du 12 novembre 2024 est la plus récente du téléphone.",
+      "prompt": "Qu'affiche l'écran de température sur cette photo ?",
+      "accepted": [
+        "-22,5",
+        "-22.5",
+        "-22,5°C",
+        "-22,5 degrés",
+        "moins 22,5",
+        "moins 22,5 degrés",
+        "22,5 degrés sous zéro",
+        "moins vingt-deux virgule cinq",
+        "-22.5°C",
+        "-22.5 C",
+        "-22.5 degrees",
+        "-22.5 degrees C",
+        "-22.5 celsius",
+        "-22.5 degrees celsius",
+        "minus 22.5",
+        "minus 22.5 degrees",
+        "22.5 below zero",
+        "22.5 degrees below zero",
+        "minus 22 point 5",
+        "minus twenty-two point five"
+      ],
+      "nearMisses": [
+        {
+          "answer": "-18.2",
+          "reply": "Ce chiffre n'apparaît pas sur l'écran de la photo. Regardez le grand nombre au centre de l'écran."
+        },
+        {
+          "answer": "-22.4",
+          "reply": "Presque. Relisez la décimale affichée à l'écran."
+        }
+      ],
+      "correctReply": "Exact, l'écran de la photo affiche -22,5 degrés. Ce chiffre ne dit pas qui a modifié les relevés de l'entrepôt.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Consultez l'app Photos, la photo de l'écran de température du soir du 12 novembre 2024.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Ouvrez la photo de l'écran de température et zoomez sur le centre de l'image.",
+          "appId": "photos",
+          "itemId": "p01"
+        },
+        {
+          "level": 3,
+          "text": "Le grand nombre au centre de l'écran a 5 pour décimale.",
+          "appId": "photos",
+          "itemId": "p01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "J'ai la température affichée. La note de M. Hale mentionne un lot en chambre B.",
+      "prompt": "Quel code porte le lot de la chambre B ?",
+      "accepted": [
+        "TS-2409",
+        "TS2409",
+        "ts 2409",
+        "code TS-2409",
+        "lot TS-2409"
+      ],
+      "nearMisses": [
+        {
+          "answer": "TS-2403",
+          "reply": "C'est le lot de la chambre A. Trouvez celui de la chambre B."
+        }
+      ],
+      "correctReply": "Exact, le lot de la chambre B porte le code TS-2409. Ce code ne dit pas combien de cartons il reste.",
+      "unlocks": {
+        "apps": [
+          "calendar"
+        ],
+        "items": [
+          {
+            "id": "photos.p03",
+            "label": "Photo de l'étiquette de palette"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lisez les notes sur le comptage des cartons.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "Ouvrez la note de comptage des cartons du 12 novembre.",
+          "appId": "notes",
+          "itemId": "n2"
+        },
+        {
+          "level": 3,
+          "text": "Le code commence par TS et figure sur la ligne de la chambre B.",
+          "appId": "notes",
+          "itemId": "n2"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "mediaOnly": true,
+      "context": "Le calendrier indique une expédition du lot à l'acheteur le 13 novembre. Une photo d'étiquette de palette vient d'apparaître dans l'app Photos.",
+      "prompt": "Quel code de lot est imprimé sur l'étiquette de la palette de devant sur la photo ?",
+      "accepted": [
+        "TS-2311",
+        "TS2311",
+        "ts 2311",
+        "code TS-2311",
+        "lot TS-2311"
+      ],
+      "nearMisses": [
+        {
+          "answer": "TS-2409",
+          "reply": "C'est l'étiquette de la palette du fond. Lisez celle de la palette de devant."
+        }
+      ],
+      "correctReply": "Exact, l'étiquette de la palette de devant porte TS-2311. Ce code ne dit pas qui a collé l'étiquette.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Consultez l'app Photos, la photo de deux palettes dans l'entrepôt.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Ouvrez la photo de l'étiquette de palette et zoomez sur la palette de devant.",
+          "appId": "photos",
+          "itemId": "p03"
+        },
+        {
+          "level": 3,
+          "text": "Le code de l'étiquette de devant commence par TS-23.",
+          "appId": "photos",
+          "itemId": "p03"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "J'ai le code de lot de l'étiquette de devant. Le relevé bancaire indique le salaire de M. Hale et sa prime de nuit pour novembre.",
+      "prompt": "Combien font le salaire et la prime de nuit de novembre au total ?",
+      "accepted": [
+        "3800",
+        "3 800",
+        "$3,800",
+        "3800 $",
+        "3800 dollars",
+        "3,8k",
+        "trois mille huit cents",
+        "3,800",
+        "$3800",
+        "3.8k",
+        "3800 usd",
+        "thirty-eight hundred",
+        "three thousand eight hundred"
+      ],
+      "nearMisses": [
+        {
+          "answer": "3200",
+          "reply": "Ça, c'est le salaire. Ajoutez la prime de nuit."
+        },
+        {
+          "answer": "600",
+          "reply": "Ça, c'est la prime de nuit. Ajoutez le salaire."
+        }
+      ],
+      "correctReply": "Exact, salaire et prime font $3,800 au total. Ce montant ne dit pas qui a recollé l'étiquette.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Consultez le relevé bancaire et cherchez les virements de l'entreprise.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "La prime de nuit figure dans l'opération du 6 novembre.",
+          "appId": "bank",
+          "itemId": "t-allowance"
+        },
+        {
+          "level": 3,
+          "text": "Additionnez $3,200 et $600.",
+          "appId": "bank",
+          "itemId": "t-allowance"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "Salaire et prime sont additionnés. Dans le Dictaphone se trouve un message vocal de M. Moretti du soir du 12 novembre.",
+      "prompt": "À quelle heure, selon M. Moretti, l'alarme de la porte de l'entrepôt s'est-elle déclenchée ?",
+      "accepted": [
+        "21h40",
+        "21:40",
+        "2140",
+        "21 h 40",
+        "9h40",
+        "9:40",
+        "vingt et une heures quarante",
+        "dix heures moins vingt",
+        "9:40 pm",
+        "940 pm",
+        "940",
+        "9:40pm",
+        "9.40 pm",
+        "nine forty",
+        "nine forty pm",
+        "nine forty in the evening",
+        "9:40 in the evening",
+        "twenty to ten",
+        "twenty to ten pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "21h46",
+          "reply": "C'est l'heure d'enregistrement du message vocal. Écoutez l'heure à laquelle M. Moretti dit que l'alarme a sonné."
+        }
+      ],
+      "correctReply": "Exact, M. Moretti dit que l'alarme de la porte de l'entrepôt s'est déclenchée à 21 h 40. Cette heure ne dit pas qui se trouvait dans l'entrepôt.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Écoutez les messages vocaux dans le Dictaphone.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Ouvrez le message vocal de M. Moretti du soir du 12 novembre.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "L'heure de l'alarme est donnée dans la deuxième phrase du message.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "J'ai l'heure de l'alarme de la porte de l'entrepôt. Le mail du fournisseur donne le nombre de cartons du lot TS-2409 livrés, et la note de M. Hale le nombre de cartons comptés en chambre B.",
+      "prompt": "Combien de cartons manquent en chambre B ?",
+      "accepted": [
+        "54",
+        "54 cartons",
+        "cinquante-quatre",
+        "cinquante-quatre cartons",
+        "fifty-four",
+        "fifty-four cartons"
+      ],
+      "nearMisses": [
+        {
+          "answer": "1186",
+          "reply": "C'est le nombre compté. Soustrayez-le du nombre livré."
+        },
+        {
+          "answer": "1240",
+          "reply": "C'est le nombre livré. Soustrayez-en le nombre compté."
+        }
+      ],
+      "correctReply": "Exact, il manque 54 cartons en chambre B. Ce manque ne dit pas qui a pris les cartons.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lisez le mail du fournisseur et la note de comptage des cartons.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Le mail du fournisseur donne le nombre de cartons livrés. La note de comptage donne le nombre compté.",
+          "appId": "mail",
+          "itemId": "m1"
+        },
+        {
+          "level": 3,
+          "text": "Soustrayez 1186 de 1240.",
+          "appId": "mail",
+          "itemId": "m1"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "J'ai le nombre de cartons manquants. L'app Fichiers est ouverte, et son code est composé de deux éléments déjà présents sur le téléphone.",
+      "prompt": "Quel code d'appareil le relevé de température enregistre-t-il ?",
+      "accepted": [
+        "NL-07",
+        "NL07",
+        "nl 07",
+        "appareil NL-07",
+        "device NL-07"
+      ],
+      "nearMisses": [
+        {
+          "answer": "NL-09",
+          "reply": "C'est l'appareil de secours. Trouvez celui qui a enregistré les mesures du relevé."
+        }
+      ],
+      "correctReply": "Exact, le relevé de température enregistre le code d'appareil NL-07. Ce code ne dit pas à qui appartient l'appareil.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p12",
+            "label": "Photo du tableau d'inspection"
+          },
+          {
+            "id": "mail.m4",
+            "label": "Mail de la liste de présence à la formation"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Ouvrez l'app Fichiers. Le code se compose du numéro de maison dans le message de l'épouse de M. Hale et du jour de commémoration dans le Calendrier.",
+          "appId": "files"
+        },
+        {
+          "level": 2,
+          "text": "Ouvrez le relevé de température de la chambre B dans l'app Fichiers.",
+          "appId": "files",
+          "itemId": "d1"
+        },
+        {
+          "level": 3,
+          "text": "Le code d'appareil figure sur la première ligne du relevé et commence par NL-0.",
+          "appId": "files",
+          "itemId": "d1"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "Code de l'appareil ayant enregistré la température obtenu. La photo de la table d'inspection vient d'apparaître dans l'app Photos.",
+      "prompt": "Quel est l'objet situé juste à droite de l'imprimante d'étiquettes sur la photo ?",
+      "accepted": [
+        "tampon",
+        "tampon rouge",
+        "tampon d'inspection",
+        "cachet",
+        "cachet rouge",
+        "a stamp",
+        "stamp",
+        "a red stamp",
+        "red stamp",
+        "an inspection stamp"
+      ],
+      "nearMisses": [
+        {
+          "answer": "rouleau d'étiquettes",
+          "reply": "Le rouleau d'étiquettes est plus loin à droite. Regardez l'objet situé juste à droite de l'imprimante d'étiquettes."
+        },
+        {
+          "answer": "carnet",
+          "reply": "Le carnet est en bas de la photo. Regardez l'objet situé juste à droite de l'imprimante d'étiquettes."
+        },
+        {
+          "answer": "stylo",
+          "reply": "Le stylo est en bas de la photo. Regardez l'objet situé juste à droite de l'imprimante d'étiquettes."
+        }
+      ],
+      "correctReply": "Exact, l'objet situé juste à droite de l'imprimante d'étiquettes est un tampon. Cet objet ne dit pas qui l'a utilisé.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-kyle",
+            "label": "Messages du répartiteur"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Consultez l'app Photos, la photo de la table d'inspection.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Ouvrez la photo de la table d'inspection et repérez l'imprimante d'étiquettes.",
+          "appId": "photos",
+          "itemId": "p12"
+        },
+        {
+          "level": 3,
+          "text": "L'objet recherché a un manche en bois et se trouve juste à côté de l'imprimante d'étiquettes.",
+          "appId": "photos",
+          "itemId": "p12"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "mediaOnly": true,
+      "context": "Objet à côté de l'imprimante d'étiquettes identifié. La conversation du répartiteur est apparue, avec une photo jointe.",
+      "prompt": "Quelle heure indique l'horloge sur la photo envoyée par le répartiteur ?",
+      "accepted": [
+        "22h45",
+        "22:45",
+        "2245",
+        "10h45",
+        "10:45",
+        "22 h 45",
+        "onze heures moins le quart",
+        "23h moins le quart",
+        "10:45 pm",
+        "1045 pm",
+        "1045",
+        "10:45pm",
+        "10.45 pm",
+        "quarter to eleven",
+        "a quarter to eleven",
+        "quarter to eleven pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "22h47",
+          "reply": "C'est l'heure d'envoi du message. Regardez l'horloge sur la photo."
+        },
+        {
+          "answer": "21h40",
+          "reply": "C'est l'heure de l'alarme de la porte de l'entrepôt. Regardez l'horloge sur la photo envoyée par le répartiteur."
+        }
+      ],
+      "correctReply": "Exact, l'horloge sur la photo du répartiteur indique 22h45. Cette heure ne dit pas qui se trouvait dans l'entrepôt.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Vidéo de la caméra de l'entrepôt"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lisez la conversation du répartiteur dans Messages.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Ouvrez la photo jointe dans la conversation du répartiteur.",
+          "appId": "messages",
+          "itemId": "c-kyle"
+        },
+        {
+          "level": 3,
+          "text": "La grande aiguille pointe exactement sur le 9, la petite est près du 11.",
+          "appId": "messages",
+          "itemId": "c-kyle"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "mediaOnly": true,
+      "context": "Heure de l'horloge sur la photo du répartiteur obtenue. La vidéo de la caméra de l'entrepôt vient d'apparaître dans l'app Photos.",
+      "prompt": "Quel est l'horodatage au moment où la première personne apparaît dans la vidéo ?",
+      "accepted": [
+        "22h51",
+        "22:51",
+        "2251",
+        "22:51:02",
+        "10h51",
+        "10:51",
+        "22 h 51",
+        "22h51m02",
+        "10:51 pm",
+        "1051 pm",
+        "1051",
+        "10:51pm",
+        "10:51:02",
+        "10:51:02 pm",
+        "ten fifty-one",
+        "ten fifty one pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "22h50",
+          "reply": "C'est la minute où commence l'enregistrement. Continuez à regarder jusqu'à ce que quelqu'un entre dans le champ."
+        },
+        {
+          "answer": "22h45",
+          "reply": "C'est l'heure de l'horloge du poste de péage. Regardez l'horodatage de la vidéo."
+        }
+      ],
+      "correctReply": "Exact, la première personne apparaît à l'horodatage 22h51. Cette heure ne dit pas qui est cette personne.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "voiceMemos.r5",
+            "label": "Nouveau message vocal"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Consultez la vidéo de la caméra de l'entrepôt dans l'app Photos.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Ouvrez la vidéo de la caméra de l'entrepôt et regardez jusqu'à la fin de l'extrait.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "La personne apparaît à la cinquième seconde de l'extrait.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "Heure d'apparition de la personne dans la vidéo obtenue. Un nouveau message vocal vient d'apparaître dans Dictaphone.",
+      "prompt": "Le nouveau message vocal mentionne un lieu de rendez-vous pour une livraison. Où est-ce ?",
+      "accepted": [
+        "marché aux poissons",
+        "au marché aux poissons",
+        "marché aux poissons du quai 9",
+        "quai 9",
+        "quai neuf",
+        "marché aux poissons du pier 9",
+        "pier 9",
+        "criée",
+        "fish market",
+        "the fish market",
+        "at the fish market",
+        "pier 9 fish market",
+        "the pier 9 fish market",
+        "pier nine",
+        "pier nine fish market"
+      ],
+      "nearMisses": [
+        {
+          "answer": "entrepôt frigorifique",
+          "reply": "L'entrepôt frigorifique est un autre lieu. Réécoutez le message vocal pour trouver le lieu de rendez-vous de la livraison."
+        }
+      ],
+      "correctReply": "Exact, le message vocal mentionne le marché aux poissons du quai 9 comme lieu de rendez-vous pour la livraison. Ce lieu ne dit pas à qui appartient l'appareil NL-07.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p15",
+            "label": "Photo du tableau d'affectation"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Écoutez le nouveau message vocal dans Dictaphone.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Ouvrez le message vocal de Ben Ortiz.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        },
+        {
+          "level": 3,
+          "text": "Le lieu de rendez-vous de la livraison est indiqué dans la troisième phrase du message vocal.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "context": "Lieu de rendez-vous de la livraison obtenu. La photo du tableau d'affectation vient d'apparaître dans l'app Photos.",
+      "prompt": "À côté de quel nom le tableau d'affectation indique-t-il l'appareil NL-07 ?",
+      "accepted": [
+        "Gwen",
+        "Gwen Mercer",
+        "Mercer",
+        "Mme Mercer",
+        "Madame Mercer",
+        "Mlle Mercer",
+        "Ms Mercer",
+        "Ms. Mercer",
+        "Miss Mercer"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Holly Nakamura",
+          "reply": "C'est la ligne de l'appareil NL-05. Trouvez la ligne de l'appareil NL-07."
+        },
+        {
+          "answer": "Daniel Hale",
+          "reply": "C'est la ligne de l'appareil NL-03. Trouvez la ligne de l'appareil NL-07."
+        }
+      ],
+      "correctReply": "Exact, le tableau d'affectation indique l'appareil NL-07 à côté du nom Gwen. Ce nom complète la chaîne de faits du téléphone.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Consultez l'app Photos, la photo du tableau d'affectation des appareils.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Ouvrez la photo du tableau d'affectation et trouvez la ligne de l'appareil NL-07.",
+          "appId": "photos",
+          "itemId": "p15"
+        },
+        {
+          "level": 3,
+          "text": "La ligne de l'appareil NL-07 est la troisième rangée du tableau.",
+          "appId": "photos",
+          "itemId": "p15"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Incorrect. Réexaminez les faits du téléphone.",
+    "Ça ne correspond pas. Relisez l'élément que vous venez d'ouvrir.",
+    "Incorrect. Le fait recherché se trouve encore dans le téléphone.",
+    "Ça ne correspond pas. Vérifiez à nouveau les heures et les chiffres du téléphone."
+  ],
+  "finalePrompt": "Le téléphone contient assez de faits. D'après ces faits, qui a réétiqueté le lot ?",
+  "phone": {
+    "ownerName": "Daniel Hale",
+    "clock": "09:05",
+    "today": "2026-03-16",
+    "wallpaperColor": "#2E4A63",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#4A6B8A",
+        "symbol": "snowflake",
+        "caption": "Chambre froide B",
+        "imageFile": "p02.jpg"
+      },
+      "calendar": {
+        "year": 2024,
+        "month": 11,
+        "markedDays": [
+          9,
+          12,
+          13
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Messages",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "Aucun message pour l'instant",
+        "placeholderCaption": "Messages de Daniel",
+        "badgeCount": 2
+      },
+      {
+        "id": "photos",
+        "name": "Photos",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "Aucune photo pour l'instant",
+        "placeholderCaption": "Photos du téléphone",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notes",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aucune note pour l'instant",
+        "placeholderCaption": "Notes de Daniel",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Dictaphone",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aucun enregistrement pour l'instant",
+        "placeholderCaption": "Enregistrements et messages vocaux",
+        "badgeCount": 0
+      },
+      {
+        "id": "bank",
+        "name": "Banque",
+        "symbol": "building.columns.fill",
+        "color": "#007AFF",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aucune transaction pour l'instant",
+        "placeholderCaption": "Relevé de Daniel",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "Mail",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aucun e-mail pour l'instant",
+        "placeholderCaption": "E-mails de Daniel",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "Calendrier",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aucun événement pour l'instant",
+        "placeholderCaption": "Calendrier de Daniel",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "Fichiers",
+        "symbol": "folder.fill",
+        "color": "#8E8E93",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aucun fichier pour l'instant",
+        "placeholderCaption": "Fichiers protégés par code",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-megan",
+      "name": "Megan (épouse)",
+      "color": "#C97B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2024-11-06T07:12",
+          "text": "Chéri, la maison de Maman est au numéro 45 Wharf Lane. Allons la voir ce week-end."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-06T07:20",
+          "text": "Oui. Je suis de soir toute la semaine."
+        },
+        {
+          "from": "them",
+          "time": "2024-11-12T18:02",
+          "text": "Il reste 10 comprimés du médicament de Papa. Pense à en racheter."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-12T18:09",
+          "text": "Oui, je l'achète demain. Papa prend 2 comprimés par jour."
+        }
+      ]
+    },
+    {
+      "id": "c-mom",
+      "name": "Maman",
+      "color": "#A65AC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2024-11-09T08:00",
+          "text": "Daniel, c'est l'anniversaire de la mort de Papy aujourd'hui. Tu peux rentrer tôt ?"
+        },
+        {
+          "from": "me",
+          "time": "2024-11-09T08:10",
+          "text": "Je serai à la maison avant mon service, Maman, t'inquiète pas."
+        }
+      ]
+    },
+    {
+      "id": "c-gwen",
+      "name": "Gwen Mercer",
+      "color": "#5AC98A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2024-11-11T09:15",
+          "text": "Daniel, demain je vérifie la température de la chambre B à 21h00."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-11T09:22",
+          "text": "OK. Je laisserai le registre des températures sur le bureau."
+        },
+        {
+          "from": "them",
+          "time": "2024-11-12T19:00",
+          "text": "Ce soir je passe vérifier un peu plus tôt. Toi, continue à bosser comme d'hab."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-12T19:06",
+          "text": "OK. Note-le dans le registre pour moi quand t'as fini, s'il te plaît."
+        }
+      ]
+    },
+    {
+      "id": "c-curtis",
+      "name": "Curtis",
+      "color": "#C95A5A",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2024-11-11T20:14",
+          "text": "Daniel, demain je fais la tournée du soir. Empile les palettes en avance pour moi, stp."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-11T20:20",
+          "text": "Si j'empile en avance, la porte de l'entrepôt reste ouverte longtemps. Arrive juste à l'heure prévue."
+        },
+        {
+          "from": "them",
+          "time": "2024-11-11T20:25",
+          "text": "Je fais de longues distances, un peu de retard et je reste bloqué à l'entrée du port."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-11T20:31",
+          "text": "J'en empile une partie d'abord. Je ferai le reste quand tu arrives."
+        }
+      ]
+    },
+    {
+      "id": "c-frank",
+      "name": "Frank Moretti",
+      "color": "#5A7BC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2024-11-12T17:40",
+          "text": "Daniel, ce soir je suis en formation. Tu seras seul pour le service du soir."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-12T17:47",
+          "text": "Oui, chef. Je relèverai toutes les températures."
+        },
+        {
+          "from": "them",
+          "time": "2024-11-13T07:15",
+          "text": "Ce matin, un client a signalé un problème avec le lot. Laissez les registres tels quels."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-13T07:22",
+          "text": "Oui. Je ne toucherai à rien dans l'entrepôt."
+        }
+      ]
+    },
+    {
+      "id": "c-holly",
+      "name": "Holly Nakamura",
+      "color": "#C9B45A",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2024-11-12T16:30",
+          "text": "Daniel, j'ai terminé les papiers pour le lot de la chambre B."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-12T16:38",
+          "text": "OK. Revérifie le code du lot pour moi, stp."
+        },
+        {
+          "from": "them",
+          "time": "2024-11-12T16:44",
+          "text": "J'ai vérifié. Le code du lot correspond au bon de réception."
+        }
+      ]
+    },
+    {
+      "id": "c-group",
+      "name": "Entrepôt frigorifique Northpoint",
+      "color": "#5AC9B4",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2024-11-12T17:35",
+          "text": "Frank : Holly est rentrée chez elle à 17h30. Daniel est de l'équipe du soir ce soir."
+        },
+        {
+          "from": "them",
+          "time": "2024-11-12T20:05",
+          "text": "Curtis : J'empile des palettes dans la cour de l'entrepôt."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-12T20:12",
+          "text": "OK. Quand tu as fini, ferme la porte de l'entrepôt pour moi, s'il te plaît."
+        },
+        {
+          "from": "them",
+          "time": "2024-11-12T20:40",
+          "text": "Curtis : J'ai fini d'empiler, je pars pour la tournée du soir."
+        }
+      ]
+    },
+    {
+      "id": "c-kyle",
+      "name": "Kyle (répartiteur)",
+      "color": "#8A5AC9",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2024-11-11T15:40",
+          "text": "Daniel, le camion de Curtis fait la tournée du soir demain."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-11T15:47",
+          "text": "OK. Je dirai à Curtis d'arriver à l'heure comme convenu."
+        },
+        {
+          "from": "them",
+          "time": "2024-11-12T22:47",
+          "text": "Le camion de Curtis est passé au péage, j'ai pris une photo et je l'ai envoyée ici. Le péage est à 40 minutes de route de l'entrepôt.",
+          "imageFile": "chat01.jpg"
+        }
+      ],
+      "availableAfterQuestion": 8
+    }
+  ],
+  "photos": [
+    {
+      "id": "p15",
+      "fileName": "IMG_5101.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2024-11-04T09:00",
+      "location": "Bureau de l'entrepôt",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Tableau accroché au bureau",
+      "description": "Le tableau d'attribution des appareils comporte quatre lignes : Daniel Hale NL-03, Holly Nakamura NL-05, Gwen Mercer NL-07, Frank Moretti NL-09.",
+      "availableAfterQuestion": 11
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_5110.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2024-11-08T08:25",
+      "location": "Bureau de l'entrepôt",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Documents de livraison",
+      "description": "Le bon de réception est daté du 8 novembre 2024, livré par Gus Ferrell, réceptionné par Daniel Hale, marchandise reçue en totalité."
+    },
+    {
+      "id": "p17",
+      "fileName": "IMG_5118.HEIC",
+      "imageFile": "p17.jpg",
+      "takenAt": "2024-11-09T06:40",
+      "location": "Port",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Le port au matin",
+      "description": "Des bateaux de pêche amarrés le long des quais à l'aube, un port tranquille."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_5125.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2024-11-09T19:10",
+      "location": "Domicile de Daniel",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Dîner",
+      "description": "Un dîner de famille sur une table en bois : poulet rôti, purée de pommes de terre, haricots verts, une salade et une corbeille de petits pains."
+    },
+    {
+      "id": "p18",
+      "fileName": "IMG_5132.HEIC",
+      "imageFile": "p18.jpg",
+      "takenAt": "2024-11-10T08:00",
+      "location": "Bureau de l'entrepôt",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Registre de garde",
+      "description": "Le registre de garde consigne l'équipe du soir de 18h00 à 6h00 : vérification de la porte de l'entrepôt toutes les heures, relevé de la température dans le registre, et relève de l'équipe à 6h00."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_5140.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2024-11-10T10:15",
+      "location": "Entrepôt frigorifique",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Cartons dans l'entrepôt",
+      "description": "Des cartons blancs empilés en rangées dans l'entrepôt frigorifique."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_5148.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2024-11-10T17:20",
+      "location": "Cour de l'entrepôt",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Bottes dans la cour de l'entrepôt",
+      "description": "Des bottes de travail vertes déchirées, rafistolées avec un collier de serrage blanc."
+    },
+    {
+      "id": "p16",
+      "fileName": "IMG_5155.HEIC",
+      "imageFile": "p16.jpg",
+      "takenAt": "2024-11-11T12:00",
+      "location": "Cour de l'entrepôt",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Chat dans la cour de l'entrepôt",
+      "description": "Un chat allongé à côté de cartons dans la cour de l'entrepôt."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_5163.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2024-11-11T14:30",
+      "location": "Cour de l'entrepôt",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Chariot élévateur dans la cour de l'entrepôt",
+      "description": "Un chariot élévateur orange soulevant un carton dans la cour de l'entrepôt."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_5170.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2024-11-11T16:00",
+      "location": "Chambre froide B",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Palettes dans l'entrepôt frigorifique",
+      "description": "Trois palettes de cartons empilées dans la chambre froide B."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_5177.HEIC",
+      "imageFile": "p13.jpg",
+      "takenAt": "2024-11-11T18:20",
+      "location": "Entrepôt frigorifique",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Crevettes dans l'entrepôt frigorifique",
+      "description": "Gros plan sur des crevettes surgelées rose orangé."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_5184.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2024-11-12T09:10",
+      "location": "Chambre froide B",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Évaporateur dans l'entrepôt",
+      "description": "L'évaporateur de l'entrepôt, couvert de givre sur sa face inférieure."
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_5191.HEIC",
+      "imageFile": "p11.jpg",
+      "takenAt": "2024-11-12T13:30",
+      "location": "Chambre froide B",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Porte de l'entrepôt frigorifique",
+      "description": "Une porte d'entrepôt frigorifique gris clair, hermétiquement fermée."
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_5198.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2024-11-12T15:45",
+      "location": "Entrepôt frigorifique",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Transpalette",
+      "description": "Un transpalette manuel rouge soulevant une palette de cartons."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_5205.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2024-11-12T17:50",
+      "location": "Chambre froide B",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Palette dans l'entrepôt",
+      "description": "Deux palettes de cartons dans l'entrepôt frigorifique. L'étiquette de la palette avant porte l'inscription TS-2311, celle de la palette arrière porte TS-2409.",
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_5212.HEIC",
+      "imageFile": "p12.jpg",
+      "takenAt": "2024-11-12T18:20",
+      "location": "Table d'inspection",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Plan de travail",
+      "description": "Sur la table d'inspection se trouvent une imprimante d'étiquettes, un tampon manuel à manche en bois juste à droite de l'imprimante d'étiquettes, un rouleau d'étiquettes, un carnet et un stylo.",
+      "availableAfterQuestion": 7
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_5219.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2024-11-12T20:30",
+      "location": "Cour de l'entrepôt",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "L'entrepôt frigorifique le soir",
+      "description": "Le soir au quai de chargement de l'entrepôt frigorifique : un transpalette rouge et des cartons empilés, avec les lumières de l'entrepôt allumées en arrière-plan."
+    },
+    {
+      "id": "p01",
+      "fileName": "IMG_5226.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2024-11-12T22:47",
+      "location": "Chambre froide B",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Écran dans l'entrepôt frigorifique",
+      "description": "L'écran de température de la chambre froide B affiche -22,5 °C, avec une rangée de cartons en dessous."
+    }
+  ],
+  "videos": [
+    {
+      "id": "v02",
+      "fileName": "VID_2010.MOV",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2024-11-11T15:00",
+      "durationSec": 8,
+      "location": "Cour de l'entrepôt",
+      "caption": "Caméra de la cour de l'entrepôt",
+      "description": "La caméra de la cour de l'entrepôt filme de jour une personne chargeant des cartons dans un camion, horodatage 11 novembre 2024 15h00."
+    },
+    {
+      "id": "v01",
+      "fileName": "VID_2022.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2024-11-12T22:50",
+      "durationSec": 8,
+      "location": "Chambre froide B",
+      "caption": "Caméra de l'entrepôt frigorifique",
+      "description": "Caméra de l'entrepôt frigorifique, de nuit. La première image ne montre que la porte de l'entrepôt et des palettes de cartons. À l'horodatage 22:51:02, une personne portant une casquette blanche et un maillot jaune à rayures horizontales sort, un rouleau d'étiquettes à la main.",
+      "availableAfterQuestion": 9
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "À ne pas oublier",
+      "modifiedAt": "2024-11-03T08:00",
+      "body": "Code de l'app Fichiers : le numéro de la maison de Maman, puis le jour de commémoration de Papi.\nVérifier la porte de l'entrepôt toutes les heures.\nNoter la température dans le registre à la relève."
+    },
+    {
+      "id": "n2",
+      "title": "Comptage des cartons 12 novembre",
+      "modifiedAt": "2024-11-12T21:58",
+      "body": "Chambre B : lot TS-2409, 1186 cartons comptés.\nChambre A : lot TS-2403, 940 cartons comptés.\nComptage terminé à 21h58."
+    },
+    {
+      "id": "n3",
+      "title": "Horaire de dégivrage",
+      "modifiedAt": "2024-11-05T09:00",
+      "body": "L'évaporateur dégivre tous les soirs à 21h40.\nL'alarme de la porte de l'entrepôt sonne pendant le dégivrage.\nAprès le dégivrage, le noter dans le registre de garde."
+    },
+    {
+      "id": "n4",
+      "title": "Bottes",
+      "modifiedAt": "2024-11-10T17:30",
+      "body": "Bottes déchirées au bout.\nRafistolées avec un collier de serrage, ça tiendra jusqu'à la fin de la saison.\nAcheter des bottes neuves à la paie."
+    },
+    {
+      "id": "n5",
+      "title": "Médicaments de Papa",
+      "modifiedAt": "2024-11-03T09:00",
+      "body": "Acheté une boîte de 28 comprimés le 3 novembre.\nPapa prend 2 comprimés par jour, à partir du 4 novembre.\nIls durent jusqu'au 17 novembre."
+    },
+    {
+      "id": "n6",
+      "title": "Préparation de l'expédition",
+      "modifiedAt": "2024-11-12T17:00",
+      "body": "Le camion frigorifique de l'entreprise sert à expédier le lot de la chambre B.\nVérifier les scellés des cartons avant le chargement.\nPrendre des colliers de rechange."
+    },
+    {
+      "id": "n7",
+      "title": "Planning de travail",
+      "modifiedAt": "2024-11-06T08:00",
+      "body": "Daniel : équipe du soir en chambre B.\nCurtis : conduit le camion frigorifique selon les tournées.\nHolly : prépare les documents d'expédition."
+    },
+    {
+      "id": "n8",
+      "title": "Tâches",
+      "modifiedAt": "2024-11-07T20:00",
+      "body": "Cours de soutien du petit samedi après-midi.\nFaire des courses pour Maman.\nRéparer l'auvent du porche devant la maison."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Gus Ferrell",
+      "address": "gus@ferrellseafood.example",
+      "to": "Daniel Hale",
+      "subject": "Bon de réception du lot TS-2409",
+      "time": "2024-11-08T08:40",
+      "unread": false,
+      "body": "Bonjour Daniel,\nCe matin, j'ai livré 1240 cartons du lot TS-2409.\nTotal 62 000 $, l'entreprise a payé.\nGus Ferrell. Tél. (555) 013-8421.",
+      "attachments": [
+        {
+          "name": "bon_de_reception.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "from": "Acheteur",
+      "address": "purchasing@harborfoods.example",
+      "to": "Daniel Hale",
+      "subject": "Avis de refus de lot",
+      "time": "2024-11-15T09:00",
+      "unread": false,
+      "body": "Madame, Monsieur,\nLe lot livré le 13 novembre a été refusé.\nLe relevé de température indique -18,2 degrés à 23h00 le 12 novembre.\nVeuillez revoir votre procédure de stockage.",
+      "attachments": []
+    },
+    {
+      "id": "m3",
+      "from": "Calder Federal",
+      "address": "notices@calderfederal.example",
+      "to": "Daniel Hale",
+      "subject": "Avis de taux d'intérêt d'épargne",
+      "time": "2024-11-07T09:00",
+      "unread": false,
+      "body": "Cher client,\nCalder Federal annonce le taux d'intérêt d'épargne pour le terme de 6 mois.\nDétails au guichet.",
+      "attachments": []
+    },
+    {
+      "id": "m4",
+      "from": "Centre de formation professionnelle",
+      "address": "training@harborvocational.example",
+      "to": "Daniel Hale",
+      "subject": "Liste des participants à la formation du 12 novembre",
+      "time": "2024-11-13T08:00",
+      "unread": true,
+      "body": "Madame, Monsieur,\nLa liste des participants à la formation sécurité en entrepôt frigorifique du 12 novembre comprend Frank Moretti.\nLa formation s'est déroulée de 18h00 à 22h00 au centre.\nCentre de formation professionnelle.",
+      "attachments": [],
+      "availableAfterQuestion": 7
+    },
+    {
+      "id": "m5",
+      "from": "Northpoint Seafood Company",
+      "address": "hr@northpoint.example",
+      "to": "Daniel Hale",
+      "subject": "Avis d'enquête sur un lot",
+      "time": "2024-11-18T08:00",
+      "unread": false,
+      "body": "Au personnel de l'entrepôt frigorifique,\nL'entreprise enquête sur le lot refusé le 13 novembre.\nLe personnel doit conserver les registres et documents associés en l'état.",
+      "attachments": []
+    },
+    {
+      "id": "m6",
+      "from": "Calder Power & Light",
+      "address": "billing@calderpower.example",
+      "to": "Daniel Hale",
+      "subject": "Facture d'électricité de novembre",
+      "time": "2024-11-10T09:00",
+      "unread": false,
+      "body": "Cher client,\nLa facture d'électricité de novembre du foyer s'élève à 145 $.\nMerci de régler avant le 20 novembre.",
+      "attachments": []
+    }
+  ],
+  "bank": {
+    "bankName": "Calder Federal",
+    "accountName": "Daniel Hale",
+    "accountNumber": "7315",
+    "balance": 9640,
+    "transactions": [
+      {
+        "id": "t-paperwork",
+        "direction": "out",
+        "counterparty": "Frais de dossier",
+        "memo": "FRAIS DE DOSSIER",
+        "amount": 150,
+        "date": "2024-12-02",
+        "status": "completed"
+      },
+      {
+        "id": "t-fishsale",
+        "direction": "in",
+        "counterparty": "Client particulier",
+        "memo": "VENTE POISSON FUMÉ",
+        "amount": 250,
+        "date": "2024-11-20",
+        "status": "completed"
+      },
+      {
+        "id": "t-meds2",
+        "direction": "out",
+        "counterparty": "Pharmacie Fairview",
+        "memo": "MÉDICAMENTS PAPA",
+        "amount": 120,
+        "date": "2024-11-18",
+        "status": "completed"
+      },
+      {
+        "id": "t-reimburse",
+        "direction": "in",
+        "counterparty": "Northpoint Seafood Company",
+        "memo": "REMBOURSEMENT DE FRAIS",
+        "amount": 400,
+        "date": "2024-11-15",
+        "status": "completed"
+      },
+      {
+        "id": "t-declined",
+        "direction": "out",
+        "counterparty": "Retrait d'espèces",
+        "memo": "RETRAIT D'ESPÈCES",
+        "amount": 6500,
+        "date": "2024-11-13",
+        "status": "declined"
+      },
+      {
+        "id": "t-meal",
+        "direction": "out",
+        "counterparty": "Cantine de l'équipe de nuit",
+        "memo": "REPAS ÉQUIPE DE NUIT",
+        "amount": 30,
+        "date": "2024-11-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-water",
+        "direction": "out",
+        "counterparty": "Calder Water Works",
+        "memo": "FACTURE D'EAU",
+        "amount": 48,
+        "date": "2024-11-11",
+        "status": "completed"
+      },
+      {
+        "id": "t-repair",
+        "direction": "out",
+        "counterparty": "Atelier de réparation",
+        "memo": "RÉPARATION VOITURE",
+        "amount": 280,
+        "date": "2024-11-10",
+        "status": "completed"
+      },
+      {
+        "id": "t-megan",
+        "direction": "in",
+        "counterparty": "Megan Hale",
+        "memo": "VIREMENT DE MEGAN",
+        "amount": 650,
+        "date": "2024-11-09",
+        "status": "completed"
+      },
+      {
+        "id": "t-gas",
+        "direction": "out",
+        "counterparty": "Dockside Gas",
+        "memo": "ESSENCE",
+        "amount": 55,
+        "date": "2024-11-08",
+        "status": "completed"
+      },
+      {
+        "id": "t-tuition",
+        "direction": "out",
+        "counterparty": "École de l'enfant",
+        "memo": "FRAIS DE SCOLARITÉ",
+        "amount": 3800,
+        "date": "2024-11-07",
+        "status": "completed"
+      },
+      {
+        "id": "t-allowance",
+        "direction": "in",
+        "counterparty": "Northpoint Seafood Company",
+        "memo": "PRIME DE NUIT",
+        "amount": 600,
+        "date": "2024-11-06",
+        "status": "completed"
+      },
+      {
+        "id": "t-salary",
+        "direction": "in",
+        "counterparty": "Northpoint Seafood Company",
+        "memo": "SALAIRE D'OCTOBRE",
+        "amount": 3200,
+        "date": "2024-11-05",
+        "status": "completed"
+      },
+      {
+        "id": "t-meds",
+        "direction": "out",
+        "counterparty": "Pharmacie Fairview",
+        "memo": "MÉDICAMENTS POUR PAPA",
+        "amount": 120,
+        "date": "2024-11-03",
+        "status": "completed"
+      },
+      {
+        "id": "t-electric",
+        "direction": "out",
+        "counterparty": "Calder Power & Light",
+        "memo": "FACTURE D'ÉLECTRICITÉ D'OCTOBRE",
+        "amount": 145,
+        "date": "2024-11-02",
+        "status": "completed"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Acheter les médicaments de papa",
+      "start": "2024-11-03T09:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-11-03T09:30",
+      "location": "Pharmacie Fairview",
+      "note": "Boîte de 28 comprimés"
+    },
+    {
+      "id": "e2",
+      "title": "Salaire reçu",
+      "start": "2024-11-05T10:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-11-05T10:30",
+      "location": "Entreprise"
+    },
+    {
+      "id": "e3",
+      "title": "Réception de marchandise de Gus Ferrell",
+      "start": "2024-11-08T08:10",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-11-08T09:00",
+      "location": "Entrepôt frigorifique"
+    },
+    {
+      "id": "e4",
+      "title": "Anniversaire de la mort de grand-père",
+      "start": "2024-11-09",
+      "allDay": true,
+      "color": "#4A6B8A",
+      "location": "Chez maman"
+    },
+    {
+      "id": "e5",
+      "title": "Expédition lot 1",
+      "start": "2024-11-11T15:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-11-11T16:00",
+      "location": "Cour de l'entrepôt"
+    },
+    {
+      "id": "e6",
+      "title": "Service du soir chambre B",
+      "start": "2024-11-12T18:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-11-13T06:00",
+      "location": "Chambre froide B",
+      "note": "Seul de garde"
+    },
+    {
+      "id": "e7",
+      "title": "Expédier le lot TS-2409 à l'acheteur",
+      "start": "2024-11-13T06:30",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-11-13T07:30",
+      "location": "Cour de l'entrepôt"
+    },
+    {
+      "id": "e8",
+      "title": "Réunion d'inspection du lot",
+      "start": "2024-11-14T09:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-11-14T10:00",
+      "location": "Bureau de l'entrepôt"
+    },
+    {
+      "id": "e9",
+      "title": "Fin des médicaments de papa",
+      "start": "2024-11-17",
+      "allDay": true,
+      "color": "#4A6B8A",
+      "location": "Chez papa",
+      "note": "La boîte de 28 comprimés dure jusqu'à aujourd'hui"
+    },
+    {
+      "id": "e10",
+      "title": "Appel du client au sujet du lot",
+      "start": "2024-11-20T09:30",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-11-20T10:00",
+      "location": "Bureau de l'entrepôt"
+    },
+    {
+      "id": "e11",
+      "title": "Remettre le téléphone pour l'enquête",
+      "start": "2024-12-02T09:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-12-02T10:00",
+      "location": "Bureau de l'entrepôt"
+    },
+    {
+      "id": "e12",
+      "title": "Téléphone restitué",
+      "start": "2025-06-15T09:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2025-06-15T10:00",
+      "location": "Bureau de l'entrepôt",
+      "note": "Dossier classé"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r6",
+      "kind": "voicemail",
+      "recordedAt": "2024-11-09T07:40",
+      "durationSec": 16,
+      "audioFile": "r6.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Maman",
+          "text": "Daniel, c'est maman."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Maman",
+          "text": "C'est l'anniversaire de la mort de grand-père aujourd'hui."
+        },
+        {
+          "t": 3.8,
+          "speaker": "Maman",
+          "text": "Rentre tôt et viens dîner avec moi."
+        },
+        {
+          "t": 5.7,
+          "speaker": "Maman",
+          "text": "Je fais une chaudrée de poisson."
+        },
+        {
+          "t": 7.4,
+          "speaker": "Maman",
+          "text": "Ton père prend bien ses médicaments."
+        },
+        {
+          "t": 9.3,
+          "speaker": "Maman",
+          "text": "N'oublie pas d'amener le petit."
+        },
+        {
+          "t": 11.0,
+          "speaker": "Maman",
+          "text": "Il fait froid, mets une couche de plus."
+        },
+        {
+          "t": 13.0,
+          "speaker": "Maman",
+          "text": "Maman t'attend à la maison."
+        }
+      ],
+      "caller": "Maman"
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "recordedAt": "2024-11-10T16:05",
+      "durationSec": 22,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Megan",
+          "text": "Daniel, c'est Megan."
+        },
+        {
+          "t": 3.2,
+          "speaker": "Megan",
+          "text": "J'ai fait les courses pour ta mère."
+        },
+        {
+          "t": 5.8,
+          "speaker": "Megan",
+          "text": "Le petit a son soutien scolaire samedi après-midi."
+        },
+        {
+          "t": 8.2,
+          "speaker": "Megan",
+          "text": "Pendant ton service du soir, pense à manger."
+        },
+        {
+          "t": 11.2,
+          "speaker": "Megan",
+          "text": "Je t'ai laissé à dîner dans le frigo."
+        },
+        {
+          "t": 13.4,
+          "speaker": "Megan",
+          "text": "Les médicaments de papa sont presque finis."
+        },
+        {
+          "t": 16.2,
+          "speaker": "Megan",
+          "text": "Pense à lui en racheter."
+        },
+        {
+          "t": 18.8,
+          "speaker": "Megan",
+          "text": "Je t'attends demain matin à la maison."
+        }
+      ],
+      "caller": "Megan"
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "recordedAt": "2024-11-12T17:10",
+      "durationSec": 15,
+      "audioFile": "r4.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Holly Nakamura",
+          "text": "Daniel, c'est Holly."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Holly Nakamura",
+          "text": "J'ai terminé les papiers pour le lot de la chambre B."
+        },
+        {
+          "t": 4.0,
+          "speaker": "Holly Nakamura",
+          "text": "J'ai revérifié le code du lot."
+        },
+        {
+          "t": 5.7,
+          "speaker": "Holly Nakamura",
+          "text": "Le code du lot correspond au bon de réception."
+        },
+        {
+          "t": 7.2,
+          "speaker": "Holly Nakamura",
+          "text": "Je suis partie à cinq heures et demie."
+        },
+        {
+          "t": 8.7,
+          "speaker": "Holly Nakamura",
+          "text": "J'ai laissé les papiers sur le bureau de travail."
+        },
+        {
+          "t": 10.4,
+          "speaker": "Holly Nakamura",
+          "text": "Demain, je remettrai l'original à l'entreprise."
+        },
+        {
+          "t": 12.2,
+          "speaker": "Holly Nakamura",
+          "text": "Appelle-moi si tu as besoin de quoi que ce soit."
+        }
+      ],
+      "caller": "Holly Nakamura"
+    },
+    {
+      "id": "r1",
+      "kind": "memo",
+      "recordedAt": "2024-11-12T21:15",
+      "durationSec": 15,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.3,
+          "speaker": "Daniel Hale",
+          "text": "Finir de vérifier la porte de l'entrepôt à vingt et une heures."
+        },
+        {
+          "t": 2.3,
+          "speaker": "Daniel Hale",
+          "text": "Compter les cartons de la chambre B à vingt-deux heures."
+        },
+        {
+          "t": 4.3,
+          "speaker": "Daniel Hale",
+          "text": "L'évaporateur se dégivre à vingt et une heures quarante."
+        },
+        {
+          "t": 6.2,
+          "speaker": "Daniel Hale",
+          "text": "L'alarme de la porte de l'entrepôt sonne pendant le dégivrage."
+        },
+        {
+          "t": 8.0,
+          "speaker": "Daniel Hale",
+          "text": "Relève à six heures demain matin."
+        },
+        {
+          "t": 10.0,
+          "speaker": "Daniel Hale",
+          "text": "Le camion frigorifique part à six heures et demie du matin."
+        },
+        {
+          "t": 11.9,
+          "speaker": "Daniel Hale",
+          "text": "Noter la température dans le relevé avant de partir."
+        }
+      ],
+      "title": "Tâches de garde, soir du 12 novembre"
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "recordedAt": "2024-11-12T21:46",
+      "durationSec": 16,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Frank Moretti",
+          "text": "Daniel, c'est Frank."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Frank Moretti",
+          "text": "L'alarme de la porte de l'entrepôt a sonné à vingt et une heures quarante."
+        },
+        {
+          "t": 4.5,
+          "speaker": "Frank Moretti",
+          "text": "L'alarme sonne parce que l'évaporateur se dégivre."
+        },
+        {
+          "t": 6.4,
+          "speaker": "Frank Moretti",
+          "text": "Note-le dans le registre de garde pour moi, s'il te plaît."
+        },
+        {
+          "t": 8.3,
+          "speaker": "Frank Moretti",
+          "text": "Je suis à la formation."
+        },
+        {
+          "t": 9.9,
+          "speaker": "Frank Moretti",
+          "text": "Je serai de retour au bureau demain matin."
+        },
+        {
+          "t": 11.6,
+          "speaker": "Frank Moretti",
+          "text": "Laisse les registres tels quels, Daniel."
+        },
+        {
+          "t": 13.2,
+          "speaker": "Frank Moretti",
+          "text": "Appelle-moi s'il y a une urgence."
+        }
+      ],
+      "caller": "Frank Moretti"
+    },
+    {
+      "id": "r5",
+      "kind": "voicemail",
+      "recordedAt": "2024-11-20T09:30",
+      "durationSec": 25,
+      "audioFile": "r5.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Ben Ortiz",
+          "text": "Daniel, c'est Ben."
+        },
+        {
+          "t": 3.0,
+          "speaker": "Ben Ortiz",
+          "text": "Gwen m'a proposé quelques cartons de crevettes."
+        },
+        {
+          "t": 5.9,
+          "speaker": "Ben Ortiz",
+          "text": "Gwen a prévu de livrer au marché aux poissons du Pier 9 demain soir."
+        },
+        {
+          "t": 9.7,
+          "speaker": "Ben Ortiz",
+          "text": "Je rappellerai pour être sûr."
+        },
+        {
+          "t": 11.8,
+          "speaker": "Ben Ortiz",
+          "text": "J'achète des crevettes pour les revendre en fin de saison."
+        },
+        {
+          "t": 14.8,
+          "speaker": "Ben Ortiz",
+          "text": "Le prix de Gwen est moins cher que celui de l'entreprise."
+        },
+        {
+          "t": 18.6,
+          "speaker": "Ben Ortiz",
+          "text": "Ça m'a paru bizarre, alors je t'appelle pour te demander."
+        },
+        {
+          "t": 21.3,
+          "speaker": "Ben Ortiz",
+          "text": "Rappelle-moi, s'il te plaît."
+        }
+      ],
+      "caller": "Ben Ortiz",
+      "availableAfterQuestion": 10
+    }
+  ],
+  "files": {
+    "passcode": "4509",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "Relevé de température chambre B.pdf",
+        "type": "pdf",
+        "date": "2024-11-12",
+        "size": "92 KB",
+        "textBody": "RELEVÉ DE TEMPÉRATURE CHAMBRE B — 12 novembre 2024\nAppareil d'enregistrement : NL-07\nAppareil de secours : NL-09\n21h30  -22,4 degrés\n22h00  -22,6 degrés\n22h30  -22,4 degrés\n23h00  -18,2 degrés\n23h30  -22,6 degrés\n00h00  -22,4 degrés",
+        "description": "Relevé de température de la chambre B du 12 novembre."
+      },
+      {
+        "id": "d2",
+        "name": "Bon de réception lot 11-08.pdf",
+        "type": "pdf",
+        "date": "2024-11-08",
+        "size": "88 KB",
+        "textBody": "BON DE LIVRAISON\nDate de livraison : 8 novembre 2024\nLot : TS-2409\nCartons : 1240\nLivré par : Gus Ferrell\nReçu par : Daniel Hale",
+        "description": "Bon de livraison du 8 novembre."
+      },
+      {
+        "id": "d3",
+        "name": "Fiche de température service du soir.pdf",
+        "type": "pdf",
+        "date": "2024-11-12",
+        "size": "76 KB",
+        "textBody": "FICHE DE CONTRÔLE DE TEMPÉRATURE — SERVICE DU SOIR\nDate : 12 novembre 2024\nAppareil : NL-07\nTempérature relevée à 23h00 : -18,2 degrés\nSigné par : service du soir",
+        "description": "Fiche de contrôle de température du service du soir du 12 novembre."
+      },
+      {
+        "id": "d4",
+        "name": "Règlement entrepôt frigorifique.txt",
+        "type": "text",
+        "date": "2024-10-01",
+        "size": "14 KB",
+        "textBody": "RÈGLEMENT DE L'ENTREPÔT FRIGORIFIQUE\nL'évaporateur se dégivre à 21h40 tous les soirs.\nL'alarme de la porte de l'entrepôt sonne pendant le dégivrage.\nLe personnel de garde relève la température toutes les 30 minutes.",
+        "description": "Règles de fonctionnement de l'entrepôt frigorifique."
+      },
+      {
+        "id": "d5",
+        "name": "Tarifs fruits de mer.txt",
+        "type": "text",
+        "date": "2024-11-01",
+        "size": "11 KB",
+        "textBody": "TARIFS FRUITS DE MER\nCrevettes surgelées premier choix : $9.50 la livre\nCrevettes surgelées second choix : $7 la livre\nPrix inchangés jusqu'à fin novembre.",
+        "description": "La grille tarifaire des fruits de mer de l'entreprise."
+      }
+    ]
+  },
+  "suspects": [
+    {
+      "id": "gwen",
+      "name": "Gwen Mercer",
+      "role": "Inspectrice qualité",
+      "color": "#5AC98A",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "curtis",
+      "name": "Curtis Doyle",
+      "role": "Chauffeur de camion frigorifique",
+      "color": "#C95A5A",
+      "symbol": "car.fill"
+    },
+    {
+      "id": "frank",
+      "name": "Frank Moretti",
+      "role": "Chef d'entrepôt",
+      "color": "#5A7BC9",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "holly",
+      "name": "Holly Nakamura",
+      "role": "Employée administrative",
+      "color": "#C9B45A",
+      "symbol": "doc.fill"
+    }
+  ],
+  "culpritId": "gwen",
+  "ending": {
+    "truth": [
+      "Le 8 novembre 2024, l'entrepôt a reçu 1240 cartons du lot TS-2409, consignés dans le bon de réception de l'app Fichiers et dans le mail du fournisseur. Quelques jours plus tard, Gwen a collé l'étiquette TS-2409 sur des cartons de l'ancien lot TS-2311 afin de vendre les vrais cartons au noir.",
+      "Le soir du 12 novembre, M. Hale a compté 1186 cartons dans la chambre B, soit 54 de moins que les 1240 livrés. La photo de l'écran de température à 22h47 indique -22,5 degrés, alors que le relevé de température affiche -18,2 degrés à 23h00.",
+      "La nuit du 12 novembre, la caméra de l'entrepôt a filmé une personne en casquette blanche et chemise jaune à rayures horizontales emportant un rouleau d'étiquettes, horodaté à 22h51. La photo de la table d'inspection montre l'imprimante d'étiquettes et le tampon sur le bureau d'inspection.",
+      "Curtis est passé au péage à 22h45, à 40 minutes de route de l'entrepôt. M. Moretti était en formation le soir du 12 novembre d'après la liste du centre de formation, et Holly est partie à 17h30 d'après le message du groupe de l'entrepôt.",
+      "Le tableau d'affectation indique l'appareil NL-07 à côté du nom de Gwen, et le message vocal de Ben Ortiz montre que Gwen proposait des crevettes au noir, avec une livraison au marché aux poissons du Pier 9. L'ancien dossier est rouvert à la lumière de ces nouveaux éléments.",
+      "Merci d'avoir lu ce téléphone en entier. Les bottes de M. Hale, attachées avec des colliers de serrage, sont toujours dans un coin de la cour de l'entrepôt."
+    ],
+    "wrongVerdictNote": "Ce n'est pas la bonne personne. Comparez le relevé de température avec le tableau d'affectation des appareils, et l'heure de l'horloge du péage avec l'heure à laquelle la personne apparaît sur la vidéo."
+  }
+}

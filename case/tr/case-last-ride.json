@@ -1,0 +1,1785 @@
+{
+  "id": "last-ride",
+  "title": "Son Yolculuk",
+  "language": "tr",
+  "voices": {
+    "Caleb": {
+      "gender": "male"
+    },
+    "Anne": {
+      "gender": "female"
+    },
+    "Russ": {
+      "gender": "male"
+    }
+  },
+  "narrator": {
+    "name": "Theo Marsh",
+    "role": "Caleb'in küçük kardeşi",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "text",
+      "text": "Merhaba. Ben Theo, Caleb'in küçük kardeşi. Bana yardım etmeyi kabul ettiğin için teşekkür ederim."
+    },
+    {
+      "type": "text",
+      "text": "10 Ekim Cumartesi gecesi Caleb, Ashby Falls'un varoşlarında gece fotoğrafı çekmeye gitti ve bir daha dönmedi. O zamandan beri ona ulaşamıyorum."
+    },
+    {
+      "type": "image",
+      "color": "#2B3A35",
+      "symbol": "smartphone",
+      "caption": "Caleb'in telefonu, bir şelalenin yakınındaki otoparkın çakıllarında ters yatıyor; ekranın bir köşesi çatlak."
+    },
+    {
+      "type": "text",
+      "text": "Bu sabah telefonunu şelalenin yakınındaki bir otoparkta buldum. Şarjı var ve şifresi yok."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Polise haber verdin mi?",
+          "replies": [
+            "Verdim. Sadece iki gündür haber alınamayan bir yetişkin olduğunu, biraz beklememiz gerektiğini söylediler."
+          ]
+        },
+        {
+          "text": "Sık sık tek başına fotoğraf çekmeye gider mi?",
+          "replies": [
+            "Hep gider. Ama geç kalacaksa Anne'ye mutlaka mesaj atar. Bu sefer tek kelime yok."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Son birkaç gündür Caleb gergindi, cümlelerini yarıda kesiyordu. Bence bir şey biliyordu."
+    },
+    {
+      "type": "text",
+      "text": "Bu işlerde iyi değilim. Ama o telefonda neden ortadan kaybolduğunu açıklayan bir şey olmalı."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Telefonu göster.",
+          "replies": [
+            "Al. Sana her seferinde tek bir soru soracağım, o gece ne olduğunu birlikte çözeceğiz."
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "context": "Caleb'in Takvim'inde o gecenin çekimi kayıtlı. Oradan başlayalım.",
+      "prompt": "Caleb 10 Ekim Cumartesi gecesi çekim yapmak için nereye gitti?",
+      "accepted": [
+        "Larch Hill",
+        "Larch Hill bağları",
+        "Larch Hill üzüm bağları",
+        "Larch Hill bağı",
+        "bağlar",
+        "üzüm bağları",
+        "bağ",
+        "üzüm bağı",
+        "Larch Hill vineyards",
+        "Larch Hill vineyard",
+        "the vineyards",
+        "vineyards",
+        "the vineyard",
+        "vineyard"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Ashby Falls",
+          "reply": "Ashby Falls doğru, ama tam olarak neresi?"
+        },
+        {
+          "answer": "Ashby",
+          "reply": "Ashby Falls doğru, ama tam olarak neresi?"
+        }
+      ],
+      "correctReply": "Doğru, Larch Hill bağları. Sis çöktüğünde çekim için sık sık oraya gider.",
+      "unlocks": {
+        "apps": [
+          "photos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Caleb tüm çekimlerini Takvim'ine yazar. 10 Ekim Cumartesi gecesine bak.",
+          "appId": "calendar"
+        },
+        {
+          "level": 2,
+          "text": "10 Ekim'deki 19:00 – 22:00 etkinliği gece çekiminin yerini belirtiyor.",
+          "appId": "calendar",
+          "itemId": "e01"
+        },
+        {
+          "level": 3,
+          "text": "\"Night shoot\" etkinliğinde yer yazıyor: Larch Hill bağları, batı kapısı.",
+          "appId": "calendar",
+          "itemId": "e01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "O gecenin çekimi bir gezi değildi. Caleb bir müşteri için iş almıştı.",
+      "prompt": "Bu çekim kimin içindi?",
+      "accepted": [
+        "Hannah Brooks",
+        "Hannah",
+        "Brooks",
+        "Bayan Brooks",
+        "Bayan Hannah Brooks",
+        "Ms. Brooks",
+        "Miss Brooks",
+        "Ms Brooks"
+      ],
+      "nearMisses": [
+        {
+          "answer": "gelin",
+          "reply": "Evet, bir gelin. Adı ne?"
+        }
+      ],
+      "correctReply": "Hannah Brooks. Gece düğün çekimi, tam Caleb'in alacağı türden bir iş.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Biri Caleb'e düğün çekiminin saati ve kapora hakkında mesaj atmış.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Gelinle yazışmayı oku: bağlarda buluşmak için saat kararlaştırmışlar.",
+          "appId": "messages",
+          "itemId": "hannah"
+        },
+        {
+          "level": 3,
+          "text": "O gecenin düğün çekimi Hannah Brooks içindi.",
+          "appId": "messages",
+          "itemId": "hannah"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "context": "Telefonda bazı tuhaf sesli mesajlar var. Biri tehdit gibi.",
+      "prompt": "Caleb'den hafıza kartını silmesini isteyen sesli mesajı kim bırakmış?",
+      "accepted": [
+        "Russ Callaway",
+        "Russ",
+        "Callaway",
+        "Bay Callaway",
+        "Russell Callaway",
+        "Russell",
+        "Mr. Callaway",
+        "Mr Callaway"
+      ],
+      "nearMisses": [
+        {
+          "answer": "lodge sahibi",
+          "reply": "Rol doğru. Adı ne?"
+        }
+      ],
+      "correctReply": "Russ Callaway, Misthill Lodge'un sahibi. Kardeşimin hafıza kartı onu neden ilgilendirsin ki?",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "10 Ekim gecesi bırakılan sesli mesajları dinle.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "21:10'daki 42 saniyelik sesli mesaj. Arayan daha ilk cümlede adını söylüyor.",
+          "appId": "voiceMemos",
+          "itemId": "r1"
+        },
+        {
+          "level": 3,
+          "text": "Hafıza kartının silinmesini isteyen kişi, Misthill Lodge'un sahibi Russ Callaway.",
+          "appId": "voiceMemos",
+          "itemId": "r1"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "Caleb'in hesabında, birbirinden bir günden az arayla biri giren biri çıkan iki büyük tutar var.",
+      "prompt": "Caleb ne kadar parayı geri gönderdi?",
+      "accepted": [
+        "4000",
+        "4.000",
+        "$4,000",
+        "4k",
+        "4 bin",
+        "$4k",
+        "dört bin",
+        "4000 dolar",
+        "4.000 dolar",
+        "4000 usd",
+        "dört bin dolar",
+        "4,000",
+        "4.0k",
+        "four thousand",
+        "4000 dollars",
+        "4,000 dollars",
+        "four thousand dollars"
+      ],
+      "nearMisses": [
+        {
+          "answer": "4",
+          "reply": "Yaklaştın, 4 ne?"
+        }
+      ],
+      "correctReply": "Dört bin dolar. Biri onun susmasını satın almak istedi, Caleb de reddetti.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Banka uygulamasında 10 Ekim gecesindeki işlemlere bak.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "20:58'de bir yatırma, 21:31'de aynı kişiye bir transfer var.",
+          "appId": "bank",
+          "itemId": "t01"
+        },
+        {
+          "level": 3,
+          "text": "Russ Callaway'e 21:31'de yapılan, \"Not selling to you\" açıklamalı transfer, Caleb'in geri ödediği tutardır: $4,000.",
+          "appId": "bank",
+          "itemId": "t01"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "Parayı geri verdiğine göre, o fotoğraflarla ne yapmayı planlıyordu?",
+      "prompt": "Fotoğrafları kime göndermeyi planlıyordu?",
+      "accepted": [
+        "Nina Okafor",
+        "Nina",
+        "Okafor",
+        "Bayan Okafor",
+        "gazeteci Nina",
+        "muhabir Nina",
+        "Ms. Okafor",
+        "Ms Okafor",
+        "the journalist Nina",
+        "reporter Nina"
+      ],
+      "nearMisses": [
+        {
+          "answer": "gazeteci",
+          "reply": "Evet, bir gazeteci. Adı ne?"
+        },
+        {
+          "answer": "muhabir",
+          "reply": "Evet, bir gazeteci. Adı ne?"
+        }
+      ],
+      "correctReply": "Nina Okafor, Highland Courier'da muhabir. Caleb her şeyi kamuoyuna duyurmayı planlıyordu.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Caleb bir gazeteciyle e-posta yoluyla yazışıyordu.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "\"Re: Photos of the timber truck at Larch Hill\" e-postası fotoğrafları kimin beklediğini gösteriyor.",
+          "appId": "mail",
+          "itemId": "m2"
+        },
+        {
+          "level": 3,
+          "text": "Fotoğrafları bekleyen kişi, Highland Courier'dan gazeteci Nina Okafor.",
+          "appId": "messages",
+          "itemId": "nina"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "Caleb o gece Ashby Falls'ta kalmayı planlamıyordu. Eve dönmek için bilet almıştı.",
+      "prompt": "Caleb'in Kestrel City için ayırttığı otobüs saat kaçtaydı?",
+      "accepted": [
+        "23:30",
+        "2330",
+        "23.30",
+        "11:30",
+        "11.30",
+        "saat 23:30",
+        "onbir buçuk",
+        "yirmi üç otuz",
+        "23 30",
+        "11:30 pm",
+        "11:30pm",
+        "1130pm",
+        "1130 pm",
+        "11.30 pm",
+        "11:30 p.m.",
+        "half past eleven",
+        "11 30 pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "11",
+          "reply": "Yaklaştın, dakikasına kadar tam söyle."
+        },
+        {
+          "answer": "23:00",
+          "reply": "Yaklaştın, dakikasına kadar tam söyle."
+        },
+        {
+          "answer": "23",
+          "reply": "Yaklaştın, dakikasına kadar tam söyle."
+        },
+        {
+          "answer": "23:00",
+          "reply": "Yaklaştın, dakikasına kadar tam söyle."
+        },
+        {
+          "answer": "11:00",
+          "reply": "Yaklaştın, dakikasına kadar tam söyle."
+        },
+        {
+          "answer": "23",
+          "reply": "Yaklaştın, dakikasına kadar tam söyle."
+        }
+      ],
+      "correctReply": "Fernline Express'in 23:30 seferi. Ama o otobüse hiç binmedi.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": [
+          {
+            "id": "messages.dale",
+            "label": "Dale Whitaker ile yazışma"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Gelen kutusunda e-bileti ara.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Fernline Express'ten gelen e-postanın konu satırında kalkış saati yazıyor.",
+          "appId": "mail",
+          "itemId": "m3"
+        },
+        {
+          "level": 3,
+          "text": "Kestrel City'ye giden son otobüs 23:30'da kalkıyor.",
+          "appId": "mail",
+          "itemId": "m3"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "Kilitli klasörde, lodge'un arkasına doğru uzaktan çekilmiş yakınlaştırılmış bir fotoğraf var.",
+      "prompt": "Kilitli klasördeki yakınlaştırılmış fotoğrafa göre kamyon depoya ne taşıyor?",
+      "accepted": [
+        "kereste",
+        "odun",
+        "ahşap",
+        "çam",
+        "çam kerestesi",
+        "çam odunu",
+        "kaçak kereste",
+        "kaçak odun",
+        "kaçak çam",
+        "kaçak çam kerestesi",
+        "kütük",
+        "çam kütükleri",
+        "kaçak kütük",
+        "wood",
+        "timber",
+        "lumber",
+        "pine",
+        "pine wood",
+        "pine timber",
+        "illegal timber",
+        "illegal wood",
+        "illegal pine",
+        "illegal pine timber",
+        "illegal pine wood",
+        "logs",
+        "pine logs",
+        "illegal logs"
+      ],
+      "nearMisses": [
+        {
+          "answer": "ağaç",
+          "reply": "Yaklaştın, tam olarak ne?"
+        },
+        {
+          "answer": "ağaçlar",
+          "reply": "Yaklaştın, tam olarak ne?"
+        }
+      ],
+      "correctReply": "Kaçak kesilmiş çam. Caleb o gece tesadüfen bunu görüntüledi.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "\"Important files\" notu, Dosyalar klasörünün şifresinin neye dayandığını söylüyor.",
+          "appId": "notes",
+          "itemId": "n1"
+        },
+        {
+          "level": 2,
+          "text": "Takvim'de Anne'nin doğum günü 7 Nisan, yani şifre 0407 (ay + gün).",
+          "appId": "calendar",
+          "itemId": "e11"
+        },
+        {
+          "level": 3,
+          "text": "Yakınlaştırılmış IMG_4467 fotoğrafı, çam keresteyle yüklü bir kamyonun depoya geri geri girdiğini gösteriyor.",
+          "appId": "files",
+          "itemId": "d1"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "context": "22:45'te biri Caleb'le otoparkta buluşmayı ayarlamış. Kişileri tek tek eleyelim.",
+      "prompt": "Havalimanında olduğu için 22:45'te otoparkta bulunamayacak olan kadın kim?",
+      "accepted": [
+        "Vivian Shaw",
+        "Vivian",
+        "Viv",
+        "Shaw",
+        "Bayan Shaw",
+        "Ms. Shaw",
+        "Ms Shaw"
+      ],
+      "nearMisses": [],
+      "correctReply": "Vivian havalimanındaydı, biniş kartında saat açıkça görünüyor. O değildi.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.2251",
+            "label": "22:51'deki fotoğraf"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "O gece Ashby Falls'tan ayrılan biri var. Uçuş hakkında kimin mesaj attığına bak.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Vivian Shaw ile yazışmada 22:20'de bir biniş kartı fotoğrafı var.",
+          "appId": "messages",
+          "itemId": "vivian"
+        },
+        {
+          "level": 3,
+          "text": "22:45'te Vivian Shaw, Ashby Falls Regional Airport'taydı, dolayısıyla otoparkta olamazdı.",
+          "appId": "messages",
+          "itemId": "vivian"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "context": "Yeni bir fotoğraf belirdi, saat 22:51'de çekilmiş. Telefondaki son fotoğraf bu.",
+      "prompt": "22:51'deki son fotoğraf kimin aracını gösteriyor?",
+      "accepted": [
+        "Russ Callaway",
+        "Russ",
+        "Callaway",
+        "Bay Callaway",
+        "Misthill Lodge",
+        "Misthill",
+        "Mist Hill Lodge",
+        "Mist Hill",
+        "Lodge",
+        "Misthill Lodge'un kamyoneti",
+        "Mr. Callaway",
+        "the lodge",
+        "Misthill Lodge pickup"
+      ],
+      "nearMisses": [
+        {
+          "answer": "kamyon",
+          "reply": "Araç türü doğru. Ama kimin?"
+        },
+        {
+          "answer": "kamyonet",
+          "reply": "Araç türü doğru. Ama kimin?"
+        },
+        {
+          "answer": "pikap",
+          "reply": "Araç türü doğru. Ama kimin?"
+        }
+      ],
+      "correctReply": "Üzerinde Misthill Lodge logosu olan bir kamyonet. Russ Callaway'in aracı.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Telefondaki son fotoğraf 22:51'de çekilmiş.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Kamyonetin kapısındaki logoya yakından bak.",
+          "appId": "photos",
+          "itemId": "2251"
+        },
+        {
+          "level": 3,
+          "text": "Bir tepe ve sis perdesi logosu, Russ Callaway'in işlettiği Misthill Lodge'a ait.",
+          "appId": "photos",
+          "itemId": "2251"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Pek değil. Uygulamalara yeniden göz at.",
+    "Bu değil. İpucu telefonda başka bir yerde olabilir.",
+    "Uymuyor. Her şeyi bir kez daha oku.",
+    "Sanmıyorum. Zaman çizelgesini çapraz kontrol etmeyi dene."
+  ],
+  "finalePrompt": "Yeter. Bunun arkasındaki kişinin adını koyma zamanı.",
+  "phone": {
+    "ownerName": "Caleb",
+    "clock": "22:58",
+    "wallpaperColor": "#141A24",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#33463C",
+        "symbol": "mountain.2.fill",
+        "caption": "Sis çökerken Larch Hill bağları; Caleb'in widget arka planı yaptığı bir fotoğraf"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 10,
+        "markedDays": [
+          10
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Mesajlar",
+        "symbol": "message.fill",
+        "color": "#2F7BF6",
+        "unlockedAtStart": true,
+        "emptyMessage": "Mesaj yok",
+        "placeholderCaption": "Caleb'in telefonundaki yazışmalar",
+        "badgeCount": 2
+      },
+      {
+        "id": "photos",
+        "name": "Fotoğraflar",
+        "symbol": "photo.fill",
+        "color": "#F2C94C",
+        "unlockedAtStart": false,
+        "emptyMessage": "Henüz fotoğraf yok",
+        "placeholderCaption": "Ashby Falls'tan gece fotoğrafları arşivi",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notlar",
+        "symbol": "note.text",
+        "color": "#E8B931",
+        "unlockedAtStart": true,
+        "emptyMessage": "Not yok",
+        "placeholderCaption": "Caleb'in iş defteri",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Sesli Notlar",
+        "symbol": "mic.fill",
+        "color": "#F0544F",
+        "unlockedAtStart": false,
+        "emptyMessage": "Kayıt yok",
+        "placeholderCaption": "Sesli mesajlar ve ses kayıtları",
+        "badgeCount": 0
+      },
+      {
+        "id": "bank",
+        "name": "Banka",
+        "symbol": "building.columns.fill",
+        "color": "#D8B56A",
+        "unlockedAtStart": false,
+        "emptyMessage": "İşlem yok",
+        "placeholderCaption": "Hesap ve işlem geçmişi",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "Mail",
+        "symbol": "envelope.fill",
+        "color": "#3D9BF0",
+        "unlockedAtStart": false,
+        "emptyMessage": "Mail yok",
+        "placeholderCaption": "Caleb'in gelen kutusu",
+        "badgeCount": 3
+      },
+      {
+        "id": "calendar",
+        "name": "Takvim",
+        "symbol": "calendar",
+        "color": "#E5484D",
+        "unlockedAtStart": true,
+        "emptyMessage": "Etkinlik yok",
+        "placeholderCaption": "Ekim randevuları",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "Dosyalar",
+        "symbol": "folder.fill",
+        "color": "#4FA3F7",
+        "unlockedAtStart": false,
+        "emptyMessage": "Klasör boş",
+        "placeholderCaption": "Kilitli belgeler klasörü",
+        "badgeCount": 0
+      }
+    ],
+    "today": "2026-10-10"
+  },
+  "messages": [
+    {
+      "id": "dale",
+      "name": "Dale Whitaker",
+      "color": "#7A5AF8",
+      "unread": true,
+      "availableAfterQuestion": 6,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-10-09T20:15",
+          "text": "Merhaba Caleb, ben Dale, yarın akşamki 23:30 Fernline otobüsünün şoförüyüm. Şirket yalnız seyahat ettiğinizi, A07 numaralı koltukta oturacağınızı teyit etmemi istedi, doğru mu?"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-09T20:22",
+          "text": "Doğru, yalnızım, koltuk A07. Epey büyük bir kamera çantam var."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-09T20:24",
+          "text": "Sorun değil, bagajda yer ayırırım."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T22:40",
+          "text": "Otobüs 23:30'da Fernline Station'dan kalkıyor, lütfen 15 dakika erken gelin."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T22:47",
+          "text": "Az önce şelaledeki otoparkın önünden geçtim, farları kapalı bir kamyonet park halindeydi, kapısında tepe ve sis logosu vardı. Orada mısınız?"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T22:56",
+          "text": "Caleb, sana telefonla ulaşamıyorum. Otobüse yetişebilecek misin?"
+        }
+      ]
+    },
+    {
+      "id": "hannah",
+      "name": "Hannah Brooks",
+      "color": "#D9467A",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-10-02T10:00",
+          "text": "Merhaba Caleb, ben Hannah. Larch Hill bağlarında gece düğün çekimi için rezervasyon yaptırmak istiyorum, 10 Ekim Cumartesi gecesi, uygun mu?"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-02T10:30",
+          "text": "Tabii. %30 kapora alıyorum, kalanı fotoğrafları teslim ederken ödenir."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-05T14:12",
+          "text": "Kaporayı göndermekte biraz gecikeceğim, bu hafta çok yoğun geçti."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-08T10:02",
+          "text": "Kaporayı gönderdim. Giymeyi düşündüğüm elbise burada.",
+          "image": {
+            "color": "#4A3440",
+            "symbol": "tshirt.fill",
+            "caption": "Bir otel odasında askıda asılı duran uzun kollu beyaz dantelli gelinlik fotoğrafı"
+          }
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T18:50",
+          "text": "Bağlardayız, sen geldin mi?"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-10T19:02",
+          "text": "Buradayım, tepenin batı kenarında ışıkları kuruyorum."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T22:02",
+          "text": "Çok teşekkür ederim! Kalan ödemeyi sonra göndereceğim 🙏"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-10T22:31",
+          "text": "Tamam. Fotoğrafları önümüzdeki hafta mail ile göndereceğim. Bu gece Kestrel City'ye dönüyorum."
+        }
+      ]
+    },
+    {
+      "id": "vivian",
+      "name": "Vivian Shaw",
+      "color": "#2BA889",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-10-03T19:20",
+          "text": "Gri yün ceketim hâlâ sende mi? Gitmeden önce ona ihtiyacım var."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-03T19:45",
+          "text": "Bende. Ne zaman almaya geleceksin?"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-04T08:02",
+          "text": "Boş ver, bir arkadaşıma aldırırım. Bir daha görüşmesek daha iyi."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-10T18:30",
+          "text": "Gerçekten Port Calder'a gidiyor musun?"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T18:41",
+          "text": "Evet, bu gece uçuşum var. Orada yeni bir iş."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T22:20",
+          "image": {
+            "color": "#2E3A4F",
+            "symbol": "airplane.departure",
+            "caption": "Vivian Shaw'ın biniş kartı: Ashby Falls Regional → Port Calder, kapı 3, biniş saati 22:20, 10 Ekim 2026"
+          }
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T22:21",
+          "text": "Uçaktayım. Kendine iyi bak."
+        }
+      ]
+    },
+    {
+      "id": "russ",
+      "name": "Russ Callaway",
+      "color": "#C9822B",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-10-08T09:12",
+          "text": "Merhaba Caleb. Ben Russ, Misthill Lodge'un sahibi. Bir tanıtım fotoğrafı seti lazım, çeker misiniz?"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-08T09:40",
+          "text": "Merhaba. Cumartesi gecesi bağlarda bir düğün çekimim var, sonra doğrudan Kestrel City'ye döneceğim."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T21:05",
+          "text": "Bu gece benim yerin arkasındaki bağlarda çekim yapıyorsun, değil mi? Telefoto lensin gerçekten uzunmuş."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T21:12",
+          "text": "Sana az önce bir mesaj bıraktım. Dinle."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-10T21:32",
+          "text": "Parayı geri gönderdim. Fotoğrafları satmıyorum."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T22:05",
+          "text": "Çok inatçısın. Beni 22:45'te şelaledeki otoparkta bul. Kartı ver, hesabı kapatalım."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-10T22:09",
+          "text": "Otobüse yetişmem için sadece 15 dakikam var."
+        }
+      ]
+    },
+    {
+      "id": "nina",
+      "name": "Nina Okafor",
+      "color": "#3D7FD9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "me",
+          "time": "2026-10-09T16:20",
+          "text": "Nina, ben fotoğrafçı Caleb. Larch Hill'deki kereste hakkında ilginizi çekeceğini düşündüğüm bazı fotoğraflarım var."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-09T16:45",
+          "text": "Mailini okudum. Haber merkezinin adresine gönder, orijinalleri kısa mesajla gönderme."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-10T21:40",
+          "text": "Bu gece Kestrel City'ye dönüyorum, Pazartesi orijinal hafıza kartını haber merkezine getireceğim."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T21:48",
+          "text": "Tamam. Dikkatli ol Caleb. Bir şey olursa hemen ara beni."
+        }
+      ]
+    },
+    {
+      "id": "fernlineCoach",
+      "name": "Fernline Express",
+      "color": "#5B6B7F",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-10-06T15:02",
+          "text": "FERNLINE EXPRESS: Yolcu CALEB MARSH, 10 Ekim 2026 saat 23:30 için Ashby Falls - Kestrel City bileti aldı, koltuk A07. Bilet kodu FE-231010."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T20:00",
+          "text": "FERNLINE EXPRESS: Otobüs 23:30'da Alder Street 12 numaradaki Fernline Station'dan kalkar. Lütfen 15 dakika erken gelin."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-10T20:05",
+          "text": "Tamam"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T20:06",
+          "text": "Bu otomatik bir mesajdır, lütfen yanıtlamayın."
+        }
+      ]
+    },
+    {
+      "id": "me",
+      "name": "Anne",
+      "color": "#B4513F",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-10-01T07:30",
+          "text": "Kahvaltı yaptın mı? Ashby Falls bu aralar soğuk, sıkı giyinmeyi unutma."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-01T12:10",
+          "text": "Yedim anne. İyiyim."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-07T20:00",
+          "text": "Gelecek ay dedenin ölüm yıldönümü, aile yemeği yapacağız. Bir gün erken eve gelmeye çalış, olur mu? Theo'ya söyledim ama hep erteliyor, sen ağabeysin, benim yerime ona hatırlat. Bir de sürekli geç saatlere kadar fotoğraf çekip uyuma, gözlerin zaten bozuluyor. Uzak bir yere gidersen bana yaz da içim rahat etsin, duydun mu?"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-07T20:15",
+          "text": "Evet, hatırlıyorum. Cumartesi çekiminden sonra doğrudan Kestrel City'ye döneceğim."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T17:00",
+          "text": "Döndüğünde bana yaz, tamam mı."
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "p01",
+      "fileName": "IMG_4310.HEIC",
+      "takenAt": "2026-10-01T06:12",
+      "location": "Pinewater Gölü, Ashby Falls",
+      "color": "#2F4A5A",
+      "symbol": "water.waves",
+      "caption": "Göl üzerinde sabah sisi",
+      "description": "İnce bir sisle kaplı göl yüzeyi, suya yansıyan bir sıra çam ağacı, iskeleye bağlı küçük bir tahta tekne."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_4318.HEIC",
+      "takenAt": "2026-10-03T07:40",
+      "location": "Ashby Falls Çiftçi Pazarı",
+      "color": "#5A3E2F",
+      "symbol": "cup.and.saucer.fill",
+      "caption": "Pazarda kahve",
+      "description": "Bir piknik masasında sıcak latte dolu kâğıt bardak, arkada sabah sebze meyve tezgâhları."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_4322.HEIC",
+      "takenAt": "2026-10-03T16:20",
+      "color": "#3B3B48",
+      "symbol": "camera.fill",
+      "caption": "Yeni kiralanan telefoto lens",
+      "description": "Ahşap bir masada 70–200 mm telefoto lens, yanında kılıfı ve kiralama sözleşmesi."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_4323.HEIC",
+      "takenAt": "2026-10-03T16:25",
+      "location": "Ashby Falls",
+      "color": "#44403A",
+      "symbol": "doc.text.fill",
+      "caption": "Lens kiralama sözleşmesi",
+      "description": "Ashby Lens Rental'dan telefoto lens kiralama sözleşmesinin ilk sayfası, iade tarihi 12 Ekim."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_4340.HEIC",
+      "takenAt": "2026-10-05T10:05",
+      "location": "Larch Hill bağları",
+      "color": "#33463C",
+      "symbol": "leaf.fill",
+      "caption": "Bağlarda keşif",
+      "description": "Yamaç boyunca uzanan asma sıraları; uzakta bir çam dizisinin ardında büyük bir deponun teneke çatısı."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_4341.HEIC",
+      "takenAt": "2026-10-05T10:30",
+      "location": "Larch Hill bağları",
+      "color": "#2E3B33",
+      "symbol": "map.fill",
+      "caption": "Planlanan çekim açısı",
+      "description": "Tepenin batı kenarından görünüm; ışıkların yerleştirileceği yer ve ay doğuşunun yönü işaretlenmiş."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_4344.HEIC",
+      "takenAt": "2026-10-05T11:00",
+      "location": "Misthill Lodge, Larch Hill",
+      "color": "#3A2F2A",
+      "symbol": "house.fill",
+      "caption": "Misthill Lodge kapısı",
+      "description": "Misthill Lodge'un ahşap kapısı, üzerinde tepe ve sis işaretli bir tabela; arkasında depoya giden bir toprak yol."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_4360.HEIC",
+      "takenAt": "2026-10-08T14:00",
+      "color": "#4A3A2A",
+      "symbol": "person.2.fill",
+      "caption": "Hannah'a gönderilen örnek fotoğraf",
+      "description": "Hannah'nın bir stil seçebilmesi için, alacakaranlıkta bağların arasında duran bir çiftin örnek fotoğrafı."
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_4362.HEIC",
+      "takenAt": "2026-10-08T14:05",
+      "location": "Ashby Falls",
+      "color": "#3E3550",
+      "symbol": "sparkles",
+      "caption": "LED ışıkları test ediyorum",
+      "description": "Misafirhane avlusunda test için kurulmuş iki LED ışık, duvara sıcak bir ışık düşüyor."
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_4371.HEIC",
+      "takenAt": "2026-10-09T17:30",
+      "location": "Fernline İstasyonu, Ashby Falls",
+      "color": "#2F3E4F",
+      "symbol": "bus.fill",
+      "caption": "İstasyondaki sefer tarifesi",
+      "description": "Fernline Station'daki sefer tarifesi panosu; 23:30 Ashby Falls – Kestrel City seferi kırmızı kalemle daire içine alınmış."
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_4372.HEIC",
+      "takenAt": "2026-10-09T18:10",
+      "location": "Ashby Falls",
+      "color": "#3A3A3A",
+      "symbol": "ticket.fill",
+      "caption": "Son otobüsün bileti",
+      "description": "Basılı Fernline Express bileti: Ashby Falls → Kestrel City, 10 Ekim saat 23:30, koltuk A07.",
+      "imageFile": "IMG_4372.jpg"
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_4401.HEIC",
+      "takenAt": "2026-10-10T19:05",
+      "location": "Larch Hill bağları",
+      "color": "#2C3A2E",
+      "symbol": "moon.stars.fill",
+      "caption": "Bağda ışıkları kuruyorum",
+      "description": "Bağların üzerinde yeni doğmuş ay; iki LED ışık asma sıralarının kenarına şimdiden kurulmuş."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_4430.HEIC",
+      "takenAt": "2026-10-10T19:48",
+      "location": "Larch Hill bağları",
+      "color": "#3A2E3A",
+      "symbol": "heart.fill",
+      "caption": "Ay ışığında gelin ve damat",
+      "description": "Hannah Brooks ve damat, iki asma sırasının arasında duruyor; ışık soldan geliyor."
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_4467.HEIC",
+      "takenAt": "2026-10-10T20:37",
+      "location": "Larch Hill bağları",
+      "color": "#2A3340",
+      "symbol": "truck.box.fill",
+      "caption": "Kadrajın kenarındaki kamyon",
+      "description": "Telefoto objektifle çekilmiş gece fotoğrafı: kadrajın sağ kenarında, brandayla örtülü bir kamyon farsız şekilde localın arkasındaki depoya doğru ilerliyor.",
+      "imageFile": "IMG_4467.jpg"
+    },
+    {
+      "id": "p15",
+      "fileName": "IMG_4469.HEIC",
+      "takenAt": "2026-10-10T20:41",
+      "location": "Larch Hill bağları",
+      "color": "#2A2F3A",
+      "symbol": "viewfinder",
+      "caption": "Depo kapısının yeniden çekimi",
+      "description": "Localın arkasındaki depo kapısı aralık, içeride bir el feneri ışığı var; fotoğraf hafif titrek."
+    },
+    {
+      "id": "p16",
+      "fileName": "IMG_4475.PNG",
+      "takenAt": "2026-10-10T21:20",
+      "color": "#3A3030",
+      "symbol": "phone.down.fill",
+      "caption": "Cevapsız aramaların ekran görüntüsü",
+      "description": "Ekran görüntüsü: 21:08 ile 21:10 arasında \"Russ Callaway – 3 cevapsız arama\"."
+    },
+    {
+      "id": "p17",
+      "fileName": "IMG_4478.HEIC",
+      "takenAt": "2026-10-10T22:38",
+      "location": "Şelale Yolu, Ashby Falls",
+      "color": "#23303A",
+      "symbol": "road.lanes",
+      "caption": "Şelaleye inen yol",
+      "description": "Şelalenin yanındaki otoparka inen karanlık, dik bir yol; uzakta yalnızca tek bir sarı sokak lambası var."
+    },
+    {
+      "id": "2251",
+      "fileName": "IMG_4480.HEIC",
+      "takenAt": "2026-10-10T22:51",
+      "location": "Şelale otoparkı, Ashby Falls",
+      "color": "#2B2B33",
+      "symbol": "car.side.fill",
+      "caption": "Gecedeki pikap",
+      "description": "Geceleyin aceleyle çekilmiş bulanık bir fotoğraf: kapısında Misthill Lodge'un tepe ve sis logosu olan koyu renkli bir pikap; farlar doğrudan objektife parlıyor.",
+      "availableAfterQuestion": 8,
+      "imageFile": "IMG_4480.jpg"
+    }
+  ],
+  "videos": [
+    {
+      "id": "v01",
+      "fileName": "IMG_4468.MOV",
+      "videoFile": "IMG_4468.mp4",
+      "posterFile": "IMG_4468_poster.jpg",
+      "recordedAt": "2026-10-10T20:39",
+      "durationSec": 6,
+      "location": "Larch Hill bağları",
+      "caption": "Kamyonun depoya girişini çekiyorum",
+      "description": "6 saniyelik telefoto video: brandayla örtülü kamyon, farsız şekilde bağların arasından \"WAREHOUSE · MISTHILL LODGE\" yazan tabelalı bir depoya doğru ilerliyor.",
+      "color": "#2A3340",
+      "symbol": "video.fill"
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Önemli dosyalar",
+      "modifiedAt": "2026-10-09T23:10",
+      "body": "Orijinal fotoğrafları Dosyalar klasörüne taşıdım ve kilitledim.\nŞifre Anne'nin doğum günü (ay + gün).\n\n- Buluta kaydetme\n- İkinci kopya: kamera çantasındaki 3 numaralı hafıza kartı"
+    },
+    {
+      "id": "n2",
+      "title": "",
+      "modifiedAt": "2026-10-10T20:45",
+      "body": "Kamyon saat 20:37'de farsız şekilde Misthill Lodge'un arkasındaki depoya doğru gitti.\nPlaka brandanın altında kalmış.\nNina'ya sor, henüz kimse ihbar etmiş mi."
+    },
+    {
+      "id": "n3",
+      "title": "Hannah Brooks düğün çekimi programı",
+      "modifiedAt": "2026-10-08T21:00",
+      "body": "Cumartesi, 10 Ekim, 19:00–22:00\nLarch Hill bağları, batı kapısı\n\n- 2 LED ışık + yedek pil\n- Uzak çekimler için 70–200 tele\n- %70 hâlâ ödenecek ($1,680)"
+    },
+    {
+      "id": "n4",
+      "title": "Kestrel City'ye geri götürülecekler listesi",
+      "modifiedAt": "2026-10-09T08:30",
+      "body": "- Kamera gövdesi + 3 objektif\n- 4 hafıza kartı\n- Yün ceket (Viv'e iade edilecek mi?)\n- Şarj aleti, kablolar, harici disk"
+    },
+    {
+      "id": "n5",
+      "title": "Ekim harcamaları",
+      "modifiedAt": "2026-10-06T15:10",
+      "body": "Telefoto kiralama: $180\n23:30 otobüs bileti: $38\nBenzin: $45\nTheo'ya harçlık gönder: $300"
+    },
+    {
+      "id": "n6",
+      "title": "Sis fotoğraf serisi fikirleri",
+      "modifiedAt": "2026-10-03T22:20",
+      "body": "Sis hâlâ yoğunken 05:30–06:15 arasında çek.\n- Pinewater Lake\n- Larch Hill bağları\n- Şelaleye inen yoldaki çam ormanı"
+    },
+    {
+      "id": "n7",
+      "title": "Aklımda tutulacak telefon numaraları",
+      "modifiedAt": "2026-10-02T09:00",
+      "body": "Nina (Highland Courier): (555) 012-0145\nFernline Express: (555) 013-8221\nTheo: (555) 011-0212"
+    },
+    {
+      "id": "n8",
+      "title": "Anne için hediye",
+      "modifiedAt": "2026-03-28T19:00",
+      "body": "Anne beyaz kelebek orkidelerini sever.\nPastayı Willow Street'teki her zamanki dükkândan 2 gün önceden sipariş et.\nSabah Anne'yi aramayı unutma."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Ashby Federal",
+      "address": "alerts@ashbyfederal.example",
+      "to": "caleb.marsh.photo@postbox.example",
+      "subject": "Hesap bakiyesi değişikliği •••• 2210",
+      "time": "2026-10-10T21:33",
+      "unread": true,
+      "attachments": [],
+      "body": "Sayın müşterimiz CALEB MARSH,\n\n•••• 2210 numaralı hesabınız 10 Ekim 2026 saat 21:31'de -$4,000 değişmiştir.\nAçıklama: Not selling to you\nAlıcı: RUSS CALLAWAY\n\nGüncel bakiye: $2,845\n\nBu otomatik bir e-postadır, lütfen yanıtlamayınız."
+    },
+    {
+      "id": "m2",
+      "from": "Nina Okafor",
+      "address": "nina.okafor@highlandcourier.example",
+      "to": "caleb.marsh.photo@postbox.example",
+      "subject": "Ynt: Larch Hill'deki kereste kamyonunun fotoğrafları",
+      "time": "2026-10-09T15:30",
+      "unread": true,
+      "attachments": [],
+      "body": "Merhaba Caleb,\n\nGönderdiğin önizleme fotoğraflarına baktım. Anlattığın gibiyse bu çok büyük bir olay: çam kerestesi Misthill Lodge'un arkasındaki depoya kaçak olarak sokuluyor.\n\nOrijinal hafıza kartını çok dikkatli sakla ve orijinalleri internet üzerinden gönderme. Kestrel City'ye döndüğünde doğrudan haber merkezine, bana getir.\n\nNina\nMuhabir, Highland Courier"
+    },
+    {
+      "id": "m3",
+      "from": "Fernline Express",
+      "address": "tickets@fernlineexpress.example",
+      "to": "caleb.marsh.photo@postbox.example",
+      "subject": "E-bilet: Fernline Express 10 Ekim 23:30",
+      "time": "2026-10-06T15:00",
+      "unread": true,
+      "attachments": [
+        {
+          "name": "Ticket-FE-231010.pdf",
+          "type": "pdf"
+        }
+      ],
+      "body": "Sayın müşterimiz CALEB MARSH,\n\nRezervasyonunuz için teşekkür ederiz.\n\nGüzergâh: Ashby Falls → Kestrel City\nKalkış saati: 23:30, Cumartesi, 10 Ekim 2026\nİstasyon: Fernline Station, 12 Alder Street\nKoltuk: A07\nÜcret: $38\nBilet kodu: FE-231010\n\nLütfen kalkıştan 15 dakika önce geliniz."
+    },
+    {
+      "id": "m4",
+      "from": "Highland Courier Haber Merkezi",
+      "address": "newsroom@highlandcourier.example",
+      "to": "caleb.marsh.photo@postbox.example",
+      "subject": "İhbarınız alındı",
+      "time": "2026-10-08T18:02",
+      "unread": false,
+      "attachments": [],
+      "body": "Merhaba,\n\nLarch Hill bölgesindeki kereste taşımacılığı faaliyetlerine ilişkin ihbarınız haber merkezimize ulaşmıştır. İhbar, çevre muhabirliğini yürüten muhabir Nina Okafor'a iletilmiştir.\n\nSaygılarımızla,\nHighland Courier Yayın Kurulu"
+    },
+    {
+      "id": "m5",
+      "from": "Hannah Brooks",
+      "address": "hannah.brooks.wedding@postbox.example",
+      "to": "caleb.marsh.photo@postbox.example",
+      "subject": "Gece çekimi için kıyafet fikirleri",
+      "time": "2026-10-07T21:15",
+      "unread": false,
+      "attachments": [
+        {
+          "name": "wedding-moodboard.jpg",
+          "type": "image"
+        },
+        {
+          "name": "schedule-10-10.docx",
+          "type": "text"
+        }
+      ],
+      "body": "Merhaba Caleb,\n\nSana kıyafet moodboard'unu ve cumartesi gecesinin programını gönderiyorum. Bağlarda 18:45'te olacağız.\n\nKaparoyu bu hafta havale edeceğim.\n\nHannah"
+    },
+    {
+      "id": "m6",
+      "from": "Ashby Lens Rental",
+      "address": "hello@ashbylens.example",
+      "to": "caleb.marsh.photo@postbox.example",
+      "subject": "70–200 telefoto kiralama sözleşmesi",
+      "time": "2026-10-03T09:00",
+      "unread": false,
+      "attachments": [
+        {
+          "name": "Telephoto-Rental-Contract.pdf",
+          "type": "pdf"
+        }
+      ],
+      "body": "Merhaba Caleb,\n\n3 Ekim – 12 Ekim 2026 tarihleri arasındaki 70–200 mm objektif kiralama sözleşmesi ektedir. $180 kiralama bedeli ödenmiştir.\n\nDükkânımıza destek olduğunuz için teşekkür ederiz."
+    }
+  ],
+  "bank": {
+    "bankName": "Ashby Federal",
+    "accountName": "Vadesiz hesap",
+    "accountNumber": "2210",
+    "balance": 2845,
+    "transactions": [
+      {
+        "id": "t01",
+        "direction": "out",
+        "counterparty": "RUSS CALLAWAY",
+        "memo": "Not selling to you",
+        "amount": -4000,
+        "date": "2026-10-10T21:31",
+        "status": "completed"
+      },
+      {
+        "id": "t02",
+        "direction": "in",
+        "counterparty": "RUSS CALLAWAY",
+        "memo": "Hafıza kartını geri alma",
+        "amount": 4000,
+        "date": "2026-10-10T20:58",
+        "status": "completed"
+      },
+      {
+        "id": "t03",
+        "direction": "out",
+        "counterparty": "LARCH HILL DINER",
+        "amount": -11,
+        "date": "2026-10-10T12:05",
+        "status": "completed"
+      },
+      {
+        "id": "t04",
+        "direction": "out",
+        "counterparty": "ASHBY LENS RENTAL",
+        "memo": "Objektif kiralamasını 2 gün uzatma",
+        "amount": -40,
+        "date": "2026-10-09T19:40",
+        "status": "declined"
+      },
+      {
+        "id": "t05",
+        "direction": "out",
+        "counterparty": "PINE & MAIN CONVENIENCE",
+        "memo": "AA pil, şişe su",
+        "amount": -17,
+        "date": "2026-10-09T08:15",
+        "status": "completed"
+      },
+      {
+        "id": "t06",
+        "direction": "in",
+        "counterparty": "HANNAH BROOKS",
+        "memo": "Düğün çekimi %30 kaparo",
+        "amount": 720,
+        "date": "2026-10-08T10:00",
+        "status": "completed"
+      },
+      {
+        "id": "t07",
+        "direction": "out",
+        "counterparty": "THEO MARSH",
+        "memo": "Harçlığını gönderiyorum",
+        "amount": -300,
+        "date": "2026-10-07T22:10",
+        "status": "completed"
+      },
+      {
+        "id": "t08",
+        "direction": "out",
+        "counterparty": "FERNLINE EXPRESS",
+        "memo": "Bilet FE-231010",
+        "amount": -38,
+        "date": "2026-10-06T15:00",
+        "status": "completed"
+      },
+      {
+        "id": "t09",
+        "direction": "out",
+        "counterparty": "LARCH HILL GAS STATION",
+        "memo": "Benzin",
+        "amount": -45,
+        "date": "2026-10-05T09:30",
+        "status": "completed"
+      },
+      {
+        "id": "t10",
+        "direction": "in",
+        "counterparty": "BRIGHT DAY EVENTS",
+        "memo": "Etkinlik fotoğraf seti ödemesi",
+        "amount": 900,
+        "date": "2026-10-04T18:00",
+        "status": "completed"
+      },
+      {
+        "id": "t11",
+        "direction": "out",
+        "counterparty": "ASHBY LENS RENTAL",
+        "memo": "70-200 telefoto kiralama",
+        "amount": -180,
+        "date": "2026-10-03T09:05",
+        "status": "completed"
+      },
+      {
+        "id": "t12",
+        "direction": "out",
+        "counterparty": "NORTHLINE MOBILE",
+        "memo": "Telefon kontörü yükleme",
+        "amount": -25,
+        "date": "2026-10-02T20:00",
+        "status": "completed"
+      },
+      {
+        "id": "t13",
+        "direction": "out",
+        "counterparty": "HİZMET ÜCRETİ",
+        "amount": -2,
+        "date": "2026-10-01T23:59",
+        "status": "completed"
+      },
+      {
+        "id": "t14",
+        "direction": "in",
+        "counterparty": "HIGHLAND COURIER",
+        "memo": "Eylül fotoğraf ücreti",
+        "amount": 560,
+        "date": "2026-10-01T07:45",
+        "status": "completed"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e01",
+      "title": "Gece çekimi: Larch Hill bağları",
+      "start": "2026-10-10T19:00",
+      "end": "2026-10-10T22:00",
+      "allDay": false,
+      "location": "Larch Hill bağları, batı kapısı",
+      "note": "Hannah Brooks için düğün fotoğrafları. 70–200 tele ve 2 LED ışığı getir. Otobüse yetişmek için 22:00'den önce bitir.",
+      "color": "#4CC38A"
+    },
+    {
+      "id": "e02",
+      "title": "R. ile buluş",
+      "start": "2026-10-10T22:45",
+      "end": "2026-10-10T23:00",
+      "allDay": false,
+      "location": "Şelale yakınındaki otopark",
+      "note": "Konuşmak istiyor. Orijinal hafıza kartını GETİRME.",
+      "color": "#E5484D"
+    },
+    {
+      "id": "e03",
+      "title": "Kestrel City otobüsü",
+      "start": "2026-10-10T23:30",
+      "end": "2026-10-11T05:30",
+      "allDay": false,
+      "location": "Fernline Station, 12 Alder Street",
+      "note": "Fernline Express, koltuk A07. 23:15'ten önce orada ol.",
+      "color": "#2F7BF6"
+    },
+    {
+      "id": "e04",
+      "title": "Önizleme fotoğraflarını Nina'ya gönder",
+      "start": "2026-10-09T15:00",
+      "end": "2026-10-09T15:30",
+      "allDay": false,
+      "note": "Sadece düşük çözünürlüklü 3 fotoğraf gönder. Orijinalleri haber merkezine getir.",
+      "color": "#F5B83D"
+    },
+    {
+      "id": "e05",
+      "title": "Hannah'ya kaporayı göndermesini hatırlat",
+      "start": "2026-10-08",
+      "allDay": true,
+      "color": "#D9467A"
+    },
+    {
+      "id": "e06",
+      "title": "Bağları keşfet",
+      "start": "2026-10-05T09:00",
+      "end": "2026-10-05T11:30",
+      "allDay": false,
+      "location": "Larch Hill",
+      "note": "Ayın göründüğü bir çekim açısı bul. Misthill Lodge'un arkasındaki girişi sor.",
+      "color": "#4CC38A"
+    },
+    {
+      "id": "e07",
+      "title": "Tele lens kirala",
+      "start": "2026-10-03T09:00",
+      "end": "2026-10-03T09:30",
+      "allDay": false,
+      "location": "Ashby Lens Kiralama, Granite Caddesi",
+      "color": "#A1A1AA"
+    },
+    {
+      "id": "e08",
+      "title": "Tele lensi iade et",
+      "start": "2026-10-12T10:00",
+      "end": "2026-10-12T10:30",
+      "allDay": false,
+      "location": "Ashby Lens Rental (kurye ile gönder)",
+      "color": "#A1A1AA"
+    },
+    {
+      "id": "e09",
+      "title": "Highland Courier haber merkezi toplantısı",
+      "start": "2026-10-12T14:00",
+      "end": "2026-10-12T15:00",
+      "allDay": false,
+      "location": "Haber merkezi, Midtown, Kestrel City",
+      "note": "3 numaralı hafıza kartını (orijinaller) getir. Nina ile buluş.",
+      "color": "#F5B83D"
+    },
+    {
+      "id": "e10",
+      "title": "Dedemin anma yemeği",
+      "start": "2026-11-15",
+      "allDay": true,
+      "location": "Anneannem ve dedemin evi, Alder Creek",
+      "note": "Eve bir gün erken gel. Theo'ya hatırlat.",
+      "color": "#8E6FD8"
+    },
+    {
+      "id": "e11",
+      "title": "Annemin doğum günü 🎂",
+      "start": "2026-04-07",
+      "allDay": true,
+      "location": "Ev, Kestrel City",
+      "note": "Beyaz kelebek orkideleri sipariş et. Sabah Anne'yi ara.",
+      "color": "#E5484D"
+    },
+    {
+      "id": "e12",
+      "title": "Theo'nun doğum günü",
+      "start": "2026-02-14",
+      "allDay": true,
+      "note": "Ona o eski analog fotoğraf makinesini ver.",
+      "color": "#2BA889"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r1",
+      "kind": "voicemail",
+      "caller": "Russ Callaway",
+      "recordedAt": "2026-10-10T21:10",
+      "durationSec": 42,
+      "transcript": [
+        {
+          "t": 0,
+          "speaker": "Russ",
+          "text": "Caleb, ben Russ."
+        },
+        {
+          "t": 4,
+          "speaker": "Russ",
+          "text": "Bu gece benim yerimin arkasında ne çektiğini biliyorum."
+        },
+        {
+          "t": 11,
+          "speaker": "Russ",
+          "text": "Hafıza kartını sil. Her şeyi sil, bu gece."
+        },
+        {
+          "t": 18,
+          "speaker": "Russ",
+          "text": "Sana bir miktar para gönderdim, o fotoğrafları geri satın alma bedeli say."
+        },
+        {
+          "t": 27,
+          "speaker": "Russ",
+          "text": "O gazetelerle aptalca bir şey yapma."
+        },
+        {
+          "t": 35,
+          "speaker": "Russ",
+          "text": "Beni geri ara. İki kere söylemem."
+        }
+      ],
+      "audioFile": "r1.m4a"
+    },
+    {
+      "id": "r2",
+      "kind": "memo",
+      "title": "Bağlar hakkında kısa not",
+      "recordedAt": "2026-10-10T20:39",
+      "durationSec": 25,
+      "transcript": [
+        {
+          "t": 0,
+          "speaker": "Caleb",
+          "text": "Sekiz otuz yedi. Orman yolundan farsız bir kamyon geliyor."
+        },
+        {
+          "t": 8,
+          "speaker": "Caleb",
+          "text": "Üstü branda ile örtülü, kereste yüklü, doğruca Misthill Lodge'un arkasındaki depoya gidiyor."
+        },
+        {
+          "t": 17,
+          "speaker": "Caleb",
+          "text": "Tele lens tabelayı bile yakaladı. Bu kartı güvende tutmalıyım."
+        }
+      ],
+      "audioFile": "r2.m4a"
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "caller": "Fernline Express",
+      "recordedAt": "2026-10-10T20:30",
+      "durationSec": 15,
+      "audioFile": "r3_coach_line.m4a",
+      "transcript": [
+        {
+          "t": 0,
+          "speaker": "Otobüs şirketi",
+          "text": "Fernline Express, bu geceki 23:30 seferinizi hatırlatır."
+        },
+        {
+          "t": 7,
+          "speaker": "Otobüs şirketi",
+          "text": "Lütfen terminale 15 dakika erken gelin. Teşekkür ederiz."
+        }
+      ]
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "caller": "Anne",
+      "recordedAt": "2026-10-09T19:02",
+      "durationSec": 18,
+      "transcript": [
+        {
+          "t": 0,
+          "speaker": "Anne",
+          "text": "Caleb, ben Anne. Seni aradığımda neden hiç açmıyorsun?"
+        },
+        {
+          "t": 7,
+          "speaker": "Anne",
+          "text": "Cumartesi eve varınca bana mesaj at. Sıkı giyinmeyi unutma, tamam mı?"
+        }
+      ],
+      "audioFile": "r4.m4a"
+    },
+    {
+      "id": "r5",
+      "kind": "memo",
+      "title": "Sis fotoğraf serisi fikirleri",
+      "recordedAt": "2026-10-03T22:15",
+      "durationSec": 31,
+      "transcript": [
+        {
+          "t": 0,
+          "speaker": "Caleb",
+          "text": "Sis serisi: üç mekan, sabah beş buçukta çekime başlayarak."
+        },
+        {
+          "t": 10,
+          "speaker": "Caleb",
+          "text": "Önce Pinewater Lake, sonra bağlar, en son da şelaleye inen yoldaki çam ormanı."
+        },
+        {
+          "t": 22,
+          "speaker": "Caleb",
+          "text": "Bir tele lens daha kiralamam lazım."
+        }
+      ],
+      "audioFile": "r5.m4a"
+    },
+    {
+      "id": "r6",
+      "kind": "memo",
+      "title": "Mikrofon testi",
+      "recordedAt": "2026-10-03T16:30",
+      "durationSec": 3,
+      "transcript": []
+    }
+  ],
+  "files": {
+    "passcode": "0407",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "IMG_4467_zoomed.jpg",
+        "type": "image",
+        "date": "2026-10-10T21:50",
+        "size": "4.8 MB",
+        "color": "#2A3038",
+        "symbol": "truck.box.fill",
+        "description": "Yakınlaştırılmış bir tele lens fotoğrafı: üstü branda örtülü, biçilmiş çam kerestesi yüklü bir kamyon, Misthill Lodge'un arkasındaki depo kapısına geri geri giriyor. Kalın montlu bir adam yön veriyor."
+      },
+      {
+        "id": "d2",
+        "name": "IMG_4469_sign.jpg",
+        "type": "image",
+        "date": "2026-10-10T21:52",
+        "size": "4.1 MB",
+        "color": "#33302A",
+        "symbol": "signpost.right.fill",
+        "description": "Depo kapısındaki, tepe ve sis logolu Misthill Lodge tabelası; yaklaşık 300 m uzaktaki bağlardan çekilmiş."
+      },
+      {
+        "id": "d3",
+        "name": "Original-photo-list.txt",
+        "type": "text",
+        "date": "2026-10-10T21:55",
+        "size": "2 KB",
+        "textBody": "3 numaralı hafıza kartı – 10 Ekim çekimi\n\nIMG_4401–4466: Hannah Brooks düğün fotoğrafları\nIMG_4467–4475: kamyon, depo, tabela (ORİJİNALLER)\n\nNina'ya 3 fotoğraflık bir önizleme gönderildi.\nOrijinaller 12 Ekim'de haber merkezine getirilecek.",
+        "description": "3 numaralı hafıza kartındaki orijinal fotoğrafların listesi."
+      },
+      {
+        "id": "d4",
+        "name": "Misthill-warehouse-map.pdf",
+        "type": "pdf",
+        "date": "2026-10-09T22:40",
+        "size": "860 KB",
+        "color": "#2F3A33",
+        "symbol": "map.fill",
+        "description": "Elle çizilmiş bir harita: solda bağlar, çam ormanının içinden geçen toprak yol, Misthill Lodge'un arkasındaki depo; bir okta \"kamyon ~20:30'da geliyor\" yazıyor."
+      },
+      {
+        "id": "d5",
+        "name": "Draft-to-Nina.txt",
+        "type": "text",
+        "date": "2026-10-09T23:05",
+        "size": "3 KB",
+        "textBody": "Nina,\n\n10 Ekim gecesi Larch Hill bağlarında çekim yapıyor olacağım. Kamyon yine depoya girerse tele lensle çekip orijinalleri getireceğim.\n\nBeni 23:30'dan sonra ulaşamazsan lütfen küçük kardeşim Theo'ya haber ver.\n\nCaleb",
+        "description": "Gazeteci Nina Okafor'a yazılmış taslak e-posta."
+      }
+    ]
+  },
+  "suspects": [
+    {
+      "id": "russ",
+      "name": "Russ Callaway",
+      "role": "Misthill Lodge'un sahibi",
+      "color": "#4A3B2E",
+      "symbol": "house.fill"
+    },
+    {
+      "id": "vivian",
+      "name": "Vivian Shaw",
+      "role": "Eski kız arkadaş, stilist",
+      "color": "#4A2E3D",
+      "symbol": "scissors"
+    },
+    {
+      "id": "dale",
+      "name": "Dale Whitaker",
+      "role": "Fernline gece otobüsünün şoförü",
+      "color": "#2E3A4A",
+      "symbol": "bus.fill"
+    },
+    {
+      "id": "hannah",
+      "name": "Hannah Brooks",
+      "role": "Düğün fotoğrafı müşterisi",
+      "color": "#3D2E4A",
+      "symbol": "heart.fill"
+    }
+  ],
+  "culpritId": "russ",
+  "ending": {
+    "truth": [
+      "10 Ekim gecesi, Larch Hill bağlarında Hannah Brooks'un düğün çekimi sırasında, Caleb'in tele lensi tesadüfen Misthill Lodge'un arkasındaki depoya geri geri giren, kaçak çam kerestesi yüklü bir kamyonu yakaladı.",
+      "Russ Callaway durumu öğrendi. Saat 21:10'da sesli mesaj bırakıp Caleb'den hafıza kartını silmesini istedi, ardından fotoğrafları \"satın almak\" için 4.000$ gönderdi. Caleb paranın tamamını geri gönderdi ve fotoğrafları gazeteci Nina Okafor'a iletmeyi ayarladı.",
+      "Caleb, Kestrel City'ye giden 23:30'daki son otobüse bilet almıştı. Russ mesaj atıp saat 22:45'te şelalenin yanındaki otoparkta buluşmayı önerdi ve \"kartı ver, hesaplaşmış olalım\" diye söz verdi. Orada Russ'ın adamları Caleb'i yakaladı; telefon boğuşma sırasında düştü.",
+      "Telefondaki son fotoğraf, saat 22:51'de çekilmişti ve Misthill Lodge logolu kamyonetin farlarını doğrudan objektife tuttuğu anı yakalıyordu.",
+      "Theo tüm kanıtları polise götürdü. Ertesi sabah Caleb, lodge'un deposunda hafif yaralı ama sağ salim bulundu. 3 numaralı hafıza kartı hâlâ fotoğraf çantasındaydı."
+    ],
+    "wrongVerdictNote": "Gerçek suçlu, Misthill Lodge'un sahibi Russ Callaway."
+  }
+}

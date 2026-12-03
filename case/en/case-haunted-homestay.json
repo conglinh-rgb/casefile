@@ -1,0 +1,1157 @@
+{
+  "id": "haunted-homestay",
+  "title": "The Haunted Guesthouse",
+  "language": "en",
+  "voices": {
+    "Dale": {"gender": "male"},
+    "Jonah": {"gender": "male"},
+    "Maeve": {"gender": "female"},
+    "Walt": {"gender": "male"},
+    "Walt, the caretaker": {"gender": "male"}
+  },
+  "narrator": {
+    "name": "Jonah Reeves",
+    "role": "Trekking guide, Maeve's nephew",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "lockscreen",
+      "time": "08:00",
+      "date": "Wednesday, November 11",
+      "wallpaperColor": "#1F2E2A",
+      "notifications": [
+        {
+          "app": "Messages",
+          "title": "Cloudrest guests",
+          "body": "Kelsey: 400k views, everybody wants the ghost!",
+          "time": "07:58"
+        },
+        {
+          "app": "Phone",
+          "title": "Missed call: Jonah",
+          "body": "7 missed calls",
+          "time": "07:45"
+        },
+        {
+          "app": "Messages",
+          "title": "Cousin Dale",
+          "body": "Maeve, call me. Sell it before it gets worse.",
+          "time": "07:30"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Three nights in a row, at exactly the same hour, a ghost sang outside Cloudrest Guesthouse in Marrow Ridge. And on the second-floor window: handprints that glowed in the dark."
+    },
+    {
+      "type": "text",
+      "text": "I'm Jonah Reeves. I guide treks for a living and I've walked these mountains at night for fifteen years. I have never seen a ghost."
+    },
+    {
+      "type": "calls",
+      "contact": "Aunt Maeve",
+      "attempts": 7,
+      "answered": true,
+      "answeredBy": "Walt, the caretaker",
+      "thoughts": [
+        "7:45 AM, November 11. Aunt Maeve reached my house at three in the morning, soaked, without her phone.",
+        "She won't go back. Not for the guests, not for anything.",
+        "Seven calls. Her phone rang in the kitchen until someone picked up."
+      ],
+      "audioFile": "intro_call.m4a",
+      "lines": [
+        {
+          "t": 0.4,
+          "speaker": "Walt",
+          "text": "Hello? This phone has been ringing on the kitchen table since dawn."
+        },
+        {
+          "t": 4.8,
+          "speaker": "Jonah",
+          "text": "Walt, it's Jonah. Is that you?"
+        },
+        {
+          "t": 7.6,
+          "speaker": "Walt",
+          "text": "Yes. Maeve ran out in her slippers at two. Her tea is still warm in the cup."
+        },
+        {
+          "t": 13.0,
+          "speaker": "Walt",
+          "text": "I heard the singing too, Jonah. It was my voice. My own voice, and I wasn't singing."
+        },
+        {
+          "t": 19.0,
+          "speaker": "Jonah",
+          "text": "Stay put. I'm coming up to get the phone."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Here's what doesn't sit right. A developer has offered to buy Aunt Maeve's land for a third of what it's worth. She refused. Then the ghost showed up. Funny timing."
+    },
+    {
+      "type": "text",
+      "text": "I collected her phone at 8:00 AM. I'm not going to touch it myself: I'm family, and I'm biased. You read it. Every message, every photo, every minute."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Ghosts that keep a timetable? Hard to believe.",
+          "replies": [
+            "Exactly. A ghost with a schedule is a person with a plan. Find the plan."
+          ]
+        },
+        {
+          "text": "And if it really is a ghost?",
+          "replies": [
+            "Then it left fingerprints, a voice recording and a shop receipt. Ghosts don't order online. Keep reading."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Aunt Maeve's phone has the guest group chat, her notes, mail, photos and voice memos. Everything else opens as you go."
+    },
+    {
+      "type": "text",
+      "text": "First task: open Messages and find out when exactly the singing starts."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "context": "The phone opens on Messages. The guest group chat is full of complaints about the nights at Cloudrest Guesthouse.",
+      "prompt": "According to the guests' complaints, what time does the singing start every night?",
+      "accepted": [
+        "02:00",
+        "2:00",
+        "2am",
+        "2 am",
+        "2:00 am",
+        "0200",
+        "200",
+        "2 o'clock",
+        "two o'clock",
+        "2 a.m.",
+        "2:00 a.m.",
+        "two am",
+        "2 AM sharp",
+        "2 in the morning"
+      ],
+      "nearMisses": [
+        {
+          "answer": "02:21",
+          "reply": "That's when Kelsey posted her complaint. Read what the guests say about when the singing begins."
+        },
+        {
+          "answer": "midnight",
+          "reply": "Later than that. The guests all checked their watches."
+        }
+      ],
+      "correctReply": "Correct: 2:00 AM, every night, to the minute. Ghosts don't usually keep a timetable.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Check the Messages app, the guest group chat.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Open the 'Cloudrest guests' group and read the complaints.",
+          "appId": "messages",
+          "itemId": "c-guests"
+        },
+        {
+          "level": 3,
+          "text": "Two guests say the singing starts at the same exact time. It is written as a clock time in Dennis's and Kelsey's messages.",
+          "appId": "messages",
+          "itemId": "c-guests"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Maeve's notes are open. One of them lists who holds which key. Ghosts don't need keys, but the attic is locked.",
+      "prompt": "Who holds the only key to the attic hatch?",
+      "accepted": [
+        "Dale",
+        "Dale Whitlock",
+        "Whitlock",
+        "D. Whitlock",
+        "Mr. Whitlock",
+        "Mr Whitlock",
+        "Mr. Dale",
+        "cousin Dale",
+        "Whitlock Dale"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Maeve",
+          "reply": "Maeve has the front door and kitchen keys. Read the attic line."
+        },
+        {
+          "answer": "Walt",
+          "reply": "Walt has the gate key. Read the attic line."
+        }
+      ],
+      "correctReply": "Correct: Dale, the cousin who 'fixed the roof'. Nobody else can open that attic.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Open the Notes app.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "Open the note titled 'House keys'.",
+          "appId": "notes",
+          "itemId": "n1"
+        },
+        {
+          "level": 3,
+          "text": "The attic hatch line ends with a name and 'since he fixed the roof'.",
+          "appId": "notes",
+          "itemId": "n1"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "context": "Voice Memos is open. Maeve recorded Walt singing for the guesthouse website, a few weeks before the haunting started.",
+      "prompt": "In Walt's recording, what is the song called?",
+      "accepted": [
+        "Misty Hollow",
+        "Down in the Misty Hollow",
+        "Down in Misty Hollow",
+        "Misty Hollow song",
+        "song Misty Hollow",
+        "The song Misty Hollow",
+        "Misty Hollow Lullaby"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Cloudrest",
+          "reply": "Cloudrest is the name of the guesthouse. Listen for the song title Walt announces."
+        },
+        {
+          "answer": "Folk song",
+          "reply": "Walt names the song himself at the start. Listen again."
+        }
+      ],
+      "correctReply": "Correct: 'Misty Hollow'. It is the same song the guests keep hearing at 2:00 AM.",
+      "unlocks": {
+        "apps": [
+          "photos"
+        ],
+        "items": [
+          {
+            "id": "photos.p06",
+            "label": "Photo of the glowing handprints"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Check Voice Memos.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Play 'Walt's song for the website' and read the first lines of the transcript.",
+          "appId": "voiceMemos",
+          "itemId": "r1"
+        },
+        {
+          "level": 3,
+          "text": "Right after Maeve says 'whenever you're ready', Walt says the title of the song.",
+          "appId": "voiceMemos",
+          "itemId": "r1"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "mediaOnly": true,
+      "context": "A new photo has appeared in the gallery: the handprints that guests saw on the second-floor window.",
+      "prompt": "In the handprint photo, what colour do the prints glow?",
+      "accepted": [
+        "green",
+        "light green",
+        "bright green",
+        "neon green",
+        "lime green",
+        "glowing green",
+        "green glow"
+      ],
+      "nearMisses": [
+        {
+          "answer": "white",
+          "reply": "Look at the tint. It isn't white."
+        },
+        {
+          "answer": "blue",
+          "reply": "Closer to the colour of the pines on the ridge."
+        }
+      ],
+      "correctReply": "Correct: green. Ghost hands that glow like a toy? Suspicious.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Open Photos, the new photo.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the photo taken at 2:26 AM on November 9 (the window with handprints).",
+          "appId": "photos",
+          "itemId": "p06"
+        },
+        {
+          "level": 3,
+          "text": "The prints glow the colour of fresh leaves.",
+          "appId": "photos",
+          "itemId": "p06"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "Maeve's mail is open. Among the junk there's an online shop order confirmation addressed to 'D. Whitlock'.",
+      "prompt": "Besides a speaker and a power bank, what kind of paint was in the order of November 2?",
+      "accepted": [
+        "glow paint",
+        "glow in the dark paint",
+        "glow-in-the-dark paint",
+        "glowing paint",
+        "luminous paint",
+        "phosphorescent paint",
+        "fluorescent paint",
+        "glow in dark paint",
+        "green glow paint",
+        "glow paint 2 jars",
+        "glow-in-the-dark"
+      ],
+      "nearMisses": [
+        {
+          "answer": "green paint",
+          "reply": "Green is the colour of the glow. What kind of paint is it?"
+        },
+        {
+          "answer": "white paint",
+          "reply": "Read the item names in the order again."
+        }
+      ],
+      "correctReply": "Correct: glow-in-the-dark paint. Two jars, ordered by Dale six days before the first 'haunting'.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Kelsey's night video"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Open Mail.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Open 'Order #TN-58213 confirmed'.",
+          "appId": "mail",
+          "itemId": "m-order"
+        },
+        {
+          "level": 3,
+          "text": "Look at the item list: a speaker, a power bank, and two jars of a special paint.",
+          "appId": "mail",
+          "itemId": "m-order"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "mediaOnly": true,
+      "context": "Kelsey's night video is now in the gallery. It was filmed from the guest balcony on the second night.",
+      "prompt": "What time does the on-screen timestamp show when the singing begins?",
+      "accepted": [
+        "02:00",
+        "2:00",
+        "02:00:14",
+        "2:00:14",
+        "2am",
+        "2 am",
+        "2:00 am",
+        "0200",
+        "020014",
+        "2 a.m.",
+        "2 AM",
+        "2:00 a.m."
+      ],
+      "nearMisses": [
+        {
+          "answer": "02:21",
+          "reply": "That's when Kelsey sent her message. Watch the video overlay when the voice starts."
+        },
+        {
+          "answer": "01:59",
+          "reply": "Keep watching. Singing hasn't started yet."
+        }
+      ],
+      "correctReply": "Correct: 02:00:14 on the overlay. The ghost is punctual to the second.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "mail.m-hotel",
+            "label": "Mail from Grant: hotel booking"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Open the video in the gallery.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Play Kelsey's night video (v01) and watch the corner timestamp.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "The song starts at 02:00:14. The hour and minute are enough.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "A new mail from Grant has appeared. He is the developer's agent, and everyone's favourite suspect.",
+      "prompt": "In which city did Grant stay on the nights of November 8-11?",
+      "accepted": [
+        "Dunmere",
+        "Dunmere city",
+        "Dunmere City",
+        "In Dunmere",
+        "Dunmere (city)",
+        "the city of Dunmere"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Marrow Ridge",
+          "reply": "That's where the guesthouse is. His hotel was somewhere else."
+        },
+        {
+          "answer": "Kestrel City",
+          "reply": "Read the booking confirmation attached to his mail."
+        }
+      ],
+      "correctReply": "Correct: Dunmere, a one-hour drive downhill. Grant's alibi holds.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p10",
+            "label": "Photo from the attic roof gap"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Open Mail.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Open Grant's mail with the forwarded hotel booking.",
+          "appId": "mail",
+          "itemId": "m-hotel"
+        },
+        {
+          "level": 3,
+          "text": "The booking says Dunmere Riverside Hotel, November 8 to November 11.",
+          "appId": "mail",
+          "itemId": "m-hotel"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "Maeve took one more photo on November 10, through a gap in the roof shingles above the locked attic.",
+      "prompt": "What brand is printed on the speaker hidden in the attic?",
+      "accepted": [
+        "ECHO",
+        "ECHO mini",
+        "Echo",
+        "echo mini",
+        "Echo Mini",
+        "echo speaker",
+        "ECHO mini speaker",
+        "the ECHO mini"
+      ],
+      "nearMisses": [
+        {
+          "answer": "JBL",
+          "reply": "Read the logo printed on the speaker body."
+        },
+        {
+          "answer": "Sony",
+          "reply": "Read the logo printed on the speaker body. It matches the shop order."
+        }
+      ],
+      "correctReply": "Correct: ECHO mini, the same speaker in Dale's order. The ghost sings from a $39 gadget.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Open Photos.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the last photo, taken on November 10 at 2:20 PM.",
+          "appId": "photos",
+          "itemId": "p10"
+        },
+        {
+          "level": 3,
+          "text": "The speaker sits on the beam wrapped in black tape. The logo on its front reads the brand and 'mini'.",
+          "appId": "photos",
+          "itemId": "p10"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Not right. Look at the facts on the phone again.",
+    "Doesn't match. Try re-reading the item you just opened.",
+    "Not right. The fact you need is still on the phone.",
+    "Doesn't match. Check the times and names on the phone again."
+  ],
+  "finalePrompt": "That's every fact on Aunt Maeve's phone. Going by those facts, who staged the haunting?",
+  "phone": {
+    "ownerName": "Maeve Hollis",
+    "clock": "08:00",
+    "today": "2026-11-11",
+    "wallpaperColor": "#2E4A3F",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#7BA66B",
+        "symbol": "house.fill",
+        "caption": "Cloudrest Guesthouse",
+        "imageFile": "p01.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 11,
+        "markedDays": [
+          2,
+          9,
+          10,
+          11
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Messages",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "No messages yet",
+        "placeholderCaption": "Maeve's messages",
+        "badgeCount": 2
+      },
+      {
+        "id": "photos",
+        "name": "Photos",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "No photos yet",
+        "placeholderCaption": "Photos on the phone",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notes",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "No notes yet",
+        "placeholderCaption": "Maeve's notes",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Voice Memos",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "No recordings yet",
+        "placeholderCaption": "Recordings and voicemails",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "Mail",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "No mail yet",
+        "placeholderCaption": "Maeve's mail",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-guests",
+      "name": "Cloudrest guests",
+      "color": "#34C759",
+      "unread": true,
+      "messages": [
+        {
+          "from": "me",
+          "time": "2026-11-08T16:05",
+          "text": "Welcome to Cloudrest Guesthouse, everyone! Stew supper at 7:00 PM. Quiet hours start at 10:00 PM."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-09T02:21",
+          "text": "Kelsey: Is anyone else awake?? Someone is SINGING outside. It started at 2:00 AM exactly."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-09T02:24",
+          "text": "Dennis (Room 2): Same. An old voice, 2:00 AM sharp. I checked my watch."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-09T08:10",
+          "text": "Tess (Room 3): There are handprints on my window. Second floor. Outside. They were glowing."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-10T02:03",
+          "text": "Kelsey: It's back. 2:00 AM again. Second night. I'm filming this."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-10T06:30",
+          "text": "Dennis (Room 2): We're checking out. Please refund the last night."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-10T06:41",
+          "text": "Of course. I'm so sorry. I don't understand what is happening here."
+        }
+      ]
+    },
+    {
+      "id": "c-dale",
+      "name": "Cousin Dale",
+      "color": "#C97B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-10-12T19:02",
+          "text": "Maeve, the developer called me again. Have you thought about the offer?"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-12T19:10",
+          "text": "My answer is the same, Dale. Cloudrest is not for sale."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-14T19:55",
+          "text": "I recorded Walt singing for the website. Sending you the file now."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-14T19:58",
+          "text": "Perfect, thank you! The guests will love it."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-20T11:30",
+          "text": "Roof is fixed. I'll keep the attic key since I did the repair. Don't go up there, the beams are rotten."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-09T08:30",
+          "text": "Dale, guests are leaving. Voices, handprints. What is going on?"
+        },
+        {
+          "from": "them",
+          "time": "2026-11-09T08:41",
+          "text": "Old house, old spirits. Maybe it's a sign to sell, Maeve."
+        }
+      ]
+    },
+    {
+      "id": "c-walt",
+      "name": "Walt",
+      "color": "#A68B5B",
+      "unread": false,
+      "messages": [
+        {
+          "from": "me",
+          "time": "2026-11-09T02:30",
+          "text": "Walt, is that you singing in the yard?"
+        },
+        {
+          "from": "them",
+          "time": "2026-11-09T02:31",
+          "text": "No, Maeve. I'm in my cabin with my tea. You are sitting across from me. I can hear it too. It sounds like me, doesn't it? Strange."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-10T06:00",
+          "text": "I looked all around the yard this morning. No footprints. Only the cold."
+        }
+      ]
+    },
+    {
+      "id": "c-kelsey",
+      "name": "Kelsey Lane (guest)",
+      "color": "#FF9500",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-11-09T09:15",
+          "text": "Maeve, can I post my night video? It could even bring you more guests, lol."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-09T09:20",
+          "text": "Please don't. People will think the house is cursed."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-10T07:10",
+          "text": "Sorry! It's already up. 400k views. Everybody wants to see the ghost."
+        }
+      ]
+    },
+    {
+      "id": "c-jonah",
+      "name": "Jonah",
+      "color": "#5CC8D7",
+      "unread": true,
+      "messages": [
+        {
+          "from": "me",
+          "time": "2026-11-10T21:30",
+          "text": "Jonah, I can't take much more. Tomorrow I'm going to town."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-10T21:40",
+          "text": "Come to my place. I'll make soup. And Aunt Maeve, ghosts don't use Bluetooth."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-11T02:14",
+          "text": "It's singing again. I am leaving NOW. I'm walking down the hill."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-11T06:40",
+          "text": "Aunt Maeve got to my house at 3:00 AM, soaked, without her phone. I'll get it from the guesthouse."
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "p01",
+      "fileName": "IMG_6001.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-10-30T09:10",
+      "location": "Cloudrest Guesthouse",
+      "color": "#7BA66B",
+      "symbol": "house.fill",
+      "caption": "Cloudrest Guesthouse in daylight",
+      "description": "The timber lodge of Cloudrest Guesthouse on the Marrow Ridge hillside at 9:10 AM, morning mist in the valley. Two floors, a lit sign reading 'CLOUDREST GUESTHOUSE'."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_6002.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2026-11-07T15:30",
+      "location": "Room 3",
+      "color": "#C9A56B",
+      "symbol": "photo.fill",
+      "caption": "Guest room, Room 3",
+      "description": "Room 3 prepared for new guests: a double bed with white linen, a window looking onto the orchard terraces."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_6020.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2026-11-10T11:20",
+      "location": "Second floor landing",
+      "color": "#8E8E93",
+      "symbol": "lock.fill",
+      "caption": "Attic hatch",
+      "description": "A wooden attic hatch in the ceiling of the second-floor landing, closed with a brass padlock."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_6012.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2026-11-09T02:12",
+      "location": "Caretaker's cabin",
+      "color": "#A68B5B",
+      "symbol": "person.fill",
+      "caption": "Walt in his cabin at 2:12 AM",
+      "description": "Old Walt Pruitt smiling with a wooden pipe in his cabin, a mug of tea in front of him. Maeve took it at 2:12 AM on November 9 while the singing was still playing across the yard."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_5990.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2026-10-25T14:00",
+      "location": "Guesthouse reception",
+      "color": "#4A7BA6",
+      "symbol": "briefcase.fill",
+      "caption": "Developer's business card",
+      "description": "A business card: HIGHLAND HORIZON LAND, Grant Calloway, Acquisitions Manager, Dunmere."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_6013.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2026-11-09T02:26",
+      "location": "Second-floor window, Room 3",
+      "color": "#3FB36A",
+      "symbol": "camera.fill",
+      "caption": "Handprints on the window",
+      "description": "Eight handprints glow bright green on the outside of the Room 3 window at night. Taken at 2:26 AM on November 9.",
+      "availableAfterQuestion": 3
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_5950.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2026-10-18T16:45",
+      "location": "Orchard terraces",
+      "color": "#D4A94F",
+      "symbol": "mountain.2.fill",
+      "caption": "Orchard terraces at harvest",
+      "description": "Terraced apple orchards in late afternoon light, mist rising from the valley below."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_5985.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2026-10-20T10:15",
+      "location": "Roof, Cloudrest Guesthouse",
+      "color": "#B5651D",
+      "symbol": "hammer.fill",
+      "caption": "Dale fixing the roof",
+      "description": "Dale Whitlock on a ladder replacing roof shingles above the second floor. The timestamp in the corner reads 2026-10-20."
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_6021.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2026-11-10T06:50",
+      "location": "Reception desk",
+      "color": "#C9A56B",
+      "symbol": "list.bullet.rectangle.fill",
+      "caption": "Guest checkout notes",
+      "description": "Maeve's handwritten checkout notes: Room 2 Dennis left November 10, reason 'singing at night'. Room 3 Tess left November 10, reason 'handprints'. Room 1 Kelsey staying, 'filming'."
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_6022.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2026-11-10T14:20",
+      "location": "Roof gap above the attic",
+      "color": "#2E2E2E",
+      "symbol": "bolt.fill",
+      "caption": "Speaker on the attic beam",
+      "description": "Through a gap in the roof shingles: a small black speaker wrapped in black tape on a wooden attic beam. The logo on the front reads ECHO mini.",
+      "availableAfterQuestion": 7
+    }
+  ],
+  "videos": [
+    {
+      "id": "v01",
+      "fileName": "VID_6015.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2026-11-10T02:00",
+      "durationSec": 10,
+      "location": "Guest balcony, second floor",
+      "caption": "Kelsey's night video",
+      "description": "Kelsey Lane's night video from the balcony. Fog, a dark yard, a green glow on a window. Timestamp overlay runs 02:00:09 to 02:00:19. A man's singing starts at 02:00:14.",
+      "availableAfterQuestion": 5
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "House keys",
+      "modifiedAt": "2026-10-20T11:45",
+      "body": "Front door – Maeve\nKitchen and storeroom – Maeve, Walt\nGate – Walt\nAttic hatch (padlock) – Dale, since he fixed the roof\nNo spare keys."
+    },
+    {
+      "id": "n2",
+      "title": "Shopping list",
+      "modifiedAt": "2026-11-06T08:00",
+      "body": "Flour, 20 lb\nCoffee beans\nPropane tank\nFresh sheets for Room 3"
+    },
+    {
+      "id": "n3",
+      "title": "Offer",
+      "modifiedAt": "2026-10-28T21:00",
+      "body": "Grant's offer: $210,000 for the land and the house. The land is worth about $650,000.\nDale keeps pushing. Dad built this house. NOT SELLING."
+    },
+    {
+      "id": "n4",
+      "title": "Quiet rules",
+      "modifiedAt": "2026-09-02T09:00",
+      "body": "Quiet hours 10:00 PM-7:00 AM.\nBreakfast at 7:30 AM.\nBoots off at the door."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m-order",
+      "from": "TechNest Shop",
+      "address": "orders@technest.example",
+      "to": "Cloudrest Guesthouse (Maeve Hollis)",
+      "subject": "Order #TN-58213 confirmed",
+      "time": "2026-11-02T21:40",
+      "unread": false,
+      "body": "Thank you for your order!\nRecipient: D. Whitlock, c/o Cloudrest Guesthouse, Marrow Ridge\nItems:\n1 x ECHO mini Bluetooth speaker (black), $39\n1 x Power bank 20,000 mAh, $22\n2 x Glow-in-the-dark paint, green, 250 ml, $18 each\nTotal: $97\nDelivery: November 5, 2026\nThis confirmation was sent to the shop account registered to the guesthouse.",
+      "attachments": [
+        {
+          "name": "invoice-TN-58213.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m-offer",
+      "from": "Grant Calloway",
+      "address": "grant@highlandhorizon.example",
+      "to": "Maeve Hollis",
+      "subject": "Final offer for the Cloudrest land",
+      "time": "2026-10-28T09:00",
+      "unread": false,
+      "body": "Dear Ms. Hollis,\nHighland Horizon Land offers $210,000 for the land and the house. The offer is valid until the end of November.\nYour co-owner, Mr. Dale Whitlock, has been very supportive of this plan.\nBest regards,\nGrant Calloway",
+      "attachments": []
+    },
+    {
+      "id": "m-hotel",
+      "from": "Grant Calloway",
+      "address": "grant@highlandhorizon.example",
+      "to": "Maeve Hollis",
+      "subject": "Fwd: Booking – I won't be in Marrow Ridge this week",
+      "time": "2026-11-06T17:30",
+      "unread": false,
+      "availableAfterQuestion": 6,
+      "body": "Ms. Hollis,\nI can't visit before the end of the month. I'm at a conference in Dunmere all week. Booking attached.\n\n--- Forwarded ---\nDunmere Riverside Hotel, Dunmere\nGuest: Grant Calloway\nCheck-in November 8, 2026, check-out November 11, 2026 (3 nights)\nConfirmation LC-77412",
+      "attachments": [
+        {
+          "name": "booking-LC-77412.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m-review",
+      "from": "StayHub",
+      "address": "reviews@stayhub.example",
+      "to": "Cloudrest Guesthouse",
+      "subject": "New 1-star review",
+      "time": "2026-11-10T08:00",
+      "unread": false,
+      "body": "A guest left a 1-star review: 'Beautiful view, but a ghost sings at 2 AM. Never again.'\nReply to the review in your host dashboard.",
+      "attachments": []
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r1",
+      "kind": "memo",
+      "title": "Walt's song for the website",
+      "recordedAt": "2026-10-14T19:40",
+      "durationSec": 26,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.5,
+          "speaker": "Maeve",
+          "text": "Recording for the website, Walt. Whenever you're ready."
+        },
+        {
+          "t": 3.5,
+          "speaker": "Walt",
+          "text": "Hello, guests of Cloudrest. I am Walt Pruitt."
+        },
+        {
+          "t": 7.0,
+          "speaker": "Walt",
+          "text": "I will sing you an old song from the mountains. It is called 'Misty Hollow'."
+        },
+        {
+          "t": 12.5,
+          "speaker": "Walt",
+          "text": "[Walt sings] Misty hollow... mist on the hills, misty hollow..."
+        },
+        {
+          "t": 21.0,
+          "speaker": "Maeve",
+          "text": "Wonderful, Walt. Thank you."
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "kind": "memo",
+      "title": "Maeve: I can't sleep",
+      "recordedAt": "2026-11-10T03:12",
+      "durationSec": 22,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Maeve",
+          "text": "Third night. It sounds exactly like Walt."
+        },
+        {
+          "t": 5.0,
+          "speaker": "Maeve",
+          "text": "But Walt sat next to me in his cabin last night. Not one word from his mouth."
+        },
+        {
+          "t": 10.5,
+          "speaker": "Maeve",
+          "text": "I don't believe in ghosts. But somebody wants me out of this house."
+        },
+        {
+          "t": 16.0,
+          "speaker": "Maeve",
+          "text": "The attic is locked. I'll look at the roof tomorrow."
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "title": "Voicemail: Dale",
+      "caller": "Cousin Dale",
+      "recordedAt": "2026-11-10T21:15",
+      "durationSec": 14,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.5,
+          "speaker": "Dale",
+          "text": "Maeve, it's Dale. Three nights, and the guests are gone."
+        },
+        {
+          "t": 5.0,
+          "speaker": "Dale",
+          "text": "Sell it, Maeve. Grant's offer won't last."
+        },
+        {
+          "t": 8.8,
+          "speaker": "Dale",
+          "text": "Think of your health. The house isn't worth your sleep."
+        }
+      ]
+    }
+  ],
+  "suspects": [
+    {
+      "id": "grant",
+      "name": "Grant Calloway",
+      "role": "Developer's agent",
+      "color": "#4A7BA6",
+      "symbol": "briefcase.fill",
+      "imageFile": "s-grant.jpg"
+    },
+    {
+      "id": "walt",
+      "name": "Walt Pruitt",
+      "role": "Old caretaker",
+      "color": "#A68B5B",
+      "symbol": "mountain.2.fill",
+      "imageFile": "s-walt.jpg"
+    },
+    {
+      "id": "dale",
+      "name": "Dale Whitlock",
+      "role": "Maeve's cousin and co-owner",
+      "color": "#B5651D",
+      "symbol": "hammer.fill",
+      "imageFile": "s-dale.jpg"
+    },
+    {
+      "id": "kelsey",
+      "name": "Kelsey Lane",
+      "role": "Travel blogger, guest",
+      "color": "#FF9500",
+      "symbol": "camera.fill",
+      "imageFile": "s-kelsey.jpg"
+    }
+  ],
+  "culpritId": "dale",
+  "ending": {
+    "truth": [
+      "The ghost sang at 2:00 AM every night, and Kelsey's video shows 02:00:14 on the overlay. That is not a spirit's schedule: it's a timer on a speaker.",
+      "Dale holds the only attic key, and Maeve's roof-gap photo shows the speaker on the beam. It's an ECHO mini, the same model as in the November 2 order to D. Whitlock, delivered to the guesthouse on November 5.",
+      "The same order contained two jars of glow-in-the-dark paint. The glowing green handprints on the Room 3 window were painted by hand, not by a ghost.",
+      "Walt's voice was real, but he was in his cabin with Maeve at 2:12 AM, not singing. The recording came from the website session of October 14 that Maeve sent Dale herself.",
+      "Grant had every motive but was in Dunmere at the Riverside Hotel from November 8 to 11. Kelsey only filmed what she was given. The developer had secretly promised Dale a $48,000 commission if Maeve sold.",
+      "Dale admitted it at the police station. Maeve goes home to Cloudrest, Walt sings 'Misty Hollow' in the yard in daylight, and the guests come back to see a haunted house with no ghost."
+    ],
+    "wrongVerdictNote": "Wrong person. Compare who holds the attic key in Maeve's House keys note with the name on the November 2 shop order, and check the logo on the speaker in the attic photo."
+  }
+}

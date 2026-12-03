@@ -1,0 +1,2092 @@
+{
+  "id": "bakery-at-4am",
+  "title": "The Bakery at 4 AM",
+  "language": "en",
+  "voices": {
+    "Hank Pruitt": {"gender": "male"},
+    "Holly Barnes": {"gender": "female"},
+    "Kyle Rourke": {"gender": "male"},
+    "Lena": {"gender": "female"},
+    "Mrs. Tate": {"gender": "female"},
+    "Nora Whitfield": {"gender": "female"}
+  },
+  "narrator": {
+    "name": "Nate Brooks",
+    "role": "Hired bread courier",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "news",
+      "channel": "6 O'Clock News · Elmsworth Channel 6",
+      "headline": "Bakery at the end of Alder Lane found to use substandard flour",
+      "videoFile": "intro_news.mp4",
+      "posterFile": "intro_news_poster.jpg",
+      "durationSec": 19,
+      "lines": [
+        {
+          "t": 0.8,
+          "text": "Tuesday morning bulletin, March 17."
+        },
+        {
+          "t": 4.3,
+          "text": "The town health board has concluded that a bakery at the end of Alder Lane used substandard flour."
+        },
+        {
+          "t": 8.5,
+          "text": "All 4 flour samples taken from the storeroom failed."
+        },
+        {
+          "t": 11.6,
+          "text": "The board has received 27 complaints about sour, flat bread."
+        },
+        {
+          "t": 15.7,
+          "text": "The owner has not appeared to explain."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "The bakery in the report is Ms. Whitfield's. Her phone is with me."
+    },
+    {
+      "type": "text",
+      "text": "I'm Nate Brooks, a hired morning bread courier. At 4:20 AM on March 14, I picked this phone up off the sidewalk near the bakery."
+    },
+    {
+      "type": "text",
+      "text": "I haven't seen Ms. Whitfield since that morning. The verdict is in, but the person who has to explain is missing."
+    },
+    {
+      "type": "text",
+      "text": "The owner's phone fell in front of the shop at 4 AM, and then the owner never came back. The report says nothing about that."
+    },
+    {
+      "type": "text",
+      "text": "I reported the phone to the Elmsworth police. They logged it, but no one has read it."
+    },
+    {
+      "type": "text",
+      "text": "I start my route at 4 AM and can't sit and read the phone. I need an outsider to read it for me; I'll ask one question at a time."
+    },
+    {
+      "type": "text",
+      "text": "I need the truth, not comfort. If I'm wrong, just say so."
+    },
+    {
+      "type": "text",
+      "text": "Every morning, Ms. Whitfield sets aside the first loaf for the old lady at the end of the lane. These past mornings she's still been sitting out front, waiting."
+    },
+    {
+      "type": "text",
+      "text": "The first task is a small one: open the Photos app and look at the oven photo taken on the morning of March 14."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "The phone is open on the Photos app. The oven photo from the morning of March 14 is the newest photo on the phone.",
+      "prompt": "What time does the oven display show in that photo?",
+      "accepted": [
+        "04:07",
+        "4:07",
+        "407",
+        "0407",
+        "4.07",
+        "4:07 AM",
+        "4:07am",
+        "4 07",
+        "four oh seven",
+        "seven past four",
+        "7 past 4"
+      ],
+      "nearMisses": [
+        {
+          "answer": "04:09",
+          "reply": "That's the time the phone stamped on the photo. Look at the oven display in the frame."
+        },
+        {
+          "answer": "04:00",
+          "reply": "Close. The oven display is a few minutes past 4."
+        }
+      ],
+      "correctReply": "Correct, the oven display in the photo reads 04:07. This time doesn't yet say who was at the shop then.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Check the Photos app, the oven photo from the morning of March 14.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the oven photo and zoom in on the display.",
+          "appId": "photos",
+          "itemId": "p01"
+        },
+        {
+          "level": 3,
+          "text": "The display starts with the number 4, and the minutes are a single digit.",
+          "appId": "photos",
+          "itemId": "p01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "You have the time on the oven display. Nora's notes mention a separate batch of flour in the storeroom.",
+      "prompt": "What code is the flour batch in the storeroom recorded under?",
+      "accepted": [
+        "WF-01",
+        "WF01",
+        "WF 01",
+        "batch WF-01",
+        "batch WF01",
+        "code WF-01"
+      ],
+      "nearMisses": [
+        {
+          "answer": "WF-02",
+          "reply": "That's the old flour batch. Look for the batch being kept in the storeroom."
+        }
+      ],
+      "correctReply": "Correct, the storeroom flour batch is coded WF-01. This code doesn't yet say how many bags are left.",
+      "unlocks": {
+        "apps": [
+          "calendar"
+        ],
+        "items": [
+          {
+            "id": "photos.p03",
+            "label": "Photo of flour bags in the storeroom"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Read the notes about counting the flour bags.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "Open the flour bag count note from March 13.",
+          "appId": "notes",
+          "itemId": "n2"
+        },
+        {
+          "level": 3,
+          "text": "The code starts with WF and is on the inner storeroom line.",
+          "appId": "notes",
+          "itemId": "n2"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "mediaOnly": true,
+      "context": "The calendar shows a flour delivery on March 10. The photo of the flour bags in the storeroom has just appeared in the Photos app.",
+      "prompt": "What lot code is printed on the flour bag at the front of that photo?",
+      "accepted": [
+        "2407",
+        "lot 2407",
+        "lot code 2407",
+        "lot number 2407",
+        "lot no 2407",
+        "#2407",
+        "lot #2407"
+      ],
+      "nearMisses": [
+        {
+          "answer": "50",
+          "reply": "That's the weight figure printed on the bag in back. Look at the bag in front."
+        },
+        {
+          "answer": "50 lb",
+          "reply": "That's the weight of the bag. Look at the large lettering on the front bag."
+        }
+      ],
+      "correctReply": "Correct, the front flour bag is printed with lot code 2407. This lot code doesn't yet say who took the flour.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Check the Photos app, the photo of the flour bags stacked in the storeroom.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the flour bag photo and zoom in on the front bag.",
+          "appId": "photos",
+          "itemId": "p03"
+        },
+        {
+          "level": 3,
+          "text": "The lot code is four digits, starting with 2.",
+          "appId": "photos",
+          "itemId": "p03"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "You have the flour bag's lot code. A note records Hank's unpaid bread bill, and the statement records what Hank has paid.",
+      "prompt": "After the payment already made, how much does Hank still owe?",
+      "accepted": [
+        "200",
+        "200.00",
+        "$200",
+        "$200.00",
+        "200 dollars",
+        "two hundred",
+        "two hundred dollars",
+        "200 usd",
+        "200 bucks"
+      ],
+      "nearMisses": [
+        {
+          "answer": "320",
+          "reply": "That's the original debt. Subtract what Hank has paid."
+        },
+        {
+          "answer": "120",
+          "reply": "That's what Hank paid. Subtract it from the original debt."
+        }
+      ],
+      "correctReply": "Correct, Hank still owes $200. This debt doesn't yet say who took the flour.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Read the note about the debt and the bank statement.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "The payment Hank made is in the March 12 transaction.",
+          "appId": "bank",
+          "itemId": "t-hank-1"
+        },
+        {
+          "level": 3,
+          "text": "Take $320 minus $120.",
+          "appId": "bank",
+          "itemId": "t-hank-1"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "The remaining debt is worked out. In Voice Memos there's a voicemail from Kyle on the morning of March 14.",
+      "prompt": "What time does Kyle say he arrived at the shop?",
+      "accepted": [
+        "03:40",
+        "3:40",
+        "340",
+        "0340",
+        "3.40",
+        "3:40 AM",
+        "3:40am",
+        "3 40",
+        "three forty",
+        "twenty to four",
+        "20 to 4",
+        "3 40 am"
+      ],
+      "nearMisses": [
+        {
+          "answer": "03:41",
+          "reply": "That's the time the voicemail was recorded. Listen for the line where Kyle says when he arrived."
+        }
+      ],
+      "correctReply": "Correct, Kyle says he reached the shop at 03:40. This time doesn't yet say who was in the storeroom at 4.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Listen to the voicemails in Voice Memos.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Open Kyle's voicemail from the morning of March 14.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "Kyle gives his arrival time in the second line of the voicemail.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "You have the time Kyle arrived. The dealer's email gives the number of flour bags delivered, and Nora's note gives the bags used and the bags counted.",
+      "prompt": "How many pounds of flour are missing from the storeroom?",
+      "accepted": [
+        "300 lb",
+        "300lb",
+        "300 lbs",
+        "300lbs",
+        "300",
+        "300 pounds",
+        "three hundred",
+        "three hundred pounds",
+        "300 lb."
+      ],
+      "nearMisses": [
+        {
+          "answer": "31 bags",
+          "reply": "That's the number of bags counted. Work out the missing bags first."
+        },
+        {
+          "answer": "40 bags",
+          "reply": "That's the number of bags delivered. Subtract the number used and the number counted."
+        },
+        {
+          "answer": "6 bags",
+          "reply": "That's the number of missing bags. Convert to pounds, 50 lb per bag."
+        }
+      ],
+      "correctReply": "Correct, the missing flour is 300 lb. This shortfall doesn't yet say who took the flour.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Read the flour dealer's email and the bag count note.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "The dealer's email gives the bags delivered. The bag count note gives the number used and the number counted.",
+          "appId": "mail",
+          "itemId": "m1"
+        },
+        {
+          "level": 3,
+          "text": "Take 40 minus 3 minus 31, then multiply by 50 lb.",
+          "appId": "mail",
+          "itemId": "m1"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "The missing flour is known. The Files app is open; its passcode is built from two pieces already on the phone.",
+      "prompt": "Who does the stock-out ledger record 6 bags of flour issued to at 04:12?",
+      "accepted": [
+        "Kyle",
+        "Kyle Rourke",
+        "Rourke",
+        "Mr. Kyle",
+        "Mr. Rourke",
+        "Mr. Kyle Rourke"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Wade",
+          "reply": "That name isn't on the 04:12 line. Re-read the stock-out entry at 04:12."
+        },
+        {
+          "answer": "Holly",
+          "reply": "That name isn't on the 04:12 line. Re-read the stock-out entry at 04:12."
+        }
+      ],
+      "correctReply": "Correct, the ledger records 6 bags of flour issued to Kyle. This entry doesn't yet say who wrote it.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p12",
+            "label": "Photo of the motorbike in front of the shop"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Open the Files app. The passcode combines the house number in Mrs. Tate's message with the day of the month of the wedding date in the Calendar.",
+          "appId": "files"
+        },
+        {
+          "level": 2,
+          "text": "Open the stock-out ledger in the Files app.",
+          "appId": "files",
+          "itemId": "d1"
+        },
+        {
+          "level": 3,
+          "text": "The 04:12 line records a recipient whose name starts with K.",
+          "appId": "files",
+          "itemId": "d1"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "You have the name in the ledger. The photo of the motorbike in front of the shop has just appeared in the Photos app.",
+      "prompt": "What object is placed on the motorbike seat in that photo?",
+      "accepted": [
+        "cap",
+        "a cap",
+        "baseball cap",
+        "a baseball cap",
+        "ball cap",
+        "striped cap",
+        "white-striped cap",
+        "striped baseball cap",
+        "white-striped baseball cap",
+        "blue cap",
+        "blue baseball cap",
+        "blue striped cap",
+        "blue hat",
+        "blue cap with white stripes",
+        "hat"
+      ],
+      "nearMisses": [
+        {
+          "answer": "notebook",
+          "reply": "The notebook is in the left corner of the photo. Look at what's on the bike seat."
+        },
+        {
+          "answer": "flour bag",
+          "reply": "The flour bag is to the right of the bike. Look at what's on the bike seat."
+        }
+      ],
+      "correctReply": "Correct, there's a baseball cap on the motorbike seat. This item doesn't yet say who wore it on the morning of March 14.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-rosa",
+            "label": "Message from Rosa"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Check the Photos app, the photo of the motorbike in front of the shop.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the motorbike photo and find the seat.",
+          "appId": "photos",
+          "itemId": "p12"
+        },
+        {
+          "level": 3,
+          "text": "The item you're looking for is headwear, sitting right on the seat.",
+          "appId": "photos",
+          "itemId": "p12"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "mediaOnly": true,
+      "context": "You know the item on the motorbike seat. Rosa's conversation has just appeared, with an attached photo.",
+      "prompt": "What time does the clock in the photo Rosa sent show?",
+      "accepted": [
+        "04:10",
+        "4:10",
+        "410",
+        "0410",
+        "4.10",
+        "4:10 AM",
+        "4:10am",
+        "4 10",
+        "ten past four",
+        "10 past 4",
+        "four ten"
+      ],
+      "nearMisses": [
+        {
+          "answer": "04:14",
+          "reply": "That's the time the message was sent. Look at the clock in the photo."
+        },
+        {
+          "answer": "04:07",
+          "reply": "That's the oven display. Look at the clock in the photo Rosa sent."
+        }
+      ],
+      "correctReply": "Correct, the clock in Rosa's photo reads 04:10. This time doesn't yet say who carried the flour bag to the bike.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Video in front of the shop"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Read Rosa's conversation in Messages.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Open the attached photo in Rosa's conversation.",
+          "appId": "messages",
+          "itemId": "c-rosa"
+        },
+        {
+          "level": 3,
+          "text": "The minute hand points exactly at the 2, and the hour hand is just past the 4.",
+          "appId": "messages",
+          "itemId": "c-rosa"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "mediaOnly": true,
+      "context": "You have the time on the clock in Rosa's photo. The video in front of the shop has just appeared in the Photos app.",
+      "prompt": "What is the timestamp when the person carrying the flour bag appears in the video?",
+      "accepted": [
+        "04:13",
+        "4:13",
+        "413",
+        "0413",
+        "04:13:01",
+        "4:13:01",
+        "4:13 AM",
+        "4:13am",
+        "4 13",
+        "thirteen past four",
+        "13 past 4",
+        "four thirteen"
+      ],
+      "nearMisses": [
+        {
+          "answer": "04:12",
+          "reply": "That's the time in the stock-out ledger. Look at the timestamp on the video."
+        },
+        {
+          "answer": "04:10",
+          "reply": "That's the market gate clock. Look at the timestamp on the video."
+        }
+      ],
+      "correctReply": "Correct, the person carrying the flour bag appears at timestamp 04:13. This time doesn't yet say who that person is.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "voiceMemos.r5",
+            "label": "New voicemail"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Watch the video in front of the shop in the Photos app.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the video in front of the shop and watch to the end of the clip.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "The person appears at the seventh second of the clip.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "You have the time the bag carrier appears. A new voicemail has just appeared in Voice Memos.",
+      "prompt": "The new voicemail mentions a meeting place for a flour handover. Where is it?",
+      "accepted": [
+        "wholesale market",
+        "the wholesale market",
+        "at the wholesale market",
+        "wholesale",
+        "the wholesale",
+        "Elmsworth wholesale market"
+      ],
+      "nearMisses": [
+        {
+          "answer": "shop storeroom",
+          "reply": "The shop storeroom is a different place. Listen again to the handover line in the voicemail."
+        }
+      ],
+      "correctReply": "Correct, the voicemail names the wholesale market as the flour handover spot. This place doesn't yet say who carried the flour bag to the bike.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p15",
+            "label": "Photo of the staff lockers"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Listen to the new voicemail in Voice Memos.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Open Lena's voicemail.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        },
+        {
+          "level": 3,
+          "text": "The handover place is mentioned in the third line of the voicemail.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "context": "You have the flour handover spot. The photo of the staff lockers has just appeared in the Photos app.",
+      "prompt": "Whose locker does the apron with the white pocket hang in, in that photo?",
+      "accepted": [
+        "Wade",
+        "Wade Calloway",
+        "Calloway",
+        "Mr. Wade",
+        "Mr. Calloway",
+        "Mr. Wade Calloway"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Holly Barnes",
+          "reply": "That locker doesn't have an apron with a white pocket. Find the locker with the white-pocket apron."
+        },
+        {
+          "answer": "Kyle Rourke",
+          "reply": "That locker doesn't have an apron with a white pocket. Find the locker with the white-pocket apron."
+        }
+      ],
+      "correctReply": "Correct, the apron with the white pocket hangs in Wade Calloway's locker. This name closes the chain of facts on the phone.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Check the Photos app, the photo of the staff lockers.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the staff locker photo and find the apron with the white pocket.",
+          "appId": "photos",
+          "itemId": "p15"
+        },
+        {
+          "level": 3,
+          "text": "The apron with the white pocket is in the third row of the photo.",
+          "appId": "photos",
+          "itemId": "p15"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Not right. Review the facts on the phone.",
+    "That doesn't match. Try re-reading the item you just opened.",
+    "Not right. The fact you need is still on the phone.",
+    "That doesn't match. Check the times and numbers on the phone again."
+  ],
+  "finalePrompt": "The phone has given up enough facts. Based on those facts, who took the shop's flour bags?",
+  "phone": {
+    "ownerName": "Nora Whitfield",
+    "clock": "07:00",
+    "today": "2026-03-18",
+    "wallpaperColor": "#8A5A33",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#C98A4B",
+        "symbol": "birthday.cake.fill",
+        "caption": "The first loaf",
+        "imageFile": "p04.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 3,
+        "markedDays": [
+          9,
+          10,
+          14,
+          30
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Messages",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "No messages",
+        "placeholderCaption": "Nora's messages",
+        "badgeCount": 2
+      },
+      {
+        "id": "photos",
+        "name": "Photos",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "No photos",
+        "placeholderCaption": "Photos on the phone",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notes",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "No notes",
+        "placeholderCaption": "Nora's notes",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Voice Memos",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "No recordings",
+        "placeholderCaption": "Recordings and voicemail",
+        "badgeCount": 0
+      },
+      {
+        "id": "bank",
+        "name": "Bank",
+        "symbol": "building.columns.fill",
+        "color": "#007AFF",
+        "unlockedAtStart": false,
+        "emptyMessage": "No transactions",
+        "placeholderCaption": "Nora's statement",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "Mail",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "No mail",
+        "placeholderCaption": "Nora's mail",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "Calendar",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": false,
+        "emptyMessage": "No events",
+        "placeholderCaption": "Nora's calendar",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "Files",
+        "symbol": "folder.fill",
+        "color": "#8E8E93",
+        "unlockedAtStart": false,
+        "emptyMessage": "No files",
+        "placeholderCaption": "Passcode-protected files",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-tate",
+      "name": "Mrs. Tate",
+      "color": "#C97B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-08T06:12",
+          "text": "Nora, I live at number 18 at the end of the lane. I sit out front every morning."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-08T06:20",
+          "text": "Yes, ma'am. I'll set aside the first loaf for you."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T06:05",
+          "text": "The bread this morning was delicious, dear."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T06:12",
+          "text": "Thank you. Tomorrow I'll set yours aside as usual."
+        }
+      ]
+    },
+    {
+      "id": "c-zoe",
+      "name": "Zoe",
+      "color": "#5A7BC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-11T20:14",
+          "text": "Mom, I have early class tomorrow. Remember to take your medicine."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-11T20:20",
+          "text": "Yes. I have enough medicine to last until the end of the month."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T20:31",
+          "text": "Mom, have you finished counting the flour bags?"
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T20:40",
+          "text": "I counted them. I'll check again tomorrow."
+        }
+      ]
+    },
+    {
+      "id": "c-wade",
+      "name": "Wade Calloway",
+      "color": "#7BC95A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-12T09:15",
+          "text": "Ms. Whitfield, I've finished kneading the dough."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-12T09:22",
+          "text": "OK. Please check the storeroom for me."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T19:00",
+          "text": "I'll come in early at 4 tomorrow. You get some rest."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T19:06",
+          "text": "OK. Remember to log the stock-out ledger."
+        }
+      ]
+    },
+    {
+      "id": "c-hank",
+      "name": "Hank Pruitt",
+      "color": "#C95A7B",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-10T08:40",
+          "text": "Ms. Whitfield, my cafe is taking its bread as usual. I'll pay at the end of the week."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-10T08:52",
+          "text": "OK. Remember to pay on time."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-12T10:15",
+          "text": "I've transferred part of it. I'll pay the rest later."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-12T10:24",
+          "text": "Got it. Don't leave it too long."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T17:30",
+          "text": "Just keep delivering the bread. I won't stiff you."
+        }
+      ]
+    },
+    {
+      "id": "c-holly",
+      "name": "Holly Barnes",
+      "color": "#B45AC9",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-12T18:00",
+          "text": "Ms. Whitfield, I'll work the morning sales shift as usual tomorrow."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-12T18:08",
+          "text": "OK. Please count the small change for me."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T18:20",
+          "text": "Ms. Whitfield, may I take the 14th and 15th off to go back to my hometown?"
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T18:28",
+          "text": "Sure, go ahead. I'll handle sales myself those two days."
+        }
+      ]
+    },
+    {
+      "id": "c-kyle",
+      "name": "Kyle Rourke",
+      "color": "#C9A65A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-10T07:30",
+          "text": "Ms. Whitfield, I've delivered the flour to the shop."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-10T07:38",
+          "text": "OK. Please stack it in the inner storeroom for me."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T16:30",
+          "text": "I'll deliver the yeast early tomorrow morning."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T16:38",
+          "text": "OK. Please be here before 4."
+        }
+      ]
+    },
+    {
+      "id": "c-group",
+      "name": "Whitfield's Bakery",
+      "color": "#5AC9B4",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-11T08:00",
+          "text": "Holly: The bread sold out early this morning, Ms. Whitfield."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-11T08:05",
+          "text": "OK. We'll bake an extra batch tomorrow."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-12T16:30",
+          "text": "Wade: I've finished cleaning the oven."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T17:45",
+          "text": "Kyle: I'll deliver the yeast before 4 tomorrow morning."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T17:50",
+          "text": "OK. If anyone's tired, tell me early."
+        }
+      ]
+    },
+    {
+      "id": "c-rosa",
+      "name": "Rosa Delgado",
+      "color": "#8A6BC9",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-12T06:20",
+          "text": "Ms. Whitfield, the vegetables are very fresh this morning."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-12T06:28",
+          "text": "OK. I'll stop by your stall tomorrow."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-14T04:14",
+          "text": "Hank bought vegetables at my stall this morning. Here's a photo of the market gate I took.",
+          "imageFile": "chat01.jpg"
+        }
+      ],
+      "availableAfterQuestion": 8
+    }
+  ],
+  "photos": [
+    {
+      "id": "p15",
+      "fileName": "IMG_3101.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2026-03-09T08:00",
+      "location": "Bakery",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Lockers in the shop",
+      "description": "The staff lockers have four compartments labeled Nora Whitfield, Holly Barnes, Wade Calloway, Kyle Rourke. Wade Calloway's compartment has an apron with a large white pocket hanging in it.",
+      "availableAfterQuestion": 11
+    },
+    {
+      "id": "p18",
+      "fileName": "IMG_3110.HEIC",
+      "imageFile": "p18.jpg",
+      "takenAt": "2026-03-09T09:30",
+      "location": "Bakery",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Baking schedule book",
+      "description": "The recipe book lists dough kneading at 3:00, baking at 4:00, morning sales at 5:30, afternoon bread at 15:00."
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_3130.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2026-03-10T07:45",
+      "location": "Bakery",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Flour delivery paperwork",
+      "description": "The flour delivery invoice shows delivery date March 10, 2026, delivered by Dale Hutchins, received by Nora Whitfield, goods received in full."
+    },
+    {
+      "id": "p17",
+      "fileName": "IMG_3122.HEIC",
+      "imageFile": "p17.jpg",
+      "takenAt": "2026-03-10T05:40",
+      "location": "Street in front of the shop",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Street at dawn",
+      "description": "The street in front of the shop at dawn, with rooftops and an empty road."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_3141.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2026-03-10T19:00",
+      "location": "Nora's home",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Dinner",
+      "description": "A family meal with five dishes on round plates."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_3155.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2026-03-11T06:00",
+      "location": "Farmers' market",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Farmers' market",
+      "description": "The farmers' market with canopy-covered stalls and vegetables on display."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_3163.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2026-03-11T09:15",
+      "location": "Shop storeroom",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Flour bags in the storeroom",
+      "description": "Six flour bags stacked up, each printed with 50 lb."
+    },
+    {
+      "id": "p16",
+      "fileName": "IMG_3170.HEIC",
+      "imageFile": "p16.jpg",
+      "takenAt": "2026-03-11T12:00",
+      "location": "In front of the shop",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Cat in front of the shop",
+      "description": "A cat lying next to a loaf of bread in front of the shop."
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_3180.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2026-03-12T08:20",
+      "location": "Bakery",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Display in the shop",
+      "description": "The flour scale display reads 50.0 lb."
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_3188.HEIC",
+      "imageFile": "p11.jpg",
+      "takenAt": "2026-03-12T15:30",
+      "location": "Bakery",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Rain on the shop roof",
+      "description": "Rain falling on the shop roof, raindrops and roof tiles."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_3195.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2026-03-12T16:40",
+      "location": "In front of the shop",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Bike in front of the shop",
+      "description": "A motorbike in front of the shop, with a white-striped baseball cap on the seat."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_3202.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2026-03-13T05:30",
+      "location": "Bakery",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Loaf on a plate",
+      "description": "A loaf of bread on a round plate."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_3210.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2026-03-13T06:10",
+      "location": "Bakery",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Morning bread display case",
+      "description": "The morning bread display case with loaves arranged on three shelves."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_3218.HEIC",
+      "imageFile": "p13.jpg",
+      "takenAt": "2026-03-13T07:00",
+      "location": "Bakery",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Bread in the shop",
+      "description": "A close-up of a loaf of bread in the shop."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_3225.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2026-03-13T17:20",
+      "location": "Shop storeroom",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Flour bags stacked in the storeroom",
+      "description": "Three flour bags stacked in the storeroom. The front bag is printed with LOT 2407 and WHEAT FLOUR.",
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_3233.HEIC",
+      "imageFile": "p12.jpg",
+      "takenAt": "2026-03-14T03:30",
+      "location": "In front of the shop",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Motorbike in front of the shop",
+      "description": "A motorbike in front of the shop in the dark, with a flour bag beside it, a white-striped baseball cap on the seat, and a notebook in the left corner.",
+      "availableAfterQuestion": 7
+    },
+    {
+      "id": "p01",
+      "fileName": "IMG_3240.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-03-14T04:09",
+      "location": "Bakery",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Morning oven",
+      "description": "The shop oven with the display reading 04:07 and loaves inside."
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_3247.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2026-03-14T10:00",
+      "location": "Countryside home",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Countryside yard",
+      "description": "A countryside yard with a roof and green trees."
+    }
+  ],
+  "videos": [
+    {
+      "id": "v02",
+      "fileName": "VID_2010.MOV",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2026-03-13T15:00",
+      "durationSec": 8,
+      "location": "Bakery",
+      "caption": "Camera inside the shop",
+      "description": "Daytime camera inside the shop records a person walking past the bread case, timestamp March 13, 2026 15:00."
+    },
+    {
+      "id": "v01",
+      "fileName": "VID_2021.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2026-03-14T04:12",
+      "durationSec": 8,
+      "location": "In front of the shop",
+      "caption": "Camera in front of the shop",
+      "description": "Nighttime camera in front of the shop. The first frame shows only the shop door and a flour bag. At timestamp 04:13:01, a person wearing a white-striped baseball cap and an apron with a white pocket steps out carrying a flour bag.",
+      "availableAfterQuestion": 9
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Things to remember",
+      "modifiedAt": "2026-03-02T08:00",
+      "body": "Files app passcode: Mrs. Tate's house number, then the day of our wedding anniversary (two digits).\nKnead dough at 3 AM.\nSet the first loaf aside for Mrs. Tate."
+    },
+    {
+      "id": "n2",
+      "title": "Flour bag count March 13",
+      "modifiedAt": "2026-03-13T21:30",
+      "body": "Inner storeroom: batch WF-01 counted 31 bags.\n3 bags used from March 11 to 13.\nOld batch WF-02 has 4 bags left."
+    },
+    {
+      "id": "n3",
+      "title": "Flour and yeast",
+      "modifiedAt": "2026-03-10T09:30",
+      "body": "This round of flour: 40 bags, 50 lb each.\n2,000 lb in total.\nStacked in the inner storeroom, near the door."
+    },
+    {
+      "id": "n4",
+      "title": "Bread debt",
+      "modifiedAt": "2026-03-10T09:00",
+      "body": "Hank owes $320 for bread.\nHank promised to pay at the end of the week.\nThe cafe takes bread every morning."
+    },
+    {
+      "id": "n5",
+      "title": "Nora's medicine",
+      "modifiedAt": "2026-03-01T09:00",
+      "body": "Bought a box of 30 pills on March 1.\nTake 1 pill a day.\nThey run out on March 30."
+    },
+    {
+      "id": "n6",
+      "title": "Baking prep",
+      "modifiedAt": "2026-03-13T17:00",
+      "body": "The shop's bike is used for morning bread deliveries.\nCheck the yeast before kneading.\nLine the bread trays with paper."
+    },
+    {
+      "id": "n7",
+      "title": "Work schedule",
+      "modifiedAt": "2026-03-06T08:00",
+      "body": "Holly: morning sales shift.\nWade: knead dough and log the stock-out ledger.\nKyle: deliver flour and yeast per trip."
+    },
+    {
+      "id": "n8",
+      "title": "Household chores",
+      "modifiedAt": "2026-03-07T20:00",
+      "body": "Zoe has early class on Monday.\nBuy more rice for the house.\nKeep Mrs. Tate's loaf separate, near the door."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Dale Hutchins",
+      "address": "dale@hutchinsmill.example",
+      "to": "Nora Whitfield",
+      "subject": "Delivery receipt for flour batch WF-01",
+      "time": "2026-03-10T08:40",
+      "unread": false,
+      "body": "Ms. Whitfield,\nThis morning I delivered 40 bags of flour from batch WF-01.\nTotal $760. I've received it in full.\nDale Hutchins. Phone (555) 010-2748.",
+      "attachments": [
+        {
+          "name": "receipt.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "from": "Hank Pruitt",
+      "address": "hank@pruittscafe.example",
+      "to": "Nora Whitfield",
+      "subject": "Confirmation of daily bread pickup",
+      "time": "2026-03-09T10:15",
+      "unread": false,
+      "body": "Ms. Whitfield,\nMy cafe takes 30 loaves every morning.\nPrice is $4 per loaf. I'll pay weekly.\nHank.",
+      "attachments": []
+    },
+    {
+      "id": "m3",
+      "from": "Elmsworth Federal",
+      "address": "notices@elmsworthfed.example",
+      "to": "Nora Whitfield",
+      "subject": "Savings interest rate notice",
+      "time": "2026-03-08T09:00",
+      "unread": false,
+      "body": "Dear customer,\nElmsworth Federal announces its 6-month term savings interest rate.\nDetails are available at the service counter.",
+      "attachments": []
+    },
+    {
+      "id": "m4",
+      "from": "Frank Mercer",
+      "address": "frank@mercerproperties.example",
+      "to": "Nora Whitfield",
+      "subject": "March premises rent",
+      "time": "2026-03-09T08:00",
+      "unread": false,
+      "body": "Dear Nora,\nThe March premises rent is $2,400.\nPlease transfer it to me this week.\nUncle Frank.",
+      "attachments": []
+    },
+    {
+      "id": "m5",
+      "from": "Dale Hutchins",
+      "address": "dale@hutchinsmill.example",
+      "to": "Nora Whitfield",
+      "subject": "March flour price list",
+      "time": "2026-03-12T07:30",
+      "unread": false,
+      "body": "Ms. Whitfield,\nI'm sending the March flour price list.\nFlour prices stay the same until the end of the month.\nDale Hutchins.",
+      "attachments": []
+    },
+    {
+      "id": "m6",
+      "from": "Maple Grove Hotel",
+      "address": "bookings@maplegrove.example",
+      "to": "Nora Whitfield",
+      "subject": "Breakfast bread price inquiry",
+      "time": "2026-03-13T10:00",
+      "unread": true,
+      "body": "Hello bakery,\nThe hotel is asking for a price on 100 loaves of breakfast bread per day.\nPlease send us a quote.\nHotel front desk.",
+      "attachments": []
+    }
+  ],
+  "bank": {
+    "bankName": "Elmsworth Federal",
+    "accountName": "Nora Whitfield",
+    "accountNumber": "7315",
+    "balance": 12480,
+    "transactions": [
+      {
+        "id": "t-sales-5",
+        "direction": "in",
+        "counterparty": "Walk-in customers",
+        "memo": "MORNING BREAD SALES",
+        "amount": 596,
+        "date": "2026-03-14",
+        "status": "completed"
+      },
+      {
+        "id": "t-bags",
+        "direction": "out",
+        "counterparty": "Packaging dealer",
+        "memo": "BREAD BAG PURCHASE",
+        "amount": 240,
+        "date": "2026-03-13",
+        "status": "declined"
+      },
+      {
+        "id": "t-water",
+        "direction": "out",
+        "counterparty": "Elmsworth Water Utility",
+        "memo": "WATER BILL",
+        "amount": 85,
+        "date": "2026-03-13",
+        "status": "completed"
+      },
+      {
+        "id": "t-yeast",
+        "direction": "out",
+        "counterparty": "Dale Hutchins",
+        "memo": "YEAST",
+        "amount": 65,
+        "date": "2026-03-13",
+        "status": "completed"
+      },
+      {
+        "id": "t-sales-4",
+        "direction": "in",
+        "counterparty": "Walk-in customers",
+        "memo": "MORNING BREAD SALES",
+        "amount": 590,
+        "date": "2026-03-13",
+        "status": "completed"
+      },
+      {
+        "id": "t-rent",
+        "direction": "out",
+        "counterparty": "Frank Mercer",
+        "memo": "MARCH PREMISES RENT",
+        "amount": 2400,
+        "date": "2026-03-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-sales-3",
+        "direction": "in",
+        "counterparty": "Walk-in customers",
+        "memo": "MORNING BREAD SALES",
+        "amount": 610,
+        "date": "2026-03-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-gas",
+        "direction": "out",
+        "counterparty": "Harlan Gas & Fuel",
+        "memo": "OVEN GAS",
+        "amount": 180,
+        "date": "2026-03-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-hank-1",
+        "direction": "in",
+        "counterparty": "Hank Pruitt",
+        "memo": "BREAD DEBT PAYMENT",
+        "amount": 120,
+        "date": "2026-03-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-pay-wade",
+        "direction": "out",
+        "counterparty": "Wade Calloway",
+        "memo": "FEBRUARY SALARY",
+        "amount": 2750,
+        "date": "2026-03-11",
+        "status": "completed"
+      },
+      {
+        "id": "t-pay-holly",
+        "direction": "out",
+        "counterparty": "Holly Barnes",
+        "memo": "FEBRUARY SALARY",
+        "amount": 3000,
+        "date": "2026-03-11",
+        "status": "completed"
+      },
+      {
+        "id": "t-sales-2",
+        "direction": "in",
+        "counterparty": "Walk-in customers",
+        "memo": "MORNING BREAD SALES",
+        "amount": 580,
+        "date": "2026-03-10",
+        "status": "completed"
+      },
+      {
+        "id": "t-flour",
+        "direction": "out",
+        "counterparty": "Dale Hutchins",
+        "memo": "FLOUR PAYMENT WF01",
+        "amount": 760,
+        "date": "2026-03-10",
+        "status": "completed"
+      },
+      {
+        "id": "t-sales-1",
+        "direction": "in",
+        "counterparty": "Walk-in customers",
+        "memo": "MORNING BREAD SALES",
+        "amount": 600,
+        "date": "2026-03-08",
+        "status": "completed"
+      },
+      {
+        "id": "t-medicine",
+        "direction": "out",
+        "counterparty": "Dunmore Pharmacy",
+        "memo": "BLOOD PRESSURE MEDICINE",
+        "amount": 38,
+        "date": "2026-03-01",
+        "status": "completed"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Buy blood pressure medicine",
+      "start": "2026-03-01T09:00",
+      "allDay": false,
+      "color": "#C98A4B",
+      "end": "2026-03-01T09:30",
+      "location": "Dunmore Pharmacy",
+      "note": "Box of 30 pills"
+    },
+    {
+      "id": "e2",
+      "title": "Wedding day",
+      "start": "2026-03-09",
+      "allDay": true,
+      "color": "#C98A4B",
+      "location": "Nora's home",
+      "note": "Wedding anniversary"
+    },
+    {
+      "id": "e3",
+      "title": "Receive wheat flour",
+      "start": "2026-03-10T07:30",
+      "allDay": false,
+      "color": "#C98A4B",
+      "end": "2026-03-10T08:30",
+      "location": "Bakery",
+      "note": "Delivered by Dale Hutchins"
+    },
+    {
+      "id": "e4",
+      "title": "Pay staff salaries",
+      "start": "2026-03-11T10:00",
+      "allDay": false,
+      "color": "#C98A4B",
+      "end": "2026-03-11T10:30",
+      "location": "Bakery"
+    },
+    {
+      "id": "e5",
+      "title": "Afternoon baking",
+      "start": "2026-03-12T15:00",
+      "allDay": false,
+      "color": "#C98A4B",
+      "end": "2026-03-12T16:00",
+      "location": "Bakery"
+    },
+    {
+      "id": "e6",
+      "title": "Farmers' market run",
+      "start": "2026-03-13T05:30",
+      "allDay": false,
+      "color": "#C98A4B",
+      "end": "2026-03-13T06:30",
+      "location": "Farmers' market"
+    },
+    {
+      "id": "e7",
+      "title": "Count flour bags",
+      "start": "2026-03-13T21:30",
+      "allDay": false,
+      "color": "#C98A4B",
+      "end": "2026-03-13T21:50",
+      "location": "Shop storeroom"
+    },
+    {
+      "id": "e8",
+      "title": "Yeast delivery",
+      "start": "2026-03-14",
+      "allDay": true,
+      "color": "#C98A4B",
+      "location": "Bakery",
+      "note": "Delivered by Kyle"
+    },
+    {
+      "id": "e9",
+      "title": "Holly off to her hometown",
+      "start": "2026-03-14",
+      "allDay": true,
+      "color": "#C98A4B",
+      "location": "Holly's hometown",
+      "note": "Off for two days, March 14 and 15"
+    },
+    {
+      "id": "e10",
+      "title": "Medicine runs out",
+      "start": "2026-03-30",
+      "allDay": true,
+      "color": "#C98A4B",
+      "location": "Nora's home",
+      "note": "Box of 30 pills lasts until today"
+    },
+    {
+      "id": "e11",
+      "title": "Set aside Mrs. Tate's loaf",
+      "start": "2026-03-14T05:30",
+      "allDay": false,
+      "color": "#C98A4B",
+      "end": "2026-03-14T05:45",
+      "location": "End of the lane"
+    },
+    {
+      "id": "e12",
+      "title": "Neighborhood group meeting",
+      "start": "2026-03-20T19:00",
+      "allDay": false,
+      "color": "#C98A4B",
+      "end": "2026-03-20T20:00",
+      "location": "Community hall"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r6",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-14T06:35",
+      "durationSec": 15,
+      "audioFile": "r6.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Mrs. Tate",
+          "text": "Nora, it's Mrs. Tate."
+        },
+        {
+          "t": 2.0,
+          "speaker": "Mrs. Tate",
+          "text": "This morning I didn't see the loaf."
+        },
+        {
+          "t": 3.9,
+          "speaker": "Mrs. Tate",
+          "text": "I've been sitting and waiting since early."
+        },
+        {
+          "t": 5.5,
+          "speaker": "Mrs. Tate",
+          "text": "Are you all right, dear?"
+        },
+        {
+          "t": 6.8,
+          "speaker": "Mrs. Tate",
+          "text": "I've saved a little rice pudding for you."
+        },
+        {
+          "t": 8.6,
+          "speaker": "Mrs. Tate",
+          "text": "When you're back, come see me."
+        },
+        {
+          "t": 10.5,
+          "speaker": "Mrs. Tate",
+          "text": "I'm at the house at the end of the lane."
+        },
+        {
+          "t": 12.2,
+          "speaker": "Mrs. Tate",
+          "text": "Call me back, dear."
+        }
+      ],
+      "caller": "Mrs. Tate"
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-13T18:30",
+      "durationSec": 17,
+      "audioFile": "r4.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Holly Barnes",
+          "text": "Ms. Whitfield, it's Holly."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Holly Barnes",
+          "text": "I'd like two days off to go back to my hometown."
+        },
+        {
+          "t": 3.7,
+          "speaker": "Holly Barnes",
+          "text": "I'm going back for my grandfather's memorial service."
+        },
+        {
+          "t": 5.2,
+          "speaker": "Holly Barnes",
+          "text": "Could you cover the morning shift for me?"
+        },
+        {
+          "t": 6.7,
+          "speaker": "Holly Barnes",
+          "text": "I left the small change in the drawer."
+        },
+        {
+          "t": 8.4,
+          "speaker": "Holly Barnes",
+          "text": "Thank you so much."
+        },
+        {
+          "t": 9.6,
+          "speaker": "Holly Barnes",
+          "text": "I'll be back at work on the sixteenth."
+        },
+        {
+          "t": 11.2,
+          "speaker": "Holly Barnes",
+          "text": "Please call me back."
+        },
+        {
+          "t": 12.6,
+          "speaker": "Holly Barnes",
+          "text": "I left the key at the counter."
+        },
+        {
+          "t": 14.2,
+          "speaker": "Holly Barnes",
+          "text": "Take care of your health."
+        }
+      ],
+      "caller": "Holly Barnes"
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-12T19:40",
+      "durationSec": 17,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Hank Pruitt",
+          "text": "Ms. Whitfield, it's Hank."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Hank Pruitt",
+          "text": "I'd like to ask for more time on the remaining debt."
+        },
+        {
+          "t": 3.9,
+          "speaker": "Hank Pruitt",
+          "text": "My cafe has been a bit quiet this week."
+        },
+        {
+          "t": 5.6,
+          "speaker": "Hank Pruitt",
+          "text": "I won't stiff you."
+        },
+        {
+          "t": 6.9,
+          "speaker": "Hank Pruitt",
+          "text": "Please keep delivering bread as usual."
+        },
+        {
+          "t": 8.5,
+          "speaker": "Hank Pruitt",
+          "text": "I'll pay more at the end of the week."
+        },
+        {
+          "t": 9.8,
+          "speaker": "Hank Pruitt",
+          "text": "Thank you so much."
+        },
+        {
+          "t": 11.4,
+          "speaker": "Hank Pruitt",
+          "text": "Please call me back."
+        },
+        {
+          "t": 13.0,
+          "speaker": "Hank Pruitt",
+          "text": "I'll stop by the shop early tomorrow."
+        },
+        {
+          "t": 14.5,
+          "speaker": "Hank Pruitt",
+          "text": "I'll pick up the bread as usual."
+        }
+      ],
+      "caller": "Hank Pruitt"
+    },
+    {
+      "id": "r1",
+      "kind": "memo",
+      "recordedAt": "2026-03-13T21:40",
+      "durationSec": 22,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.3,
+          "speaker": "Nora Whitfield",
+          "text": "Finished counting the storeroom at nine thirty tonight."
+        },
+        {
+          "t": 3.7,
+          "speaker": "Nora Whitfield",
+          "text": "There are thirty-one bags of new flour left."
+        },
+        {
+          "t": 6.5,
+          "speaker": "Nora Whitfield",
+          "text": "Check the stock-out ledger again tomorrow."
+        },
+        {
+          "t": 9.4,
+          "speaker": "Nora Whitfield",
+          "text": "Keep Mrs. Tate's loaf set aside near the door."
+        },
+        {
+          "t": 12.6,
+          "speaker": "Nora Whitfield",
+          "text": "Knead the dough at three in the morning."
+        },
+        {
+          "t": 15.3,
+          "speaker": "Nora Whitfield",
+          "text": "Remember to take my medicine before bed."
+        },
+        {
+          "t": 18.1,
+          "speaker": "Nora Whitfield",
+          "text": "Lock the storeroom gate before going home."
+        }
+      ],
+      "title": "Counting the flour bags"
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-14T03:41",
+      "durationSec": 15,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Kyle Rourke",
+          "text": "Ms. Whitfield, it's Kyle."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Kyle Rourke",
+          "text": "I got to the shop at three forty."
+        },
+        {
+          "t": 4.0,
+          "speaker": "Kyle Rourke",
+          "text": "I've finished delivering the yeast."
+        },
+        {
+          "t": 5.7,
+          "speaker": "Kyle Rourke",
+          "text": "I signed the yeast delivery slip."
+        },
+        {
+          "t": 7.5,
+          "speaker": "Kyle Rourke",
+          "text": "I'm heading out first; I'll drop by early tomorrow."
+        },
+        {
+          "t": 9.3,
+          "speaker": "Kyle Rourke",
+          "text": "My bike was parked outside the gate for a while."
+        },
+        {
+          "t": 11.0,
+          "speaker": "Kyle Rourke",
+          "text": "If you get this, please call me back."
+        },
+        {
+          "t": 12.7,
+          "speaker": "Kyle Rourke",
+          "text": "Thank you so much."
+        }
+      ],
+      "caller": "Kyle Rourke"
+    },
+    {
+      "id": "r5",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-15T09:15",
+      "durationSec": 15,
+      "audioFile": "r5.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Lena",
+          "text": "Ms. Whitfield, it's Lena."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Lena",
+          "text": "Wade offered me a few bags of wheat flour."
+        },
+        {
+          "t": 3.8,
+          "speaker": "Lena",
+          "text": "Wade arranged to deliver at the wholesale market tomorrow evening."
+        },
+        {
+          "t": 5.9,
+          "speaker": "Lena",
+          "text": "I'm calling to double-check."
+        },
+        {
+          "t": 7.3,
+          "speaker": "Lena",
+          "text": "I'm buying flour to bake bread."
+        },
+        {
+          "t": 8.8,
+          "speaker": "Lena",
+          "text": "Wade's price is cheaper than the dealer's."
+        },
+        {
+          "t": 10.8,
+          "speaker": "Lena",
+          "text": "It seemed odd, so I'm calling to ask you."
+        },
+        {
+          "t": 12.5,
+          "speaker": "Lena",
+          "text": "Please call me back."
+        }
+      ],
+      "caller": "Lena",
+      "availableAfterQuestion": 10
+    }
+  ],
+  "files": {
+    "passcode": "1809",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "Stock-out ledger.pdf",
+        "type": "pdf",
+        "date": "2026-03-14",
+        "size": "84 KB",
+        "textBody": "STOCK-OUT LEDGER — WEEK OF MARCH 10, 2026\nMarch 11  issued 1 bag — baking\nMarch 12  issued 1 bag — baking\nMarch 13  issued 1 bag — baking\nMarch 14 04:12  issued 6 bags — delivered to Kyle",
+        "description": "Ledger of flour bags issued during the week."
+      },
+      {
+        "id": "d2",
+        "name": "Yeast delivery slip 14-03.pdf",
+        "type": "pdf",
+        "date": "2026-03-14",
+        "size": "72 KB",
+        "textBody": "YEAST DELIVERY SLIP\nDelivery date: March 14, 2026\nArrival time at shop: 03:40\nDelivery finished: 03:55\nDelivered by: Kyle Rourke\nReceived by: Nora Whitfield",
+        "description": "Yeast delivery slip for the morning of March 14."
+      },
+      {
+        "id": "d3",
+        "name": "Premises lease contract.pdf",
+        "type": "pdf",
+        "date": "2026-01-15",
+        "size": "120 KB",
+        "textBody": "PREMISES LEASE CONTRACT\nLessor: Frank Mercer\nLessee: Nora Whitfield\nRent: $2,400 per month\nTerm: 12 months",
+        "description": "Lease contract for the bakery premises."
+      },
+      {
+        "id": "d4",
+        "name": "Bread price list.txt",
+        "type": "text",
+        "date": "2026-03-05",
+        "size": "9 KB",
+        "textBody": "BREAD PRICE LIST\nStandard loaf: $4 each\nSpecial loaf: $6 each\nPrices unchanged until the end of March.",
+        "description": "The shop's bread price list."
+      },
+      {
+        "id": "d5",
+        "name": "Baking schedule.txt",
+        "type": "text",
+        "date": "2026-03-06",
+        "size": "8 KB",
+        "textBody": "BAKING SCHEDULE\nKnead dough: 3:00\nBake bread: 4:00\nMorning sales: 5:30\nAfternoon bread: 15:00",
+        "description": "The shop's daily baking schedule."
+      }
+    ]
+  },
+  "suspects": [
+    {
+      "id": "wade",
+      "name": "Wade Calloway",
+      "role": "Assistant baker",
+      "color": "#7BC95A",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "hank",
+      "name": "Hank Pruitt",
+      "role": "Customer in debt",
+      "color": "#C95A7B",
+      "symbol": "cup.and.saucer.fill"
+    },
+    {
+      "id": "holly",
+      "name": "Holly Barnes",
+      "role": "Sales clerk",
+      "color": "#B45AC9",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "kyle",
+      "name": "Kyle Rourke",
+      "role": "Flour delivery driver",
+      "color": "#C9A65A",
+      "symbol": "car.fill"
+    }
+  ],
+  "culpritId": "wade",
+  "ending": {
+    "truth": [
+      "On March 10, the shop received 40 bags of flour from batch WF-01, recorded in the dealer's email and in Nora's notes. Over the following days, Wade swapped the good flour for cheap flour and sold the good flour to other shops.",
+      "On the evening of March 13, Nora counted 31 bags left in the storeroom after using 3, which is 6 bags or 300 lb short of the 40 delivered. On the morning of March 14 Nora went to check and dropped her phone in front of the shop.",
+      "The ledger records 6 bags of flour issued to Kyle at 04:12, but the yeast delivery slip shows Kyle left the shop at 03:55. The camera in front of the shop recorded a person in a white-striped baseball cap and an apron with a white pocket carrying a flour bag to the bike at 04:13.",
+      "Hank still owes $200 for bread, but the market gate clock photo at 04:10 places Hank at the market on the morning of March 14. Holly was off in her hometown on March 14 and 15 according to Nora's calendar.",
+      "The staff locker photo shows the apron with the white pocket hanging in Wade Calloway's locker, and Lena's voicemail shows Wade offering flour for sale, arranging delivery at the wholesale market. Nora returned to the shop safely on the morning of March 18.",
+      "Thank you for reading this phone all the way through. This morning, Nora once again set the first loaf aside for the old lady at the end of the lane."
+    ],
+    "wrongVerdictNote": "Wrong person. Compare the stock-out ledger with the yeast delivery slip again, and compare the time on the market gate clock with the time the bag carrier appears in the video."
+  }
+}

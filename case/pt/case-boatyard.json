@@ -1,0 +1,2131 @@
+{
+  "id": "boatyard",
+  "title": "O Estaleiro",
+  "language": "pt",
+  "voices": {
+    "Ben Archer": {
+      "gender": "male"
+    },
+    "Cole Brennan": {
+      "gender": "male"
+    },
+    "Ian Maddox": {
+      "gender": "male"
+    },
+    "Mãe": {
+      "gender": "female"
+    },
+    "Phil Garrity": {
+      "gender": "male"
+    },
+    "Walter Pruitt": {
+      "gender": "male"
+    }
+  },
+  "narrator": {
+    "name": "Hannah Pruitt",
+    "role": "Filha de Walter Pruitt",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "title",
+      "text": "Estaleiro Saltmarsh, 6h, 15 de março",
+      "subtitle": "A largada foi combinada com o cliente. O dono do estaleiro nunca apareceu."
+    },
+    {
+      "type": "text",
+      "text": "A régua de madeira do vovô ainda está sobre a mesa. Sempre que papai sai do estaleiro, ele a guarda na gaveta, sem nunca esquecer."
+    },
+    {
+      "type": "text",
+      "text": "Sou Hannah Pruitt, filha de Walter Pruitt. Na noite de 14 de março, papai não voltou para casa."
+    },
+    {
+      "type": "text",
+      "text": "Às 7h15 de 15 de março, encontrei o celular do papai no escritório do estaleiro."
+    },
+    {
+      "type": "text",
+      "text": "Dizem que papai fugiu porque o barco estava atrasado. Mas papai tinha marcado a largada com o cliente para as 6h daquele dia."
+    },
+    {
+      "type": "text",
+      "text": "Avisei a delegacia do xerife. Eles anotaram, mas não leram este celular."
+    },
+    {
+      "type": "text",
+      "text": "Estou no hospital com a mamãe, então só consigo ver uma resposta por vez. Preciso de alguém de fora da família para ler o celular."
+    },
+    {
+      "type": "text",
+      "text": "Preciso da verdade, não de consolo. Se eu estiver errada, diga que estou errada."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Por onde eu começo?",
+          "replies": [
+            "Por uma foto que o papai tirou na noite de 14 de março."
+          ]
+        },
+        {
+          "text": "Entendido.",
+          "replies": [
+            "Então comece por uma foto que o papai tirou na noite de 14 de março."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "A primeira tarefa é pequena: abra o app Fotos e olhe a foto da proa do barco que o papai tirou na noite de 14 de março."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "O celular está aberto no app Fotos. A foto da proa da noite de 14 de março é a mais recente do celular.",
+      "prompt": "Que número está pintado na proa do barco nessa foto?",
+      "accepted": [
+        "27",
+        "número 27",
+        "nº 27",
+        "n. 27",
+        "27 na proa",
+        "vinte e sete",
+        "o número 27",
+        "number 27",
+        "no. 27",
+        "27 on the bow",
+        "twenty-seven",
+        "twenty seven",
+        "the number 27"
+      ],
+      "nearMisses": [
+        {
+          "answer": "21",
+          "reply": "Quase. Dê zoom no meio da proa."
+        },
+        {
+          "answer": "72",
+          "reply": "Dois dígitos estão trocados. Leia o número pintado de novo."
+        }
+      ],
+      "correctReply": "Correto, o número pintado na proa é 27. Esse número ainda não diz quem estava no estaleiro naquela hora.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Veja o app Fotos, a foto da proa da noite de 14 de março.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abra a foto da proa e dê zoom no meio da imagem.",
+          "appId": "photos",
+          "itemId": "p01"
+        },
+        {
+          "level": 3,
+          "text": "O número pintado tem dois dígitos, e o primeiro é 2.",
+          "appId": "photos",
+          "itemId": "p01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Você tem o número pintado na proa. A nota do papai menciona um lote separado de madeira no pátio externo.",
+      "prompt": "Com qual código está marcado o lote de madeira do pátio externo?",
+      "accepted": [
+        "LB-12",
+        "LB12",
+        "lb 12",
+        "código LB-12",
+        "lote LB-12",
+        "lote LB12",
+        "code LB-12",
+        "batch LB-12",
+        "batch LB12"
+      ],
+      "nearMisses": [
+        {
+          "answer": "LB-05",
+          "reply": "Esse é o lote do pátio interno. Encontre o lote do pátio externo."
+        }
+      ],
+      "correctReply": "Correto, o lote do pátio externo tem o código LB-12. Esse código ainda não diz quantas tábuas restam.",
+      "unlocks": {
+        "apps": [
+          "calendar"
+        ],
+        "items": [
+          {
+            "id": "photos.p03",
+            "label": "Foto do caminhão de madeira"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Leia as notas sobre a contagem de madeira.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "Abra a nota de contagem de madeira de 14 de março.",
+          "appId": "notes",
+          "itemId": "n2"
+        },
+        {
+          "level": 3,
+          "text": "O código começa com GH e está na linha do pátio externo.",
+          "appId": "notes",
+          "itemId": "n2"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "mediaOnly": true,
+      "context": "O calendário mostra uma largada na manhã de 15 de março. A foto do caminhão de madeira acabou de aparecer no app Fotos.",
+      "prompt": "Qual é a placa do caminhão nessa foto?",
+      "accepted": [
+        "3PTV 745",
+        "3PTV745",
+        "3ptv-745",
+        "3 PTV 745",
+        "placa 3PTV 745",
+        "placa do caminhão 3PTV 745",
+        "número da placa 3PTV 745",
+        "plate 3PTV 745",
+        "license plate 3PTV 745",
+        "plate number 3PTV 745"
+      ],
+      "nearMisses": [
+        {
+          "answer": "745",
+          "reply": "Falta o começo da placa. Leia a placa inteira."
+        },
+        {
+          "answer": "3PTV 754",
+          "reply": "Os dois últimos dígitos estão trocados. Leia a placa de novo."
+        }
+      ],
+      "correctReply": "Correto, a placa na foto é 3PTV 745. Essa placa ainda não diz quem dirigiu o caminhão na noite de 14 de março.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Veja o app Fotos, a foto do caminhão de madeira no estaleiro.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abra a foto do caminhão de madeira e dê zoom na parte de baixo do caminhão.",
+          "appId": "photos",
+          "itemId": "p03"
+        },
+        {
+          "level": 3,
+          "text": "A placa começa com o número 3 e as letras PTV, seguidos de três dígitos.",
+          "appId": "photos",
+          "itemId": "p03"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "Você tem a placa do caminhão de madeira. O extrato bancário mostra duas transferências de Ian antes do dia da largada.",
+      "prompt": "Quanto somam as duas transferências de Ian?",
+      "accepted": [
+        "16000",
+        "16.000",
+        "$16.000",
+        "$16,000",
+        "16 mil",
+        "$16 mil",
+        "dezesseis mil",
+        "dezesseis mil dólares",
+        "16000 dólares",
+        "16.000 dólares",
+        "16000 usd",
+        "16,000",
+        "16k",
+        "$16k",
+        "16 grand",
+        "sixteen thousand",
+        "sixteen thousand dollars",
+        "16000 dollars",
+        "16,000 dollars",
+        "16000 bucks"
+      ],
+      "nearMisses": [
+        {
+          "answer": "9,000",
+          "reply": "Essa é a segunda transferência. Some o sinal."
+        },
+        {
+          "answer": "7,000",
+          "reply": "Esse é o sinal. Some a segunda transferência."
+        }
+      ],
+      "correctReply": "Correto, as duas transferências somam $16,000. Esse valor ainda não diz quem levou a madeira.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Veja o extrato bancário e procure as transferências recebidas de Ian.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "A segunda transferência de Ian é de 10 de março.",
+          "appId": "bank",
+          "itemId": "t-ian-2"
+        },
+        {
+          "level": 3,
+          "text": "Some $7,000 e $9,000.",
+          "appId": "bank",
+          "itemId": "t-ian-2"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "Você somou as transferências de Ian. No Gravador de Voz há uma mensagem de voz de Ben na noite de 14 de março.",
+      "prompt": "A que horas Ben diz que trancou o portão lateral?",
+      "accepted": [
+        "21:50",
+        "2150",
+        "21.50",
+        "21h50",
+        "9:50 da noite",
+        "9:50 pm",
+        "9:50pm",
+        "nove e cinquenta",
+        "dez menos dez",
+        "dez para as dez",
+        "9:50 p.m.",
+        "950pm",
+        "950 pm",
+        "nine fifty",
+        "nine fifty pm",
+        "nine fifty p.m.",
+        "ten to ten",
+        "ten minutes to ten"
+      ],
+      "nearMisses": [
+        {
+          "answer": "21:52",
+          "reply": "Essa é a hora em que a mensagem foi gravada. Ouça a hora que Ben menciona na mensagem."
+        },
+        {
+          "answer": "21:40",
+          "reply": "Quase. Ouça de novo a parte em que Ben diz a hora em que trancou o portão."
+        }
+      ],
+      "correctReply": "Correto, Ben diz que trancou o portão lateral às 21:50. Essa hora ainda não diz quem estava no pátio de madeira.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Ouça as mensagens de voz no Gravador de Voz.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Abra a mensagem de voz de Ben da noite de 14 de março.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "A hora de trancar o portão é dita na segunda frase da mensagem de voz.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "Você tem a hora em que o portão lateral foi trancado. O e-mail do fornecedor informa o número de tábuas LB-12 entregues, e a nota do papai informa o número contado no pátio externo.",
+      "prompt": "Quantas tábuas estão faltando no pátio externo?",
+      "accepted": [
+        "15",
+        "15 tábuas",
+        "quinze",
+        "quinze tábuas",
+        "15 boards",
+        "fifteen",
+        "fifteen boards"
+      ],
+      "nearMisses": [
+        {
+          "answer": "71",
+          "reply": "Esse é o número contado. Subtraia-o do número entregue."
+        },
+        {
+          "answer": "86",
+          "reply": "Esse é o número entregue. Subtraia dele o número contado."
+        }
+      ],
+      "correctReply": "Correto, faltam 15 tábuas no pátio externo. Essa falta ainda não diz quem levou a madeira.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Leia o e-mail do fornecedor e a nota de contagem de madeira.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "O e-mail do fornecedor informa o número de tábuas entregues. A nota de contagem de madeira informa o número contado.",
+          "appId": "mail",
+          "itemId": "m1"
+        },
+        {
+          "level": 3,
+          "text": "Subtraia 71 de 86.",
+          "appId": "mail",
+          "itemId": "m1"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "Você sabe quantas tábuas estão faltando. O app Arquivos está aberto; a senha é formada por duas informações que já estão no celular.",
+      "prompt": "Qual carrinho o registro do pátio de madeira mostra saindo para o pátio às 23:05?",
+      "accepted": [
+        "TC-03",
+        "TC03",
+        "tc 03",
+        "carrinho TC-03",
+        "carro TC-03",
+        "cart TC-03",
+        "trolley TC-03"
+      ],
+      "nearMisses": [
+        {
+          "answer": "TC-01",
+          "reply": "Esse é o carrinho que entrou às 21:55. Encontre a linha que saiu às 23:05."
+        },
+        {
+          "answer": "TC-02",
+          "reply": "O registro não lista esse carrinho na noite de 14 de março. Encontre a linha que saiu às 23:05."
+        }
+      ],
+      "correctReply": "Correto, o registro do pátio de madeira mostra o carrinho TC-03 saindo para o pátio às 23:05. Esse código de carrinho ainda não diz de quem é o carrinho.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p12",
+            "label": "Foto da bancada de ferramentas"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Abra o app Arquivos. A senha é formada pelo número da casa nas mensagens da Mãe e pela data de nascimento no Calendário.",
+          "appId": "files"
+        },
+        {
+          "level": 2,
+          "text": "Abra o registro do pátio de madeira de 14 de março no app Arquivos.",
+          "appId": "files",
+          "itemId": "d1"
+        },
+        {
+          "level": 3,
+          "text": "A linha das 23:05 mostra um código de carrinho começando com TC-0.",
+          "appId": "files",
+          "itemId": "d1"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "Você tem o código do carrinho que saiu às 23:05. A foto da bancada de ferramentas acabou de aparecer no app Fotos.",
+      "prompt": "Ao lado de que objeto está a etiqueta TC-03 nessa foto?",
+      "accepted": [
+        "boné",
+        "boné de beisebol",
+        "um boné de beisebol",
+        "o boné",
+        "chapéu",
+        "chapéu com âncora",
+        "boné com âncora",
+        "boné azul",
+        "chapéu azul",
+        "boné de beisebol azul",
+        "boné de beisebol com âncora",
+        "boné azul com âncora",
+        "cap",
+        "baseball cap",
+        "a baseball cap",
+        "the cap",
+        "hat",
+        "hat with anchor",
+        "cap with anchor",
+        "cap with an anchor",
+        "baseball cap with anchor",
+        "blue hat",
+        "blue cap",
+        "blue baseball cap",
+        "anchor hat",
+        "anchor cap",
+        "blue anchor hat",
+        "blue anchor cap",
+        "blue baseball cap with anchor"
+      ],
+      "nearMisses": [
+        {
+          "answer": "caderno",
+          "reply": "O caderno está mais longe da etiqueta. Olhe o objeto grande bem ao lado da etiqueta TC-03, à esquerda."
+        },
+        {
+          "answer": "garrafa d'água",
+          "reply": "A garrafa d'água está no canto direito da foto. Olhe o objeto grande bem ao lado da etiqueta TC-03, à esquerda."
+        },
+        {
+          "answer": "régua",
+          "reply": "A régua está na parte de baixo da foto. Olhe o objeto grande bem ao lado da etiqueta TC-03, à esquerda."
+        },
+        {
+          "answer": "etiqueta TC-01",
+          "reply": "A outra etiqueta está acima. Olhe o objeto grande bem ao lado da etiqueta TC-03, à esquerda."
+        }
+      ],
+      "correctReply": "Correto, a etiqueta TC-03 está ao lado de um boné de beisebol. Esse objeto ainda não diz quem o usou na noite de 14 de março.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-driver",
+            "label": "Mensagens do balseiro"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Veja o app Fotos, a foto da bancada de ferramentas.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abra a foto da bancada de ferramentas e encontre a etiqueta TC-03.",
+          "appId": "photos",
+          "itemId": "p12"
+        },
+        {
+          "level": 3,
+          "text": "O objeto que você procura é algo de usar na cabeça, logo à esquerda da etiqueta TC-03.",
+          "appId": "photos",
+          "itemId": "p12"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "mediaOnly": true,
+      "context": "Você conhece o objeto ao lado da etiqueta TC-03. A conversa do balseiro apareceu, com uma foto anexada.",
+      "prompt": "Que horas o relógio na foto enviada pelo balseiro mostra?",
+      "accepted": [
+        "21:20",
+        "2120",
+        "21.20",
+        "9:20",
+        "9:20 pm",
+        "21h20",
+        "21h",
+        "nove e vinte",
+        "nove e vinte da noite",
+        "9:20 p.m.",
+        "9:20pm",
+        "920pm",
+        "twenty past nine",
+        "nine twenty",
+        "nine twenty pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "21:24",
+          "reply": "Essa é a hora em que a mensagem foi enviada. Olhe o relógio na foto."
+        },
+        {
+          "answer": "21:36",
+          "reply": "Essa é a hora em que a foto da proa foi tirada. Olhe o relógio na foto que o balseiro enviou."
+        }
+      ],
+      "correctReply": "Correto, o relógio na foto do balseiro marca 21:20. Esse horário ainda não diz quem estava no pátio de madeira.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Vídeo do pátio de madeira"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Leia a conversa do balseiro em Mensagens.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Abra a foto anexada na conversa do balseiro.",
+          "appId": "messages",
+          "itemId": "c-driver"
+        },
+        {
+          "level": 3,
+          "text": "O ponteiro dos minutos aponta exatamente para o 4, e o ponteiro das horas está perto do 9.",
+          "appId": "messages",
+          "itemId": "c-driver"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "mediaOnly": true,
+      "context": "Você tem a hora do relógio na foto do balseiro. O vídeo do pátio de madeira apareceu no app Fotos.",
+      "prompt": "Qual é o horário marcado quando a primeira pessoa aparece no vídeo?",
+      "accepted": [
+        "23:12",
+        "2312",
+        "23.12",
+        "23:12:01",
+        "11:12 pm",
+        "23h12",
+        "onze e doze",
+        "onze e doze da noite",
+        "11:12 p.m.",
+        "11:12pm",
+        "1112pm",
+        "twelve past eleven",
+        "eleven twelve",
+        "eleven twelve pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "23:11",
+          "reply": "Esse é o minuto em que a gravação começa. Continue assistindo até alguém entrar em cena."
+        },
+        {
+          "answer": "23:05",
+          "reply": "Esse é o horário no registro do pátio de madeira. Olhe o horário marcado no vídeo."
+        }
+      ],
+      "correctReply": "Correto, a primeira pessoa aparece no horário 23:12. Esse horário ainda não diz quem é essa pessoa.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "voiceMemos.r5",
+            "label": "Novo correio de voz"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Assista ao vídeo do pátio de madeira no app Fotos.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abra o vídeo do pátio de madeira e assista até o fim da gravação.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "A pessoa aparece no sétimo segundo da gravação.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "Você tem o horário em que a pessoa aparece no vídeo. Um novo correio de voz apareceu no Gravador de Voz.",
+      "prompt": "O novo correio de voz menciona um local de encontro para a entrega da madeira. Onde é?",
+      "accepted": [
+        "porto da balsa",
+        "o porto da balsa",
+        "no porto da balsa",
+        "porto da balsa de Saltmarsh",
+        "atracadouro da balsa",
+        "embarcadouro da balsa",
+        "balsa",
+        "a balsa",
+        "ferry landing",
+        "the ferry landing",
+        "at the ferry landing",
+        "Saltmarsh ferry landing",
+        "the Saltmarsh ferry landing",
+        "ferry",
+        "the ferry"
+      ],
+      "nearMisses": [
+        {
+          "answer": "pátio de madeira",
+          "reply": "O pátio de madeira é um lugar diferente. Ouça de novo onde a entrega é combinada no correio de voz."
+        }
+      ],
+      "correctReply": "Correto, o correio de voz cita o porto da balsa como local de encontro da entrega. Esse lugar ainda não diz de quem é o carrinho TC-03.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p15",
+            "label": "Foto do quadro de atribuição de carrinhos"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Ouça o novo correio de voz no Gravador de Voz.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Abra o correio de voz de Phil.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        },
+        {
+          "level": 3,
+          "text": "O local de encontro da entrega é dito na terceira frase do correio de voz.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "context": "Você tem o local de encontro da entrega. A foto do quadro de atribuição de carrinhos apareceu no app Fotos.",
+      "prompt": "De quem é o nome ao lado do carrinho TC-03 no quadro de atribuição de carrinhos?",
+      "accepted": [
+        "Cole",
+        "Cole Brennan",
+        "Brennan",
+        "Sr. Cole",
+        "Sr. Brennan",
+        "Sr. Cole Brennan",
+        "jovem Cole",
+        "Mr. Cole",
+        "Mr. Brennan",
+        "Mr. Cole Brennan",
+        "young Cole"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Ben Archer",
+          "reply": "Essa é a linha do carrinho TC-01. Encontre a linha do carrinho TC-03."
+        },
+        {
+          "answer": "Nora Whitfield",
+          "reply": "Essa é a linha do carrinho TC-02. Encontre a linha do carrinho TC-03."
+        }
+      ],
+      "correctReply": "Correto, o quadro de atribuição de carrinhos lista o carrinho TC-03 ao lado de Cole Brennan. Esse nome fecha a cadeia de fatos no celular.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Confira o app Fotos, a foto do quadro de atribuição de carrinhos.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abra a foto do quadro de atribuição de carrinhos e encontre a linha do carrinho TC-03.",
+          "appId": "photos",
+          "itemId": "p15"
+        },
+        {
+          "level": 3,
+          "text": "A linha do carrinho TC-03 está na terceira fileira do quadro.",
+          "appId": "photos",
+          "itemId": "p15"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Não é isso. Reveja os fatos no celular.",
+    "Não confere. Tente reler o item que você acabou de abrir.",
+    "Não é isso. O fato de que você precisa ainda está no celular.",
+    "Não confere. Verifique de novo os horários e números no celular."
+  ],
+  "finalePrompt": "O celular agora tem fatos suficientes. Com base neles, quem levou a madeira do estaleiro?",
+  "phone": {
+    "ownerName": "Walter Pruitt",
+    "clock": "08:15",
+    "today": "2026-03-20",
+    "wallpaperColor": "#4B5C6B",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#8A6D4B",
+        "symbol": "hammer.fill",
+        "caption": "A régua do pai",
+        "imageFile": "p04.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 3,
+        "markedDays": [
+          8,
+          14,
+          15,
+          29
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Mensagens",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "Nenhuma mensagem ainda",
+        "placeholderCaption": "Mensagens do Walt",
+        "badgeCount": 2
+      },
+      {
+        "id": "photos",
+        "name": "Fotos",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "Nenhuma foto ainda",
+        "placeholderCaption": "Fotos no celular",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notas",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nenhuma nota ainda",
+        "placeholderCaption": "Notas do Walt",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Gravador de Voz",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nenhuma gravação ainda",
+        "placeholderCaption": "Gravações de voz e correios de voz",
+        "badgeCount": 0
+      },
+      {
+        "id": "bank",
+        "name": "Banco",
+        "symbol": "building.columns.fill",
+        "color": "#007AFF",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nenhuma transação ainda",
+        "placeholderCaption": "Extrato do Walt",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "E-mail",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nenhum e-mail ainda",
+        "placeholderCaption": "E-mails do Walt",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "Calendário",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nenhum evento ainda",
+        "placeholderCaption": "Calendário do Walt",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "Arquivos",
+        "symbol": "folder.fill",
+        "color": "#8E8E93",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nenhum arquivo ainda",
+        "placeholderCaption": "Arquivos com senha",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-mom",
+      "name": "Mãe",
+      "color": "#C97B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-09T07:12",
+          "text": "Walt, nossa casa é o número 18 da Anchor Lane. Venha jantar em casa hoje à noite."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-09T07:20",
+          "text": "Certo. Vou ficar no estaleiro até a tarde. A régua do meu pai está guardada."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-14T18:02",
+          "text": "Só restam 15 dos seus comprimidos. Lembre-se de comprar mais."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-14T18:09",
+          "text": "Certo, compro amanhã. Tome 1 comprimido por dia."
+        }
+      ]
+    },
+    {
+      "id": "c-hannah",
+      "name": "Hannah",
+      "color": "#5A7BC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-13T20:14",
+          "text": "Pai, amanhã passo no estaleiro para ajudar a pintar o barco."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T20:20",
+          "text": "Certo. O lançamento ao mar é cedo, dia 15 de março."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-14T19:31",
+          "text": "Pai, você já comeu? A mamãe fez sopa de frutos do mar."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-14T19:40",
+          "text": "Já comi. Vou recontar a madeira no pátio externo e depois vou para casa."
+        }
+      ]
+    },
+    {
+      "id": "c-ian",
+      "name": "Ian Maddox",
+      "color": "#C95A7B",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-06T09:02",
+          "text": "Sr. Pruitt, transferi o sinal. Por favor, entregue o barco na manhã do dia 15 de março."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-06T09:10",
+          "text": "Certo. O preço do barco é $36,000, e você pagará em duas parcelas."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-10T14:20",
+          "text": "Transferi a mais, Sr. Pruitt. Pago o restante no lançamento."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-14T20:05",
+          "text": "Hoje à noite passo no estaleiro para olhar o barco um pouco."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-14T20:12",
+          "text": "Certo, venha antes das 21:00."
+        }
+      ]
+    },
+    {
+      "id": "c-cole",
+      "name": "Cole Brennan",
+      "color": "#7BC95A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-11T09:15",
+          "text": "Sr. Pruitt, terminei de empilhar a madeira no pátio externo."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-11T09:22",
+          "text": "Certo. Confira de novo a pilha de madeira perto do portão."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-14T19:00",
+          "text": "O lançamento de amanhã é cedo, eu cuido dos carrinhos. Sr. Pruitt, descanse cedo."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-14T19:06",
+          "text": "Certo. Lembre-se de trancar o pátio de madeira antes de ir para casa."
+        }
+      ]
+    },
+    {
+      "id": "c-ben",
+      "name": "Ben Archer",
+      "color": "#B45AC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-12T08:30",
+          "text": "Walt, terminei de aplainar as tábuas do pátio interno."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-12T08:36",
+          "text": "Certo. Esta tarde vamos montar a estrutura."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-14T21:30",
+          "text": "Walt, estou prestes a ir para casa. Vou trancar o portão lateral e te ligo."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-14T21:35",
+          "text": "Certo. Me avise assim que trancar."
+        }
+      ]
+    },
+    {
+      "id": "c-gus",
+      "name": "Gus Harlan",
+      "color": "#5AC9B4",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-08T08:20",
+          "text": "Walt, a madeira foi toda entregue. Vou enviar o recibo por e-mail."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-08T08:27",
+          "text": "Certo. Recebi o pedido completo."
+        }
+      ]
+    },
+    {
+      "id": "c-crew",
+      "name": "Estaleiro Saltmarsh",
+      "color": "#C9A65A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-11T08:00",
+          "text": "Ben: A madeira do pátio interno está empilhada, Walt."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-11T08:05",
+          "text": "Certo. Todos, confiram de novo a pilha de madeira perto do portão."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-12T16:30",
+          "text": "Cole: Esta tarde terminei de pintar o lado de bombordo."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T17:45",
+          "text": "Nora: O cronograma de lançamentos está meio apertado esta semana."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T17:50",
+          "text": "Certo. Se alguém estiver cansado, me avise cedo."
+        }
+      ]
+    },
+    {
+      "id": "c-driver",
+      "name": "Joe, o balseiro",
+      "color": "#8E8E93",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-11T15:40",
+          "text": "Sr. Pruitt, a viagem da balsa desta tarde estava lotada de passageiros."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-11T15:47",
+          "text": "Certo. Vá com calma por aí."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-14T21:24",
+          "text": "Vi o Ian no porto da balsa hoje à noite. Estou enviando a foto aqui.",
+          "imageFile": "chat01.jpg"
+        }
+      ],
+      "availableAfterQuestion": 8
+    }
+  ],
+  "photos": [
+    {
+      "id": "p15",
+      "fileName": "IMG_5201.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2026-03-04T09:00",
+      "location": "Escritório do estaleiro",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Quadro pendurado no escritório",
+      "description": "O quadro de atribuição de carrinhos tem quatro linhas: Walter Pruitt TC-05, Ben Archer TC-01, Cole Brennan TC-03, Nora Whitfield TC-02.",
+      "availableAfterQuestion": 11
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_5210.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2026-03-08T08:25",
+      "location": "Escritório do estaleiro",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Papéis de entrega de madeira",
+      "description": "O recibo de entrega de madeira tem a data de 8 de março de 2026, entregador Gus Harlan, recebedor Walter Pruitt, pedido recebido por completo."
+    },
+    {
+      "id": "p18",
+      "fileName": "IMG_5222.HEIC",
+      "imageFile": "p18.jpg",
+      "takenAt": "2026-03-09T08:30",
+      "location": "Escritório do estaleiro",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Registro de trabalho do estaleiro",
+      "description": "O registro de trabalho do estaleiro lista 6:30 da manhã, 16:00 da tarde, pátio interno conferido primeiro, pátio externo conferido depois."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_5230.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2026-03-09T19:15",
+      "location": "A casa dos Pruitt",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Jantar",
+      "description": "Uma refeição em família com cinco pratos em pratos redondos."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_5241.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2026-03-10T06:50",
+      "location": "Enseada Cove",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "A enseada Cove de manhã",
+      "description": "Três barcos de madeira na enseada pela manhã."
+    },
+    {
+      "id": "p17",
+      "fileName": "IMG_5255.HEIC",
+      "imageFile": "p17.jpg",
+      "takenAt": "2026-03-10T17:45",
+      "location": "Embarcadouro da balsa",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Embarcadouro da balsa à tarde",
+      "description": "Barcos de madeira na enseada à tarde, um embarcadouro de balsa tranquilo."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_5263.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2026-03-11T09:12",
+      "location": "Depósito de madeira",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Pilha de tábuas no pátio",
+      "description": "Doze tábuas de madeira empilhadas em duas pilhas no depósito de madeira."
+    },
+    {
+      "id": "p16",
+      "fileName": "IMG_5270.HEIC",
+      "imageFile": "p16.jpg",
+      "takenAt": "2026-03-11T12:10",
+      "location": "Pátio do estaleiro",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Cachorro no pátio",
+      "description": "Um cachorro deitado ao lado de uma pilha de tábuas no pátio."
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_5280.HEIC",
+      "imageFile": "p11.jpg",
+      "takenAt": "2026-03-12T15:40",
+      "location": "Oficina",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Chuva no telhado da oficina",
+      "description": "Chuva caindo no telhado da oficina, vigas do telhado e gotas de chuva."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_5288.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2026-03-12T17:30",
+      "location": "Bancada",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Bancada da oficina",
+      "description": "Bancada da oficina, um boné de beisebol azul com uma âncora branca pendurado ao lado de uma pilha de tábuas."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_5295.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2026-03-13T07:05",
+      "location": "Bancada",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Régua sobre a mesa",
+      "description": "Uma régua de madeira velha sobre a bancada, ao lado de uma xícara."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_5302.HEIC",
+      "imageFile": "p13.jpg",
+      "takenAt": "2026-03-13T11:30",
+      "location": "Oficina",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Veios da madeira na oficina",
+      "description": "Close dos veios da madeira de uma tábua."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_5310.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2026-03-14T07:20",
+      "location": "Oficina",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Barco na oficina",
+      "description": "Um casco de madeira na oficina, com pilhas de tábuas empilhadas na frente."
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_5318.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2026-03-14T13:05",
+      "location": "Oficina",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Visor na oficina",
+      "description": "O visor do medidor de umidade da madeira marca 12,5 por cento."
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_5333.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2026-03-14T16:45",
+      "location": "Depósito de madeira",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Estante do depósito de madeira",
+      "description": "Uma estante do depósito de madeira com tábuas empilhadas em três níveis."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_5325.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2026-03-14T16:20",
+      "location": "Pátio do estaleiro",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Caminhão de madeira no pátio",
+      "description": "Um caminhão pequeno carregando tábuas de madeira no pátio, placa 3PTV 745.",
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_5340.HEIC",
+      "imageFile": "p12.jpg",
+      "takenAt": "2026-03-14T18:10",
+      "location": "Mesa de ferramentas",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Mesa de ferramentas",
+      "description": "A mesa de ferramentas tem três etiquetas de carrinho TC-01, TC-03, TC-02, um caderno, uma garrafa de água, uma régua e um boné de beisebol azul com uma âncora branca logo à esquerda da etiqueta TC-03.",
+      "availableAfterQuestion": 7
+    },
+    {
+      "id": "p01",
+      "fileName": "IMG_5347.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-03-14T21:36",
+      "location": "Oficina",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Proa ao entardecer",
+      "description": "Uma proa de madeira ao entardecer, o número branco pintado na proa é 27."
+    }
+  ],
+  "videos": [
+    {
+      "id": "v02",
+      "fileName": "VID_2020.MOV",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2026-03-11T15:00",
+      "durationSec": 8,
+      "location": "Pátio do estaleiro",
+      "caption": "Câmera do pátio",
+      "description": "A câmera do pátio, em plena luz do dia, registra uma pessoa carregando tábuas em um caminhão pequeno, marcação de horário 11/03/2026 15:00."
+    },
+    {
+      "id": "v01",
+      "fileName": "VID_2031.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2026-03-14T23:11",
+      "durationSec": 8,
+      "location": "Depósito de madeira",
+      "caption": "Câmera do depósito de madeira",
+      "description": "Câmera do depósito de madeira à noite. O primeiro quadro mostra apenas o portão do pátio e uma pilha de tábuas. Na marcação 23:12:01, uma pessoa de boné de beisebol azul com uma âncora branca sai, carregando uma tábua de madeira.",
+      "availableAfterQuestion": 9
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Coisas para lembrar",
+      "modifiedAt": "2026-03-03T08:00",
+      "body": "Senha do app Arquivos: o número da casa da mãe, depois a data de nascimento do neto Theo.\nGuardar a régua do pai na gaveta.\nVerificar o depósito de madeira às 6:30."
+    },
+    {
+      "id": "n2",
+      "title": "Contagem de madeira 14 de março",
+      "modifiedAt": "2026-03-14T21:44",
+      "body": "Pátio externo: lote LB-12 contou 71 tábuas.\nPátio interno: lote LB-05 contou 54 tábuas.\nContagem terminada às 21:44."
+    },
+    {
+      "id": "n3",
+      "title": "Tinta dos barcos",
+      "modifiedAt": "2026-03-11T09:30",
+      "body": "Tinta desta rodada: 12 litros.\nCada barco usa 3 litros.\nTinta suficiente para 4 barcos."
+    },
+    {
+      "id": "n4",
+      "title": "Encomendas de barcos",
+      "modifiedAt": "2026-03-13T10:00",
+      "body": "Ian: lançamento na manhã de 15 de março.\nCliente sem agendamento: reparo no costado do barco, entrega em 18 de março.\nPíer de Passeios: pedindo preço de um barco novo, nada definido."
+    },
+    {
+      "id": "n5",
+      "title": "Remédio da mãe",
+      "modifiedAt": "2026-03-02T09:00",
+      "body": "Comprei uma caixa de 28 comprimidos em 2 de março.\nA mãe toma 1 comprimido por dia.\nAcabam em 29 de março."
+    },
+    {
+      "id": "n6",
+      "title": "Preparação do lançamento",
+      "modifiedAt": "2026-03-14T17:00",
+      "body": "O caminhão do estaleiro leva madeira para o pátio.\nVerificar o cabo de reboque antes do lançamento.\nTrazer calços extras."
+    },
+    {
+      "id": "n7",
+      "title": "Escala de trabalho",
+      "modifiedAt": "2026-03-06T08:00",
+      "body": "Ben: aplainar tábuas no pátio interno.\nCole: empilhar madeira no pátio externo.\nNora: pintar o costado do barco."
+    },
+    {
+      "id": "n8",
+      "title": "Tarefas de casa",
+      "modifiedAt": "2026-03-07T20:00",
+      "body": "Theo tem aula de desenho no sábado à tarde.\nComprar mais mantimentos para a casa.\nA régua do pai está na gaveta."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Gus Harlan",
+      "address": "gus@harlantimber.example",
+      "to": "Walter Pruitt",
+      "subject": "Recibo de entrega de madeira LB-12",
+      "time": "2026-03-08T08:40",
+      "unread": false,
+      "body": "Walt,\nHoje de manhã entreguei 86 tábuas do lote LB-12.\nTotal de $20,640. Você já transferiu um sinal de $8,000.\nRecebi o restante integralmente.\nGus. Telefone (555) 017-3145.",
+      "attachments": [
+        {
+          "name": "timber-receipt.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "from": "Ian Maddox",
+      "address": "ian@maddoxcharters.example",
+      "to": "Walter Pruitt",
+      "subject": "Confirmação de construção de barco",
+      "time": "2026-03-06T10:15",
+      "unread": false,
+      "body": "Sr. Pruitt,\nConfirmo a construção de um barco de madeira, preço $36,000.\nVou pagar em duas parcelas, com o restante pago no lançamento.\nIan.",
+      "attachments": []
+    },
+    {
+      "id": "m3",
+      "from": "Cove Federal Bank",
+      "address": "notices@covefederal.example",
+      "to": "Walter Pruitt",
+      "subject": "Aviso de taxa de juros da poupança",
+      "time": "2026-03-07T09:00",
+      "unread": false,
+      "body": "Prezado cliente,\nO Cove Federal Bank anuncia a taxa de juros para aplicações de poupança de 6 meses.\nOs detalhes estão disponíveis no balcão.",
+      "attachments": []
+    },
+    {
+      "id": "m4",
+      "from": "Ned Pruitt",
+      "address": "ned@saltmarshyards.example",
+      "to": "Walter Pruitt",
+      "subject": "Aluguel do depósito de madeira de março",
+      "time": "2026-03-09T08:00",
+      "unread": false,
+      "body": "Walt,\nO aluguel do depósito de madeira de março é $1,400.\nPor favor, transfira para mim esta semana.\nNed.",
+      "attachments": []
+    },
+    {
+      "id": "m5",
+      "from": "Gus Harlan",
+      "address": "gus@harlantimber.example",
+      "to": "Walter Pruitt",
+      "subject": "Tabela de preços de madeira de março",
+      "time": "2026-03-12T07:30",
+      "unread": false,
+      "body": "Walt,\nEstou enviando a tabela de preços de madeira de março.\nOs preços da madeira premium continuam os mesmos até o fim do mês.\nGus.",
+      "attachments": []
+    },
+    {
+      "id": "m6",
+      "from": "Píer de Passeios Saltmarsh",
+      "address": "boats@saltmarshpier.example",
+      "to": "Walter Pruitt",
+      "subject": "Pedido de preço de um barco novo",
+      "time": "2026-03-14T10:00",
+      "unread": true,
+      "body": "Olá, estaleiro,\nO píer de passeios está pedindo o preço de um barco de passageiros de madeira.\nPor favor, envie-nos um orçamento.\nEscritório do píer de passeios.",
+      "attachments": []
+    }
+  ],
+  "bank": {
+    "bankName": "Cove Federal Bank",
+    "accountName": "Walter Pruitt",
+    "accountNumber": "7314",
+    "balance": 15630,
+    "transactions": [
+      {
+        "id": "t-declined",
+        "direction": "out",
+        "counterparty": "Comerciante de madeira",
+        "memo": "COMPRA DE MADEIRA EXTRA",
+        "amount": 3000,
+        "date": "2026-03-14",
+        "status": "declined"
+      },
+      {
+        "id": "t-walkin-3",
+        "direction": "in",
+        "counterparty": "Cliente sem agendamento",
+        "memo": "REPARO DE BARCO",
+        "amount": 520,
+        "date": "2026-03-13",
+        "status": "completed"
+      },
+      {
+        "id": "t-fuel",
+        "direction": "out",
+        "counterparty": "Posto de Gasolina Harbor",
+        "memo": "COMBUSTÍVEL DO CAMINHÃO",
+        "amount": 140,
+        "date": "2026-03-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-engine",
+        "direction": "out",
+        "counterparty": "Loja de Motores de Barco",
+        "memo": "COMPRA DE MOTOR DE BARCO",
+        "amount": 16000,
+        "date": "2026-03-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-walkin-2",
+        "direction": "in",
+        "counterparty": "Cliente sem agendamento",
+        "memo": "REPARO DE BARCO",
+        "amount": 640,
+        "date": "2026-03-11",
+        "status": "completed"
+      },
+      {
+        "id": "t-yardrent",
+        "direction": "out",
+        "counterparty": "Ned Pruitt",
+        "memo": "ALUGUEL DO DEPÓSITO DE MADEIRA DE MARÇO",
+        "amount": 1400,
+        "date": "2026-03-10",
+        "status": "completed"
+      },
+      {
+        "id": "t-ian-2",
+        "direction": "in",
+        "counterparty": "Ian Maddox",
+        "memo": "TRANSFERÊNCIA DE CONSTRUÇÃO EXTRA DE BARCO",
+        "amount": 9000,
+        "date": "2026-03-10",
+        "status": "completed"
+      },
+      {
+        "id": "t-paint",
+        "direction": "out",
+        "counterparty": "Marlow Marine Paint",
+        "memo": "TINTA PARA BARCO",
+        "amount": 1360,
+        "date": "2026-03-09",
+        "status": "completed"
+      },
+      {
+        "id": "t-walkin-1",
+        "direction": "in",
+        "counterparty": "Cliente sem agendamento",
+        "memo": "REPARO DE BARCO",
+        "amount": 900,
+        "date": "2026-03-08",
+        "status": "completed"
+      },
+      {
+        "id": "t-salary",
+        "direction": "out",
+        "counterparty": "Ben Archer",
+        "memo": "SALÁRIO DE FEVEREIRO",
+        "amount": 2400,
+        "date": "2026-03-07",
+        "status": "completed"
+      },
+      {
+        "id": "t-timber-2",
+        "direction": "out",
+        "counterparty": "Gus Harlan",
+        "memo": "PAGAMENTO FINAL DA MADEIRA LB12",
+        "amount": 12640,
+        "date": "2026-03-07",
+        "status": "completed"
+      },
+      {
+        "id": "t-ian-1",
+        "direction": "in",
+        "counterparty": "Ian Maddox",
+        "memo": "SINAL DA CONSTRUÇÃO DO BARCO",
+        "amount": 7000,
+        "date": "2026-03-06",
+        "status": "completed"
+      },
+      {
+        "id": "t-timber-deposit",
+        "direction": "out",
+        "counterparty": "Gus Harlan",
+        "memo": "SINAL DA MADEIRA LB12",
+        "amount": 8000,
+        "date": "2026-03-05",
+        "status": "completed"
+      },
+      {
+        "id": "t-electric",
+        "direction": "out",
+        "counterparty": "Companhia Elétrica Saltmarsh",
+        "memo": "CONTA DE ENERGIA DE FEVEREIRO",
+        "amount": 420,
+        "date": "2026-03-03",
+        "status": "completed"
+      },
+      {
+        "id": "t-medicine",
+        "direction": "out",
+        "counterparty": "Farmácia Cove",
+        "memo": "REMÉDIO PARA A MÃE",
+        "amount": 70,
+        "date": "2026-03-02",
+        "status": "completed"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Comprou remédio para a mãe",
+      "start": "2026-03-02T09:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2026-03-02T09:30",
+      "location": "Farmácia Cove",
+      "note": "Caixa de 28 comprimidos"
+    },
+    {
+      "id": "e2",
+      "title": "Recebeu madeira",
+      "start": "2026-03-08T08:10",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2026-03-08T09:00",
+      "location": "Depósito de madeira",
+      "note": "Entregue por Gus Harlan"
+    },
+    {
+      "id": "e3",
+      "title": "Pagou os salários dos funcionários",
+      "start": "2026-03-07T10:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2026-03-07T10:30",
+      "location": "Escritório do estaleiro"
+    },
+    {
+      "id": "e4",
+      "title": "Recebeu tinta",
+      "start": "2026-03-09T09:12",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2026-03-09T10:00",
+      "location": "Oficina",
+      "note": "12 litros"
+    },
+    {
+      "id": "e5",
+      "title": "Carregou madeira no caminhão",
+      "start": "2026-03-11T15:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2026-03-11T16:00",
+      "location": "Pátio do estaleiro"
+    },
+    {
+      "id": "e6",
+      "title": "Foi ao mercado do porto",
+      "start": "2026-03-10T06:30",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2026-03-10T08:00",
+      "location": "Enseada Cove"
+    },
+    {
+      "id": "e7",
+      "title": "Ligação com Gus Harlan",
+      "start": "2026-03-14T20:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2026-03-14T20:15",
+      "location": "Oficina",
+      "note": "Acertar o preço da madeira"
+    },
+    {
+      "id": "e8",
+      "title": "Lançar o barco do Ian",
+      "start": "2026-03-15T06:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2026-03-15T07:30",
+      "location": "Embarcadouro da balsa",
+      "note": "Barco do Ian"
+    },
+    {
+      "id": "e9",
+      "title": "O remédio da mãe acaba",
+      "start": "2026-03-29",
+      "allDay": true,
+      "color": "#8A6D4B",
+      "location": "A casa dos Pruitt",
+      "note": "A caixa de 28 comprimidos dura até hoje"
+    },
+    {
+      "id": "e10",
+      "title": "Feira de ofícios do porto",
+      "start": "2026-03-22T08:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2026-03-22T11:00",
+      "location": "Enseada Cove"
+    },
+    {
+      "id": "e11",
+      "title": "Verificar o depósito de madeira",
+      "start": "2026-03-14T07:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2026-03-14T07:15",
+      "location": "Depósito de madeira"
+    },
+    {
+      "id": "e12",
+      "title": "Aniversário do neto Theo",
+      "start": "2026-04-09",
+      "allDay": true,
+      "color": "#8A6D4B",
+      "location": "A casa dos Pruitt",
+      "note": "Theo faz 8 anos"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r6",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-09T07:40",
+      "durationSec": 15,
+      "audioFile": "r6.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Mãe",
+          "text": "Walt, sou eu."
+        },
+        {
+          "t": 2.0,
+          "speaker": "Mãe",
+          "text": "Meus remédios estão quase acabando."
+        },
+        {
+          "t": 3.7,
+          "speaker": "Mãe",
+          "text": "Lembre de comprar mais para mim."
+        },
+        {
+          "t": 5.3,
+          "speaker": "Mãe",
+          "text": "A sopa de peixe de hoje à noite leva peixe fresco."
+        },
+        {
+          "t": 7.2,
+          "speaker": "Mãe",
+          "text": "Venha cedo para casa para o jantar, tá?"
+        },
+        {
+          "t": 8.8,
+          "speaker": "Mãe",
+          "text": "Guardei a régua do seu pai na gaveta."
+        },
+        {
+          "t": 10.9,
+          "speaker": "Mãe",
+          "text": "Amanhã a nossa Hannah vai passar aqui em casa."
+        },
+        {
+          "t": 12.4,
+          "speaker": "Mãe",
+          "text": "Lembre de levar um casaco quente."
+        }
+      ],
+      "caller": "Mãe"
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-10T16:05",
+      "durationSec": 24,
+      "audioFile": "r4.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Ian Maddox",
+          "text": "Sr. Pruitt, é o Ian."
+        },
+        {
+          "t": 3.0,
+          "speaker": "Ian Maddox",
+          "text": "Confirmo que o barco será lançado na manhã do dia quinze."
+        },
+        {
+          "t": 6.3,
+          "speaker": "Ian Maddox",
+          "text": "Transferi mais dinheiro, Sr. Pruitt."
+        },
+        {
+          "t": 8.9,
+          "speaker": "Ian Maddox",
+          "text": "Pago o restante no lançamento."
+        },
+        {
+          "t": 11.7,
+          "speaker": "Ian Maddox",
+          "text": "O meu píer abre às seis da manhã."
+        },
+        {
+          "t": 15.1,
+          "speaker": "Ian Maddox",
+          "text": "Por favor, entregue o barco mais cedo para mim."
+        },
+        {
+          "t": 17.7,
+          "speaker": "Ian Maddox",
+          "text": "Meus clientes perguntam muito sobre barcos novos."
+        },
+        {
+          "t": 20.5,
+          "speaker": "Ian Maddox",
+          "text": "Muito obrigado, Sr. Pruitt."
+        }
+      ],
+      "caller": "Ian Maddox"
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-13T20:15",
+      "durationSec": 15,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Cole Brennan",
+          "text": "Sr. Pruitt, é o Cole."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Cole Brennan",
+          "text": "Gostaria de pedir um adiantamento de $400 do meu salário."
+        },
+        {
+          "t": 4.0,
+          "speaker": "Cole Brennan",
+          "text": "Eu preciso muito disso com urgência, Sr. Pruitt."
+        },
+        {
+          "t": 5.4,
+          "speaker": "Cole Brennan",
+          "text": "Já pedi várias vezes e não consegui."
+        },
+        {
+          "t": 7.4,
+          "speaker": "Cole Brennan",
+          "text": "Por favor, analise isso para mim desta vez."
+        },
+        {
+          "t": 8.8,
+          "speaker": "Cole Brennan",
+          "text": "Amanhã vou cedo para o trabalho, como sempre."
+        },
+        {
+          "t": 10.6,
+          "speaker": "Cole Brennan",
+          "text": "Terminei de empilhar o pátio externo, Sr. Pruitt."
+        },
+        {
+          "t": 12.2,
+          "speaker": "Cole Brennan",
+          "text": "Por favor, me ligue de volta, Sr. Pruitt."
+        }
+      ],
+      "caller": "Cole Brennan"
+    },
+    {
+      "id": "r1",
+      "kind": "memo",
+      "recordedAt": "2026-03-14T21:30",
+      "durationSec": 15,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.3,
+          "speaker": "Walter Pruitt",
+          "text": "Conferência do pátio externo concluída às sete da noite."
+        },
+        {
+          "t": 2.3,
+          "speaker": "Walter Pruitt",
+          "text": "A régua do papai fica guardada separadamente na bancada."
+        },
+        {
+          "t": 4.4,
+          "speaker": "Walter Pruitt",
+          "text": "Lançar o barco do Ian amanhã às seis."
+        },
+        {
+          "t": 6.6,
+          "speaker": "Walter Pruitt",
+          "text": "O cabo de reboque foi verificado."
+        },
+        {
+          "t": 8.3,
+          "speaker": "Walter Pruitt",
+          "text": "Conferir o pátio interno amanhã de manhã."
+        },
+        {
+          "t": 10.0,
+          "speaker": "Walter Pruitt",
+          "text": "Comprar mais remédio para a Mãe amanhã."
+        },
+        {
+          "t": 12.2,
+          "speaker": "Walter Pruitt",
+          "text": "Lembrar de trancar o portão do depósito de madeira antes de ir para casa."
+        }
+      ],
+      "title": "Tarefas do pátio na noite de 14 de março"
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-14T21:52",
+      "durationSec": 16,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Ben Archer",
+          "text": "Walt, é o Ben."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Ben Archer",
+          "text": "Tranquei o portão lateral às vinte e uma e cinquenta."
+        },
+        {
+          "t": 4.4,
+          "speaker": "Ben Archer",
+          "text": "Liguei, mas você não atendeu."
+        },
+        {
+          "t": 6.1,
+          "speaker": "Ben Archer",
+          "text": "Vou para casa primeiro, passo aí cedo amanhã."
+        },
+        {
+          "t": 7.8,
+          "speaker": "Ben Archer",
+          "text": "Deixei o carrinho no pátio."
+        },
+        {
+          "t": 9.4,
+          "speaker": "Ben Archer",
+          "text": "A oficina está um breu, não vejo ninguém."
+        },
+        {
+          "t": 11.3,
+          "speaker": "Ben Archer",
+          "text": "Amanhã chego ao pátio às cinco."
+        },
+        {
+          "t": 13.0,
+          "speaker": "Ben Archer",
+          "text": "Se ouvir isto, me ligue de volta."
+        }
+      ],
+      "caller": "Ben Archer"
+    },
+    {
+      "id": "r5",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-17T09:30",
+      "durationSec": 15,
+      "audioFile": "r5.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Phil Garrity",
+          "text": "Sr. Pruitt, é o Phil."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Phil Garrity",
+          "text": "O Cole me ofereceu algumas tábuas de madeira premium."
+        },
+        {
+          "t": 3.8,
+          "speaker": "Phil Garrity",
+          "text": "O Cole combinou de entregar no atracadouro da balsa amanhã à noite."
+        },
+        {
+          "t": 5.9,
+          "speaker": "Phil Garrity",
+          "text": "Estou ligando para confirmar."
+        },
+        {
+          "t": 7.3,
+          "speaker": "Phil Garrity",
+          "text": "Estou comprando madeira para consertar um barco."
+        },
+        {
+          "t": 9.0,
+          "speaker": "Phil Garrity",
+          "text": "O preço do Cole é mais barato que o preço do estaleiro."
+        },
+        {
+          "t": 11.0,
+          "speaker": "Phil Garrity",
+          "text": "Achei estranho, por isso estou ligando para perguntar ao senhor."
+        },
+        {
+          "t": 12.9,
+          "speaker": "Phil Garrity",
+          "text": "Por favor, me ligue de volta, Sr. Pruitt."
+        }
+      ],
+      "caller": "Phil Garrity",
+      "availableAfterQuestion": 10
+    }
+  ],
+  "files": {
+    "passcode": "1809",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "Registro do depósito de madeira 14 de março.pdf",
+        "type": "pdf",
+        "date": "2026-03-14",
+        "size": "84 KB",
+        "textBody": "REGISTRO DO DEPÓSITO DE MADEIRA — 14 DE MARÇO DE 2026\n21:55  TC-01  entrada\n23:05  TC-03  saída\n23:40  TC-03  entrada",
+        "description": "Um registro dos horários de entrada e saída dos carrinhos em 14 de março."
+      },
+      {
+        "id": "d2",
+        "name": "Recibo de madeira 8 de março.pdf",
+        "type": "pdf",
+        "date": "2026-03-08",
+        "size": "96 KB",
+        "textBody": "RECIBO DE ENTREGA DE MADEIRA\nData da entrega: 8 de março de 2026\nLote de madeira: LB-12\nNúmero de tábuas: 86\nTotal: $20,640\nEntregador: Gus Harlan\nRecebedor: Walter Pruitt",
+        "description": "Recibo de entrega de madeira de 8 de março."
+      },
+      {
+        "id": "d3",
+        "name": "Contrato de construção de barco.pdf",
+        "type": "pdf",
+        "date": "2026-03-06",
+        "size": "120 KB",
+        "textBody": "CONTRATO DE CONSTRUÇÃO DE BARCO\nConstrutor: Walter Pruitt\nContratante: Ian Maddox\nPreço do barco: $36,000\nData de lançamento: 15 de março de 2026",
+        "description": "Contrato de construção de barco para o Ian."
+      },
+      {
+        "id": "d4",
+        "name": "Tabela de preços da madeira.txt",
+        "type": "text",
+        "date": "2026-03-12",
+        "size": "12 KB",
+        "textBody": "TABELA DE PREÇOS DA MADEIRA DE MARÇO\nMadeira premium: $240 por tábua\nMadeira comum: $90 por tábua\nPreços inalterados até o fim de março.",
+        "description": "A tabela de preços da madeira do estaleiro para março."
+      },
+      {
+        "id": "d5",
+        "name": "Registro de medidas das tábuas.txt",
+        "type": "text",
+        "date": "2026-03-10",
+        "size": "9 KB",
+        "textBody": "REGISTRO DE MEDIDAS DAS TÁBUAS\nTábuas longas: 4 metros\nTábuas curtas: 2 metros\nMedir novamente antes de montar a estrutura.",
+        "description": "O registro de tamanhos das tábuas do estaleiro."
+      }
+    ]
+  },
+  "suspects": [
+    {
+      "id": "cole",
+      "name": "Cole Brennan",
+      "role": "Aprendiz",
+      "color": "#7BC95A",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "ian",
+      "name": "Ian Maddox",
+      "role": "Cliente do barco",
+      "color": "#C95A7B",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "ben",
+      "name": "Ben Archer",
+      "role": "Mestre carpinteiro",
+      "color": "#B45AC9",
+      "symbol": "hammer.fill"
+    },
+    {
+      "id": "gus",
+      "name": "Gus Harlan",
+      "role": "Fornecedor de madeira",
+      "color": "#C9A65A",
+      "symbol": "bag.fill"
+    }
+  ],
+  "culpritId": "cole",
+  "ending": {
+    "truth": [
+      "Em 8 de março, o estaleiro recebeu 86 tábuas do lote LB-12, registradas no recibo do app Arquivos e no e-mail do fornecedor. Nos dias seguintes, o Cole vendeu madeira premium por fora, sem registro, e misturou madeira comum nas pilhas.",
+      "Na noite de 14 de março, meu pai fotografou a proa e anotou a contagem de 71 tábuas no pátio externo, 15 a menos que as 86 entregues. O papai foi à casa do irmão dele do outro lado da enseada e deixou o celular no escritório do pátio.",
+      "Na noite de 14 de março, o registro do depósito de madeira mostra o carrinho TC-03 saindo para o pátio às 23:05 e voltando às 23:40. A câmera do depósito de madeira mostra uma pessoa de boné azul com uma âncora branca carregando uma tábua para fora às 23:12, e a foto da mesa de ferramentas mostra a etiqueta do TC-03 ao lado desse boné.",
+      "O Ian saiu do estaleiro cedo; a foto do balseiro mostra o relógio do atracadouro da balsa marcando 21:20. O Ian transferiu os $16,000 completos em pagamentos antecipados, o Ben trancou o portão lateral às 21:50, e o registro do depósito de madeira mostra o carrinho TC-01 entrando às 21:55.",
+      "O quadro de atribuição de carrinhos lista o carrinho TC-03 ao lado de Cole Brennan, e o correio de voz do Phil mostra que o Cole ofereceu madeira premium por fora, combinando a entrega no atracadouro da balsa. O papai voltou para casa são e salvo na manhã de 20 de março.",
+      "Obrigado por ler este celular inteiro. A régua de madeira do vovô — esta manhã o papai a colocou de volta na gaveta."
+    ],
+    "wrongVerdictNote": "Pessoa errada. Compare o registro do depósito de madeira com o quadro de atribuição de carrinhos, e compare o horário do relógio na foto do balseiro com o horário em que o carrinho saiu para o pátio."
+  }
+}

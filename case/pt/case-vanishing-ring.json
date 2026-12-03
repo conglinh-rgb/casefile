@@ -1,0 +1,1244 @@
+{
+  "id": "vanishing-ring",
+  "title": "O Anel Desaparecido",
+  "language": "pt",
+  "voices": {
+    "Grace": {
+      "gender": "female"
+    },
+    "Logan": {
+      "gender": "male"
+    },
+    "Nora": {
+      "gender": "female"
+    },
+    "Enfermeira Dana": {
+      "gender": "female"
+    }
+  },
+  "narrator": {
+    "name": "Grace Holloway",
+    "role": "A noiva",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "calls",
+      "contact": "Nora Keane – Clínica Brindle Bay Harbor",
+      "attempts": 3,
+      "answered": true,
+      "answeredBy": "Enfermeira Dana",
+      "thoughts": [
+        "06:52, 16 de maio. O telefone da Nora cai na caixa postal duas vezes.",
+        "Três horas antes do amanhecer, a clínica a internou: sedada, mal respirando.",
+        "07:05. Terceira tentativa."
+      ],
+      "audioFile": "intro_call.m4a",
+      "lines": [
+        {
+          "t": 0.4,
+          "speaker": "Enfermeira Dana",
+          "text": "Clínica Brindle Bay Harbor, ala noturna. Quem está ligando para este telefone?"
+        },
+        {
+          "t": 4.0,
+          "speaker": "Grace",
+          "text": "É a Grace, amiga da Nora. Ela está acordada? Por favor, como ela está?"
+        },
+        {
+          "t": 7.8,
+          "speaker": "Enfermeira Dana",
+          "text": "Dormindo. O médico encontrou sedativos fortes no sangue dela. Alguém colocou no chá dela."
+        },
+        {
+          "t": 14.0,
+          "speaker": "Grace",
+          "text": "No chá dela... e o anel sumiu da suíte."
+        },
+        {
+          "t": 17.6,
+          "speaker": "Enfermeira Dana",
+          "text": "O gerente do resort acabou de passar aqui. Todo mundo diz que ela era a única pessoa naquele quarto."
+        },
+        {
+          "t": 23.0,
+          "speaker": "Grace",
+          "text": "Guarde o telefone dela com cuidado. Alguém vai lê-lo para mim dentro de uma hora."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Meu nome é Grace Holloway. Daqui a nove horas eu deveria me casar. Agora, em vez disso, estou sentada do lado de fora de um quarto de clínica."
+    },
+    {
+      "type": "text",
+      "text": "Ontem à noite o anel de jade da vovó, aquele que eu devo usar na cerimônia, sumiu da suíte nupcial. A Suíte 204 estava trancada. A única pessoa lá dentro era minha madrinha, Nora Keane."
+    },
+    {
+      "type": "text",
+      "text": "Encontraram a Nora num sono profundo às 21:00. Os médicos dizem que alguém colocou sonífero no chá dela. O gerente do resort fica sussurrando a palavra 'ladra' sobre ela."
+    },
+    {
+      "type": "text",
+      "text": "A Nora atravessaria o fogo por mim. Ela não fez isso. Mas o telefone dela é a única testemunha que temos."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Como sei que o telefone diz a verdade?",
+          "replies": [
+            "Telefones guardam horários exatos: fotos, mensagens, gravações. Pessoas mentem, registros de horário não."
+          ]
+        },
+        {
+          "text": "Vou olhar tudo. Por onde começo?",
+          "replies": [
+            "Ótimo. Cada hora e cada minuto importam, então leia cada item com atenção."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "São 07:10 de sábado, 16 de maio. A cerimônia começa às 16:00. A Nora tirou uma foto do anel ontem à noite."
+    },
+    {
+      "type": "text",
+      "text": "Comece por aí: abra o app Fotos e encontre a imagem do anel sobre a cômoda."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "O telefone está aberto no app Fotos. A Nora fotografou o anel sobre a cômoda da suíte na véspera do casamento.",
+      "prompt": "A que horas a Nora fotografou o anel na cômoda?",
+      "accepted": [
+        "19:34",
+        "1934",
+        "19.34",
+        "19 34",
+        "7:34 pm",
+        "7:34pm",
+        "734 pm",
+        "734pm",
+        "7.34 pm",
+        "7 34 pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "19:30",
+          "reply": "Quase, mas a foto tem um minuto exato. Leia o registro de horário."
+        },
+        {
+          "answer": "20:18",
+          "reply": "Isso é bem mais tarde. Encontre a foto do anel na caixa azul."
+        }
+      ],
+      "correctReply": "Correto, 19:34. Naquele momento o anel ainda estava na caixa de veludo azul sobre a cômoda. As notas da Nora podem dizer quem mais estava trabalhando naquela noite.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Abra o app Fotos e encontre a caixa do anel.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abra a foto do anel na caixa azul sobre a cômoda e veja quando foi tirada.",
+          "appId": "photos",
+          "itemId": "p01"
+        },
+        {
+          "level": 3,
+          "text": "O horário está entre 19:30 e 19:40.",
+          "appId": "photos",
+          "itemId": "p01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "As notas da Nora estão abertas. Agora, o chá: a Nora foi drogada, então alguém lhe entregou a xícara.",
+      "prompt": "Quem levou o chá para a Nora?",
+      "accepted": [
+        "Miles",
+        "Miles Draper",
+        "Draper",
+        "Draper Miles",
+        "Sr. Miles",
+        "Sr. Draper",
+        "o fotógrafo",
+        "fotógrafo",
+        "Miles o fotógrafo",
+        "o fotógrafo do casamento",
+        "fotógrafo do casamento",
+        "Mr Miles",
+        "Mr Draper",
+        "Mr. Miles",
+        "Mr. Draper",
+        "the photographer",
+        "photographer",
+        "Miles the photographer",
+        "the wedding photographer",
+        "wedding photographer"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Hazel",
+          "reply": "A Hazel pegou o cartão-chave emprestado, mas não levou chá nenhum. Leia a mensagem da Nora para a Grace."
+        },
+        {
+          "answer": "Logan",
+          "reply": "O Logan estava em outro lugar fazendo barulho. Quem a Nora disse que levou o chá dela?"
+        }
+      ],
+      "correctReply": "Correto: Miles, o fotógrafo, levou o chá por volta das 19:55. Um gesto gentil, e a Nora apagou. Continue com a programação: quando exatamente tudo deveria acontecer?",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Leia a conversa da Nora com a Grace na noite de 15 de maio.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Abra a conversa com a Grace e leia a mensagem da Nora das 19:57.",
+          "appId": "messages",
+          "itemId": "c-grace"
+        },
+        {
+          "level": 3,
+          "text": "A Nora escreve: 'Miles me trouxe chá, que fofo'. A mensagem dela cita o primeiro nome.",
+          "appId": "messages",
+          "itemId": "c-grace"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "context": "A Nora guarda uma nota com a programação do fotógrafo para a véspera do casamento.",
+      "prompt": "Segundo a nota da lista de fotos, a que horas é o pôr do sol?",
+      "accepted": [
+        "18:21",
+        "1821",
+        "18.21",
+        "18 21",
+        "6:21 pm",
+        "6:21pm",
+        "621 pm",
+        "621pm",
+        "6.21 pm",
+        "6 21 pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "17:50",
+          "reply": "Esse é o horário em que o Miles começa a fotografar na hora dourada. Encontre a linha que diz pôr do sol."
+        },
+        {
+          "answer": "18:30",
+          "reply": "Esse é o horário em que a sessão termina. Encontre a linha do pôr do sol."
+        }
+      ],
+      "correctReply": "Correto, o pôr do sol foi às 18:21. Guarde isso; o céu importa mais tarde. Os memorandos de voz da Nora estão abertos agora.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Procure no app Notas.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "Abra a nota intitulada 'Shot list (from Miles)'.",
+          "appId": "notes",
+          "itemId": "n1"
+        },
+        {
+          "level": 3,
+          "text": "A linha do pôr do sol fica logo abaixo da linha da hora dourada.",
+          "appId": "notes",
+          "itemId": "n1"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "Tobias, o florista, estava mal-humorado por causa da fatura. O e-mail da segurança do resort deve mostrar quando ele saiu.",
+      "prompt": "A que horas o florista saiu pelo portão do resort?",
+      "accepted": [
+        "19:45",
+        "1945",
+        "19.45",
+        "19 45",
+        "7:45 pm",
+        "7:45pm",
+        "745 pm",
+        "745pm",
+        "7.45 pm",
+        "7 45 pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "17:42",
+          "reply": "Esse é o horário em que ele chegou. Encontre a linha em que ele saiu."
+        },
+        {
+          "answer": "21:10",
+          "reply": "Esse é o caminhão do bufê, não o do florista."
+        }
+      ],
+      "correctReply": "Correto, a van do florista saiu às 19:45, antes do chá e antes de o anel desaparecer. Tobias está fora de suspeita. Um vídeo apareceu em Fotos.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Vídeo das flores da Hazel"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Veja no app E-mail o registro do portão.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Abra o e-mail da segurança do resort 'Gate log, May 15' e encontre a van do florista.",
+          "appId": "mail",
+          "itemId": "m-gate"
+        },
+        {
+          "level": 3,
+          "text": "O florista consta como Tobias Marsh, van de flores, sentido SAÍDA.",
+          "appId": "mail",
+          "itemId": "m-gate"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "mediaOnly": true,
+      "context": "Hazel, a cerimonialista, ficou dez minutos com o cartão-chave da Nora. Ela diz que estava filmando os arcos de flores no salão.",
+      "prompt": "A que horas começa o vídeo das flores da Hazel?",
+      "accepted": [
+        "20:20",
+        "2020",
+        "20.20",
+        "20 20",
+        "8:20 pm",
+        "8:20pm",
+        "820 pm",
+        "820pm",
+        "8.20 pm",
+        "8 20 pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "20:00",
+          "reply": "Esse é o horário em que ela devolveu o cartão-chave. O vídeo começa mais tarde."
+        },
+        {
+          "answer": "20:45",
+          "reply": "Esse é o horário em que ela diz ter parado de filmar. Leia o relógio no início do vídeo."
+        }
+      ],
+      "correctReply": "Correto, o vídeo começa às 20:20. Hazel estava no salão, filmada, enquanto o anel era levado. Uma nova conversa apareceu em Mensagens.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-logan-bar",
+            "label": "Conversa com o Logan"
+          },
+          {
+            "id": "photos.p07",
+            "label": "Recibo do bar"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Abra o vídeo no app Fotos.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 2,
+          "text": "Assista ao vídeo e leia o horário sobreposto no canto superior esquerdo.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "A sobreposição mostra 05/15/2026 20:20:00 no primeiro quadro.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "Logan discutiu por causa de dinheiro. Ele deixou um recado de voz para a Nora às 20:24, e uma foto de recibo apareceu.",
+      "prompt": "Onde o Logan estava quando deixou o recado de voz?",
+      "accepted": [
+        "bar",
+        "o bar",
+        "bar do resort",
+        "o bar do resort",
+        "no bar",
+        "no bar do resort",
+        "bar do hotel",
+        "o bar do hotel",
+        "Gullcrest Resort Bar",
+        "bar do Gullcrest",
+        "o bar do Gullcrest",
+        "the bar",
+        "resort bar",
+        "the resort bar",
+        "at the bar",
+        "in the bar",
+        "at the resort bar",
+        "in the resort bar",
+        "the hotel bar",
+        "hotel bar",
+        "bar at the resort",
+        "the bar at the resort",
+        "Gullcrest bar",
+        "the Gullcrest bar"
+      ],
+      "nearMisses": [
+        {
+          "answer": "suíte",
+          "reply": "O Logan não estava perto da suíte da Nora. Ouça a música e leia o recibo."
+        },
+        {
+          "answer": "salão",
+          "reply": "A Hazel estava no salão. O Logan estava num lugar mais barulhento."
+        }
+      ],
+      "correctReply": "Correto, o Logan estava no bar do resort. O recado de voz e o recibo das 20:31 o colocam lá. Logan está livre de suspeita. Mais uma foto apareceu.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p09",
+            "label": "Foto do pôr do sol do Miles"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Ouça o recado de voz do Logan no Gravador de Voz.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Abra o recado do Logan das 20:24 e leia o que ele diz sobre a música.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "Ele diz na segunda linha: estou no bar do ...",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "mediaOnly": true,
+      "context": "Às 20:25 o Miles postou uma foto 'pôr do sol ao vivo na baía' no grupo. A Nora a salvou no telefone.",
+      "prompt": "Quando a foto 'pôr do sol ao vivo' do Miles foi realmente tirada?",
+      "accepted": [
+        "18:22",
+        "1822",
+        "18.22",
+        "18 22",
+        "6:22 pm",
+        "6:22pm",
+        "622 pm",
+        "622pm",
+        "6.22 pm",
+        "6 22 pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "20:25",
+          "reply": "Esse é o horário em que ele ENVIOU. Leia o horário em que a foto foi tirada."
+        },
+        {
+          "answer": "18:21",
+          "reply": "Esse é o pôr do sol. Leia o horário da própria foto."
+        }
+      ],
+      "correctReply": "Correto, a foto foi tirada às 18:22, duas horas antes de o Miles chamá-la de 'ao vivo'. Ele estava forjando um álibi para as 20:25. Uma nova conversa apareceu.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-miles",
+            "label": "Conversa com o Miles"
+          },
+          {
+            "id": "photos.p10",
+            "label": "Foto do lote de ensaio do Miles"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Olhe as fotos que o Miles enviou.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abra a foto do pôr do sol do Miles e veja quando foi tirada.",
+          "appId": "photos",
+          "itemId": "p09"
+        },
+        {
+          "level": 3,
+          "text": "O horário da foto é alguns minutos depois do pôr do sol (18:21).",
+          "appId": "photos",
+          "itemId": "p09"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "Às 23:40, Miles enviou a Nora as \"fotos do ensaio\". Uma delas não deveria estar no lote.",
+      "prompt": "Na foto do espelho das 20:18, de que cor é a alça da câmera?",
+      "accepted": [
+        "laranja",
+        "alça laranja",
+        "uma alça laranja",
+        "a alça é laranja",
+        "é laranja",
+        "laranja vivo",
+        "laranja brilhante",
+        "cor laranja",
+        "tangerina",
+        "cor de tangerina",
+        "orange",
+        "orange strap",
+        "an orange strap",
+        "the strap is orange",
+        "it's orange",
+        "it is orange",
+        "bright orange",
+        "orange colour",
+        "orange color",
+        "a bright orange strap",
+        "tangerine"
+      ],
+      "nearMisses": [
+        {
+          "answer": "vermelha",
+          "reply": "Vermelha não. Dê um zoom na alça refletida no espelho."
+        },
+        {
+          "answer": "preta",
+          "reply": "O espelho mostra algo bem mais vivo do que preto."
+        }
+      ],
+      "correctReply": "Correto, laranja. A alça laranja de Miles está refletida no espelho da cômoda vazia às 20:18. Essa é a última pista no celular.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Confira a foto que Miles enviou na conversa dele.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abra a foto das 20:18 da cômoda da suíte e olhe no espelho.",
+          "appId": "photos",
+          "itemId": "p10"
+        },
+        {
+          "level": 3,
+          "text": "Uma alça pende no reflexo do espelho, da cor de uma tangerina.",
+          "appId": "photos",
+          "itemId": "p10"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Não é isso. Olhe de novo os fatos no celular.",
+    "Não confere. Tente reler o item que você acabou de abrir.",
+    "Não é isso. O fato de que você precisa ainda está no celular.",
+    "Não confere. Verifique de novo os horários e os nomes no celular."
+  ],
+  "finalePrompt": "Esses são todos os fatos no celular da Nora. Com base neles, quem levou o anel?",
+  "phone": {
+    "ownerName": "Nora Keane",
+    "clock": "07:10",
+    "today": "2026-05-16",
+    "wallpaperColor": "#6B3A52",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#E87BA6",
+        "symbol": "person.2.fill",
+        "caption": "Nora e Grace",
+        "imageFile": "p04.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 5,
+        "markedDays": [
+          15,
+          16
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Mensagens",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "Nada aqui ainda",
+        "placeholderCaption": "Mensagens da Nora",
+        "badgeCount": 3
+      },
+      {
+        "id": "photos",
+        "name": "Fotos",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "Nada aqui ainda",
+        "placeholderCaption": "Fotos no celular",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notas",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nada aqui ainda",
+        "placeholderCaption": "Notas da Nora",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Gravador de Voz",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nada aqui ainda",
+        "placeholderCaption": "Gravações e mensagens de voz",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "E-mail",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nada aqui ainda",
+        "placeholderCaption": "E-mails da Nora",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-grace",
+      "name": "Grace (Noiva)",
+      "color": "#E87BA6",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-05-15T17:20",
+          "text": "Nora, hoje à noite vai ser perfeito. Não me deixe chorar antes do ensaio!"
+        },
+        {
+          "from": "me",
+          "time": "2026-05-15T17:24",
+          "text": "Não vou deixar. Estou com lenços e o cartão-chave."
+        },
+        {
+          "from": "me",
+          "time": "2026-05-15T18:50",
+          "text": "Miles me perguntou quanto vale o anel da vovó. Pergunta estranha para um fotógrafo."
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T18:53",
+          "text": "Ah, ignora ele. É obcecado por detalhes. Deixe o anel trancado na suíte."
+        },
+        {
+          "from": "me",
+          "time": "2026-05-15T19:34",
+          "text": "O anel está na caixinha azul, na cômoda. A suíte 204 está trancada."
+        },
+        {
+          "from": "me",
+          "time": "2026-05-15T19:57",
+          "text": "Miles me trouxe chá, que fofo. Camomila, para os nervos."
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T20:00",
+          "text": "Aww, toma tudo. O jantar de ensaio acabou, descanse."
+        },
+        {
+          "from": "me",
+          "time": "2026-05-15T20:14",
+          "text": "tô com sooono, vo deitar 5 min"
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T20:20",
+          "text": "Nora? Você está bem? Quantos erros de digitação!"
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T21:05",
+          "text": "NORA, ONDE VOCÊ ESTÁ? A Hazel disse que a caixa do anel está vazia!!"
+        },
+        {
+          "from": "them",
+          "time": "2026-05-16T06:52",
+          "text": "Me ligue assim que acordar. Estou na porta da clínica."
+        }
+      ]
+    },
+    {
+      "id": "c-crew",
+      "name": "Equipe do Casamento 💍",
+      "color": "#F2A13C",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-05-15T17:45",
+          "text": "A golden hour começa em 5 minutos. Miles, é com você!"
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T19:02",
+          "text": "Jantar de ensaio no terraço, pessoal! Venham com fome."
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T20:25",
+          "text": "AO VIVO da baía agora! A golden hour nunca cansa."
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T20:25",
+          "text": "(foto)",
+          "imageFile": "p09.jpg"
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T20:27",
+          "text": "Lindo!!"
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T20:31",
+          "text": "Peraí, o sol não se pôs há horas?"
+        }
+      ]
+    },
+    {
+      "id": "c-hazel",
+      "name": "Hazel (Cerimonialista)",
+      "color": "#5AC9B4",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-05-15T19:50",
+          "text": "Nora, posso pegar seu cartão-chave emprestado por 10 minutos? Preciso levar as flores para o salão."
+        },
+        {
+          "from": "me",
+          "time": "2026-05-15T19:52",
+          "text": "Claro. Está na mesa perto da porta."
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T20:00",
+          "text": "O cartão voltou para a sua mesa. Obrigada, você me salvou!"
+        },
+        {
+          "from": "me",
+          "time": "2026-05-15T20:02",
+          "text": "Entendi, valeu!"
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T21:00",
+          "text": "Nora, bati, ninguém respondeu. Entrei com a chave reserva. A caixa do anel está VAZIA."
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T21:03",
+          "text": "Estou ligando para a Grace e para a segurança agora mesmo."
+        }
+      ]
+    },
+    {
+      "id": "c-mom",
+      "name": "Mãe",
+      "color": "#C97B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-05-14T21:10",
+          "text": "Nora, não esqueça o xale da mãe da Grace."
+        },
+        {
+          "from": "me",
+          "time": "2026-05-14T21:15",
+          "text": "Já guardei, mãe. Te amo."
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T12:30",
+          "text": "Coma antes de sair correndo por aí, querida."
+        }
+      ]
+    },
+    {
+      "id": "c-logan-bar",
+      "name": "Logan (Primo do noivo)",
+      "color": "#C95A5A",
+      "unread": true,
+      "availableAfterQuestion": 5,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-05-15T19:10",
+          "text": "O noivo da sua amiga não quer me emprestar $3,000. FAMÍLIA! Fale com ele."
+        },
+        {
+          "from": "me",
+          "time": "2026-05-15T19:13",
+          "text": "Logan, hoje não. Por favor."
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T19:14",
+          "text": "Tá bom. Vou para o bar. Não me espere acordada."
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T20:35",
+          "text": "Desculpe pelo grito. Recebeu meu correio de voz? Não, deixei um para você."
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T20:36",
+          "text": "O recibo, se você não acredita que estou aqui desde as oito.",
+          "imageFile": "p07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "c-miles",
+      "name": "Miles (Fotógrafo)",
+      "color": "#E8761A",
+      "unread": true,
+      "availableAfterQuestion": 7,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-05-15T19:52",
+          "text": "O chá está a caminho. Camomila, para os seus nervos."
+        },
+        {
+          "from": "me",
+          "time": "2026-05-15T19:56",
+          "text": "Obrigada, Miles. Você é uma estrela."
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T23:40",
+          "text": "Suas fotos do ensaio, como prometido!"
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T23:40",
+          "text": "(lote 7)",
+          "imageFile": "p10.jpg"
+        },
+        {
+          "from": "them",
+          "time": "2026-05-16T07:15",
+          "text": "Apague o lote, foi engano meu, pasta errada."
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "p01",
+      "fileName": "IMG_6012.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-05-15T19:34",
+      "location": "Suíte 204",
+      "color": "#6B8DB5",
+      "symbol": "sparkles",
+      "caption": "Caixa do anel",
+      "description": "Foto tirada às 19:34 de uma caixa de veludo azul aberta, com o anel, na cômoda da suíte. O anel de jade, uma herança de família, está dentro dela. O espelho da suíte 204 fica atrás da cômoda."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_6003.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2026-05-15T19:01",
+      "location": "Terraço",
+      "color": "#C99A5A",
+      "symbol": "photo.fill",
+      "caption": "Mesa do ensaio",
+      "description": "A longa mesa do jantar de ensaio no terraço à beira da baía, às 19:01, decorada com lamparinas de vidro, flores brancas e cartões de lugar."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_5987.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2026-05-15T17:15",
+      "location": "Corredor",
+      "color": "#8E8E93",
+      "symbol": "person.badge.key.fill",
+      "caption": "Porta da suíte",
+      "description": "A porta da suíte com uma placa de latão que diz \"Suite 204\" e um leitor de cartão-chave ao lado."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_5990.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2026-05-15T17:30",
+      "location": "Suíte 204",
+      "color": "#E87BA6",
+      "symbol": "person.2.fill",
+      "caption": "Nora e Grace",
+      "description": "Selfie de Nora e da noiva Grace com roupões iguais, rindo, diante da janela da suíte nupcial."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_6020.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2026-05-15T19:15",
+      "location": "Salão",
+      "color": "#7BC95A",
+      "symbol": "leaf.fill",
+      "caption": "Arcos de flores",
+      "description": "Dois arcos altos de flores brancas e rosa sendo montados no salão da cerimônia, com escadas e baldes ao pé deles."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_6001.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2026-05-15T19:05",
+      "location": "Terraço",
+      "color": "#E8761A",
+      "symbol": "camera.fill",
+      "caption": "Foto em grupo",
+      "description": "Foto em grupo de Grace, do noivo, de Hazel, de Logan, de Nora e de Miles. Miles segura a câmera por uma alça laranja vivo pendurada no pescoço."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_6044.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2026-05-15T20:31",
+      "location": "Bar do resort",
+      "color": "#C95A5A",
+      "symbol": "doc.text.fill",
+      "caption": "Recibo do bar",
+      "description": "Um recibo impresso do bar com os dizeres \"Gullcrest Resort Bar, 15/05/2026, 20:31\": três cervejas e um prato de amendoim, mesa marcada LOGAN.",
+      "availableAfterQuestion": 5
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_6015.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2026-05-15T18:05",
+      "location": "Deque da baía",
+      "color": "#E89A3C",
+      "symbol": "water.waves",
+      "caption": "Baía na golden hour",
+      "description": "Foto da baía tirada por Nora do deque às 18:05: sol laranja baixo sobre a água, um barco de madeira à esquerda."
+    },
+    {
+      "id": "p09",
+      "fileName": "DSC_8841.JPG",
+      "imageFile": "p09.jpg",
+      "takenAt": "2026-05-15T18:22",
+      "location": "Deque da baía",
+      "color": "#E89A3C",
+      "symbol": "water.waves",
+      "caption": "Foto \"ao vivo\" do Miles",
+      "description": "Baía na golden hour com o sol tocando o horizonte, um barco de madeira à esquerda. Tirada às 18:22 de 15 de maio; salva do chat em grupo, onde Miles a enviou às 20:25.",
+      "availableAfterQuestion": 6
+    },
+    {
+      "id": "p10",
+      "fileName": "DSC_8867.JPG",
+      "imageFile": "p10.jpg",
+      "takenAt": "2026-05-15T20:18",
+      "location": "Suíte 204",
+      "color": "#E8761A",
+      "symbol": "camera.fill",
+      "caption": "Lote do ensaio nº 7",
+      "description": "Tirada às 20:18 dentro da suíte 204: a cômoda está vazia, sem caixa do anel, e o espelho reflete uma câmera pendurada por uma alça laranja vivo.",
+      "availableAfterQuestion": 7
+    }
+  ],
+  "videos": [
+    {
+      "id": "v01",
+      "fileName": "VID_6030.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2026-05-15T20:20",
+      "durationSec": 8,
+      "location": "Salão",
+      "caption": "Arcos de flores",
+      "description": "Vídeo da Hazel dos arcos de flores no salão. A sobreposição mostra 15/05/2026 20:20:00 no primeiro quadro e vai até 20:20:08. A voz de Hazel diz que está colocando os últimos laços.",
+      "availableAfterQuestion": 4
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Lista de fotos (do Miles)",
+      "modifiedAt": "2026-05-15T09:00",
+      "body": "Lista de fotos de 15 de maio:\n17:50 Começa a golden hour, deque da baía.\nPôr do sol 18:21.\n18:30 Termina a golden hour.\n19:00 Jantar de ensaio, terraço.\nFoto em grupo às 19:05."
+    },
+    {
+      "id": "n2",
+      "title": "Checklist da suíte",
+      "modifiedAt": "2026-05-15T17:20",
+      "body": "Cartão-chave da suíte 204: SÓ COMIGO.\nCaixa do anel na cômoda, veludo azul.\nPorta só no trinco quando eu estiver no corredor.\nNunca deixar a caixa do anel sem vigilância."
+    },
+    {
+      "id": "n3",
+      "title": "Tarefas da madrinha",
+      "modifiedAt": "2026-05-14T22:00",
+      "body": "Buscar o véu da Grace.\nConferir os arcos de flores com a Hazel.\nLenços para os votos.\nSorrir para a câmera do Miles."
+    },
+    {
+      "id": "n4",
+      "title": "Rascunho do brinde",
+      "modifiedAt": "2026-05-13T23:30",
+      "body": "Grace, você encontrou a única pessoa que ri das suas piadas.\nÀ noiva, ao noivo, para sempre."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m-gate",
+      "from": "Segurança do Gullcrest Resort",
+      "address": "security@gullcrest-resort.example",
+      "to": "Nora Keane",
+      "subject": "Registro do portão, 15 de maio",
+      "time": "2026-05-16T06:30",
+      "unread": true,
+      "body": "Registro do portão, sexta-feira, 15 de maio:\n17:42 ENTRADA van de flores, Tobias Marsh\n18:50 ENTRADA caminhão do buffet\n19:45 SAÍDA van de flores, Tobias Marsh\n21:10 SAÍDA caminhão do buffet\nNenhum outro veículo passou pelo portão depois das 19:45 até as 21:10.",
+      "attachments": [
+        {
+          "name": "gate-log-15-05.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m-tobias",
+      "from": "Tobias Marsh",
+      "address": "tobias@marshflowers.example",
+      "to": "Nora Keane",
+      "subject": "Segundo lembrete: fatura de flores em aberto",
+      "time": "2026-05-14T18:00",
+      "body": "Nora,\nJá pedi três vezes. A fatura de $2,400 pelos arcos continua sem pagamento.\nVou entregar amanhã, mas NÃO vou ficar um minuto a mais do que o necessário.\nTobias.",
+      "attachments": []
+    },
+    {
+      "id": "m-venue",
+      "from": "Hazel Brandt",
+      "address": "hazel@brandtevents.example",
+      "to": "Nora Keane",
+      "subject": "Cronograma, sexta-feira, 15 de maio",
+      "time": "2026-05-15T08:00",
+      "body": "Cronograma:\n19:00 Jantar de ensaio, terraço.\n20:20 Instalação dos arcos de flores no salão (vou filmar o progresso para a Grace).\n21:00 Verificar a suíte da noiva.\nHazel.",
+      "attachments": []
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r1",
+      "kind": "memo",
+      "title": "Lembrete para mim mesma",
+      "recordedAt": "2026-05-15T20:11",
+      "durationSec": 17,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Nora",
+          "text": "Certo... lembrete para mim mesma. A aliança está segura na caixa azul."
+        },
+        {
+          "t": 5.0,
+          "speaker": "Nora",
+          "text": "Deixei a porta na trava quando saí para buscar o chá do Miles."
+        },
+        {
+          "t": 9.6,
+          "speaker": "Nora",
+          "text": "Por que estou com tanto... sono? O quarto está... girando um pouco."
+        },
+        {
+          "t": 14.0,
+          "speaker": "Nora",
+          "text": "Só cinco minutinhos. Só cinco."
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "caller": "Logan Pike",
+      "recordedAt": "2026-05-15T20:24",
+      "durationSec": 15,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.5,
+          "speaker": "Logan",
+          "text": "Nora, é o Logan. Atende!"
+        },
+        {
+          "t": 2.8,
+          "speaker": "Logan",
+          "text": "Estou no bar do resort, a banda está muito alta, então escuta."
+        },
+        {
+          "t": 7.0,
+          "speaker": "Logan",
+          "text": "Eu passei dos limites hoje à noite, gritando por causa daquele empréstimo."
+        },
+        {
+          "t": 11.2,
+          "speaker": "Logan",
+          "text": "Peça desculpas à Grace por mim. Vou pagar de volta, juro. Me liga."
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "caller": "Grace Holloway",
+      "recordedAt": "2026-05-16T06:50",
+      "durationSec": 18,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Grace",
+          "text": "Nora, sou eu. Estou na frente da clínica."
+        },
+        {
+          "t": 3.4,
+          "speaker": "Grace",
+          "text": "Dizem que alguém colocou comprimidos no seu chá. Eu sei que não foi você."
+        },
+        {
+          "t": 8.4,
+          "speaker": "Grace",
+          "text": "Todo mundo acha que você pegou a aliança. Não me importo com a aliança, me importo com você."
+        },
+        {
+          "t": 14.0,
+          "speaker": "Grace",
+          "text": "A cerimônia é às quatro. Acorda. Por favor."
+        }
+      ]
+    }
+  ],
+  "suspects": [
+    {
+      "id": "logan",
+      "name": "Logan Pike",
+      "role": "Primo do noivo",
+      "color": "#C95A5A",
+      "symbol": "person.fill",
+      "imageFile": "s-logan.jpg"
+    },
+    {
+      "id": "hazel",
+      "name": "Hazel Brandt",
+      "role": "Cerimonialista",
+      "color": "#5AC9B4",
+      "symbol": "pencil.and.list.clipboard",
+      "imageFile": "s-hazel.jpg"
+    },
+    {
+      "id": "miles",
+      "name": "Miles Draper",
+      "role": "Fotógrafo do casamento",
+      "color": "#E8761A",
+      "symbol": "camera.fill",
+      "imageFile": "s-miles.jpg"
+    },
+    {
+      "id": "tobias",
+      "name": "Tobias Marsh",
+      "role": "Florista do resort",
+      "color": "#7BC95A",
+      "symbol": "leaf.fill",
+      "imageFile": "s-tobias.jpg"
+    }
+  ],
+  "culpritId": "miles",
+  "ending": {
+    "truth": [
+      "Às 19:34, Nora fotografou a aliança de família na caixa azul sobre a cômoda. Por volta das 19:55, Miles levou para ela um 'chá de camomila para os nervos'. Estava misturado com sonífero triturado. Às 20:11, o lembrete dela já estava arrastado, e às 20:14 ela digitava 'so sleeepy'.",
+      "Nora tinha deixado a porta na trava para pegar o chá com Miles. Às 20:18, Miles entrou de volta, pegou a aliança e fotografou sem querer a cômoda vazia. A alça laranja da câmera dele aparece no espelho dessa foto.",
+      "Às 20:25, Miles postou uma foto do 'pôr do sol ao vivo' no grupo. O EXIF mostra que foi tirada às 18:22, logo depois do pôr do sol das 18:21 na própria lista de fotos dele. Era para ser um álibi, e os convidados notaram que o sol já havia se posto há muito tempo.",
+      "As pistas falsas têm todas álibis. Tobias saiu pelo portão às 19:45. Hazel devolveu o cartão-chave às 20:00 e estava filmando os arcos desde as 20:20. Logan gritou por causa da dívida, mas o recado de voz das 20:24 e o recibo do bar das 20:31 o colocam no bar do resort.",
+      "Às 23:40, Miles enviou a Nora suas 'fotos do ensaio'. O lote incluía a foto do espelho por engano. A polícia encontrou a aliança em uma casa de penhores de Brindle Bay, em nome de Miles, penhorada para cobrir uma dívida de $18,000 com um agiota. Nora acordou à tarde e levou Grace ao altar às 16:00.",
+      "Obrigado por ler o celular da Nora com tanto cuidado. A aliança está de volta no dedo da Grace."
+    ],
+    "wrongVerdictNote": "Pessoa errada. Compare a hora em que a foto do pôr do sol 'ao vivo' do Miles foi realmente tirada com o horário do pôr do sol, 18:21, e olhe a alça na foto do espelho das 20:18."
+  }
+}

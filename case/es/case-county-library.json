@@ -1,0 +1,2031 @@
+{
+  "id": "county-library",
+  "title": "La Biblioteca del Condado",
+  "language": "es",
+  "voices": {
+    "Carl Mercer": {
+      "gender": "male"
+    },
+    "Frank Doyle": {
+      "gender": "male"
+    },
+    "Ivy": {
+      "gender": "female"
+    },
+    "Naomi": {
+      "gender": "female"
+    },
+    "Priya Shah": {
+      "gender": "female"
+    },
+    "Walter Bishop": {
+      "gender": "male"
+    }
+  },
+  "narrator": null,
+  "intro": [
+    {
+      "type": "title",
+      "text": "La Biblioteca del Condado",
+      "subtitle": "18 de mayo de 2026. Se ha reabierto una copia del teléfono de la bibliotecaria de libros raros para su cotejo."
+    },
+    {
+      "type": "document",
+      "title": "Informe de documento desaparecido",
+      "kind": "report",
+      "imageFile": "intro_report.jpg",
+      "stamp": "NO CONCLUYENTE",
+      "body": "Biblioteca del Condado de Fenwick, bóveda de libros raros. N.º: RB-07.\nRedactado el 10 de mayo de 2026, durante el inventario de libros raros.\n1. Resultado del recuento: 121 volúmenes en los estantes.\n2. Ejemplar ausente del estante: Fen River Gazetteer, 1 ejemplar, tapa rojo oscuro. Ubicación: un hueco vacío en el estante de libros raros, fotografiado el día del inventario.\n3. Conclusión inicial de la biblioteca: el becario lo extravió mientras ordenaba la bóveda.\n4. Dictamen de la Comisión de Patrimonio del Condado: sin firmar. Solicita que, antes de cualquier conclusión, se coteje una copia de los datos del teléfono de la bibliotecaria a cargo de la bóveda de libros raros.\n5. Se ha notificado a la Policía de Fenwick. La policía espera los resultados del cotejo.\n6. Persona que coteja la copia: una persona ajena a la biblioteca, invitada el 18 de mayo de 2026.\nEquipo de inventario (firmado). Comisión de Patrimonio del Condado (sin firmar).\nNota adhesiva adjunta: El cajón del escritorio de la bibliotecaria aún guarda fichas de préstamo manuscritas de 1998. Nadie se ha animado a tirarlas."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "El inventario del 10 de mayo de 2026 reveló que el Fen River Gazetteer ya no estaba en el estante de libros raros; la conclusión inicial fue que el becario lo había extraviado. Esta es una copia del teléfono de la bibliotecaria de la bóveda, Naomi Ellis, reabierta para su cotejo. El teléfono está abierto en la app Fotos: la foto del estante de libros raros tomada el día del inventario es la más reciente del teléfono.",
+      "prompt": "¿Qué código figura en la etiqueta del hueco vacío del estante en esa foto?",
+      "accepted": [
+        "SH-1962",
+        "SH1962",
+        "sh 1962",
+        "1962",
+        "codigo SH-1962",
+        "etiqueta SH-1962",
+        "code SH-1962",
+        "label SH-1962"
+      ],
+      "nearMisses": [
+        {
+          "answer": "SH-1961",
+          "reply": "Esa es la etiqueta del hueco de la izquierda. Fíjate en la etiqueta del hueco vacío."
+        },
+        {
+          "answer": "SH-1963",
+          "reply": "Esa es la etiqueta del hueco de la derecha. Fíjate en la etiqueta del hueco vacío."
+        }
+      ],
+      "correctReply": "Correcto, la etiqueta del hueco vacío dice SH-1962. Este código aún no nos dice adónde fue el libro.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Revisa la app Fotos, la foto del estante de libros raros del día del inventario.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abre la foto del estante de libros raros y amplía la fila de etiquetas bajo el hueco vacío.",
+          "appId": "photos",
+          "itemId": "p01"
+        },
+        {
+          "level": 3,
+          "text": "La etiqueta que buscas está entre las etiquetas SH-1961 y SH-1963.",
+          "appId": "photos",
+          "itemId": "p01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Tienes el código del hueco vacío del estante. La nota de inventario de la bibliotecaria menciona un libro raro en particular.",
+      "prompt": "¿Cuál es el código de registro del libro raro en la nota de inventario?",
+      "accepted": [
+        "BK-14",
+        "BK14",
+        "bk 14",
+        "14",
+        "codigo BK-14",
+        "code BK-14"
+      ],
+      "nearMisses": [
+        {
+          "answer": "BK-09",
+          "reply": "Ese es el código de otro libro de la nota. Busca el libro raro desaparecido."
+        },
+        {
+          "answer": "BK-21",
+          "reply": "Ese es el código de otro libro de la nota. Busca el libro raro desaparecido."
+        }
+      ],
+      "correctReply": "Correcto, el código de registro del libro raro es BK-14. Este código aún no nos dice quién tomó prestado el libro.",
+      "unlocks": {
+        "apps": [
+          "calendar"
+        ],
+        "items": [
+          {
+            "id": "photos.p03",
+            "label": "Foto de la ficha de préstamo"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lee las notas sobre el inventario de libros raros.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "Abre la nota de inventario de libros raros.",
+          "appId": "notes",
+          "itemId": "n2"
+        },
+        {
+          "level": 3,
+          "text": "El código de registro empieza por BK y está en la línea del libro raro.",
+          "appId": "notes",
+          "itemId": "n2"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "mediaOnly": true,
+      "context": "El calendario muestra que la bibliotecaria estaba de turno en el mostrador de préstamos el 14 de octubre. La foto de la ficha de préstamo acaba de aparecer en la app Fotos.",
+      "prompt": "¿Qué fecha muestra el sello de vencimiento en la ficha de préstamo de esa foto?",
+      "accepted": [
+        "28/10/2025",
+        "28-10-2025",
+        "10/28/2025",
+        "28/10",
+        "28 de octubre de 2025",
+        "28 de octubre",
+        "28 oct",
+        "28 oct 2025",
+        "10-28-2025",
+        "10.28.2025",
+        "10/28",
+        "10-28",
+        "October 28, 2025",
+        "October 28 2025",
+        "28 October 2025",
+        "October 28",
+        "Oct 28",
+        "Oct 28, 2025",
+        "28 October"
+      ],
+      "nearMisses": [
+        {
+          "answer": "10/14/2025",
+          "reply": "Esa es la fecha de préstamo. Fíjate en la línea de vencimiento."
+        },
+        {
+          "answer": "10/21/2025",
+          "reply": "Esa es la línea de renovación. Fíjate en la línea de vencimiento."
+        }
+      ],
+      "correctReply": "Correcto, el sello de vencimiento dice 28 de octubre de 2025. Esta fecha aún no nos dice si el libro fue devuelto.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Revisa la app Fotos, la foto de la ficha de préstamo.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abre la foto de la ficha de préstamo y amplía el centro de la ficha.",
+          "appId": "photos",
+          "itemId": "p03"
+        },
+        {
+          "level": 3,
+          "text": "La fecha de vencimiento es dos semanas después de la fecha de préstamo.",
+          "appId": "photos",
+          "itemId": "p03"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "Tienes la fecha de vencimiento. El extracto muestra dos pagos que hizo la bibliotecaria por reparar la tapa de un libro.",
+      "prompt": "¿Cuánto suman los dos pagos por la reparación de la tapa?",
+      "accepted": [
+        "1200",
+        "1,200",
+        "1.200",
+        "$1,200",
+        "$1.200",
+        "mil doscientos",
+        "1200 dolares",
+        "1.200 dolares",
+        "1.2k",
+        "1.2 thousand",
+        "twelve hundred",
+        "one thousand two hundred",
+        "1200 dollars",
+        "1,200 dollars"
+      ],
+      "nearMisses": [
+        {
+          "answer": "450",
+          "reply": "Ese es el anticipo de la reparación de la tapa. Suma el otro pago."
+        },
+        {
+          "answer": "750",
+          "reply": "Ese es el pago final. Suma el anticipo."
+        }
+      ],
+      "correctReply": "Correcto, los dos pagos por la reparación de la tapa suman $1,200. Este importe aún no nos dice quién se llevó el libro.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Revisa el extracto bancario y busca los pagos por la reparación de la tapa.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "El pago final está en la transacción del 27 de septiembre.",
+          "appId": "bank",
+          "itemId": "t-cover-2"
+        },
+        {
+          "level": 3,
+          "text": "Suma $450 y $750.",
+          "appId": "bank",
+          "itemId": "t-cover-2"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "Ya tienes el total de la reparación de la tapa. En Notas de voz hay un mensaje del guardia de seguridad de la tarde del día de vencimiento.",
+      "prompt": "¿A qué hora dice el guardia que abrió el buzón de devolución de libros?",
+      "accepted": [
+        "16:40",
+        "4:40 pm",
+        "4:40pm",
+        "4:40 p.m.",
+        "1640",
+        "cuatro y cuarenta",
+        "cinco menos veinte",
+        "16.40",
+        "forty minutes past four",
+        "twenty to five"
+      ],
+      "nearMisses": [
+        {
+          "answer": "16:30",
+          "reply": "Casi. Vuelve a escuchar la frase en la que el guardia dice a qué hora abrió el buzón."
+        }
+      ],
+      "correctReply": "Correcto, el guardia dice que abrió el buzón de devolución de libros a las 16:40. Esta hora aún no nos dice quién metió el libro en el buzón.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Escucha los mensajes de voz en Notas de voz.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Abre el mensaje de voz del guardia de la tarde del día de vencimiento.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "El guardia dice la hora a la que abrió el buzón en la segunda frase del mensaje.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "Tienes la hora en que se abrió el buzón de devolución. El correo del Sistema de la biblioteca da el número de avisos de retraso, y la nota de la bibliotecaria da el número de libros devueltos tras el recordatorio.",
+      "prompt": "¿Cuántos libros seguían con retraso después del recordatorio?",
+      "accepted": [
+        "17",
+        "17 libros",
+        "diecisiete",
+        "diecisiete libros",
+        "17 books",
+        "seventeen",
+        "seventeen books"
+      ],
+      "nearMisses": [
+        {
+          "answer": "36",
+          "reply": "Ese es el número de avisos de retraso. Réstale el número de libros devueltos tras el recordatorio."
+        },
+        {
+          "answer": "19",
+          "reply": "Ese es el número de libros devueltos tras el recordatorio. Réstalo del número de avisos."
+        }
+      ],
+      "correctReply": "Correcto, 17 libros seguían con retraso después del recordatorio. Este número aún no nos dice dónde está el libro raro.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lee el correo del Sistema de la biblioteca y la nota de inventario.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "El correo del sistema da el número de avisos de retraso. La nota de inventario da el número de libros devueltos tras el recordatorio.",
+          "appId": "mail",
+          "itemId": "m1"
+        },
+        {
+          "level": 3,
+          "text": "Resta 19 de 36.",
+          "appId": "mail",
+          "itemId": "m1"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "Sabes cuántos libros siguen con retraso. La app Archivos está abierta; su código de acceso se compone de dos datos ya encontrados en el teléfono.",
+      "prompt": "¿Qué carné de lector figura en el registro de préstamos como el que tomó prestado BK-14 el 14 de octubre?",
+      "accepted": [
+        "LC-318",
+        "LC318",
+        "lc 318",
+        "318",
+        "carne LC-318",
+        "card LC-318"
+      ],
+      "nearMisses": [
+        {
+          "answer": "LC-104",
+          "reply": "Ese carné tomó prestado otro libro. Busca la línea de BK-14."
+        },
+        {
+          "answer": "LC-267",
+          "reply": "Ese carné tomó prestado otro libro. Busca la línea de BK-14."
+        }
+      ],
+      "correctReply": "Correcto, el registro muestra que el carné LC-318 tomó prestado BK-14. Este código aún no nos dice de quién es el carné.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p12",
+            "label": "Foto del buzón de devolución"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Abre la app Archivos. El código de acceso combina el día en que abrió la bóveda de libros raros (en Calendario) y el número de la sala de lectura (en Mensajes).",
+          "appId": "files"
+        },
+        {
+          "level": 2,
+          "text": "Abre el registro de préstamos de octubre en la app Archivos.",
+          "appId": "files",
+          "itemId": "d1"
+        },
+        {
+          "level": 3,
+          "text": "La línea de BK-14 muestra un código de carné que empieza por LC-3.",
+          "appId": "files",
+          "itemId": "d1"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "Tienes el código del carné que tomó prestado BK-14. La foto del buzón de devolución acaba de aparecer en la app Fotos.",
+      "prompt": "¿Cuál es el objeto extraño que hay sobre el libro en el buzón de devolución?",
+      "accepted": [
+        "clip marcapáginas de hoja de bronce",
+        "marcapáginas de hoja de bronce",
+        "marcapáginas en forma de hoja",
+        "marcapáginas de bronce",
+        "clip de hoja",
+        "hoja de bronce",
+        "marcapáginas",
+        "hoja",
+        "bronze leaf bookmark",
+        "bronze leaf bookmark clip",
+        "bronze leaf clip",
+        "leaf bookmark",
+        "leaf-shaped bookmark",
+        "bronze bookmark",
+        "leaf bookmark clip",
+        "leaf clip",
+        "bronze leaf",
+        "bookmark",
+        "leaf",
+        "dried leaf",
+        "pressed leaf",
+        "brown leaf",
+        "yellow leaf",
+        "dry leaf"
+      ],
+      "nearMisses": [
+        {
+          "answer": "lápiz",
+          "reply": "El lápiz está en la esquina izquierda de la foto. Fíjate en el objeto que hay sobre el libro."
+        },
+        {
+          "answer": "sobre",
+          "reply": "El sobre está en la esquina derecha de la foto. Fíjate en el objeto que hay sobre el libro."
+        }
+      ],
+      "correctReply": "Correcto, el objeto extraño sobre el libro es un clip marcapáginas de hoja de bronce. Este objeto aún no nos dice quién metió el libro en el buzón.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-guard",
+            "label": "Mensajes del guardia"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Revisa la app Fotos, la foto del buzón de devolución.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abre la foto del buzón de devolución y mira el libro en el centro de la imagen.",
+          "appId": "photos",
+          "itemId": "p12"
+        },
+        {
+          "level": 3,
+          "text": "El objeto que buscas es un clip para libros con forma de hoja, colocado justo sobre la tapa.",
+          "appId": "photos",
+          "itemId": "p12"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "mediaOnly": true,
+      "context": "Ya conoces el objeto extraño del buzón de devoluciones. Acaba de aparecer la conversación del guardia, con una foto adjunta.",
+      "prompt": "¿Qué hora marca el reloj en la foto que envió el guardia?",
+      "accepted": [
+        "15:10",
+        "3:10",
+        "3:10 pm",
+        "3:10 p. m.",
+        "tres y diez",
+        "las tres y diez",
+        "3:10pm",
+        "ten past three"
+      ],
+      "nearMisses": [
+        {
+          "answer": "15:14",
+          "reply": "Esa es la hora en que se envió el mensaje. Mira el reloj de la foto."
+        },
+        {
+          "answer": "16:40",
+          "reply": "Esa es la hora en que se abrió el buzón de devoluciones. Mira el reloj de la foto que envió el guardia."
+        }
+      ],
+      "correctReply": "Correcto, el reloj de la foto del guardia marca las 15:10. Esta hora aún no nos dice quién tomó prestado el libro raro.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Video del mostrador de devoluciones"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lee la conversación del guardia en Mensajes.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Abre la foto adjunta en la conversación del guardia.",
+          "appId": "messages",
+          "itemId": "c-guard"
+        },
+        {
+          "level": 3,
+          "text": "El minutero apunta exactamente al 2 y la aguja de las horas está justo pasado el 3.",
+          "appId": "messages",
+          "itemId": "c-guard"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "mediaOnly": true,
+      "context": "Ya tienes la hora del reloj en la foto del guardia. El video del mostrador de devoluciones acaba de aparecer en la app Fotos.",
+      "prompt": "¿Qué marca de tiempo aparece cuando la primera persona sale en el video?",
+      "accepted": [
+        "16:37",
+        "16:37:01",
+        "4:37 pm",
+        "4:37 p. m.",
+        "4:37",
+        "4:37pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "16:36",
+          "reply": "Ese es el minuto en que empieza la grabación. Sigue mirando hasta que alguien entre en el encuadre."
+        },
+        {
+          "answer": "16:40",
+          "reply": "Esa es la hora en que el guardia abrió el buzón. Mira la marca de tiempo del video."
+        }
+      ],
+      "correctReply": "Correcto, la primera persona aparece en la marca de tiempo 16:37. Esta hora aún no nos dice quién es esa persona.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "voiceMemos.r5",
+            "label": "Nuevo mensaje de voz"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Mira el video del mostrador de devoluciones en la app Fotos.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abre el video del mostrador de devoluciones y míralo hasta el final de la grabación.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "La persona aparece en el séptimo segundo de la grabación.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "Ya tienes la hora en que la persona aparece en el video. Acaba de llegar un nuevo mensaje de voz a Notas de voz.",
+      "prompt": "El nuevo mensaje de voz menciona un lugar para entregar el libro. ¿Dónde es?",
+      "accepted": [
+        "puerta de la escuela",
+        "en la puerta de la escuela",
+        "portón de la escuela",
+        "entrada de la escuela",
+        "puerta del colegio",
+        "school gate",
+        "the school gate",
+        "at the school gate"
+      ],
+      "nearMisses": [
+        {
+          "answer": "biblioteca",
+          "reply": "La biblioteca es otro lugar. Vuelve a escuchar la frase sobre la entrega en el mensaje de voz."
+        }
+      ],
+      "correctReply": "Correcto, el mensaje de voz indica la puerta de la escuela como lugar de entrega. Este lugar aún no nos dice de quién es la tarjeta LC-318.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p15",
+            "label": "Foto de las tarjetas de lector"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Escucha el nuevo mensaje de voz en Notas de voz.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Abre el mensaje de voz del comprador de libros de segunda mano.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        },
+        {
+          "level": 3,
+          "text": "El lugar de entrega se menciona en la tercera línea del mensaje de voz.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "context": "Ya tienes el lugar de entrega. La foto de las tarjetas de lector acaba de aparecer en la app Fotos.",
+      "prompt": "¿Qué nombre figura en la tarjeta de lector LC-318?",
+      "accepted": [
+        "Julian Marsh",
+        "Julian",
+        "Marsh",
+        "Sr. Marsh",
+        "Sr. Julian Marsh",
+        "señor Marsh",
+        "Mr. Marsh",
+        "Mr Julian Marsh",
+        "Mr. Julian Marsh"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Walter Bishop",
+          "reply": "Esa es la tarjeta LC-104. Busca la tarjeta LC-318."
+        },
+        {
+          "answer": "Margaret Quinn",
+          "reply": "Esa es la tarjeta LC-267. Busca la tarjeta LC-318."
+        }
+      ],
+      "correctReply": "Correcto, la tarjeta LC-318 lleva el nombre de Julian Marsh. Este nombre cierra la cadena de pruebas del teléfono.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Revisa la app Fotos, la foto de las tarjetas de lector.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abre la foto de las tarjetas de lector y busca la tarjeta LC-318.",
+          "appId": "photos",
+          "itemId": "p15"
+        },
+        {
+          "level": 3,
+          "text": "La tarjeta LC-318 está en la segunda fila de la tabla.",
+          "appId": "photos",
+          "itemId": "p15"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "No es correcto. Revisa las pruebas del teléfono.",
+    "No coincide. Vuelve a leer el elemento que acabas de abrir.",
+    "No es correcto. Las pruebas que necesitas siguen en el teléfono.",
+    "No coincide. Vuelve a revisar las fechas y los códigos del teléfono."
+  ],
+  "finalePrompt": "Ya tienes suficientes pruebas en el teléfono. Según ellas, ¿quién se llevó el libro raro de la biblioteca?",
+  "phone": {
+    "ownerName": "Naomi Ellis",
+    "clock": "08:00",
+    "today": "2026-05-18",
+    "wallpaperColor": "#5C4A35",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#8A6D4B",
+        "symbol": "books.vertical.fill",
+        "caption": "Sala de lectura de la biblioteca",
+        "imageFile": "p02.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 5,
+        "markedDays": [
+          10,
+          18
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Mensajes",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "Aún no hay mensajes",
+        "placeholderCaption": "Mensajes de Naomi",
+        "badgeCount": 2
+      },
+      {
+        "id": "photos",
+        "name": "Fotos",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "Aún no hay fotos",
+        "placeholderCaption": "Fotos del teléfono",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notas",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aún no hay notas",
+        "placeholderCaption": "Notas de Naomi",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Notas de voz",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aún no hay grabaciones",
+        "placeholderCaption": "Grabaciones y mensajes de voz",
+        "badgeCount": 0
+      },
+      {
+        "id": "bank",
+        "name": "Banco",
+        "symbol": "building.columns.fill",
+        "color": "#007AFF",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aún no hay movimientos",
+        "placeholderCaption": "Extracto de Naomi",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "Priyal",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aún no hay correos",
+        "placeholderCaption": "Correo de Naomi",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "Calendario",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aún no hay eventos",
+        "placeholderCaption": "Calendario de Naomi",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "Archivos",
+        "symbol": "folder.fill",
+        "color": "#8E8E93",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aún no hay archivos",
+        "placeholderCaption": "Archivos protegidos con contraseña",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-julian",
+      "name": "Julian Marsh",
+      "color": "#5A7BC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2025-10-13T09:12",
+          "text": "Sra. Ellis, mañana iré a pedir prestado el Fen River Gazetteer para una investigación."
+        },
+        {
+          "from": "me",
+          "time": "2025-10-13T09:20",
+          "text": "De acuerdo. Ese libro está en la bóveda de libros raros, así que traiga su tarjeta de lector."
+        },
+        {
+          "from": "them",
+          "time": "2025-10-20T15:02",
+          "text": "Sra. Ellis, aún no he terminado de leerlo. ¿Podría pedirle unos días más?"
+        },
+        {
+          "from": "me",
+          "time": "2025-10-20T15:12",
+          "text": "Ya le anoté la prórroga. Recuerde devolverlo a tiempo."
+        }
+      ]
+    },
+    {
+      "id": "c-priya",
+      "name": "Priya Shah",
+      "color": "#C95A7B",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2025-10-24T08:15",
+          "text": "Sra. Ellis, esta mañana acomodé libros en la bóveda de libros raros."
+        },
+        {
+          "from": "me",
+          "time": "2025-10-24T08:22",
+          "text": "Bien. Acomódalos según el código de las etiquetas de los estantes."
+        },
+        {
+          "from": "them",
+          "time": "2025-10-27T16:05",
+          "text": "Sra. Ellis, mañana por la tarde tengo una sesión de formación."
+        },
+        {
+          "from": "me",
+          "time": "2025-10-27T16:12",
+          "text": "Bien. Tú ve a la formación; yo reviso la bóveda de libros raros."
+        }
+      ]
+    },
+    {
+      "id": "c-walter",
+      "name": "Walter Bishop",
+      "color": "#7BC95A",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2025-10-12T10:05",
+          "text": "Sra. Ellis, me llevo el libro de historia local para leerlo en casa."
+        },
+        {
+          "from": "me",
+          "time": "2025-10-12T10:14",
+          "text": "Claro. Recuerde devolverlo antes de la fecha de vencimiento."
+        },
+        {
+          "from": "them",
+          "time": "2025-10-21T09:30",
+          "text": "Ayer devolví ese libro. ¿Podría verificarlo, por favor?"
+        },
+        {
+          "from": "me",
+          "time": "2025-10-21T09:38",
+          "text": "Sí, ya registré la devolución."
+        }
+      ]
+    },
+    {
+      "id": "c-dana",
+      "name": "Dana Kowalski",
+      "color": "#B45AC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2025-10-06T07:45",
+          "text": "Sra. Ellis, la sala de lectura n.º 08 está abierta hasta las 5 p. m. hoy."
+        },
+        {
+          "from": "me",
+          "time": "2025-10-06T07:52",
+          "text": "Bien. Esta tarde tú te encargas de la sala infantil."
+        },
+        {
+          "from": "them",
+          "time": "2025-10-28T14:20",
+          "text": "Sra. Ellis, esta tarde les leo cuentos a los niños en la sala infantil."
+        },
+        {
+          "from": "me",
+          "time": "2025-10-28T14:27",
+          "text": "Bien. Quédate en la sala infantil hasta que termine tu turno."
+        }
+      ]
+    },
+    {
+      "id": "c-staff",
+      "name": "Personal de la Biblioteca",
+      "color": "#5AC9B4",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2025-10-08T08:00",
+          "text": "Dana: La sala infantil necesita más sillitas."
+        },
+        {
+          "from": "me",
+          "time": "2025-10-08T08:06",
+          "text": "Bien. Lo agrego al libro de compras."
+        },
+        {
+          "from": "them",
+          "time": "2025-10-15T17:10",
+          "text": "Priya: Ya terminé de acomodar la sección de historia, Sra. Ellis."
+        },
+        {
+          "from": "them",
+          "time": "2025-10-22T17:20",
+          "text": "Frank: La puerta de la biblioteca cierra a las 5:30 p. m., como siempre."
+        },
+        {
+          "from": "me",
+          "time": "2025-10-22T17:26",
+          "text": "Bien. Quien salga tarde debe avisarle al guardia."
+        }
+      ]
+    },
+    {
+      "id": "c-ivy",
+      "name": "Ivy",
+      "color": "#C9A65A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2025-10-05T19:12",
+          "text": "Mamá, este fin de semana voy a casa a cenar."
+        },
+        {
+          "from": "me",
+          "time": "2025-10-05T19:20",
+          "text": "Bien. Haré sopa de pollo con fideos."
+        },
+        {
+          "from": "them",
+          "time": "2025-10-19T20:05",
+          "text": "Acuérdate de tomar tus medicinas, mamá."
+        },
+        {
+          "from": "me",
+          "time": "2025-10-19T20:12",
+          "text": "Me acuerdo. No te preocupes, tú concéntrate en tus estudios."
+        }
+      ]
+    },
+    {
+      "id": "c-guard",
+      "name": "Frank Doyle",
+      "color": "#8E8E93",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2025-10-20T17:32",
+          "text": "Sra. Ellis, la puerta de la biblioteca está cerrada."
+        },
+        {
+          "from": "me",
+          "time": "2025-10-20T17:40",
+          "text": "Bien. Gracias, Frank."
+        },
+        {
+          "from": "them",
+          "time": "2025-10-28T15:14",
+          "text": "Tomé esto en la puerta de la sala de formación esta tarde.",
+          "imageFile": "chat01.jpg"
+        }
+      ],
+      "availableAfterQuestion": 8
+    }
+  ],
+  "photos": [
+    {
+      "id": "p04",
+      "fileName": "IMG_5101.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2025-09-10T09:00",
+      "location": "Escritorio de la bibliotecaria",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Fichas viejas en el cajón",
+      "description": "Una ficha de préstamo escrita a mano con fecha de 1998, con renglones en blanco debajo."
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_5108.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2025-09-12T08:30",
+      "location": "Puerta de la biblioteca",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Puerta de la biblioteca por la mañana",
+      "description": "La puerta de la biblioteca del condado con un letrero que dice FENWICK COUNTY LIBRARY y un tejado a dos aguas de pizarra."
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_5115.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2025-09-15T10:20",
+      "location": "Sala del catálogo",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Fichero del catálogo",
+      "description": "Un fichero de catálogo de madera con doce cajoncitos."
+    },
+    {
+      "id": "p15",
+      "fileName": "IMG_5122.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2025-09-18T09:40",
+      "location": "Mostrador de préstamos",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Tablero de tarjetas en el mostrador",
+      "description": "Un tablero de tarjetas de lector con cuatro líneas: Walter Bishop LC-104, Julian Marsh LC-318, Margaret Quinn LC-267, Owen Pike LC-402.",
+      "availableAfterQuestion": 11
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_5130.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2025-09-20T15:00",
+      "location": "Depósito de libros",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Estantes del depósito",
+      "description": "Dos largas hileras de estanterías en el depósito de la biblioteca."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_5138.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2025-09-25T08:45",
+      "location": "Sala de lectura",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Sala de lectura por la mañana",
+      "description": "Una sala de lectura con estanterías al fondo y tres mesas de lectura al frente."
+    },
+    {
+      "id": "p18",
+      "fileName": "IMG_5145.HEIC",
+      "imageFile": "p18.jpg",
+      "takenAt": "2025-09-28T07:50",
+      "location": "Escritorio de la bibliotecaria",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Libro de horarios de lectura",
+      "description": "Un cuaderno de horarios de lectura con el horario de apertura de la sala de lectura por la mañana y por la tarde."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_5152.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2025-10-02T09:15",
+      "location": "Sala infantil",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Rincón de lectura infantil",
+      "description": "Un rincón de lectura infantil con cuatro libros coloridos y una alfombra redonda."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_5160.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2025-10-05T16:20",
+      "location": "Escritorio de la bibliotecaria",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Escritorio de trabajo",
+      "description": "El escritorio de la bibliotecaria con dos libros y una taza de té."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_5167.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2025-10-07T11:00",
+      "location": "Mesa de reparación de libros",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Tapa de libro en reparación",
+      "description": "Una vieja tapa de libro roja en reparación sobre la mesa."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_5174.HEIC",
+      "imageFile": "p13.jpg",
+      "takenAt": "2025-10-09T10:10",
+      "location": "Bóveda de libros raros",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Tapa de libro en la bóveda de libros raros",
+      "description": "La tapa rojo oscuro del Fen River Gazetteer en la bóveda de libros raros."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_5181.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2025-10-11T17:05",
+      "location": "Sala de lectura",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Silla en la sala de lectura",
+      "description": "Una silla de madera en la sala de lectura, con una bufanda de lana azul con rayas blancas encima."
+    },
+    {
+      "id": "p17",
+      "fileName": "IMG_5188.HEIC",
+      "imageFile": "p17.jpg",
+      "takenAt": "2025-10-13T17:40",
+      "location": "Frente a la biblioteca",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Calle frente a la biblioteca",
+      "description": "La calle frente a la biblioteca por la tarde, bordeada por dos hileras de casas bajas de tablas de madera."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_5195.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2025-10-14T09:35",
+      "location": "Mostrador de préstamos",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Ficha de préstamo sobre el mostrador",
+      "description": "Una ficha de préstamo con fecha de préstamo 14 de octubre de 2025, fecha de devolución 28 de octubre de 2025, renovación 21 de octubre de 2025 y un sello de PRESTADO.",
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "p16",
+      "fileName": "IMG_5202.HEIC",
+      "imageFile": "p16.jpg",
+      "takenAt": "2025-10-16T12:10",
+      "location": "Patio de la biblioteca",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Gato en el patio de la biblioteca",
+      "description": "Un gato echado junto a dos libros en el patio de la biblioteca."
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_5210.HEIC",
+      "imageFile": "p11.jpg",
+      "takenAt": "2025-10-20T15:30",
+      "location": "Sala de lectura",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Lluvia tras la ventana",
+      "description": "La lluvia cae al otro lado de la ventana de la sala de lectura."
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_5218.HEIC",
+      "imageFile": "p12.jpg",
+      "takenAt": "2025-10-28T16:45",
+      "location": "Mostrador de devoluciones",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Buzón de devolución de libros",
+      "description": "El buzón de devolución contiene un libro de tapa azul con un clip marcapáginas de hoja de bronce en la tapa, y a su lado un lápiz y un sobre.",
+      "availableAfterQuestion": 7
+    },
+    {
+      "id": "p01",
+      "fileName": "IMG_5226.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-05-10T09:20",
+      "location": "Bóveda de libros raros",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Estante de libros raros el día del inventario",
+      "description": "El estante de libros raros tiene un hueco vacío; la etiqueta bajo el hueco dice SH-1962, y las dos etiquetas vecinas dicen SH-1961 y SH-1963."
+    }
+  ],
+  "videos": [
+    {
+      "id": "v02",
+      "fileName": "VID_3010.MOV",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2025-10-28T16:30",
+      "durationSec": 8,
+      "location": "Sala infantil",
+      "caption": "Cámara de la sala infantil",
+      "description": "La cámara de la sala infantil muestra a un miembro del personal leyéndoles a cuatro niños pequeños, marca de tiempo 10/28/2025 16:30."
+    },
+    {
+      "id": "v01",
+      "fileName": "VID_3020.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2025-10-28T16:36",
+      "durationSec": 8,
+      "location": "Mostrador de devoluciones",
+      "caption": "Cámara del mostrador de devoluciones",
+      "description": "Cámara del mostrador de devoluciones. El primer fotograma muestra solo el mostrador y el buzón de devolución. En la marca de tiempo 16:37:01, entra una persona con una bufanda de lana azul con rayas blancas, sosteniendo un libro de tapa azul, y lo deja caer en el buzón de devolución.",
+      "availableAfterQuestion": 9
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Cosas que recordar",
+      "modifiedAt": "2025-09-13T08:00",
+      "body": "Código de la app Archivos: el día en que abrió la bóveda de libros raros y luego el número de la sala de lectura.\nLa bóveda de libros raros abre según el calendario.\nLas fichas manuscritas de 1998 se guardan en el cajón."
+    },
+    {
+      "id": "n2",
+      "title": "Inventario de libros raros",
+      "modifiedAt": "2026-05-10T10:30",
+      "body": "El recuento de la bóveda dio 121 volúmenes.\nEl libro raro desaparecido tiene el código de registro BK-14.\nTras los recordatorios de atraso, se devolvieron 19 libros."
+    },
+    {
+      "id": "n3",
+      "title": "Reparación de tapa de libro",
+      "modifiedAt": "2025-09-27T11:00",
+      "body": "La tapa del Fen River Gazetteer ya está reparada.\nEl lomo todavía tiene un pequeño desgarro en la esquina inferior.\nDejar secar el pegamento un día."
+    },
+    {
+      "id": "n4",
+      "title": "Club de lectura",
+      "modifiedAt": "2025-09-25T09:00",
+      "body": "El club de lectura se reúne los jueves por la tarde.\nLeemos un capítulo por sesión.\nPreparar té para los lectores mayores."
+    },
+    {
+      "id": "n5",
+      "title": "Tareas de casa",
+      "modifiedAt": "2025-10-05T20:00",
+      "body": "Colegiatura de Ivy: $450.\nHacer la compra el fin de semana.\nTomar 1 pastilla cada noche."
+    },
+    {
+      "id": "n6",
+      "title": "Turnos del personal",
+      "modifiedAt": "2025-10-06T08:00",
+      "body": "Dana: sala infantil por la tarde.\nPriya: colocar libros por la mañana.\nFrank: puerta de la biblioteca."
+    },
+    {
+      "id": "n7",
+      "title": "Recordatorios de devolución",
+      "modifiedAt": "2025-10-24T09:00",
+      "body": "Enviar recordatorios de devolución a los lectores atrasados.\nAnotar cuántos libros se devolvieron tras el recordatorio.\nNo escribir nombres en este cuaderno."
+    },
+    {
+      "id": "n8",
+      "title": "Libros nuevos",
+      "modifiedAt": "2025-10-02T10:00",
+      "body": "Llegaron 24 libros infantiles nuevos.\nColocarlos en la sala infantil.\nEtiquetarlos antes de ponerlos en los estantes."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Sistema de la biblioteca",
+      "address": "system@fenwicklibrary.example",
+      "to": "Naomi",
+      "subject": "Avisos de atraso de octubre",
+      "time": "2025-10-29T08:00",
+      "unread": false,
+      "body": "Estimada bibliotecaria:\nEl sistema envió 36 avisos de atraso en octubre.\nPor favor, que la biblioteca verifique cuántos libros se devolvieron tras los recordatorios.\nSistema de la biblioteca.",
+      "attachments": []
+    },
+    {
+      "id": "m2",
+      "from": "Harlan Bindery",
+      "address": "bindery@harlanbindery.example",
+      "to": "Naomi",
+      "subject": "Factura de reparación de tapa",
+      "time": "2025-09-27T12:00",
+      "unread": false,
+      "body": "Estimada Naomi:\nEl taller ha terminado de reparar la tapa del Fen River Gazetteer.\nUsted ha pagado el total en dos cuotas.\nHarlan Bindery. Teléfono (555) 010-2743.",
+      "attachments": []
+    },
+    {
+      "id": "m3",
+      "from": "Centro de Formación",
+      "address": "training@staffcenter.example",
+      "to": "Naomi",
+      "subject": "Calendario de formación de noviembre",
+      "time": "2025-10-26T09:00",
+      "unread": false,
+      "body": "Estimada biblioteca:\nEl Centro les envía el calendario de formación de noviembre para el personal.\nLos detalles están en el adjunto.\nCentro de Formación.",
+      "attachments": [
+        {
+          "name": "training-schedule.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "from": "Walter Bishop",
+      "address": "walter@readers.example",
+      "to": "Naomi",
+      "subject": "Consulta sobre libros de historia local",
+      "time": "2025-10-09T10:00",
+      "unread": false,
+      "body": "Estimada Sra. Ellis:\nQuisiera consultar por más libros de historia local de la biblioteca.\nDevolveré a tiempo el que tengo prestado ahora.\nWalter Bishop.",
+      "attachments": []
+    },
+    {
+      "id": "m5",
+      "from": "Junta Directiva de la Biblioteca",
+      "address": "board@fenwicklibrary.example",
+      "to": "Naomi",
+      "subject": "Inventario de la bóveda de libros raros",
+      "time": "2026-05-08T08:30",
+      "unread": true,
+      "body": "Estimada Naomi:\nLa Junta Directiva solicita un inventario de la bóveda de libros raros el 10 de mayo de 2026.\nPor favor, coteje el registro de préstamos de octubre de 2025.\nJunta Directiva de la Biblioteca.",
+      "attachments": []
+    },
+    {
+      "id": "m6",
+      "from": "Fen River Publishing House",
+      "address": "books@fenriverpress.example",
+      "to": "Naomi",
+      "subject": "Catálogo de libros nuevos",
+      "time": "2025-10-15T09:30",
+      "unread": false,
+      "body": "Estimada biblioteca:\nLa editorial les envía su catálogo de novedades del cuarto trimestre.\nLa biblioteca puede pedir más libros infantiles.\nFen River Publishing House.",
+      "attachments": []
+    }
+  ],
+  "bank": {
+    "bankName": "Fenwick Federal",
+    "accountName": "Naomi Ellis",
+    "accountNumber": "7318",
+    "balance": 6420,
+    "transactions": [
+      {
+        "id": "t-donation",
+        "direction": "out",
+        "counterparty": "Fondo de Libros Infantiles",
+        "memo": "DONACIÓN DE LIBROS INFANTILES",
+        "amount": 75,
+        "date": "2025-11-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-salary-11",
+        "direction": "in",
+        "counterparty": "Biblioteca del Condado de Fenwick",
+        "memo": "SALARIO DE NOVIEMBRE",
+        "amount": 3800,
+        "date": "2025-11-05",
+        "status": "completed"
+      },
+      {
+        "id": "t-declined",
+        "direction": "out",
+        "counterparty": "Pageturner Used Books",
+        "memo": "COMPRA DE LIBROS DE SEGUNDA MANO",
+        "amount": 900,
+        "date": "2025-10-25",
+        "status": "declined"
+      },
+      {
+        "id": "t-bus",
+        "direction": "out",
+        "counterparty": "Fenwick Transit",
+        "memo": "ABONO DE AUTOBÚS",
+        "amount": 45,
+        "date": "2025-10-22",
+        "status": "completed"
+      },
+      {
+        "id": "t-pharmacy",
+        "direction": "out",
+        "counterparty": "Farmacia de Maple Street",
+        "memo": "COMPRA DE MEDICAMENTOS",
+        "amount": 38,
+        "date": "2025-10-18",
+        "status": "completed"
+      },
+      {
+        "id": "t-interest",
+        "direction": "in",
+        "counterparty": "Fenwick Federal",
+        "memo": "INTERESES DE AHORRO",
+        "amount": 12,
+        "date": "2025-10-15",
+        "status": "completed"
+      },
+      {
+        "id": "t-water",
+        "direction": "out",
+        "counterparty": "Departamento de Aguas de Fenwick",
+        "memo": "FACTURA DEL AGUA",
+        "amount": 54,
+        "date": "2025-10-10",
+        "status": "completed"
+      },
+      {
+        "id": "t-tuition",
+        "direction": "out",
+        "counterparty": "Escuela de Ivy",
+        "memo": "COLEGIATURA",
+        "amount": 450,
+        "date": "2025-10-06",
+        "status": "completed"
+      },
+      {
+        "id": "t-advance",
+        "direction": "in",
+        "counterparty": "Sindicato del Personal de la Biblioteca",
+        "memo": "ANTICIPO",
+        "amount": 1200,
+        "date": "2025-10-03",
+        "status": "completed"
+      },
+      {
+        "id": "t-cover-2",
+        "direction": "out",
+        "counterparty": "Harlan Bindery",
+        "memo": "PAGO FINAL REPARACIÓN DE TAPA",
+        "amount": 750,
+        "date": "2025-09-27",
+        "status": "completed"
+      },
+      {
+        "id": "t-cover-1",
+        "direction": "out",
+        "counterparty": "Harlan Bindery",
+        "memo": "ANTICIPO REPARACIÓN DE TAPA",
+        "amount": 450,
+        "date": "2025-09-20",
+        "status": "completed"
+      },
+      {
+        "id": "t-grocery",
+        "direction": "out",
+        "counterparty": "Fenwick Grocery",
+        "memo": "COMESTIBLES",
+        "amount": 95,
+        "date": "2025-09-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-electric",
+        "direction": "out",
+        "counterparty": "Fenwick Electric",
+        "memo": "FACTURA DE LUZ",
+        "amount": 85,
+        "date": "2025-09-08",
+        "status": "completed"
+      },
+      {
+        "id": "t-salary-9",
+        "direction": "in",
+        "counterparty": "Biblioteca del Condado de Fenwick",
+        "memo": "SALARIO DE SEPTIEMBRE",
+        "amount": 3800,
+        "date": "2025-09-05",
+        "status": "completed"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Apertura de la bóveda de libros raros",
+      "start": "2025-09-14T08:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2025-09-14T09:00",
+      "location": "Bóveda de libros raros"
+    },
+    {
+      "id": "e2",
+      "title": "Recoger libro reparado",
+      "start": "2025-09-20T10:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2025-09-20T11:00",
+      "location": "Mostrador de préstamos"
+    },
+    {
+      "id": "e3",
+      "title": "Reunión del club de lectura",
+      "start": "2025-09-25T15:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2025-09-25T16:30",
+      "location": "Sala de lectura"
+    },
+    {
+      "id": "e4",
+      "title": "Sala infantil",
+      "start": "2025-10-02T14:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2025-10-02T16:00",
+      "location": "Sala infantil"
+    },
+    {
+      "id": "e5",
+      "title": "Revisar tapa del libro",
+      "start": "2025-10-07T09:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2025-10-07T10:00",
+      "location": "Mesa de reparación de libros"
+    },
+    {
+      "id": "e6",
+      "title": "Turno en la sala de lectura",
+      "start": "2025-10-11T08:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2025-10-11T11:30",
+      "location": "Sala de lectura"
+    },
+    {
+      "id": "e7",
+      "title": "Turno en el mostrador de préstamos",
+      "start": "2025-10-14T08:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2025-10-14T11:30",
+      "location": "Mostrador de préstamos"
+    },
+    {
+      "id": "e8",
+      "title": "Recibir grupo de estudiantes",
+      "start": "2025-10-16T09:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2025-10-16T10:30",
+      "location": "Sala infantil"
+    },
+    {
+      "id": "e9",
+      "title": "Reunión informativa",
+      "start": "2025-10-20T08:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2025-10-20T09:00",
+      "location": "Sala de reuniones"
+    },
+    {
+      "id": "e10",
+      "title": "Ordenar el depósito",
+      "start": "2025-10-24T08:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2025-10-24T11:00",
+      "location": "Depósito de libros"
+    },
+    {
+      "id": "e11",
+      "title": "Inventario de libros raros",
+      "start": "2026-05-10T08:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2026-05-10T11:00",
+      "location": "Bóveda de libros raros"
+    },
+    {
+      "id": "e12",
+      "title": "Reunión con los inspectores",
+      "start": "2026-05-18T08:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2026-05-18T09:00",
+      "location": "Sala de reuniones"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r6",
+      "kind": "voicemail",
+      "recordedAt": "2025-10-05T19:30",
+      "durationSec": 16,
+      "audioFile": "r6.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Ivy",
+          "text": "Mamá, soy Ivy."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Ivy",
+          "text": "Voy a casa a cenar este fin de semana."
+        },
+        {
+          "t": 3.6,
+          "speaker": "Ivy",
+          "text": "Mamá, haz sopa de pollo con fideos, ¿sí?"
+        },
+        {
+          "t": 5.4,
+          "speaker": "Ivy",
+          "text": "Yo compro algo de fruta también."
+        },
+        {
+          "t": 6.7,
+          "speaker": "Ivy",
+          "text": "Acuérdate de tomarte las medicinas."
+        },
+        {
+          "t": 8.1,
+          "speaker": "Ivy",
+          "text": "Ya terminé de estudiar, mamá."
+        },
+        {
+          "t": 9.4,
+          "speaker": "Ivy",
+          "text": "Llámame, mamá."
+        },
+        {
+          "t": 10.8,
+          "speaker": "Ivy",
+          "text": "Te quiero muchísimo, mamá."
+        },
+        {
+          "t": 12.2,
+          "speaker": "Ivy",
+          "text": "Este fin de semana llego temprano a casa."
+        },
+        {
+          "t": 13.6,
+          "speaker": "Ivy",
+          "text": "Cuídate mucho, mamá."
+        }
+      ],
+      "caller": "Ivy"
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "recordedAt": "2025-10-21T09:45",
+      "durationSec": 18,
+      "audioFile": "r4.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Walter Bishop",
+          "text": "Sra. Ellis, soy Walter."
+        },
+        {
+          "t": 2.4,
+          "speaker": "Walter Bishop",
+          "text": "Devolví el libro ayer."
+        },
+        {
+          "t": 4.2,
+          "speaker": "Walter Bishop",
+          "text": "Por favor, revíselo por mí."
+        },
+        {
+          "t": 5.7,
+          "speaker": "Walter Bishop",
+          "text": "Dejé el libro en el mostrador de devoluciones."
+        },
+        {
+          "t": 7.4,
+          "speaker": "Walter Bishop",
+          "text": "La cubierta del libro sigue intacta."
+        },
+        {
+          "t": 9.1,
+          "speaker": "Walter Bishop",
+          "text": "Muchas gracias."
+        },
+        {
+          "t": 10.5,
+          "speaker": "Walter Bishop",
+          "text": "Pasaré por la biblioteca la próxima semana."
+        },
+        {
+          "t": 12.1,
+          "speaker": "Walter Bishop",
+          "text": "Por favor, devuélvame la llamada."
+        },
+        {
+          "t": 13.6,
+          "speaker": "Walter Bishop",
+          "text": "Me gusta leer libros de historia."
+        },
+        {
+          "t": 15.2,
+          "speaker": "Walter Bishop",
+          "text": "Nuestra biblioteca es tan tranquila."
+        }
+      ],
+      "caller": "Walter Bishop"
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "recordedAt": "2025-10-24T17:05",
+      "durationSec": 16,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Priya Shah",
+          "text": "Sra. Ellis, soy Priya."
+        },
+        {
+          "t": 2.3,
+          "speaker": "Priya Shah",
+          "text": "Ya terminé de acomodar los estantes esta mañana."
+        },
+        {
+          "t": 3.9,
+          "speaker": "Priya Shah",
+          "text": "La sección de historia está toda ordenada."
+        },
+        {
+          "t": 5.4,
+          "speaker": "Priya Shah",
+          "text": "Mañana tengo una sesión de formación."
+        },
+        {
+          "t": 6.8,
+          "speaker": "Priya Shah",
+          "text": "Me gustaría cambiar mi turno de la tarde."
+        },
+        {
+          "t": 8.3,
+          "speaker": "Priya Shah",
+          "text": "Por favor, revíselo por mí."
+        },
+        {
+          "t": 9.5,
+          "speaker": "Priya Shah",
+          "text": "Muchas gracias."
+        },
+        {
+          "t": 10.9,
+          "speaker": "Priya Shah",
+          "text": "Por favor, devuélvame la llamada."
+        },
+        {
+          "t": 12.1,
+          "speaker": "Priya Shah",
+          "text": "Estoy aprendiendo mucho en la biblioteca."
+        },
+        {
+          "t": 13.9,
+          "speaker": "Priya Shah",
+          "text": "Mañana vendré temprano para ayudarla."
+        }
+      ],
+      "caller": "Priya Shah"
+    },
+    {
+      "id": "r1",
+      "kind": "memo",
+      "recordedAt": "2025-10-14T11:40",
+      "durationSec": 15,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.3,
+          "speaker": "Naomi",
+          "text": "La bóveda de libros raros abrió a la hora prevista esta mañana."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Naomi",
+          "text": "El Fen River Gazetteer está prestado."
+        },
+        {
+          "t": 4.1,
+          "speaker": "Naomi",
+          "text": "La ficha de préstamo está en el bolsillo del libro."
+        },
+        {
+          "t": 5.6,
+          "speaker": "Naomi",
+          "text": "La cubierta todavía tiene una pequeña rasgadura."
+        },
+        {
+          "t": 7.4,
+          "speaker": "Naomi",
+          "text": "La sala de lectura está abierta hasta las cinco de la tarde."
+        },
+        {
+          "t": 9.1,
+          "speaker": "Naomi",
+          "text": "De turno en el mostrador de préstamos esta tarde."
+        },
+        {
+          "t": 10.7,
+          "speaker": "Naomi",
+          "text": "Recuerda cerrar con llave el fichero del catálogo."
+        },
+        {
+          "t": 12.2,
+          "speaker": "Naomi",
+          "text": "Mantén aparte las fichas de mil novecientos noventa y ocho."
+        }
+      ],
+      "title": "Tareas de la bóveda de libros raros"
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "recordedAt": "2025-10-28T16:42",
+      "durationSec": 15,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Frank Doyle",
+          "text": "Sra. Ellis, soy Frank."
+        },
+        {
+          "t": 2.3,
+          "speaker": "Frank Doyle",
+          "text": "Abrí el buzón de devolución de libros a las cuatro y cuarenta de la tarde."
+        },
+        {
+          "t": 4.8,
+          "speaker": "Frank Doyle",
+          "text": "Había un libro de cubierta azul en el buzón."
+        },
+        {
+          "t": 6.5,
+          "speaker": "Frank Doyle",
+          "text": "Dejé el buzón en el mostrador de devoluciones."
+        },
+        {
+          "t": 8.1,
+          "speaker": "Frank Doyle",
+          "text": "Están por cerrar la reja de la biblioteca."
+        },
+        {
+          "t": 9.5,
+          "speaker": "Frank Doyle",
+          "text": "Ya revisé el patio."
+        },
+        {
+          "t": 11.0,
+          "speaker": "Frank Doyle",
+          "text": "Llámeme cuando escuche esto."
+        },
+        {
+          "t": 12.6,
+          "speaker": "Frank Doyle",
+          "text": "Me voy a casa después de mi turno."
+        }
+      ],
+      "caller": "Frank Doyle"
+    },
+    {
+      "id": "r5",
+      "kind": "voicemail",
+      "recordedAt": "2025-11-02T10:15",
+      "durationSec": 15,
+      "audioFile": "r5.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Carl Mercer",
+          "text": "Sra. Ellis, soy Carl."
+        },
+        {
+          "t": 2.3,
+          "speaker": "Carl Mercer",
+          "text": "Julian me ofreció un ejemplar del Fen River Gazetteer."
+        },
+        {
+          "t": 4.5,
+          "speaker": "Carl Mercer",
+          "text": "Julian quedó en entregármelo en la puerta de la escuela mañana por la tarde."
+        },
+        {
+          "t": 6.4,
+          "speaker": "Carl Mercer",
+          "text": "La llamo para confirmar."
+        },
+        {
+          "t": 7.9,
+          "speaker": "Carl Mercer",
+          "text": "Compro libros de segunda mano para revenderlos."
+        },
+        {
+          "t": 9.5,
+          "speaker": "Carl Mercer",
+          "text": "El precio que ofreció Julian está por debajo del precio de mercado."
+        },
+        {
+          "t": 11.4,
+          "speaker": "Carl Mercer",
+          "text": "Me pareció raro, así que la llamo para preguntarle."
+        },
+        {
+          "t": 13.0,
+          "speaker": "Carl Mercer",
+          "text": "Por favor, devuélvame la llamada."
+        }
+      ],
+      "caller": "Carl Mercer",
+      "availableAfterQuestion": 10
+    }
+  ],
+  "files": {
+    "passcode": "1408",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "Registro de préstamos de octubre.pdf",
+        "type": "pdf",
+        "date": "2025-10-31",
+        "size": "92 KB",
+        "textBody": "REGISTRO DE PRÉSTAMOS — OCTUBRE 2025\n12 oct  LC-104  BK-09  devuelto 20 oct\n14 oct  LC-318  BK-14  devuelto —\n16 oct  LC-267  BK-21  devuelto 22 oct\n18 oct  LC-402  BK-05  devuelto 25 oct",
+        "description": "Registro de códigos de tarjeta y códigos de libro de octubre."
+      },
+      {
+        "id": "d2",
+        "name": "Informe de inventario de la bóveda de libros raros.pdf",
+        "type": "pdf",
+        "date": "2026-05-10",
+        "size": "110 KB",
+        "textBody": "INFORME DE INVENTARIO DE LA BÓVEDA DE LIBROS RAROS\nFecha de inventario: 10 de mayo de 2026\nVolúmenes contados: 121\nEl volumen BK-14 no está en el estante.\nResponsable del inventario: Naomi Ellis",
+        "description": "Informe de inventario de la bóveda de libros raros."
+      },
+      {
+        "id": "d3",
+        "name": "Normas de préstamo.txt",
+        "type": "text",
+        "date": "2025-09-01",
+        "size": "10 KB",
+        "textBody": "NORMAS DE PRÉSTAMO\nLos libros raros pueden prestarse por un máximo de 14 días.\nLas renovaciones se anotan en la ficha de préstamo.\nLos libros devueltos se depositan en el buzón de devolución.",
+        "description": "Las normas de préstamo de la biblioteca."
+      },
+      {
+        "id": "d4",
+        "name": "Factura de reparación de cubierta.pdf",
+        "type": "pdf",
+        "date": "2025-09-27",
+        "size": "88 KB",
+        "textBody": "FACTURA DE REPARACIÓN DE CUBIERTA\nLibro: Fen River Gazetteer\nAnticipo: $450\nSaldo: $750\nHarlan Bindery",
+        "description": "Factura de la reparación de la cubierta del libro raro."
+      },
+      {
+        "id": "d5",
+        "name": "Horario de la sala de lectura.txt",
+        "type": "text",
+        "date": "2025-10-01",
+        "size": "8 KB",
+        "textBody": "HORARIO DE LA SALA DE LECTURA\nMañana: 7:30 a 11:30\nTarde: 14:00 a 17:00\nLa sala infantil abre por la tarde.",
+        "description": "El horario de apertura de la sala de lectura de la biblioteca."
+      }
+    ]
+  },
+  "suspects": [
+    {
+      "id": "julian",
+      "name": "Julian Marsh",
+      "role": "Usuario del préstamo",
+      "color": "#5A7BC9",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "priya",
+      "name": "Priya Shah",
+      "role": "Pasante",
+      "color": "#C95A7B",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "walter",
+      "name": "Walter Bishop",
+      "role": "Coleccionista de libros",
+      "color": "#7BC95A",
+      "symbol": "book.fill"
+    },
+    {
+      "id": "dana",
+      "name": "Dana Kowalski",
+      "role": "Empleado que devuelve libros",
+      "color": "#B45AC9",
+      "symbol": "person.fill"
+    }
+  ],
+  "culpritId": "julian",
+  "ending": {
+    "truth": [
+      "El 14 de octubre de 2025, el registro de préstamos muestra que la tarjeta LC-318 tomó prestado el Fen River Gazetteer, código BK-14, y la ficha de préstamo indica como fecha de devolución el 28 de octubre de 2025. El registro nunca anotó la devolución del libro.",
+      "La tarde del 28 de octubre de 2025, la cámara del mostrador de devoluciones grabó a una persona con una bufanda de lana azul con rayas blancas echando un libro de cubierta azul en el buzón a las 16:37, y el guardia abrió el buzón a las 16:40. La foto del buzón muestra el libro de cubierta azul y un clip separador de bronce en forma de hoja, no el libro raro.",
+      "La foto que envió el guardia muestra el reloj de la sala de formación a las 15:10, lo que sitúa a la pasante en la sala de formación la tarde de la fecha de devolución. El registro muestra que la tarjeta del coleccionista devolvió su libro el 20 de octubre, y la cámara de la sala infantil grabó al empleado que devuelve libros leyéndoles cuentos a los niños a las 16:30.",
+      "El mensaje de voz del comprador de libros de segunda mano revela que Julian puso a la venta el Fen River Gazetteer y acordó entregarlo en la puerta de la escuela. El tablero de tarjetas de lector muestra la tarjeta LC-318 junto al nombre de Julian Marsh, lo que coincide con la línea de préstamo de BK-14 del registro.",
+      "El libro raro se recuperó del comprador de libros de segunda mano una vez completada la verificación cruzada. Se retiró la conclusión inicial sobre la pasante.",
+      "Caso cerrado: el Fen River Gazetteer vuelve al estante de libros raros y el nombre de la pasante se elimina del informe del documento extraviado. Las fichas de préstamo manuscritas de 1998 siguen en el cajón del escritorio de la bibliotecaria."
+    ],
+    "wrongVerdictNote": "Persona equivocada. Compara el registro de préstamos con el tablero de tarjetas de lector, y compara la hora del reloj en la foto del guardia con la hora en que la persona aparece en el video."
+  }
+}

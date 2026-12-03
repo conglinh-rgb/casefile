@@ -1,0 +1,4260 @@
+{
+  "id": "lunchtime-weigh-slips",
+  "title": "Os Comprovantes de Pesagem do Almoço",
+  "language": "pt",
+  "voices": {
+    "Ben": {
+      "gender": "male"
+    },
+    "Mãe": {
+      "gender": "female"
+    },
+    "Sr. Crane": {
+      "gender": "male"
+    },
+    "Sr. Pruitt": {
+      "gender": "male"
+    },
+    "Nora": {
+      "gender": "female"
+    }
+  },
+  "narrator": {
+    "name": "Advogado Julian Merrick",
+    "role": "Advogado de defesa da Nora",
+    "avatarSymbol": "briefcase.fill"
+  },
+  "intro": [
+    {
+      "type": "document",
+      "title": "Termo de Entrega",
+      "kind": "report",
+      "imageFile": "intro_record.jpg",
+      "body": "TERMO DE ENTREGA\nÀs 7:30 do dia 27 de outubro de 2026, no escritório do advogado Julian Merrick.\n\nEntregante: Benjamin Whitfield, nascido em 2005, irmão mais novo da Sra. Nora Whitfield.\nRecebedor: Advogado Julian Merrick, defensor da Sra. Nora Whitfield.\n\nItem entregue: 01 tablet antigo, capa cinza, canto da tela rachado. O tablet contém um backup automático do celular da Sra. Whitfield, criado às 23:40 do dia 20 de outubro de 2026.\n\nMotivo: o celular original da Sra. Whitfield foi lacrado quando ela foi detida na manhã de 21 de outubro de 2026.\n\nCondição: a parte entregante apenas restaurou o backup e não apagou nem alterou nenhum conteúdo. A pasta Arquivos é protegida pela senha da Sra. Whitfield; a parte entregante não conhece a senha.",
+      "stamp": "ENTREGUE"
+    },
+    {
+      "type": "text",
+      "text": "Assinei esse termo com o Ben às 7:30 desta manhã. Sou o advogado Julian Merrick, defensor da Nora."
+    },
+    {
+      "type": "text",
+      "text": "Nora tem 28 anos, é balanceira no Moinho de Grãos Redmill, em Redmill, e está detida desde a manhã de 21 de outubro."
+    },
+    {
+      "type": "text",
+      "text": "O moinho fez um inventário em 19 de outubro e encontrou o armazém com falta de grãos. Seis tíquetes de pesagem não têm mercadoria recebida no armazém, e os seis foram criados na conta da balança da Nora."
+    },
+    {
+      "type": "text",
+      "text": "Em 17 de outubro, $9,000 também caíram na conta-salário dela. O moinho inteiro acredita que a Nora fraudou os pesos e ficou com uma parte."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Dito assim, é difícil defender.",
+          "replies": [
+            "É difícil, se você ignorar que alguém que fraudou pesos por duas semanas deixou o próprio nome nos seis tíquetes e levou o dinheiro para a sua própria conta-salário. Arrumadinho demais, como se alguém tivesse armado."
+          ]
+        },
+        {
+          "text": "Então o que não fecha?",
+          "replies": [
+            "Alguém que fraudou pesos por duas semanas deixa o próprio nome nos seis tíquetes e depois leva o dinheiro para a sua própria conta-salário. Arrumadinho demais, como se alguém tivesse armado."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Os investigadores estão com o celular original. A detenção termina às 17:00 de sexta, 30 de outubro, e eles decidirão então se vão apresentar acusação."
+    },
+    {
+      "type": "text",
+      "text": "Li por duas noites, mas me pagam para acreditar nela. Preciso de alguém que não conheça ninguém daquele moinho para ler tudo de novo."
+    },
+    {
+      "type": "text",
+      "text": "Não preciso ouvir que a Nora é inocente. Se ela fez isso, preciso saber antes de sexta para defendê-la de outra forma."
+    },
+    {
+      "type": "text",
+      "text": "Quando foi detida, Nora tinha um tíquete de pesagem antigo na carteira. No verso há uma lista de compras para a mãe dela, que tem pressão alta: seis linhas, só duas riscadas."
+    },
+    {
+      "type": "text",
+      "text": "A primeira tarefa é bem pequena: em E-mail há o aviso de suspensão do diretor enviado à Nora em 20 de outubro. Por favor, encontre a quantidade de grãos faltante indicada nele."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "context": "Comece pelo número que o moinho inteiro está usando para culpar a Nora.",
+      "prompt": "Quantos quilos de grãos o aviso de suspensão do diretor diz que faltam no armazém?",
+      "accepted": [
+        "58920",
+        "58.920",
+        "58 920",
+        "58920 kg",
+        "58.920 kg",
+        "58920kg",
+        "58920 quilos",
+        "58920 quilogramas",
+        "58,92 toneladas",
+        "58,9 toneladas",
+        "59 toneladas",
+        "cerca de 59 toneladas",
+        "58 toneladas e 920 kg",
+        "58920 kg de grãos",
+        "58,920",
+        "58,920 kg",
+        "58920 kilograms",
+        "58,920 kilograms",
+        "58920 kilos",
+        "58920 kgs",
+        "58920 kilogram",
+        "58.92 tonnes",
+        "58.92 tons",
+        "58.9 tonnes",
+        "59 tonnes",
+        "59 tons",
+        "about 59 tonnes",
+        "almost 59 tonnes",
+        "58 tonnes 920 kg",
+        "58 tonnes 920",
+        "58920 kg of grain",
+        "58,920 kg of wheat",
+        "fifty-eight thousand nine hundred twenty",
+        "fifty eight thousand nine hundred twenty kilograms",
+        "58920 k",
+        "short 58920 kg",
+        "short by 58,920 kg"
+      ],
+      "nearMisses": [
+        {
+          "answer": "6",
+          "reply": "Seis é o número de tíquetes. Estou perguntando os quilos de grãos que faltam, na frase logo antes dessa no aviso."
+        },
+        {
+          "answer": "6 tíquetes",
+          "reply": "Seis é o número de tíquetes. Estou perguntando os quilos de grãos que faltam, na frase logo antes dessa no aviso."
+        },
+        {
+          "answer": "seis tíquetes",
+          "reply": "Seis é o número de tíquetes. Estou perguntando os quilos de grãos que faltam, na frase logo antes dessa no aviso."
+        },
+        {
+          "answer": "seis",
+          "reply": "Seis é o número de tíquetes. Estou perguntando os quilos de grãos que faltam, na frase logo antes dessa no aviso."
+        },
+        {
+          "answer": "$9,000",
+          "reply": "$9,000 é a quantia que mencionei no início. O aviso do diretor traz outro número, medido em quilos."
+        },
+        {
+          "answer": "9000",
+          "reply": "$9,000 é a quantia que mencionei no início. O aviso do diretor traz outro número, medido em quilos."
+        },
+        {
+          "answer": "9,000",
+          "reply": "$9,000 é a quantia que mencionei no início. O aviso do diretor traz outro número, medido em quilos."
+        },
+        {
+          "answer": "9000 dólares",
+          "reply": "$9,000 é a quantia que mencionei no início. O aviso do diretor traz outro número, medido em quilos."
+        },
+        {
+          "answer": "9 mil",
+          "reply": "$9,000 é a quantia que mencionei no início. O aviso do diretor traz outro número, medido em quilos."
+        },
+        {
+          "answer": "$9k",
+          "reply": "$9,000 é a quantia que mencionei no início. O aviso do diretor traz outro número, medido em quilos."
+        },
+        {
+          "answer": "nove mil",
+          "reply": "$9,000 é a quantia que mencionei no início. O aviso do diretor traz outro número, medido em quilos."
+        },
+        {
+          "answer": "9000 usd",
+          "reply": "$9,000 é a quantia que mencionei no início. O aviso do diretor traz outro número, medido em quilos."
+        }
+      ],
+      "correctReply": "Correto, 58.920 kg, distribuídos em seis tíquetes de 5 a 16 de outubro. Esse número diz que o grão nunca chegou ao armazém; não diz quem digitou esses seis tíquetes.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "O aviso está em E-mail, a mensagem mais recente enviada pelo moinho.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Abra o e-mail 'Notice of Temporary Suspension from Duty' do diretor Gerald Aldridge e leia a parte sobre o relatório de inventário de 19 de outubro.",
+          "appId": "mail",
+          "itemId": "m1"
+        },
+        {
+          "level": 3,
+          "text": "O e-mail diz que o grão efetivamente recebido no armazém está abaixo do livro de pesagem em cinquenta e oito mil novecentos e vinte quilos.",
+          "appId": "mail",
+          "itemId": "m1"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "O aviso também diz que os seis tíquetes foram criados entre 20:33 e 20:47. Ainda não sei o que a estação de pesagem tinha a Nora fazendo nesse intervalo; acabei de abrir Notas, mas a Nora só fotografou a escala de turnos.",
+      "prompt": "Segundo a escala de turnos de outubro, a que horas começa o intervalo de refeição do turno da tarde?",
+      "accepted": [
+        "20:30",
+        "2030",
+        "20h30",
+        "8:30 PM",
+        "8:30pm",
+        "830pm",
+        "8:30",
+        "20:30 - 20:50",
+        "20:30 às 20:50",
+        "oito e meia",
+        "oito e meia da noite",
+        "8 e meia da noite",
+        "oito e trinta",
+        "às 20:30",
+        "830",
+        "8.30 pm",
+        "at 8:30 PM",
+        "8:30 in the evening",
+        "20:30 to 20:50",
+        "8:30 PM to 8:50 PM",
+        "from 8:30 PM",
+        "from 20:30",
+        "half past eight",
+        "half past 8",
+        "half past eight pm",
+        "half past 8 pm",
+        "eight thirty",
+        "eight thirty pm",
+        "8 30 pm",
+        "8.30"
+      ],
+      "nearMisses": [
+        {
+          "answer": "20:50",
+          "reply": "20:50 é quando o intervalo de refeição termina. Estou perguntando a hora de início."
+        },
+        {
+          "answer": "20h50",
+          "reply": "20:50 é quando o intervalo de refeição termina. Estou perguntando a hora de início."
+        },
+        {
+          "answer": "8:50pm",
+          "reply": "20:50 é quando o intervalo de refeição termina. Estou perguntando a hora de início."
+        },
+        {
+          "answer": "20:50",
+          "reply": "20:50 é quando o intervalo de refeição termina. Estou perguntando a hora de início."
+        },
+        {
+          "answer": "2050",
+          "reply": "20:50 é quando o intervalo de refeição termina. Estou perguntando a hora de início."
+        },
+        {
+          "answer": "8:50",
+          "reply": "20:50 é quando o intervalo de refeição termina. Estou perguntando a hora de início."
+        },
+        {
+          "answer": "850",
+          "reply": "20:50 é quando o intervalo de refeição termina. Estou perguntando a hora de início."
+        },
+        {
+          "answer": "8.50 pm",
+          "reply": "20:50 é quando o intervalo de refeição termina. Estou perguntando a hora de início."
+        },
+        {
+          "answer": "às 20:50",
+          "reply": "20:50 é quando o intervalo de refeição termina. Estou perguntando a hora de início."
+        },
+        {
+          "answer": "8:50 da noite",
+          "reply": "20:50 é quando o intervalo de refeição termina. Estou perguntando a hora de início."
+        },
+        {
+          "answer": "dez para as nove",
+          "reply": "20:50 é quando o intervalo de refeição termina. Estou perguntando a hora de início."
+        },
+        {
+          "answer": "10 para as 9",
+          "reply": "20:50 é quando o intervalo de refeição termina. Estou perguntando a hora de início."
+        },
+        {
+          "answer": "21:00",
+          "reply": "21:00 é quando o turno da tarde termina. O intervalo de refeição está na linha logo abaixo."
+        },
+        {
+          "answer": "9 da noite",
+          "reply": "21:00 é quando o turno da tarde termina. O intervalo de refeição está na linha logo abaixo."
+        },
+        {
+          "answer": "9pm",
+          "reply": "21:00 é quando o turno da tarde termina. O intervalo de refeição está na linha logo abaixo."
+        },
+        {
+          "answer": "900pm",
+          "reply": "21:00 é quando o turno da tarde termina. O intervalo de refeição está na linha logo abaixo."
+        },
+        {
+          "answer": "21:00",
+          "reply": "21:00 é quando o turno da tarde termina. O intervalo de refeição está na linha logo abaixo."
+        },
+        {
+          "answer": "2100",
+          "reply": "21:00 é quando o turno da tarde termina. O intervalo de refeição está na linha logo abaixo."
+        },
+        {
+          "answer": "nove da noite",
+          "reply": "21:00 é quando o turno da tarde termina. O intervalo de refeição está na linha logo abaixo."
+        },
+        {
+          "answer": "21h",
+          "reply": "21:00 é quando o turno da tarde termina. O intervalo de refeição está na linha logo abaixo."
+        },
+        {
+          "answer": "9 horas da noite",
+          "reply": "21:00 é quando o turno da tarde termina. O intervalo de refeição está na linha logo abaixo."
+        },
+        {
+          "answer": "9:00",
+          "reply": "9:00 é o horário de refeição do turno da manhã, o turno do Travis. A Nora trabalha no turno da tarde."
+        },
+        {
+          "answer": "9am",
+          "reply": "9:00 é o horário de refeição do turno da manhã, o turno do Travis. A Nora trabalha no turno da tarde."
+        },
+        {
+          "answer": "9 am",
+          "reply": "9:00 é o horário de refeição do turno da manhã, o turno do Travis. A Nora trabalha no turno da tarde."
+        },
+        {
+          "answer": "900am",
+          "reply": "9:00 é o horário de refeição do turno da manhã, o turno do Travis. A Nora trabalha no turno da tarde."
+        },
+        {
+          "answer": "09:00",
+          "reply": "9:00 é o horário de refeição do turno da manhã, o turno do Travis. A Nora trabalha no turno da tarde."
+        },
+        {
+          "answer": "9:00",
+          "reply": "9:00 é o horário de refeição do turno da manhã, o turno do Travis. A Nora trabalha no turno da tarde."
+        },
+        {
+          "answer": "900",
+          "reply": "9:00 é o horário de refeição do turno da manhã, o turno do Travis. A Nora trabalha no turno da tarde."
+        },
+        {
+          "answer": "9 da manhã",
+          "reply": "9:00 é o horário de refeição do turno da manhã, o turno do Travis. A Nora trabalha no turno da tarde."
+        },
+        {
+          "answer": "nove da manhã",
+          "reply": "9:00 é o horário de refeição do turno da manhã, o turno do Travis. A Nora trabalha no turno da tarde."
+        },
+        {
+          "answer": "13:00",
+          "reply": "13:00 é quando o turno da tarde começa. Estou perguntando o intervalo de refeição desse turno."
+        },
+        {
+          "answer": "1pm",
+          "reply": "13:00 é quando o turno da tarde começa. Estou perguntando o intervalo de refeição desse turno."
+        },
+        {
+          "answer": "1 pm",
+          "reply": "13:00 é quando o turno da tarde começa. Estou perguntando o intervalo de refeição desse turno."
+        },
+        {
+          "answer": "13:00",
+          "reply": "13:00 é quando o turno da tarde começa. Estou perguntando o intervalo de refeição desse turno."
+        },
+        {
+          "answer": "1300",
+          "reply": "13:00 é quando o turno da tarde começa. Estou perguntando o intervalo de refeição desse turno."
+        },
+        {
+          "answer": "1:00",
+          "reply": "13:00 é quando o turno da tarde começa. Estou perguntando o intervalo de refeição desse turno."
+        },
+        {
+          "answer": "uma da tarde",
+          "reply": "13:00 é quando o turno da tarde começa. Estou perguntando o intervalo de refeição desse turno."
+        },
+        {
+          "answer": "1 da tarde",
+          "reply": "13:00 é quando o turno da tarde começa. Estou perguntando o intervalo de refeição desse turno."
+        }
+      ],
+      "correctReply": "Correto, o intervalo de refeição do turno da tarde vai das 20:30 às 20:50, e a escala observa que a balança fica em modo de espera nesse período, não desligada, sem logout. Uma escala de turnos é só papel: não prova que a Nora realmente saiu da cabine nesses vinte minutos.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p05",
+            "label": "Foto: página do caderno, 12 de outubro"
+          },
+          {
+            "id": "photos.p06",
+            "label": "Foto: tela da balança, 12 de outubro"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "A escala de turnos não está em Notas. Procure em Fotos, entre as imagens do fim de setembro.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abra a foto da 'October 2026 Shift Schedule' presa no quadro verde e leia a linha 'Afternoon shift meal break'.",
+          "appId": "photos",
+          "itemId": "p04"
+        },
+        {
+          "level": 3,
+          "text": "A linha 'Afternoon shift meal break' traz dois horários; o primeiro é oito e meia da noite.",
+          "appId": "photos",
+          "itemId": "p04"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "context": "A nota 'Truck count log' mostra que Nora contou os caminhões ela mesma em um caderno na noite de 12 de outubro, porque a máquina registrava mais tíquetes do que caminhões. Acabei de abrir as duas fotos que ela tirou naquela noite: a página do caderno e a tela da balança.",
+      "prompt": "Compare as duas fotos de 12 de outubro: qual número de tíquete está na balança, mas não está no caderno?",
+      "accepted": [
+        "4215",
+        "tíquete 4215",
+        "tíquete nº 4215",
+        "tíquete número 4215",
+        "ticket 4215",
+        "nº 4215",
+        "número 4215",
+        "#4215",
+        "4.215",
+        "tíquete de pesagem 4215",
+        "comprovante 4215",
+        "tíquete 4215 às 20:47",
+        "4215 às 20:47",
+        "quatro dois um cinco",
+        "slip 4215",
+        "slip no 4215",
+        "slip no. 4215",
+        "slip number 4215",
+        "no 4215",
+        "number 4215",
+        "4,215",
+        "weigh slip 4215",
+        "slip4215",
+        "slip 4215 at 8:47 PM",
+        "4215 at 8:47 PM",
+        "four two one five",
+        "forty-two fifteen",
+        "forty two fifteen",
+        "the slip 4215",
+        "slip #4215"
+      ],
+      "nearMisses": [
+        {
+          "answer": "4210",
+          "reply": "O tíquete 4210 tem a mesma placa de caminhão, mas está no caderno às 18:58. Procure a linha que o caderno não tem."
+        },
+        {
+          "answer": "tíquete 4210",
+          "reply": "O tíquete 4210 tem a mesma placa de caminhão, mas está no caderno às 18:58. Procure a linha que o caderno não tem."
+        },
+        {
+          "answer": "tíquete nº 4210",
+          "reply": "O tíquete 4210 tem a mesma placa de caminhão, mas está no caderno às 18:58. Procure a linha que o caderno não tem."
+        },
+        {
+          "answer": "tíquete número 4210",
+          "reply": "O tíquete 4210 tem a mesma placa de caminhão, mas está no caderno às 18:58. Procure a linha que o caderno não tem."
+        },
+        {
+          "answer": "nº 4210",
+          "reply": "O tíquete 4210 tem a mesma placa de caminhão, mas está no caderno às 18:58. Procure a linha que o caderno não tem."
+        },
+        {
+          "answer": "número 4210",
+          "reply": "O tíquete 4210 tem a mesma placa de caminhão, mas está no caderno às 18:58. Procure a linha que o caderno não tem."
+        },
+        {
+          "answer": "4216",
+          "reply": "O tíquete 4216 está no caderno, logo depois da linha da pausa para a refeição do turno. Veja a linha imediatamente anterior na tela."
+        },
+        {
+          "answer": "tíquete 4216",
+          "reply": "O tíquete 4216 está no caderno, logo depois da linha da pausa para a refeição do turno. Veja a linha imediatamente anterior na tela."
+        },
+        {
+          "answer": "tíquete nº 4216",
+          "reply": "O tíquete 4216 está no caderno, logo depois da linha da pausa para a refeição do turno. Veja a linha imediatamente anterior na tela."
+        },
+        {
+          "answer": "tíquete número 4216",
+          "reply": "O tíquete 4216 está no caderno, logo depois da linha da pausa para a refeição do turno. Veja a linha imediatamente anterior na tela."
+        },
+        {
+          "answer": "nº 4216",
+          "reply": "O tíquete 4216 está no caderno, logo depois da linha da pausa para a refeição do turno. Veja a linha imediatamente anterior na tela."
+        },
+        {
+          "answer": "número 4216",
+          "reply": "O tíquete 4216 está no caderno, logo depois da linha da pausa para a refeição do turno. Veja a linha imediatamente anterior na tela."
+        },
+        {
+          "answer": "4214",
+          "reply": "O tíquete 4214 está no caderno às 20:11. A linha que preciso está entre 4214 e 4216."
+        },
+        {
+          "answer": "tíquete 4214",
+          "reply": "O tíquete 4214 está no caderno às 20:11. A linha que preciso está entre 4214 e 4216."
+        },
+        {
+          "answer": "tíquete nº 4214",
+          "reply": "O tíquete 4214 está no caderno às 20:11. A linha que preciso está entre 4214 e 4216."
+        },
+        {
+          "answer": "tíquete número 4214",
+          "reply": "O tíquete 4214 está no caderno às 20:11. A linha que preciso está entre 4214 e 4216."
+        },
+        {
+          "answer": "nº 4214",
+          "reply": "O tíquete 4214 está no caderno às 20:11. A linha que preciso está entre 4214 e 4216."
+        },
+        {
+          "answer": "número 4214",
+          "reply": "O tíquete 4214 está no caderno às 20:11. A linha que preciso está entre 4214 e 4216."
+        },
+        {
+          "answer": "3RPT 208",
+          "reply": "Essa é a placa do caminhão no tíquete. Preciso do número do tíquete, a primeira coluna da tela."
+        },
+        {
+          "answer": "3RPT208",
+          "reply": "Essa é a placa do caminhão no tíquete. Preciso do número do tíquete, a primeira coluna da tela."
+        },
+        {
+          "answer": "3RPT-208",
+          "reply": "Essa é a placa do caminhão no tíquete. Preciso do número do tíquete, a primeira coluna da tela."
+        },
+        {
+          "answer": "3rpt",
+          "reply": "Essa é a placa do caminhão no tíquete. Preciso do número do tíquete, a primeira coluna da tela."
+        },
+        {
+          "answer": "caminhão 3RPT 208",
+          "reply": "Essa é a placa do caminhão no tíquete. Preciso do número do tíquete, a primeira coluna da tela."
+        },
+        {
+          "answer": "placa 3RPT 208",
+          "reply": "Essa é a placa do caminhão no tíquete. Preciso do número do tíquete, a primeira coluna da tela."
+        },
+        {
+          "answer": "208",
+          "reply": "Essa é a placa do caminhão no tíquete. Preciso do número do tíquete, a primeira coluna da tela."
+        },
+        {
+          "answer": "20:47",
+          "reply": "Esse é o horário de impressão do tíquete. Preciso do número do tíquete, a primeira coluna da tela."
+        },
+        {
+          "answer": "20h47",
+          "reply": "Esse é o horário de impressão do tíquete. Preciso do número do tíquete, a primeira coluna da tela."
+        },
+        {
+          "answer": "2047",
+          "reply": "Esse é o horário de impressão do tíquete. Preciso do número do tíquete, a primeira coluna da tela."
+        },
+        {
+          "answer": "20:47",
+          "reply": "Esse é o horário de impressão do tíquete. Preciso do número do tíquete, a primeira coluna da tela."
+        },
+        {
+          "answer": "2047",
+          "reply": "Esse é o horário de impressão do tíquete. Preciso do número do tíquete, a primeira coluna da tela."
+        },
+        {
+          "answer": "8:47",
+          "reply": "Esse é o horário de impressão do tíquete. Preciso do número do tíquete, a primeira coluna da tela."
+        },
+        {
+          "answer": "847",
+          "reply": "Esse é o horário de impressão do tíquete. Preciso do número do tíquete, a primeira coluna da tela."
+        },
+        {
+          "answer": "20.47",
+          "reply": "Esse é o horário de impressão do tíquete. Preciso do número do tíquete, a primeira coluna da tela."
+        },
+        {
+          "answer": "às 20:47",
+          "reply": "Esse é o horário de impressão do tíquete. Preciso do número do tíquete, a primeira coluna da tela."
+        },
+        {
+          "answer": "20:47 da noite",
+          "reply": "Esse é o horário de impressão do tíquete. Preciso do número do tíquete, a primeira coluna da tela."
+        },
+        {
+          "answer": "847",
+          "reply": "Esse é o horário de impressão do tíquete. Preciso do número do tíquete, a primeira coluna da tela."
+        },
+        {
+          "answer": "10",
+          "reply": "Isso é uma contagem. Preciso do número escrito no próprio tíquete excedente."
+        },
+        {
+          "answer": "10 tíquetes",
+          "reply": "Isso é uma contagem. Preciso do número escrito no próprio tíquete excedente."
+        },
+        {
+          "answer": "dez",
+          "reply": "Isso é uma contagem. Preciso do número escrito no próprio tíquete excedente."
+        },
+        {
+          "answer": "dez tíquetes",
+          "reply": "Isso é uma contagem. Preciso do número escrito no próprio tíquete excedente."
+        },
+        {
+          "answer": "9",
+          "reply": "Isso é uma contagem. Preciso do número escrito no próprio tíquete excedente."
+        },
+        {
+          "answer": "9 caminhões",
+          "reply": "Isso é uma contagem. Preciso do número escrito no próprio tíquete excedente."
+        },
+        {
+          "answer": "nove",
+          "reply": "Isso é uma contagem. Preciso do número escrito no próprio tíquete excedente."
+        },
+        {
+          "answer": "nove caminhões",
+          "reply": "Isso é uma contagem. Preciso do número escrito no próprio tíquete excedente."
+        },
+        {
+          "answer": "1",
+          "reply": "Isso é uma contagem. Preciso do número escrito no próprio tíquete excedente."
+        },
+        {
+          "answer": "1 tíquete",
+          "reply": "Isso é uma contagem. Preciso do número escrito no próprio tíquete excedente."
+        },
+        {
+          "answer": "um tíquete",
+          "reply": "Isso é uma contagem. Preciso do número escrito no próprio tíquete excedente."
+        },
+        {
+          "answer": "um",
+          "reply": "Isso é uma contagem. Preciso do número escrito no próprio tíquete excedente."
+        }
+      ],
+      "correctReply": "Correto, tíquete 4215: impresso às 20:47, caminhão 3RPT 208, cliente registrado como Cross Canal Coop. Um tíquete excedente mostra que um tíquete foi criado quando o caderno não registrou nenhum caminhão; não mostra quem o criou.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Duas novas fotos apareceram em Fotos, ambas tiradas na noite de 12 de outubro. Uma é uma escrita à mão, a outra é uma tela.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abra a foto da tela 'WeighMaster 5 – Weigh Slip List', percorra a coluna 'Slip No.' de 4207 para baixo e marque qual número a página do caderno não registra.",
+          "appId": "photos",
+          "itemId": "p06"
+        },
+        {
+          "level": 3,
+          "text": "O caderno pula de 4214 para 4216, com as palavras 'pausa para a refeição do turno' entre eles. Na tela, há mais uma linha entre esses dois números, às 20:47.",
+          "appId": "photos",
+          "itemId": "p06"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "O caminhão 3RPT 208 do tíquete 4215 também aparece no tíquete 4210 às 18:58, mas com outro nome de cliente. Agora, os $9,000; abri o Banco.",
+      "prompt": "Qual é o nome na conta de onde saíram os $9,000 de 17 de outubro?",
+      "accepted": [
+        "Cross Canal Trading",
+        "Cross Canal",
+        "crosscanal",
+        "crosscanal trading",
+        "Cross Canal Trading empresa individual",
+        "Cross Canal Trading (empresa individual)",
+        "conta Cross Canal Trading",
+        "Cross Canal Trading Co",
+        "cross canal trading sole proprietorship",
+        "Cross Canal Trading (a sole proprietorship)",
+        "the Cross Canal Trading account",
+        "account Cross Canal Trading",
+        "Cross Canal Trading account",
+        "Cross Canal Trading business",
+        "Cross Canal Tradin",
+        "sender Cross Canal Trading",
+        "name Cross Canal Trading",
+        "Cross Canal Trading, a sole proprietorship"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Roy Pruitt",
+          "reply": "O Sr. Pruitt enviou dinheiro, sim, mas foram $400 em 3 de outubro. Estou perguntando sobre os $9,000 de 17 de outubro."
+        },
+        {
+          "answer": "Pruitt",
+          "reply": "O Sr. Pruitt enviou dinheiro, sim, mas foram $400 em 3 de outubro. Estou perguntando sobre os $9,000 de 17 de outubro."
+        },
+        {
+          "answer": "Sr. Pruitt",
+          "reply": "O Sr. Pruitt enviou dinheiro, sim, mas foram $400 em 3 de outubro. Estou perguntando sobre os $9,000 de 17 de outubro."
+        },
+        {
+          "answer": "Sr Pruitt",
+          "reply": "O Sr. Pruitt enviou dinheiro, sim, mas foram $400 em 3 de outubro. Estou perguntando sobre os $9,000 de 17 de outubro."
+        },
+        {
+          "answer": "Roy",
+          "reply": "O Sr. Pruitt enviou dinheiro, sim, mas foram $400 em 3 de outubro. Estou perguntando sobre os $9,000 de 17 de outubro."
+        },
+        {
+          "answer": "ROY PRUITT",
+          "reply": "O Sr. Pruitt enviou dinheiro, sim, mas foram $400 em 3 de outubro. Estou perguntando sobre os $9,000 de 17 de outubro."
+        },
+        {
+          "answer": "Sr. Roy Pruitt",
+          "reply": "O Sr. Pruitt enviou dinheiro, sim, mas foram $400 em 3 de outubro. Estou perguntando sobre os $9,000 de 17 de outubro."
+        },
+        {
+          "answer": "Redmill Grain Co",
+          "reply": "O dinheiro do moinho são os dois pagamentos de salário do dia 5. Os $9,000 têm outro remetente."
+        },
+        {
+          "answer": "Redmill Grain Co.",
+          "reply": "O dinheiro do moinho são os dois pagamentos de salário do dia 5. Os $9,000 têm outro remetente."
+        },
+        {
+          "answer": "REDMILL GRAIN CO",
+          "reply": "O dinheiro do moinho são os dois pagamentos de salário do dia 5. Os $9,000 têm outro remetente."
+        },
+        {
+          "answer": "Redmill Grain",
+          "reply": "O dinheiro do moinho são os dois pagamentos de salário do dia 5. Os $9,000 têm outro remetente."
+        },
+        {
+          "answer": "o moinho",
+          "reply": "O dinheiro do moinho são os dois pagamentos de salário do dia 5. Os $9,000 têm outro remetente."
+        },
+        {
+          "answer": "a empresa",
+          "reply": "O dinheiro do moinho são os dois pagamentos de salário do dia 5. Os $9,000 têm outro remetente."
+        },
+        {
+          "answer": "a fábrica",
+          "reply": "O dinheiro do moinho são os dois pagamentos de salário do dia 5. Os $9,000 têm outro remetente."
+        },
+        {
+          "answer": "o próprio moinho",
+          "reply": "O dinheiro do moinho são os dois pagamentos de salário do dia 5. Os $9,000 têm outro remetente."
+        },
+        {
+          "answer": "salário",
+          "reply": "O dinheiro do moinho são os dois pagamentos de salário do dia 5. Os $9,000 têm outro remetente."
+        },
+        {
+          "answer": "folha de pagamento",
+          "reply": "O dinheiro do moinho são os dois pagamentos de salário do dia 5. Os $9,000 têm outro remetente."
+        },
+        {
+          "answer": "Redmill Grain Mill",
+          "reply": "O dinheiro do moinho são os dois pagamentos de salário do dia 5. Os $9,000 têm outro remetente."
+        },
+        {
+          "answer": "Victor Shaw",
+          "reply": "Esse nome está em um pagamento que Nora enviou em setembro. Estou perguntando quem enviou os $9,000."
+        },
+        {
+          "answer": "Victor",
+          "reply": "Esse nome está em um pagamento que Nora enviou em setembro. Estou perguntando quem enviou os $9,000."
+        },
+        {
+          "answer": "Shaw",
+          "reply": "Esse nome está em um pagamento que Nora enviou em setembro. Estou perguntando quem enviou os $9,000."
+        },
+        {
+          "answer": "Sr. Shaw",
+          "reply": "Esse nome está em um pagamento que Nora enviou em setembro. Estou perguntando quem enviou os $9,000."
+        },
+        {
+          "answer": "VICTOR SHAW",
+          "reply": "Esse nome está em um pagamento que Nora enviou em setembro. Estou perguntando quem enviou os $9,000."
+        },
+        {
+          "answer": "Sr. Victor Shaw",
+          "reply": "Esse nome está em um pagamento que Nora enviou em setembro. Estou perguntando quem enviou os $9,000."
+        },
+        {
+          "answer": "Walter Crane",
+          "reply": "O Sr. Crane apenas devolveu a Nora $600 que havia pegado emprestado. Os $9,000 são de 17 de outubro."
+        },
+        {
+          "answer": "Crane",
+          "reply": "O Sr. Crane apenas devolveu a Nora $600 que havia pegado emprestado. Os $9,000 são de 17 de outubro."
+        },
+        {
+          "answer": "Sr. Crane",
+          "reply": "O Sr. Crane apenas devolveu a Nora $600 que havia pegado emprestado. Os $9,000 são de 17 de outubro."
+        },
+        {
+          "answer": "Walter",
+          "reply": "O Sr. Crane apenas devolveu a Nora $600 que havia pegado emprestado. Os $9,000 são de 17 de outubro."
+        },
+        {
+          "answer": "WALTER CRANE",
+          "reply": "O Sr. Crane apenas devolveu a Nora $600 que havia pegado emprestado. Os $9,000 são de 17 de outubro."
+        },
+        {
+          "answer": "Sr Crane",
+          "reply": "O Sr. Crane apenas devolveu a Nora $600 que havia pegado emprestado. Os $9,000 são de 17 de outubro."
+        }
+      ],
+      "correctReply": "Correto, Cross Canal Trading (uma empresa individual), que compartilha as duas palavras Cross Canal com o cliente do tíquete 4215. No mesmo dia, 17 de outubro, o extrato mostra que uma ordem de transferência de $9,000 de volta para essa mesma conta foi recusada; dinheiro na conta de Nora não prova que ela sabia disso de antemão.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "O Banco acabou de abrir. Encontre a maior transação de entrada em outubro.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "No extrato, a linha de 17 de outubro mostra +$9,000; leia o campo do nome do remetente.",
+          "appId": "bank",
+          "itemId": "t15"
+        },
+        {
+          "level": 3,
+          "text": "O nome do remetente começa com as mesmas duas palavras, que nomeiam um canal, do cliente do tíquete 4215.",
+          "appId": "bank",
+          "itemId": "t15"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "Em Mensagens, o chefe da estação, Walter Crane, diz a Nora para largar o caderno particular dela e parar de fazer perguntas aos guardas. Na tarde de 13 de outubro, Nora ligou o gravador enquanto falava com ele; abri o Gravador de Voz.",
+      "prompt": "Nessa gravação, depois de que horas o Sr. Crane diz que os caminhões que chegam são assunto dele?",
+      "accepted": [
+        "21h",
+        "21:00",
+        "2100",
+        "21",
+        "9",
+        "9h",
+        "9 da noite",
+        "9 horas",
+        "nove",
+        "nove da noite",
+        "nove horas",
+        "depois das 21h",
+        "depois das 9",
+        "depois das 9 da noite",
+        "depois das nove",
+        "9 pm",
+        "9pm",
+        "9:00 pm",
+        "900pm",
+        "9:00",
+        "9 in the evening",
+        "9 o'clock",
+        "9 oclock",
+        "nine",
+        "nine pm",
+        "nine in the evening",
+        "nine o'clock",
+        "nine oclock",
+        "after 9",
+        "after 9 pm",
+        "after 9pm",
+        "after nine",
+        "after nine pm",
+        "after nine in the evening",
+        "after 21:00",
+        "after 9:00 pm",
+        "after 9 in the evening",
+        "9 pm onwards",
+        "9 pm and later",
+        "after nine o'clock"
+      ],
+      "nearMisses": [
+        {
+          "answer": "20:30",
+          "reply": "Esse é o horário do intervalo de refeição na escala do turno. Estou perguntando o horário que o próprio Sr. Crane diz na gravação."
+        },
+        {
+          "answer": "20h30",
+          "reply": "Esse é o horário do intervalo de refeição na escala do turno. Estou perguntando o horário que o próprio Sr. Crane diz na gravação."
+        },
+        {
+          "answer": "2030",
+          "reply": "Esse é o horário do intervalo de refeição na escala do turno. Estou perguntando o horário que o próprio Sr. Crane diz na gravação."
+        },
+        {
+          "answer": "20:30",
+          "reply": "Esse é o horário do intervalo de refeição na escala do turno. Estou perguntando o horário que o próprio Sr. Crane diz na gravação."
+        },
+        {
+          "answer": "2030",
+          "reply": "Esse é o horário do intervalo de refeição na escala do turno. Estou perguntando o horário que o próprio Sr. Crane diz na gravação."
+        },
+        {
+          "answer": "8:30",
+          "reply": "Esse é o horário do intervalo de refeição na escala do turno. Estou perguntando o horário que o próprio Sr. Crane diz na gravação."
+        },
+        {
+          "answer": "830",
+          "reply": "Esse é o horário do intervalo de refeição na escala do turno. Estou perguntando o horário que o próprio Sr. Crane diz na gravação."
+        },
+        {
+          "answer": "8:30 da noite",
+          "reply": "Esse é o horário do intervalo de refeição na escala do turno. Estou perguntando o horário que o próprio Sr. Crane diz na gravação."
+        },
+        {
+          "answer": "às 20:30",
+          "reply": "Esse é o horário do intervalo de refeição na escala do turno. Estou perguntando o horário que o próprio Sr. Crane diz na gravação."
+        },
+        {
+          "answer": "8h30 da noite",
+          "reply": "Esse é o horário do intervalo de refeição na escala do turno. Estou perguntando o horário que o próprio Sr. Crane diz na gravação."
+        },
+        {
+          "answer": "oito e meia",
+          "reply": "Esse é o horário do intervalo de refeição na escala do turno. Estou perguntando o horário que o próprio Sr. Crane diz na gravação."
+        },
+        {
+          "answer": "oito e meia da noite",
+          "reply": "Esse é o horário do intervalo de refeição na escala do turno. Estou perguntando o horário que o próprio Sr. Crane diz na gravação."
+        },
+        {
+          "answer": "8.30",
+          "reply": "Esse é o horário do intervalo de refeição na escala do turno. Estou perguntando o horário que o próprio Sr. Crane diz na gravação."
+        },
+        {
+          "answer": "20h",
+          "reply": "Ouça de novo a quarta fala da gravação; o Sr. Crane cita um horário mais tarde que esse."
+        },
+        {
+          "answer": "20:00",
+          "reply": "Ouça de novo a quarta fala da gravação; o Sr. Crane cita um horário mais tarde que esse."
+        },
+        {
+          "answer": "2000",
+          "reply": "Ouça de novo a quarta fala da gravação; o Sr. Crane cita um horário mais tarde que esse."
+        },
+        {
+          "answer": "20 horas",
+          "reply": "Ouça de novo a quarta fala da gravação; o Sr. Crane cita um horário mais tarde que esse."
+        },
+        {
+          "answer": "8 pm",
+          "reply": "Ouça de novo a quarta fala da gravação; o Sr. Crane cita um horário mais tarde que esse."
+        },
+        {
+          "answer": "20:00",
+          "reply": "Ouça de novo a quarta fala da gravação; o Sr. Crane cita um horário mais tarde que esse."
+        },
+        {
+          "answer": "2000",
+          "reply": "Ouça de novo a quarta fala da gravação; o Sr. Crane cita um horário mais tarde que esse."
+        },
+        {
+          "answer": "8 da noite",
+          "reply": "Ouça de novo a quarta fala da gravação; o Sr. Crane cita um horário mais tarde que esse."
+        },
+        {
+          "answer": "oito da noite",
+          "reply": "Ouça de novo a quarta fala da gravação; o Sr. Crane cita um horário mais tarde que esse."
+        },
+        {
+          "answer": "oito",
+          "reply": "Ouça de novo a quarta fala da gravação; o Sr. Crane cita um horário mais tarde que esse."
+        },
+        {
+          "answer": "8",
+          "reply": "Ouça de novo a quarta fala da gravação; o Sr. Crane cita um horário mais tarde que esse."
+        },
+        {
+          "answer": "8 horas",
+          "reply": "Ouça de novo a quarta fala da gravação; o Sr. Crane cita um horário mais tarde que esse."
+        },
+        {
+          "answer": "8h",
+          "reply": "Ouça de novo a quarta fala da gravação; o Sr. Crane cita um horário mais tarde que esse."
+        },
+        {
+          "answer": "oito horas",
+          "reply": "Ouça de novo a quarta fala da gravação; o Sr. Crane cita um horário mais tarde que esse."
+        },
+        {
+          "answer": "13 de outubro",
+          "reply": "Essa é a data e a hora da gravação. Estou perguntando o horário que o Sr. Crane menciona na fala dele."
+        },
+        {
+          "answer": "13 de out",
+          "reply": "Essa é a data e a hora da gravação. Estou perguntando o horário que o Sr. Crane menciona na fala dele."
+        },
+        {
+          "answer": "10/13",
+          "reply": "Essa é a data e a hora da gravação. Estou perguntando o horário que o Sr. Crane menciona na fala dele."
+        },
+        {
+          "answer": "10-13",
+          "reply": "Essa é a data e a hora da gravação. Estou perguntando o horário que o Sr. Crane menciona na fala dele."
+        },
+        {
+          "answer": "13/10",
+          "reply": "Essa é a data e a hora da gravação. Estou perguntando o horário que o Sr. Crane menciona na fala dele."
+        },
+        {
+          "answer": "17:45",
+          "reply": "Essa é a data e a hora da gravação. Estou perguntando o horário que o Sr. Crane menciona na fala dele."
+        },
+        {
+          "answer": "17h45",
+          "reply": "Essa é a data e a hora da gravação. Estou perguntando o horário que o Sr. Crane menciona na fala dele."
+        },
+        {
+          "answer": "1745",
+          "reply": "Essa é a data e a hora da gravação. Estou perguntando o horário que o Sr. Crane menciona na fala dele."
+        },
+        {
+          "answer": "17:45",
+          "reply": "Essa é a data e a hora da gravação. Estou perguntando o horário que o Sr. Crane menciona na fala dele."
+        },
+        {
+          "answer": "1745",
+          "reply": "Essa é a data e a hora da gravação. Estou perguntando o horário que o Sr. Crane menciona na fala dele."
+        },
+        {
+          "answer": "5:45",
+          "reply": "Essa é a data e a hora da gravação. Estou perguntando o horário que o Sr. Crane menciona na fala dele."
+        },
+        {
+          "answer": "545",
+          "reply": "Essa é a data e a hora da gravação. Estou perguntando o horário que o Sr. Crane menciona na fala dele."
+        },
+        {
+          "answer": "5:45 pm",
+          "reply": "Essa é a data e a hora da gravação. Estou perguntando o horário que o Sr. Crane menciona na fala dele."
+        },
+        {
+          "answer": "às 17:45",
+          "reply": "Essa é a data e a hora da gravação. Estou perguntando o horário que o Sr. Crane menciona na fala dele."
+        },
+        {
+          "answer": "5h45 da tarde",
+          "reply": "Essa é a data e a hora da gravação. Estou perguntando o horário que o Sr. Crane menciona na fala dele."
+        }
+      ],
+      "correctReply": "Correto, o Sr. Crane diz que os caminhões que chegam depois das 21h são assunto dele e diz a Nora para não levar o caso à diretoria. Essa fala mostra que o Sr. Crane tem algo que não quer que seja gravado; não mostra o que é.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p10",
+            "label": "Foto: ticket de pesagem de 16 de outubro"
+          },
+          {
+            "id": "photos.p11",
+            "label": "Foto: jantar do turno de 16 de outubro"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "O Gravador de Voz acabou de abrir. Encontre a gravação de 13 de outubro com duas pessoas falando.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Ouça 'Conversa com o Sr. Crane', prestando atenção à segunda fala do homem, que começa com 'Caminhões que chegam depois das…'.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "O homem diz: os caminhões que chegam depois das nove da noite são assunto meu.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "O último ticket de excedente foi emitido em 16 de outubro. Nora guardou a via do arquivo desse ticket e a fotografou; na mesma noite, ela também tirou uma foto no refeitório. Acabei de abrir as duas.",
+      "prompt": "A que horas o ticket de pesagem de 16 de outubro, em nome de Nora, registra a pesagem 1?",
+      "accepted": [
+        "20:41",
+        "20h41",
+        "2041",
+        "8:41 pm",
+        "8:41",
+        "841",
+        "841pm",
+        "8h41 da noite",
+        "oito e quarenta e um",
+        "vinte e quarenta e um",
+        "20:41 de 16 de outubro",
+        "às 20:41",
+        "8:41pm",
+        "8.41 pm",
+        "at 8:41 PM",
+        "8:41 in the evening",
+        "twenty forty-one",
+        "eight forty-one",
+        "eight forty one",
+        "eight forty-one pm",
+        "eight forty one pm",
+        "8 41 pm",
+        "41 past 8 pm",
+        "8:41 PM on October 16",
+        "20:41 on October 16",
+        "8:41 p.m."
+      ],
+      "nearMisses": [
+        {
+          "answer": "20:43",
+          "reply": "20:43 é a pesagem 2, com o caminhão vazio. Estou perguntando sobre a pesagem 1."
+        },
+        {
+          "answer": "20h43",
+          "reply": "20:43 é a pesagem 2, com o caminhão vazio. Estou perguntando sobre a pesagem 1."
+        },
+        {
+          "answer": "2043",
+          "reply": "20:43 é a pesagem 2, com o caminhão vazio. Estou perguntando sobre a pesagem 1."
+        },
+        {
+          "answer": "20:43",
+          "reply": "20:43 é a pesagem 2, com o caminhão vazio. Estou perguntando sobre a pesagem 1."
+        },
+        {
+          "answer": "2043",
+          "reply": "20:43 é a pesagem 2, com o caminhão vazio. Estou perguntando sobre a pesagem 1."
+        },
+        {
+          "answer": "8:43",
+          "reply": "20:43 é a pesagem 2, com o caminhão vazio. Estou perguntando sobre a pesagem 1."
+        },
+        {
+          "answer": "843",
+          "reply": "20:43 é a pesagem 2, com o caminhão vazio. Estou perguntando sobre a pesagem 1."
+        },
+        {
+          "answer": "8:43 pm",
+          "reply": "20:43 é a pesagem 2, com o caminhão vazio. Estou perguntando sobre a pesagem 1."
+        },
+        {
+          "answer": "às 20:43",
+          "reply": "20:43 é a pesagem 2, com o caminhão vazio. Estou perguntando sobre a pesagem 1."
+        },
+        {
+          "answer": "8h43 da noite",
+          "reply": "20:43 é a pesagem 2, com o caminhão vazio. Estou perguntando sobre a pesagem 1."
+        },
+        {
+          "answer": "843",
+          "reply": "20:43 é a pesagem 2, com o caminhão vazio. Estou perguntando sobre a pesagem 1."
+        },
+        {
+          "answer": "20:38",
+          "reply": "20:38 é a hora em que a foto do refeitório foi tirada. Estou perguntando a hora impressa no ticket de pesagem."
+        },
+        {
+          "answer": "20h38",
+          "reply": "20:38 é a hora em que a foto do refeitório foi tirada. Estou perguntando a hora impressa no ticket de pesagem."
+        },
+        {
+          "answer": "2038",
+          "reply": "20:38 é a hora em que a foto do refeitório foi tirada. Estou perguntando a hora impressa no ticket de pesagem."
+        },
+        {
+          "answer": "20:38",
+          "reply": "20:38 é a hora em que a foto do refeitório foi tirada. Estou perguntando a hora impressa no ticket de pesagem."
+        },
+        {
+          "answer": "2038",
+          "reply": "20:38 é a hora em que a foto do refeitório foi tirada. Estou perguntando a hora impressa no ticket de pesagem."
+        },
+        {
+          "answer": "8:38",
+          "reply": "20:38 é a hora em que a foto do refeitório foi tirada. Estou perguntando a hora impressa no ticket de pesagem."
+        },
+        {
+          "answer": "838",
+          "reply": "20:38 é a hora em que a foto do refeitório foi tirada. Estou perguntando a hora impressa no ticket de pesagem."
+        },
+        {
+          "answer": "8:38 pm",
+          "reply": "20:38 é a hora em que a foto do refeitório foi tirada. Estou perguntando a hora impressa no ticket de pesagem."
+        },
+        {
+          "answer": "às 20:38",
+          "reply": "20:38 é a hora em que a foto do refeitório foi tirada. Estou perguntando a hora impressa no ticket de pesagem."
+        },
+        {
+          "answer": "8h38 da noite",
+          "reply": "20:38 é a hora em que a foto do refeitório foi tirada. Estou perguntando a hora impressa no ticket de pesagem."
+        },
+        {
+          "answer": "838",
+          "reply": "20:38 é a hora em que a foto do refeitório foi tirada. Estou perguntando a hora impressa no ticket de pesagem."
+        },
+        {
+          "answer": "20:47",
+          "reply": "20:47 é o ticket 4215 de 12 de outubro. Estou perguntando sobre o ticket de 16 de outubro."
+        },
+        {
+          "answer": "20h47",
+          "reply": "20:47 é o ticket 4215 de 12 de outubro. Estou perguntando sobre o ticket de 16 de outubro."
+        },
+        {
+          "answer": "2047",
+          "reply": "20:47 é o ticket 4215 de 12 de outubro. Estou perguntando sobre o ticket de 16 de outubro."
+        },
+        {
+          "answer": "20:47",
+          "reply": "20:47 é o ticket 4215 de 12 de outubro. Estou perguntando sobre o ticket de 16 de outubro."
+        },
+        {
+          "answer": "2047",
+          "reply": "20:47 é o ticket 4215 de 12 de outubro. Estou perguntando sobre o ticket de 16 de outubro."
+        },
+        {
+          "answer": "8:47",
+          "reply": "20:47 é o ticket 4215 de 12 de outubro. Estou perguntando sobre o ticket de 16 de outubro."
+        },
+        {
+          "answer": "847",
+          "reply": "20:47 é o ticket 4215 de 12 de outubro. Estou perguntando sobre o ticket de 16 de outubro."
+        },
+        {
+          "answer": "8:47 pm",
+          "reply": "20:47 é o ticket 4215 de 12 de outubro. Estou perguntando sobre o ticket de 16 de outubro."
+        },
+        {
+          "answer": "às 20:47",
+          "reply": "20:47 é o ticket 4215 de 12 de outubro. Estou perguntando sobre o ticket de 16 de outubro."
+        },
+        {
+          "answer": "8h47 da noite",
+          "reply": "20:47 é o ticket 4215 de 12 de outubro. Estou perguntando sobre o ticket de 16 de outubro."
+        },
+        {
+          "answer": "847",
+          "reply": "20:47 é o ticket 4215 de 12 de outubro. Estou perguntando sobre o ticket de 16 de outubro."
+        },
+        {
+          "answer": "4367",
+          "reply": "Esse é outro número do mesmo ticket. Preciso da hora impressa à direita da linha 'Pesagem 1'."
+        },
+        {
+          "answer": "ticket 4367",
+          "reply": "Esse é outro número do mesmo ticket. Preciso da hora impressa à direita da linha 'Pesagem 1'."
+        },
+        {
+          "answer": "ticket nº 4367",
+          "reply": "Esse é outro número do mesmo ticket. Preciso da hora impressa à direita da linha 'Pesagem 1'."
+        },
+        {
+          "answer": "ticket número 4367",
+          "reply": "Esse é outro número do mesmo ticket. Preciso da hora impressa à direita da linha 'Pesagem 1'."
+        },
+        {
+          "answer": "nº 4367",
+          "reply": "Esse é outro número do mesmo ticket. Preciso da hora impressa à direita da linha 'Pesagem 1'."
+        },
+        {
+          "answer": "14,620",
+          "reply": "Esse é outro número do mesmo ticket. Preciso da hora impressa à direita da linha 'Pesagem 1'."
+        },
+        {
+          "answer": "14620",
+          "reply": "Esse é outro número do mesmo ticket. Preciso da hora impressa à direita da linha 'Pesagem 1'."
+        },
+        {
+          "answer": "14620 kg",
+          "reply": "Esse é outro número do mesmo ticket. Preciso da hora impressa à direita da linha 'Pesagem 1'."
+        },
+        {
+          "answer": "14.620 kg",
+          "reply": "Esse é outro número do mesmo ticket. Preciso da hora impressa à direita da linha 'Pesagem 1'."
+        },
+        {
+          "answer": "9,840",
+          "reply": "Esse é outro número do mesmo ticket. Preciso da hora impressa à direita da linha 'Pesagem 1'."
+        },
+        {
+          "answer": "9840",
+          "reply": "Esse é outro número do mesmo ticket. Preciso da hora impressa à direita da linha 'Pesagem 1'."
+        },
+        {
+          "answer": "9840 kg",
+          "reply": "Esse é outro número do mesmo ticket. Preciso da hora impressa à direita da linha 'Pesagem 1'."
+        },
+        {
+          "answer": "9.840 kg",
+          "reply": "Esse é outro número do mesmo ticket. Preciso da hora impressa à direita da linha 'Pesagem 1'."
+        },
+        {
+          "answer": "4,780",
+          "reply": "Esse é outro número do mesmo ticket. Preciso da hora impressa à direita da linha 'Pesagem 1'."
+        },
+        {
+          "answer": "4780",
+          "reply": "Esse é outro número do mesmo ticket. Preciso da hora impressa à direita da linha 'Pesagem 1'."
+        },
+        {
+          "answer": "4780 kg",
+          "reply": "Esse é outro número do mesmo ticket. Preciso da hora impressa à direita da linha 'Pesagem 1'."
+        },
+        {
+          "answer": "4.780 kg",
+          "reply": "Esse é outro número do mesmo ticket. Preciso da hora impressa à direita da linha 'Pesagem 1'."
+        }
+      ],
+      "correctReply": "Correto, 20:41, e a pesagem 2 às 20:43: segundo o ticket, 9.840 kg de grãos saíram do caminhão em dois minutos, com os dois campos de assinatura em branco. A foto do jantar do turno de Nora tem registro de 20:38 no refeitório; se três minutos bastam para voltar à cabine, a foto não responde.",
+      "unlocks": {
+        "apps": [
+          "calendar"
+        ],
+        "items": [
+          {
+            "id": "mail.m6",
+            "label": "E-mail: Kestrel Metrology Training Center"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Duas fotos novas apareceram em Fotos, ambas de 16 de outubro.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abra a foto do 'TICKET DE PESAGEM DE VEÍCULO – Via 2', ticket número 4367, e olhe a coluna de hora à direita da linha 'Pesagem 1'.",
+          "appId": "photos",
+          "itemId": "p10"
+        },
+        {
+          "level": 3,
+          "text": "A linha 'Pesagem 1 (caminhão + carga) 14.620 kg' tem hora impressa de oito horas e quarenta e um minutos da noite.",
+          "appId": "photos",
+          "itemId": "p10"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "Quem emite as senhas das balanças e queria que a Nora parasse de guardar o caderninho dela é o Sr. Crane. Preciso saber onde ele estava às 20:41 da noite de 16 de outubro; um e-mail novo acabou de aparecer em E-mail e abri o Calendário também.",
+      "prompt": "Na noite de 16 de outubro, quando o ticket 4367 foi criado, em que cidade estava o Sr. Crane?",
+      "accepted": [
+        "Kestrel City",
+        "Kestrel",
+        "em Kestrel City",
+        "treinamento em Kestrel City",
+        "curso em Kestrel City",
+        "o treinamento em Kestrel City",
+        "ele estava em Kestrel City",
+        "a cidade de Kestrel",
+        "em Kestrel",
+        "no curso de calibração em Kestrel City",
+        "Kestrel City, no curso de treinamento",
+        "na cidade de Kestrel",
+        "in Kestrel City",
+        "at Kestrel City",
+        "Kestrel City training",
+        "Kestrel City training course",
+        "the training in Kestrel City",
+        "training in Kestrel City",
+        "at the training in Kestrel City",
+        "he was in Kestrel City",
+        "the city of Kestrel",
+        "in Kestrel",
+        "at the course in Kestrel City",
+        "at the calibration course in Kestrel City",
+        "Kestrel City, at the training course",
+        "in the city of Kestrel"
+      ],
+      "nearMisses": [
+        {
+          "answer": "o moinho",
+          "reply": "O e-mail do centro de metrologia diz outra coisa. Releia a linha sobre a prova na noite de 16 de outubro."
+        },
+        {
+          "answer": "Redmill Grain Mill",
+          "reply": "O e-mail do centro de metrologia diz outra coisa. Releia a linha sobre a prova na noite de 16 de outubro."
+        },
+        {
+          "answer": "Redmill",
+          "reply": "O e-mail do centro de metrologia diz outra coisa. Releia a linha sobre a prova na noite de 16 de outubro."
+        },
+        {
+          "answer": "Redmill Grain Co",
+          "reply": "O e-mail do centro de metrologia diz outra coisa. Releia a linha sobre a prova na noite de 16 de outubro."
+        },
+        {
+          "answer": "a estação de pesagem",
+          "reply": "O e-mail do centro de metrologia diz outra coisa. Releia a linha sobre a prova na noite de 16 de outubro."
+        },
+        {
+          "answer": "estação de pesagem",
+          "reply": "O e-mail do centro de metrologia diz outra coisa. Releia a linha sobre a prova na noite de 16 de outubro."
+        },
+        {
+          "answer": "a cabine de pesagem",
+          "reply": "O e-mail do centro de metrologia diz outra coisa. Releia a linha sobre a prova na noite de 16 de outubro."
+        },
+        {
+          "answer": "cabine de pesagem",
+          "reply": "O e-mail do centro de metrologia diz outra coisa. Releia a linha sobre a prova na noite de 16 de outubro."
+        },
+        {
+          "answer": "cabine",
+          "reply": "O e-mail do centro de metrologia diz outra coisa. Releia a linha sobre a prova na noite de 16 de outubro."
+        },
+        {
+          "answer": "a estação",
+          "reply": "O e-mail do centro de metrologia diz outra coisa. Releia a linha sobre a prova na noite de 16 de outubro."
+        },
+        {
+          "answer": "Redmill Grain",
+          "reply": "O e-mail do centro de metrologia diz outra coisa. Releia a linha sobre a prova na noite de 16 de outubro."
+        },
+        {
+          "answer": "campo de futebol",
+          "reply": "O jogo de futebol da noite de 16 de outubro foi do Travis e do time da estação de pesagem. O Sr. Crane é citado em outro e-mail."
+        },
+        {
+          "answer": "o campo de futebol",
+          "reply": "O jogo de futebol da noite de 16 de outubro foi do Travis e do time da estação de pesagem. O Sr. Crane é citado em outro e-mail."
+        },
+        {
+          "answer": "campo da cidade",
+          "reply": "O jogo de futebol da noite de 16 de outubro foi do Travis e do time da estação de pesagem. O Sr. Crane é citado em outro e-mail."
+        },
+        {
+          "answer": "o campo",
+          "reply": "O jogo de futebol da noite de 16 de outubro foi do Travis e do time da estação de pesagem. O Sr. Crane é citado em outro e-mail."
+        },
+        {
+          "answer": "futebol",
+          "reply": "O jogo de futebol da noite de 16 de outubro foi do Travis e do time da estação de pesagem. O Sr. Crane é citado em outro e-mail."
+        },
+        {
+          "answer": "o jogo de futebol",
+          "reply": "O jogo de futebol da noite de 16 de outubro foi do Travis e do time da estação de pesagem. O Sr. Crane é citado em outro e-mail."
+        },
+        {
+          "answer": "o jogo",
+          "reply": "O jogo de futebol da noite de 16 de outubro foi do Travis e do time da estação de pesagem. O Sr. Crane é citado em outro e-mail."
+        },
+        {
+          "answer": "campo de futebol de Redmill",
+          "reply": "O jogo de futebol da noite de 16 de outubro foi do Travis e do time da estação de pesagem. O Sr. Crane é citado em outro e-mail."
+        },
+        {
+          "answer": "campo de futebol da cidade de Redmill",
+          "reply": "O jogo de futebol da noite de 16 de outubro foi do Travis e do time da estação de pesagem. O Sr. Crane é citado em outro e-mail."
+        },
+        {
+          "answer": "Kestrel Metrology",
+          "reply": "O lugar está certo, mas preciso do nome da cidade que consta no e-mail."
+        },
+        {
+          "answer": "Kestrel Metrology Training Center",
+          "reply": "O lugar está certo, mas preciso do nome da cidade que consta no e-mail."
+        },
+        {
+          "answer": "Kestrel Institute of Technology",
+          "reply": "O lugar está certo, mas preciso do nome da cidade que consta no e-mail."
+        },
+        {
+          "answer": "o curso de treinamento",
+          "reply": "O lugar está certo, mas preciso do nome da cidade que consta no e-mail."
+        },
+        {
+          "answer": "curso de treinamento",
+          "reply": "O lugar está certo, mas preciso do nome da cidade que consta no e-mail."
+        },
+        {
+          "answer": "treinamento",
+          "reply": "O lugar está certo, mas preciso do nome da cidade que consta no e-mail."
+        },
+        {
+          "answer": "o centro de metrologia",
+          "reply": "O lugar está certo, mas preciso do nome da cidade que consta no e-mail."
+        },
+        {
+          "answer": "centro de metrologia",
+          "reply": "O lugar está certo, mas preciso do nome da cidade que consta no e-mail."
+        },
+        {
+          "answer": "curso de calibração",
+          "reply": "O lugar está certo, mas preciso do nome da cidade que consta no e-mail."
+        },
+        {
+          "answer": "o centro de treinamento",
+          "reply": "O lugar está certo, mas preciso do nome da cidade que consta no e-mail."
+        },
+        {
+          "answer": "centro de treinamento",
+          "reply": "O lugar está certo, mas preciso do nome da cidade que consta no e-mail."
+        }
+      ],
+      "correctReply": "Correto, Kestrel City: o e-mail do centro de metrologia diz que o Sr. Crane fez a prova a partir das 18:30 e assinou a lista de presença às 21:15 na noite de 16 de outubro. O e-mail só fala da noite de 16 de outubro; não diz nada sobre os cinco tickets anteriores.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c_hank",
+            "label": "Mensagens: Tio Hank, o guarda"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Há um e-mail novo em E-mail, vindo de fora do moinho, e um evento de dois dias no Calendário.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Abra o e-mail 'Confirmação de presença no curso de treinamento' do Kestrel Metrology Training Center e leia a linha sobre a prova na noite de 16 de outubro.",
+          "appId": "mail",
+          "itemId": "m6"
+        },
+        {
+          "level": 3,
+          "text": "A aula e a prova foram na cidade onde o Ben estuda na universidade, a mais de duas horas de carro do moinho.",
+          "appId": "calendar",
+          "itemId": "e07"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "context": "O ticket 4367 registra o caminhão do Sr. Pruitt, 3RPT 208, na balança às 20:41. A Nora tinha pedido ao guarda do portão, o Tio Hank, que fotografasse a página do registro de entrada e saída de caminhões daquela noite; essa conversa acabou de aparecer.",
+      "prompt": "Segundo o registro do portão na noite de 16 de outubro, a que horas entrou o último caminhão pelo portão?",
+      "accepted": [
+        "19:26",
+        "7:26 PM",
+        "7:26pm",
+        "726pm",
+        "1926",
+        "7:26",
+        "726",
+        "19h26",
+        "às 19:26",
+        "7:26 da noite",
+        "sete e vinte e seis",
+        "sete e vinte e seis da noite",
+        "19:26 de 16 de outubro",
+        "7:26 PM de 16 de outubro",
+        "7.26 pm",
+        "at 7:26 PM",
+        "7:26 in the evening",
+        "seven twenty-six",
+        "seven twenty six",
+        "seven twenty-six pm",
+        "7:26 PM on October 16",
+        "19:26 on October 16",
+        "twenty-six past seven",
+        "26 past 7"
+      ],
+      "nearMisses": [
+        {
+          "answer": "19:58",
+          "reply": "19:58 é a hora em que aquele caminhão saiu do portão. Estou perguntando a hora de entrada."
+        },
+        {
+          "answer": "7:58pm",
+          "reply": "19:58 é a hora em que aquele caminhão saiu do portão. Estou perguntando a hora de entrada."
+        },
+        {
+          "answer": "758pm",
+          "reply": "19:58 é a hora em que aquele caminhão saiu do portão. Estou perguntando a hora de entrada."
+        },
+        {
+          "answer": "19:58",
+          "reply": "19:58 é a hora em que aquele caminhão saiu do portão. Estou perguntando a hora de entrada."
+        },
+        {
+          "answer": "1958",
+          "reply": "19:58 é a hora em que aquele caminhão saiu do portão. Estou perguntando a hora de entrada."
+        },
+        {
+          "answer": "7:58",
+          "reply": "19:58 é a hora em que aquele caminhão saiu do portão. Estou perguntando a hora de entrada."
+        },
+        {
+          "answer": "758",
+          "reply": "19:58 é a hora em que aquele caminhão saiu do portão. Estou perguntando a hora de entrada."
+        },
+        {
+          "answer": "7.58 pm",
+          "reply": "19:58 é a hora em que aquele caminhão saiu do portão. Estou perguntando a hora de entrada."
+        },
+        {
+          "answer": "às 19:58",
+          "reply": "19:58 é a hora em que aquele caminhão saiu do portão. Estou perguntando a hora de entrada."
+        },
+        {
+          "answer": "7:58 da noite",
+          "reply": "19:58 é a hora em que aquele caminhão saiu do portão. Estou perguntando a hora de entrada."
+        },
+        {
+          "answer": "758",
+          "reply": "19:58 é a hora em que aquele caminhão saiu do portão. Estou perguntando a hora de entrada."
+        },
+        {
+          "answer": "17:40",
+          "reply": "Esses são os horários de entrada e saída do caminhão 3RPT 208. Estou perguntando sobre o último caminhão da noite."
+        },
+        {
+          "answer": "5:40pm",
+          "reply": "Esses são os horários de entrada e saída do caminhão 3RPT 208. Estou perguntando sobre o último caminhão da noite."
+        },
+        {
+          "answer": "540pm",
+          "reply": "Esses são os horários de entrada e saída do caminhão 3RPT 208. Estou perguntando sobre o último caminhão da noite."
+        },
+        {
+          "answer": "17:40",
+          "reply": "Esses são os horários de entrada e saída do caminhão 3RPT 208. Estou perguntando sobre o último caminhão da noite."
+        },
+        {
+          "answer": "1740",
+          "reply": "Esses são os horários de entrada e saída do caminhão 3RPT 208. Estou perguntando sobre o último caminhão da noite."
+        },
+        {
+          "answer": "5:40",
+          "reply": "Esses são os horários de entrada e saída do caminhão 3RPT 208. Estou perguntando sobre o último caminhão da noite."
+        },
+        {
+          "answer": "540",
+          "reply": "Esses são os horários de entrada e saída do caminhão 3RPT 208. Estou perguntando sobre o último caminhão da noite."
+        },
+        {
+          "answer": "5.40 pm",
+          "reply": "Esses são os horários de entrada e saída do caminhão 3RPT 208. Estou perguntando sobre o último caminhão da noite."
+        },
+        {
+          "answer": "às 17:40",
+          "reply": "Esses são os horários de entrada e saída do caminhão 3RPT 208. Estou perguntando sobre o último caminhão da noite."
+        },
+        {
+          "answer": "5:40 da tarde",
+          "reply": "Esses são os horários de entrada e saída do caminhão 3RPT 208. Estou perguntando sobre o último caminhão da noite."
+        },
+        {
+          "answer": "540",
+          "reply": "Esses são os horários de entrada e saída do caminhão 3RPT 208. Estou perguntando sobre o último caminhão da noite."
+        },
+        {
+          "answer": "18:15",
+          "reply": "Esses são os horários de entrada e saída do caminhão 3RPT 208. Estou perguntando sobre o último caminhão da noite."
+        },
+        {
+          "answer": "6:15pm",
+          "reply": "Esses são os horários de entrada e saída do caminhão 3RPT 208. Estou perguntando sobre o último caminhão da noite."
+        },
+        {
+          "answer": "615pm",
+          "reply": "Esses são os horários de entrada e saída do caminhão 3RPT 208. Estou perguntando sobre o último caminhão da noite."
+        },
+        {
+          "answer": "18:15",
+          "reply": "Esses são os horários de entrada e saída do caminhão 3RPT 208. Estou perguntando sobre o último caminhão da noite."
+        },
+        {
+          "answer": "1815",
+          "reply": "Esses são os horários de entrada e saída do caminhão 3RPT 208. Estou perguntando sobre o último caminhão da noite."
+        },
+        {
+          "answer": "6:15",
+          "reply": "Esses são os horários de entrada e saída do caminhão 3RPT 208. Estou perguntando sobre o último caminhão da noite."
+        },
+        {
+          "answer": "615",
+          "reply": "Esses são os horários de entrada e saída do caminhão 3RPT 208. Estou perguntando sobre o último caminhão da noite."
+        },
+        {
+          "answer": "6.15 pm",
+          "reply": "Esses são os horários de entrada e saída do caminhão 3RPT 208. Estou perguntando sobre o último caminhão da noite."
+        },
+        {
+          "answer": "às 18:15",
+          "reply": "Esses são os horários de entrada e saída do caminhão 3RPT 208. Estou perguntando sobre o último caminhão da noite."
+        },
+        {
+          "answer": "6:15 da tarde",
+          "reply": "Esses são os horários de entrada e saída do caminhão 3RPT 208. Estou perguntando sobre o último caminhão da noite."
+        },
+        {
+          "answer": "615",
+          "reply": "Esses são os horários de entrada e saída do caminhão 3RPT 208. Estou perguntando sobre o último caminhão da noite."
+        },
+        {
+          "answer": "19:20",
+          "reply": "Esse é o caminhão do Hartley. Tem mais uma linha abaixo."
+        },
+        {
+          "answer": "7:20pm",
+          "reply": "Esse é o caminhão do Hartley. Tem mais uma linha abaixo."
+        },
+        {
+          "answer": "720pm",
+          "reply": "Esse é o caminhão do Hartley. Tem mais uma linha abaixo."
+        },
+        {
+          "answer": "19:20",
+          "reply": "Esse é o caminhão do Hartley. Tem mais uma linha abaixo."
+        },
+        {
+          "answer": "1920",
+          "reply": "Esse é o caminhão do Hartley. Tem mais uma linha abaixo."
+        },
+        {
+          "answer": "7:20",
+          "reply": "Esse é o caminhão do Hartley. Tem mais uma linha abaixo."
+        },
+        {
+          "answer": "720",
+          "reply": "Esse é o caminhão do Hartley. Tem mais uma linha abaixo."
+        },
+        {
+          "answer": "7.20 pm",
+          "reply": "Esse é o caminhão do Hartley. Tem mais uma linha abaixo."
+        },
+        {
+          "answer": "às 19:20",
+          "reply": "Esse é o caminhão do Hartley. Tem mais uma linha abaixo."
+        },
+        {
+          "answer": "7:20 da noite",
+          "reply": "Esse é o caminhão do Hartley. Tem mais uma linha abaixo."
+        },
+        {
+          "answer": "720",
+          "reply": "Esse é o caminhão do Hartley. Tem mais uma linha abaixo."
+        },
+        {
+          "answer": "18:48",
+          "reply": "Esse é o caminhão do Hartley. Tem mais uma linha abaixo."
+        },
+        {
+          "answer": "6:48pm",
+          "reply": "Esse é o caminhão do Hartley. Tem mais uma linha abaixo."
+        },
+        {
+          "answer": "648pm",
+          "reply": "Esse é o caminhão do Hartley. Tem mais uma linha abaixo."
+        },
+        {
+          "answer": "18:48",
+          "reply": "Esse é o caminhão do Hartley. Tem mais uma linha abaixo."
+        },
+        {
+          "answer": "1848",
+          "reply": "Esse é o caminhão do Hartley. Tem mais uma linha abaixo."
+        },
+        {
+          "answer": "6:48",
+          "reply": "Esse é o caminhão do Hartley. Tem mais uma linha abaixo."
+        },
+        {
+          "answer": "648",
+          "reply": "Esse é o caminhão do Hartley. Tem mais uma linha abaixo."
+        },
+        {
+          "answer": "6.48 pm",
+          "reply": "Esse é o caminhão do Hartley. Tem mais uma linha abaixo."
+        },
+        {
+          "answer": "às 18:48",
+          "reply": "Esse é o caminhão do Hartley. Tem mais uma linha abaixo."
+        },
+        {
+          "answer": "6:48 da tarde",
+          "reply": "Esse é o caminhão do Hartley. Tem mais uma linha abaixo."
+        },
+        {
+          "answer": "648",
+          "reply": "Esse é o caminhão do Hartley. Tem mais uma linha abaixo."
+        },
+        {
+          "answer": "21:00",
+          "reply": "21:00 é a hora em que o Tio Hank fechou o registro. Estou perguntando a hora de entrada do último caminhão."
+        },
+        {
+          "answer": "9 pm",
+          "reply": "21:00 é a hora em que o Tio Hank fechou o registro. Estou perguntando a hora de entrada do último caminhão."
+        },
+        {
+          "answer": "9pm",
+          "reply": "21:00 é a hora em que o Tio Hank fechou o registro. Estou perguntando a hora de entrada do último caminhão."
+        },
+        {
+          "answer": "21:00",
+          "reply": "21:00 é a hora em que o Tio Hank fechou o registro. Estou perguntando a hora de entrada do último caminhão."
+        },
+        {
+          "answer": "2100",
+          "reply": "21:00 é a hora em que o Tio Hank fechou o registro. Estou perguntando a hora de entrada do último caminhão."
+        },
+        {
+          "answer": "9",
+          "reply": "21:00 é a hora em que o Tio Hank fechou o registro. Estou perguntando a hora de entrada do último caminhão."
+        },
+        {
+          "answer": "nove da noite",
+          "reply": "21:00 é a hora em que o Tio Hank fechou o registro. Estou perguntando a hora de entrada do último caminhão."
+        },
+        {
+          "answer": "20:41",
+          "reply": "20:41 é a hora que consta no ticket de pesagem. Nenhuma linha do registro do portão tem esse horário; leia a última linha que registra um caminhão."
+        },
+        {
+          "answer": "8:41pm",
+          "reply": "20:41 é a hora que consta no ticket de pesagem. Nenhuma linha do registro do portão tem esse horário; leia a última linha que registra um caminhão."
+        },
+        {
+          "answer": "841pm",
+          "reply": "20:41 é a hora que consta no ticket de pesagem. Nenhuma linha do registro do portão tem esse horário; leia a última linha que registra um caminhão."
+        },
+        {
+          "answer": "20:41",
+          "reply": "20:41 é a hora que consta no ticket de pesagem. Nenhuma linha do registro do portão tem esse horário; leia a última linha que registra um caminhão."
+        },
+        {
+          "answer": "2041",
+          "reply": "20:41 é a hora que consta no ticket de pesagem. Nenhuma linha do registro do portão tem esse horário; leia a última linha que registra um caminhão."
+        },
+        {
+          "answer": "8:41",
+          "reply": "20:41 é a hora que consta no ticket de pesagem. Nenhuma linha do registro do portão tem esse horário; leia a última linha que registra um caminhão."
+        },
+        {
+          "answer": "841",
+          "reply": "20:41 é a hora que consta no ticket de pesagem. Nenhuma linha do registro do portão tem esse horário; leia a última linha que registra um caminhão."
+        },
+        {
+          "answer": "8.41 pm",
+          "reply": "20:41 é a hora que consta no ticket de pesagem. Nenhuma linha do registro do portão tem esse horário; leia a última linha que registra um caminhão."
+        },
+        {
+          "answer": "às 20:41",
+          "reply": "20:41 é a hora que consta no ticket de pesagem. Nenhuma linha do registro do portão tem esse horário; leia a última linha que registra um caminhão."
+        },
+        {
+          "answer": "8:41 da noite",
+          "reply": "20:41 é a hora que consta no ticket de pesagem. Nenhuma linha do registro do portão tem esse horário; leia a última linha que registra um caminhão."
+        },
+        {
+          "answer": "841",
+          "reply": "20:41 é a hora que consta no ticket de pesagem. Nenhuma linha do registro do portão tem esse horário; leia a última linha que registra um caminhão."
+        }
+      ],
+      "correctReply": "Correto, 19:26, caminhão 3SUT 072 da Sutter, saída às 19:58; o caminhão 3RPT 208 já tinha saído do portão às 18:15. Esse registro só anota caminhões: não diz quem foi a pé ou de moto até a cabine de pesagem depois dessa hora.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": [
+          {
+            "id": "mail.m7",
+            "label": "E-mail: Maya, do Setor de Compras"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Uma nova conversa apareceu em Mensagens, com uma foto anexada.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Abra a conversa com 'Tio Hank, o guarda', amplie a foto da página de 16 de outubro do 'Registro de entrada/saída de caminhões do portão' e leia a coluna 'Hora de entrada' da última linha.",
+          "appId": "messages",
+          "itemId": "c_hank"
+        },
+        {
+          "level": 3,
+          "text": "A última linha que registra um caminhão é a do 3SUT 072 da Sutter, com entrada às sete e vinte e seis da noite.",
+          "appId": "messages",
+          "itemId": "c_hank"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "context": "O dinheiro das seis fichas foi pago ao código de fornecedor NCC-0117 impresso na ficha 4367. Maya, do Setor de Compras, enviou a Nora o arquivo desse código, e Nora o guardou em Arquivos, trancado com quatro dígitos; a senha precisa ser montada a partir de dois lugares do celular.",
+      "prompt": "Quem o arquivo NCC-0117 lista como representante do Cross Canal Cooperative Group?",
+      "accepted": [
+        "Victor Shaw",
+        "Victor",
+        "Sr. Victor Shaw",
+        "Shaw Victor",
+        "V. Shaw",
+        "Victor Shaw, irmão da Vivian",
+        "Victor, irmão da Vivian",
+        "irmão mais velho da Vivian",
+        "irmão da Vivian",
+        "irmão mais velho de Vivian Shaw",
+        "irmão de Vivian Shaw",
+        "o irmão mais velho dela",
+        "irmão mais velho",
+        "Victor, o irmão mais velho da Vivian",
+        "Sr. Shaw Victor",
+        "Mr. Victor Shaw",
+        "Mr Victor Shaw",
+        "Victor Shaw, Vivian's brother",
+        "Victor Shaw (Vivian's older brother)",
+        "Victor, Vivian's brother",
+        "Vivian's older brother",
+        "Vivian's brother",
+        "Vivian Shaw's older brother",
+        "Vivian Shaw's brother",
+        "her older brother",
+        "older brother",
+        "Vivian's older brother Victor",
+        "the person named Victor",
+        "Mr. Shaw Victor"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Vivian",
+          "reply": "O arquivo não traz esse nome em nenhum campo. Estou perguntando sobre o campo 'Representante'."
+        },
+        {
+          "answer": "Vivian Shaw",
+          "reply": "O arquivo não traz esse nome em nenhum campo. Estou perguntando sobre o campo 'Representante'."
+        },
+        {
+          "answer": "Sra. Shaw",
+          "reply": "O arquivo não traz esse nome em nenhum campo. Estou perguntando sobre o campo 'Representante'."
+        },
+        {
+          "answer": "Srta. Shaw",
+          "reply": "O arquivo não traz esse nome em nenhum campo. Estou perguntando sobre o campo 'Representante'."
+        },
+        {
+          "answer": "Dona Shaw",
+          "reply": "O arquivo não traz esse nome em nenhum campo. Estou perguntando sobre o campo 'Representante'."
+        },
+        {
+          "answer": "VIVIAN SHAW",
+          "reply": "O arquivo não traz esse nome em nenhum campo. Estou perguntando sobre o campo 'Representante'."
+        },
+        {
+          "answer": "Sra. Vivian Shaw",
+          "reply": "O arquivo não traz esse nome em nenhum campo. Estou perguntando sobre o campo 'Representante'."
+        },
+        {
+          "answer": "Roy Pruitt",
+          "reply": "O Sr. Pruitt tem o código NCC-0042, outro arquivo. Leia o campo 'Representante' do NCC-0117."
+        },
+        {
+          "answer": "Pruitt",
+          "reply": "O Sr. Pruitt tem o código NCC-0042, outro arquivo. Leia o campo 'Representante' do NCC-0117."
+        },
+        {
+          "answer": "Sr. Pruitt",
+          "reply": "O Sr. Pruitt tem o código NCC-0042, outro arquivo. Leia o campo 'Representante' do NCC-0117."
+        },
+        {
+          "answer": "Senhor Pruitt",
+          "reply": "O Sr. Pruitt tem o código NCC-0042, outro arquivo. Leia o campo 'Representante' do NCC-0117."
+        },
+        {
+          "answer": "Roy",
+          "reply": "O Sr. Pruitt tem o código NCC-0042, outro arquivo. Leia o campo 'Representante' do NCC-0117."
+        },
+        {
+          "answer": "ROY PRUITT",
+          "reply": "O Sr. Pruitt tem o código NCC-0042, outro arquivo. Leia o campo 'Representante' do NCC-0117."
+        },
+        {
+          "answer": "Clara Voss",
+          "reply": "O campo 'Aprovador' deste arquivo está em branco, sem nenhum nome da Sra. Voss. Estou perguntando sobre o campo 'Representante'."
+        },
+        {
+          "answer": "Voss",
+          "reply": "O campo 'Aprovador' deste arquivo está em branco, sem nenhum nome da Sra. Voss. Estou perguntando sobre o campo 'Representante'."
+        },
+        {
+          "answer": "Sra. Voss",
+          "reply": "O campo 'Aprovador' deste arquivo está em branco, sem nenhum nome da Sra. Voss. Estou perguntando sobre o campo 'Representante'."
+        },
+        {
+          "answer": "Dona Voss",
+          "reply": "O campo 'Aprovador' deste arquivo está em branco, sem nenhum nome da Sra. Voss. Estou perguntando sobre o campo 'Representante'."
+        },
+        {
+          "answer": "Clara",
+          "reply": "O campo 'Aprovador' deste arquivo está em branco, sem nenhum nome da Sra. Voss. Estou perguntando sobre o campo 'Representante'."
+        },
+        {
+          "answer": "CLARA VOSS",
+          "reply": "O campo 'Aprovador' deste arquivo está em branco, sem nenhum nome da Sra. Voss. Estou perguntando sobre o campo 'Representante'."
+        },
+        {
+          "answer": "Maya",
+          "reply": "Maya só deixou uma observação no final do arquivo. Estou perguntando sobre o campo 'Representante'."
+        },
+        {
+          "answer": "Maya Delgado",
+          "reply": "Maya só deixou uma observação no final do arquivo. Estou perguntando sobre o campo 'Representante'."
+        },
+        {
+          "answer": "Delgado",
+          "reply": "Maya só deixou uma observação no final do arquivo. Estou perguntando sobre o campo 'Representante'."
+        },
+        {
+          "answer": "Sra. Delgado",
+          "reply": "Maya só deixou uma observação no final do arquivo. Estou perguntando sobre o campo 'Representante'."
+        },
+        {
+          "answer": "M. Delgado",
+          "reply": "Maya só deixou uma observação no final do arquivo. Estou perguntando sobre o campo 'Representante'."
+        },
+        {
+          "answer": "Maya D",
+          "reply": "Maya só deixou uma observação no final do arquivo. Estou perguntando sobre o campo 'Representante'."
+        },
+        {
+          "answer": "Cross Canal Trading",
+          "reply": "Esse é o nome da conta que recebeu o dinheiro. Preciso do nome da pessoa no campo 'Representante'."
+        },
+        {
+          "answer": "Cross Canal",
+          "reply": "Esse é o nome da conta que recebeu o dinheiro. Preciso do nome da pessoa no campo 'Representante'."
+        },
+        {
+          "answer": "CROSS CANAL TRADING",
+          "reply": "Esse é o nome da conta que recebeu o dinheiro. Preciso do nome da pessoa no campo 'Representante'."
+        },
+        {
+          "answer": "Cross Canal Cooperative Group",
+          "reply": "Esse é o nome da conta que recebeu o dinheiro. Preciso do nome da pessoa no campo 'Representante'."
+        },
+        {
+          "answer": "Cross Canal Coop",
+          "reply": "Esse é o nome da conta que recebeu o dinheiro. Preciso do nome da pessoa no campo 'Representante'."
+        },
+        {
+          "answer": "Cross Canal Coop.",
+          "reply": "Esse é o nome da conta que recebeu o dinheiro. Preciso do nome da pessoa no campo 'Representante'."
+        },
+        {
+          "answer": "Shaw",
+          "reply": "Shaw é o sobrenome de duas pessoas neste celular. Preciso do nome completo no campo 'Representante'."
+        },
+        {
+          "answer": "Sr. Shaw",
+          "reply": "Shaw é o sobrenome de duas pessoas neste celular. Preciso do nome completo no campo 'Representante'."
+        },
+        {
+          "answer": "Senhor Shaw",
+          "reply": "Shaw é o sobrenome de duas pessoas neste celular. Preciso do nome completo no campo 'Representante'."
+        }
+      ],
+      "correctReply": "Correto, Victor Shaw, e a conta que recebeu o dinheiro é a Cross Canal Trading. Esse nome não é novidade neste celular; a papelada só mostra para onde o dinheiro foi, não quem estava na cabine de pesagem na noite de 16 de outubro.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Vídeo: câmera da cabine de pesagem, 16 de outubro"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Arquivos apareceu, mas ainda está trancado. A nota 'Códigos e senhas' diz que a senha é uma data de dia de memória; essa data está no Calendário.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "A nota diz: quatro dígitos, dia de memória do papai, mês antes do dia. O calendário de novembro tem o evento 'Dia de memória do papai'. Abra Arquivos com esses quatro dígitos e leia o arquivo 'Profile_NCC-0117.pdf'.",
+          "appId": "files",
+          "itemId": "d1"
+        },
+        {
+          "level": 3,
+          "text": "O dia de memória do papai é 8 de novembro, então a senha é 1108. No arquivo, o campo 'Representante' lista uma pessoa com sobrenome Shaw e nome começando com V.",
+          "appId": "files",
+          "itemId": "d1"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "context": "Na tarde de domingo, 18 de outubro, Nora copiou dois vídeos de câmera no posto da guarda. O primeiro acabou de aparecer em Fotos: a câmera da cabine de pesagem, no exato minuto em que a ficha 4367 foi criada. A ficha registra a pesagem 1 como 14.620 kg.",
+      "prompt": "No vídeo da câmera da cabine de pesagem, que número de quilos o painel do indicador da balança mostra aceso?",
+      "accepted": [
+        "20 kg",
+        "20kg",
+        "20",
+        "20 quilos",
+        "20 quilogramas",
+        "20 kgs",
+        "20 quilo",
+        "vinte kg",
+        "vinte quilos",
+        "vinte quilogramas",
+        "vinte",
+        "020",
+        "0020",
+        "00020",
+        "00020 kg",
+        "20 k",
+        "número 20",
+        "o número 20",
+        "20,0 kg",
+        "20 kilos",
+        "20 kilograms",
+        "20 kilo",
+        "20 kilogram",
+        "twenty kg",
+        "twenty kilos",
+        "twenty kilograms",
+        "twenty",
+        "number 20",
+        "the number 20",
+        "20 kg only",
+        "20.0 kg"
+      ],
+      "nearMisses": [
+        {
+          "answer": "0",
+          "reply": "Perto, mas o painel não mostra 0. Assista de novo a partir do terceiro segundo, quando o painel acende."
+        },
+        {
+          "answer": "0 kg",
+          "reply": "Perto, mas o painel não mostra 0. Assista de novo a partir do terceiro segundo, quando o painel acende."
+        },
+        {
+          "answer": "0kg",
+          "reply": "Perto, mas o painel não mostra 0. Assista de novo a partir do terceiro segundo, quando o painel acende."
+        },
+        {
+          "answer": "zero",
+          "reply": "Perto, mas o painel não mostra 0. Assista de novo a partir do terceiro segundo, quando o painel acende."
+        },
+        {
+          "answer": "zero kg",
+          "reply": "Perto, mas o painel não mostra 0. Assista de novo a partir do terceiro segundo, quando o painel acende."
+        },
+        {
+          "answer": "número 0",
+          "reply": "Perto, mas o painel não mostra 0. Assista de novo a partir do terceiro segundo, quando o painel acende."
+        },
+        {
+          "answer": "0 quilos",
+          "reply": "Perto, mas o painel não mostra 0. Assista de novo a partir do terceiro segundo, quando o painel acende."
+        },
+        {
+          "answer": "0 quilogramas",
+          "reply": "Perto, mas o painel não mostra 0. Assista de novo a partir do terceiro segundo, quando o painel acende."
+        },
+        {
+          "answer": "nada",
+          "reply": "Perto, mas o painel não mostra 0. Assista de novo a partir do terceiro segundo, quando o painel acende."
+        },
+        {
+          "answer": "14,620",
+          "reply": "14.620 kg é o valor impresso na ficha. Estou perguntando o número que a câmera captou no painel."
+        },
+        {
+          "answer": "14620",
+          "reply": "14.620 kg é o valor impresso na ficha. Estou perguntando o número que a câmera captou no painel."
+        },
+        {
+          "answer": "14620 kg",
+          "reply": "14.620 kg é o valor impresso na ficha. Estou perguntando o número que a câmera captou no painel."
+        },
+        {
+          "answer": "14.620 kg",
+          "reply": "14.620 kg é o valor impresso na ficha. Estou perguntando o número que a câmera captou no painel."
+        },
+        {
+          "answer": "14620kg",
+          "reply": "14.620 kg é o valor impresso na ficha. Estou perguntando o número que a câmera captou no painel."
+        },
+        {
+          "answer": "14.620kg",
+          "reply": "14.620 kg é o valor impresso na ficha. Estou perguntando o número que a câmera captou no painel."
+        },
+        {
+          "answer": "14.620 quilos",
+          "reply": "14.620 kg é o valor impresso na ficha. Estou perguntando o número que a câmera captou no painel."
+        },
+        {
+          "answer": "14620 quilos",
+          "reply": "14.620 kg é o valor impresso na ficha. Estou perguntando o número que a câmera captou no painel."
+        },
+        {
+          "answer": "9,840",
+          "reply": "Esse é um número da ficha. Estou perguntando o número que a câmera captou no painel."
+        },
+        {
+          "answer": "9840",
+          "reply": "Esse é um número da ficha. Estou perguntando o número que a câmera captou no painel."
+        },
+        {
+          "answer": "9840 kg",
+          "reply": "Esse é um número da ficha. Estou perguntando o número que a câmera captou no painel."
+        },
+        {
+          "answer": "9.840 kg",
+          "reply": "Esse é um número da ficha. Estou perguntando o número que a câmera captou no painel."
+        },
+        {
+          "answer": "4,780",
+          "reply": "Esse é um número da ficha. Estou perguntando o número que a câmera captou no painel."
+        },
+        {
+          "answer": "4780",
+          "reply": "Esse é um número da ficha. Estou perguntando o número que a câmera captou no painel."
+        },
+        {
+          "answer": "4780 kg",
+          "reply": "Esse é um número da ficha. Estou perguntando o número que a câmera captou no painel."
+        },
+        {
+          "answer": "4.780 kg",
+          "reply": "Esse é um número da ficha. Estou perguntando o número que a câmera captou no painel."
+        },
+        {
+          "answer": "20:41",
+          "reply": "Esse é o relógio da câmera. Estou perguntando o número vermelho no painel, com 'kg' ao lado."
+        },
+        {
+          "answer": "20h41",
+          "reply": "Esse é o relógio da câmera. Estou perguntando o número vermelho no painel, com 'kg' ao lado."
+        },
+        {
+          "answer": "2041",
+          "reply": "Esse é o relógio da câmera. Estou perguntando o número vermelho no painel, com 'kg' ao lado."
+        },
+        {
+          "answer": "20:41",
+          "reply": "Esse é o relógio da câmera. Estou perguntando o número vermelho no painel, com 'kg' ao lado."
+        },
+        {
+          "answer": "2041",
+          "reply": "Esse é o relógio da câmera. Estou perguntando o número vermelho no painel, com 'kg' ao lado."
+        },
+        {
+          "answer": "8:41",
+          "reply": "Esse é o relógio da câmera. Estou perguntando o número vermelho no painel, com 'kg' ao lado."
+        },
+        {
+          "answer": "841",
+          "reply": "Esse é o relógio da câmera. Estou perguntando o número vermelho no painel, com 'kg' ao lado."
+        },
+        {
+          "answer": "20.41",
+          "reply": "Esse é o relógio da câmera. Estou perguntando o número vermelho no painel, com 'kg' ao lado."
+        },
+        {
+          "answer": "às 20:41",
+          "reply": "Esse é o relógio da câmera. Estou perguntando o número vermelho no painel, com 'kg' ao lado."
+        },
+        {
+          "answer": "8:41 da noite",
+          "reply": "Esse é o relógio da câmera. Estou perguntando o número vermelho no painel, com 'kg' ao lado."
+        },
+        {
+          "answer": "20:40",
+          "reply": "Esse é o relógio da câmera. Estou perguntando o número vermelho no painel, com 'kg' ao lado."
+        },
+        {
+          "answer": "20h40",
+          "reply": "Esse é o relógio da câmera. Estou perguntando o número vermelho no painel, com 'kg' ao lado."
+        },
+        {
+          "answer": "2040",
+          "reply": "Esse é o relógio da câmera. Estou perguntando o número vermelho no painel, com 'kg' ao lado."
+        },
+        {
+          "answer": "20:40",
+          "reply": "Esse é o relógio da câmera. Estou perguntando o número vermelho no painel, com 'kg' ao lado."
+        },
+        {
+          "answer": "2040",
+          "reply": "Esse é o relógio da câmera. Estou perguntando o número vermelho no painel, com 'kg' ao lado."
+        },
+        {
+          "answer": "8:40",
+          "reply": "Esse é o relógio da câmera. Estou perguntando o número vermelho no painel, com 'kg' ao lado."
+        },
+        {
+          "answer": "840",
+          "reply": "Esse é o relógio da câmera. Estou perguntando o número vermelho no painel, com 'kg' ao lado."
+        },
+        {
+          "answer": "20.40",
+          "reply": "Esse é o relógio da câmera. Estou perguntando o número vermelho no painel, com 'kg' ao lado."
+        },
+        {
+          "answer": "às 20:40",
+          "reply": "Esse é o relógio da câmera. Estou perguntando o número vermelho no painel, com 'kg' ao lado."
+        },
+        {
+          "answer": "8:40 da noite",
+          "reply": "Esse é o relógio da câmera. Estou perguntando o número vermelho no painel, com 'kg' ao lado."
+        }
+      ],
+      "correctReply": "Correto, 20 kg numa balança sem nenhum caminhão em cima, enquanto a ficha diz 14.620 kg. O vídeo mostra uma pessoa de capuz indo de uma moto até a máquina de pesagem e se sentando; não mostra o rosto de ninguém nem de quem é a moto.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v02",
+            "label": "Vídeo: câmera do portão principal, 16 de outubro"
+          },
+          {
+            "id": "photos.p16",
+            "label": "Foto: talão de cartões de estacionamento"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "O vídeo está em Fotos, a entrada de vídeo mais recente.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Reproduza o vídeo 'CAM 03 – cabine de pesagem' e olhe para o painel preto no poste ao lado da balança; nos três primeiros segundos o painel ainda está apagado.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "A partir do terceiro segundo, o painel mostra dois dígitos vermelhos seguidos de 'kg': um número redondo de dezenas, menor que 50.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "O segundo clipe é da câmera do portão principal, onze minutos depois. A última foto que a Nora tirou na guarita é o livro de registro de cartões de estacionamento dos funcionários. Acabei de abrir os dois.",
+      "prompt": "A placa da moto que sai pelo portão às 20:52 está registrada em qual número de cartão de estacionamento?",
+      "accepted": [
+        "31",
+        "cartão 31",
+        "cartão número 31",
+        "número 31",
+        "nº 31",
+        "n 31",
+        "cartão nº 31",
+        "cartão de estacionamento 31",
+        "cartão de estacionamento número 31",
+        "trinta e um",
+        "card 31",
+        "card number 31",
+        "number 31",
+        "no 31",
+        "no. 31",
+        "card no 31",
+        "card no. 31",
+        "parking card 31",
+        "parking card number 31",
+        "card #31",
+        "#31",
+        "thirty-one",
+        "thirty one",
+        "card thirty-one",
+        "card thirty one",
+        "line 31",
+        "card31",
+        "31 Vivian Shaw",
+        "card 31 Vivian Shaw",
+        "card 31 Vivian",
+        "card 31 is Vivian Shaw",
+        "31 Vivian",
+        "31 accounting",
+        "card 31 accounting",
+        "parking card no. 31"
+      ],
+      "nearMisses": [
+        {
+          "answer": "18",
+          "reply": "O cartão 18 é a placa 6KXT 428, mesma série, mas os três últimos dígitos são diferentes. Releia a placa no clipe quando a moto para na cancela."
+        },
+        {
+          "answer": "cartão 18",
+          "reply": "O cartão 18 é a placa 6KXT 428, mesma série, mas os três últimos dígitos são diferentes. Releia a placa no clipe quando a moto para na cancela."
+        },
+        {
+          "answer": "número 18",
+          "reply": "O cartão 18 é a placa 6KXT 428, mesma série, mas os três últimos dígitos são diferentes. Releia a placa no clipe quando a moto para na cancela."
+        },
+        {
+          "answer": "cartão número 18",
+          "reply": "O cartão 18 é a placa 6KXT 428, mesma série, mas os três últimos dígitos são diferentes. Releia a placa no clipe quando a moto para na cancela."
+        },
+        {
+          "answer": "nº 18",
+          "reply": "O cartão 18 é a placa 6KXT 428, mesma série, mas os três últimos dígitos são diferentes. Releia a placa no clipe quando a moto para na cancela."
+        },
+        {
+          "answer": "cartão nº 18",
+          "reply": "O cartão 18 é a placa 6KXT 428, mesma série, mas os três últimos dígitos são diferentes. Releia a placa no clipe quando a moto para na cancela."
+        },
+        {
+          "answer": "dezoito",
+          "reply": "O cartão 18 é a placa 6KXT 428, mesma série, mas os três últimos dígitos são diferentes. Releia a placa no clipe quando a moto para na cancela."
+        },
+        {
+          "answer": "6KXT 482",
+          "reply": "Essa é a placa do clipe, certo. Agora encontre essa placa no livro de registro e me diga o número do cartão."
+        },
+        {
+          "answer": "6KXT482",
+          "reply": "Essa é a placa do clipe, certo. Agora encontre essa placa no livro de registro e me diga o número do cartão."
+        },
+        {
+          "answer": "6KXT-482",
+          "reply": "Essa é a placa do clipe, certo. Agora encontre essa placa no livro de registro e me diga o número do cartão."
+        },
+        {
+          "answer": "6kxt 482",
+          "reply": "Essa é a placa do clipe, certo. Agora encontre essa placa no livro de registro e me diga o número do cartão."
+        },
+        {
+          "answer": "placa 6KXT 482",
+          "reply": "Essa é a placa do clipe, certo. Agora encontre essa placa no livro de registro e me diga o número do cartão."
+        },
+        {
+          "answer": "482",
+          "reply": "Essa é a placa do clipe, certo. Agora encontre essa placa no livro de registro e me diga o número do cartão."
+        },
+        {
+          "answer": "6KXT",
+          "reply": "Essa é a placa do clipe, certo. Agora encontre essa placa no livro de registro e me diga o número do cartão."
+        },
+        {
+          "answer": "07",
+          "reply": "O cartão 07 é a moto da Nora, placa 6HJM 207. A placa do clipe tem outro número."
+        },
+        {
+          "answer": "7",
+          "reply": "O cartão 07 é a moto da Nora, placa 6HJM 207. A placa do clipe tem outro número."
+        },
+        {
+          "answer": "cartão 07",
+          "reply": "O cartão 07 é a moto da Nora, placa 6HJM 207. A placa do clipe tem outro número."
+        },
+        {
+          "answer": "cartão 7",
+          "reply": "O cartão 07 é a moto da Nora, placa 6HJM 207. A placa do clipe tem outro número."
+        },
+        {
+          "answer": "cartão número 7",
+          "reply": "O cartão 07 é a moto da Nora, placa 6HJM 207. A placa do clipe tem outro número."
+        },
+        {
+          "answer": "nº 7",
+          "reply": "O cartão 07 é a moto da Nora, placa 6HJM 207. A placa do clipe tem outro número."
+        },
+        {
+          "answer": "sete",
+          "reply": "O cartão 07 é a moto da Nora, placa 6HJM 207. A placa do clipe tem outro número."
+        },
+        {
+          "answer": "12",
+          "reply": "O cartão 12 é a moto do Sr. Crane, placa 6FRP 118. A placa do clipe tem outro número."
+        },
+        {
+          "answer": "cartão 12",
+          "reply": "O cartão 12 é a moto do Sr. Crane, placa 6FRP 118. A placa do clipe tem outro número."
+        },
+        {
+          "answer": "cartão número 12",
+          "reply": "O cartão 12 é a moto do Sr. Crane, placa 6FRP 118. A placa do clipe tem outro número."
+        },
+        {
+          "answer": "nº 12",
+          "reply": "O cartão 12 é a moto do Sr. Crane, placa 6FRP 118. A placa do clipe tem outro número."
+        },
+        {
+          "answer": "doze",
+          "reply": "O cartão 12 é a moto do Sr. Crane, placa 6FRP 118. A placa do clipe tem outro número."
+        },
+        {
+          "answer": "02",
+          "reply": "Esse cartão é de um carro. O clipe mostra uma moto."
+        },
+        {
+          "answer": "2",
+          "reply": "Esse cartão é de um carro. O clipe mostra uma moto."
+        },
+        {
+          "answer": "cartão 02",
+          "reply": "Esse cartão é de um carro. O clipe mostra uma moto."
+        },
+        {
+          "answer": "cartão 2",
+          "reply": "Esse cartão é de um carro. O clipe mostra uma moto."
+        },
+        {
+          "answer": "cartão número 2",
+          "reply": "Esse cartão é de um carro. O clipe mostra uma moto."
+        },
+        {
+          "answer": "34",
+          "reply": "Esse cartão é de um carro. O clipe mostra uma moto."
+        },
+        {
+          "answer": "cartão 34",
+          "reply": "Esse cartão é de um carro. O clipe mostra uma moto."
+        },
+        {
+          "answer": "cartão número 34",
+          "reply": "Esse cartão é de um carro. O clipe mostra uma moto."
+        },
+        {
+          "answer": "nº 34",
+          "reply": "Esse cartão é de um carro. O clipe mostra uma moto."
+        },
+        {
+          "answer": "26",
+          "reply": "A placa desse cartão não confere. Compare caractere por caractere com a placa do clipe."
+        },
+        {
+          "answer": "cartão 26",
+          "reply": "A placa desse cartão não confere. Compare caractere por caractere com a placa do clipe."
+        },
+        {
+          "answer": "cartão número 26",
+          "reply": "A placa desse cartão não confere. Compare caractere por caractere com a placa do clipe."
+        },
+        {
+          "answer": "29",
+          "reply": "A placa desse cartão não confere. Compare caractere por caractere com a placa do clipe."
+        },
+        {
+          "answer": "cartão 29",
+          "reply": "A placa desse cartão não confere. Compare caractere por caractere com a placa do clipe."
+        },
+        {
+          "answer": "cartão número 29",
+          "reply": "A placa desse cartão não confere. Compare caractere por caractere com a placa do clipe."
+        },
+        {
+          "answer": "Vivian",
+          "reply": "Não pedi um nome. Me diga o número do cartão que está no início dessa linha."
+        },
+        {
+          "answer": "Vivian Shaw",
+          "reply": "Não pedi um nome. Me diga o número do cartão que está no início dessa linha."
+        },
+        {
+          "answer": "Sra. Shaw",
+          "reply": "Não pedi um nome. Me diga o número do cartão que está no início dessa linha."
+        },
+        {
+          "answer": "Sra Shaw",
+          "reply": "Não pedi um nome. Me diga o número do cartão que está no início dessa linha."
+        },
+        {
+          "answer": "VIVIAN SHAW",
+          "reply": "Não pedi um nome. Me diga o número do cartão que está no início dessa linha."
+        }
+      ],
+      "correctReply": "Correto, cartão número 31. O nome do titular está bem ali naquela linha; não vou lê-lo para você. Antes de responder à última pergunta, dê outra olhada no que foi colocado no assento da moto no clipe da cabine de pesagem.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Em Fotos há um novo clipe e uma foto de uma página pautada de um livro de registro.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Reproduza o clipe 'CAM 01 – portão principal', leia a placa de duas linhas quando a moto para na cancela e depois abra a foto 'Livro de registro de cartões de estacionamento' e examine a coluna 'Placa'.",
+          "appId": "photos",
+          "itemId": "v02"
+        },
+        {
+          "level": 3,
+          "text": "A placa do clipe é 6KXT 482. No livro, essa placa está na sétima linha, com um número de cartão maior que 30 e menor que 34.",
+          "appId": "photos",
+          "itemId": "p16"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Isso não confere com o que tenho aqui. Confira de novo, por favor.",
+    "Não. Releia a pergunta; preciso de apenas um dado exato.",
+    "Não consigo usar essa resposta. Tente conferir de novo a fonte que você acabou de abrir.",
+    "Não é isso. Se estiver travado, toque em uma dica; elas não contam contra você."
+  ],
+  "finalePrompt": "Já tenho tudo de que preciso para sexta de manhã. Antes de redigir a petição: entre as quatro pessoas abaixo, quem criou as seis notas de pesagem usando a conta da Nora?",
+  "phone": {
+    "ownerName": "Nora Whitfield",
+    "clock": "23:40",
+    "today": "2026-10-20",
+    "wallpaperColor": "#27455C",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#C9B58F",
+        "symbol": "cat.fill",
+        "caption": "Tabby vigiando o armazém",
+        "imageFile": "p01.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 10,
+        "markedDays": [
+          5,
+          16,
+          20,
+          21,
+          22
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Mensagens",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "Nada aqui ainda.",
+        "placeholderCaption": "O advogado Merrick ainda não abriu esta seção.",
+        "badgeCount": 1
+      },
+      {
+        "id": "photos",
+        "name": "Fotos",
+        "symbol": "photo.on.rectangle.angled",
+        "color": "#FF9F0A",
+        "unlockedAtStart": true,
+        "emptyMessage": "Nada aqui ainda.",
+        "placeholderCaption": "O advogado Merrick ainda não abriu esta seção.",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "E-mail",
+        "symbol": "envelope.fill",
+        "color": "#0A84FF",
+        "unlockedAtStart": true,
+        "emptyMessage": "Nada aqui ainda.",
+        "placeholderCaption": "O advogado Merrick ainda não abriu esta seção.",
+        "badgeCount": 1
+      },
+      {
+        "id": "notes",
+        "name": "Notas",
+        "symbol": "note.text",
+        "color": "#FFD60A",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nada aqui ainda.",
+        "placeholderCaption": "O advogado Merrick ainda não abriu esta seção.",
+        "badgeCount": 0
+      },
+      {
+        "id": "bank",
+        "name": "Banco",
+        "symbol": "building.columns.fill",
+        "color": "#0B6E4F",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nada aqui ainda.",
+        "placeholderCaption": "O advogado Merrick ainda não abriu esta seção.",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Gravador de Voz",
+        "symbol": "waveform",
+        "color": "#FF453A",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nada aqui ainda.",
+        "placeholderCaption": "O advogado Merrick ainda não abriu esta seção.",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "Calendário",
+        "symbol": "calendar",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nada aqui ainda.",
+        "placeholderCaption": "O advogado Merrick ainda não abriu esta seção.",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "Arquivos",
+        "symbol": "folder.fill",
+        "color": "#5E5CE6",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nada aqui ainda.",
+        "placeholderCaption": "O advogado Merrick ainda não abriu esta seção.",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c_mom",
+      "name": "Mãe",
+      "color": "#C2185B",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-09-28T19:05",
+          "text": "nora querida os remédios de pressão da mamãe só dão para mais duas semanas ok querida"
+        },
+        {
+          "from": "me",
+          "time": "2026-09-28T19:08",
+          "text": "Sim, anotei no papel. Assim que eu receber eu compro, não vou deixar a senhora ficar nem um dia sem, Mãe."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-03T08:15",
+          "text": "o Roy Pruitt encomendou mais 5 quilos de truta defumada. disse que já mandou o dinheiro pra você"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-03T08:20",
+          "text": "Sim, ele me mandou $400, Mãe. Vou para casa no domingo e entrego para a senhora."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-04T17:40",
+          "text": "você já voltou pro seu quarto. o telhado da cozinha está pingando de novo então estou usando uma bacia"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-04T17:52",
+          "text": "Cheguei, Mãe. Aguente até o fim do mês que terei o suficiente para contratar o Tio Dale para refazer o telhado inteiro, sem mais remendos."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-11T20:55",
+          "text": "liguei mas não consegui falar com você. você trabalha até tão tarde"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-11T21:20",
+          "text": "Acabei de sair do turno. Nesta temporada eu só saio da cabine às 9 horas, Mãe."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-17T21:40",
+          "text": "A senhora já dormiu, Mãe? Uma pergunta: se alguém transferir dinheiro para nós por engano, a gente devolve na hora, certo?"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-17T21:44",
+          "text": "devolve na hora querida. dinheiro que não é nosso dentro de casa não deixa dormir em paz"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-20T23:10",
+          "text": "nora por que o ben disse que você é suspeita. me ligue"
+        }
+      ]
+    },
+    {
+      "id": "c_ben",
+      "name": "Ben",
+      "color": "#1565C0",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-09-30T12:15",
+          "text": "mana a escola anunciou a data da formatura, 5 de dezembro. você e a mãe podem subir"
+        },
+        {
+          "from": "me",
+          "time": "2026-09-30T12:40",
+          "text": "Claro. Vou pedir licença com um mês de antecedência. Vou mandar fazer um vestido para a Mãe."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-06T22:05",
+          "text": "o tablet velho que você me deu, ainda uso para fazer backup do seu celular toda noite. se trocar de senha me avisa"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-06T22:11",
+          "text": "É, continue assim. Se eu deixar meu celular cair na balança rodoviária, pelo menos terei de onde recuperar."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-13T22:02",
+          "text": "Ben, o backup guarda as coisas que eu bloqueei em Arquivos?"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-13T22:04",
+          "text": "guarda tudo mana, mas pra abrir precisa da sua senha. por quê"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-13T22:06",
+          "text": "Nada. Só estou guardando uns papéis do trabalho."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-20T22:30",
+          "text": "Amanhã tenho que ir à polícia de Redmill às 8. Não conte para a Mãe ainda."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-20T22:33",
+          "text": "mana!! o que está acontecendo. estou pegando um ônibus para casa agora"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-20T22:44",
+          "text": "Eu não fiz isso. Todos os meus documentos estão neste celular."
+        }
+      ]
+    },
+    {
+      "id": "c_group",
+      "name": "Almoço do Turno 12:00 🥪",
+      "color": "#EF6C00",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-10-01T11:40",
+          "text": "Maya: Hoje tem sopa de mariscos no refeitório, pessoal. Desçam logo antes que acabe."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-01T11:42",
+          "text": "Vivian: Guarda uma porção para mim e uma para a pequena Nora, Maya 💛"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-01T11:45",
+          "text": "Já desço assim que terminar de pesar este caminhão."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-05T12:10",
+          "text": "Travis: Oi, moças, dia de pagamento, hoje o chá gelado de limão é por minha conta 🧋"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-05T12:12",
+          "text": "Maya: Vai pagar mesmo ou vai pagar e depois pedir emprestado de volta no fim do mês?"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-09T17:20",
+          "text": "Vivian: Nesta temporada, às segundas, quartas e sextas o setor de contabilidade fica até tarde fechando as contas a pagar, até a noite. Quem for para casa tarde, passe aqui para comer bolo."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-09T17:24",
+          "text": "Maya: A Sra. Voss vai fazer o escritório inteiro ficar? Bom, aguentem firme, folga compensatória depois da temporada."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-14T12:02",
+          "text": "Travis: Nesta sexta o time da balança joga contra o time do armazém, 19:30 no campo da cidade. Maya, venha torcer por nós."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-14T12:05",
+          "text": "Maya: Eu vou. Se perderem, vocês pagam as bebidas."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-16T17:28",
+          "text": "Vivian: Vou sair primeiro, pessoal, o pequeno Max está com febre desde o meio-dia 😢"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-16T17:30",
+          "text": "Maya: Pode ir. Só a Sra. Voss vai ficar para fechar os livros."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-16T17:33",
+          "text": "Chegue bem em casa. Dê um beijo no pequeno Max por mim."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-16T20:46",
+          "text": "Maya: O Travis perdeu o pênalti, pessoal 😂 o time do armazém está ganhando de 3 a 1."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-16T21:08",
+          "text": "Acabei de sair do turno. Quem ganhou?"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-16T21:35",
+          "text": "Maya: Perdemos por 2 a 4. O Travis vai pagar as bebidas de todo o time."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-19T08:05",
+          "text": "Maya: Hoje de manhã tem inventário surpresa de todo o armazém, vocês sabiam?"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-19T08:09",
+          "text": "Travis: Sim, vi a porta do armazém trancada desde as 6 da manhã."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-20T11:20",
+          "text": "Travis: Nora, você está bem? Ouvi alguma coisa sobre você vinda da diretoria."
+        }
+      ]
+    },
+    {
+      "id": "c_crane",
+      "name": "Sr. Crane (chefe da estação)",
+      "color": "#455A64",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-09-25T19:10",
+          "text": "Nora. Me empresta $600 até o dia do pagamento. Estou apertado com a mensalidade escolar das crianças."
+        },
+        {
+          "from": "me",
+          "time": "2026-09-25T19:14",
+          "text": "Sim, transfiro agora mesmo."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-02T06:10",
+          "text": "Nesta temporada você pesa o turno da tarde até o fim do mês. O Travis fica com as manhãs. Apenas siga a escala de turnos na cabine."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-02T06:15",
+          "text": "Sim."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-08T21:12",
+          "text": "Sr. Crane, ontem vi que o total de notas na máquina era maior que os caminhões de que me lembro. O senhor poderia dar uma olhada amanhã?"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-08T21:30",
+          "text": "Você lembra errado. A máquina não erra."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-12T21:25",
+          "text": "Esta noite anotei cada caminhão no meu caderno. A máquina ainda tem uma nota a mais."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-12T21:40",
+          "text": "Quem mandou você manter um caderno particular. Conversamos amanhã. Não mande essas coisas por mensagem."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-13T18:02",
+          "text": "Eu já disse esta tarde. Largue esse caderno. Pare de perguntar aos guardas."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-14T07:15",
+          "text": "Você fica com a chave do armário das notas até o fim da semana."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-14T07:20",
+          "text": "Sim."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-20T12:30",
+          "text": "Fiquei sabendo. Não disse nada ao diretor sobre você."
+        }
+      ]
+    },
+    {
+      "id": "c_vivian",
+      "name": "Vivian 💛",
+      "color": "#F9A825",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-09-06T10:02",
+          "text": "Querida, comprei uma caixa de chá de ginseng para sua mãe, $60. Por favor, transfira para a conta do meu irmão mais velho, meu cartão está bloqueado."
+        },
+        {
+          "from": "me",
+          "time": "2026-09-06T10:05",
+          "text": "Sim, transfiro agora mesmo. Obrigada."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-05T12:30",
+          "text": "Dia de pagamento, querida. Este mês estou calculando o bônus da temporada de colheita, a balança deve receber o maior 😘"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-05T12:33",
+          "text": "É mesmo? Estou juntando dinheiro para refazer o telhado da casa da minha mãe."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-05T12:34",
+          "text": "Eu sei. Aguente firme, querida."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T19:40",
+          "text": "O pequeno Max fica pedindo para a 'Tia Nora' levá-lo para ver os caminhões 🥰 Venha almoçar assado no domingo qualquer dia."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-10T19:48",
+          "text": "Ai, que fofo. Eu vou depois que a temporada acabar."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-15T15:10",
+          "text": "A Sra. Voss mandou e-mail pedindo números de conta para o pagamento do bônus, você já respondeu?"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-15T15:22",
+          "text": "Sim, já enviei."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-17T10:12",
+          "text": "Você está livre no almoço? Tenho uma coisa na estação que quero perguntar a você em particular, estou muito confusa."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-17T10:15",
+          "text": "Livre, querida. 12:00 no refeitório, na mesa do canto 💛"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-17T21:14",
+          "text": "Está dormindo? Posso ligar um pouquinho? É urgente."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-17T21:16",
+          "text": "Me ligue, querida."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-17T21:52",
+          "text": "Lembre do que eu disse. Vou investigar na segunda. Não faça nada agora, vá dormir, querida 💛"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-20T12:05",
+          "text": "Fiquei sabendo do que aconteceu. Estou tão chocada. Me avise se precisar de alguma coisa."
+        }
+      ]
+    },
+    {
+      "id": "c_pruitt",
+      "name": "Sr. Pruitt",
+      "color": "#6D4C41",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-10-03T07:50",
+          "text": "Oi, menina. Mandei $400, tá? Diga à sua mãe para deixar o peixe defumado um pouco salgado."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-03T07:58",
+          "text": "Sim, recebi, Roy. Falo com a Mãe quando chegar em casa no domingo."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-05T18:20",
+          "text": "Meu caminhão vai chegar tarde hoje, provavelmente perto das 7. Seja flexível e espere pela minha última viagem, tá?"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-05T18:22",
+          "text": "Claro, ainda estou pesando até as 9."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-12T18:50",
+          "text": "Meu caminhão 3RPT 208 chegou ao portão."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-12T18:52",
+          "text": "Certo, traga direto para a balança."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-13T09:10",
+          "text": "Roy, quantas viagens seu caminhão fez ao moinho ontem?"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-13T09:25",
+          "text": "Só uma viagem. Tenho um caminhão, como poderia fazer duas viagens? Por quê?"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-13T09:27",
+          "text": "Só conferindo o livro-caixa."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-16T18:20",
+          "text": "Terminei cedo hoje. O caminhão já voltou para o pátio, amanhã vou a um casamento da família."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-19T15:00",
+          "text": "Oi, filha, por que o moinho não para de me ligar perguntando a placa do meu caminhão? Não vendi nenhum grão a mais."
+        }
+      ]
+    },
+    {
+      "id": "c_travis",
+      "name": "Travis (turno da manhã)",
+      "color": "#00897B",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-10-02T05:20",
+          "text": "Mana, esqueci a senha da balança de novo 😭 me empresta seu login por enquanto"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-02T05:31",
+          "text": "O papel amarelo colado na parte de baixo da tela. Da próxima vez peça ao Sr. Crane para emitir a senha de novo."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-07T13:05",
+          "text": "Estou passando o turno. Deixei a máquina no seu login, não precisa entrar de novo."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-07T13:06",
+          "text": "Sim, pode deixar."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T16:45",
+          "text": "Mana, acabei de comprar uma moto nova, parcelada em 2 anos 😎 amanhã vou trocar meu cartão de estacionamento."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-15T13:02",
+          "text": "Mana, alguém tirou o papel amarelo. Mas não tem problema, a máquina nunca é desligada mesmo."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-18T09:10",
+          "text": "Travis, até que horas foi seu jogo de futebol na sexta à noite?"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-18T09:14",
+          "text": "Só acabou às 21:30, mana. Por quê?"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-18T09:15",
+          "text": "Só perguntando."
+        }
+      ]
+    },
+    {
+      "id": "c_hank",
+      "name": "Tio Hank, o guarda",
+      "color": "#5D4037",
+      "unread": false,
+      "messages": [
+        {
+          "from": "me",
+          "time": "2026-10-17T22:20",
+          "text": "Tio Hank, tenho uma pergunta. Na sexta à noite, depois das 20:00, algum caminhão entrou pelo portão?"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-18T06:40",
+          "text": "Conferi o registro, querida. Estou te enviando a página da sexta à noite."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-18T06:42",
+          "imageFile": "chat01.jpg"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-18T06:43",
+          "text": "Cada caminhão que passa pelo portão, eu anoto a hora de entrada e de saída. As motos dos funcionários passam o cartão de estacionamento, essas eu não registro."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-18T06:50",
+          "text": "Obrigada, tio. As gravações da câmera do portão e da câmera da cabine de pesagem daquela noite ainda estão guardadas?"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-18T06:58",
+          "text": "Estão. O gravador guarda trinta dias. Entro de serviço às três da tarde, passe na guarita e copie o que quiser."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-18T16:20",
+          "text": "Copiei os dois vídeos, tio. Também vou fotografar o livro dos cartões de estacionamento, tudo bem?"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-18T16:24",
+          "text": "Tudo bem. Não sei o que você está procurando. O que estiver no livro ou no gravador, eu te dou."
+        }
+      ],
+      "availableAfterQuestion": 7
+    }
+  ],
+  "photos": [
+    {
+      "id": "p01",
+      "fileName": "IMG_5102.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-09-27T16:20",
+      "color": "#C9B58F",
+      "symbol": "cat.fill",
+      "caption": "Tabby guardando o armazém",
+      "description": "Ilustração plana: um gato rajado cinza dormindo sobre três sacos de trigo empilhados, o de cima com a inscrição 'HR-18 WHEAT', os dois de baixo com '50 KG'; ao fundo, uma parede de madeira e uma janela.",
+      "location": "Moinho de Grãos de Redmill, Redmill"
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_5110.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2026-09-29T13:10",
+      "color": "#B7C4CA",
+      "symbol": "desktopcomputer",
+      "caption": "Espaço de trabalho desta safra",
+      "description": "Ilustração plana da mesa na cabine de pesagem: uma janela com vista para a balança rodoviária de 80 toneladas; a tela aberta no software WeighMaster 5; um bilhete amarelo colado na parte de baixo da tela com duas linhas escritas à mão, 'NWHITFIELD' e 'Maple1998'; o indicador da balança marcando 0; impressora de tíquetes, teclado, um copo de chá gelado.",
+      "location": "Cabine de pesagem, Moinho de Grãos de Redmill, Redmill"
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_5106.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2026-09-28T19:20",
+      "color": "#8A6A48",
+      "symbol": "cross.case.fill",
+      "caption": "Receita da mãe",
+      "description": "Foto de uma receita médica da Eastgate General Clinic para a Sra. Ruth Whitfield, nascida em 1965, diagnóstico de hipertensão, consulta em 12 de setembro de 2026: Anlodipino 5 mg 30 comprimidos, vitamina B 30 comprimidos; retorno em 22 de outubro de 2026; assinada pelo Dr. Alan Pierce.",
+      "location": "Pensão"
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_5121.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2026-09-30T13:05",
+      "color": "#3F6B55",
+      "symbol": "calendar.badge.clock",
+      "caption": "Calendário novo, afixado na cabine",
+      "description": "Foto da 'Escala de Turnos de Outubro de 2026' do posto de pesagem, afixada no quadro verde. Turno da manhã 5:00–13:00 Travis Boone, pausa para refeição da manhã 9:00–9:20. Turno da tarde 13:00–21:00 Nora Whitfield, pausa para refeição da tarde 20:30–20:50 (compartilhada com a equipe noturna de secagem). Observação: durante a pausa para refeição a balança fica em modo de espera, não é desligada nem desconectada do login; a porta da cabine fica encostada, não trancada. Chefe da estação Walter Crane assinou em 30 de setembro de 2026.",
+      "location": "Cabine de pesagem, Moinho de Grãos de Redmill, Redmill"
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_5188.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2026-10-12T21:04",
+      "color": "#8A6A48",
+      "symbol": "pencil.and.list.clipboard",
+      "caption": "Caderno de hoje à noite",
+      "description": "Foto de uma página de caderno pautado, escrita à mão em tinta azul, título 'Turno da noite 12 de outubro (segunda) – contei eu mesma'. Nove linhas de caminhões com hora, número do tíquete, placa e de quem: 18:04 4207 3FCL 117 Fairview Coop.; 18:21 4208 3HRT 045 Hartley; 18:40 4209 3KTL 390 Kittrell; 18:58 4210 3RPT 208 Roy Pruitt; 19:15 4211 3SUT 072 Sutter; 19:33 4212 3FCL 117 Fairview Coop.; 19:52 4213 3HRT 045 Hartley; 20:11 4214 3KTL 390 Kittrell; uma linha 'pausa para refeição do turno'; 20:56 4216 3SUT 072 Sutter. Final da página: 'Minha contagem total: 9 caminhões'. Nenhuma linha traz o tíquete número 4215.",
+      "location": "Cabine de pesagem, Moinho de Grãos de Redmill, Redmill",
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_5189.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2026-10-12T21:06",
+      "color": "#15171A",
+      "symbol": "list.bullet.rectangle",
+      "caption": "Isto é o que a máquina diz",
+      "description": "Foto da tela da balança, software WeighMaster 5, lista de tíquetes de pesagem de 12 de outubro de 2026 a partir das 18:00, usuário NWHITFIELD. Dez linhas: 4207 18:04 3FCL 117 Fairview Coop. 11,240; 4208 18:21 3HRT 045 Hartley Depot 8,460; 4209 18:40 3KTL 390 Kittrell 12,080; 4210 18:58 3RPT 208 Roy Pruitt 10,320; 4211 19:15 3SUT 072 Sutter 7,940; 4212 19:33 3FCL 117 Fairview Coop. 11,060; 4213 19:52 3HRT 045 Hartley Depot 8,720; 4214 20:11 3KTL 390 Kittrell 12,300; 4215 20:47 3RPT 208 Cross Canal Coop. 9,900; 4216 20:56 3SUT 072 Sutter 8,180. Linha de total: 10 tíquetes, 100,200 kg.",
+      "location": "Cabine de pesagem, Moinho de Grãos de Redmill, Redmill",
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_5126.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2026-10-01T20:15",
+      "color": "#7A5A12",
+      "symbol": "graduationcap.fill",
+      "caption": "Ben se formou!",
+      "description": "Foto de um aviso de cerimônia de formatura do Kestrel Institute of Technology à família do estudante Benjamin Whitfield, Tecnologia da Informação, turma de 2022, formando-se com Distinção; cerimônia às 8:00 do sábado, 5 de dezembro de 2026, no Salão A, cada estudante pode convidar 02 familiares; Kestrel City, 28 de setembro de 2026.",
+      "location": "Pensão"
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_5170.PNG",
+      "imageFile": "p08.jpg",
+      "takenAt": "2026-10-10T21:47",
+      "color": "#0F4C75",
+      "symbol": "cloud.heavyrain.fill",
+      "caption": "A água está subindo de novo",
+      "description": "Captura de tela do app Valley Weather para Redmill, sábado, 10 de outubro, 27 graus, pancadas de chuva à tarde. Gráfico de barras do nível da água da cheia a montante subindo de forma constante de 5 a 30 de outubro; hoje 3,42 m, subindo 6 cm por dia, pico da cheia previsto para o fim de outubro. Alerta: casas de telhado baixo e telhados com goteiras devem ser reforçados antes de 25 de outubro."
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_5098.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2026-09-20T10:30",
+      "color": "#0D4A7A",
+      "symbol": "house.fill",
+      "caption": "Orçamento do tio Dale",
+      "description": "Foto de um orçamento da Dale Harker Roofing para a Sra. Ruth Whitfield, casa em Fernvale: trocar o telhado da cozinha e o telhado da varanda dos fundos, 62 m². Chapas galvanizadas $1,984; terças, parafusos e vedante $776; calhas $280; mão de obra $680; total $3,720; preço válido até o fim de novembro de 2026. Escrito à mão no canto inferior: 'assim que tiver dinheiro suficiente, ligar para o tio Dale!'.",
+      "location": "Mercado da Rua Principal de Redmill"
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_5231.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2026-10-17T13:20",
+      "color": "#7D8790",
+      "symbol": "doc.text.fill",
+      "caption": "Via arquivada do armário de tíquetes",
+      "description": "Foto de um tíquete de pesagem de veículo, Via 2 mantida no posto, da Redmill Grain Co. Tíquete nº 4367, datado de 16 de outubro de 2026, placa 3RPT 208, cliente NCC-0117 Cross Canal Cooperative Group, mercadoria trigo HR-18 fresco. Pesagem 1 (caminhão + carga) 14,620 kg às 20:41; pesagem 2 (caminhão vazio) 4,780 kg às 20:43; peso da mercadoria 9,840 kg. Modo: LANÇAMENTO MANUAL (MAN). Pesador: NWHITFIELD. Os campos de assinatura do motorista e do pesador estão em branco.",
+      "location": "Cabine de pesagem, Moinho de Grãos de Redmill, Redmill",
+      "availableAfterQuestion": 5
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_5224.HEIC",
+      "imageFile": "p11.jpg",
+      "takenAt": "2026-10-16T20:38",
+      "color": "#B8BFC4",
+      "symbol": "fork.knife",
+      "caption": "Refeição do turno, gelada",
+      "description": "Ilustração plana vista de cima de uma bandeja de inox de cinco compartimentos no piso de azulejo do refeitório: purê de batata, carne de porco refogada, verduras, ovo frito, linguiça; um garfo e uma faca e um copo de chá. Ao lado da bandeja está o tíquete 'Ticket de refeição do turno da tarde – 16 de outubro – Porção 14 – Refeitório de Redmill'.",
+      "location": "Refeitório, Moinho de Grãos de Redmill, Redmill",
+      "availableAfterQuestion": 5
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_5140.HEIC",
+      "imageFile": "p12.jpg",
+      "takenAt": "2026-10-04T17:05",
+      "color": "#F6A56B",
+      "symbol": "sailboat.fill",
+      "caption": "Barcaça de grãos de volta a tempo do pôr do sol",
+      "description": "Ilustração plana de um cais à beira do rio à tarde: uma barcaça de madeira carregada de trigo dourado, uma pessoa de chapéu de palha em pé na barcaça, uma esteira transportadora subindo até o moinho, o sol baixo atrás de uma linha de árvores e de um pinheiro.",
+      "location": "Cais do rio de Redmill"
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_5176.PNG",
+      "imageFile": "p13.jpg",
+      "takenAt": "2026-10-11T07:12",
+      "color": "#0B6E4F",
+      "symbol": "banknote.fill",
+      "caption": "Ainda faltam $880",
+      "description": "Captura de tela do app Redmill Federal, meta de poupança 'Telhado da Mãe' vinculada à conta com final 4471: $2,840 poupados de $3,720, 76% alcançado, ainda faltam $880, prazo definido por ela mesma em 25 de outubro de 2026; os últimos três depósitos foram de $400 cada, em 20 de agosto, 20 de setembro e 10 de outubro de 2026."
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_5150.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2026-10-05T13:02",
+      "color": "#3F6B55",
+      "symbol": "tag.fill",
+      "caption": "Novo preço a partir de hoje",
+      "description": "Foto da folha de 'Preços de compra de trigo fresco' do setor de compras, em vigor a partir de 5 de outubro de 2026: HR-18 a $1.500 por tonelada; Golden Prairie 8 a $1.580; Plains 5040 a $1.360; Durum DR-25 a $1.640. Preços na balança do moinho, pagamento por transferência bancária conforme a nota de pesagem em 1 a 2 dias úteis. Assinado Maya Delgado.",
+      "location": "Moinho de Grãos Redmill, Redmill"
+    },
+    {
+      "id": "p15",
+      "fileName": "IMG_5201.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2026-10-14T18:10",
+      "color": "#16233A",
+      "symbol": "soccerball",
+      "caption": "Treino do time da balança",
+      "description": "Ilustração plana de quatro jogadores de costas sob os refletores do campo de futebol, camisas laranja numeradas 4, 9, 7, 1, uma bola à frente; os dizeres 'TIME DA BALANÇA · campo da cidade'.",
+      "location": "Campo de futebol da cidade de Redmill"
+    },
+    {
+      "id": "p16",
+      "fileName": "IMG_5240.HEIC",
+      "imageFile": "p16.jpg",
+      "takenAt": "2026-10-18T16:18",
+      "color": "#8A6A48",
+      "symbol": "parkingsign",
+      "caption": "Livro na guarita",
+      "description": "Foto da página 2 do 'Livro de Registro de Cartões de Estacionamento de Funcionários' de 2026, quatro colunas: número do cartão, nome completo, departamento, placa: 02 Clara Voss, Contabilidade, 9CVS 061; 07 Nora Whitfield, Balança, 6HJM 207; 12 Walter Crane, Balança, 6FRP 118; 18 Travis Boone, Balança, 6KXT 428; 26 Maya Delgado, Compras, 6BLQ 305; 29 Henry Kowalski, Segurança, 6GZD 090; 31 Vivian Shaw, Contabilidade, 6KXT 482; 34 Gerald Aldridge, Diretoria, 9DRB 100. Observação: os cartões 02 e 34 são carros, os demais são motos.",
+      "location": "Guarita, Moinho de Grãos Redmill, Redmill",
+      "availableAfterQuestion": 10
+    },
+    {
+      "id": "p17",
+      "fileName": "IMG_5246.HEIC",
+      "imageFile": "p17.jpg",
+      "takenAt": "2026-10-19T22:15",
+      "color": "#8A6A48",
+      "symbol": "list.bullet",
+      "caption": "Quatro itens restantes",
+      "description": "Foto do verso de uma nota de pesagem antiga, escrita à mão com caneta azul, título 'Comprar para a Mãe'. Seis linhas: 1. Remédio para pressão – 2 caixas (riscado); 2. Óleo medicinal (riscado); 3. Meias de compressão; 4. Pilhas para o aparelho de pressão; 5. Leite com baixo teor de açúcar; 6. Armação nova para os óculos de leitura.",
+      "location": "Pensão"
+    }
+  ],
+  "videos": [
+    {
+      "id": "v01",
+      "fileName": "CAM03_20261016_2040.MP4",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2026-10-16T20:40",
+      "durationSec": 8,
+      "location": "Cabine de pesagem, Moinho de Grãos Redmill, Redmill",
+      "caption": "Copiado do gravador da guarita (1)",
+      "description": "Trecho de câmera de segurança 'CAM 03 – CABINE DE PESAGEM', relógio de 8:40:56 PM a 8:41:03 PM em 16-10-2026, cena noturna. À esquerda a cabine de pesagem com a luz acesa, uma scooter estacionada ao lado, um capacete branco com duas orelhas pontudas sobre o assento. A plataforma da balança à direita está vazia, sem caminhão. Nos três primeiros segundos uma pessoa de jaqueta com capuz caminha da scooter até a porta da cabine, o painel no poste junto à balança ainda apagado. A partir do terceiro segundo a pessoa senta diante da tela dentro da cabine, o painel acende o número vermelho '20 kg' e o mantém até o fim do trecho.",
+      "availableAfterQuestion": 9
+    },
+    {
+      "id": "v02",
+      "fileName": "CAM01_20261016_2052.MP4",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2026-10-16T20:52",
+      "durationSec": 8,
+      "location": "Portão principal, Moinho de Grãos Redmill, Redmill",
+      "caption": "Copiado do gravador da guarita (2)",
+      "description": "Trecho de câmera de segurança 'CAM 01 – PORTÃO PRINCIPAL', relógio de 8:52:10 PM a 8:52:17 PM em 16-10-2026, visto de dentro do pátio em direção ao portão. No primeiro segundo o portão está vazio, a cancela listrada está baixada, a silhueta do guarda de boné na guarita. Uma scooter surge da parte de baixo do quadro e para diante da cancela por cerca de dois segundos e meio; o condutor usa jaqueta com capuz e um capacete branco com duas orelhas pontudas; a placa tem duas linhas, preta sobre branco, '6KXT' acima de '482'. A cancela sobe e a moto sai pelo portão.",
+      "availableAfterQuestion": 10
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Comprar para a Mãe",
+      "modifiedAt": "2026-10-11T19:30",
+      "body": "Remédio para pressão com receita, 2 caixas ✔\nÓleo medicinal ✔\nMeias de compressão\nPilhas para o aparelho de pressão\nLeite com baixo teor de açúcar\nArmação nova para os óculos de leitura\n\nRetorno da Mãe: 22 de outubro, lembrar de pedir a manhã de folga."
+    },
+    {
+      "id": "n2",
+      "title": "Códigos e senhas",
+      "modifiedAt": "2026-10-13T22:10",
+      "body": "Wi-fi da pensão: boarding_c4 / goldenwheat2022\nBalança: bilhete amarelo na cabine (preciso trocar, qualquer um que passe pode ler!!)\nArquivos neste celular: quatro dígitos, dia do memorial do Pai, mês antes do dia."
+    },
+    {
+      "id": "n3",
+      "title": "Registro de contagem de caminhões",
+      "modifiedAt": "2026-10-12T17:55",
+      "body": "Desde o início do mês algo está estranho: alguns dias, no fim do turno, a máquina mostra exatamente uma nota a mais do que os caminhões de que me lembro.\nPerguntei ao Sr. Crane, ele disse que eu lembrei errado.\nA partir desta noite (12 de outubro) vou anotar cada caminhão do turno da noite em um caderno: hora, número da nota, placa, de quem. No fim do turno tiro uma captura de tela da máquina para comparar.\nNão contei a ninguém sobre o caderno."
+    },
+    {
+      "id": "n4",
+      "title": "Gastos de outubro",
+      "modifiedAt": "2026-10-11T08:00",
+      "body": "Salário de setembro: $1.720\n– Aluguel: $320\n– Enviado à Mãe: $600\n– Telhado: $400\n– Remédios da Mãe: $84\n– Comida, gasolina: caber em $300\nO Sr. Crane devolveu os $600.\nDinheiro do peixe defumado do Roy: já passei os $400 inteiros para a Mãe."
+    },
+    {
+      "id": "n5",
+      "title": "Truta defumada da Mãe",
+      "modifiedAt": "2026-09-14T20:40",
+      "body": "Truta inteira de 1 kg ou mais, aberta pelo dorso, sem espinhas.\nSal grosso + açúcar mascavo + pimenta + pimenta-malagueta, curar por 4 horas.\nDefumar com lenha de macieira por 2 dias, descansar durante a noite.\nRoy Pruitt gosta bem salgada. Vivian gosta doce, com pouca pimenta para o pequeno Max poder comer."
+    },
+    {
+      "id": "n6",
+      "title": "Telhado da Mãe",
+      "modifiedAt": "2026-10-10T21:50",
+      "body": "Tio Dale orçou $3.720, preço mantido até o fim de novembro.\nJuntei até agora $2.840.\nFaltam $880.\nSe o bônus da colheita chegar a tempo, é suficiente; ligar para os operários antes do dia 25 para evitar o pico da cheia."
+    },
+    {
+      "id": "n7",
+      "title": "Formatura do Ben, 5 de dezembro",
+      "modifiedAt": "2026-10-01T20:30",
+      "body": "Cerimônia às 8h de sábado, Salão A. Dois convidados permitidos: a Mãe e eu.\nMandar fazer um vestido para a Mãe (ela gosta da cor ameixa).\nÔnibus às 4:30.\nSe o Pai estivesse aqui, aposto que usaria aquela camisa branca com a gola desfiada."
+    },
+    {
+      "id": "n8",
+      "title": "Noite de 17 de outubro",
+      "modifiedAt": "2026-10-17T22:35",
+      "body": "Esta tarde $9.000 caíram do nada na minha conta. Não é salário, nem bônus.\nSe eu devolver direto, o banco não permite porque passa do limite diário. Se eu dividir, tenho medo de que depois ninguém acredite que devolvi tudo.\nSegunda-feira vou ao balcão, transferir tudo de uma vez, pedir um comprovante de confirmação. Não vou tocar em um único dólar desse dinheiro."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Gerald Aldridge – Diretor",
+      "address": "director@redmillgrain.example",
+      "to": "nora.whitfield@redmillgrain.example",
+      "subject": "Aviso de Suspensão Temporária do Trabalho",
+      "time": "2026-10-20T10:40",
+      "unread": false,
+      "attachments": [
+        {
+          "name": "Inventory_Report_2026-10-19.pdf",
+          "type": "pdf"
+        }
+      ],
+      "body": "À Sra. Nora Whitfield, funcionária da balança.\n\nCom base na denúncia anônima recebida pela empresa em 18 de outubro de 2026 e no relatório de inventário do armazém de 19 de outubro de 2026:\n\n1. O grão efetivamente recebido no armazém está 58.920 kg abaixo do registro de pesagem (após deduzir a tolerância padrão de perda).\n2. A diferença corresponde a 6 notas de pesagem criadas de 5 a 16 de outubro de 2026, sem mercadoria recebida no armazém.\n3. Todas as 6 notas foram criadas na conta NWHITFIELD, entre 8:33 PM e 8:47 PM.\n\nA empresa a suspende temporariamente do trabalho de 20 de outubro de 2026 a fim de esclarecer o caso. Solicita-se seu comparecimento à Delegacia de Polícia de Redmill às 8:00 AM do dia 21 de outubro de 2026.\n\nGerald Aldridge"
+    },
+    {
+      "id": "m2",
+      "from": "Clara Voss – Contadora-chefe",
+      "address": "clara.voss@redmillgrain.example",
+      "to": "weighstation@redmillgrain.example",
+      "subject": "Re: notas de pesagem impressas",
+      "time": "2026-10-06T08:02",
+      "unread": false,
+      "attachments": [],
+      "body": "À balança,\n\nLembrete: a balança não deve editar nem cancelar notas impressas por conta própria. Qualquer dúvida sobre notas de pesagem deve vir diretamente a mim, não por meio de outros departamentos.\n\nNesta safra a contabilidade paga por nota em 1 a 2 dias; uma nota errada é uma ordem de pagamento errada.\n\nClara"
+    },
+    {
+      "id": "m3",
+      "from": "Clara Voss – Contadora-chefe",
+      "address": "clara.voss@redmillgrain.example",
+      "to": "weighstation@redmillgrain.example",
+      "subject": "Solicitação de números de conta para o bônus da colheita de outono",
+      "time": "2026-10-15T14:30",
+      "unread": false,
+      "attachments": [],
+      "body": "Aos colegas da balança,\n\nA contabilidade está elaborando a lista do bônus da colheita de outono. Por favor, respondam a este e-mail com o número da conta que usam atualmente para o salário até as 5:00 PM de 16 de outubro, para que possamos conferir.\n\nClara"
+    },
+    {
+      "id": "m4",
+      "from": "Associação de Funcionários da Redmill Grain",
+      "address": "social@redmillgrain.example",
+      "to": "allstaff@redmillgrain.example",
+      "subject": "Amistoso de futebol: Balança – Armazém",
+      "time": "2026-10-12T09:15",
+      "unread": false,
+      "attachments": [],
+      "body": "Você está convidado a torcer no amistoso entre o time da Balança e o time do Armazém.\n\nHorário: das 7:30 PM às 9:30 PM, sexta-feira, 16 de outubro de 2026.\nLocal: campo de futebol da cidade de Redmill.\nO sindicato oferece as bebidas."
+    },
+    {
+      "id": "m5",
+      "from": "Redmill Federal",
+      "address": "notices@redmillfederal.example",
+      "to": "nora.whitfield@postbox.example",
+      "subject": "Mudança no limite de transferência a partir de 1º de outubro de 2026",
+      "time": "2026-10-01T07:00",
+      "unread": false,
+      "attachments": [],
+      "body": "Prezado cliente NORA WHITFIELD,\n\nA partir de 1º de outubro de 2026, contas que não cadastraram a verificação facial no balcão poderão transferir no máximo $4.000 por dia pelo aplicativo. Ordens acima do limite serão recusadas.\n\nLeve seu documento de identidade a uma agência para aumentar seu limite.\n\nRedmill Federal"
+    },
+    {
+      "id": "m6",
+      "from": "Kestrel Metrology Training Center",
+      "address": "training@kestrelmetrology.example",
+      "to": "weighstation@redmillgrain.example",
+      "subject": "Confirmação de presença no curso de treinamento de calibração de balança veicular",
+      "time": "2026-10-17T08:30",
+      "unread": true,
+      "availableAfterQuestion": 6,
+      "attachments": [
+        {
+          "name": "Attendance_Class_KDC-10.pdf",
+          "type": "pdf"
+        }
+      ],
+      "body": "À Estação de Pesagem – Redmill Grain Co.,\n\nO Centro confirma que o trainee WALTER CRANE compareceu aos dois dias completos, 15 e 16 de outubro de 2026, do curso de capacitação profissional em calibração de balanças veiculares, realizado nas instalações do Centro em Kestrel City.\n\nA prova prática na noite de 16 de outubro começou às 18:30. O trainee Crane assinou a lista de presença ao sair, às 21:15.\n\nO certificado será enviado à estação em novembro. Pedimos, Sra. Whitfield, que o receba em nome dele.\n\nDepartamento de Treinamento"
+    },
+    {
+      "id": "m7",
+      "from": "Maya Delgado – Setor de Compras",
+      "address": "maya.delgado@redmillgrain.example",
+      "to": "nora.whitfield@redmillgrain.example",
+      "subject": "Os arquivos que você pediu",
+      "time": "2026-10-19T20:15",
+      "unread": true,
+      "availableAfterQuestion": 8,
+      "attachments": [
+        {
+          "name": "Profile_NCC-0117.pdf",
+          "type": "pdf"
+        },
+        {
+          "name": "Payment_Statement_NCC-0117.pdf",
+          "type": "pdf"
+        },
+        {
+          "name": "Payment_Regulations_2026.pdf",
+          "type": "pdf"
+        }
+      ],
+      "body": "Nora,\n\nEstou enviando os três arquivos que você pediu. Eu só envio o que está no sistema, não sei o que significam.\n\nO setor de compras não tem contrato com esse grupo de cooperados, escrevi uma observação no final do arquivo.\n\nPor favor, guarde tudo em algum lugar protegido e apague este e-mail para mim.\n\nMaya"
+    },
+    {
+      "id": "m8",
+      "from": "Departamento de Treinamento – Kestrel Institute of Technology",
+      "address": "registrar@kestrel-tech.example",
+      "to": "nora.whitfield@postbox.example",
+      "subject": "Confirmação de convidados para a cerimônia de formatura de 5 de dezembro de 2026",
+      "time": "2026-10-20T22:50",
+      "unread": true,
+      "attachments": [],
+      "body": "Prezada Sra. Nora Whitfield,\n\nA universidade registrou 02 convidados do aluno Benjamin Whitfield: Sra. Ruth Whitfield e Sra. Nora Whitfield.\n\nOs assentos da sua família ficam na fileira C. Por favor, chegue antes das 7:30.\n\nAtenciosamente."
+    }
+  ],
+  "bank": {
+    "bankName": "Redmill Federal",
+    "accountName": "NORA WHITFIELD",
+    "accountNumber": "4471",
+    "balance": 10008,
+    "transactions": [
+      {
+        "id": "t16",
+        "direction": "out",
+        "counterparty": "CROSS CANAL TRADING",
+        "memo": "NORA DEVOLUCAO TRANSFERENCIA ENGANO",
+        "amount": 9000,
+        "date": "2026-10-17",
+        "status": "declined"
+      },
+      {
+        "id": "t15",
+        "direction": "in",
+        "counterparty": "CROSS CANAL TRADING",
+        "memo": "RACHA DO PAGAMENTO OBRIGADA MANA",
+        "amount": 9000,
+        "date": "2026-10-17",
+        "status": "completed"
+      },
+      {
+        "id": "t14",
+        "direction": "out",
+        "counterparty": "EASTGATE PHARMACY",
+        "memo": "REMEDIO PRESSAO PARA MAE",
+        "amount": 84,
+        "date": "2026-10-11",
+        "status": "completed"
+      },
+      {
+        "id": "t13",
+        "direction": "out",
+        "counterparty": "GOAL SAVINGS",
+        "memo": "TELHADO DA MAE",
+        "amount": 400,
+        "date": "2026-10-10",
+        "status": "completed"
+      },
+      {
+        "id": "t12",
+        "direction": "out",
+        "counterparty": "RUTH WHITFIELD",
+        "memo": "NORA ENVIOU MAE OUTUBRO",
+        "amount": 600,
+        "date": "2026-10-06",
+        "status": "completed"
+      },
+      {
+        "id": "t11",
+        "direction": "out",
+        "counterparty": "HELEN CARTER",
+        "memo": "NORA PAGOU ALUGUEL OUT QUARTO C4",
+        "amount": 320,
+        "date": "2026-10-05",
+        "status": "completed"
+      },
+      {
+        "id": "t10",
+        "direction": "in",
+        "counterparty": "WALTER CRANE",
+        "memo": "CRANE PAGA EMPRESTIMO",
+        "amount": 600,
+        "date": "2026-10-05",
+        "status": "completed"
+      },
+      {
+        "id": "t09",
+        "direction": "in",
+        "counterparty": "REDMILL GRAIN CO",
+        "memo": "SALARIO SET/2026",
+        "amount": 1720,
+        "date": "2026-10-05",
+        "status": "completed"
+      },
+      {
+        "id": "t08",
+        "direction": "out",
+        "counterparty": "RUTH WHITFIELD",
+        "memo": "ROY DINHEIRO PEIXE DEFUMADO PARA MAE",
+        "amount": 400,
+        "date": "2026-10-04",
+        "status": "completed"
+      },
+      {
+        "id": "t07",
+        "direction": "in",
+        "counterparty": "ROY PRUITT",
+        "memo": "OBRIGADO FILHA",
+        "amount": 400,
+        "date": "2026-10-03",
+        "status": "completed"
+      },
+      {
+        "id": "t06",
+        "direction": "out",
+        "counterparty": "WALTER CRANE",
+        "memo": "NORA EMPRESTOU AO SR CRANE",
+        "amount": 600,
+        "date": "2026-09-25",
+        "status": "completed"
+      },
+      {
+        "id": "t05",
+        "direction": "out",
+        "counterparty": "GOAL SAVINGS",
+        "memo": "TELHADO DA MAE",
+        "amount": 400,
+        "date": "2026-09-20",
+        "status": "completed"
+      },
+      {
+        "id": "t04",
+        "direction": "out",
+        "counterparty": "RUTH WHITFIELD",
+        "memo": "NORA ENVIOU MAE SETEMBRO",
+        "amount": 600,
+        "date": "2026-09-07",
+        "status": "completed"
+      },
+      {
+        "id": "t03",
+        "direction": "out",
+        "counterparty": "VICTOR SHAW",
+        "memo": "NORA PAGOU VIVIAN CAIXA DE CHA",
+        "amount": 60,
+        "date": "2026-09-06",
+        "status": "completed"
+      },
+      {
+        "id": "t02",
+        "direction": "out",
+        "counterparty": "HELEN CARTER",
+        "memo": "NORA PAGOU ALUGUEL SET QUARTO C4",
+        "amount": 320,
+        "date": "2026-09-05",
+        "status": "completed"
+      },
+      {
+        "id": "t01",
+        "direction": "in",
+        "counterparty": "REDMILL GRAIN CO",
+        "memo": "SALARIO AGO/2026",
+        "amount": 1690,
+        "date": "2026-09-05",
+        "status": "completed"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e01",
+      "title": "Reunião da estação no início da temporada",
+      "start": "2026-10-01T12:30",
+      "allDay": false,
+      "color": "#0A84FF",
+      "end": "2026-10-01T13:00",
+      "location": "Cabine de pesagem",
+      "note": "Combinar o trabalho da temporada. Conferir o papel e a tinta da impressora."
+    },
+    {
+      "id": "e02",
+      "title": "Visitar a mãe",
+      "start": "2026-10-04T07:00",
+      "allDay": false,
+      "color": "#34C759",
+      "end": "2026-10-04T17:00",
+      "location": "Fernvale",
+      "note": "Levar o dinheiro do peixe defumado do Roy. Verificar o telhado da cozinha."
+    },
+    {
+      "id": "e03",
+      "title": "Pagar aluguel da pensão",
+      "start": "2026-10-05T18:00",
+      "allDay": false,
+      "color": "#8E8E93",
+      "note": "$320, quarto C4."
+    },
+    {
+      "id": "e04",
+      "title": "Depósito da poupança do telhado",
+      "start": "2026-10-10T20:00",
+      "allDay": false,
+      "color": "#34C759",
+      "note": "$400."
+    },
+    {
+      "id": "e05",
+      "title": "Comprar o remédio da mãe",
+      "start": "2026-10-11T08:00",
+      "allDay": false,
+      "color": "#34C759",
+      "location": "Farmácia Eastgate"
+    },
+    {
+      "id": "e06",
+      "title": "Começar o caderno do turno da noite",
+      "start": "2026-10-12T18:00",
+      "allDay": false,
+      "color": "#FF9F0A",
+      "note": "Anotar cada caminhão. No fim do turno, tirar print da máquina."
+    },
+    {
+      "id": "e07",
+      "title": "Sr. Crane no treinamento",
+      "start": "2026-10-15T00:00",
+      "allDay": true,
+      "color": "#8E8E93",
+      "end": "2026-10-16T23:59",
+      "location": "Kestrel City",
+      "note": "Curso de calibração de balança veicular, dois dias, prova na sexta à noite. A estação fica sem chefe."
+    },
+    {
+      "id": "e08",
+      "title": "Estação de Pesagem joga contra o time do Armazém",
+      "start": "2026-10-16T19:30",
+      "allDay": false,
+      "color": "#0A84FF",
+      "end": "2026-10-16T21:30",
+      "location": "Campo de futebol da cidade de Redmill",
+      "note": "O Travis joga. Estou de plantão, então não vou."
+    },
+    {
+      "id": "e09",
+      "title": "Almoço com a Vivian",
+      "start": "2026-10-17T12:00",
+      "allDay": false,
+      "color": "#0A84FF",
+      "end": "2026-10-17T12:45",
+      "location": "Refeitório"
+    },
+    {
+      "id": "e10",
+      "title": "Passar na guarita",
+      "start": "2026-10-18T15:00",
+      "allDay": false,
+      "color": "#FF9F0A",
+      "end": "2026-10-18T16:30",
+      "location": "Portão principal",
+      "note": "Tio Hank de plantão. Levar o cabo para copiar."
+    },
+    {
+      "id": "e11",
+      "title": "Ir à sala do diretor",
+      "start": "2026-10-20T09:00",
+      "allDay": false,
+      "color": "#FF3B30",
+      "end": "2026-10-20T10:00",
+      "location": "Escritório do moinho",
+      "note": "Levar o celular."
+    },
+    {
+      "id": "e12",
+      "title": "Convite da polícia de Redmill para conversar",
+      "start": "2026-10-21T08:00",
+      "allDay": false,
+      "color": "#FF3B30",
+      "location": "Departamento de Polícia de Redmill"
+    },
+    {
+      "id": "e13",
+      "title": "Retorno da pressão da mãe",
+      "start": "2026-10-22T07:30",
+      "allDay": false,
+      "color": "#34C759",
+      "location": "Clínica Eastgate",
+      "note": "Pedir a manhã de folga."
+    },
+    {
+      "id": "e14",
+      "title": "Aniversário do pequeno Max",
+      "start": "2026-10-24T00:00",
+      "allDay": true,
+      "color": "#FF2D55",
+      "note": "Comprar um conjunto de blocos de montar. Max faz 3 anos."
+    },
+    {
+      "id": "e15",
+      "title": "Prazo para ligar para os telhadistas",
+      "start": "2026-10-25T00:00",
+      "allDay": true,
+      "color": "#34C759",
+      "note": "Antes do pico da cheia."
+    },
+    {
+      "id": "e16",
+      "title": "Dia da memória do pai",
+      "start": "2026-11-08T00:00",
+      "allDay": true,
+      "color": "#AF52DE",
+      "location": "Casa da mãe",
+      "note": "Sétimo ano. Chegar em casa na tarde anterior para ajudar a mãe a cozinhar."
+    },
+    {
+      "id": "e17",
+      "title": "Cerimônia de formatura do Ben",
+      "start": "2026-12-05T08:00",
+      "allDay": false,
+      "color": "#AF52DE",
+      "end": "2026-12-05T11:00",
+      "location": "Kestrel City",
+      "note": "Ônibus às 4:30. Levar o vestido da mãe."
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r6",
+      "kind": "voicemail",
+      "recordedAt": "2026-10-19T21:30",
+      "durationSec": 20,
+      "audioFile": "r6.m4a",
+      "transcript": [
+        {
+          "t": 1.2,
+          "speaker": "Ben",
+          "text": "Mana, é o Ben. Reservei dois lugares para você e a mãe, a cerimônia é no dia cinco de dezembro."
+        },
+        {
+          "t": 8.7,
+          "speaker": "Ben",
+          "text": "Ainda deixo o tablet velho fazendo backup do seu celular toda noite, por favor, não desligue."
+        },
+        {
+          "t": 14.2,
+          "speaker": "Ben",
+          "text": "Mas por que você me perguntou outro dia sobre guardar arquivos? Se tem algo errado, me conta."
+        }
+      ],
+      "caller": "Ben"
+    },
+    {
+      "id": "r5",
+      "kind": "memo",
+      "recordedAt": "2026-10-14T21:06",
+      "durationSec": 21,
+      "audioFile": "r5.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Nora",
+          "text": "Quarta-feira, catorze de outubro. No turno da noite contei onze caminhões."
+        },
+        {
+          "t": 5.5,
+          "speaker": "Nora",
+          "text": "A máquina registra doze comprovantes. Mais um comprovante extra."
+        },
+        {
+          "t": 9.3,
+          "speaker": "Nora",
+          "text": "O comprovante extra lista o caminhão três-R-P-T-dois-zero-oito, mas esse caminhão saiu do portão às seis da tarde."
+        },
+        {
+          "t": 15.4,
+          "speaker": "Nora",
+          "text": "O comprovante foi impresso exatamente enquanto eu estava na refeição do turno. Mais uma vez, com o caderno como testemunha."
+        }
+      ],
+      "title": "Contagem de caminhões 14 de outubro"
+    },
+    {
+      "id": "r2",
+      "kind": "memo",
+      "recordedAt": "2026-10-13T17:45",
+      "durationSec": 30,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Nora",
+          "text": "Sr. Crane, ontem à noite anotei todos os caminhões. A máquina ainda tem um comprovante a mais."
+        },
+        {
+          "t": 5.9,
+          "speaker": "Sr. Crane",
+          "text": "Eu já falei. Largue esse caderno."
+        },
+        {
+          "t": 9.6,
+          "speaker": "Nora",
+          "text": "Mas esse comprovante tem o meu nome, senhor."
+        },
+        {
+          "t": 12.7,
+          "speaker": "Sr. Crane",
+          "text": "Caminhões que chegam depois das nove da noite são problema meu. Quando seu turno acaba, você vai para casa e para de perguntar aos guardas."
+        },
+        {
+          "t": 20.1,
+          "speaker": "Nora",
+          "text": "Esse comprovante foi impresso antes das nove, senhor."
+        },
+        {
+          "t": 23.1,
+          "speaker": "Sr. Crane",
+          "text": "Então não sei. Não leve isso à sala do diretor, vai causar problema para a estação inteira."
+        }
+      ],
+      "title": "Conversa com o Sr. Crane"
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "recordedAt": "2026-10-11T20:50",
+      "durationSec": 22,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 1.2,
+          "speaker": "Mãe",
+          "text": "Nora, é a mãe. Liguei e você não atendeu."
+        },
+        {
+          "t": 6.6,
+          "speaker": "Mãe",
+          "text": "O telhado da cozinha está pingando de novo, estou aparando num balde. Não se preocupe."
+        },
+        {
+          "t": 12.7,
+          "speaker": "Mãe",
+          "text": "Recebi as duas caixas do remédio que você mandou."
+        },
+        {
+          "t": 16.6,
+          "speaker": "Mãe",
+          "text": "Se você estiver trabalhando até tarde, lembre de comer direito, ouviu?"
+        }
+      ],
+      "caller": "Mãe"
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "recordedAt": "2026-10-03T07:45",
+      "durationSec": 19,
+      "audioFile": "r4.m4a",
+      "transcript": [
+        {
+          "t": 1.2,
+          "speaker": "Sr. Pruitt",
+          "text": "É você, filha? Aqui é o Roy Pruitt. Mandei quatrocentos dólares, tá?"
+        },
+        {
+          "t": 6.6,
+          "speaker": "Sr. Pruitt",
+          "text": "Sempre que meu caminhão chegar tarde, seja flexível e me espere um pouco, como sempre."
+        },
+        {
+          "t": 12.0,
+          "speaker": "Sr. Pruitt",
+          "text": "Tenho só um caminhão, três-R-P-T-dois-zero-oito, lembre disso para mim. Obrigado, filha."
+        }
+      ],
+      "caller": "Sr. Pruitt"
+    },
+    {
+      "id": "r1",
+      "kind": "memo",
+      "recordedAt": "2026-09-28T19:12",
+      "durationSec": 21,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Nora",
+          "text": "Vinte e oito de setembro. Os comprimidos de pressão da mãe acabam em duas semanas."
+        },
+        {
+          "t": 6.2,
+          "speaker": "Nora",
+          "text": "Depois do pagamento, passar na farmácia e comprar duas caixas conforme a receita. Comprar também um frasco de óleo medicinal."
+        },
+        {
+          "t": 12.2,
+          "speaker": "Nora",
+          "text": "Lembrar de perguntar o preço das pilhas do aparelho de pressão."
+        },
+        {
+          "t": 15.1,
+          "speaker": "Nora",
+          "text": "Ainda faltam $1,280 para o telhado. Não gastar demais este mês."
+        }
+      ],
+      "title": "Lembrete"
+    }
+  ],
+  "files": {
+    "passcode": "1108",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "Profile_NCC-0117.pdf",
+        "type": "pdf",
+        "date": "2026-10-19",
+        "size": "184 KB",
+        "color": "#C0392B",
+        "symbol": "doc.richtext.fill",
+        "description": "Ficha de cadastro de fornecedor, código NCC-0117, uma página, exportada do sistema de contabilidade.",
+        "textBody": "FICHA DE CADASTRO DE FORNECEDOR\nCódigo: NCC-0117\n\nNome do fornecedor: Cross Canal Cooperative Group\nEndereço: Cross Canal Road, Redmill\nRepresentante: Victor Shaw\nTelefone: (em branco)\nMercadoria: trigo fresco HR-18\nVeículo cadastrado: (em branco)\nConta de recebimento: CROSS CANAL TRADING – Redmill Federal – final 8823\n\nData de criação: 28 de setembro de 2026\nAprovador: (sem assinatura)\n\nObservação do setor de compras (M. Delgado, 19 de outubro de 2026): o setor de compras não tem contrato nem registro de amostragem com este grupo de cooperados."
+      },
+      {
+        "id": "d2",
+        "name": "Payment_Statement_NCC-0117.pdf",
+        "type": "pdf",
+        "date": "2026-10-19",
+        "size": "96 KB",
+        "color": "#C0392B",
+        "symbol": "tablecells.fill",
+        "description": "Extrato de seis ordens de pagamento ao fornecedor NCC-0117 em outubro de 2026.",
+        "textBody": "EXTRATO DE PAGAMENTO – NCC-0117 – OUTUBRO DE 2026\nPreço unitário do trigo HR-18: $1.500/tonelada\nConta de recebimento: CROSS CANAL TRADING – Redmill Federal – final 8823\n\nTicket de 5 de outubro – 9.780 kg – $14.670 – pago em 6 de outubro\nTicket de 7 de outubro – 9.860 kg – $14.790 – pago em 8 de outubro\nTicket de 9 de outubro – 9.720 kg – $14.580 – pago em 10 de outubro\nTicket de 12 de outubro – 9.900 kg – $14.850 – pago em 13 de outubro\nTicket de 14 de outubro – 9.820 kg – $14.730 – pago em 15 de outubro\nTicket de 16 de outubro – 9.840 kg – $14.760 – pago em 17 de outubro\n\nTotal: 58.920 kg – $88.380\nAprovador: não exigido (cada ordem está abaixo do limite de $20.000)"
+      },
+      {
+        "id": "d3",
+        "name": "Payment_Regulations_2026.pdf",
+        "type": "pdf",
+        "date": "2026-10-19",
+        "size": "212 KB",
+        "color": "#2C3E50",
+        "symbol": "doc.text.fill",
+        "description": "Trecho do regulamento de pagamento de compras de trigo de 2026 da empresa, artigo 6.",
+        "textBody": "REGULAMENTO DE PAGAMENTO DE COMPRAS DE TRIGO 2026 (trecho)\n\nArtigo 6. Alçada de pagamento\n6.1. Ordens de pagamento abaixo de $20.000: o contador de pagamentos as prepara e transfere no mesmo dia, de acordo com o ticket de pesagem. A contadora-chefe faz uma conferência posterior ao final do trimestre.\n6.2. Ordens de pagamento de $20.000 ou mais: a contadora-chefe e o diretor assinam a aprovação antes da transferência.\n6.3. Novos cadastros de fornecedores são criados pelo contador de pagamentos; a contadora-chefe assina a aprovação em até 30 dias."
+      },
+      {
+        "id": "d4",
+        "name": "WeighMaster5_Guide_excerpt.pdf",
+        "type": "pdf",
+        "date": "2026-10-14",
+        "size": "340 KB",
+        "color": "#1F4E8C",
+        "symbol": "book.closed.fill",
+        "description": "Trecho do manual do software de pesagem WeighMaster 5: modo de entrada manual e painel de exibição externo.",
+        "textBody": "WEIGHMASTER 5 – GUIA DO USUÁRIO (trecho)\n\n4.3. Modo ENTRADA MANUAL\nUsado quando o cabeçote da balança apresenta falha de sinal. O usuário logado digita os dois pesos diretamente no ticket. O ticket impresso traz a linha 'Modo: ENTRADA MANUAL (MAN)'. O software não pede a senha novamente.\n\n4.7. Painel de exibição externo\nO painel se desliga sozinho após 5 minutos sem ticket. Quando um usuário abre um novo ticket, o painel acende de novo e mostra o peso real sobre a plataforma da balança, mesmo que o ticket esteja em modo de entrada manual. Com a plataforma vazia, o valor pode variar de zero em algumas dezenas de quilos em tempo úmido.\n\n5.1. Logout\nO software não faz logout automático. O ticket registra o nome da conta logada, não quem está sentado à máquina."
+      },
+      {
+        "id": "d5",
+        "name": "Statement_draft.txt",
+        "type": "text",
+        "date": "2026-10-20",
+        "size": "3 KB",
+        "color": "#7F8C8D",
+        "symbol": "pencil.line",
+        "description": "Declaração que Nora começou a digitar na noite de 20 de outubro e parou no meio da frase.",
+        "textBody": "DECLARAÇÃO (rascunho, inacabado)\n\nSou Nora Whitfield, funcionária da estação de pesagem, trabalho no moinho desde 2022.\n\n- Desde o início de outubro percebi que, em alguns dias, a máquina de pesagem tinha um ticket a mais do que o número de caminhões. Avisei o Sr. Crane em 8 de outubro, ele disse que eu estava lembrando errado.\n- Nas noites de 12 e 14 de outubro mantive um caderno. Nas duas noites houve um ticket extra, impresso durante o meu intervalo de almoço do turno.\n- Na tarde de 13 de outubro o Sr. Crane me proibiu de manter o caderno. Depois entendi: depois que meu turno termina, ele deixa caminhões de fora subirem na balança como serviço paralelo, cobrando $10 por viagem para o fundo da estação, sem imprimir ticket. Esses caminhões são reais, o Tio Hank, o guarda, viu todos.\n- Ao meio-dia de 17 de outubro contei a alguém do setor de contabilidade sobre o caderno, pedindo que ela investigasse as ordens de pagamento.\n- Às 4:05 da tarde de 17 de outubro minha conta recebeu $9.000. Naquela noite não consegui devolver a transferência.\n- Na tarde de 18 de outubro passei no posto da guarda para conferir as câmeras da noite de sexta. Eu"
+      }
+    ]
+  },
+  "suspects": [
+    {
+      "id": "crane",
+      "name": "Walter Crane",
+      "role": "Chefe da estação de pesagem",
+      "color": "#455A64",
+      "symbol": "person.badge.key.fill"
+    },
+    {
+      "id": "pruitt",
+      "name": "Roy Pruitt",
+      "role": "Comerciante, dono de caminhão",
+      "color": "#6D4C41",
+      "symbol": "truck.box.fill"
+    },
+    {
+      "id": "voss",
+      "name": "Clara Voss",
+      "role": "Contadora-chefe",
+      "color": "#7B1FA2",
+      "symbol": "signature"
+    },
+    {
+      "id": "shaw",
+      "name": "Vivian Shaw",
+      "role": "Contadora de pagamentos",
+      "color": "#F9A825",
+      "symbol": "banknote.fill"
+    }
+  ],
+  "culpritId": "shaw",
+  "ending": {
+    "truth": [
+      "No final de setembro, Vivian Shaw criou o código de fornecedor NCC-0117 para um grupo cooperativo que nunca vendeu um quilo de grão, com o próprio irmão mais velho, Victor Shaw, como representante. O cadastro em Arquivos deixa em branco os campos de telefone e de aprovador e lista a conta de recebimento Cross Canal Trading; a declaração de setembro de Nora mostra que Victor é o 'irmão mais velho' a quem Vivian pediu que recebesse dinheiro em seu nome.",
+      "De 5 a 16 de outubro, exatamente durante o intervalo de almoço do turno da tarde na escala, Vivian sentou-se diante da máquina de pesagem que nunca faz logout e inseriu manualmente seis tickets em nome de Nora, usando a placa do caminhão de Roy Pruitt. Cada ordem de pagamento ficou abaixo de $20.000, então a contadora de pagamentos as transferiu por conta própria e a Sra. Voss só fez a conferência posterior do fim do trimestre.",
+      "Nora percebeu que a máquina tinha tickets extras e começou a manter o caderno; na página do caderno de 12 de outubro falta exatamente o ticket 4215. O Sr. Crane a proibiu de mantê-lo por medo de expor o serviço paralelo de pesagem para caminhões de fora depois das 9 da noite, e na noite de 16 de outubro ele assinou a lista de presença em Kestrel City às 9:15 da noite.",
+      "Na noite de 16 de outubro, Nora fotografou a bandeja de refeição no refeitório às 8:38 da noite. Às 8:41 da noite, a câmera da cabine de pesagem registrou o painel em 20 kg com a balança vazia, enquanto o ticket diz 14.620 kg, e o registro do portão não mostra nenhum caminhão entrando depois das 7:26 da noite. Às 8:52 da noite, a moto com o cartão de estacionamento nº 31 saiu pelo portão, embora a titular do cartão tivesse dito a todo o grupo que tinha ido para casa às 5:28 da tarde; o cartão 02, da Sra. Voss, é de um carro.",
+      "Ao meio-dia de 17 de outubro, Nora contou a Vivian sobre o caderno. Às 4:05 da tarde daquele dia, $9.000 da Cross Canal Trading entraram na conta de Nora, a transferência de devolução dela foi recusada por exceder o limite, e no dia seguinte o moinho recebeu uma denúncia sem assinatura.",
+      "Protocolei a petição com tudo isso às 8 da manhã de sexta-feira. Obrigado por ler sem confiar em ninguém de início, incluindo eu. A mãe de Nora acabou de mandar mensagem perguntando se a lista na carteira da filha ainda está lá, porque quatro itens continuam sem ser comprados."
+    ],
+    "wrongVerdictNote": "Não bate com o arquivo. Coloque lado a lado a placa no vídeo da câmera do portão às 8:52 da noite e o nome do representante no cadastro NCC-0117, e veja para quem os dois apontam."
+  }
+}

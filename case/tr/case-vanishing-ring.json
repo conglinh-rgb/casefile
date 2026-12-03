@@ -1,0 +1,1238 @@
+{
+  "id": "vanishing-ring",
+  "title": "Kaybolan Yüzük",
+  "language": "tr",
+  "voices": {
+    "Grace": {
+      "gender": "female"
+    },
+    "Logan": {
+      "gender": "male"
+    },
+    "Nora": {
+      "gender": "female"
+    },
+    "Hemşire Dana": {
+      "gender": "female"
+    }
+  },
+  "narrator": {
+    "name": "Grace Holloway",
+    "role": "Gelin",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "calls",
+      "contact": "Nora Keane – Brindle Bay Liman Kliniği",
+      "attempts": 3,
+      "answered": true,
+      "answeredBy": "Hemşire Dana",
+      "thoughts": [
+        "06:52, 16 Mayıs. Nora'nın telefonu iki kez sesli mesaja düşüyor.",
+        "Şafaktan üç saat önce kliniğe yatırıldı: uyutulmuş, zar zor nefes alıyor.",
+        "07:05. Üçüncü deneme."
+      ],
+      "audioFile": "intro_call.m4a",
+      "lines": [
+        {
+          "t": 0.4,
+          "speaker": "Hemşire Dana",
+          "text": "Brindle Bay Harbor Clinic, gece servisi. Bu telefonu arayan kim?"
+        },
+        {
+          "t": 4.0,
+          "speaker": "Grace",
+          "text": "Ben Grace, Nora'nın arkadaşıyım. Uyandı mı? Lütfen söyleyin, nasıl?"
+        },
+        {
+          "t": 7.8,
+          "speaker": "Hemşire Dana",
+          "text": "Uyuyor. Doktor kanında güçlü sakinleştiriciler buldu. Biri çayına koymuş."
+        },
+        {
+          "t": 14.0,
+          "speaker": "Grace",
+          "text": "Çayına... ve yüzük süitten kayboldu."
+        },
+        {
+          "t": 17.6,
+          "speaker": "Hemşire Dana",
+          "text": "Resort müdürü az önce buradaydı. Herkes o odadaki tek kişinin onun olduğunu söylüyor."
+        },
+        {
+          "t": 23.0,
+          "speaker": "Grace",
+          "text": "Telefonunu güvende tut. Bir saat içinde biri benim için okuyacak."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Adım Grace Holloway. Dokuz saat sonra evleniyor olmam gerekiyor. Şu an ise bir klinik odasının önünde oturuyorum."
+    },
+    {
+      "type": "text",
+      "text": "Dün gece büyükannemin yeşim yüzüğü, törende takacağım yüzük, gelin süitinden kayboldu. 204 numaralı süit kilitliydi. İçerideki tek kişi nedimem Nora Keane'di."
+    },
+    {
+      "type": "text",
+      "text": "Nora'yı saat 21:00'de deliksiz uykuda buldular. Doktorlar çayına uyku hapı konduğunu söylüyor. Resort müdürü onun için sürekli 'hırsız' diye fısıldıyor."
+    },
+    {
+      "type": "text",
+      "text": "Nora benim için ateşten geçerdi. Bunu o yapmadı. Ama elimizdeki tek tanık onun telefonu."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Telefonun doğruyu söylediğini nereden bileceğim?",
+          "replies": [
+            "Telefonlar zamanı tam tutar: fotoğraflar, mesajlar, kayıtlar. İnsanlar yalan söyler, zaman damgaları söylemez."
+          ]
+        },
+        {
+          "text": "Her şeye bakacağım. Nereden başlayayım?",
+          "replies": [
+            "İyi. Her saat ve dakika önemli, o yüzden her öğeyi dikkatle oku."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Cumartesi, 16 Mayıs, saat 07:10. Tören 16:00'da başlıyor. Nora dün gece yüzüğün fotoğrafını çekmişti."
+    },
+    {
+      "type": "text",
+      "text": "Oradan başla: Fotoğraflar uygulamasını aç ve şifonyerin üzerindeki yüzük fotoğrafını bul."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "Telefonda Fotoğraflar uygulaması açık. Nora, düğünden önceki akşam yüzüğü süitteki şifonyerin üzerinde çekmiş.",
+      "prompt": "Nora şifonyerin üzerindeki yüzüğün fotoğrafını saat kaçta çekti?",
+      "accepted": [
+        "19:34",
+        "1934",
+        "19.34",
+        "19 34",
+        "7:34 pm",
+        "7:34pm",
+        "734 pm",
+        "734pm",
+        "7.34 pm",
+        "7 34 pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "19:30",
+          "reply": "Yaklaştın ama fotoğrafın tam bir dakikası var. Zaman damgasını oku."
+        },
+        {
+          "answer": "20:18",
+          "reply": "Bu çok daha geç. Yüzüğün mavi kutusundaki fotoğrafı bul."
+        }
+      ],
+      "correctReply": "Doğru, 19:34. O anda yüzük hâlâ şifonyerin üzerindeki mavi kadife kutusundaydı. Nora'nın notları o akşam başka kimlerin çalıştığını söyleyebilir.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Fotoğraflar uygulamasını aç ve yüzük kutusunu bul.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Şifonyerin üzerindeki mavi kutudaki yüzüğün fotoğrafını aç ve ne zaman çekildiğine bak.",
+          "appId": "photos",
+          "itemId": "p01"
+        },
+        {
+          "level": 3,
+          "text": "Saat 19:30 ile 19:40 arasında.",
+          "appId": "photos",
+          "itemId": "p01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Nora'nın notları açık. Şimdi çaya gelelim: Nora'ya ilaç verildi, yani fincanı ona biri uzattı.",
+      "prompt": "Nora'ya çayı kim getirdi?",
+      "accepted": [
+        "Miles",
+        "Miles Draper",
+        "Draper",
+        "Draper Miles",
+        "Bay Miles",
+        "Bay Draper",
+        "fotoğrafçı",
+        "Fotoğrafçı Miles",
+        "düğün fotoğrafçısı",
+        "Mr Miles",
+        "Mr Draper",
+        "Mr. Miles",
+        "Mr. Draper",
+        "the photographer",
+        "photographer",
+        "Miles the photographer",
+        "the wedding photographer",
+        "wedding photographer"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Hazel",
+          "reply": "Hazel anahtar kartı ödünç aldı ama çay getirmedi. Nora'nın Grace'e yazdığı mesajı oku."
+        },
+        {
+          "answer": "Logan",
+          "reply": "Logan başka bir yerde gürültü yapıyordu. Nora çayı kimin getirdiğini söylemişti?"
+        }
+      ],
+      "correctReply": "Doğru: Fotoğrafçı Miles, çayı 19:55 civarında getirdi. Küçük bir nezaket ve ardından Nora bayıldı. Programa bağlı kal: her şey tam olarak ne zaman olacaktı?",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Nora'nın 15 Mayıs akşamı Grace ile yaptığı sohbeti oku.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Grace ile sohbeti aç ve Nora'nın 19:57'deki mesajını oku.",
+          "appId": "messages",
+          "itemId": "c-grace"
+        },
+        {
+          "level": 3,
+          "text": "Nora şöyle yazıyor: 'Miles bana çay getirdi, çok tatlı'. Mesajda ilk ad geçiyor.",
+          "appId": "messages",
+          "itemId": "c-grace"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "context": "Nora'nın telefonunda düğünden önceki günün fotoğraf çekim programını içeren bir not var.",
+      "prompt": "Çekim listesi notuna göre gün batımı saat kaçta?",
+      "accepted": [
+        "18:21",
+        "1821",
+        "18.21",
+        "18 21",
+        "6:21 pm",
+        "6:21pm",
+        "621 pm",
+        "621pm",
+        "6.21 pm",
+        "6 21 pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "17:50",
+          "reply": "Miles'ın altın saat çekimine başladığı an bu. Gün batımı yazan satırı bul."
+        },
+        {
+          "answer": "18:30",
+          "reply": "Çekimin bittiği saat bu. Gün batımı satırını bul."
+        }
+      ],
+      "correctReply": "Doğru, gün batımı 18:21'deydi. Aklında tut; gökyüzü sonra önem kazanacak. Nora'nın ses kayıtları şimdi açık.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Notlar uygulamasına bak.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "'Shot list (from Miles)' başlıklı notu aç.",
+          "appId": "notes",
+          "itemId": "n1"
+        },
+        {
+          "level": 3,
+          "text": "Gün batımı satırı altın saat satırının hemen altında.",
+          "appId": "notes",
+          "itemId": "n1"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "Çiçekçi Tobias faturası yüzünden huysuzdu. Resort güvenlik e-postası ne zaman ayrıldığını göstermeli.",
+      "prompt": "Çiçekçi resort kapısından saat kaçta çıktı?",
+      "accepted": [
+        "19:45",
+        "1945",
+        "19.45",
+        "19 45",
+        "7:45 pm",
+        "7:45pm",
+        "745 pm",
+        "745pm",
+        "7.45 pm",
+        "7 45 pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "17:42",
+          "reply": "O geldiği saat. Ayrıldığı satırı bul."
+        },
+        {
+          "answer": "21:10",
+          "reply": "Bu yemek servisi kamyonu, çiçekçi değil."
+        }
+      ],
+      "correctReply": "Doğru, çiçekçinin minibüsü 19:45'te çıktı; çaydan ve yüzüğün kaybolmasından önce. Tobias'ın suçu yok. Fotoğraflar'da bir video belirdi.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Hazel'ın çiçek videosu"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Kapı kaydı için E-posta uygulamasına bak.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "'Gate log, May 15' başlıklı resort güvenlik e-postasını aç ve çiçekçinin minibüsünü bul.",
+          "appId": "mail",
+          "itemId": "m-gate"
+        },
+        {
+          "level": 3,
+          "text": "Çiçekçi Tobias Marsh, çiçek minibüsü, yön OUT olarak listelenmiş.",
+          "appId": "mail",
+          "itemId": "m-gate"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "mediaOnly": true,
+      "context": "Düğün organizatörü Hazel, Nora'nın anahtar kartını on dakika boyunca elinde tuttu. Salondaki çiçek kemerlerini çektiğini söylüyor.",
+      "prompt": "Hazel'ın çiçek videosu saat kaçta başlıyor?",
+      "accepted": [
+        "20:20",
+        "2020",
+        "20.20",
+        "20 20",
+        "8:20 pm",
+        "8:20pm",
+        "820 pm",
+        "820pm",
+        "8.20 pm",
+        "8 20 pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "20:00",
+          "reply": "Anahtar kartı geri verdiği saat bu. Video daha sonra başlıyor."
+        },
+        {
+          "answer": "20:45",
+          "reply": "Çekimi bıraktığını söylediği saat bu. Videonun başındaki saati oku."
+        }
+      ],
+      "correctReply": "Doğru, video 20:20'de başlıyor. Yüzük alınırken Hazel salondaydı, kamerada. Mesajlar'da yeni bir sohbet belirdi.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-logan-bar",
+            "label": "Logan ile sohbet"
+          },
+          {
+            "id": "photos.p07",
+            "label": "Bar fişi"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Videoyu Fotoğraflar uygulamasında aç.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 2,
+          "text": "Videoyu izle ve sol üst köşedeki zaman damgasını oku.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "İlk karede 05/15/2026 20:20:00 yazıyor.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "Logan para yüzünden tartıştı. Nora'ya 20:24'te sesli mesaj bıraktı ve bir fiş fotoğrafı ortaya çıktı.",
+      "prompt": "Logan sesli mesajı bıraktığında neredeydi?",
+      "accepted": [
+        "bar",
+        "barda",
+        "resort barı",
+        "resort barında",
+        "otel barı",
+        "otel barında",
+        "Gullcrest barı",
+        "Gullcrest Resort barı",
+        "the bar",
+        "resort bar",
+        "the resort bar",
+        "at the bar",
+        "in the bar",
+        "at the resort bar",
+        "in the resort bar",
+        "the hotel bar",
+        "hotel bar",
+        "bar at the resort",
+        "the bar at the resort",
+        "Gullcrest Resort Bar",
+        "Gullcrest bar",
+        "the Gullcrest bar"
+      ],
+      "nearMisses": [
+        {
+          "answer": "süit",
+          "reply": "Logan, Nora'nın süitinin yakınında değildi. Müziği dinle ve fişi oku."
+        },
+        {
+          "answer": "salon",
+          "reply": "Hazel salondaydı. Logan daha gürültülü bir yerdeydi."
+        }
+      ],
+      "correctReply": "Doğru, Logan resort barındaydı. Hem sesli mesaj hem 20:31 tarihli fiş onu orada gösteriyor. Logan aklandı. Bir fotoğraf daha belirdi.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p09",
+            "label": "Miles'ın gün batımı fotoğrafı"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Logan'ın sesli mesajını Ses Kayıtları'ndan dinle.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Logan'ın 20:24'teki sesli mesajını aç ve müzik hakkında ne dediğini oku.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "İkinci cümlede söylüyor: resort ... içindeyim.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "mediaOnly": true,
+      "context": "Miles saat 20:25'te grup sohbetine 'koyda canlı gün batımı' fotoğrafı attı. Nora onu telefonuna kaydetti.",
+      "prompt": "Miles'ın 'canlı gün batımı' fotoğrafı gerçekte ne zaman çekildi?",
+      "accepted": [
+        "18:22",
+        "1822",
+        "18.22",
+        "18 22",
+        "6:22 pm",
+        "6:22pm",
+        "622 pm",
+        "622pm",
+        "6.22 pm",
+        "6 22 pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "20:25",
+          "reply": "Bu onun GÖNDERDİĞİ saat. Fotoğrafın çekildiği saati oku."
+        },
+        {
+          "answer": "18:21",
+          "reply": "Bu gün batımı saati. Fotoğrafın kendi zaman damgasını oku."
+        }
+      ],
+      "correctReply": "Doğru, fotoğraf 18:22'de çekilmiş; Miles'ın 'canlı' dediğinden iki saat önce. 20:25 için sahte bir mazeret uyduruyordu. Yeni bir sohbet belirdi.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-miles",
+            "label": "Miles ile sohbet"
+          },
+          {
+            "id": "photos.p10",
+            "label": "Miles'ın prova serisi fotoğrafı"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Miles'ın gönderdiği fotoğraflara bak.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Miles'ın gün batımı fotoğrafını aç ve ne zaman çekildiğine bak.",
+          "appId": "photos",
+          "itemId": "p09"
+        },
+        {
+          "level": 3,
+          "text": "Çekilme saati gün batımından (18:21) birkaç dakika sonra.",
+          "appId": "photos",
+          "itemId": "p09"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "Saat 23:40'ta Miles, Nora'ya 'prova çekimleri'ni gönderdi. Bunlardan biri paketin içinde olmamalıydı.",
+      "prompt": "20:18 tarihli ayna fotoğrafında kamera askısı ne renk?",
+      "accepted": [
+        "turuncu",
+        "turuncu askı",
+        "askı turuncu",
+        "parlak turuncu",
+        "canlı turuncu",
+        "parlak turuncu askı",
+        "mandalina rengi",
+        "turuncu renk",
+        "orange",
+        "orange strap",
+        "an orange strap",
+        "the strap is orange",
+        "it's orange",
+        "it is orange",
+        "bright orange",
+        "orange colour",
+        "orange color",
+        "a bright orange strap",
+        "tangerine"
+      ],
+      "nearMisses": [
+        {
+          "answer": "kırmızı",
+          "reply": "Kırmızı değil. Aynada yansıyan askıya yakından bak."
+        },
+        {
+          "answer": "siyah",
+          "reply": "Aynada siyahtan çok daha parlak bir şey görünüyor."
+        }
+      ],
+      "correctReply": "Doğru, turuncu. Miles'ın turuncu askısı, 20:18'de boş komodinin aynasında yansıyor. Telefondaki son ipucu bu.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Miles'ın sohbette gönderdiği fotoğrafa bak.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Süitteki şifonyerin 20:18 tarihli fotoğrafını aç ve aynaya bak.",
+          "appId": "photos",
+          "itemId": "p10"
+        },
+        {
+          "level": 3,
+          "text": "Aynanın yansımasında bir askı asılı duruyor, rengi bir mandalina gibi.",
+          "appId": "photos",
+          "itemId": "p10"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Doğru değil. Telefondaki olgulara bir daha bak.",
+    "Uymuyor. Az önce açtığın öğeyi yeniden oku.",
+    "Doğru değil. İhtiyacın olan bilgi hâlâ telefonda.",
+    "Uymuyor. Telefondaki saatleri ve isimleri yeniden kontrol et."
+  ],
+  "finalePrompt": "Nora'nın telefonundaki tüm bilgiler bu kadar. Bu bilgilere göre yüzüğü kim aldı?",
+  "phone": {
+    "ownerName": "Nora Keane",
+    "clock": "07:10",
+    "today": "2026-05-16",
+    "wallpaperColor": "#6B3A52",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#E87BA6",
+        "symbol": "person.2.fill",
+        "caption": "Nora ve Grace",
+        "imageFile": "p04.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 5,
+        "markedDays": [
+          15,
+          16
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Mesajlar",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "Henüz burada bir şey yok",
+        "placeholderCaption": "Nora'nın mesajları",
+        "badgeCount": 3
+      },
+      {
+        "id": "photos",
+        "name": "Fotoğraflar",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "Henüz burada bir şey yok",
+        "placeholderCaption": "Telefondaki fotoğraflar",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notlar",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "Henüz burada bir şey yok",
+        "placeholderCaption": "Nora'nın notları",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Ses Kayıtları",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "Henüz burada bir şey yok",
+        "placeholderCaption": "Kayıtlar ve sesli mesajlar",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "E-posta",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "Henüz burada bir şey yok",
+        "placeholderCaption": "Nora'nın e-postaları",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-grace",
+      "name": "Grace (Gelin)",
+      "color": "#E87BA6",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-05-15T17:20",
+          "text": "Nora, bu akşam mükemmel olacak. Provadan önce ağlamama izin verme!"
+        },
+        {
+          "from": "me",
+          "time": "2026-05-15T17:24",
+          "text": "Vermem. Mendillerim ve kart anahtar bende."
+        },
+        {
+          "from": "me",
+          "time": "2026-05-15T18:50",
+          "text": "Miles bana büyükannenin yüzüğünün ne kadar ettiğini sordu. Bir fotoğrafçı için garip bir soru."
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T18:53",
+          "text": "Ah, aldırma ona. Detay takıntılı. Yüzüğü süitte kilitli tut."
+        },
+        {
+          "from": "me",
+          "time": "2026-05-15T19:34",
+          "text": "Yüzük mavi kutusunda şifonyerin üstünde. Süit 204 kilitli."
+        },
+        {
+          "from": "me",
+          "time": "2026-05-15T19:57",
+          "text": "Miles bana çay getirdi, çok tatlı. Sinirlerim için papatya çayı."
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T20:00",
+          "text": "Aww, hepsini iç. Prova yemeği bitti, dinlen biraz."
+        },
+        {
+          "from": "me",
+          "time": "2026-05-15T20:14",
+          "text": "çok uykuum geldii, 5 dk uzanıcam"
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T20:20",
+          "text": "Nora? İyi misin? Yazım hataları havada uçuşuyor!"
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T21:05",
+          "text": "NORA, NEREDESİN? Hazel yüzük kutusunun boş olduğunu söylüyor!!"
+        },
+        {
+          "from": "them",
+          "time": "2026-05-16T06:52",
+          "text": "Uyanır uyanmaz ara beni. Klinik kapısındayım."
+        }
+      ]
+    },
+    {
+      "id": "c-crew",
+      "name": "Düğün Ekibi 💍",
+      "color": "#F2A13C",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-05-15T17:45",
+          "text": "Altın saat 5 dakikaya başlıyor. Miles, sıra sende!"
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T19:02",
+          "text": "Prova yemeği terasta, herkes! İştahınızı getirin."
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T20:25",
+          "text": "Şu an körfezden CANLI! Altın saat hiç eskimiyor."
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T20:25",
+          "text": "(fotoğraf)",
+          "imageFile": "p09.jpg"
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T20:27",
+          "text": "Muhteşem!!"
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T20:31",
+          "text": "Dur, güneş çok önce batmadı mı?"
+        }
+      ]
+    },
+    {
+      "id": "c-hazel",
+      "name": "Hazel (Organizatör)",
+      "color": "#5AC9B4",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-05-15T19:50",
+          "text": "Nora, kart anahtarını 10 dakikalığına ödünç alabilir miyim? Çiçekleri salona taşımam lazım."
+        },
+        {
+          "from": "me",
+          "time": "2026-05-15T19:52",
+          "text": "Tabii. Kapının yanındaki masada."
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T20:00",
+          "text": "Kart masana geri döndü. Teşekkürler, hayat kurtardın!"
+        },
+        {
+          "from": "me",
+          "time": "2026-05-15T20:02",
+          "text": "Tamamdır, sağ ol!"
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T21:00",
+          "text": "Nora, kapıyı çaldım, cevap yok. Yedek anahtarla girdim. Yüzük kutusu BOŞ."
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T21:03",
+          "text": "Şimdi Grace'i ve güvenliği arıyorum."
+        }
+      ]
+    },
+    {
+      "id": "c-mom",
+      "name": "Annem",
+      "color": "#C97B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-05-14T21:10",
+          "text": "Nora, Grace'in annesi için şalı unutma."
+        },
+        {
+          "from": "me",
+          "time": "2026-05-14T21:15",
+          "text": "Hazırladım anne. Seni seviyorum."
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T12:30",
+          "text": "Koşturmaya başlamadan önce bir şeyler ye canım."
+        }
+      ]
+    },
+    {
+      "id": "c-logan-bar",
+      "name": "Logan (Damadın kuzeni)",
+      "color": "#C95A5A",
+      "unread": true,
+      "availableAfterQuestion": 5,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-05-15T19:10",
+          "text": "Arkadaşının damadı bana 3.000 $ borç vermiyor. AİLE! Konuş onunla."
+        },
+        {
+          "from": "me",
+          "time": "2026-05-15T19:13",
+          "text": "Logan, bu akşam olmaz. Lütfen."
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T19:14",
+          "text": "Peki. Bara gidiyorum. Beni bekleme."
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T20:35",
+          "text": "Bağırdığım için özür. Sesli mesajımı aldın mı? Hayır, sana bir tane bıraktım."
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T20:36",
+          "text": "Sekizden beri burada olduğuma inanmıyorsan işte fiş.",
+          "imageFile": "p07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "c-miles",
+      "name": "Miles (Fotoğrafçı)",
+      "color": "#E8761A",
+      "unread": true,
+      "availableAfterQuestion": 7,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-05-15T19:52",
+          "text": "Çay yolda. Papatya çayı, sinirlerin için."
+        },
+        {
+          "from": "me",
+          "time": "2026-05-15T19:56",
+          "text": "Teşekkürler Miles. Bir yıldızsın."
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T23:40",
+          "text": "Söz verdiğim gibi prova çekimlerin!"
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T23:40",
+          "text": "(7. paket)",
+          "imageFile": "p10.jpg"
+        },
+        {
+          "from": "them",
+          "time": "2026-05-16T07:15",
+          "text": "Paketi sil, benim hatam, yanlış klasör."
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "p01",
+      "fileName": "IMG_6012.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-05-15T19:34",
+      "location": "Süit 204",
+      "color": "#6B8DB5",
+      "symbol": "sparkles",
+      "caption": "Yüzük kutusu",
+      "description": "Saat 19:34'te çekilmiş, süitteki şifonyerin üstünde açık duran mavi kadife yüzük kutusunun fotoğrafı. Yadigâr yeşim yüzük kutunun içinde. Süit 204'ün aynası şifonyerin arkasında."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_6003.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2026-05-15T19:01",
+      "location": "Teras",
+      "color": "#C99A5A",
+      "symbol": "photo.fill",
+      "caption": "Prova masası",
+      "description": "Körfez kenarındaki terasta saat 19:01'de, cam fırtına fenerleri, beyaz çiçekler ve isim kartlarıyla donatılmış uzun prova yemeği masası."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_5987.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2026-05-15T17:15",
+      "location": "Koridor",
+      "color": "#8E8E93",
+      "symbol": "person.badge.key.fill",
+      "caption": "Süit kapısı",
+      "description": "Üzerinde 'Suite 204' yazan pirinç plaka ve yanında kart okuyucu bulunan süit kapısı."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_5990.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2026-05-15T17:30",
+      "location": "Süit 204",
+      "color": "#E87BA6",
+      "symbol": "person.2.fill",
+      "caption": "Nora ve Grace",
+      "description": "Nora ile gelin Grace'in gelin süitinin penceresi önünde, aynı bornozlarla gülerek çektiği selfie."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_6020.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2026-05-15T19:15",
+      "location": "Salon",
+      "color": "#7BC95A",
+      "symbol": "leaf.fill",
+      "caption": "Çiçek kemerleri",
+      "description": "Tören salonunda kurulmakta olan iki uzun beyaz-pembe çiçek kemeri; dibinde merdivenler ve kovalar var."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_6001.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2026-05-15T19:05",
+      "location": "Teras",
+      "color": "#E8761A",
+      "symbol": "camera.fill",
+      "caption": "Grup fotoğrafı",
+      "description": "Grace, damat, Hazel, Logan, Nora ve Miles'ın grup fotoğrafı. Miles boynundaki parlak turuncu askıyla kamerasını tutuyor."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_6044.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2026-05-15T20:31",
+      "location": "Resort barı",
+      "color": "#C95A5A",
+      "symbol": "doc.text.fill",
+      "caption": "Bar fişi",
+      "description": "Üzerinde 'Gullcrest Resort Bar, 05/15/2026, 20:31' yazan basılı bir bar fişi: üç bira ve bir fıstık tabağı, masa LOGAN olarak işaretli.",
+      "availableAfterQuestion": 5
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_6015.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2026-05-15T18:05",
+      "location": "Körfez terası",
+      "color": "#E89A3C",
+      "symbol": "water.waves",
+      "caption": "Altın saatte körfez",
+      "description": "Nora'nın saat 18:05'te güverteden çektiği körfez fotoğrafı: suyun üzerinde alçalmış turuncu güneş, solda ahşap bir tekne."
+    },
+    {
+      "id": "p09",
+      "fileName": "DSC_8841.JPG",
+      "imageFile": "p09.jpg",
+      "takenAt": "2026-05-15T18:22",
+      "location": "Körfez terası",
+      "color": "#E89A3C",
+      "symbol": "water.waves",
+      "caption": "Miles'ın 'canlı' fotoğrafı",
+      "description": "Güneşin ufka yeni değdiği altın saatte körfez, solda ahşap bir tekne. 15 Mayıs'ta 18:22'de çekilmiş; Miles'ın 20:25'te gönderdiği grup sohbetinden kaydedilmiş.",
+      "availableAfterQuestion": 6
+    },
+    {
+      "id": "p10",
+      "fileName": "DSC_8867.JPG",
+      "imageFile": "p10.jpg",
+      "takenAt": "2026-05-15T20:18",
+      "location": "Süit 204",
+      "color": "#E8761A",
+      "symbol": "camera.fill",
+      "caption": "Prova paketi #7",
+      "description": "Saat 20:18'de Süit 204'ün içinde çekilmiş: şifonyer boş, yüzük kutusu yok ve aynada parlak turuncu bir askıdan sarkan bir kamera yansıyor.",
+      "availableAfterQuestion": 7
+    }
+  ],
+  "videos": [
+    {
+      "id": "v01",
+      "fileName": "VID_6030.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2026-05-15T20:20",
+      "durationSec": 8,
+      "location": "Salon",
+      "caption": "Çiçek kemerleri",
+      "description": "Hazel'ın salondaki çiçek kemerlerini çektiği video. Ekrandaki bilgi ilk karede 05/15/2026 20:20:00 yazıyor ve 20:20:08'e kadar sürüyor. Hazel'ın sesi son kurdeleleri yerleştirdiğini söylüyor.",
+      "availableAfterQuestion": 4
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Çekim listesi (Miles'tan)",
+      "modifiedAt": "2026-05-15T09:00",
+      "body": "15 Mayıs çekim listesi:\n17:50 Altın saat başlıyor, körfez güvertesi.\nGün batımı 18:21.\n18:30 Altın saat bitiyor.\n19:00 Prova yemeği, teras.\n19:05'te grup fotoğrafı."
+    },
+    {
+      "id": "n2",
+      "title": "Süit kontrol listesi",
+      "modifiedAt": "2026-05-15T17:20",
+      "body": "Süit 204 kart anahtarı: sadece BENDE.\nYüzük kutusu şifonyerin üstünde, mavi kadife.\nKapı yalnızca ben koridorda olduğumda mandalda.\nYüzük kutusunu asla başıboş bırakma."
+    },
+    {
+      "id": "n3",
+      "title": "Nedime yapılacaklar",
+      "modifiedAt": "2026-05-14T22:00",
+      "body": "Grace'in duvağını al.\nÇiçek kemerlerini Hazel'la kontrol et.\nYeminler için mendil.\nMiles'ın kamerasına gülümse."
+    },
+    {
+      "id": "n4",
+      "title": "Konuşma taslağı",
+      "modifiedAt": "2026-05-13T23:30",
+      "body": "Grace, şakalarına gülen tek kişiyi buldun.\nGelinin, damadın ve sonsuzluğun şerefine."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m-gate",
+      "from": "Gullcrest Resort Güvenlik",
+      "address": "security@gullcrest-resort.example",
+      "to": "Nora Keane",
+      "subject": "Kapı kaydı, 15 Mayıs",
+      "time": "2026-05-16T06:30",
+      "unread": true,
+      "body": "Kapı kaydı, Cuma, 15 Mayıs:\n17:42 GİRİŞ çiçek minibüsü, Tobias Marsh\n18:50 GİRİŞ catering kamyonu\n19:45 ÇIKIŞ çiçek minibüsü, Tobias Marsh\n21:10 ÇIKIŞ catering kamyonu\n19:45'ten 21:10'a kadar kapıdan başka araç geçmedi.",
+      "attachments": [
+        {
+          "name": "gate-log-15-05.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m-tobias",
+      "from": "Tobias Marsh",
+      "address": "tobias@marshflowers.example",
+      "to": "Nora Keane",
+      "subject": "İkinci hatırlatma: ödenmemiş çiçek faturası",
+      "time": "2026-05-14T18:00",
+      "body": "Nora,\nÜç kez rica ettim. Kemerler için kesilen 2.400 $'lık fatura hâlâ ödenmedi.\nYarın teslim edeceğim ama mecbur olduğumdan bir dakika bile fazla KALMAYACAĞIM.\nTobias.",
+      "attachments": []
+    },
+    {
+      "id": "m-venue",
+      "from": "Hazel Brandt",
+      "address": "hazel@brandtevents.example",
+      "to": "Nora Keane",
+      "subject": "Akış planı, Cuma 15 Mayıs",
+      "time": "2026-05-15T08:00",
+      "body": "Akış planı:\n19:00 Prova yemeği, teras.\n20:20 Çiçek kemerleri salona kuruluyor (Grace için ilerlemeyi çekeceğim).\n21:00 Gelin süitini kontrol et.\nHazel.",
+      "attachments": []
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r1",
+      "kind": "memo",
+      "title": "Kendime not",
+      "recordedAt": "2026-05-15T20:11",
+      "durationSec": 17,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Nora",
+          "text": "Tamam... kendime not. Yüzük mavi kutuda güvende."
+        },
+        {
+          "t": 5.0,
+          "speaker": "Nora",
+          "text": "Miles'ın çayını almaya çıkarken kapıyı mandalda bıraktım."
+        },
+        {
+          "t": 9.6,
+          "speaker": "Nora",
+          "text": "Neden bu kadar... uykum geldi? Oda... biraz dönüyor."
+        },
+        {
+          "t": 14.0,
+          "speaker": "Nora",
+          "text": "Sadece beş dakika. Yalnızca beş."
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "caller": "Logan Pike",
+      "recordedAt": "2026-05-15T20:24",
+      "durationSec": 15,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.5,
+          "speaker": "Logan",
+          "text": "Nora, ben Logan. Aç şunu!"
+        },
+        {
+          "t": 2.8,
+          "speaker": "Logan",
+          "text": "Resort barındayım, grup çok gürültülü, o yüzden dinle."
+        },
+        {
+          "t": 7.0,
+          "speaker": "Logan",
+          "text": "Bu akşam haddimi aştım, o borç yüzünden bağırdım."
+        },
+        {
+          "t": 11.2,
+          "speaker": "Logan",
+          "text": "Grace'e özür dilediğimi söyle. Geri ödeyeceğim, yemin ederim. Beni ara."
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "caller": "Grace Holloway",
+      "recordedAt": "2026-05-16T06:50",
+      "durationSec": 18,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Grace",
+          "text": "Nora, benim. Kliniğin dışındayım."
+        },
+        {
+          "t": 3.4,
+          "speaker": "Grace",
+          "text": "Çayına hap koyulmuş diyorlar. Senin yapmadığını biliyorum."
+        },
+        {
+          "t": 8.4,
+          "speaker": "Grace",
+          "text": "Herkes yüzüğü senin aldığını düşünüyor. Yüzük umurumda değil, sen umurumdasın."
+        },
+        {
+          "t": 14.0,
+          "speaker": "Grace",
+          "text": "Tören saat dörtte. Uyan. Lütfen."
+        }
+      ]
+    }
+  ],
+  "suspects": [
+    {
+      "id": "logan",
+      "name": "Logan Pike",
+      "role": "Damadın kuzeni",
+      "color": "#C95A5A",
+      "symbol": "person.fill",
+      "imageFile": "s-logan.jpg"
+    },
+    {
+      "id": "hazel",
+      "name": "Hazel Brandt",
+      "role": "Düğün organizatörü",
+      "color": "#5AC9B4",
+      "symbol": "pencil.and.list.clipboard",
+      "imageFile": "s-hazel.jpg"
+    },
+    {
+      "id": "miles",
+      "name": "Miles Draper",
+      "role": "Düğün fotoğrafçısı",
+      "color": "#E8761A",
+      "symbol": "camera.fill",
+      "imageFile": "s-miles.jpg"
+    },
+    {
+      "id": "tobias",
+      "name": "Tobias Marsh",
+      "role": "Resort çiçekçisi",
+      "color": "#7BC95A",
+      "symbol": "leaf.fill",
+      "imageFile": "s-tobias.jpg"
+    }
+  ],
+  "culpritId": "miles",
+  "ending": {
+    "truth": [
+      "Saat 19:34'te Nora, aile yadigârı yüzüğün şifonyerin üzerindeki mavi kutuda durduğu fotoğrafını çekti. Yaklaşık 19:55'te Miles ona 'sinirleri için papatya çayı' getirdi. Çay ezilmiş uyku haplarıyla katkılanmıştı. 20:11'e gelindiğinde sesli notu peltekleşmişti, 20:14'te ise 'so sleeepy' yazıyordu.",
+      "Nora, çayı Miles'tan almak için kapıyı mandalda bırakmıştı. Saat 20:18'de Miles içeri geri girdi, yüzüğü aldı ve boş şifonyeri yanlışlıkla fotoğrafladı. Turuncu kamera askısı o fotoğraftaki aynada görünüyor.",
+      "Saat 20:25'te Miles grup sohbetine 'canlı gün batımı' fotoğrafı attı. EXIF verisi, fotoğrafın kendi çekim listesindeki 18:21 gün batımından hemen sonra, 18:22'de çekildiğini gösteriyor. Alibi olarak düşünülmüştü ama misafirler güneşin çoktan battığını fark etti.",
+      "Yanlış yönlendiren şüphelilerin hepsinin alibisi var. Tobias 19:45'te kapıdan çıktı. Hazel anahtar kartını 20:00'de geri verdi ve 20:20'den itibaren kemerleri çekiyordu. Logan borcu yüzünden bağırdı, ama 20:24'teki sesli mesajı ve 20:31'deki bar fişi onu resort barında gösteriyor.",
+      "Saat 23:40'ta Miles, Nora'ya 'prova fotoğraflarını' gönderdi. Dosyalar arasında yanlışlıkla ayna fotoğrafı da vardı. Polis yüzüğü Brindle Bay'deki bir rehinci dükkânında, Miles'ın kimliğiyle rehin bırakılmış olarak buldu; bir komisyoncuya olan 18.000 $'lık borcu kapatmak için rehin bırakılmıştı. Nora öğleden sonra uyandı ve saat 16:00'da Grace'i altar yoluna kadar götürdü.",
+      "Nora'nın telefonunu bu kadar dikkatle okuduğunuz için teşekkürler. Yüzük yeniden Grace'in parmağında."
+    ],
+    "wrongVerdictNote": "Yanlış kişi. Miles'ın 'canlı' gün batımı fotoğrafının gerçekte ne zaman çekildiğini 18:21'deki gün batımı saatiyle karşılaştırın ve 20:18'deki ayna fotoğrafındaki askıya bakın."
+  }
+}

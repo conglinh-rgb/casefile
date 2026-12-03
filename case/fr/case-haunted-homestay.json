@@ -1,0 +1,1197 @@
+{
+  "id": "haunted-homestay",
+  "title": "La Pension hantée",
+  "language": "fr",
+  "voices": {
+    "Dale": {
+      "gender": "male"
+    },
+    "Jonah": {
+      "gender": "male"
+    },
+    "Maeve": {
+      "gender": "female"
+    },
+    "Walt": {
+      "gender": "male"
+    },
+    "Walt, le gardien": {
+      "gender": "male"
+    }
+  },
+  "narrator": {
+    "name": "Jonah Reeves",
+    "role": "Guide de randonnée, neveu de Maeve",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "lockscreen",
+      "time": "08:00",
+      "date": "Mercredi 11 novembre",
+      "wallpaperColor": "#1F2E2A",
+      "notifications": [
+        {
+          "app": "Messages",
+          "title": "Clients du Cloudrest",
+          "body": "Kelsey : 400k vues, tout le monde veut le fantôme !",
+          "time": "07:58"
+        },
+        {
+          "app": "Téléphone",
+          "title": "Appel manqué : Jonah",
+          "body": "7 appels manqués",
+          "time": "07:45"
+        },
+        {
+          "app": "Messages",
+          "title": "Cousin Dale",
+          "body": "Maeve, appelle-moi. Vends avant que ça empire.",
+          "time": "07:30"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Trois nuits d'affilée, exactement à la même heure, un fantôme a chanté devant le Cloudrest Guesthouse, à Marrow Ridge. Et sur la fenêtre du deuxième étage : des empreintes de mains qui brillaient dans le noir."
+    },
+    {
+      "type": "text",
+      "text": "Je m'appelle Jonah Reeves. Je suis guide de randonnée et je parcours ces montagnes la nuit depuis quinze ans. Je n'ai jamais vu de fantôme."
+    },
+    {
+      "type": "calls",
+      "contact": "Tante Maeve",
+      "attempts": 7,
+      "answered": true,
+      "answeredBy": "Walt, le gardien",
+      "thoughts": [
+        "7 h 45, 11 novembre. Tante Maeve est arrivée chez moi à trois heures du matin, trempée, sans son téléphone.",
+        "Elle refuse d'y retourner. Ni pour les clients, ni pour rien au monde.",
+        "Sept appels. Son téléphone a sonné dans la cuisine jusqu'à ce que quelqu'un décroche."
+      ],
+      "audioFile": "intro_call.m4a",
+      "lines": [
+        {
+          "t": 0.4,
+          "speaker": "Walt",
+          "text": "Allô ? Ce téléphone sonne sur la table de la cuisine depuis l'aube."
+        },
+        {
+          "t": 4.8,
+          "speaker": "Jonah",
+          "text": "Walt, c'est Jonah. C'est toi ?"
+        },
+        {
+          "t": 7.6,
+          "speaker": "Walt",
+          "text": "Oui. Maeve est partie en courant en pantoufles à deux heures. Son thé est encore tiède dans la tasse."
+        },
+        {
+          "t": 13.0,
+          "speaker": "Walt",
+          "text": "Moi aussi, j'ai entendu le chant, Jonah. C'était ma voix. Ma propre voix, et je ne chantais pas."
+        },
+        {
+          "t": 19.0,
+          "speaker": "Jonah",
+          "text": "Ne bouge pas. Je monte récupérer le téléphone."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Voilà ce qui cloche. Un promoteur a proposé de racheter le terrain de Tante Maeve pour un tiers de sa valeur. Elle a refusé. Et puis le fantôme est apparu. Drôle de coïncidence."
+    },
+    {
+      "type": "text",
+      "text": "J'ai récupéré son téléphone à 8 h 00. Je ne vais pas y toucher moi-même : je suis de la famille, je ne suis pas objectif. C'est vous qui allez le lire. Chaque message, chaque photo, chaque minute."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Un fantôme qui respecte un horaire ? Difficile à croire.",
+          "replies": [
+            "Justement. Un fantôme avec un emploi du temps, c'est quelqu'un avec un plan. Trouvez le plan."
+          ]
+        },
+        {
+          "text": "Et si c'était vraiment un fantôme ?",
+          "replies": [
+            "Alors il a laissé des empreintes, un enregistrement vocal et un reçu de boutique. Les fantômes ne commandent pas en ligne. Continuez à lire."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Le téléphone de Tante Maeve contient le groupe de discussion des clients, ses notes, ses mails, ses photos et ses mémos vocaux. Le reste se débloquera au fur et à mesure."
+    },
+    {
+      "type": "text",
+      "text": "Première tâche : ouvrez Messages et découvrez à quelle heure précise le chant commence."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "context": "Le téléphone s'ouvre sur Messages. Le groupe des clients est rempli de plaintes sur les nuits au Cloudrest Guesthouse.",
+      "prompt": "D'après les plaintes des clients, à quelle heure le chant commence-t-il chaque nuit ?",
+      "accepted": [
+        "02:00",
+        "2:00",
+        "2h",
+        "2h00",
+        "02h00",
+        "2 heures",
+        "deux heures",
+        "2h du matin",
+        "2am",
+        "2 am",
+        "2:00 am",
+        "0200",
+        "200",
+        "2 o'clock",
+        "two o'clock",
+        "2 a.m.",
+        "2:00 a.m.",
+        "two am",
+        "2 AM sharp",
+        "2 in the morning"
+      ],
+      "nearMisses": [
+        {
+          "answer": "02:21",
+          "reply": "C'est l'heure à laquelle Kelsey a posté sa plainte. Lisez ce que disent les clients sur le début du chant."
+        },
+        {
+          "answer": "minuit",
+          "reply": "Plus tard. Les clients ont tous regardé leur montre."
+        }
+      ],
+      "correctReply": "Exact : 2 h 00, chaque nuit, à la minute près. Les fantômes ne respectent pas d'habitude un horaire.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Consultez l'application Messages, le groupe des clients.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Ouvrez le groupe « Clients du Cloudrest » et lisez les plaintes.",
+          "appId": "messages",
+          "itemId": "c-guests"
+        },
+        {
+          "level": 3,
+          "text": "Deux clients disent que le chant commence exactement à la même heure. Elle est écrite dans les messages de Dennis et de Kelsey.",
+          "appId": "messages",
+          "itemId": "c-guests"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Les notes de Maeve sont ouvertes. L'une d'elles indique qui détient quelle clé. Les fantômes n'ont pas besoin de clés, mais le grenier est fermé à clé.",
+      "prompt": "Qui détient la seule clé de la trappe du grenier ?",
+      "accepted": [
+        "Dale",
+        "Dale Whitlock",
+        "Whitlock",
+        "D. Whitlock",
+        "M. Whitlock",
+        "cousin Dale",
+        "le cousin Dale",
+        "Whitlock Dale",
+        "Mr. Whitlock",
+        "Mr Whitlock",
+        "Mr. Dale"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Maeve",
+          "reply": "Maeve a les clés de la porte d'entrée et de la cuisine. Lisez la ligne du grenier."
+        },
+        {
+          "answer": "Walt",
+          "reply": "Walt a la clé du portail. Lisez la ligne du grenier."
+        }
+      ],
+      "correctReply": "Exact : Dale, le cousin qui a « réparé le toit ». Personne d'autre ne peut ouvrir ce grenier.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Ouvrez l'application Notes.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "Ouvrez la note intitulée « Clés de la maison ».",
+          "appId": "notes",
+          "itemId": "n1"
+        },
+        {
+          "level": 3,
+          "text": "La ligne de la trappe du grenier se termine par un nom et « depuis qu'il a réparé le toit ».",
+          "appId": "notes",
+          "itemId": "n1"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "context": "Le Dictaphone est ouvert. Maeve a enregistré Walt en train de chanter pour le site de la pension, quelques semaines avant le début des apparitions.",
+      "prompt": "Dans l'enregistrement de Walt, comment s'appelle la chanson ?",
+      "accepted": [
+        "Misty Hollow",
+        "Down in the Misty Hollow",
+        "Down in Misty Hollow",
+        "chanson Misty Hollow",
+        "Misty Hollow Lullaby",
+        "Misty Hollow song",
+        "song Misty Hollow",
+        "The song Misty Hollow"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Cloudrest",
+          "reply": "Cloudrest, c'est le nom de la pension. Écoutez le titre que Walt annonce."
+        },
+        {
+          "answer": "Chanson folk",
+          "reply": "Walt annonce lui-même la chanson au début. Réécoutez."
+        }
+      ],
+      "correctReply": "Exact : « Misty Hollow ». C'est la même chanson que les clients entendent à 2 h 00.",
+      "unlocks": {
+        "apps": [
+          "photos"
+        ],
+        "items": [
+          {
+            "id": "photos.p06",
+            "label": "Photo des empreintes de mains lumineuses"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Consultez le Dictaphone.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Écoutez « Chanson de Walt pour le site » et lisez les premières lignes de la transcription.",
+          "appId": "voiceMemos",
+          "itemId": "r1"
+        },
+        {
+          "level": 3,
+          "text": "Juste après que Maeve dit « quand tu veux », Walt annonce le titre de la chanson.",
+          "appId": "voiceMemos",
+          "itemId": "r1"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "mediaOnly": true,
+      "context": "Une nouvelle photo est apparue dans la galerie : les empreintes de mains que les clients ont vues sur la fenêtre du deuxième étage.",
+      "prompt": "Sur la photo des empreintes, de quelle couleur brillent-elles ?",
+      "accepted": [
+        "vert",
+        "verte",
+        "vert clair",
+        "vert vif",
+        "vert fluo",
+        "vert citron",
+        "vert lumineux",
+        "lueur verte",
+        "green",
+        "light green",
+        "bright green",
+        "neon green",
+        "lime green",
+        "glowing green",
+        "green glow"
+      ],
+      "nearMisses": [
+        {
+          "answer": "blanc",
+          "reply": "Regardez la teinte. Ce n'est pas blanc."
+        },
+        {
+          "answer": "bleu",
+          "reply": "Plus proche de la couleur des pins sur la crête."
+        }
+      ],
+      "correctReply": "Exact : vert. Des mains de fantôme qui brillent comme un jouet ? Suspect.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Ouvrez Photos, la nouvelle photo.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Ouvrez la photo prise à 2 h 26 le 9 novembre (la fenêtre avec les empreintes).",
+          "appId": "photos",
+          "itemId": "p06"
+        },
+        {
+          "level": 3,
+          "text": "Les empreintes brillent de la couleur des jeunes feuilles.",
+          "appId": "photos",
+          "itemId": "p06"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "Les mails de Maeve sont ouverts. Parmi les spams, une confirmation de commande d'une boutique en ligne adressée à « D. Whitlock ».",
+      "prompt": "En plus d'une enceinte et d'une batterie externe, quel type de peinture figurait dans la commande du 2 novembre ?",
+      "accepted": [
+        "peinture phosphorescente",
+        "peinture fluorescente",
+        "peinture luminescente",
+        "peinture lumineuse",
+        "peinture qui brille dans le noir",
+        "phosphorescente",
+        "peinture phosphorescente verte",
+        "peinture fluo",
+        "glow paint",
+        "glow in the dark paint",
+        "glow-in-the-dark paint",
+        "glowing paint",
+        "luminous paint",
+        "phosphorescent paint",
+        "fluorescent paint",
+        "glow in dark paint",
+        "green glow paint",
+        "glow paint 2 jars",
+        "glow-in-the-dark"
+      ],
+      "nearMisses": [
+        {
+          "answer": "peinture verte",
+          "reply": "Le vert, c'est la couleur de la lueur. Quel type de peinture est-ce ?"
+        },
+        {
+          "answer": "peinture blanche",
+          "reply": "Relisez le nom des articles de la commande."
+        }
+      ],
+      "correctReply": "Exact : de la peinture phosphorescente. Deux pots, commandés par Dale six jours avant la première « apparition ».",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Vidéo nocturne de Kelsey"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Ouvrez Mail.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Ouvrez « Commande n° TN-58213 confirmée ».",
+          "appId": "mail",
+          "itemId": "m-order"
+        },
+        {
+          "level": 3,
+          "text": "Regardez la liste des articles : une enceinte, une batterie externe et deux pots d'une peinture spéciale.",
+          "appId": "mail",
+          "itemId": "m-order"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "mediaOnly": true,
+      "context": "La vidéo nocturne de Kelsey est maintenant dans la galerie. Elle a été filmée depuis le balcon des clients la deuxième nuit.",
+      "prompt": "Quelle heure affiche l'horodatage à l'écran quand le chant commence ?",
+      "accepted": [
+        "02:00",
+        "2:00",
+        "02:00:14",
+        "2:00:14",
+        "2h",
+        "2h00",
+        "02h00",
+        "2 heures",
+        "2am",
+        "2 am",
+        "2:00 am",
+        "0200",
+        "020014",
+        "2 a.m.",
+        "2:00 a.m."
+      ],
+      "nearMisses": [
+        {
+          "answer": "02:21",
+          "reply": "C'est l'heure à laquelle Kelsey a envoyé son message. Regardez l'horodatage de la vidéo quand la voix commence."
+        },
+        {
+          "answer": "01:59",
+          "reply": "Continuez à regarder. Le chant n'a pas encore commencé."
+        }
+      ],
+      "correctReply": "Exact : 02:00:14 à l'écran. Le fantôme est ponctuel à la seconde près.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "mail.m-hotel",
+            "label": "Mail de Grant : réservation d'hôtel"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Ouvrez la vidéo dans la galerie.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Lancez la vidéo nocturne de Kelsey (v01) et regardez l'horodatage dans le coin.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "La chanson commence à 02:00:14. L'heure et les minutes suffisent.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "Un nouveau mail de Grant vient d'arriver. C'est l'agent du promoteur, et le suspect préféré de tout le monde.",
+      "prompt": "Dans quelle ville Grant a-t-il séjourné les nuits du 8 au 11 novembre ?",
+      "accepted": [
+        "Dunmere",
+        "ville de Dunmere",
+        "à Dunmere",
+        "Dunmere (ville)",
+        "Dunmere city",
+        "In Dunmere",
+        "Dunmere (city)",
+        "the city of Dunmere"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Marrow Ridge",
+          "reply": "C'est là que se trouve la maison d'hôtes. Son hôtel était ailleurs."
+        },
+        {
+          "answer": "Kestrel City",
+          "reply": "Lisez la confirmation de réservation jointe à son mail."
+        }
+      ],
+      "correctReply": "Exact : Dunmere, à une heure de route en contrebas. L'alibi de Grant tient.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p10",
+            "label": "Photo prise par la brèche du toit du grenier"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Ouvrez Mail.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Ouvrez le mail de Grant contenant la réservation d'hôtel transférée.",
+          "appId": "mail",
+          "itemId": "m-hotel"
+        },
+        {
+          "level": 3,
+          "text": "La réservation indique Dunmere Riverside Hotel, du 8 au 11 novembre.",
+          "appId": "mail",
+          "itemId": "m-hotel"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "Maeve a pris une dernière photo le 10 novembre, par une brèche dans les bardeaux du toit, au-dessus du grenier verrouillé.",
+      "prompt": "Quelle marque est inscrite sur l'enceinte cachée dans le grenier ?",
+      "accepted": [
+        "ECHO",
+        "ECHO mini",
+        "enceinte ECHO",
+        "enceinte ECHO mini",
+        "Echo mini enceinte",
+        "echo speaker",
+        "ECHO mini speaker",
+        "the ECHO mini"
+      ],
+      "nearMisses": [
+        {
+          "answer": "JBL",
+          "reply": "Lisez le logo imprimé sur le boîtier de l'enceinte."
+        },
+        {
+          "answer": "Sony",
+          "reply": "Lisez le logo imprimé sur le boîtier de l'enceinte. Il correspond à la commande en boutique."
+        }
+      ],
+      "correctReply": "Exact : ECHO mini, la même enceinte que dans la commande de Dale. Le fantôme chante depuis un gadget à 39 $.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Ouvrez Photos.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Ouvrez la dernière photo, prise le 10 novembre à 14 h 20.",
+          "appId": "photos",
+          "itemId": "p10"
+        },
+        {
+          "level": 3,
+          "text": "L'enceinte est posée sur la poutre, enveloppée de ruban adhésif noir. Le logo à l'avant indique la marque et « mini ».",
+          "appId": "photos",
+          "itemId": "p10"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Ce n'est pas ça. Revoyez les faits sur le téléphone.",
+    "Ça ne correspond pas. Relisez l'élément que vous venez d'ouvrir.",
+    "Ce n'est pas ça. L'information dont vous avez besoin est toujours sur le téléphone.",
+    "Ça ne correspond pas. Vérifiez à nouveau les heures et les noms sur le téléphone."
+  ],
+  "finalePrompt": "Vous avez réuni tous les faits du téléphone de Tante Maeve. D'après ces faits, qui a mis en scène la hantise ?",
+  "phone": {
+    "ownerName": "Maeve Hollis",
+    "clock": "08:00",
+    "today": "2026-11-11",
+    "wallpaperColor": "#2E4A3F",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#7BA66B",
+        "symbol": "house.fill",
+        "caption": "Cloudrest Guesthouse",
+        "imageFile": "p01.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 11,
+        "markedDays": [
+          2,
+          9,
+          10,
+          11
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Messages",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "Aucun message pour l'instant",
+        "placeholderCaption": "Messages de Maeve",
+        "badgeCount": 2
+      },
+      {
+        "id": "photos",
+        "name": "Photos",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "Aucune photo pour l'instant",
+        "placeholderCaption": "Photos du téléphone",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notes",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aucune note pour l'instant",
+        "placeholderCaption": "Notes de Maeve",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Dictaphone",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aucun enregistrement pour l'instant",
+        "placeholderCaption": "Enregistrements et messages vocaux",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "Mail",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aucun mail pour l'instant",
+        "placeholderCaption": "Mails de Maeve",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-guests",
+      "name": "Clients du Cloudrest",
+      "color": "#34C759",
+      "unread": true,
+      "messages": [
+        {
+          "from": "me",
+          "time": "2026-11-08T16:05",
+          "text": "Bienvenue au Cloudrest Guesthouse, tout le monde ! Ragoût servi à 19 h. Silence à partir de 22 h."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-09T02:21",
+          "text": "Kelsey : Quelqu'un d'autre est réveillé ?? Quelqu'un CHANTE dehors. Ça a commencé à 2 h pile."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-09T02:24",
+          "text": "Dennis (Chambre 2) : Pareil. Une vieille voix, à 2 h pile. J'ai regardé ma montre."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-09T08:10",
+          "text": "Tess (Chambre 3) : Il y a des empreintes de mains sur ma fenêtre. Deuxième étage. À l'extérieur. Elles brillaient."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-10T02:03",
+          "text": "Kelsey : Ça recommence. Encore 2 h. Deuxième nuit. Je filme."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-10T06:30",
+          "text": "Dennis (Chambre 2) : On s'en va. Merci de rembourser la dernière nuit."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-10T06:41",
+          "text": "Bien sûr. Je suis vraiment désolée. Je ne comprends pas ce qui se passe ici."
+        }
+      ]
+    },
+    {
+      "id": "c-dale",
+      "name": "Cousin Dale",
+      "color": "#C97B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-10-12T19:02",
+          "text": "Maeve, le promoteur m'a encore appelé. Tu as réfléchi à l'offre ?"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-12T19:10",
+          "text": "Ma réponse n'a pas changé, Dale. Le Cloudrest n'est pas à vendre."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-14T19:55",
+          "text": "J'ai enregistré Walt en train de chanter pour le site web. Je t'envoie le fichier."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-14T19:58",
+          "text": "Parfait, merci ! Les clients vont adorer."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-20T11:30",
+          "text": "Le toit est réparé. Je garde la clé du grenier puisque c'est moi qui ai fait les travaux. N'y monte pas, les poutres sont pourries."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-09T08:30",
+          "text": "Dale, les clients s'en vont. Des voix, des empreintes de mains. Qu'est-ce qui se passe ?"
+        },
+        {
+          "from": "them",
+          "time": "2026-11-09T08:41",
+          "text": "Vieille maison, vieux esprits. C'est peut-être un signe qu'il faut vendre, Maeve."
+        }
+      ]
+    },
+    {
+      "id": "c-walt",
+      "name": "Walt",
+      "color": "#A68B5B",
+      "unread": false,
+      "messages": [
+        {
+          "from": "me",
+          "time": "2026-11-09T02:30",
+          "text": "Walt, c'est toi qui chantes dans la cour ?"
+        },
+        {
+          "from": "them",
+          "time": "2026-11-09T02:31",
+          "text": "Non, Maeve. Je suis dans ma cabane avec mon thé. Tu es assise en face de moi. Je l'entends aussi. On dirait ma voix, hein ? Étrange."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-10T06:00",
+          "text": "J'ai fait le tour de la cour ce matin. Aucune trace de pas. Rien que le froid."
+        }
+      ]
+    },
+    {
+      "id": "c-kelsey",
+      "name": "Kelsey Lane (cliente)",
+      "color": "#FF9500",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-11-09T09:15",
+          "text": "Maeve, je peux poster ma vidéo de la nuit ? Ça pourrait même t'amener plus de clients, mdr."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-09T09:20",
+          "text": "S'il te plaît, non. Les gens vont croire que la maison est maudite."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-10T07:10",
+          "text": "Désolée ! C'est déjà en ligne. 400k vues. Tout le monde veut voir le fantôme."
+        }
+      ]
+    },
+    {
+      "id": "c-jonah",
+      "name": "Jonah",
+      "color": "#5CC8D7",
+      "unread": true,
+      "messages": [
+        {
+          "from": "me",
+          "time": "2026-11-10T21:30",
+          "text": "Jonah, je n'en peux plus. Demain, je descends en ville."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-10T21:40",
+          "text": "Viens chez moi. Je ferai de la soupe. Et Tante Maeve, les fantômes n'utilisent pas le Bluetooth."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-11T02:14",
+          "text": "Ça chante encore. Je pars MAINTENANT. Je descends la colline à pied."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-11T06:40",
+          "text": "Tante Maeve est arrivée chez moi à 3 h du matin, trempée, sans son téléphone. Je vais aller le récupérer à la maison d'hôtes."
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "p01",
+      "fileName": "IMG_6001.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-10-30T09:10",
+      "location": "Cloudrest Guesthouse",
+      "color": "#7BA66B",
+      "symbol": "house.fill",
+      "caption": "Le Cloudrest Guesthouse en plein jour",
+      "description": "Le chalet en bois du Cloudrest Guesthouse sur le versant de Marrow Ridge à 9 h 10, brume matinale dans la vallée. Deux étages, une enseigne lumineuse « CLOUDREST GUESTHOUSE »."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_6002.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2026-11-07T15:30",
+      "location": "Chambre 3",
+      "color": "#C9A56B",
+      "symbol": "photo.fill",
+      "caption": "Chambre d'hôte, Chambre 3",
+      "description": "La Chambre 3 préparée pour de nouveaux clients : un lit double aux draps blancs, une fenêtre donnant sur les vergers en terrasses."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_6020.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2026-11-10T11:20",
+      "location": "Palier du deuxième étage",
+      "color": "#8E8E93",
+      "symbol": "lock.fill",
+      "caption": "Trappe du grenier",
+      "description": "Une trappe de grenier en bois au plafond du palier du deuxième étage, fermée par un cadenas en laiton."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_6012.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2026-11-09T02:12",
+      "location": "Cabane du gardien",
+      "color": "#A68B5B",
+      "symbol": "person.fill",
+      "caption": "Walt dans sa cabane à 2 h 12",
+      "description": "Le vieux Walt Pruitt souriant, une pipe en bois à la main, dans sa cabane, une tasse de thé devant lui. Maeve a pris la photo à 2 h 12 le 9 novembre, pendant que le chant résonnait encore dans la cour."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_5990.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2026-10-25T14:00",
+      "location": "Réception de la maison d'hôtes",
+      "color": "#4A7BA6",
+      "symbol": "briefcase.fill",
+      "caption": "Carte de visite du promoteur",
+      "description": "Une carte de visite : HIGHLAND HORIZON LAND, Grant Calloway, Responsable des acquisitions, Dunmere."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_6013.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2026-11-09T02:26",
+      "location": "Fenêtre du deuxième étage, Chambre 3",
+      "color": "#3FB36A",
+      "symbol": "camera.fill",
+      "caption": "Empreintes de mains sur la fenêtre",
+      "description": "Huit empreintes de mains luisent d'un vert vif sur l'extérieur de la fenêtre de la Chambre 3, de nuit. Photo prise à 2 h 26 le 9 novembre.",
+      "availableAfterQuestion": 3
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_5950.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2026-10-18T16:45",
+      "location": "Vergers en terrasses",
+      "color": "#D4A94F",
+      "symbol": "mountain.2.fill",
+      "caption": "Vergers en terrasses à la récolte",
+      "description": "Des vergers de pommiers en terrasses dans la lumière de fin d'après-midi, la brume montant de la vallée en contrebas."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_5985.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2026-10-20T10:15",
+      "location": "Toit, Cloudrest Guesthouse",
+      "color": "#B5651D",
+      "symbol": "hammer.fill",
+      "caption": "Dale répare le toit",
+      "description": "Dale Whitlock sur une échelle, en train de remplacer des bardeaux du toit au-dessus du deuxième étage. L'horodatage dans le coin indique 2026-10-20."
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_6021.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2026-11-10T06:50",
+      "location": "Comptoir de la réception",
+      "color": "#C9A56B",
+      "symbol": "list.bullet.rectangle.fill",
+      "caption": "Notes de départ des clients",
+      "description": "Notes de départ manuscrites de Maeve : Chambre 2 Dennis parti le 10 novembre, motif « chant la nuit ». Chambre 3 Tess partie le 10 novembre, motif « empreintes de mains ». Chambre 1 Kelsey reste, « filme »."
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_6022.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2026-11-10T14:20",
+      "location": "Brèche du toit au-dessus du grenier",
+      "color": "#2E2E2E",
+      "symbol": "bolt.fill",
+      "caption": "Enceinte sur la poutre du grenier",
+      "description": "Par une brèche dans les bardeaux du toit : une petite enceinte noire enveloppée de ruban adhésif noir sur une poutre en bois du grenier. Le logo à l'avant indique ECHO mini.",
+      "availableAfterQuestion": 7
+    }
+  ],
+  "videos": [
+    {
+      "id": "v01",
+      "fileName": "VID_6015.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2026-11-10T02:00",
+      "durationSec": 10,
+      "location": "Balcon des clients, deuxième étage",
+      "caption": "La vidéo nocturne de Kelsey",
+      "description": "La vidéo nocturne de Kelsey Lane depuis le balcon. Brouillard, cour sombre, une lueur verte sur une fenêtre. L'horodatage incrusté va de 02:00:09 à 02:00:19. Un homme se met à chanter à 02:00:14.",
+      "availableAfterQuestion": 5
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Clés de la maison",
+      "modifiedAt": "2026-10-20T11:45",
+      "body": "Porte d'entrée – Maeve\nCuisine et réserve – Maeve, Walt\nPortail – Walt\nTrappe du grenier (cadenas) – Dale, depuis qu'il a réparé le toit\nPas de doubles."
+    },
+    {
+      "id": "n2",
+      "title": "Liste de courses",
+      "modifiedAt": "2026-11-06T08:00",
+      "body": "Farine, 20 lb\nCafé en grains\nBouteille de propane\nDraps propres pour la Chambre 3"
+    },
+    {
+      "id": "n3",
+      "title": "Offre",
+      "modifiedAt": "2026-10-28T21:00",
+      "body": "Offre de Grant : 210 000 $ pour le terrain et la maison. Le terrain vaut environ 650 000 $.\nDale insiste encore et encore. Papa a construit cette maison. JE NE VENDS PAS."
+    },
+    {
+      "id": "n4",
+      "title": "Règles de silence",
+      "modifiedAt": "2026-09-02T09:00",
+      "body": "Silence de 22 h 00 à 7 h 00.\nPetit-déjeuner à 7 h 30.\nBottes retirées à l'entrée."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m-order",
+      "from": "TechNest Shop",
+      "address": "orders@technest.example",
+      "to": "Cloudrest Guesthouse (Maeve Hollis)",
+      "subject": "Commande n° TN-58213 confirmée",
+      "time": "2026-11-02T21:40",
+      "unread": false,
+      "body": "Merci pour votre commande !\nDestinataire : D. Whitlock, aux bons soins de Cloudrest Guesthouse, Marrow Ridge\nArticles :\n1 x Enceinte Bluetooth ECHO mini (noire), $39\n1 x Batterie externe 20 000 mAh, $22\n2 x Peinture phosphorescente, verte, 250 ml, $18 l'unité\nTotal : $97\nLivraison : 5 novembre 2026\nCette confirmation a été envoyée au compte client enregistré au nom de la maison d'hôtes.",
+      "attachments": [
+        {
+          "name": "facture-TN-58213.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m-offer",
+      "from": "Grant Calloway",
+      "address": "grant@highlandhorizon.example",
+      "to": "Maeve Hollis",
+      "subject": "Offre finale pour le terrain du Cloudrest",
+      "time": "2026-10-28T09:00",
+      "unread": false,
+      "body": "Chère Madame Hollis,\nHighland Horizon Land propose $210,000 pour le terrain et la maison. L'offre est valable jusqu'à fin novembre.\nVotre copropriétaire, M. Dale Whitlock, s'est montré très favorable à ce projet.\nCordialement,\nGrant Calloway",
+      "attachments": []
+    },
+    {
+      "id": "m-hotel",
+      "from": "Grant Calloway",
+      "address": "grant@highlandhorizon.example",
+      "to": "Maeve Hollis",
+      "subject": "Tr : Réservation – Je ne serai pas à Marrow Ridge cette semaine",
+      "time": "2026-11-06T17:30",
+      "unread": false,
+      "availableAfterQuestion": 6,
+      "body": "Madame Hollis,\nJe ne pourrai pas passer avant la fin du mois. Je suis à un congrès à Dunmere toute la semaine. Réservation en pièce jointe.\n\n--- Message transféré ---\nDunmere Riverside Hotel, Dunmere\nClient : Grant Calloway\nArrivée le 8 novembre 2026, départ le 11 novembre 2026 (3 nuits)\nConfirmation LC-77412",
+      "attachments": [
+        {
+          "name": "reservation-LC-77412.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m-review",
+      "from": "StayHub",
+      "address": "reviews@stayhub.example",
+      "to": "Cloudrest Guesthouse",
+      "subject": "Nouvel avis 1 étoile",
+      "time": "2026-11-10T08:00",
+      "unread": false,
+      "body": "Un client a laissé un avis 1 étoile : « Vue magnifique, mais un fantôme chante à 2 h du matin. Plus jamais. »\nRépondez à l'avis depuis votre tableau de bord hôte.",
+      "attachments": []
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r1",
+      "kind": "memo",
+      "title": "La chanson de Walt pour le site",
+      "recordedAt": "2026-10-14T19:40",
+      "durationSec": 26,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.5,
+          "speaker": "Maeve",
+          "text": "Enregistrement pour le site, Walt. Quand tu veux."
+        },
+        {
+          "t": 3.5,
+          "speaker": "Walt",
+          "text": "Bonjour, chers clients du Cloudrest. Je suis Walt Pruitt."
+        },
+        {
+          "t": 7.0,
+          "speaker": "Walt",
+          "text": "Je vais vous chanter une vieille chanson des montagnes. Elle s'appelle « Misty Hollow »."
+        },
+        {
+          "t": 12.5,
+          "speaker": "Walt",
+          "text": "[Walt chante] Misty hollow... la brume sur les collines, misty hollow..."
+        },
+        {
+          "t": 21.0,
+          "speaker": "Maeve",
+          "text": "Magnifique, Walt. Merci."
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "kind": "memo",
+      "title": "Maeve : je n'arrive pas à dormir",
+      "recordedAt": "2026-11-10T03:12",
+      "durationSec": 22,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Maeve",
+          "text": "Troisième nuit. On dirait exactement Walt."
+        },
+        {
+          "t": 5.0,
+          "speaker": "Maeve",
+          "text": "Mais Walt était assis à côté de moi dans son chalet la nuit dernière. Pas un mot n'est sorti de sa bouche."
+        },
+        {
+          "t": 10.5,
+          "speaker": "Maeve",
+          "text": "Je ne crois pas aux fantômes. Mais quelqu'un veut me faire partir de cette maison."
+        },
+        {
+          "t": 16.0,
+          "speaker": "Maeve",
+          "text": "Le grenier est fermé à clé. J'irai voir le toit demain."
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "title": "Messagerie : Dale",
+      "caller": "Cousin Dale",
+      "recordedAt": "2026-11-10T21:15",
+      "durationSec": 14,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.5,
+          "speaker": "Dale",
+          "text": "Maeve, c'est Dale. Trois nuits, et les clients sont partis."
+        },
+        {
+          "t": 5.0,
+          "speaker": "Dale",
+          "text": "Vends, Maeve. L'offre de Grant ne durera pas."
+        },
+        {
+          "t": 8.8,
+          "speaker": "Dale",
+          "text": "Pense à ta santé. La maison ne vaut pas tes nuits blanches."
+        }
+      ]
+    }
+  ],
+  "suspects": [
+    {
+      "id": "grant",
+      "name": "Grant Calloway",
+      "role": "Agent du promoteur",
+      "color": "#4A7BA6",
+      "symbol": "briefcase.fill",
+      "imageFile": "s-grant.jpg"
+    },
+    {
+      "id": "walt",
+      "name": "Walt Pruitt",
+      "role": "Vieux gardien",
+      "color": "#A68B5B",
+      "symbol": "mountain.2.fill",
+      "imageFile": "s-walt.jpg"
+    },
+    {
+      "id": "dale",
+      "name": "Dale Whitlock",
+      "role": "Cousin et copropriétaire de Maeve",
+      "color": "#B5651D",
+      "symbol": "hammer.fill",
+      "imageFile": "s-dale.jpg"
+    },
+    {
+      "id": "kelsey",
+      "name": "Kelsey Lane",
+      "role": "Blogueuse voyage, cliente",
+      "color": "#FF9500",
+      "symbol": "camera.fill",
+      "imageFile": "s-kelsey.jpg"
+    }
+  ],
+  "culpritId": "dale",
+  "ending": {
+    "truth": [
+      "Le fantôme chantait à 2 h 00 chaque nuit, et la vidéo de Kelsey affiche 02:00:14 à l'écran. Ce n'est pas l'horaire d'un esprit : c'est le minuteur d'une enceinte.",
+      "Dale détient la seule clé du grenier, et la photo de Maeve prise par l'interstice du toit montre l'enceinte sur la poutre. C'est une ECHO mini, le même modèle que dans la commande du 2 novembre au nom de D. Whitlock, livrée à la maison d'hôtes le 5 novembre.",
+      "La même commande contenait deux pots de peinture phosphorescente. Les empreintes de mains vertes et lumineuses sur la fenêtre de la chambre 3 ont été peintes à la main, pas par un fantôme.",
+      "La voix de Walt était bien réelle, mais à 2 h 12 il était dans son chalet avec Maeve, et il ne chantait pas. L'enregistrement provenait de la séance du 14 octobre pour le site, que Maeve avait elle-même envoyée à Dale.",
+      "Grant avait tous les mobiles, mais il était à Dunmere, au Riverside Hotel, du 8 au 11 novembre. Kelsey n'a filmé que ce qu'on lui montrait. Le promoteur avait secrètement promis à Dale une commission de $48,000 si Maeve vendait.",
+      "Dale a avoué au commissariat. Maeve rentre au Cloudrest, Walt chante « Misty Hollow » dans la cour en plein jour, et les clients reviennent voir une maison hantée sans fantôme."
+    ],
+    "wrongVerdictNote": "Mauvaise personne. Comparez qui détient la clé du grenier dans la note de Maeve sur les clés de la maison avec le nom sur la commande du 2 novembre, et vérifiez le logo de l'enceinte sur la photo du grenier."
+  }
+}

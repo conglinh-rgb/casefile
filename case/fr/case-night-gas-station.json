@@ -1,0 +1,2118 @@
+{
+  "id": "night-gas-station",
+  "title": "La Station-service de nuit",
+  "language": "fr",
+  "voices": {
+    "Jason Pratt": {
+      "gender": "male"
+    },
+    "Marcus Doyle": {
+      "gender": "male"
+    },
+    "Maman": {
+      "gender": "female"
+    },
+    "M. Grant": {
+      "gender": "male"
+    },
+    "Owen Hartley": {
+      "gender": "male"
+    },
+    "Ma sœur Claire": {
+      "gender": "female"
+    }
+  },
+  "narrator": {
+    "name": "Dot Whitaker",
+    "role": "Vendeuse de thé glacé en face de la station",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "text",
+      "text": "Ce téléphone était sous une chaise en plastique à mon stand de thé. Je ne l'ai trouvé qu'à 6 h 10 le 13 mars."
+    },
+    {
+      "type": "text",
+      "text": "Son propriétaire est le pompiste de nuit de la station-service d'en face. Il n'est pas revenu depuis ce matin-là."
+    },
+    {
+      "type": "text",
+      "text": "Hier soir, le téléphone n'arrêtait pas de vibrer. Quelqu'un a laissé un message."
+    },
+    {
+      "type": "voicemail",
+      "from": "Ma sœur Claire",
+      "receivedAt": "2026-03-14T20:40",
+      "audioFile": "intro_voicemail.m4a",
+      "transcript": [
+        {
+          "t": 1.0,
+          "speaker": "Ma sœur Claire",
+          "text": "Owen, c'est ta sœur Claire."
+        },
+        {
+          "t": 3.2,
+          "speaker": "Ma sœur Claire",
+          "text": "Je n'arrive pas à te joindre depuis hier matin."
+        },
+        {
+          "t": 6.3,
+          "speaker": "Ma sœur Claire",
+          "text": "Maman n'arrête pas de demander de tes nouvelles."
+        },
+        {
+          "t": 8.2,
+          "speaker": "Ma sœur Claire",
+          "text": "Si tu entends ça, rappelle-moi, ne serait-ce qu'une fois."
+        },
+        {
+          "t": 11.6,
+          "speaker": "Ma sœur Claire",
+          "text": "Je t'attends."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Je vends du thé glacé en face de la station-service Milepost 9. Je m'appelle Dot Whitaker."
+    },
+    {
+      "type": "text",
+      "text": "À la station, tout le monde dit qu'Owen a pris l'argent du carburant et s'est enfui. Pourtant, la voiture d'Owen est toujours garée derrière la station."
+    },
+    {
+      "type": "text",
+      "text": "Je l'ai signalé au bureau du shérif du comté. Ils ont pris note, mais personne n'a ouvert le téléphone pour le lire."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Pourquoi ne pas donner le téléphone à la station ?",
+          "replies": [
+            "À la station, on dit qu'Owen a pris l'argent. Je veux que quelqu'un d'extérieur lise le téléphone d'abord."
+          ]
+        },
+        {
+          "text": "Qu'est-ce que je dois lire en premier ?",
+          "replies": [
+            "Doucement. Je veux que quelqu'un d'extérieur lise le téléphone d'abord, ensuite on décidera."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "J'ai de mauvais yeux, je n'arrive pas à lire les petits caractères. Je vais poser mes questions une par une, et vous répondrez exactement ce que montre le téléphone."
+    },
+    {
+      "type": "text",
+      "text": "J'ai besoin de la vérité, pas d'être réconfortée. Si je me trompe, dites-le-moi."
+    },
+    {
+      "type": "text",
+      "text": "La carafe de thé glacé qu'Owen remplissait pour les clients de nuit est toujours sur la table du stand. Je n'ai pas eu le cœur de la vider."
+    },
+    {
+      "type": "image",
+      "color": "#2E4A6B",
+      "symbol": "cup.and.saucer.fill",
+      "caption": "La carafe de thé sur la table du stand",
+      "imageFile": "p04.jpg"
+    },
+    {
+      "type": "text",
+      "text": "La première tâche est simple : ouvrez l'application Photos et regardez la photo de la pompe prise au début du service de nuit."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "Le téléphone est ouvert sur l'application Photos. C'est la photo de la pompe du début du service de nuit qu'il faut vérifier en premier.",
+      "prompt": "Combien de litres indique le compteur totalisateur sur cette photo ?",
+      "accepted": [
+        "48 210,6",
+        "48210,6",
+        "48210.6",
+        "48,210.6",
+        "482106",
+        "48 210,6 litres",
+        "48210,6 litres",
+        "48210,6 l",
+        "48 210.6",
+        "48,210.6 liters",
+        "48210.6 liters",
+        "48210.6 l",
+        "48,210.6 l"
+      ],
+      "nearMisses": [
+        {
+          "answer": "1.50",
+          "reply": "Ça, c'est le prix au litre. Regardez le chiffre dans la case du compteur totalisateur."
+        },
+        {
+          "answer": "0.00",
+          "reply": "Ça, c'est le chiffre d'un seul plein. Regardez le chiffre dans la case du compteur totalisateur."
+        }
+      ],
+      "correctReply": "Exact, le compteur totalisateur indique 48 210,6 litres. Ce chiffre ne dit pas encore combien de carburant est réellement sorti de la cuve.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Regardez dans l'application Photos, la photo de la pompe du début du service.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Ouvrez la photo de la pompe et zoomez sur la case de chiffres en haut.",
+          "appId": "photos",
+          "itemId": "p01"
+        },
+        {
+          "level": 3,
+          "text": "Le chiffre qu'il vous faut est dans la case intitulée compteur totalisateur.",
+          "appId": "photos",
+          "itemId": "p01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Vous avez le relevé du compteur totalisateur en début de service. La note d'Owen mentionne la cuve de la pompe 2.",
+      "prompt": "Quel code est inscrit pour la cuve de stockage de la pompe 2 ?",
+      "accepted": [
+        "T2-07",
+        "T207",
+        "T2 07",
+        "code T2-07",
+        "cuve T2-07",
+        "tank T2-07"
+      ],
+      "nearMisses": [
+        {
+          "answer": "T1-03",
+          "reply": "Ça, c'est la cuve d'une autre pompe. Trouvez la cuve de la pompe 2."
+        }
+      ],
+      "correctReply": "Exact, la cuve de la pompe 2 porte le code T2-07. Ce code ne dit pas encore le niveau de carburant dans la cuve.",
+      "unlocks": {
+        "apps": [
+          "calendar"
+        ],
+        "items": [
+          {
+            "id": "photos.p03",
+            "label": "Photo de la pompe en fin de service"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lisez les notes sur les relevés de la cuve.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "Ouvrez la note de relevé de cuve du 12 mars.",
+          "appId": "notes",
+          "itemId": "n2"
+        },
+        {
+          "level": 3,
+          "text": "Le code commence par T2 et se trouve sur la première ligne du service.",
+          "appId": "notes",
+          "itemId": "n2"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "mediaOnly": true,
+      "context": "Vous avez le code de la cuve de la pompe 2. La photo de la pompe en fin de service vient d'apparaître dans l'application Photos.",
+      "prompt": "De combien de litres le compteur totalisateur a-t-il augmenté pendant le service ?",
+      "accepted": [
+        "402",
+        "402 litres",
+        "402,0",
+        "402,00",
+        "402 l",
+        "quatre cent deux",
+        "quatre cent deux litres",
+        "quatre-cent-deux",
+        "402 liters",
+        "402.0",
+        "402.00",
+        "402.0 liters",
+        "402.00 liters",
+        "four hundred two",
+        "four hundred two liters",
+        "four hundred and two liters",
+        "four hundred and two"
+      ],
+      "nearMisses": [
+        {
+          "answer": "48,612.6",
+          "reply": "Ça, c'est le relevé de fin de service. Soustrayez le relevé de début de service du relevé de fin de service."
+        },
+        {
+          "answer": "48,210.6",
+          "reply": "Ça, c'est le relevé de début de service. Soustrayez le relevé de début de service du relevé de fin de service."
+        }
+      ],
+      "correctReply": "Exact, le compteur totalisateur a augmenté de 402 litres. Cette hausse ne dit pas encore combien de carburant est réellement sorti de la cuve.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Regardez dans l'application Photos, la photo de la pompe en fin de service.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Ouvrez la photo de la pompe en fin de service et comparez-la avec celle du début de service.",
+          "appId": "photos",
+          "itemId": "p03"
+        },
+        {
+          "level": 3,
+          "text": "Soustrayez le relevé de début de service du relevé de fin de service.",
+          "appId": "photos",
+          "itemId": "p03"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "Vous avez les litres d'augmentation du compteur totalisateur. Le relevé bancaire montre deux virements de Claire avant le service de nuit.",
+      "prompt": "Quel est le total des deux virements de Claire ?",
+      "accepted": [
+        "1200",
+        "1 200",
+        "1 200 $",
+        "1200 $",
+        "1200 dollars",
+        "mille deux cents",
+        "mille deux cents dollars",
+        "1,2k",
+        "1,200",
+        "$1,200",
+        "1.2k",
+        "1,200 dollars",
+        "twelve hundred",
+        "twelve hundred dollars",
+        "one thousand two hundred",
+        "1200 usd",
+        "1200 bucks"
+      ],
+      "nearMisses": [
+        {
+          "answer": "700",
+          "reply": "Ça, c'est le premier virement. Ajoutez le second."
+        },
+        {
+          "answer": "500",
+          "reply": "Ça, c'est le second virement. Ajoutez le premier."
+        }
+      ],
+      "correctReply": "Exact, les deux virements font 1 200 $ au total. Ce montant ne dit pas encore qui a trafiqué le compteur de la pompe.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Consultez le relevé bancaire et cherchez les virements reçus de Claire.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "Le second virement date du 10 mars.",
+          "appId": "bank",
+          "itemId": "t-claire-2"
+        },
+        {
+          "level": 3,
+          "text": "Additionnez 700 $ et 500 $.",
+          "appId": "bank",
+          "itemId": "t-claire-2"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "Vous avez additionné les virements de Claire. Dans le Dictaphone, il y a un message vocal de Marcus pendant le service de nuit.",
+      "prompt": "Combien de litres Marcus dit-il que la pompe affiche ?",
+      "accepted": [
+        "20,80",
+        "20,8",
+        "20.80",
+        "20.8",
+        "20,80 litres",
+        "20,8 litres",
+        "20,80 l",
+        "vingt virgule quatre-vingts",
+        "20.80 liters",
+        "20.8 liters",
+        "20.80 l",
+        "twenty point eight zero",
+        "twenty point eight",
+        "twenty point eight zero liters",
+        "twenty point eight liters",
+        "twenty point eight oh",
+        "twenty and eight tenths"
+      ],
+      "nearMisses": [
+        {
+          "answer": "20 litres",
+          "reply": "Presque. Réécoutez le moment où Marcus donne les litres affichés sur la pompe."
+        }
+      ],
+      "correctReply": "Exact, Marcus dit que la pompe affiche 20,80 litres. Ce chiffre ne dit pas encore qui a trafiqué le compteur de la pompe.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Écoutez les messages vocaux dans le Dictaphone.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Ouvrez le message vocal de Marcus pendant le service de nuit.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "Marcus donne les litres dans la deuxième phrase du message.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "Vous avez les litres mentionnés par Marcus. Le mail du fournisseur confirme qu'aucune livraison supplémentaire n'a eu lieu cette nuit-là, et la note de relevé de cuve contient les relevés de début et de fin.",
+      "prompt": "Combien de litres de carburant sont réellement sortis de la cuve pendant le service ?",
+      "accepted": [
+        "386",
+        "386 litres",
+        "386 l",
+        "trois cent quatre-vingt-six",
+        "trois cent quatre vingt six",
+        "trois cent quatre-vingt-six litres",
+        "386 liters",
+        "three hundred eighty-six",
+        "three hundred eighty six",
+        "three hundred and eighty six",
+        "three hundred eighty-six liters",
+        "three hundred and eighty-six liters"
+      ],
+      "nearMisses": [
+        {
+          "answer": "3,248",
+          "reply": "Ça, c'est le niveau de la cuve en début de service. Soustrayez le niveau de fin du niveau de début."
+        },
+        {
+          "answer": "2,862",
+          "reply": "Ça, c'est le niveau de la cuve en fin de service. Soustrayez le niveau de fin du niveau de début."
+        }
+      ],
+      "correctReply": "Exact, il est réellement sorti 386 litres de carburant de la cuve. Ce chiffre ne dit pas encore qui a trafiqué le compteur de la pompe.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lisez le mail du fournisseur et la note de relevé de cuve.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Le mail du fournisseur confirme qu'aucune livraison supplémentaire n'a eu lieu. La note de relevé de cuve contient deux relevés.",
+          "appId": "mail",
+          "itemId": "m1"
+        },
+        {
+          "level": 3,
+          "text": "Soustrayez 2 862 de 3 248.",
+          "appId": "mail",
+          "itemId": "m1"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "Vous savez combien de carburant est réellement sorti de la cuve. L'application Fichiers est ouverte ; le mot de passe se compose de deux éléments déjà présents dans le téléphone.",
+      "prompt": "Quel code employé le registre de maintenance indique-t-il pour l'ouverture de l'armoire de la pompe 2 à 01:35 ?",
+      "accepted": [
+        "MG-02",
+        "MG02",
+        "MG 02",
+        "code MG-02",
+        "code employé MG-02",
+        "staff code MG-02"
+      ],
+      "nearMisses": [
+        {
+          "answer": "ST-11",
+          "reply": "Ça, c'est le code de la ligne d'inspection du début de service. Trouvez la ligne de 01:35."
+        },
+        {
+          "answer": "ST-14",
+          "reply": "Ça, c'est le code de la ligne de passation. Trouvez la ligne de 01:35."
+        }
+      ],
+      "correctReply": "Exact, le registre de maintenance indique le code MG-02 à 01:35. Ce code ne dit pas encore à qui il appartient.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p12",
+            "label": "Photo de l'armoire de la pompe 2"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Ouvrez l'application Fichiers. Le mot de passe se compose du numéro de maison dans les messages de Maman et de la date de naissance dans le Calendrier.",
+          "appId": "files"
+        },
+        {
+          "level": 2,
+          "text": "Ouvrez le registre de maintenance des pompes dans l'application Fichiers.",
+          "appId": "files",
+          "itemId": "d1"
+        },
+        {
+          "level": 3,
+          "text": "La ligne de 01:35 indique un code commençant par MG-0.",
+          "appId": "files",
+          "itemId": "d1"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "Vous avez le code du personnel à 01h35. La photo de l'armoire de la pompe 2 vient d'apparaître dans l'app Photos.",
+      "prompt": "Quel code figure sur le scellé de sécurité dans cette photo ?",
+      "accepted": [
+        "S-918",
+        "S918",
+        "S 918",
+        "code S-918",
+        "scellé S-918",
+        "code du scellé S-918",
+        "seal S-918",
+        "seal code S-918"
+      ],
+      "nearMisses": [
+        {
+          "answer": "S-731",
+          "reply": "C'est le scellé de la photo précédente. Regardez le scellé sur la photo de l'armoire qui vient d'apparaître."
+        },
+        {
+          "answer": "carte magnétique",
+          "reply": "La carte magnétique est à côté du scellé. Lisez le code imprimé sur le scellé de sécurité."
+        }
+      ],
+      "correctReply": "Exact, le scellé de sécurité porte le code S-918. Ce code ne dit pas encore à qui le scellé a été attribué.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-dispatch",
+            "label": "Messages de la régulation"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Consultez l'app Photos, la photo de l'armoire de la pompe 2.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Ouvrez la photo de l'armoire de la pompe 2 et zoomez sur le centre de l'image.",
+          "appId": "photos",
+          "itemId": "p12"
+        },
+        {
+          "level": 3,
+          "text": "Le code est imprimé sur le scellé ovale au centre de la photo.",
+          "appId": "photos",
+          "itemId": "p12"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "mediaOnly": true,
+      "context": "Vous avez le code du scellé de sécurité. La conversation avec la régulation est apparue, avec une photo jointe.",
+      "prompt": "Quelle heure indique l'horloge sur la photo envoyée par la régulation ?",
+      "accepted": [
+        "01:10",
+        "1:10",
+        "110",
+        "0110",
+        "1h10",
+        "01h10",
+        "1 heure 10",
+        "une heure dix",
+        "1.10",
+        "1:10 am",
+        "01:10 am",
+        "1:10am",
+        "ten past one",
+        "ten after one",
+        "10 past 1"
+      ],
+      "nearMisses": [
+        {
+          "answer": "01:14",
+          "reply": "C'est l'heure d'envoi du message. Regardez l'horloge sur la photo."
+        },
+        {
+          "answer": "00:47",
+          "reply": "C'est l'heure à laquelle Marcus a fait le plein. Regardez l'horloge sur la photo envoyée par la régulation."
+        }
+      ],
+      "correctReply": "Exact, l'horloge sur la photo de la régulation indique 01h10. Cette heure ne dit pas encore qui a ouvert l'armoire de la pompe.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Vidéo de la pompe 2"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lisez la conversation avec la régulation dans Messages.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Ouvrez la photo jointe dans la conversation avec la régulation.",
+          "appId": "messages",
+          "itemId": "c-dispatch"
+        },
+        {
+          "level": 3,
+          "text": "La grande aiguille pointe exactement sur le 2, et la petite est juste après le 1.",
+          "appId": "messages",
+          "itemId": "c-dispatch"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "mediaOnly": true,
+      "context": "Vous avez l'heure de l'horloge sur la photo de la régulation. La vidéo de la pompe 2 est apparue dans l'app Photos.",
+      "prompt": "Quel est l'horodatage au moment où la première personne apparaît dans la vidéo ?",
+      "accepted": [
+        "01:37",
+        "1:37",
+        "137",
+        "0137",
+        "01:37:01",
+        "1:37:01",
+        "1h37",
+        "01h37",
+        "1:37 am",
+        "01:37 am",
+        "1:37am",
+        "twenty-three to two",
+        "1:37 a.m."
+      ],
+      "nearMisses": [
+        {
+          "answer": "01:36",
+          "reply": "C'est la minute où l'enregistrement commence. Continuez à regarder jusqu'à ce que quelqu'un entre dans le champ."
+        },
+        {
+          "answer": "01:35",
+          "reply": "C'est l'heure du registre de maintenance. Regardez l'horodatage de la vidéo."
+        }
+      ],
+      "correctReply": "Exact, la première personne apparaît à 01h37. Cette heure ne dit pas encore qui est cette personne.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "voiceMemos.r5",
+            "label": "Nouveau message vocal"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Regardez la vidéo de la pompe 2 dans l'app Photos.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Ouvrez la vidéo de la pompe 2 et regardez jusqu'à la fin de l'enregistrement.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "La personne apparaît à la septième seconde de l'enregistrement.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "Vous avez l'heure à laquelle la personne apparaît dans la vidéo. Un nouveau message vocal est apparu dans Dictaphone.",
+      "prompt": "D'après le technicien, à quel service le nouveau scellé de sécurité a-t-il été attribué ?",
+      "accepted": [
+        "bureau de la direction",
+        "direction",
+        "bureau du gérant",
+        "service de la direction",
+        "bureau de direction",
+        "gérance",
+        "bureau de la gérance",
+        "management office",
+        "the management office",
+        "management",
+        "manager's office",
+        "managers office",
+        "the manager's office",
+        "management department",
+        "the management department"
+      ],
+      "nearMisses": [
+        {
+          "answer": "poste de service",
+          "reply": "Le poste de service est un autre endroit. Réécoutez où le technicien dit que le scellé a été attribué."
+        }
+      ],
+      "correctReply": "Exact, le technicien indique que le nouveau scellé a été attribué au bureau de la direction. Cet endroit ne dit pas encore à qui appartient le code MG-02.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p15",
+            "label": "Photo du tableau d'affectation"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Écoutez le nouveau message vocal dans Dictaphone.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Ouvrez le message vocal du technicien.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        },
+        {
+          "level": 3,
+          "text": "L'endroit où le scellé a été attribué est mentionné dans la troisième phrase du message vocal.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "context": "Vous savez où le nouveau scellé a été attribué. La photo du tableau d'affectation est apparue dans l'app Photos.",
+      "prompt": "Quel nom figure à côté du code MG-02 sur le tableau d'affectation ?",
+      "accepted": [
+        "Victor",
+        "Victor Hale",
+        "Hale",
+        "M. Hale",
+        "M. Victor Hale",
+        "Monsieur Hale",
+        "Monsieur Victor Hale",
+        "Mr. Victor",
+        "Mr. Hale",
+        "Mr. Victor Hale",
+        "Mister Hale",
+        "Mister Victor Hale"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Jason Pratt",
+          "reply": "C'est la ligne ST-11. Trouvez la ligne MG-02."
+        },
+        {
+          "answer": "Tanya Brooks",
+          "reply": "C'est la ligne AC-03. Trouvez la ligne MG-02."
+        }
+      ],
+      "correctReply": "Exact, le tableau d'affectation associe MG-02 à Victor Hale. Ce nom boucle la chaîne des faits du téléphone.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Consultez l'app Photos, la photo du tableau d'affectation.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Ouvrez la photo du tableau d'affectation et trouvez la ligne MG-02.",
+          "appId": "photos",
+          "itemId": "p15"
+        },
+        {
+          "level": 3,
+          "text": "La ligne MG-02 est à la troisième rangée du tableau.",
+          "appId": "photos",
+          "itemId": "p15"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Ce n'est pas ça. Revoyez les faits sur le téléphone.",
+    "Ça ne correspond pas. Relisez l'élément que vous venez d'ouvrir.",
+    "Ce n'est pas ça. L'information dont vous avez besoin est encore sur le téléphone.",
+    "Ça ne correspond pas. Revérifiez les heures et les chiffres sur le téléphone."
+  ],
+  "finalePrompt": "Le téléphone contient désormais assez de faits. D'après ces faits, qui a trafiqué le compteur de la pompe ?",
+  "phone": {
+    "ownerName": "Owen Hartley",
+    "clock": "07:20",
+    "today": "2026-03-15",
+    "wallpaperColor": "#22354F",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#2E4A6B",
+        "symbol": "fuelpump.fill",
+        "caption": "Carafe de thé glacé",
+        "imageFile": "p04.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 3,
+        "markedDays": [
+          12,
+          13,
+          16
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Messages",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "Aucun message pour l'instant",
+        "placeholderCaption": "Messages d'Owen",
+        "badgeCount": 2
+      },
+      {
+        "id": "photos",
+        "name": "Photos",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "Aucune photo pour l'instant",
+        "placeholderCaption": "Photos du téléphone",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notes",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aucune note pour l'instant",
+        "placeholderCaption": "Notes d'Owen",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Dictaphone",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aucun enregistrement pour l'instant",
+        "placeholderCaption": "Mémos et messages vocaux",
+        "badgeCount": 0
+      },
+      {
+        "id": "bank",
+        "name": "Banque",
+        "symbol": "building.columns.fill",
+        "color": "#007AFF",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aucune transaction pour l'instant",
+        "placeholderCaption": "Relevé d'Owen",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "Mail",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aucun mail pour l'instant",
+        "placeholderCaption": "Mails d'Owen",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "Calendrier",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aucun événement pour l'instant",
+        "placeholderCaption": "Calendrier d'Owen",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "Fichiers",
+        "symbol": "folder.fill",
+        "color": "#8E8E93",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aucun fichier pour l'instant",
+        "placeholderCaption": "Fichiers protégés par mot de passe",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-mom",
+      "name": "Maman",
+      "color": "#C97B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-06T07:10",
+          "text": "Owen, Maman habite au 42 Alder Lane. Passe manger quand tu es libre."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-06T07:18",
+          "text": "Oui Maman. Je passe ce week-end. Je bosse de nuit, alors je dors la journée."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-11T18:02",
+          "text": "Il ne reste que 4 cachets de ta mère. Pense à en racheter."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-11T18:09",
+          "text": "D'accord, je les achète demain. Prends 2 cachets par jour, Maman."
+        }
+      ]
+    },
+    {
+      "id": "c-claire",
+      "name": "Ma sœur Claire",
+      "color": "#5A7BC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-09T20:14",
+          "text": "Owen, comment ça se passe à la station ?"
+        },
+        {
+          "from": "me",
+          "time": "2026-03-09T20:21",
+          "text": "Je note les chiffres de plusieurs services. T'inquiète pas."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-10T08:20",
+          "text": "J'ai fait le premier virement."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-10T15:45",
+          "text": "J'ai fait le deuxième virement. Va t'occuper de la vérification."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-10T15:52",
+          "text": "Merci, sœurette. Quand ce sera fait, je t'appelle."
+        }
+      ]
+    },
+    {
+      "id": "c-marcus",
+      "name": "Marcus Doyle",
+      "color": "#C95A7B",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-11T23:20",
+          "text": "Owen, mon camion passera à la station à minuit. Plaque 4TVD 827."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-11T23:27",
+          "text": "OK, arrête-toi à la pompe 2. Je suis là toute la nuit."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T00:52",
+          "text": "Les litres sur la pompe ont l'air bizarres. Tu peux vérifier pour moi ?"
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T00:58",
+          "text": "C'est noté. Continue ta route, je vérifierai plus tard."
+        }
+      ]
+    },
+    {
+      "id": "c-victor",
+      "name": "Victor Hale",
+      "color": "#7BC95A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-10T09:15",
+          "text": "Owen, pense à noter tous les chiffres de relève du service de nuit."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-10T09:22",
+          "text": "Oui, je les écris dans le registre de service à chaque fois."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-12T19:00",
+          "text": "Beaucoup de clients longue distance ce soir. Surveille la caisse."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-12T19:06",
+          "text": "Oui, je compte la caisse à la relève."
+        }
+      ]
+    },
+    {
+      "id": "c-tanya",
+      "name": "Tanya Brooks",
+      "color": "#B45AC9",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-11T10:05",
+          "text": "Owen, demain matin j'enverrai le rapport de caisse du service de nuit."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-11T10:12",
+          "text": "D'accord, envoie-le après 6h du matin s'il te plaît."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-12T17:40",
+          "text": "Ce soir je suis en formation. J'enverrai le rapport demain matin."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-12T17:47",
+          "text": "D'accord, je laisserai les chiffres au poste de service."
+        }
+      ]
+    },
+    {
+      "id": "c-group",
+      "name": "Service à la station-service",
+      "color": "#5AC9B4",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-08T08:00",
+          "text": "Jason : Le camion-citerne a fini de livrer le carburant, Owen."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-08T08:05",
+          "text": "Oui. Je l'ai noté dans le registre de service."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-09T16:30",
+          "text": "Tanya : Les prix du carburant ne changent pas cette semaine."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-11T17:45",
+          "text": "Victor : Tout le monde, remplissez entièrement le registre de maintenance."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-11T17:50",
+          "text": "Oui, je le remplis à chaque fois que je vérifie une pompe."
+        }
+      ]
+    },
+    {
+      "id": "c-dispatch",
+      "name": "Régulation des transports",
+      "color": "#C9A65A",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-12T20:10",
+          "text": "Owen, le camion de Marcus est sur la tournée de nuit. Préviens-moi s'il y a quoi que ce soit."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-12T20:17",
+          "text": "Oui, le camion de Marcus passe à minuit."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T01:14",
+          "text": "Le camion de Marcus vient de passer l'aire de repos. J'envoie la photo du reçu ici.",
+          "imageFile": "chat01.jpg"
+        }
+      ],
+      "availableAfterQuestion": 8
+    }
+  ],
+  "photos": [
+    {
+      "id": "p15",
+      "fileName": "IMG_5110.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2026-03-09T08:30",
+      "location": "Bureau de la station",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Tableau accroché dans le bureau",
+      "description": "Le tableau des affectations comporte quatre lignes : Owen Hartley ST-14, Jason Pratt ST-11, Victor Hale MG-02, Tanya Brooks AC-03. À droite du tableau se trouve une silhouette en gilet réfléchissant avec un écusson rectangulaire sur la poche gauche, tenant une carte-clé bleue carrée.",
+      "availableAfterQuestion": 11
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_5101.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2026-03-08T09:20",
+      "location": "Cour de la station-service",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Camion-citerne dans la cour de la station",
+      "description": "Un camion-citerne livre du carburant dans la cuve de stockage de la cour de la station."
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_5122.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2026-03-10T09:10",
+      "location": "Station-service",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Panneau des prix de la station",
+      "description": "Le panneau des prix du carburant Ordinaire affiche 1,50 $ le litre."
+    },
+    {
+      "id": "p16",
+      "fileName": "IMG_5130.HEIC",
+      "imageFile": "p16.jpg",
+      "takenAt": "2026-03-10T12:15",
+      "location": "Stand de thé glacé",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Chat au stand de thé",
+      "description": "Un chat est allongé à côté d'une chaise au stand de thé glacé."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_5170.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2026-03-11T21:30",
+      "location": "Pompe 2",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Armoire de la pompe",
+      "description": "Armoire de la pompe 2 avec l'ancien scellé de sécurité codé S-731."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_5141.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2026-03-11T15:20",
+      "location": "Station-service",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Camion à la pompe",
+      "description": "Un camion fait le plein à la pompe en plein jour."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_5155.HEIC",
+      "imageFile": "p13.jpg",
+      "takenAt": "2026-03-11T16:40",
+      "location": "Pompe 2",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Pistolet de distribution",
+      "description": "Gros plan sur le pistolet de distribution."
+    },
+    {
+      "id": "p18",
+      "fileName": "IMG_5163.HEIC",
+      "imageFile": "p18.jpg",
+      "takenAt": "2026-03-11T20:15",
+      "location": "Poste de garde",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Registre des services",
+      "description": "Le registre des services indique le service de l'après-midi de 14 h 00 à 22 h 00, le service de nuit de 22 h 00 à 6 h 00, avec relève au poste de garde."
+    },
+    {
+      "id": "p17",
+      "fileName": "IMG_5180.HEIC",
+      "imageFile": "p17.jpg",
+      "takenAt": "2026-03-12T05:40",
+      "location": "Autoroute",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Autoroute à l'aube",
+      "description": "L'autoroute à l'aube avec un camion au loin."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_5188.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2026-03-12T21:50",
+      "location": "Station-service",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Station-service le soir",
+      "description": "La station-service le soir avec deux pompes sous l'auvent."
+    },
+    {
+      "id": "p01",
+      "fileName": "IMG_5195.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-03-12T22:00",
+      "location": "Pompe 2",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Pompe en début de service",
+      "description": "Écran de la pompe 2 en début de service : le compteur total indique 48 210,6 litres, le remplissage indique 0,00 litre, prix 1,50 $ le litre."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_5202.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2026-03-12T22:20",
+      "location": "Pompe 2",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Bidon de mesure sous le pistolet",
+      "description": "Le bidon de mesure est rempli jusqu'au repère des 5 litres sous le pistolet, et la pompe affiche 5,20 litres pour le remplissage."
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_5210.HEIC",
+      "imageFile": "p11.jpg",
+      "takenAt": "2026-03-12T23:05",
+      "location": "Station-service",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Pluie sur l'auvent",
+      "description": "La pluie tombe sur l'auvent de la station-service, la nuit."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_5218.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2026-03-12T23:15",
+      "location": "Stand de thé glacé",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Le pichet de thé sur la table du stand",
+      "description": "Un pichet plein de thé glacé sur la table du stand de thé."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_5225.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2026-03-12T23:40",
+      "location": "Poste de garde",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Boîte à repas sur le poste de garde",
+      "description": "Une boîte à repas sur le bureau du poste de garde du service de nuit."
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_5233.HEIC",
+      "imageFile": "p12.jpg",
+      "takenAt": "2026-03-13T02:10",
+      "location": "Pompe 2",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Armoire de la pompe après minuit",
+      "description": "Armoire de la pompe 2 après minuit : le nouveau scellé de sécurité est codé S-918, à côté du scellé se trouve une carte-clé bleue carrée, et en dessous une paire de gants propres soigneusement posés.",
+      "availableAfterQuestion": 7
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_5240.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2026-03-13T05:58",
+      "location": "Pompe 2",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Pompe en fin de service",
+      "description": "Écran de la pompe 2 en fin de service : le compteur total indique 48 612,6 litres, le remplissage indique 0,00 litre, prix 1,50 $ le litre.",
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_5247.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2026-03-13T06:00",
+      "location": "Poste de garde",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Poste de garde en fin de service",
+      "description": "Le poste de garde en fin de service avec une feuille de rapport et un verre d'eau."
+    }
+  ],
+  "videos": [
+    {
+      "id": "v02",
+      "fileName": "VID_2010.MOV",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2026-03-11T15:20",
+      "durationSec": 8,
+      "location": "Cour de la station-service",
+      "caption": "Caméra de la cour de la station",
+      "description": "La caméra de la cour de la station filme en plein jour un camion faisant le plein à la pompe, horodatage 03/11/2026 15:20."
+    },
+    {
+      "id": "v01",
+      "fileName": "VID_2021.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2026-03-13T01:36",
+      "durationSec": 8,
+      "location": "Pompe 2",
+      "caption": "Caméra de la pompe 2",
+      "description": "Caméra de la pompe 2, la nuit. La première image ne montre que la pompe et l'armoire. À l'horodatage 01:37:01, une personne en gilet réfléchissant avec un écusson rectangulaire sur la poche gauche, tenant une carte-clé bleue carrée, s'approche et ouvre l'armoire.",
+      "availableAfterQuestion": 9
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "À ne pas oublier",
+      "modifiedAt": "2026-03-04T08:00",
+      "body": "Mot de passe de l'app Fichiers : le numéro de la maison de Maman, puis la date de naissance de Maman.\nMesurer la cuve à la relève.\nRemplir le pichet de thé glacé à 23 h 00."
+    },
+    {
+      "id": "n2",
+      "title": "Mesure des cuves 12 mars",
+      "modifiedAt": "2026-03-13T06:05",
+      "body": "Cuve T2-07 en début de service : 3 248 litres.\nCuve T2-07 en fin de service : 2 862 litres.\nCuve T1-03 en début de service : 2 410 litres.\nMesure terminée à 6 h 05."
+    },
+    {
+      "id": "n3",
+      "title": "Bidon de mesure",
+      "modifiedAt": "2026-03-09T10:30",
+      "body": "Bidon de mesure de 5 litres acheté le 9 mars.\nTester le bidon en début de service.\nNoter le relevé de la pompe après chaque test."
+    },
+    {
+      "id": "n4",
+      "title": "Planning hebdomadaire des services",
+      "modifiedAt": "2026-03-09T09:00",
+      "body": "Jason : service de l'après-midi jusqu'à 22 h 00.\nOwen : service de nuit à partir de 22 h 00.\nTanya : envoyer le rapport après 6 h."
+    },
+    {
+      "id": "n5",
+      "title": "Médicaments de Maman",
+      "modifiedAt": "2026-03-04T09:00",
+      "body": "Acheté une boîte de 20 comprimés le 4 mars.\nMaman prend 2 comprimés par jour.\nIl n'y en aura plus le 13 mars."
+    },
+    {
+      "id": "n6",
+      "title": "Tâches du poste de garde",
+      "modifiedAt": "2026-03-12T21:30",
+      "body": "Compter la caisse à la relève.\nNoter dans le registre de maintenance chaque contrôle de pompe.\nFermer à clé l'armoire de la pompe avant de quitter le poste."
+    },
+    {
+      "id": "n7",
+      "title": "Codes du personnel",
+      "modifiedAt": "2026-03-05T08:00",
+      "body": "ST-11 : Jason Pratt, service de l'après-midi.\nST-14 : Owen Hartley, service de nuit.\nAC-03 : Tanya Brooks, comptable."
+    },
+    {
+      "id": "n8",
+      "title": "Tâches à la maison",
+      "modifiedAt": "2026-03-07T20:00",
+      "body": "Rendre visite à Maman le week-end.\nRacheter du riz pour Maman.\nChanger l'ampoule du porche."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Fournisseur de carburant",
+      "address": "orders@ridgelinefuel.example",
+      "to": "Owen Hartley",
+      "subject": "Planning des livraisons de carburant de la semaine",
+      "time": "2026-03-12T16:00",
+      "unread": false,
+      "body": "Bonjour à la station,\nLa livraison par camion-citerne du 8 mars est terminée.\nAucun carburant supplémentaire n'a été livré dans la nuit du 12 mars.\nLa prochaine livraison aura lieu le matin du 14 mars.\nRégulation des livraisons. Tél. (555) 014-8193.",
+      "attachments": []
+    },
+    {
+      "id": "m2",
+      "from": "Tanya Brooks",
+      "address": "tanya@milepostfuel.example",
+      "to": "Owen Hartley",
+      "subject": "Rapport de caisse du service de nuit",
+      "time": "2026-03-13T06:20",
+      "unread": true,
+      "body": "Owen,\nLe rapport de caisse du service de nuit a été envoyé.\nLe total de caisse par pompe est de 603 $.\nTanya.",
+      "attachments": []
+    },
+    {
+      "id": "m3",
+      "from": "Centre de formation",
+      "address": "training@fenwicksafety.example",
+      "to": "Owen Hartley",
+      "subject": "Attestation de présence à la formation",
+      "time": "2026-03-13T07:05",
+      "unread": true,
+      "body": "Madame, Monsieur,\nLa stagiaire Tanya Brooks a assisté à la formation le soir du 12 mars de 19 h 00 à 22 h 30.\nLe centre le confirme pour les dossiers de la station.",
+      "attachments": []
+    },
+    {
+      "id": "m4",
+      "from": "Fenwick County Bank",
+      "address": "notices@fenwickcounty.example",
+      "to": "Owen Hartley",
+      "subject": "Avis de taux d'intérêt de l'épargne",
+      "time": "2026-03-09T09:00",
+      "unread": false,
+      "body": "Cher client,\nFenwick County Bank annonce le taux d'intérêt des placements d'épargne à 6 mois.\nLes détails sont disponibles au guichet.",
+      "attachments": []
+    },
+    {
+      "id": "m5",
+      "from": "Société d'exploitation de la station",
+      "address": "operations@milepostfuel.example",
+      "to": "Owen Hartley",
+      "subject": "Planning des services de la semaine",
+      "time": "2026-03-09T08:00",
+      "unread": false,
+      "body": "Bonjour au personnel de garde,\nLe service de l'après-midi se termine à 22 h 00.\nLe service de nuit commence à 22 h 00.\nRelève au poste de garde.",
+      "attachments": []
+    },
+    {
+      "id": "m6",
+      "from": "Bureau des poids et mesures",
+      "address": "intake@fenwickwm.example",
+      "to": "Owen Hartley",
+      "subject": "Rendez-vous de vérification de la pompe",
+      "time": "2026-03-12T10:00",
+      "unread": true,
+      "body": "Bonjour Owen,\nLe bureau a bien reçu la demande de vérification de la pompe.\nMerci de laisser la pompe dans son état actuel jusqu'à la séance de vérification.\nService de l'accueil.",
+      "attachments": []
+    }
+  ],
+  "bank": {
+    "bankName": "Fenwick County Bank",
+    "accountName": "Owen Hartley",
+    "accountNumber": "7319",
+    "balance": 4209,
+    "transactions": [
+      {
+        "id": "t-tea",
+        "direction": "out",
+        "counterparty": "Stand de thé glacé",
+        "memo": "THÉ GLACÉ DE NUIT",
+        "amount": 4,
+        "date": "2026-03-13",
+        "status": "completed"
+      },
+      {
+        "id": "t-repair",
+        "direction": "out",
+        "counterparty": "Atelier de réparation",
+        "memo": "RÉPARATION VOITURE",
+        "amount": 850,
+        "date": "2026-03-12",
+        "status": "declined"
+      },
+      {
+        "id": "t-water",
+        "direction": "out",
+        "counterparty": "Service des eaux",
+        "memo": "FACTURE D'EAU CHAMBRE",
+        "amount": 35,
+        "date": "2026-03-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-groceries",
+        "direction": "out",
+        "counterparty": "Hartwell Grocery",
+        "memo": "RIZ POUR MAMAN",
+        "amount": 85,
+        "date": "2026-03-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-oil",
+        "direction": "out",
+        "counterparty": "Atelier de réparation",
+        "memo": "VIDANGE VOITURE",
+        "amount": 60,
+        "date": "2026-03-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-phone",
+        "direction": "out",
+        "counterparty": "Opérateur mobile",
+        "memo": "RECHARGE TÉLÉPHONE",
+        "amount": 25,
+        "date": "2026-03-11",
+        "status": "completed"
+      },
+      {
+        "id": "t-meal",
+        "direction": "out",
+        "counterparty": "Eddie's Diner",
+        "memo": "REPAS DE NUIT",
+        "amount": 12,
+        "date": "2026-03-11",
+        "status": "completed"
+      },
+      {
+        "id": "t-fee",
+        "direction": "out",
+        "counterparty": "Bureau des poids et mesures",
+        "memo": "FRAIS DE VÉRIFICATION",
+        "amount": 150,
+        "date": "2026-03-11",
+        "status": "completed"
+      },
+      {
+        "id": "t-claire-2",
+        "direction": "in",
+        "counterparty": "Claire Hartley",
+        "memo": "AIDE VÉRIFICATION",
+        "amount": 500,
+        "date": "2026-03-10",
+        "status": "completed"
+      },
+      {
+        "id": "t-claire-1",
+        "direction": "in",
+        "counterparty": "Claire Hartley",
+        "memo": "AIDE VÉRIFICATION",
+        "amount": 700,
+        "date": "2026-03-10",
+        "status": "completed"
+      },
+      {
+        "id": "t-can",
+        "direction": "out",
+        "counterparty": "Harlow Hardware & Supply",
+        "memo": "BIDON DE MESURE 5 L",
+        "amount": 30,
+        "date": "2026-03-09",
+        "status": "completed"
+      },
+      {
+        "id": "t-rent",
+        "direction": "out",
+        "counterparty": "Propriétaire",
+        "memo": "LOYER CHAMBRE MARS",
+        "amount": 1100,
+        "date": "2026-03-06",
+        "status": "completed"
+      },
+      {
+        "id": "t-salary",
+        "direction": "in",
+        "counterparty": "Société d'exploitation de la station",
+        "memo": "SALAIRE DE FÉVRIER",
+        "amount": 3100,
+        "date": "2026-03-05",
+        "status": "completed"
+      },
+      {
+        "id": "t-medicine",
+        "direction": "out",
+        "counterparty": "Pharmacie Greenleaf",
+        "memo": "MÉDICAMENTS POUR MAMAN",
+        "amount": 90,
+        "date": "2026-03-04",
+        "status": "completed"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Acheté les médicaments de Maman",
+      "start": "2026-03-04T09:00",
+      "allDay": false,
+      "color": "#2E4A6B",
+      "end": "2026-03-04T09:30",
+      "location": "Pharmacie Greenleaf",
+      "note": "Boîte de 20 comprimés"
+    },
+    {
+      "id": "e2",
+      "title": "Réception du carburant du camion-citerne",
+      "start": "2026-03-08T09:20",
+      "allDay": false,
+      "color": "#2E4A6B",
+      "end": "2026-03-08T10:10",
+      "location": "Cour de la station-service"
+    },
+    {
+      "id": "e3",
+      "title": "Acheté le bidon de mesure",
+      "start": "2026-03-09T10:05",
+      "allDay": false,
+      "color": "#2E4A6B",
+      "end": "2026-03-09T10:40",
+      "location": "Magasin de fournitures"
+    },
+    {
+      "id": "e4",
+      "title": "Payé les frais de vérification",
+      "start": "2026-03-11T09:00",
+      "allDay": false,
+      "color": "#2E4A6B",
+      "end": "2026-03-11T09:30",
+      "location": "Bureau des poids et mesures"
+    },
+    {
+      "id": "e5",
+      "title": "Relève avec Jason",
+      "start": "2026-03-12T21:45",
+      "allDay": false,
+      "color": "#2E4A6B",
+      "end": "2026-03-12T22:00",
+      "location": "Poste de garde"
+    },
+    {
+      "id": "e6",
+      "title": "Service de nuit pompe 2",
+      "start": "2026-03-12T22:00",
+      "allDay": false,
+      "color": "#2E4A6B",
+      "end": "2026-03-13T06:00",
+      "location": "Station-service Milepost 9"
+    },
+    {
+      "id": "e7",
+      "title": "Mesure de la cuve en fin de service",
+      "start": "2026-03-13T06:05",
+      "allDay": false,
+      "color": "#2E4A6B",
+      "end": "2026-03-13T06:15",
+      "location": "Cuve T2-07"
+    },
+    {
+      "id": "e8",
+      "title": "Plus de médicaments pour Maman",
+      "start": "2026-03-13",
+      "allDay": true,
+      "color": "#2E4A6B",
+      "location": "Chez Maman",
+      "note": "La boîte de 20 comprimés dure jusqu'à aujourd'hui"
+    },
+    {
+      "id": "e9",
+      "title": "Rendre visite à Maman",
+      "start": "2026-03-14T16:00",
+      "allDay": false,
+      "color": "#2E4A6B",
+      "end": "2026-03-14T18:00",
+      "location": "Chez Maman"
+    },
+    {
+      "id": "e10",
+      "title": "Vérification de la pompe",
+      "start": "2026-03-16T09:00",
+      "allDay": false,
+      "color": "#2E4A6B",
+      "end": "2026-03-16T11:00",
+      "location": "Station-service Milepost 9"
+    },
+    {
+      "id": "e11",
+      "title": "Remplir la carafe de thé glacé",
+      "start": "2026-03-12T23:00",
+      "allDay": false,
+      "color": "#2E4A6B",
+      "end": "2026-03-12T23:10",
+      "location": "Stand de thé glacé"
+    },
+    {
+      "id": "e12",
+      "title": "Anniversaire de Maman",
+      "start": "2026-06-18",
+      "allDay": true,
+      "color": "#2E4A6B",
+      "location": "Chez Maman",
+      "note": "Maman fête ses 68 ans"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r6",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-11T07:30",
+      "durationSec": 15,
+      "audioFile": "r6.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Maman",
+          "text": "Owen, c'est Maman."
+        },
+        {
+          "t": 2.0,
+          "speaker": "Maman",
+          "text": "Pense à faire de vrais repas pendant ton service de nuit."
+        },
+        {
+          "t": 4.2,
+          "speaker": "Maman",
+          "text": "Les comprimés de ta mère sont presque finis."
+        },
+        {
+          "t": 6.0,
+          "speaker": "Maman",
+          "text": "Viens manger avec moi ce week-end."
+        },
+        {
+          "t": 8.0,
+          "speaker": "Maman",
+          "text": "Je te prépare une soupe au poulet."
+        },
+        {
+          "t": 9.7,
+          "speaker": "Maman",
+          "text": "Roule doucement sur les routes de nuit."
+        },
+        {
+          "t": 11.4,
+          "speaker": "Maman",
+          "text": "Maman t'attend ce week-end."
+        },
+        {
+          "t": 12.9,
+          "speaker": "Maman",
+          "text": "Pense à appeler Maman, d'accord ?"
+        }
+      ],
+      "caller": "Maman"
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-10T16:00",
+      "durationSec": 20,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Ma sœur Claire",
+          "text": "Owen, c'est ta sœur Claire."
+        },
+        {
+          "t": 3.2,
+          "speaker": "Ma sœur Claire",
+          "text": "Je t'ai envoyé les mille deux cents dollars en entier."
+        },
+        {
+          "t": 5.4,
+          "speaker": "Ma sœur Claire",
+          "text": "Va t'occuper de la vérification."
+        },
+        {
+          "t": 7.7,
+          "speaker": "Ma sœur Claire",
+          "text": "S'il se passe quoi que ce soit, appelle-moi tout de suite."
+        },
+        {
+          "t": 10.1,
+          "speaker": "Ma sœur Claire",
+          "text": "Ne passe pas plusieurs nuits blanches d'affilée."
+        },
+        {
+          "t": 12.6,
+          "speaker": "Ma sœur Claire",
+          "text": "J'irai voir Maman ce week-end."
+        },
+        {
+          "t": 14.6,
+          "speaker": "Ma sœur Claire",
+          "text": "Fais bien de vrais repas."
+        },
+        {
+          "t": 16.9,
+          "speaker": "Ma sœur Claire",
+          "text": "J'attends de tes nouvelles."
+        }
+      ],
+      "caller": "Ma sœur Claire"
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-12T21:20",
+      "durationSec": 17,
+      "audioFile": "r4.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Jason Pratt",
+          "text": "Owen, c'est Jason."
+        },
+        {
+          "t": 1.9,
+          "speaker": "Jason Pratt",
+          "text": "Le service de l'après-midi est presque fini."
+        },
+        {
+          "t": 3.3,
+          "speaker": "Jason Pratt",
+          "text": "Je fais la relève à vingt-deux heures ce soir."
+        },
+        {
+          "t": 4.9,
+          "speaker": "Jason Pratt",
+          "text": "Je laisse le registre de service au comptoir."
+        },
+        {
+          "t": 6.4,
+          "speaker": "Jason Pratt",
+          "text": "Beaucoup de clients routiers ce soir."
+        },
+        {
+          "t": 8.0,
+          "speaker": "Jason Pratt",
+          "text": "Je rentre chez moi après la relève."
+        },
+        {
+          "t": 9.5,
+          "speaker": "Jason Pratt",
+          "text": "Demain, je suis de l'après-midi comme d'habitude."
+        },
+        {
+          "t": 11.1,
+          "speaker": "Jason Pratt",
+          "text": "Appelle-moi s'il y a quoi que ce soit."
+        },
+        {
+          "t": 12.5,
+          "speaker": "Jason Pratt",
+          "text": "J'ai laissé la clé du comptoir dans le tiroir."
+        },
+        {
+          "t": 14.1,
+          "speaker": "Jason Pratt",
+          "text": "Pense à manger un morceau tard pendant ton service de nuit."
+        }
+      ],
+      "caller": "Jason Pratt"
+    },
+    {
+      "id": "r1",
+      "kind": "memo",
+      "recordedAt": "2026-03-12T22:30",
+      "durationSec": 21,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.3,
+          "speaker": "Owen Hartley",
+          "text": "Jaugeage de la cuve terminé à vingt-deux heures."
+        },
+        {
+          "t": 3.0,
+          "speaker": "Owen Hartley",
+          "text": "Tester la jauge étalon avant l'heure de pointe."
+        },
+        {
+          "t": 5.7,
+          "speaker": "Owen Hartley",
+          "text": "Noter le relevé du compteur totalisateur dans le registre."
+        },
+        {
+          "t": 8.6,
+          "speaker": "Owen Hartley",
+          "text": "En fin de service, jauger la cuve une nouvelle fois."
+        },
+        {
+          "t": 11.7,
+          "speaker": "Owen Hartley",
+          "text": "Garder le rapport de relève au comptoir."
+        },
+        {
+          "t": 14.5,
+          "speaker": "Owen Hartley",
+          "text": "Remplir la carafe de thé glacé à vingt-trois heures."
+        },
+        {
+          "t": 17.7,
+          "speaker": "Owen Hartley",
+          "text": "Verrouiller l'armoire de la pompe avant de quitter le comptoir."
+        }
+      ],
+      "title": "Jaugeage de la cuve le soir du 12 mars"
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-13T00:47",
+      "durationSec": 15,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Marcus Doyle",
+          "text": "Owen, c'est Marcus."
+        },
+        {
+          "t": 2.0,
+          "speaker": "Marcus Doyle",
+          "text": "La pompe affiche vingt virgule huit zéro litres."
+        },
+        {
+          "t": 3.9,
+          "speaker": "Marcus Doyle",
+          "text": "Ce chiffre me paraît vraiment bizarre."
+        },
+        {
+          "t": 5.5,
+          "speaker": "Marcus Doyle",
+          "text": "Mon camion est sur la tournée de nuit."
+        },
+        {
+          "t": 7.2,
+          "speaker": "Marcus Doyle",
+          "text": "Je dois continuer à rouler pour tenir mon planning."
+        },
+        {
+          "t": 8.8,
+          "speaker": "Marcus Doyle",
+          "text": "Vérifie la pompe pour moi, s'il te plaît."
+        },
+        {
+          "t": 10.6,
+          "speaker": "Marcus Doyle",
+          "text": "Je passerai à la station demain pour en savoir plus."
+        },
+        {
+          "t": 12.2,
+          "speaker": "Marcus Doyle",
+          "text": "Rappelle-moi, d'accord ?"
+        }
+      ],
+      "caller": "Marcus Doyle"
+    },
+    {
+      "id": "r5",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-14T09:15",
+      "durationSec": 17,
+      "audioFile": "r5.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "M. Grant",
+          "text": "Owen, c'est Grant, du service équipement."
+        },
+        {
+          "t": 2.3,
+          "speaker": "M. Grant",
+          "text": "J'ai vérifié le registre de délivrance des scellés."
+        },
+        {
+          "t": 4.1,
+          "speaker": "M. Grant",
+          "text": "Le nouveau scellé de sécurité a été délivré au bureau de la direction."
+        },
+        {
+          "t": 6.2,
+          "speaker": "M. Grant",
+          "text": "L'ancien scellé figure toujours dans les rapports d'inspection."
+        },
+        {
+          "t": 8.2,
+          "speaker": "M. Grant",
+          "text": "La jauge de cinq litres est la référence étalon."
+        },
+        {
+          "t": 10.1,
+          "speaker": "M. Grant",
+          "text": "Si la pompe affiche plus que la jauge, elle doit être vérifiée."
+        },
+        {
+          "t": 12.3,
+          "speaker": "M. Grant",
+          "text": "Merci de laisser la pompe dans son état actuel."
+        },
+        {
+          "t": 14.2,
+          "speaker": "M. Grant",
+          "text": "Rappelle-moi s'il y a quoi que ce soit."
+        }
+      ],
+      "caller": "M. Grant",
+      "availableAfterQuestion": 10
+    }
+  ],
+  "files": {
+    "passcode": "4218",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "Registre de maintenance des pompes.pdf",
+        "type": "pdf",
+        "date": "2026-03-13",
+        "size": "88 KB",
+        "textBody": "REGISTRE DE MAINTENANCE DES POMPES — NUIT DU 12 MARS 2026\n21:50  ST-11  inspection de la pompe 2\n22:00  ST-14  relève de service\n01:35  MG-02  ouverture de l'armoire de la pompe 2\n01:52  MG-02  fermeture de l'armoire de la pompe 2",
+        "description": "Registre des heures d'inspection et des ouvertures d'armoire de pompe pendant le service de nuit."
+      },
+      {
+        "id": "d2",
+        "name": "Rapport de relève.pdf",
+        "type": "pdf",
+        "date": "2026-03-13",
+        "size": "92 KB",
+        "textBody": "RAPPORT DE RELÈVE DU SERVICE DE NUIT\nImprimé : 01:12 le 13 mars 2026\nEspèces selon la pompe : 603 $\nEspèces comptées : 579 $\nÉcart : 24 $\nSignature du pompiste de nuit : ............",
+        "description": "Rapport de relève du service de nuit, la ligne de signature encore vide."
+      },
+      {
+        "id": "d3",
+        "name": "Certificat d'inspection pompe 2.pdf",
+        "type": "pdf",
+        "date": "2026-02-20",
+        "size": "104 KB",
+        "textBody": "CERTIFICAT D'INSPECTION DE LA POMPE 2\nDate d'inspection : 20 février 2026\nScellé de sécurité : S-731\nRésultat : conforme au moment de l'inspection",
+        "description": "Certificat d'inspection de la pompe 2 datant du mois dernier."
+      },
+      {
+        "id": "d4",
+        "name": "Table de conversion des cuves.txt",
+        "type": "text",
+        "date": "2026-02-28",
+        "size": "9 KB",
+        "textBody": "TABLE DE CONVERSION DES CUVES\nCuve T2-07 : un centimètre de niveau de carburant équivaut à 38,6 litres\nCuve T1-03 : un centimètre de niveau de carburant équivaut à 31,2 litres",
+        "description": "Table de conversion du niveau des cuves en litres."
+      },
+      {
+        "id": "d5",
+        "name": "Règles du service de nuit.txt",
+        "type": "text",
+        "date": "2026-02-28",
+        "size": "8 KB",
+        "textBody": "RÈGLES DU SERVICE DE NUIT\nToute ouverture d'une armoire de pompe doit être consignée dans le registre de maintenance.\nJauger la cuve à chaque relève de service.\nLes espèces sont comptées au comptoir de service.",
+        "description": "Les règles du service de nuit de la station."
+      }
+    ]
+  },
+  "suspects": [
+    {
+      "id": "victor",
+      "name": "Victor Hale",
+      "role": "Gérant de la station",
+      "color": "#7BC95A",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "marcus",
+      "name": "Marcus Doyle",
+      "role": "Chauffeur routier",
+      "color": "#C95A7B",
+      "symbol": "car.fill"
+    },
+    {
+      "id": "jason",
+      "name": "Jason Pratt",
+      "role": "Employé du service de l'après-midi",
+      "color": "#C9A65A",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "tanya",
+      "name": "Tanya Brooks",
+      "role": "Comptable de la station",
+      "color": "#B45AC9",
+      "symbol": "doc.text.fill"
+    }
+  ],
+  "culpritId": "victor",
+  "ending": {
+    "truth": [
+      "Au début du service de nuit du 12 mars, le compteur totalisateur de la pompe 2 indiquait 48 210,6 litres et la cuve T2-07 contenait 3 248 litres. En fin de service, le totalisateur indiquait 48 612,6 litres, soit 402 litres de plus, alors que la cuve n'était descendue qu'à 2 862 litres : seuls 386 litres étaient réellement sortis de la cuve, et aucun camion-citerne n'avait livré de carburant supplémentaire cette nuit-là.",
+      "Owen a testé la jauge étalon de 5 litres et la pompe a affiché 5,20 litres ; Marcus a aussi laissé un message vocal disant que la pompe affichait 20,80 litres. Ces deux mesures correspondent à l'écart de 16 litres sur le service, et le montant en espèces correspondant est de 24 $.",
+      "Le rapport signalant le manque d'espèces a été imprimé à 01:12, avant la fin du service de nuit, et la ligne de signature du pompiste de nuit est vide. Le registre de maintenance montre que MG-02 a ouvert l'armoire de la pompe 2 à 01:35, la caméra montre une personne en gilet avec un écusson sur la poche gauche apparaissant à 01:37, et le scellé de sécurité est passé de S-731 à S-918.",
+      "Le camion de Marcus a été enregistré à l'aire de repos à 01:10, Jason a passé la relève à 22:00, et Tanya suivait une formation le soir du 12 mars et a envoyé son rapport à 06:20. Le technicien a indiqué que le nouveau scellé avait été délivré au bureau de la direction, et le tableau des affectations indique MG-02 à côté de Victor Hale.",
+      "Victor a trafiqué le compteur de la pompe pour empocher la différence d'espèces et a monté le rapport de manque pour accuser Owen. Owen a contacté sa famille le matin du 15 mars et attend la séance de vérification de la pompe.",
+      "Merci d'avoir lu ce téléphone en entier. La carafe de thé glacé du stand — ce matin, Owen l'a de nouveau remplie pour les clients de la nuit."
+    ],
+    "wrongVerdictNote": "Mauvaise personne. Comparez le registre de maintenance avec le tableau des affectations, et comparez l'heure de l'horloge sur la photo de la régulation avec l'heure d'ouverture de l'armoire."
+  }
+}

@@ -1,0 +1,2135 @@
+{
+  "id": "fish-tank",
+  "title": "El acuario ornamental",
+  "language": "es",
+  "voices": {
+    "Ben Calloway": {
+      "gender": "male"
+    },
+    "Dean Ortiz": {
+      "gender": "male"
+    },
+    "Kyle Rhodes": {
+      "gender": "male"
+    },
+    "Lena Brooks": {
+      "gender": "female"
+    },
+    "Nora": {
+      "gender": "female"
+    },
+    "Walter Pruitt": {
+      "gender": "male"
+    }
+  },
+  "narrator": {
+    "name": "Nora Pruitt",
+    "role": "Esposa de Walter Pruitt",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "title",
+      "text": "Martes por la mañana, 10 de marzo",
+      "subtitle": "Tienda de peces ornamentales de Walter Pruitt, Oakbridge"
+    },
+    {
+      "type": "lockscreen",
+      "time": "07:20",
+      "date": "Martes, 10 de marzo",
+      "wallpaperColor": "#2E4C5C",
+      "notifications": [
+        {
+          "app": "Teléfono",
+          "title": "Nora",
+          "body": "6 llamadas perdidas",
+          "time": "23:52"
+        },
+        {
+          "app": "calendario",
+          "title": "Entregar peces a Ben",
+          "body": "7:00 a. m. · Mercado de peces · 30 peces",
+          "time": "06:45"
+        },
+        {
+          "app": "Recordatorio",
+          "title": "Alimentar a los peces viejos",
+          "body": "7 a. m. Los peces viejos se alimentan aparte.",
+          "time": "07:00"
+        },
+        {
+          "app": "Teléfono",
+          "title": "Ben Calloway",
+          "body": "2 llamadas perdidas",
+          "time": "07:09"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Esa mañana, a las 7:20, abrí el cajón del mostrador y vi esa pantalla. El teléfono de Walt estaba justo donde él me había dicho que estaría."
+    },
+    {
+      "type": "text",
+      "text": "Soy Nora, la esposa de Walt, el dueño de la tienda de peces. Walt no ha vuelto a casa desde la noche del 9 de marzo."
+    },
+    {
+      "type": "text",
+      "text": "Todos dicen que Walt huyó por las deudas de la compra de peces. Pero esa noche todavía tenía pendiente una entrega de peces para un cliente a las 7 de la mañana siguiente."
+    },
+    {
+      "type": "text",
+      "text": "Lo denuncié a la policía. Tomaron nota, pero no han revisado todo este teléfono. Tengo mala vista; no alcanzo a leer la letra pequeña."
+    },
+    {
+      "type": "text",
+      "text": "Cada mañana, a las 7, el teléfono me recuerda alimentar a los peces viejos. Llevo seis mañanas alimentándolos en su lugar."
+    },
+    {
+      "type": "text",
+      "text": "Necesito la verdad, no consuelo. Si me equivoco, dímelo sin rodeos."
+    },
+    {
+      "type": "text",
+      "text": "El primer paso es sencillo: abre la app Fotos y mira la foto de la pantalla del medidor de agua tomada la noche del 9 de marzo."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "El teléfono está abierto en la app Fotos. La foto de la pantalla del medidor de agua tomada la noche del 9 de marzo es la más reciente del teléfono.",
+      "prompt": "¿Qué temperatura muestra la pantalla del medidor de agua en esa foto?",
+      "accepted": [
+        "26.5",
+        "26,5",
+        "26.5C",
+        "26,5C",
+        "26.5°C",
+        "26,5°C",
+        "26,5 grados",
+        "26.5 grados",
+        "veintiséis coma cinco",
+        "veintiseis punto cinco",
+        "26.5 C",
+        "26.5 °C",
+        "26.5 degrees",
+        "26.5 degrees C",
+        "26.5 degrees Celsius",
+        "twenty-six point five",
+        "twenty six point five",
+        "26 point 5"
+      ],
+      "nearMisses": [
+        {
+          "answer": "7.2",
+          "reply": "Esa es la lectura del pH. Fíjate en el número grande del centro de la pantalla."
+        },
+        {
+          "answer": "26",
+          "reply": "Falta la parte decimal. Lee el número completo de la pantalla."
+        }
+      ],
+      "correctReply": "Correcto, la pantalla marca 26,5 grados. Esta temperatura aún no dice quién estaba en la tienda en ese momento.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Busca en la app Fotos la foto de la pantalla del medidor de agua de la noche del 9 de marzo.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abre la foto de la pantalla del medidor de agua y amplía el centro de la imagen.",
+          "appId": "photos",
+          "itemId": "p01"
+        },
+        {
+          "level": 3,
+          "text": "El número que debes leer es el más grande de la pantalla, con parte decimal.",
+          "appId": "photos",
+          "itemId": "p01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Ya tienes la temperatura del agua del acuario premium. La nota de Walt se refiere al acuario premium con un código propio.",
+      "prompt": "¿Con qué código está etiquetado el acuario premium?",
+      "accepted": [
+        "K-03",
+        "K03",
+        "k 03",
+        "acuario K-03",
+        "tanque K-03",
+        "código K-03",
+        "acuario K03",
+        "tank K-03",
+        "K-03 tank",
+        "tank K03",
+        "code K-03"
+      ],
+      "nearMisses": [
+        {
+          "answer": "K-01",
+          "reply": "Ese es el acuario normal. Busca el código del acuario premium."
+        }
+      ],
+      "correctReply": "Correcto, el acuario premium está etiquetado como K-03. Este código aún no dice cuántos peces quedan.",
+      "unlocks": {
+        "apps": [
+          "calendar"
+        ],
+        "items": [
+          {
+            "id": "photos.p03",
+            "label": "Foto de la caja de peces"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lee las notas sobre el conteo de peces.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "Abre la nota del conteo de peces del 9 de marzo.",
+          "appId": "notes",
+          "itemId": "n2"
+        },
+        {
+          "level": 3,
+          "text": "El código empieza con la letra K y está en la línea del acuario premium.",
+          "appId": "notes",
+          "itemId": "n2"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "mediaOnly": true,
+      "context": "El calendario indica una entrega a Ben la mañana del 10 de marzo. La foto de la caja de peces acaba de aparecer en la app Fotos.",
+      "prompt": "¿Cuál es el código de la guía de envío en la caja de esa foto?",
+      "accepted": [
+        "VC-7319",
+        "VC7319",
+        "vc 7319",
+        "guía VC-7319",
+        "código VC-7319",
+        "guía de envío VC-7319",
+        "waybill VC-7319",
+        "waybill code VC-7319",
+        "code VC-7319"
+      ],
+      "nearMisses": [
+        {
+          "answer": "7319",
+          "reply": "Faltan las letras del código. Lee el código completo de la caja."
+        },
+        {
+          "answer": "VC-7391",
+          "reply": "Los dos últimos dígitos están invertidos. Vuelve a leer el código de la caja."
+        }
+      ],
+      "correctReply": "Correcto, el código de la guía de envío en la foto es VC-7319. Este código aún no dice quién envió la caja de peces.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Busca en la app Fotos la foto de la caja de la entrega de peces.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abre la foto de la caja de peces y amplía la etiqueta de la caja.",
+          "appId": "photos",
+          "itemId": "p03"
+        },
+        {
+          "level": 3,
+          "text": "El código empieza con VC y tiene cuatro dígitos.",
+          "appId": "photos",
+          "itemId": "p03"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "Ya tienes el código de la guía de envío de la caja de peces. El estado de cuenta muestra dos transferencias de Ben antes de la fecha de entrega.",
+      "prompt": "¿Cuánto suman las dos transferencias de Ben?",
+      "accepted": [
+        "2200",
+        "2,200",
+        "2.200",
+        "$2,200",
+        "$2200",
+        "2200 dólares",
+        "dos mil doscientos",
+        "2200 usd",
+        "2.2k",
+        "2200 dollars",
+        "twenty-two hundred",
+        "twenty two hundred",
+        "two thousand two hundred"
+      ],
+      "nearMisses": [
+        {
+          "answer": "1,400",
+          "reply": "Esa es la segunda transferencia. Súmale también el anticipo."
+        },
+        {
+          "answer": "800",
+          "reply": "Ese es el anticipo. Súmale también la segunda transferencia."
+        },
+        {
+          "answer": "$1,400",
+          "reply": "Esa es la segunda transferencia. Súmale también el anticipo."
+        },
+        {
+          "answer": "$800",
+          "reply": "Ese es el anticipo. Súmale también la segunda transferencia."
+        }
+      ],
+      "correctReply": "Correcto, las dos transferencias suman $2,200. Este monto aún no dice quién se llevó los peces.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Revisa el estado de cuenta del banco y busca los pagos recibidos de Ben.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "La segunda transferencia de Ben está en el movimiento del 7 de marzo.",
+          "appId": "bank",
+          "itemId": "t-ben-2"
+        },
+        {
+          "level": 3,
+          "text": "Suma $800 y $1,400.",
+          "appId": "bank",
+          "itemId": "t-ben-2"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "Ya sumaste las transferencias de Ben. En Notas de voz está el mensaje de voz de Dean de la noche del 9 de marzo.",
+      "prompt": "¿A qué hora dice Dean que llegó al portón de la tienda?",
+      "accepted": [
+        "9:30 pm",
+        "9:30 p. m.",
+        "9:30",
+        "21:30",
+        "2130",
+        "9.30 pm",
+        "nueve y media",
+        "nueve y media de la noche",
+        "930pm",
+        "nine thirty",
+        "nine thirty pm",
+        "nine thirty at night",
+        "half past nine",
+        "half past nine at night",
+        "half nine"
+      ],
+      "nearMisses": [
+        {
+          "answer": "21:00",
+          "reply": "Casi. Vuelve a escuchar la frase en la que Dean dice a qué hora llegó al portón."
+        },
+        {
+          "answer": "9:00 p. m.",
+          "reply": "Casi. Vuelve a escuchar la frase en la que Dean dice a qué hora llegó al portón."
+        }
+      ],
+      "correctReply": "Correcto, Dean dice que llegó al portón de la tienda a las 9:30 p. m. Esta hora aún no dice quién estaba dentro de la tienda.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Escucha los mensajes de voz en Notas de voz.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Abre el mensaje de voz de Dean de la noche del 9 de marzo.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "Dean dice a qué hora llegó al portón en la segunda frase del mensaje de voz.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "Ya tienes la hora en que Dean llegó al portón de la tienda. El correo del proveedor indica cuántos peces se entregaron para el acuario K-03, y la nota de Walt indica cuántos se contaron en el acuario.",
+      "prompt": "¿Cuántos peces faltan en el acuario K-03?",
+      "accepted": [
+        "23",
+        "23 peces",
+        "veintitrés",
+        "veintitrés peces",
+        "veintitres",
+        "23 fish",
+        "twenty-three",
+        "twenty three",
+        "twenty-three fish",
+        "twenty three fish"
+      ],
+      "nearMisses": [
+        {
+          "answer": "41",
+          "reply": "Esa es la cantidad contada. Réstala de la cantidad entregada."
+        },
+        {
+          "answer": "64",
+          "reply": "Esa es la cantidad entregada. Réstale la cantidad contada."
+        }
+      ],
+      "correctReply": "Correcto, faltan 23 peces en el acuario K-03. Este faltante aún no dice quién se llevó los peces.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lee el correo del proveedor y la nota del conteo de peces.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "El correo del proveedor indica la cantidad de peces entregados. La nota del conteo de peces indica la cantidad contada.",
+          "appId": "mail",
+          "itemId": "m1"
+        },
+        {
+          "level": 3,
+          "text": "Resta 41 de 64.",
+          "appId": "mail",
+          "itemId": "m1"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "Ya sabes cuántos peces faltan. La app Archivos está abierta; la contraseña se forma con dos datos que ya están en el teléfono.",
+      "prompt": "¿Qué código registra el registro de entregas enviando peces a las 9:05 p. m.?",
+      "accepted": [
+        "GH-07",
+        "GH07",
+        "gh 07",
+        "código GH-07",
+        "tarjeta GH-07",
+        "code GH-07",
+        "card GH-07"
+      ],
+      "nearMisses": [
+        {
+          "answer": "GH-02",
+          "reply": "Ese es el código que envió a las 6:20 p. m. Busca la línea de las 9:05 p. m."
+        },
+        {
+          "answer": "GH-05",
+          "reply": "Ese es el código que envió a las 7:40 p. m. Busca la línea de las 9:05 p. m."
+        }
+      ],
+      "correctReply": "Correcto, el registro de entregas muestra el código GH-07 enviando peces a las 9:05 p. m. Este código aún no dice a quién pertenece.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p12",
+            "label": "Foto del escritorio del mostrador"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Abre la app Archivos. La contraseña se forma con el número de casa del mensaje de Nora y el cumpleaños del Calendario.",
+          "appId": "files"
+        },
+        {
+          "level": 2,
+          "text": "Abre el registro de entregas del 9 de marzo en la app Archivos.",
+          "appId": "files",
+          "itemId": "d1"
+        },
+        {
+          "level": 3,
+          "text": "La línea de las 9:05 p. m. muestra un código que empieza con GH-0.",
+          "appId": "files",
+          "itemId": "d1"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "Ya tienes el código que envió los peces a las 9:05 p. m. La foto del mostrador acaba de aparecer en la app Fotos.",
+      "prompt": "¿Junto a qué está la tarjeta GH-07 en esa foto?",
+      "accepted": [
+        "gorra",
+        "gorra de béisbol",
+        "gorra amarilla",
+        "gorra amarilla con rayas negras",
+        "gorra amarilla y negra",
+        "gorra de rayas",
+        "gorra con rayas",
+        "gorro",
+        "cap",
+        "baseball cap",
+        "ball cap",
+        "yellow cap",
+        "yellow baseball cap",
+        "yellow ball cap",
+        "yellow cap with black stripes",
+        "yellow baseball cap with black stripes",
+        "yellow and black cap",
+        "yellow and black baseball cap",
+        "striped cap",
+        "striped baseball cap",
+        "black striped cap",
+        "hat",
+        "yellow hat",
+        "yellow hat with black stripes"
+      ],
+      "nearMisses": [
+        {
+          "answer": "cuaderno",
+          "reply": "El cuaderno está más lejos de la tarjeta. Mira el objeto grande justo a la izquierda de la tarjeta GH-07."
+        },
+        {
+          "answer": "botella de agua",
+          "reply": "La botella de agua está en la esquina derecha de la foto. Mira el objeto grande justo a la izquierda de la tarjeta GH-07."
+        },
+        {
+          "answer": "tarjeta GH-02",
+          "reply": "Las otras tarjetas están más arriba. Mira el objeto grande justo a la izquierda de la tarjeta GH-07."
+        },
+        {
+          "answer": "botella",
+          "reply": "La botella de agua está en la esquina derecha de la foto. Mira el objeto grande justo a la izquierda de la tarjeta GH-07."
+        }
+      ],
+      "correctReply": "Correcto, la tarjeta GH-07 está junto a una gorra de béisbol. Este objeto todavía no dice quién la llevaba la noche del 9 de marzo.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-dean",
+            "label": "Mensajes de Dean"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Busca en la app Fotos la foto del mostrador.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abre la foto del mostrador y busca la tarjeta GH-07.",
+          "appId": "photos",
+          "itemId": "p12"
+        },
+        {
+          "level": 3,
+          "text": "El objeto que buscas es algo que se lleva en la cabeza, justo a la izquierda de la tarjeta GH-07.",
+          "appId": "photos",
+          "itemId": "p12"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "mediaOnly": true,
+      "context": "Ya sabes qué objeto está junto a la tarjeta GH-07. Acaba de aparecer la conversación de Dean, con una foto adjunta.",
+      "prompt": "¿Qué hora marca el reloj de la foto que envió Dean?",
+      "accepted": [
+        "8:50",
+        "8:50 pm",
+        "850",
+        "8.50",
+        "20:50",
+        "2050",
+        "nueve menos diez",
+        "ocho cincuenta",
+        "850pm",
+        "8.50 pm",
+        "ten to nine",
+        "ten of nine",
+        "10 to 9",
+        "eight fifty"
+      ],
+      "nearMisses": [
+        {
+          "answer": "8:54 p. m.",
+          "reply": "Esa es la hora en que se envió el mensaje. Mira el reloj de la foto."
+        },
+        {
+          "answer": "20:54",
+          "reply": "Esa es la hora en que se envió el mensaje. Mira el reloj de la foto."
+        }
+      ],
+      "correctReply": "Correcto, el reloj de la foto que envió Dean marca las 8:50 p. m. Esta hora todavía no dice quién envió los peces.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Video de la tienda"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lee la conversación de Dean en Mensajes.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Abre la foto adjunta en la conversación de Dean.",
+          "appId": "messages",
+          "itemId": "c-dean"
+        },
+        {
+          "level": 3,
+          "text": "El minutero apunta exactamente al 10 y la aguja de las horas está cerca del 9.",
+          "appId": "messages",
+          "itemId": "c-dean"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "mediaOnly": true,
+      "context": "Ya tienes la hora del reloj de la foto de Dean. El video de la tienda acaba de aparecer en la app Fotos.",
+      "prompt": "¿Qué marca de tiempo tiene el video cuando aparece la primera persona?",
+      "accepted": [
+        "9:12 pm",
+        "09:12 pm",
+        "9:12:00 pm",
+        "9.12 pm",
+        "912pm",
+        "9:12",
+        "21:12",
+        "21:12:00",
+        "09:12:00 PM",
+        "nine twelve"
+      ],
+      "nearMisses": [
+        {
+          "answer": "9:11 p. m.",
+          "reply": "Ese es el minuto en que empieza la grabación. Sigue mirando hasta que alguien entre en el encuadre."
+        },
+        {
+          "answer": "21:11",
+          "reply": "Ese es el minuto en que empieza la grabación. Sigue mirando hasta que alguien entre en el encuadre."
+        },
+        {
+          "answer": "9:05 p. m.",
+          "reply": "Esa es la hora del registro de entregas. Mira la marca de tiempo del video."
+        },
+        {
+          "answer": "21:05",
+          "reply": "Esa es la hora del registro de entregas. Mira la marca de tiempo del video."
+        }
+      ],
+      "correctReply": "Correcto, la primera persona aparece en la marca de tiempo 9:12 p. m. Esta hora todavía no dice quién es esa persona.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "voiceMemos.r5",
+            "label": "Nuevo mensaje de voz"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Mira el video de la tienda en la app Fotos.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abre el video de la tienda y míralo hasta el final de la grabación.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "La persona aparece en el séptimo segundo de la grabación.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "Ya tienes la hora en que apareció la persona en el video. Acaba de aparecer un nuevo mensaje de voz en Notas de voz.",
+      "prompt": "El nuevo mensaje de voz menciona un lugar para entregar los peces. ¿Dónde es?",
+      "accepted": [
+        "embarcadero del ferry",
+        "en el embarcadero del ferry",
+        "muelle del ferry",
+        "terminal del ferry",
+        "embarcadero",
+        "ferry",
+        "muelle",
+        "ferry landing",
+        "the ferry landing",
+        "at the ferry landing",
+        "ferry terminal",
+        "ferry dock",
+        "the ferry dock",
+        "the ferry"
+      ],
+      "nearMisses": [
+        {
+          "answer": "mercado de pescado",
+          "reply": "El mercado de pescado es otro lugar. Vuelve a escuchar la frase sobre la entrega en el mensaje de voz."
+        }
+      ],
+      "correctReply": "Correcto, el mensaje de voz menciona que el lugar de entrega de los peces es el embarcadero del ferry. Este lugar todavía no dice de quién es el código GH-07.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p15",
+            "label": "Foto del tablero del personal"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Escucha el nuevo mensaje de voz en Notas de voz.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Abre el mensaje de voz de Kyle.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        },
+        {
+          "level": 3,
+          "text": "El lugar de entrega se menciona en la tercera frase del mensaje de voz.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "context": "Ya tienes el lugar de entrega de los peces. La foto del tablero del personal acaba de aparecer en la app Fotos.",
+      "prompt": "En el tablero del personal, ¿qué nombre aparece junto al código GH-07?",
+      "accepted": [
+        "Tyler",
+        "Tyler Marsh",
+        "Marsh",
+        "Tyler M",
+        "Sr. Tyler",
+        "Sr. Marsh",
+        "Señor Marsh",
+        "Sr. Tyler Marsh",
+        "Mr. Tyler",
+        "Mr. Marsh",
+        "Mr Tyler",
+        "Mr Marsh",
+        "Mr. Tyler Marsh"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Dean Ortiz",
+          "reply": "Esa es la línea de GH-02. Busca la línea de GH-07."
+        },
+        {
+          "answer": "Lena Brooks",
+          "reply": "Esa es la línea de GH-05. Busca la línea de GH-07."
+        }
+      ],
+      "correctReply": "Correcto, el tablero del personal muestra el código GH-07 junto al nombre de Tyler Marsh. Este nombre cierra la cadena de pruebas del teléfono.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Busca en la app Fotos la foto del tablero del personal.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abre la foto del tablero del personal y busca la línea de GH-07.",
+          "appId": "photos",
+          "itemId": "p15"
+        },
+        {
+          "level": 3,
+          "text": "La línea de GH-07 está en la tercera fila del tablero.",
+          "appId": "photos",
+          "itemId": "p15"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "No es correcto. Vuelve a revisar las pruebas del teléfono.",
+    "No coincide. Intenta releer el elemento que acabas de abrir.",
+    "No es correcto. El detalle que necesitas sigue en el teléfono.",
+    "No coincide. Vuelve a revisar las horas y los números del teléfono."
+  ],
+  "finalePrompt": "Ya tienes todas las pruebas del teléfono. Según ellas, ¿quién se llevó los peces de la tienda?",
+  "phone": {
+    "ownerName": "Walter Pruitt",
+    "clock": "08:15",
+    "today": "2026-03-15",
+    "wallpaperColor": "#2E4C5C",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#5B8A9E",
+        "symbol": "fish.fill",
+        "caption": "El pez viejo en su propio acuario",
+        "imageFile": "p04.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 3,
+        "markedDays": [
+          2,
+          9,
+          10,
+          12
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Mensajes",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "Aún no hay mensajes",
+        "placeholderCaption": "Mensajes de Walt",
+        "badgeCount": 2
+      },
+      {
+        "id": "photos",
+        "name": "Fotos",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "Aún no hay fotos",
+        "placeholderCaption": "Fotos del teléfono",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notas",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aún no hay notas",
+        "placeholderCaption": "Notas de Walt",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Notas de voz",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aún no hay grabaciones",
+        "placeholderCaption": "Grabaciones y mensajes de voz",
+        "badgeCount": 0
+      },
+      {
+        "id": "bank",
+        "name": "Banco",
+        "symbol": "building.columns.fill",
+        "color": "#007AFF",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aún no hay transacciones",
+        "placeholderCaption": "Estado de cuenta de Walt",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "Correo",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aún no hay correos",
+        "placeholderCaption": "Correo de Walt",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "Calendario",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aún no hay eventos",
+        "placeholderCaption": "Calendario de Walt",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "Archivos",
+        "symbol": "folder.fill",
+        "color": "#8E8E93",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aún no hay archivos",
+        "placeholderCaption": "Archivos protegidos con código",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-nora",
+      "name": "Nora",
+      "color": "#C97B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-04T07:12",
+          "text": "Walt, nuestra casa está en 48 Linden Street. Ven a cenar a casa esta noche."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-04T07:20",
+          "text": "Vale. Ya le di de comer al pez viejo. Esta noche llego temprano."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-09T18:02",
+          "text": "Acuérdate de comprar más comida para peces. La bolsa vieja ya casi se acaba."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-09T18:09",
+          "text": "Vale, la compro mañana. Mi teléfono está en el cajón del mostrador, como siempre."
+        }
+      ]
+    },
+    {
+      "id": "c-tyler",
+      "name": "Tyler Marsh",
+      "color": "#7BC95A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-07T09:15",
+          "text": "Walt, esta vez yo me encargo de las cajas de la entrega. No te preocupes."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-07T09:22",
+          "text": "Vale. Entrega a Ben la mañana del 10 de marzo a las 7."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-09T19:00",
+          "text": "Mañana a las 7 es la entrega a Ben, yo me ocupo de las cajas de peces. Descansa temprano."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-09T19:06",
+          "text": "Vale. Acuérdate de revisar el agua de las bolsas de peces antes de salir."
+        }
+      ]
+    },
+    {
+      "id": "c-ben",
+      "name": "Ben Calloway",
+      "color": "#B45AC9",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-05T09:02",
+          "text": "Ya transferí el depósito. El pedido es de 30 peces premium."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-05T09:10",
+          "text": "Recibido. $80 por pez, $2,400 en total."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-07T14:20",
+          "text": "Ya transferí más. El resto lo pago a la entrega."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-09T20:05",
+          "text": "Mañana a las 7 recibo los peces en el mercado. Por favor, entreguen a tiempo."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-09T20:12",
+          "text": "Vale, el camión estará en el mercado a las 7."
+        }
+      ]
+    },
+    {
+      "id": "c-lena",
+      "name": "Lena Brooks",
+      "color": "#C95A7B",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-08T19:40",
+          "text": "Walt, ¿puedo tomarme libre mañana por la mañana?"
+        },
+        {
+          "from": "me",
+          "time": "2026-03-08T19:52",
+          "text": "Vale, tómatela. Tyler atenderá el mostrador mañana por la mañana."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-09T20:50",
+          "text": "Ya volví. Terminé de alimentar los acuarios normales."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-09T20:57",
+          "text": "Vale. Yo mismo reviso el acuario premium."
+        }
+      ]
+    },
+    {
+      "id": "c-ray",
+      "name": "Tío Ray",
+      "color": "#5A7BC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-02T08:10",
+          "text": "Walt, ya entregué los peces. Vuelve a contarlos, por favor."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-02T08:20",
+          "text": "Sí, tío. Los recibí todos."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-09T17:30",
+          "text": "Esta noche estoy en el criadero. Mañana paso por la tienda."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-09T17:38",
+          "text": "Sí, tío. Ven temprano mañana."
+        }
+      ]
+    },
+    {
+      "id": "c-group",
+      "name": "Walt's Fish Shop",
+      "color": "#5AC9B4",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-05T08:00",
+          "text": "Lena: Llegó la comida para peces, Walt. La apilé en el almacén."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-05T08:05",
+          "text": "Bien. 12 bolsas — vuelve a contarlas, por favor."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-06T16:30",
+          "text": "Dean: Esta tarde terminé de entregarle los peces al cliente minorista."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-08T17:45",
+          "text": "Tyler: El calendario de entregas de peces está algo apretado esta semana. Aguanten, equipo."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-08T17:50",
+          "text": "Bien. Si alguien está cansado, que me avise con tiempo."
+        }
+      ]
+    },
+    {
+      "id": "c-dean",
+      "name": "Dean Ortiz",
+      "color": "#C9A65A",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-07T15:40",
+          "text": "Walt, ya terminé de cargar las cajas de peces en la camioneta."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-07T15:47",
+          "text": "Bien. Maneja despacio."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-09T20:54",
+          "text": "Vi a Ben en la entrada del mercado de pescado esta noche. Le tomé una foto, te la mando aquí.",
+          "imageFile": "chat01.jpg"
+        }
+      ],
+      "availableAfterQuestion": 8
+    }
+  ],
+  "photos": [
+    {
+      "id": "p15",
+      "fileName": "IMG_5201.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2026-03-01T09:00",
+      "location": "Mostrador de la tienda",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Tablero colgado en el mostrador",
+      "description": "El tablero del personal de la tienda tiene cuatro líneas: Walter Pruitt GH-01, Dean Ortiz GH-02, Tyler Marsh GH-07, Lena Brooks GH-05.",
+      "availableAfterQuestion": 11
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_5210.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2026-03-02T08:25",
+      "location": "Mostrador de la tienda",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Papeles de compra de peces",
+      "description": "Recibo de compra de peces con fecha del 2 de marzo de 2026, entregado por el Tío Ray, recibido por Walter Pruitt, mercancía recibida completa."
+    },
+    {
+      "id": "p18",
+      "fileName": "IMG_5222.HEIC",
+      "imageFile": "p18.jpg",
+      "takenAt": "2026-03-03T08:30",
+      "location": "Mostrador de la tienda",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Registro de alimentación",
+      "description": "El registro de alimentación de los peces dice: mañana 7:00 a. m., tarde 5:00 p. m., primero se alimenta el acuario premium, el pez viejo se alimenta aparte."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_5230.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2026-03-03T19:15",
+      "location": "Casa de Walt",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Cena",
+      "description": "Una comida familiar con cinco platillos en platos redondos: pollo asado, puré de papas, ejotes, ensalada de la huerta y pan de maíz."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_5241.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2026-03-04T06:50",
+      "location": "Mercado de pescado",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Mercado de pescado por la mañana",
+      "description": "Un mercado de pescado por la mañana, con puestos cubiertos con lonas y acuarios en exhibición."
+    },
+    {
+      "id": "p17",
+      "fileName": "IMG_5255.HEIC",
+      "imageFile": "p17.jpg",
+      "takenAt": "2026-03-04T17:45",
+      "location": "Embarcadero del ferry",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Embarcadero del ferry por la tarde",
+      "description": "Un ferry de madera en el río por la tarde, un embarcadero tranquilo."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_5263.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2026-03-05T09:12",
+      "location": "Almacén de la tienda",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Bolsas de comida en el almacén",
+      "description": "Seis bolsas apiladas de comida para peces, cada una con la inscripción \"5 kg\"."
+    },
+    {
+      "id": "p16",
+      "fileName": "IMG_5270.HEIC",
+      "imageFile": "p16.jpg",
+      "takenAt": "2026-03-05T12:10",
+      "location": "Tienda de peces",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Gato en la tienda",
+      "description": "Un gato echado junto a un acuario en la tienda."
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_5280.HEIC",
+      "imageFile": "p11.jpg",
+      "takenAt": "2026-03-06T15:40",
+      "location": "Frente a la tienda",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Lluvia frente a la tienda",
+      "description": "Lluvia cayendo frente a la tienda de peces, con los acuarios detrás del vidrio."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_5288.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2026-03-06T17:30",
+      "location": "Patio de la tienda",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Motocicleta en el patio de la tienda",
+      "description": "Una motocicleta en el patio de la tienda, con una gorra de béisbol amarilla con rayas negras sobre el asiento."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_5295.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2026-03-07T07:05",
+      "location": "Tienda de peces",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "El pez viejo en su propio acuario",
+      "description": "Un pez viejo gris nadando solo en su propio acuario."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_5302.HEIC",
+      "imageFile": "p13.jpg",
+      "takenAt": "2026-03-07T11:30",
+      "location": "Tienda de peces",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Koi en el acuario",
+      "description": "Primer plano de un koi naranja en el acuario."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_5310.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2026-03-08T07:20",
+      "location": "Tienda de peces",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Acuarios en la tienda",
+      "description": "Dos acuarios apilados en la tienda, con muchos peces nadando en ellos."
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_5318.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2026-03-08T13:05",
+      "location": "Tienda de peces",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Pantalla del filtro",
+      "description": "La pantalla del filtro de agua muestra la palabra \"funcionando\"."
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_5325.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2026-03-08T16:45",
+      "location": "Almacén de la tienda",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Estante de cajas en el almacén",
+      "description": "Estantes del almacén con cajas de reparto de peces apiladas en tres niveles."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_5333.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2026-03-09T16:40",
+      "location": "Patio de la tienda",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Caja de peces en el patio",
+      "description": "Una caja de reparto de peces en el patio de la tienda, con una etiqueta que muestra el código de guía VC-7319.",
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_5340.HEIC",
+      "imageFile": "p12.jpg",
+      "takenAt": "2026-03-09T18:20",
+      "location": "Mostrador de la tienda",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Escritorio del mostrador",
+      "description": "Un escritorio de mostrador con tres tarjetas GH-02, GH-07, GH-05, una libreta, una botella de agua y una gorra de béisbol amarilla con rayas negras justo a la izquierda de la tarjeta GH-07.",
+      "availableAfterQuestion": 7
+    },
+    {
+      "id": "p01",
+      "fileName": "IMG_5347.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-03-09T20:19",
+      "location": "Tienda de peces",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Pantalla del medidor de agua",
+      "description": "La pantalla del medidor de agua del acuario premium muestra una temperatura de 26.5 °C y pH 7.2, con el acuario debajo."
+    }
+  ],
+  "videos": [
+    {
+      "id": "v02",
+      "fileName": "VID_2020.MOV",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2026-03-07T15:00",
+      "durationSec": 8,
+      "location": "Tienda de peces",
+      "caption": "Cámara de la tienda",
+      "description": "Cámara diurna de la tienda que graba a una persona cargando bolsas de peces en una caja de reparto, marca de tiempo 03/07/2026 3:00:00 p. m."
+    },
+    {
+      "id": "v01",
+      "fileName": "VID_2031.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2026-03-09T21:11",
+      "durationSec": 8,
+      "location": "Tienda de peces",
+      "caption": "Cámara de la tienda",
+      "description": "Cámara nocturna de la tienda. El primer fotograma muestra solo los acuarios y la puerta de la tienda. En la marca de tiempo 9:12:00 p. m., una persona con una gorra de béisbol amarilla con rayas negras sale cargando una bolsa de peces.",
+      "availableAfterQuestion": 9
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Cosas que recordar",
+      "modifiedAt": "2026-03-01T08:00",
+      "body": "Código de la app Archivos: número de la casa y luego el cumpleaños de Sam.\nAlimentar a los peces a las 7 de la mañana.\nAlimentar al pez viejo aparte."
+    },
+    {
+      "id": "n2",
+      "title": "Conteo de peces 9 de marzo",
+      "modifiedAt": "2026-03-09T20:25",
+      "body": "Acuario premium: código K-03, se contaron 41 peces.\nAcuario regular: código K-01, se contaron 58 peces.\nTerminé de contar a las 8:25 p. m."
+    },
+    {
+      "id": "n3",
+      "title": "Comida para peces",
+      "modifiedAt": "2026-03-05T09:30",
+      "body": "Comida de esta tanda: 12 bolsas, 5 kg cada una.\nTotal 60 kg.\nGuardada en el almacén, cerca de la puerta."
+    },
+    {
+      "id": "n4",
+      "title": "Pedidos de peces",
+      "modifiedAt": "2026-03-08T10:00",
+      "body": "Ben: 30 peces, entregar la mañana del 10 de marzo.\nCliente minorista: 6 peces, entregar el 12 de marzo.\nHotel: pregunta precio de 10 peces, sin confirmar."
+    },
+    {
+      "id": "n5",
+      "title": "Medicamento para peces",
+      "modifiedAt": "2026-03-03T09:00",
+      "body": "Compré una caja de 20 pastillas el 3 de marzo.\nEl acuario regular usa 2 pastillas al día.\nSe acaban el 12 de marzo."
+    },
+    {
+      "id": "n6",
+      "title": "Preparación de entrega",
+      "modifiedAt": "2026-03-09T17:00",
+      "body": "Caja de la tienda usada para entregarle los peces a Ben.\nRevisar el agua de las bolsas de peces antes de salir.\nForrar el fondo de la caja con papel.\nLlevar bolsas de repuesto."
+    },
+    {
+      "id": "n7",
+      "title": "Horario de trabajo",
+      "modifiedAt": "2026-03-03T08:00",
+      "body": "Tyler: ventas y entrega de peces.\nLena: alimentar a los peces, mañana y tarde.\nDean: entregar peces por viaje."
+    },
+    {
+      "id": "n8",
+      "title": "Pendientes",
+      "modifiedAt": "2026-03-04T20:00",
+      "body": "Sam tiene clase de dibujo el sábado por la tarde.\nComprar el mandado para la casa.\nMantener al pez viejo en su propio acuario cerca del mostrador."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Tío Ray",
+      "address": "ray@doylefishfarm.example",
+      "to": "Walter Pruitt",
+      "subject": "Recibo de entrega de peces, acuario K-03",
+      "time": "2026-03-02T08:40",
+      "unread": false,
+      "body": "Estimado Walt:\nEsta mañana entregué 64 peces para el acuario K-03.\nTotal $3,200. Ya transferiste un anticipo de $1,200.\nHe recibido el saldo restante completo.\nTío Ray. Teléfono (555) 015-5231.",
+      "attachments": [
+        {
+          "name": "recibo.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "from": "Ben Calloway",
+      "address": "ben@calloway-aquatics.example",
+      "to": "Walter Pruitt",
+      "subject": "Confirmación de pedido: 30 peces premium",
+      "time": "2026-03-05T10:15",
+      "unread": false,
+      "body": "Walt:\nConfirmo el pedido de 30 peces premium a $80 cada uno.\nTotal $2,400. Pagaré en dos partes.\nBen.",
+      "attachments": []
+    },
+    {
+      "id": "m3",
+      "from": "Millrace Federal",
+      "address": "notices@millracefederal.example",
+      "to": "Walter Pruitt",
+      "subject": "Aviso de tasa de interés de ahorro",
+      "time": "2026-03-04T09:00",
+      "unread": false,
+      "body": "Estimado cliente:\nMillrace Federal anuncia la tasa de interés para ahorros a plazo de 6 meses.\nDetalles en ventanilla.",
+      "attachments": []
+    },
+    {
+      "id": "m4",
+      "from": "Frank Ellison",
+      "address": "frank@ellisonproperties.example",
+      "to": "Walter Pruitt",
+      "subject": "Renta de la tienda de marzo",
+      "time": "2026-03-06T08:00",
+      "unread": false,
+      "body": "Estimado Walt:\nLa renta de la tienda de marzo es de $1,400.\nPor favor, transfiérela esta semana.\nFrank Ellison.",
+      "attachments": []
+    },
+    {
+      "id": "m5",
+      "from": "Tío Ray",
+      "address": "ray@doylefishfarm.example",
+      "to": "Walter Pruitt",
+      "subject": "Lista de precios de peces de marzo",
+      "time": "2026-03-08T07:30",
+      "unread": false,
+      "body": "Estimado Walt:\nTe envío la lista de precios de peces de marzo.\nLos precios se mantienen hasta fin de mes.\nTío Ray.",
+      "attachments": []
+    },
+    {
+      "id": "m6",
+      "from": "Hotel Birchwood",
+      "address": "reservations@birchwoodhotel.example",
+      "to": "Walter Pruitt",
+      "subject": "Consulta de precio: peces ornamentales",
+      "time": "2026-03-09T10:00",
+      "unread": true,
+      "body": "Hola, tienda de peces:\nEl hotel consulta el precio de 10 peces ornamentales para el acuario del vestíbulo.\nPor favor, envíennos una cotización.\nRecepción del hotel.",
+      "attachments": []
+    }
+  ],
+  "bank": {
+    "bankName": "Millrace Federal",
+    "accountName": "Walter Pruitt",
+    "accountNumber": "9054",
+    "balance": 5880,
+    "transactions": [
+      {
+        "id": "t-tank",
+        "direction": "out",
+        "counterparty": "Proveedor de acuarios",
+        "memo": "COMPRA ACUARIO NUEVO",
+        "amount": 2200,
+        "date": "2026-03-09",
+        "status": "declined"
+      },
+      {
+        "id": "t-fuel",
+        "direction": "out",
+        "counterparty": "Gasolinera de Pike Street",
+        "memo": "GASOLINA REPARTO DE PECES",
+        "amount": 45,
+        "date": "2026-03-09",
+        "status": "completed"
+      },
+      {
+        "id": "t-water",
+        "direction": "out",
+        "counterparty": "Suministro de Agua de Oakbridge",
+        "memo": "RECIBO DE AGUA ACUARIOS",
+        "amount": 72,
+        "date": "2026-03-08",
+        "status": "completed"
+      },
+      {
+        "id": "t-retail-2",
+        "direction": "in",
+        "counterparty": "Cliente minorista",
+        "memo": "VENTA MINORISTA DE PECES",
+        "amount": 310,
+        "date": "2026-03-08",
+        "status": "completed"
+      },
+      {
+        "id": "t-rent",
+        "direction": "out",
+        "counterparty": "Frank Ellison",
+        "memo": "RENTA TIENDA MARZO",
+        "amount": 1400,
+        "date": "2026-03-07",
+        "status": "completed"
+      },
+      {
+        "id": "t-ben-2",
+        "direction": "in",
+        "counterparty": "Ben Calloway",
+        "memo": "TRANSFERENCIA ADICIONAL 30 PECES",
+        "amount": 1400,
+        "date": "2026-03-07",
+        "status": "completed"
+      },
+      {
+        "id": "t-retail-1",
+        "direction": "in",
+        "counterparty": "Cliente minorista",
+        "memo": "VENTA MINORISTA DE PECES",
+        "amount": 420,
+        "date": "2026-03-06",
+        "status": "completed"
+      },
+      {
+        "id": "t-food",
+        "direction": "out",
+        "counterparty": "Proveedor de comida para peces",
+        "memo": "COMIDA PARA PECES 12 BOLSAS",
+        "amount": 900,
+        "date": "2026-03-05",
+        "status": "completed"
+      },
+      {
+        "id": "t-courier",
+        "direction": "out",
+        "counterparty": "Dean Ortiz",
+        "memo": "PAGO CAMIONETA DE REPARTO",
+        "amount": 180,
+        "date": "2026-03-04",
+        "status": "completed"
+      },
+      {
+        "id": "t-salary",
+        "direction": "out",
+        "counterparty": "Tyler Marsh",
+        "memo": "SUELDO FEBRERO",
+        "amount": 2100,
+        "date": "2026-03-03",
+        "status": "completed"
+      },
+      {
+        "id": "t-fish-final",
+        "direction": "out",
+        "counterparty": "Tío Ray",
+        "memo": "PAGO FINAL PECES K03",
+        "amount": 2000,
+        "date": "2026-03-03",
+        "status": "completed"
+      },
+      {
+        "id": "t-ben-1",
+        "direction": "in",
+        "counterparty": "Ben Calloway",
+        "memo": "ANTICIPO 30 PECES",
+        "amount": 800,
+        "date": "2026-03-05",
+        "status": "completed"
+      },
+      {
+        "id": "t-fish-deposit",
+        "direction": "out",
+        "counterparty": "Tío Ray",
+        "memo": "ANTICIPO PECES K03",
+        "amount": 1200,
+        "date": "2026-03-01",
+        "status": "completed"
+      },
+      {
+        "id": "t-medicine",
+        "direction": "out",
+        "counterparty": "Proveedor de medicamentos para peces",
+        "memo": "MEDICAMENTOS PARA PECES",
+        "amount": 38,
+        "date": "2026-03-03",
+        "status": "completed"
+      },
+      {
+        "id": "t-electric",
+        "direction": "out",
+        "counterparty": "Electricidad de Oakbridge",
+        "memo": "FACTURA DE ELECTRICIDAD DE FEBRERO",
+        "amount": 215,
+        "date": "2026-03-01",
+        "status": "completed"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Comprar medicamento para peces",
+      "start": "2026-03-03T09:00",
+      "allDay": false,
+      "color": "#5B8A9E",
+      "end": "2026-03-03T09:30",
+      "location": "Proveedor de medicamentos para peces",
+      "note": "Caja de 20 pastillas"
+    },
+    {
+      "id": "e2",
+      "title": "Recibir lote de peces",
+      "start": "2026-03-02T08:10",
+      "allDay": false,
+      "color": "#5B8A9E",
+      "end": "2026-03-02T09:00",
+      "location": "Tienda de peces",
+      "note": "Entrega el Tío Ray"
+    },
+    {
+      "id": "e3",
+      "title": "Pagar sueldos del personal",
+      "start": "2026-03-03T10:00",
+      "allDay": false,
+      "color": "#5B8A9E",
+      "end": "2026-03-03T10:30",
+      "location": "Mostrador de la tienda"
+    },
+    {
+      "id": "e4",
+      "title": "Recibir comida para peces",
+      "start": "2026-03-05T09:12",
+      "allDay": false,
+      "color": "#5B8A9E",
+      "end": "2026-03-05T10:00",
+      "location": "Almacén de la tienda",
+      "note": "12 bolsas"
+    },
+    {
+      "id": "e5",
+      "title": "Entregar peces a Ben, primera tanda",
+      "start": "2026-03-07T15:00",
+      "allDay": false,
+      "color": "#5B8A9E",
+      "end": "2026-03-07T16:00",
+      "location": "Tienda de Ben"
+    },
+    {
+      "id": "e6",
+      "title": "Ir al mercado de peces",
+      "start": "2026-03-08T06:30",
+      "allDay": false,
+      "color": "#5B8A9E",
+      "end": "2026-03-08T08:00",
+      "location": "Mercado de peces de Oakbridge"
+    },
+    {
+      "id": "e7",
+      "title": "Videollamada con Ben",
+      "start": "2026-03-09T19:30",
+      "allDay": false,
+      "color": "#5B8A9E",
+      "end": "2026-03-09T19:50",
+      "location": "Tienda de peces",
+      "note": "Confirmar hora de entrega"
+    },
+    {
+      "id": "e8",
+      "title": "Entregar peces a Ben",
+      "start": "2026-03-10T07:00",
+      "allDay": false,
+      "color": "#5B8A9E",
+      "end": "2026-03-10T08:00",
+      "location": "Mercado de peces",
+      "note": "30 peces"
+    },
+    {
+      "id": "e9",
+      "title": "Se acaba el medicamento de los acuarios comunes",
+      "start": "2026-03-12",
+      "allDay": true,
+      "color": "#5B8A9E",
+      "location": "Tienda de peces",
+      "note": "La caja de 20 pastillas alcanza hasta hoy"
+    },
+    {
+      "id": "e10",
+      "title": "Feria de peces ornamentales",
+      "start": "2026-03-20T08:00",
+      "allDay": false,
+      "color": "#5B8A9E",
+      "end": "2026-03-20T11:00",
+      "location": "Mercado de peces de Oakbridge"
+    },
+    {
+      "id": "e11",
+      "title": "Alimentar al pez viejo",
+      "start": "2026-03-09T07:00",
+      "allDay": false,
+      "color": "#5B8A9E",
+      "end": "2026-03-09T07:15",
+      "location": "Tienda de peces"
+    },
+    {
+      "id": "e12",
+      "title": "Cumpleaños de Sam",
+      "start": "2026-05-15",
+      "allDay": true,
+      "color": "#5B8A9E",
+      "location": "Casa de Walt",
+      "note": "Sam cumple 9"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r6",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-06T07:40",
+      "durationSec": 15,
+      "audioFile": "r6.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Nora",
+          "text": "Walt, soy Nora."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Nora",
+          "text": "Ya casi no queda comida para peces en casa."
+        },
+        {
+          "t": 4.1,
+          "speaker": "Nora",
+          "text": "Acuérdate de comprar más."
+        },
+        {
+          "t": 5.6,
+          "speaker": "Nora",
+          "text": "El pez viejo comió bien esta mañana."
+        },
+        {
+          "t": 7.4,
+          "speaker": "Nora",
+          "text": "Te dejé la comida en el refrigerador."
+        },
+        {
+          "t": 9.1,
+          "speaker": "Nora",
+          "text": "Este fin de semana comemos juntos en familia."
+        },
+        {
+          "t": 10.6,
+          "speaker": "Nora",
+          "text": "Acuérdate de traer al pequeño Sam."
+        },
+        {
+          "t": 12.4,
+          "speaker": "Nora",
+          "text": "Vuelve temprano a casa."
+        }
+      ],
+      "caller": "Nora"
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-07T16:05",
+      "durationSec": 15,
+      "audioFile": "r4.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Ben Calloway",
+          "text": "Walt, soy Ben."
+        },
+        {
+          "t": 2.0,
+          "speaker": "Ben Calloway",
+          "text": "Te confirmo el pedido de treinta peces premium."
+        },
+        {
+          "t": 3.9,
+          "speaker": "Ben Calloway",
+          "text": "Ya te transferí más dinero."
+        },
+        {
+          "t": 5.5,
+          "speaker": "Ben Calloway",
+          "text": "Te pago el resto cuando entregues los peces."
+        },
+        {
+          "t": 7.4,
+          "speaker": "Ben Calloway",
+          "text": "Mi tienda abre a las seis de la mañana."
+        },
+        {
+          "t": 9.2,
+          "speaker": "Ben Calloway",
+          "text": "Por favor, entrégame los peces temprano."
+        },
+        {
+          "t": 10.7,
+          "speaker": "Ben Calloway",
+          "text": "Mis clientes no paran de preguntar por los peces premium."
+        },
+        {
+          "t": 12.5,
+          "speaker": "Ben Calloway",
+          "text": "Muchísimas gracias."
+        }
+      ],
+      "caller": "Ben Calloway"
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-08T20:15",
+      "durationSec": 15,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Lena Brooks",
+          "text": "Walt, soy Lena."
+        },
+        {
+          "t": 2.0,
+          "speaker": "Lena Brooks",
+          "text": "¿Puedo tomarme libre mañana por la mañana?"
+        },
+        {
+          "t": 3.7,
+          "speaker": "Lena Brooks",
+          "text": "Me surgió algo urgente en casa."
+        },
+        {
+          "t": 5.1,
+          "speaker": "Lena Brooks",
+          "text": "Ya terminé de alimentar los acuarios comunes."
+        },
+        {
+          "t": 6.9,
+          "speaker": "Lena Brooks",
+          "text": "Mañana llego un poco tarde a la tienda."
+        },
+        {
+          "t": 8.7,
+          "speaker": "Lena Brooks",
+          "text": "Por favor, encárgate tú esta vez."
+        },
+        {
+          "t": 10.1,
+          "speaker": "Lena Brooks",
+          "text": "Muchísimas gracias."
+        },
+        {
+          "t": 11.4,
+          "speaker": "Lena Brooks",
+          "text": "Por favor, devuélveme la llamada."
+        },
+        {
+          "t": 12.8,
+          "speaker": "Lena Brooks",
+          "text": "Adiós."
+        }
+      ],
+      "caller": "Lena Brooks"
+    },
+    {
+      "id": "r1",
+      "kind": "memo",
+      "recordedAt": "2026-03-09T19:45",
+      "durationSec": 21,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.3,
+          "speaker": "Walter Pruitt",
+          "text": "Alimentar el acuario premium a las siete de la tarde."
+        },
+        {
+          "t": 3.4,
+          "speaker": "Walter Pruitt",
+          "text": "Dejar al pez viejo en su propio acuario junto al mostrador."
+        },
+        {
+          "t": 6.4,
+          "speaker": "Walter Pruitt",
+          "text": "Mañana a las siete, entregar peces a Ben."
+        },
+        {
+          "t": 9.3,
+          "speaker": "Walter Pruitt",
+          "text": "Las cajas de peces van forradas con papel."
+        },
+        {
+          "t": 11.7,
+          "speaker": "Walter Pruitt",
+          "text": "Alimentar los acuarios comunes mañana por la mañana."
+        },
+        {
+          "t": 14.6,
+          "speaker": "Walter Pruitt",
+          "text": "Comprar más comida para peces mañana."
+        },
+        {
+          "t": 17.5,
+          "speaker": "Walter Pruitt",
+          "text": "Acordarse de cerrar con llave el portón de la tienda antes de irse a casa."
+        }
+      ],
+      "title": "Tareas de alimentación, tarde del 9 de marzo"
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-09T21:31",
+      "durationSec": 16,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Dean Ortiz",
+          "text": "Walt, soy Dean."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Dean Ortiz",
+          "text": "Llegué al portón de la tienda a las nueve y media de la noche."
+        },
+        {
+          "t": 4.3,
+          "speaker": "Dean Ortiz",
+          "text": "El portón estaba cerrado por fuera, llamé y nadie contestó."
+        },
+        {
+          "t": 6.2,
+          "speaker": "Dean Ortiz",
+          "text": "Me vuelvo por ahora, mañana paso temprano."
+        },
+        {
+          "t": 8.0,
+          "speaker": "Dean Ortiz",
+          "text": "Estuve estacionado un rato frente al portón."
+        },
+        {
+          "t": 9.6,
+          "speaker": "Dean Ortiz",
+          "text": "Dentro de la tienda está todo oscuro, no vi a nadie."
+        },
+        {
+          "t": 11.4,
+          "speaker": "Dean Ortiz",
+          "text": "Mañana a las cinco paso por la tienda."
+        },
+        {
+          "t": 12.9,
+          "speaker": "Dean Ortiz",
+          "text": "Si escuchas esto, devuélveme la llamada."
+        }
+      ],
+      "caller": "Dean Ortiz"
+    },
+    {
+      "id": "r5",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-11T09:30",
+      "durationSec": 15,
+      "audioFile": "r5.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Kyle Rhodes",
+          "text": "Walt, soy Kyle."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Kyle Rhodes",
+          "text": "Tyler me ofreció unos peces premium."
+        },
+        {
+          "t": 3.9,
+          "speaker": "Kyle Rhodes",
+          "text": "Tyler quedó en entregármelos en el embarcadero del ferri mañana por la noche."
+        },
+        {
+          "t": 6.0,
+          "speaker": "Kyle Rhodes",
+          "text": "Te llamo para confirmar, por si acaso."
+        },
+        {
+          "t": 7.5,
+          "speaker": "Kyle Rhodes",
+          "text": "Yo compro peces para revenderlos."
+        },
+        {
+          "t": 9.2,
+          "speaker": "Kyle Rhodes",
+          "text": "El precio que me ofreció Tyler es más barato que el de la tienda."
+        },
+        {
+          "t": 11.2,
+          "speaker": "Kyle Rhodes",
+          "text": "Me pareció raro, por eso te llamo."
+        },
+        {
+          "t": 12.9,
+          "speaker": "Kyle Rhodes",
+          "text": "Por favor, devuélveme la llamada."
+        }
+      ],
+      "caller": "Kyle Rhodes",
+      "availableAfterQuestion": 10
+    }
+  ],
+  "files": {
+    "passcode": "4815",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "Registro de envíos 9 de marzo.pdf",
+        "type": "pdf",
+        "date": "2026-03-09",
+        "size": "82 KB",
+        "textBody": "REGISTRO DE ENVÍOS — 9 de marzo de 2026\n6:20 PM  GH-02  envió peces\n7:40 PM  GH-05  envió peces\n9:05 PM  GH-07  envió peces",
+        "description": "Registro de las horas de envío de peces por código de empleado el 9 de marzo."
+      },
+      {
+        "id": "d2",
+        "name": "Recibo de peces 2 de marzo.pdf",
+        "type": "pdf",
+        "date": "2026-03-02",
+        "size": "94 KB",
+        "textBody": "RECIBO DE ENTREGA DE PECES\nFecha de entrega: 2 de marzo de 2026\nAcuario premium: código K-03\nCantidad de peces: 64\nTotal: $3,200\nEntregado por: Tío Ray\nRecibido por: Walter Pruitt",
+        "description": "Recibo de entrega de peces con fecha del 2 de marzo."
+      },
+      {
+        "id": "d3",
+        "name": "Contrato de arrendamiento del local.pdf",
+        "type": "pdf",
+        "date": "2026-02-20",
+        "size": "118 KB",
+        "textBody": "CONTRATO DE ARRENDAMIENTO DEL LOCAL\nArrendador: Frank Ellison\nArrendatario: Walter Pruitt\nRenta: $1,400 al mes\nPlazo: 12 meses",
+        "description": "El contrato de arrendamiento del local de la tienda."
+      },
+      {
+        "id": "d4",
+        "name": "Lista de precios de peces de marzo.txt",
+        "type": "text",
+        "date": "2026-03-08",
+        "size": "11 KB",
+        "textBody": "LISTA DE PRECIOS DE PECES DE MARZO\nPeces premium: $80 cada uno\nPeces comunes: $12 cada uno\nLos precios se mantienen hasta fin de marzo.",
+        "description": "La lista de precios de peces de la tienda para marzo."
+      },
+      {
+        "id": "d5",
+        "name": "Registro de alimentación del acuario premium.txt",
+        "type": "text",
+        "date": "2026-03-07",
+        "size": "9 KB",
+        "textBody": "REGISTRO DE ALIMENTACIÓN DEL ACUARIO PREMIUM\nMañana: 7:00 AM\nTarde: 5:00 PM\nLos días de cambio de agua, dar menos comida.",
+        "description": "Registro de las horas de alimentación del acuario premium."
+      }
+    ]
+  },
+  "suspects": [
+    {
+      "id": "tyler",
+      "name": "Tyler Marsh",
+      "role": "Vendedor",
+      "color": "#7BC95A",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "ben",
+      "name": "Ben Calloway",
+      "role": "Comprador mayorista",
+      "color": "#B45AC9",
+      "symbol": "bag.fill"
+    },
+    {
+      "id": "ray",
+      "name": "Tío Ray",
+      "role": "Proveedor de peces",
+      "color": "#5A7BC9",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "dean",
+      "name": "Dean Ortiz",
+      "role": "Repartidor de peces",
+      "color": "#C9A65A",
+      "symbol": "car.fill"
+    }
+  ],
+  "culpritId": "tyler",
+  "ending": {
+    "truth": [
+      "El 2 de marzo, la tienda recibió 64 peces para el acuario K-03, según consta en el recibo de la app Archivos y en el correo del proveedor. En las semanas siguientes, Tyler vendió peces premium por internet y los envió con su propio código de envío.",
+      "La tarde del 9 de marzo, Walt fotografió la pantalla del medidor de agua y anotó un recuento de 41 peces en el acuario K-03: 23 menos de los 64 entregados. Walt salió de la tienda rumbo al criadero de peces del Tío Ray y dejó su teléfono olvidado en el cajón del mostrador.",
+      "La noche del 9 de marzo, el registro de envíos muestra el código GH-07 enviando peces a las 9:05 PM. La cámara de la tienda grabó a una persona con gorra de béisbol amarilla sacando una bolsa de peces a las 9:12 PM, y la foto del escritorio del mostrador muestra la tarjeta GH-07 junto a esa gorra.",
+      "Ben transfirió los $2,200 completos de anticipos, y Dean lo fotografió en el portón del mercado de peces cuando el reloj marcaba las 8:50 PM. Dean llegó al portón de la tienda a las 9:30 PM y lo encontró cerrado por fuera, y el Tío Ray entregó los 64 peces el 2 de marzo según el recibo y el estado de cuenta, así que el faltante no viene de la entrega del lote.",
+      "El tablero del personal muestra el código GH-07 junto al nombre de Tyler Marsh, y el mensaje de voz de Kyle revela que Tyler ofrecía peces premium por fuera de los registros, con entrega en el embarcadero del ferri. Walt volvió a casa sano y salvo la mañana del 15 de marzo.",
+      "Gracias por revisar este teléfono de principio a fin. El pez viejo de la tienda: esta mañana Walt volvió a alimentarlo aparte a las 7."
+    ],
+    "wrongVerdictNote": "Persona equivocada. Compara el registro de envíos con el tablero del personal, y compara la hora del reloj en la foto que envió Dean con la hora de envío de peces del registro."
+  }
+}

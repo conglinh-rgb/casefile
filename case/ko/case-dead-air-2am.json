@@ -1,0 +1,1821 @@
+{
+  "id": "dead-air-2am",
+  "title": "새벽 2시의 방송 사고",
+  "language": "ko",
+  "voices": {
+    "발신자": {
+      "gender": "male",
+      "pitch": 0.7,
+      "rate": 0.9
+    },
+    "Diane": {
+      "gender": "female"
+    },
+    "Hannah": {
+      "gender": "female"
+    },
+    "Helen": {
+      "gender": "female"
+    },
+    "징글": {
+      "rate": 1.1
+    },
+    "Kelsey": {
+      "gender": "female"
+    },
+    "Marcus": {
+      "gender": "male"
+    },
+    "효과음": {
+      "mute": true
+    }
+  },
+  "narrator": {
+    "name": "Hannah Doyle",
+    "role": "음향 엔지니어",
+    "avatarSymbol": "waveform"
+  },
+  "intro": [
+    {
+      "type": "news",
+      "channel": "Glenmoor 7 News",
+      "headline": "라디오 진행자, 생방송 중 쓰러져",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "durationSec": 8,
+      "lines": [
+        {
+          "t": 0.5,
+          "speaker": "앵커",
+          "text": "라디오 진행자 Marcus Bell이 오늘 새벽 2시 7분, 생방송 도중 쓰러졌습니다."
+        },
+        {
+          "t": 4.5,
+          "speaker": "앵커",
+          "text": "청취자들은 컵이 깨지는 소리를 들었고, 이어 방송이 끊겼습니다. 경찰은 커피에 독이 들어 있었을 가능성이 있다고 밝혔습니다."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "2월 27일에서 28일로 넘어가는 밤. Riverbend 97.5 FM의 A 스튜디오. 아홉 시간 동안, 그 방에 누가 있었는지 아무도 말하지 못했다."
+    },
+    {
+      "type": "calls",
+      "contact": "Glenmoor General Hospital, 중환자실 간호사실",
+      "attempts": 2,
+      "answered": true,
+      "answeredBy": "Alder 간호사",
+      "thoughts": [
+        "2월 28일 오전 8시 50분. Marcus는 중환자실에 있고, 그의 휴대폰은 아직 소지품 봉투 안에 있다.",
+        "나는 그의 음향 엔지니어다. 경찰은 휴대폰 사진만 찍어 갔을 뿐, 그 이상은 하지 않았다."
+      ],
+      "audioFile": "intro_call.m4a",
+      "lines": [
+        {
+          "t": 0.4,
+          "speaker": "Alder 간호사",
+          "text": "중환자실, Alder입니다."
+        },
+        {
+          "t": 2.8,
+          "speaker": "Hannah",
+          "text": "Marcus의 음향 엔지니어 Hannah예요. 그 사람 상태는 어때요?"
+        },
+        {
+          "t": 6.5,
+          "speaker": "Alder 간호사",
+          "text": "안정적이에요. 의사들 말로는 협죽도 중독이래요. 아직 의식은 없어요."
+        },
+        {
+          "t": 11.0,
+          "speaker": "Hannah",
+          "text": "그 사람 휴대폰은요? 인생 전부가 거기 들어 있거든요."
+        },
+        {
+          "t": 14.2,
+          "speaker": "Alder 간호사",
+          "text": "경찰은 아무것도 복사해 가지 않았어요. 가져가서 보셔도 돼요."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "나는 Hannah Doyle, 이 프로그램의 음향 엔지니어다. 구급차를 부른 것도 나였다."
+    },
+    {
+      "type": "text",
+      "text": "Marcus는 중환자실에 있다. 경찰은 그가 청취율 때문에 스스로 독을 마셨다고 생각한다. 나는 유리창 반대편에 있었다. 그는 그러지 않았다."
+    },
+    {
+      "type": "text",
+      "text": "스튜디오 출입 기록에는 다른 사람이 들어온 적이 없다고 되어 있다. 커피는 야간 인턴이 탔다. 모두에게 이유가 있고, 알리바이가 있다."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "왜 휴대폰을 믿어야 하죠?",
+          "replies": [
+            "휴대폰에는 방송도, 돈도, 메시지도 다 있으니까요. 시간 하나, 숫자 하나 빠짐없이 읽어요."
+          ]
+        },
+        {
+          "text": "좋아요. 보이는 대로 솔직하게 말할게요.",
+          "replies": [
+            "바라는 건 그것뿐이에요. 시간 하나, 숫자 하나, 소리 하나까지요."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Marcus의 캘린더에는 오늘 일정이 두 개 있다. 첫 번째 할 일은 간단하다. 사진을 열고 새벽 2시 8분에 찍힌 스튜디오 사진을 확인하자."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "뉴스에 따르면 Marcus는 2월 28일 새벽 생방송 중에 쓰러졌다. 직후 A 스튜디오에서 찍은 사진이 휴대폰에 있다.",
+      "prompt": "Marcus가 방송 중 쓰러진 시각은?",
+      "accepted": [
+        "새벽 2시 7분",
+        "2시 7분",
+        "2:07",
+        "02:07",
+        "오전 2시 7분",
+        "2시7분",
+        "0207",
+        "두시 칠분",
+        "2:07 AM",
+        "207",
+        "2.07",
+        "02.07",
+        "2:07am",
+        "207am",
+        "2 07",
+        "seven past two",
+        "7 past 2",
+        "seven minutes past two",
+        "two oh seven",
+        "2:07 in the morning",
+        "2.07 AM"
+      ],
+      "nearMisses": [
+        {
+          "answer": "새벽 2시",
+          "reply": "새벽 2시엔 이미 방송이 진행 중이었어요. 스튜디오 시계를 다시 봐요."
+        },
+        {
+          "answer": "새벽 1시 58분",
+          "reply": "그건 발신자의 마지막 통화 시각이에요. 그가 쓰러진 순간을 찾아요."
+        }
+      ],
+      "correctReply": "맞아요, 그는 새벽 2시 7분에 쓰러졌어요. 하지만 시계는 누가 독을 넣었는지 말해 주지 않죠.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-kelsey",
+            "label": "Kelsey와의 대화, 2월 27일 밤"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "사진 앱에서 쓰러진 직후 찍힌 스튜디오 사진을 확인하세요.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "A 스튜디오 사진을 열고 벽시계를 읽으세요.",
+          "appId": "photos",
+          "itemId": "p01"
+        },
+        {
+          "level": 3,
+          "text": "시계는 2시 7분을 가리키고 있습니다.",
+          "appId": "photos",
+          "itemId": "p01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Kelsey의 메시지가 열려 있다. 커피를 타는 인턴이 바로 그녀다.",
+      "prompt": "Kelsey는 탕비실을 몇 시에 나간다고 했나?",
+      "accepted": [
+        "새벽 1시 30분",
+        "1시 30분",
+        "1:30",
+        "01:30",
+        "1시 반",
+        "새벽 1시 반",
+        "오전 1시 30분",
+        "0130",
+        "1:30 AM",
+        "130",
+        "1.30",
+        "01.30",
+        "1:30am",
+        "130am",
+        "1 30",
+        "half past one",
+        "half one",
+        "1:30 in the morning",
+        "one thirty"
+      ],
+      "nearMisses": [
+        {
+          "answer": "새벽 1시 36분",
+          "reply": "그건 돌아왔다고 한 시각이에요. 나간 시각을 찾아요."
+        },
+        {
+          "answer": "새벽 1시 12분",
+          "reply": "그날 밤의 다른 시각이에요. 탕비실을 나간다는 문자를 찾아요."
+        }
+      ],
+      "correctReply": "맞아요, Kelsey는 새벽 1시 30분에 탕비실을 나갔어요. 그동안 탕비실은 비어 있었지만, 누가 들어왔는지는 아직 몰라요.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "메시지 앱에서 Kelsey와의 대화를 읽으세요.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Kelsey와의 대화를 열고 2월 27일 밤에 보낸 문자를 읽으세요.",
+          "appId": "messages",
+          "itemId": "c-kelsey"
+        },
+        {
+          "level": 3,
+          "text": "화장실에 가는데 5분 뒤에 돌아오겠다는 문자로, 2월 28일 새벽, 쓰러지기 얼마 전에 보낸 것입니다.",
+          "appId": "messages",
+          "itemId": "c-kelsey"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "context": "Marcus의 메모가 열려 있다. 경찰은 커피에 독이 들었다고 했다. 한 메모에 진짜 그의 컵이 어느 것인지 적혀 있다.",
+      "prompt": "Marcus 본인 보온병의 뚜껑은 무슨 색인가?",
+      "accepted": [
+        "노란색",
+        "노랑",
+        "노란 뚜껑",
+        "노란색 뚜껑",
+        "노란 보온병",
+        "노란색 보온병",
+        "샛노란색",
+        "노란거",
+        "yellow",
+        "yellow lid",
+        "a yellow lid",
+        "yellow thermos",
+        "the yellow lid",
+        "yellow one",
+        "yellow cap",
+        "bright yellow",
+        "a yellow cap",
+        "the yellow cap",
+        "yellow top"
+      ],
+      "nearMisses": [
+        {
+          "answer": "흰색",
+          "reply": "흰색은 인턴의 머그잔이에요. Marcus의 보온병이 아니에요."
+        },
+        {
+          "answer": "빨간색",
+          "reply": "메모에서 보온병 뚜껑을 뭐라고 적었는지 봐요."
+        }
+      ],
+      "correctReply": "맞아요, 뚜껑은 노란색이에요. 그 보온병은 다른 누구도 손대면 안 되는 유일한 물건이었죠.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "메모 앱에서 Marcus가 방송마다 챙기는 물건 목록을 읽으세요.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "'방송마다 필요한 것'이라는 메모를 여세요.",
+          "appId": "notes",
+          "itemId": "n1"
+        },
+        {
+          "level": 3,
+          "text": "보온병 항목에 뚜껑 색이 적혀 있고, 보온병 사진에서도 확인할 수 있습니다.",
+          "appId": "notes",
+          "itemId": "n1"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "녹음 r2는 지난주 방송의 일부로, 문제의 발단이 된 통화다.",
+      "prompt": "지난주 방송 녹음에서 'Old Lloyd'는 어디의 돈을 가져갔다고 고백했나?",
+      "accepted": [
+        "예배당 기금",
+        "예배당",
+        "예배당 헌금",
+        "헌금함",
+        "예배당 헌금함",
+        "교회 기금",
+        "교회",
+        "교회 헌금",
+        "chapel fund",
+        "the chapel",
+        "chapel",
+        "a chapel",
+        "chapel donations",
+        "the chapel donation fund",
+        "chapel donation box",
+        "donation box",
+        "chapel money",
+        "the chapel's donation fund",
+        "church fund",
+        "the church",
+        "a church",
+        "church",
+        "the chapel fund",
+        "chapel collection"
+      ],
+      "nearMisses": [
+        {
+          "answer": "자선 단체",
+          "reply": "그는 특정한 장소를 말해요. 다시 들어 봐요."
+        },
+        {
+          "answer": "방송국",
+          "reply": "그가 말하는 건 방송국이 아니라 종교 시설이에요."
+        }
+      ],
+      "correctReply": "맞아요, 그는 예배당 기금에서 돈을 가져갔어요. 그리고 끝내 본명은 밝히지 않았죠.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "음성 메모 앱에서 2월 20일 방송 녹음을 확인하세요.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "발신자와 통화한 2월 20일 방송 녹음을 재생하세요.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "발신자는 어느 예배 장소의 헌금함을 관리했다고 말합니다.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "같은 녹음: 마지막에 Marcus가 발신자에게 대답한다.",
+      "prompt": "Marcus는 다음 방송에서 무엇을 하겠다고 약속하나?",
+      "accepted": [
+        "이름 공개",
+        "그의 이름 공개",
+        "이름을 밝히기",
+        "방송에서 이름 공개",
+        "발신자 이름 공개",
+        "실명 공개",
+        "정체 공개",
+        "이름 말하기",
+        "reveal his name",
+        "say his name",
+        "say his name on air",
+        "reveal the caller's name",
+        "say the caller's name",
+        "name him on air",
+        "reveal his identity",
+        "tell his name",
+        "reveal who he is",
+        "name him",
+        "say the name",
+        "say his name live"
+      ],
+      "nearMisses": [
+        {
+          "answer": "용서하기",
+          "reply": "그는 돈을 돌려놓으라고 일주일을 줘요. 그다음엔 뭘 하겠다고 하죠?"
+        },
+        {
+          "answer": "경찰 신고",
+          "reply": "경찰이 아니에요. 생방송에서 뭘 말하겠다고 했는지 들어 봐요."
+        }
+      ],
+      "correctReply": "맞아요, Marcus는 방송에서 발신자의 이름을 밝히겠다고 했어요. 누군가에겐 그걸 막을 시간이 일주일 있었던 거죠.",
+      "unlocks": {
+        "apps": [
+          "calendar"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "음성 메모 앱에서 2월 20일 방송 녹음을 확인하세요.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "2월 20일 녹음의 마지막 3분의 1을 들어 보세요.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "Marcus는 다음 방송에서 생방송으로 발신자의 이름에 관해 무언가를 하겠다고 말합니다.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "Dylan은 방송에서 Marcus를 협박한 적이 있다. 캘린더와 그가 보낸 사진 모두 그날 밤 그가 어디 있었는지 알려 준다.",
+      "prompt": "새벽 2시에 Dylan은 어떤 행사를 진행하고 있었나?",
+      "accepted": [
+        "결혼식",
+        "결혼식 사회",
+        "결혼식 MC",
+        "결혼식 진행",
+        "Port Calder 결혼식",
+        "결혼식 피로연",
+        "피로연",
+        "웨딩",
+        "wedding",
+        "wedding mc",
+        "a wedding",
+        "wedding in port calder",
+        "mc at a wedding",
+        "hosting a wedding",
+        "wedding party",
+        "mc a wedding",
+        "wedding mc in port calder",
+        "wedding reception",
+        "a wedding in port calder",
+        "emcee at a wedding",
+        "wedding emcee",
+        "wedding host"
+      ],
+      "nearMisses": [
+        {
+          "answer": "공연",
+          "reply": "어떤 행사였죠? 캘린더 일정을 읽어 봐요."
+        },
+        {
+          "answer": "라디오 방송",
+          "reply": "그는 방송국에 없었어요. 2월 27일 캘린더 일정을 읽어 봐요."
+        }
+      ],
+      "correctReply": "맞아요, Dylan은 Port Calder에서 결혼식 사회를 보고 있었어요. A 스튜디오에서 한참 먼 곳이죠.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "캘린더 앱에서 2월 27일 밤 일정을 확인하세요.",
+          "appId": "calendar"
+        },
+        {
+          "level": 2,
+          "text": "2월 27일 Dylan 관련 일정을 연 다음, 그가 새벽 1시 58분에 보낸 사진을 보세요.",
+          "appId": "calendar",
+          "itemId": "e5"
+        },
+        {
+          "level": 3,
+          "text": "Dylan은 그날 밤 Port Calder에서 결혼식 일을 하고 있었습니다.",
+          "appId": "calendar",
+          "itemId": "e5"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "Marcus의 메일이 열려 있다. 방송국장에게도 화가 날 이유가 있었다.",
+      "prompt": "방송국장이 새 계약으로 제시한 월급은 얼마인가?",
+      "accepted": [
+        "3600",
+        "3,600",
+        "$3,600",
+        "3600달러",
+        "3,600달러",
+        "월 3600달러",
+        "3천6백 달러",
+        "삼천육백 달러",
+        "3.6k",
+        "$3.6k",
+        "3600 dollars",
+        "3,600 dollars",
+        "thirty-six hundred",
+        "thirty six hundred",
+        "three thousand six hundred",
+        "three thousand six hundred dollars",
+        "3.6 thousand",
+        "3600 usd",
+        "3600 a month",
+        "3,600 a month",
+        "$3,600 a month",
+        "$3,600 per month",
+        "3600 per month",
+        "3600 monthly"
+      ],
+      "nearMisses": [
+        {
+          "answer": "5,200",
+          "reply": "그건 현재 급여예요. 새로 제시한 금액을 찾아요."
+        },
+        {
+          "answer": "2,400",
+          "reply": "계약 제안 메일을 다시 읽어 봐요."
+        }
+      ],
+      "correctReply": "맞아요, 월 $3,600예요. 원한은 될지 몰라도 알리바이를 깨진 못해요. Diane은 비행기 안에 있었으니까요.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p10",
+            "label": "스튜디오 출입 기록 사진"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "메일 앱에서 방송국장이 보낸 메일을 읽으세요.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "'계약 갱신 – 최종 제안'을 여세요.",
+          "appId": "mail",
+          "itemId": "m-contract"
+        },
+        {
+          "level": 3,
+          "text": "월 금액은 두 번째 문단에 달러로 적혀 있습니다.",
+          "appId": "mail",
+          "itemId": "m-contract"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "출입 기록지 사진이 방금 나타났다. 경찰은 이 기록이 아무도 들어오지 않았다는 증거라고 한다.",
+      "prompt": "출입 기록지 사진에서 새벽 1시 이후에 적힌 유일한 출입 기록은 몇 시인가?",
+      "accepted": [
+        "오전 1:12",
+        "새벽 1:12",
+        "1:12",
+        "01:12",
+        "0112",
+        "1시 12분",
+        "새벽 1시 12분",
+        "오전 1시 12분",
+        "1:12 AM",
+        "112",
+        "1.12",
+        "01.12",
+        "1:12am",
+        "112am",
+        "1 12",
+        "twelve past one",
+        "12 past 1",
+        "twelve minutes past one",
+        "one twelve",
+        "1:12 in the morning"
+      ],
+      "nearMisses": [
+        {
+          "answer": "오전 1:30",
+          "reply": "그건 Kelsey의 문자지, 기록지 항목이 아니다. 기록지 자체를 읽어 봐."
+        },
+        {
+          "answer": "오전 2:00",
+          "reply": "그건 페이지를 마감하는 줄이다. 새벽 1시 이후의 진짜 기록 하나를 찾아."
+        }
+      ],
+      "correctReply": "정답. 오전 1:12, 담배 휴식에서 돌아온 Kelsey다. 그 뒤로 기록은 끊긴다.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "복도 카메라 영상, 오전 1:31"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "사진 앱에서 손으로 쓴 출입 기록지 사진을 확인해.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "기록지 사진을 열고 자정 이후의 줄들을 읽어 봐.",
+          "appId": "photos",
+          "itemId": "p10"
+        },
+        {
+          "level": 3,
+          "text": "01:00 이후에 한 줄이 있다. 이름과 IN, Kelsey의 담배 휴식이 시작되고 몇 분 뒤다.",
+          "appId": "photos",
+          "itemId": "p10"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "mediaOnly": true,
+      "context": "탕비실 뒤 복도 카메라 영상을 이제 재생할 수 있다. 기록지에는 아무도 안 들어왔다고 되어 있지만, 카메라는 다르게 말한다.",
+      "prompt": "오전 1:31 복도 카메라 영상 속 인물은 무엇을 들고 있는가?",
+      "accepted": [
+        "손전등",
+        "랜턴",
+        "후레쉬",
+        "플래시",
+        "플래시라이트",
+        "회중전등",
+        "작은 손전등",
+        "전등",
+        "flashlight",
+        "torch",
+        "a flashlight",
+        "a torch",
+        "flash light",
+        "a flash light",
+        "electric torch",
+        "hand torch",
+        "a hand torch",
+        "the flashlight",
+        "a handheld flashlight",
+        "small flashlight",
+        "pocket torch"
+      ],
+      "nearMisses": [
+        {
+          "answer": "가방",
+          "reply": "어깨 말고 손을 봐."
+        },
+        {
+          "answer": "쟁반",
+          "reply": "어두운 복도에서 빛을 내는 걸 찾아봐."
+        }
+      ],
+      "correctReply": "정답. 손전등이다. 제복 차림의 누군가가 어둠 속에서 탕비실로 걸어간다.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "사진 앱을 열고 복도 영상을 재생해.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "오전 1:31 복도 영상을 재생하고 인물의 오른손을 봐.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "인물이 든 불빛이 복도 바닥을 훑고 지나간다.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "context": "Marcus의 은행 거래 내역이 열려 있고, 입금 하나가 눈에 띈다.",
+      "prompt": "Marcus는 'L.V. Nolan'에게서 $1,000를 송금받았다. 메모에는 뭐라고 적혀 있었나?",
+      "accepted": [
+        "입막음 값",
+        "입막음",
+        "침묵의 대가",
+        "당신의 침묵에 대한 대가",
+        "침묵",
+        "입 다무는 값",
+        "입막음비",
+        "FOR YOUR SILENCE",
+        "silence",
+        "your silence",
+        "for silence",
+        "for his silence",
+        "keep silence",
+        "payment for your silence",
+        "for ur silence",
+        "for your silence."
+      ],
+      "nearMisses": [
+        {
+          "answer": "기부",
+          "reply": "메모를 적힌 그대로 읽어 봐."
+        },
+        {
+          "answer": "상환",
+          "reply": "송금 메모를 다시 읽어 봐."
+        }
+      ],
+      "correctReply": "정답. 메모에는 'FOR YOUR SILENCE(입막음 값)'라고 적혀 있다. 누군가 진행자의 입을 돈으로 막으려 했다.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "voiceMemos.r5",
+            "label": "예배당 회계 담당자의 음성 메시지"
+          },
+          {
+            "id": "notes.n3",
+            "label": "송금 후 Marcus가 쓴 메모"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "은행 앱에서 2월 22일 입금 내역을 확인해.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "L.V. NOLAN이 보낸 $1,000 입금 내역을 열어 봐.",
+          "appId": "bank",
+          "itemId": "t-lloyd"
+        },
+        {
+          "level": 3,
+          "text": "메모는 대문자로 된 세 단어다.",
+          "appId": "bank",
+          "itemId": "t-lloyd"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "예배당 회계 담당자의 음성 메시지가 열렸다. 그녀는 서로 다른 두 건의 부족액을 짚는다.",
+      "prompt": "회계 담당자의 음성 메시지에 따르면, Lloyd가 예배당에서 빼돌린 총액은 얼마인가?",
+      "accepted": [
+        "68000",
+        "68,000",
+        "$68,000",
+        "6만 8천",
+        "6만8천 달러",
+        "68000달러",
+        "68,000달러",
+        "6만 8천 달러",
+        "68k",
+        "$68k",
+        "68 thousand",
+        "sixty-eight thousand",
+        "sixty eight thousand",
+        "68000 dollars",
+        "68,000 dollars",
+        "sixty-eight thousand dollars",
+        "sixty eight thousand dollars",
+        "68 grand",
+        "$68 thousand"
+      ],
+      "nearMisses": [
+        {
+          "answer": "44,000",
+          "reply": "그건 작년 부족액뿐이다. 올해 것도 더해."
+        },
+        {
+          "answer": "24,000",
+          "reply": "그건 올해 것뿐이다. 작년 것도 더해."
+        }
+      ],
+      "correctReply": "정답. $44,000 + $24,000 = $68,000. 입을 막으려고 사람을 죽일 만한 액수다.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p14",
+            "label": "경비실 창문 사진"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "음성 메모 앱에서 예배당 회계 담당자의 음성 메시지를 확인해.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Helen Prescott의 음성 메시지를 재생하고 두 금액을 메모해.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        },
+        {
+          "level": 3,
+          "text": "부족액 하나는 $44,000, 다른 하나는 $24,000다. 더해 봐.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "mediaOnly": true,
+      "context": "경비실 사진이 방금 나타났다. 창턱에서 식물이 말라 가고 있다.",
+      "prompt": "경비실 사진에서 창턱에 말리고 있는 식물은 무엇인가?",
+      "accepted": [
+        "협죽도",
+        "유도화",
+        "올리앤더",
+        "분홍 협죽도",
+        "협죽도 꽃",
+        "서양협죽도",
+        "oleander",
+        "oleanders",
+        "pink oleander",
+        "the oleander",
+        "nerium oleander",
+        "oleander flowers",
+        "oleander plant",
+        "oleander blossoms",
+        "oleander flower",
+        "pink oleanders",
+        "an oleander",
+        "the oleander plant"
+      ],
+      "nearMisses": [
+        {
+          "answer": "자스민",
+          "reply": "꽃 옆에 놓인 카드를 봐."
+        },
+        {
+          "answer": "차",
+          "reply": "어떤 식물이지? 창턱의 카드를 읽어 봐."
+        }
+      ],
+      "correctReply": "정답. 협죽도다. 의사들은 Marcus의 보온병에서 협죽도 성분을 찾아냈다.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "사진 앱에서 경비실 창문 사진을 확인해.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "경비실 사진을 열고 꽃 옆 카드를 읽어 봐.",
+          "appId": "photos",
+          "itemId": "p14"
+        },
+        {
+          "level": 3,
+          "text": "분홍색 꽃. 카드에는 협죽도라고 적혀 있다. 독극물과 같은 식물이다.",
+          "appId": "photos",
+          "itemId": "p14"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "틀렸다. 휴대폰 속 사실들을 다시 살펴봐.",
+    "맞지 않는다. 방금 연 항목을 다시 읽어 봐.",
+    "틀렸다. 필요한 사실은 아직 휴대폰 안에 있다.",
+    "맞지 않는다. 휴대폰 속 시간과 숫자를 다시 확인해."
+  ],
+  "finalePrompt": "휴대폰에 있는 건 이게 전부다. 이 사실들로 볼 때, Marcus의 보온병에 독을 탄 사람은 누구인가?",
+  "phone": {
+    "ownerName": "Marcus Bell",
+    "clock": "9:15 AM",
+    "today": "2026-02-28",
+    "wallpaperColor": "#2B1D2E",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#3C2A4A",
+        "symbol": "waveform",
+        "caption": "속삭임",
+        "imageFile": "p05.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 2,
+        "markedDays": [
+          20,
+          23,
+          27,
+          28
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "메시지",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "아직 메시지가 없습니다",
+        "placeholderCaption": "Marcus의 메시지"
+      },
+      {
+        "id": "photos",
+        "name": "사진",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "아직 사진이 없습니다",
+        "placeholderCaption": "휴대폰 속 사진"
+      },
+      {
+        "id": "notes",
+        "name": "메모",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "아직 메모가 없습니다",
+        "placeholderCaption": "Marcus의 메모"
+      },
+      {
+        "id": "voiceMemos",
+        "name": "음성 메모",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "아직 녹음이 없습니다",
+        "placeholderCaption": "녹음과 음성 메시지"
+      },
+      {
+        "id": "bank",
+        "name": "은행",
+        "symbol": "building.columns.fill",
+        "color": "#007AFF",
+        "unlockedAtStart": false,
+        "emptyMessage": "아직 거래 내역이 없습니다",
+        "placeholderCaption": "Marcus의 거래 내역"
+      },
+      {
+        "id": "mail",
+        "name": "메일",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "아직 메일이 없습니다",
+        "placeholderCaption": "Marcus의 메일"
+      },
+      {
+        "id": "calendar",
+        "name": "캘린더",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": false,
+        "emptyMessage": "아직 일정이 없습니다",
+        "placeholderCaption": "Marcus의 캘린더"
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-hannah",
+      "name": "Hannah",
+      "color": "#5CC8D7",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-02-27T22:40",
+          "text": "새벽 12:45에 마이크 체크. 그리고 제발 뭐 좀 먹어."
+        },
+        {
+          "from": "me",
+          "time": "2026-02-27T22:47",
+          "text": "그럴게. Diane은 오늘 밤 비행기 타고 떠나. 웬일로 조용한 밤이네."
+        },
+        {
+          "from": "them",
+          "time": "2026-02-27T22:50",
+          "text": "부정 타게 그런 말 하지 마."
+        },
+        {
+          "from": "them",
+          "time": "2026-02-28T04:30",
+          "text": "예비 감식 결과: 머그컵은 깨끗하고, 보온병은 양성. 경찰은 네가 청취율 때문에 자작극 벌인 줄 알아. 난 네가 안 그랬다는 거 알아. 이대로 안 넘어가."
+        },
+        {
+          "from": "them",
+          "time": "2026-02-28T04:35",
+          "text": "Lloyd 말로는 복도 카메라 녹화기가 '고장'이래. 하필 딱 이번에만 고장이라니 웃기지."
+        }
+      ]
+    },
+    {
+      "id": "c-kelsey",
+      "name": "Kelsey",
+      "color": "#C97B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-02-27T17:05",
+          "text": "Marcus, 첫 한 시간은 생강차로? 흰 머그컵은 게스트용인 거 알아."
+        },
+        {
+          "from": "me",
+          "time": "2026-02-27T17:12",
+          "text": "그냥 흰 컵에 커피면 돼, Kelsey. 보온병은 내 거야."
+        },
+        {
+          "from": "them",
+          "time": "2026-02-28T01:30",
+          "text": "Marcus, 지금 탕비실에서 나가. 화장실, 5분 안에 올게. 커피는 쟁반 위 흰 컵에 있어."
+        },
+        {
+          "from": "them",
+          "time": "2026-02-28T01:36",
+          "text": "왔어. 보온병은 아직 조리대 위에, 머그컵은 쟁반 위에 있어."
+        },
+        {
+          "from": "me",
+          "time": "2026-02-28T01:38",
+          "text": "보온병에서 한 잔 더 따르러 가는 중."
+        },
+        {
+          "from": "them",
+          "time": "2026-02-28T02:09",
+          "text": "MARCUS!!!"
+        }
+      ],
+      "availableAfterQuestion": 1
+    },
+    {
+      "id": "c-dylan",
+      "name": "Dylan",
+      "color": "#B45AC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-02-27T19:40",
+          "text": "새벽 2시 타임 마지막 금요일 즐겨. 오늘 밤 지나면 Diane이 그 자리 나한테 넘겨. 난 Port Calder에서 Parker–Reyes 결혼식 사회 보느라 늦게까지 있을 거고, 차에서 들을게. 제발 실수 좀 해."
+        },
+        {
+          "from": "me",
+          "time": "2026-02-27T19:44",
+          "text": "타임은 실력으로 따내는 거야, Dylan."
+        },
+        {
+          "from": "them",
+          "time": "2026-02-28T01:59",
+          "text": "새벽 2시에 내가 어디 서 있는지 봐. 더 울어 봐."
+        },
+        {
+          "from": "them",
+          "time": "2026-02-28T02:31",
+          "text": "Marcus? 장난이라고 말해 줘. 전화해."
+        }
+      ]
+    },
+    {
+      "id": "c-mom",
+      "name": "엄마",
+      "color": "#C95A7B",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-02-27T20:00",
+          "text": "따뜻한 물 마시고, 밤새우지 마."
+        },
+        {
+          "from": "me",
+          "time": "2026-02-27T20:05",
+          "text": "괜찮을 거예요, 엄마. 사랑해요."
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "p01",
+      "fileName": "IMG_4007.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-02-28T02:08",
+      "location": "Studio A",
+      "color": "#7A1F2B",
+      "symbol": "clock.fill",
+      "caption": "Studio A, 직후",
+      "description": "Studio A. 벽시계는 02:07을 가리킨다. 진행자 의자는 뒤로 밀려나 있고, Marcus는 빨간 ON AIR 불빛 아래 콘솔 위에 엎어져 있다. Hannah가 Marcus의 휴대폰으로 찍은 사진."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_4014.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2026-02-26T19:02",
+      "location": "탕비실",
+      "color": "#B9962E",
+      "symbol": "cup.and.saucer.fill",
+      "caption": "내 보온병",
+      "description": "탕비실 조리대 위의 Marcus의 스테인리스 보온병. 뚜껑은 샛노란색이고, MARCUS – DON'T TOUCH라고 적힌 마스킹 테이프가 붙어 있다. 옆에는 Jasmine Tea 한 상자가 놓여 있다."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_4021.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2026-02-28T03:25",
+      "location": "경찰 테이블",
+      "color": "#8A8F99",
+      "symbol": "cup.and.saucer.fill",
+      "caption": "Kelsey의 흰 머그컵",
+      "description": "커피 자국이 남은 흰색 도자기 머그잔. 손잡이에 경찰 증거물 태그가 묶여 있다."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_4028.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2026-02-28T03:30",
+      "location": "탕비실",
+      "color": "#5C6B73",
+      "symbol": "building.2.fill",
+      "caption": "탕비실",
+      "description": "탕비실: 조리대, 전기 주전자, 냉장고. 오른쪽 벽에 SERVICE CORRIDOR – STAFF ONLY라고 적힌 평범한 문이 있고, 카드 리더기는 없다."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_4035.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2026-01-10",
+      "location": "스튜디오 로비",
+      "color": "#3C2A4A",
+      "symbol": "waveform",
+      "caption": "Whispers 포스터",
+      "description": "Whispers 포스터: 마이크를 든 Marcus와 '누구에게도 말할 수 없는 비밀'이라는 문구."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_4042.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2026-02-12",
+      "location": "거리",
+      "color": "#C97A2B",
+      "symbol": "person.fill",
+      "caption": "Dylan의 광고판",
+      "description": "Dylan Reeves의 프로그램 Sunrise Drive 광고판. 새벽 3:00~5:00, 97.5 FM."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_4049.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2026-02-24",
+      "location": "국장실",
+      "color": "#5A4A3A",
+      "symbol": "briefcase.fill",
+      "caption": "Diane의 사무실",
+      "description": "국장실. 책상 명패에 DIANE WHITFIELD – STATION MANAGER라고 적혀 있다. 책상 패드 위에 계약 갱신 서류가 놓여 있다."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_4056.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2026-02-28T01:58",
+      "location": "Harbor 홀, Port Calder",
+      "color": "#C9507A",
+      "symbol": "camera.fill",
+      "caption": "결혼식장의 Dylan",
+      "description": "Dylan의 메시지에서 저장한 사진. 어두운 정장 차림의 Dylan이 웨딩 케이크 옆에서 마이크를 들고 있다. 현수막에는 PARKER ♥ REYES – HARBOR HALL, PORT CALDER라고 적혀 있다. 벽시계는 새벽 1:58을 가리킨다."
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_4063.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2026-02-28T00:58",
+      "location": "하역장",
+      "color": "#4A5A6A",
+      "symbol": "person.fill",
+      "caption": "Kelsey의 흡연 휴식",
+      "description": "하역장 계단에서 담배를 피우는 Kelsey. 뒤로 거리의 불빛이 보이고, 목걸이 줄에 INTERN 배지가 달려 있다. 휴대폰 타임스탬프는 새벽 12:58."
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_4070.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2026-02-28T03:40",
+      "location": "경비실",
+      "color": "#8A7A4A",
+      "symbol": "doc.text.fill",
+      "caption": "출입 기록지",
+      "description": "손으로 쓴 출입 기록, 오후 10:00~새벽 2:00 페이지: 오후 10:05 Hannah 입실; 오후 10:20 Kelsey 입실; 오후 11:45 Marcus 입실; 새벽 12:55 Kelsey 퇴실(흡연); 새벽 1:12 Kelsey 입실. 그 아래 가로줄이 그어져 있다: '페이지 마감 새벽 2:00 – LVN'. 새벽 1:00 이후의 기록은 새벽 1:12 한 줄뿐이다.",
+      "availableAfterQuestion": 7
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_4077.HEIC",
+      "imageFile": "p11.jpg",
+      "takenAt": "2026-02-20",
+      "location": "직원용 통로",
+      "color": "#3A4A4A",
+      "symbol": "building.2.fill",
+      "caption": "탕비실 뒤 통로",
+      "description": "탕비실 뒷문에서 경비실과 하역장으로 이어지는 좁은 통로. 천장에 돔형 CCTV 한 대. 맨전구 하나."
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_4084.HEIC",
+      "imageFile": "p12.jpg",
+      "takenAt": "2026-02-28T07:20",
+      "location": "Glenmoor General Hospital",
+      "color": "#4A6A7A",
+      "symbol": "cross.case.fill",
+      "caption": "중환자실 복도",
+      "description": "중환자실 밖 병원 복도. 간호사 카트와 '중환자실 – ICU' 표지판이 보인다."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_4091.HEIC",
+      "imageFile": "p13.jpg",
+      "takenAt": "2026-02-14",
+      "location": "스튜디오 책상",
+      "color": "#7A5A4A",
+      "symbol": "envelope.fill",
+      "caption": "팬레터",
+      "description": "고무줄로 묶인 청취자 손편지 더미. 옆에 커피 자국이 있다."
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_4098.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2026-02-26T15:40",
+      "location": "경비실",
+      "color": "#A04A6A",
+      "symbol": "leaf.fill",
+      "caption": "Lloyd의 창가",
+      "description": "경비실 창턱: 햇볕에 말리고 있는 분홍 꽃 한 판, 그 옆에 'OLEANDER(협죽도)'라고 손으로 쓴 카드.",
+      "availableAfterQuestion": 11
+    },
+    {
+      "id": "p15",
+      "fileName": "IMG_4105.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2026-02-23T10:15",
+      "location": "Linden Hill Chapel",
+      "color": "#8A6A3A",
+      "symbol": "building.columns.fill",
+      "caption": "헌금함",
+      "description": "자물쇠가 부서진 나무 헌금함과 손으로 칠한 '예배당 기금' 팻말."
+    }
+  ],
+  "videos": [
+    {
+      "id": "v01",
+      "fileName": "VID_5001.MOV",
+      "recordedAt": "2026-02-28T01:31",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "durationSec": 8,
+      "location": "직원용 통로",
+      "caption": "통로 CCTV, 클라우드 백업",
+      "description": "화질이 거친 통로 카메라 영상, 타임스탬프 2026/02/28 새벽 1:31:08~1:31:16. 회색 경비원 제복에 모자를 쓴, 얼굴이 가려진 인물이 손전등으로 바닥을 비추며 탕비실 뒷문으로 걸어간다. 오전 8:50에 건물 관리실에서 보냄.",
+      "availableAfterQuestion": 8,
+      "color": "#1F2630"
+    },
+    {
+      "id": "v02",
+      "fileName": "VID_5002.MOV",
+      "recordedAt": "2026-02-28T06:30",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "durationSec": 8,
+      "location": "TV 뉴스",
+      "caption": "아침 뉴스 보도",
+      "description": "Glenmoor 7 News 아침 속보: 심야 진행자 Marcus Bell이 새벽 2:07 생방송 중 쓰러져 중환자실에 입원 중.",
+      "color": "#1F2630"
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "방송 때마다 필요한 것",
+      "modifiedAt": "2026-02-10T20:00",
+      "body": "보온병에 따뜻한 생강차. 노란 뚜껑. 내 거. 아무도 손대지 말 것.\n흰 머그잔은 Kelsey 거, 게스트용.\n휴대폰은 무음.\n밤 11:30에 Hannah에게 게스트 명단 전달."
+    },
+    {
+      "id": "n2",
+      "title": "Whispers 큐시트, 2월 27일",
+      "modifiedAt": "2026-02-27T18:00",
+      "body": "새벽 12:45 탕비실 조리대에 보온병.\n새벽 1:00 온에어.\n새벽 1:58 3번 회선: Old Lloyd가 다시 전화할 수도.\n새벽 2:45까지 예배당 돈을 돌려놓지 않으면, 그의 이름을 밝힌다."
+    },
+    {
+      "id": "n3",
+      "title": "22일 이후",
+      "modifiedAt": "2026-02-23T09:00",
+      "body": "L.V. Nolan에게서 $1,000 입금. 메모가 모든 걸 말해준다.\n그 돈엔 손대지 않을 거다.\n그가 누군지 알 것 같다. 예배당 회계 담당자가 확인해 줄 거다.\nHannah에겐 아직 말 안 했다.",
+      "availableAfterQuestion": 10
+    }
+  ],
+  "mail": [
+    {
+      "id": "m-contract",
+      "from": "Diane Whitfield",
+      "address": "diane@riverbend975.example",
+      "to": "Marcus Bell",
+      "subject": "계약 갱신 – 최종 제안",
+      "time": "2026-02-24T16:10",
+      "body": "Marcus,\n이사회는 현재 급여 $5,200로는 재계약하지 않겠다고 합니다.\n최종 제안: 12개월간 월 $3,600, 그리고 Whispers는 새벽 2시 시간대에서 빠집니다.\n월요일까지 서명해 주세요.\nDiane",
+      "unread": false
+    },
+    {
+      "id": "m-flight",
+      "from": "Diane Whitfield",
+      "address": "diane@riverbend975.example",
+      "to": "Marcus Bell",
+      "subject": "오늘 밤 Kestrel City행 비행기",
+      "time": "2026-02-27T21:15",
+      "body": "Marcus,\n이사회 회의 때문에 밤 11:55 Kestrel City행 비행기를 타요. 도착은 새벽 2:05.\n오늘 밤엔 방송국 근처에도 없을 거예요.\nDiane",
+      "attachments": [
+        {
+          "name": "boarding-pass.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m-icu",
+      "from": "Glenmoor General Hospital",
+      "address": "icu@glenmoorgeneral.example",
+      "to": "Hannah (비상 연락처)",
+      "subject": "환자 Marcus Bell – 중환자실 경과",
+      "time": "2026-02-28T08:10",
+      "body": "Marcus Bell 님은 안정적이나 중환자실에 계십니다. 독성 검사에서 올레안드린이 검출되었습니다. 경찰을 위해 개인 소지품을 안전하게 보관해 주십시오.",
+      "unread": true
+    },
+    {
+      "id": "m-fan",
+      "from": "한 청취자",
+      "address": "jo.listener@example.com",
+      "to": "Marcus Bell",
+      "subject": "Whispers 고마워요",
+      "time": "2026-02-22T23:40",
+      "body": "Marcus, 새벽 2시의 당신 목소리 덕분에 겨울을 버텼어요. 절대 그만두지 마세요."
+    }
+  ],
+  "bank": {
+    "bankName": "Riverside Federal",
+    "accountName": "Marcus Bell",
+    "accountNumber": "4821",
+    "balance": 5862,
+    "transactions": [
+      {
+        "id": "t-sal",
+        "direction": "in",
+        "counterparty": "Riverbend 97.5 FM",
+        "memo": "2월 급여",
+        "amount": 5200,
+        "date": "2026-02-05"
+      },
+      {
+        "id": "t-rent",
+        "direction": "out",
+        "counterparty": "집주인",
+        "memo": "월세",
+        "amount": 1700,
+        "date": "2026-02-06"
+      },
+      {
+        "id": "t-mom",
+        "direction": "out",
+        "counterparty": "엄마",
+        "memo": "엄마 용돈",
+        "amount": 600,
+        "date": "2026-02-10"
+      },
+      {
+        "id": "t-lloyd",
+        "direction": "in",
+        "counterparty": "L.V. NOLAN",
+        "memo": "입막음값",
+        "amount": 1000,
+        "date": "2026-02-22"
+      },
+      {
+        "id": "t-food",
+        "direction": "out",
+        "counterparty": "Birch 거리 식당",
+        "memo": "저녁 식사",
+        "amount": 38,
+        "date": "2026-02-26"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Whispers, 2월 20일 방송",
+      "start": "2026-02-21T01:00",
+      "end": "2026-02-21T03:00",
+      "location": "Studio A",
+      "color": "#FF2D55"
+    },
+    {
+      "id": "e2",
+      "title": "Linden Hill 예배당 방문",
+      "start": "2026-02-23T10:00",
+      "end": "2026-02-23T11:00",
+      "location": "Linden Hill Chapel",
+      "color": "#E8B04A"
+    },
+    {
+      "id": "e3",
+      "title": "Diane과 미팅",
+      "start": "2026-02-27T17:00",
+      "end": "2026-02-27T17:45",
+      "location": "국장실",
+      "color": "#4A7BA6"
+    },
+    {
+      "id": "e4",
+      "title": "Diane, Kestrel City행 비행기",
+      "start": "2026-02-27T23:55",
+      "end": "2026-02-28T02:05",
+      "location": "Glenmoor Airport",
+      "color": "#8E8E93"
+    },
+    {
+      "id": "e5",
+      "title": "Dylan, 결혼식 사회",
+      "start": "2026-02-27T20:00",
+      "end": "2026-02-28T02:30",
+      "location": "Harbor 홀, Port Calder",
+      "note": "Dylan이 자랑함: Parker ♥ Reyes 결혼식, 밤새 예약.",
+      "color": "#C9507A"
+    },
+    {
+      "id": "e6",
+      "title": "Whispers, 2월 27일 방송",
+      "start": "2026-02-28T01:00",
+      "end": "2026-02-28T03:00",
+      "location": "Studio A",
+      "color": "#FF2D55"
+    },
+    {
+      "id": "e7",
+      "title": "$1,000 건으로 Hannah와 이야기하기",
+      "start": "2026-03-02T10:00",
+      "end": "2026-03-02T10:30",
+      "color": "#34C759"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r1",
+      "kind": "memo",
+      "title": "온에어 새벽 1:58~2:07, 2월 27일 방송",
+      "recordedAt": "2026-02-28T01:58",
+      "durationSec": 90,
+      "transcript": [
+        {
+          "t": 0.5,
+          "speaker": "징글",
+          "text": "Riverbend, 구칠쩜오 FM. Whispers."
+        },
+        {
+          "t": 3.2,
+          "speaker": "Marcus",
+          "text": "두 시 2분 전이에요, Glenmoor. Whispers입니다. 3번 회선, 연결됐어요. 누구세요?"
+        },
+        {
+          "t": 9.0,
+          "speaker": "발신자",
+          "text": "Old Lloyd야, Marcus. 보고 싶었나?"
+        },
+        {
+          "t": 12.2,
+          "speaker": "Marcus",
+          "text": "Old Lloyd. 지난주 이 자리에 비밀 하나를 털어놓고 가셨죠. 아직도 많은 분들이 그 얘기를 하고 있어요."
+        },
+        {
+          "t": 18.5,
+          "speaker": "발신자",
+          "text": "어떤 비밀은 무겁지. 하나는 지켜주겠다고 했잖아."
+        },
+        {
+          "t": 23.0,
+          "speaker": "Marcus",
+          "text": "진실을 말하겠다고 했죠, Lloyd. 오늘 밤, 세 시 전에. 당신 이름을요. 그 약속은 유효합니다."
+        },
+        {
+          "t": 29.5,
+          "speaker": "발신자",
+          "text": "그럼 따뜻한 거라도 마셔, Marcus. 오늘 밤은 춥잖아."
+        },
+        {
+          "t": 33.0,
+          "speaker": "효과음",
+          "text": "딸깍. 전화가 끊긴다."
+        },
+        {
+          "t": 35.0,
+          "speaker": "Marcus",
+          "text": "끊었네요. 좋아요. 잠깐 숨 좀 돌리죠. 노래 한 곡 듣고 올게요."
+        },
+        {
+          "t": 38.5,
+          "speaker": "효과음",
+          "text": "방송국 징글. 피아노 발라드가 흘러나왔다가 잦아든다."
+        },
+        {
+          "t": 47.0,
+          "speaker": "Marcus",
+          "text": "다시 돌아왔습니다. 새벽 두 시 7분, 여러분은 Riverbend를 듣고 계십니다."
+        },
+        {
+          "t": 54.0,
+          "speaker": "Marcus",
+          "text": "Whispers. 제가... 손이 좀 이상하네요. 죄송해요. 잠깐만요."
+        },
+        {
+          "t": 61.0,
+          "speaker": "Marcus",
+          "text": "Hannah? 방이... 방이..."
+        },
+        {
+          "t": 65.0,
+          "speaker": "효과음",
+          "text": "컵이 떨어져 깨진다. 묵직하게 쓰러지는 소리. 의자가 넘어진다."
+        },
+        {
+          "t": 68.0,
+          "speaker": "Hannah",
+          "text": "Marcus? Marcus! Kelsey, 구급차 불러!"
+        },
+        {
+          "t": 72.0,
+          "speaker": "Kelsey",
+          "text": "세상에, Marcus!"
+        },
+        {
+          "t": 75.5,
+          "speaker": "Hannah",
+          "text": "마이크 끄지 마. 그대로 켜둬. 그대로 켜두라고!"
+        },
+        {
+          "t": 80.0,
+          "speaker": "효과음",
+          "text": "켜진 마이크의 잡음, 멀리서 사이렌 소리, 그리고 정적."
+        }
+      ],
+      "audioFile": "r1.m4a"
+    },
+    {
+      "id": "r2",
+      "kind": "memo",
+      "title": "Whispers, 2월 20일 방송: 발신자 클립",
+      "recordedAt": "2026-02-21T02:20",
+      "durationSec": 74,
+      "transcript": [
+        {
+          "t": 0.5,
+          "speaker": "징글",
+          "text": "Whispers. 누구에게도 말할 수 없는 비밀."
+        },
+        {
+          "t": 3.5,
+          "speaker": "Marcus",
+          "text": "금요일 밤 두 시 20분입니다. 1번 회선은 Old Lloyd라고 불러달라는 분이에요. 말씀하세요, Lloyd."
+        },
+        {
+          "t": 10.0,
+          "speaker": "발신자",
+          "text": "누구한테도 말한 적 없는 얘기야. 난 한 예배당의 돈을 관리했어. 은퇴한 성직자들을 위한 헌금 기금이지. 2년 동안 조금씩 빼돌렸어. 나중엔 조금이 아니었고."
+        },
+        {
+          "t": 22.0,
+          "speaker": "발신자",
+          "text": "다시 채워 넣겠다고 스스로에게 말했지. 결국 그러지 못했어. 예배당에선 외부 도둑이 든 줄 알아."
+        },
+        {
+          "t": 30.0,
+          "speaker": "Marcus",
+          "text": "왜 지금 털어놓으시는 거죠?"
+        },
+        {
+          "t": 32.5,
+          "speaker": "발신자",
+          "text": "밤마다 가슴이 아파서. 지난달에 목사님이 나한테 고맙다고 해서."
+        },
+        {
+          "t": 39.0,
+          "speaker": "Marcus",
+          "text": "Lloyd, 그건 예배당 돈이에요. 은퇴한 성직자들의 돈이라고요. 방송에서 용서해 드릴 수는 없어요. 일주일 드릴 테니 돈을 돌려놓고 목사님께 직접 찾아가세요."
+        },
+        {
+          "t": 50.0,
+          "speaker": "발신자",
+          "text": "못 하겠다면요?"
+        },
+        {
+          "t": 52.0,
+          "speaker": "Marcus",
+          "text": "그럼 다음 방송에서 당신 이름을 공개할 겁니다. 그 목소리 알아요, Lloyd. 전에 들어본 적 있거든요. 다음 주, 새벽 2시. 생방송으로 당신 이름을요."
+        },
+        {
+          "t": 63.0,
+          "speaker": "발신자",
+          "text": "늙은이한테 그런 짓을 하겠다는 거군."
+        },
+        {
+          "t": 66.0,
+          "speaker": "효과음",
+          "text": "딸깍. 전화가 끊긴다."
+        },
+        {
+          "t": 68.5,
+          "speaker": "Marcus",
+          "text": "통화 종료. 뉴스 후에 'Whispers'가 이어집니다."
+        }
+      ],
+      "audioFile": "r2.m4a"
+    },
+    {
+      "id": "r3",
+      "kind": "memo",
+      "title": "Hannah, 경찰에 전할 메모",
+      "recordedAt": "2026-02-28T04:12",
+      "durationSec": 40,
+      "transcript": [
+        {
+          "t": 0.5,
+          "speaker": "Hannah",
+          "text": "Hannah예요. 28일 새벽 4시 12분. 기록용으로 남겨요."
+        },
+        {
+          "t": 5.0,
+          "speaker": "Hannah",
+          "text": "Marcus는 새벽 2시 7분에 쓰러졌어요. Kelsey가 흰색 머그잔에 커피를 타 줬는데, 경찰 말로는 머그잔에서 아무것도 안 나왔대요."
+        },
+        {
+          "t": 12.0,
+          "speaker": "Hannah",
+          "text": "그런데 새벽 1시 40분쯤 그가 보온병에서 커피를 다시 따르는 걸 봤어요. 노란 뚜껑 보온병이요. 아무도 그건 안 건드려요."
+        },
+        {
+          "t": 19.5,
+          "speaker": "Hannah",
+          "text": "출입 기록에는 새벽 1시 12분 이후로 들어온 사람이 없대요. 그 기록은 Lloyd가 관리하고 서명도 직접 해요."
+        },
+        {
+          "t": 26.0,
+          "speaker": "Hannah",
+          "text": "탕비실에는 서비스 복도로 통하는 뒷문이 있어요. 카드 리더기도 없고 기록도 안 남아요."
+        },
+        {
+          "t": 33.0,
+          "speaker": "Hannah",
+          "text": "범인은 그 문을 알고 있었어요. 하루 종일 걸리더라도 그 CCTV 영상을 꼭 찾아낼 거예요."
+        }
+      ],
+      "audioFile": "r3.m4a"
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "caller": "Diane Whitfield",
+      "recordedAt": "2026-02-27T22:10",
+      "durationSec": 20,
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Diane",
+          "text": "Marcus, Diane이에요. Glenmoor Airport 가는 차 안이에요. Kestrel City행 마지막 비행기 타고, 8시에 이사회 회의가 있어요."
+        },
+        {
+          "t": 8.0,
+          "speaker": "Diane",
+          "text": "3,600은 최종 제안이에요. 월요일까지 서명 안 하면 새벽 2시 시간대는 Dylan한테 넘어가요."
+        },
+        {
+          "t": 15.5,
+          "speaker": "Diane",
+          "text": "오늘 밤 방송은 못 들어요. 방송에서 나 망신 주지 마요."
+        }
+      ],
+      "audioFile": "r4.m4a"
+    },
+    {
+      "id": "r5",
+      "kind": "voicemail",
+      "caller": "Helen Prescott",
+      "recordedAt": "2026-02-27T18:40",
+      "durationSec": 38,
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Helen",
+          "text": "Marcus, Linden Hill Chapel 재무 담당 Helen Prescott예요. 23일에 다녀가신 후에 다시 세어 봤어요."
+        },
+        {
+          "t": 9.0,
+          "speaker": "Helen",
+          "text": "작년 추수 모금 기금에서 4만 4천 달러가 비어요."
+        },
+        {
+          "t": 15.0,
+          "speaker": "Helen",
+          "text": "그리고 1월 이후로 2만 4천 달러가 더 사라졌어요."
+        },
+        {
+          "t": 21.5,
+          "speaker": "Helen",
+          "text": "밤에 헌금실 열쇠를 가진 사람은 두 명뿐이에요. 한 명은 저고, 다른 한 명은 자원봉사 관리인 Lloyd Nolan이에요."
+        },
+        {
+          "t": 31.0,
+          "speaker": "Helen",
+          "text": "Lloyd는 당신네 건물 야간 경비원이기도 하잖아요. 전화 좀 주세요. 목사님이 걱정돼서 무서워요."
+        }
+      ],
+      "audioFile": "r5.m4a",
+      "availableAfterQuestion": 10
+    }
+  ],
+  "suspects": [
+    {
+      "id": "diane",
+      "name": "Diane Whitfield",
+      "role": "방송국장",
+      "color": "#C97A2B",
+      "symbol": "briefcase.fill",
+      "imageFile": "s-diane.jpg"
+    },
+    {
+      "id": "dylan",
+      "name": "Dylan Reeves",
+      "role": "라이벌 진행자",
+      "color": "#B45AC9",
+      "symbol": "person.fill",
+      "imageFile": "s-dylan.jpg"
+    },
+    {
+      "id": "kelsey",
+      "name": "Kelsey Marsh",
+      "role": "야간 인턴",
+      "color": "#5CC8D7",
+      "symbol": "cup.and.saucer.fill",
+      "imageFile": "s-kelsey.jpg"
+    },
+    {
+      "id": "lloyd",
+      "name": "Lloyd Nolan",
+      "role": "야간 경비원",
+      "color": "#7BC95A",
+      "symbol": "person.badge.key.fill",
+      "imageFile": "s-lloyd.jpg"
+    }
+  ],
+  "culpritId": "lloyd",
+  "ending": {
+    "truth": [
+      "Lloyd가 바로 'Old Lloyd'라는 발신자였다. 2월 20일 방송에서 그는 Linden Hill Chapel 헌금 기금을 훔쳤다고 고백했고, 그 목소리를 알아챈 Marcus는 다음 방송에서 그의 이름을 밝히겠다고 했다.",
+      "Lloyd는 $1,000로 Marcus를 매수하려 했다. 수표 메모란에는 'FOR YOUR SILENCE'라고 적혀 있었다. 예배당 재무 담당의 집계에 따르면 $44,000에 $24,000, 총 $68,000이었다.",
+      "야간 경비원인 Lloyd는 출입 기록을 직접 관리하고 작성했기에, 기록에는 Kelsey가 새벽 1시 12분에 돌아온 것만 남아 있었다. 하지만 탕비실에는 기록에 잡히지 않는 서비스 복도 뒷문이 있었다.",
+      "새벽 1시 30분, Kelsey가 화장실에 가려고 탕비실을 비웠다. 새벽 1시 31분, 복도 CCTV에 손전등을 든 제복 차림의 인물이 들어가는 모습이 찍혔고, Lloyd는 자기 경비실 창턱에서 말린 협죽도를 Marcus의 노란 뚜껑 보온병에 넣었다. Kelsey의 흰색 머그잔은 검사 결과 깨끗했다.",
+      "Diane의 $3,600 제안은 원한이었을 뿐 동기는 아니었다. 그녀는 밤 11시 55분 Kestrel City행 비행기에 타고 있었다. Dylan은 새벽 1시 58분에 Port Calder의 결혼식에서 사회를 보고 있었다. Kelsey는 화장실에 다녀온 인턴일 뿐이었고, 그녀의 컵은 검사 결과 깨끗했다.",
+      "Marcus는 사흘째 되는 날 깨어났다. 한 달 뒤 방송에서 그가 처음 꺼낸 말은 밝히겠다고 약속했던 그 이름이었다."
+    ],
+    "wrongVerdictNote": "결정적 단서는 두 가지다. 새벽 1시 31분의 복도 CCTV, 그리고 경비실 창턱의 협죽도."
+  }
+}

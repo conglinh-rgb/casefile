@@ -1,0 +1,2158 @@
+{
+  "id": "bakery-at-4am",
+  "title": "Sabah 4'teki Fırın",
+  "language": "tr",
+  "voices": {
+    "Hank Pruitt": {
+      "gender": "male"
+    },
+    "Holly Barnes": {
+      "gender": "female"
+    },
+    "Kyle Rourke": {
+      "gender": "male"
+    },
+    "Lena": {
+      "gender": "female"
+    },
+    "Bayan Tate": {
+      "gender": "female"
+    },
+    "Nora Whitfield": {
+      "gender": "female"
+    }
+  },
+  "narrator": {
+    "name": "Nate Brooks",
+    "role": "Tutulmuş ekmek kuryesi",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "news",
+      "channel": "Saat 6 Haberleri · Elmsworth Kanal 6",
+      "headline": "Alder Lane'in sonundaki fırının kalitesiz un kullandığı ortaya çıktı",
+      "videoFile": "intro_news.mp4",
+      "posterFile": "intro_news_poster.jpg",
+      "durationSec": 19,
+      "lines": [
+        {
+          "t": 0.8,
+          "text": "Salı sabahı bülteni, 17 Mart."
+        },
+        {
+          "t": 4.3,
+          "text": "Belediye sağlık kurulu, Alder Lane'in sonundaki bir fırının kalitesiz un kullandığı sonucuna vardı."
+        },
+        {
+          "t": 8.5,
+          "text": "Depodan alınan 4 un numunesinin hepsi testi geçemedi."
+        },
+        {
+          "t": 11.6,
+          "text": "Kurul, ekşi ve yassı ekmek hakkında 27 şikâyet aldı."
+        },
+        {
+          "t": 15.7,
+          "text": "Fırının sahibi açıklama yapmak için ortaya çıkmadı."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Haberdeki fırın Bayan Whitfield'ın fırını. Telefonu bende."
+    },
+    {
+      "type": "text",
+      "text": "Ben Nate Brooks, sabahları çalışan kiralık bir ekmek kuryesiyim. 14 Mart'ta sabah 4:20'de bu telefonu fırının yakınındaki kaldırımdan aldım."
+    },
+    {
+      "type": "text",
+      "text": "Bayan Whitfield'ı o sabahtan beri görmedim. Hüküm verildi ama açıklama yapması gereken kişi ortada yok."
+    },
+    {
+      "type": "text",
+      "text": "Fırın sahibinin telefonu sabah 4'te dükkânın önüne düştü ve sahibi bir daha geri dönmedi. Haberde bununla ilgili tek kelime yok."
+    },
+    {
+      "type": "text",
+      "text": "Telefonu Elmsworth polisine bildirdim. Kayda geçtiler ama kimse içine bakmadı."
+    },
+    {
+      "type": "text",
+      "text": "Rotama sabah 4'te başlıyorum, oturup telefonu okuyamam. Benim yerime okuyacak dışarıdan birine ihtiyacım var; tek tek soru soracağım."
+    },
+    {
+      "type": "text",
+      "text": "Teselli değil, gerçek lazım. Yanılıyorsam açıkça söyle."
+    },
+    {
+      "type": "text",
+      "text": "Bayan Whitfield her sabah ilk somunu sokağın sonundaki yaşlı kadın için ayırır. Bu son sabahlarda kadın hâlâ önünde oturup bekliyor."
+    },
+    {
+      "type": "text",
+      "text": "İlk görev küçük: Fotoğraflar uygulamasını aç ve 14 Mart sabahı çekilmiş fırın fotoğrafına bak."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "Telefonda Fotoğraflar uygulaması açık. 14 Mart sabahına ait fırın fotoğrafı telefondaki en yeni fotoğraf.",
+      "prompt": "O fotoğrafta fırının ekranı saat kaçı gösteriyor?",
+      "accepted": [
+        "04:07",
+        "4:07",
+        "407",
+        "0407",
+        "4.07",
+        "4:07 AM",
+        "4:07am",
+        "4 07",
+        "dördü yedi geçe",
+        "4'ü 7 geçe",
+        "4 yedi",
+        "four oh seven",
+        "seven past four",
+        "7 past 4"
+      ],
+      "nearMisses": [
+        {
+          "answer": "04:09",
+          "reply": "Bu, telefonun fotoğrafa vurduğu saat. Karedeki fırın ekranına bak."
+        },
+        {
+          "answer": "04:00",
+          "reply": "Yaklaştın. Fırın ekranı 4'ü birkaç dakika geçiyor."
+        }
+      ],
+      "correctReply": "Doğru, fotoğraftaki fırın ekranı 04:07'yi gösteriyor. Bu saat, o sırada dükkânda kimin olduğunu henüz söylemiyor.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Fotoğraflar uygulamasına, 14 Mart sabahının fırın fotoğrafına bak.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Fırın fotoğrafını aç ve ekranı yakınlaştır.",
+          "appId": "photos",
+          "itemId": "p01"
+        },
+        {
+          "level": 3,
+          "text": "Ekran 4 rakamıyla başlıyor ve dakika tek haneli.",
+          "appId": "photos",
+          "itemId": "p01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Fırın ekranındaki saati buldun. Nora'nın notları depodaki ayrı bir un partisinden bahsediyor.",
+      "prompt": "Depodaki un partisi hangi kod altında kayıtlı?",
+      "accepted": [
+        "WF-01",
+        "WF01",
+        "WF 01",
+        "parti WF-01",
+        "parti WF01",
+        "kod WF-01",
+        "batch WF-01",
+        "batch WF01",
+        "code WF-01"
+      ],
+      "nearMisses": [
+        {
+          "answer": "WF-02",
+          "reply": "Bu eski un partisi. Depoda tutulan partiyi ara."
+        }
+      ],
+      "correctReply": "Doğru, depodaki un partisinin kodu WF-01. Bu kod, kaç çuval kaldığını henüz söylemiyor.",
+      "unlocks": {
+        "apps": [
+          "calendar"
+        ],
+        "items": [
+          {
+            "id": "photos.p03",
+            "label": "Depodaki un çuvallarının fotoğrafı"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Un çuvallarının sayımıyla ilgili notları oku.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "13 Mart tarihli un çuvalı sayım notunu aç.",
+          "appId": "notes",
+          "itemId": "n2"
+        },
+        {
+          "level": 3,
+          "text": "Kod WF ile başlıyor ve depodaki iç satırda yer alıyor.",
+          "appId": "notes",
+          "itemId": "n2"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "mediaOnly": true,
+      "context": "Takvimde 10 Mart'ta bir un teslimatı görünüyor. Depodaki un çuvallarının fotoğrafı Fotoğraflar uygulamasında yeni belirdi.",
+      "prompt": "O fotoğrafta öndeki un çuvalının üzerinde basılı parti kodu nedir?",
+      "accepted": [
+        "2407",
+        "parti 2407",
+        "parti kodu 2407",
+        "parti numarası 2407",
+        "parti no 2407",
+        "#2407",
+        "parti #2407",
+        "lot 2407",
+        "lot code 2407",
+        "lot number 2407",
+        "lot no 2407",
+        "lot #2407"
+      ],
+      "nearMisses": [
+        {
+          "answer": "50",
+          "reply": "Bu, arkadaki çuvalın üzerinde basılı ağırlık değeri. Öndeki çuvala bak."
+        },
+        {
+          "answer": "50 lb",
+          "reply": "Bu çuvalın ağırlığı. Öndeki çuvalın üzerindeki büyük yazıya bak."
+        }
+      ],
+      "correctReply": "Doğru, öndeki un çuvalında 2407 parti kodu basılı. Bu parti kodu, unu kimin aldığını henüz söylemiyor.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Fotoğraflar uygulamasına, depoda istiflenmiş un çuvallarının fotoğrafına bak.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Un çuvalı fotoğrafını aç ve öndeki çuvalı yakınlaştır.",
+          "appId": "photos",
+          "itemId": "p03"
+        },
+        {
+          "level": 3,
+          "text": "Parti kodu dört haneli ve 2 ile başlıyor.",
+          "appId": "photos",
+          "itemId": "p03"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "Un çuvalının parti kodunu buldun. Bir not Hank'in ödenmemiş ekmek borcunu, hesap özeti ise Hank'in ne ödediğini gösteriyor.",
+      "prompt": "Yapılan ödemeden sonra Hank'in hâlâ ne kadar borcu var?",
+      "accepted": [
+        "200",
+        "200.00",
+        "$200",
+        "$200.00",
+        "200 dolar",
+        "iki yüz",
+        "iki yüz dolar",
+        "200 usd",
+        "200 dollars",
+        "two hundred",
+        "two hundred dollars",
+        "200 bucks"
+      ],
+      "nearMisses": [
+        {
+          "answer": "320",
+          "reply": "Bu, ilk borç. Hank'in ödediğini çıkar."
+        },
+        {
+          "answer": "120",
+          "reply": "Bu, Hank'in ödediği tutar. Bunu ilk borçtan çıkar."
+        }
+      ],
+      "correctReply": "Doğru, Hank'in hâlâ $200 borcu var. Bu borç, unu kimin aldığını henüz söylemiyor.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Borçla ilgili notu ve banka hesap özetini oku.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "Hank'in yaptığı ödeme 12 Mart tarihli işlemde.",
+          "appId": "bank",
+          "itemId": "t-hank-1"
+        },
+        {
+          "level": 3,
+          "text": "$320 eksi $120 hesapla.",
+          "appId": "bank",
+          "itemId": "t-hank-1"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "Kalan borç hesaplandı. Ses Kayıtları'nda Kyle'dan 14 Mart sabahına ait bir sesli mesaj var.",
+      "prompt": "Kyle dükkâna saat kaçta geldiğini söylüyor?",
+      "accepted": [
+        "03:40",
+        "3:40",
+        "340",
+        "0340",
+        "3.40",
+        "3:40 AM",
+        "3:40am",
+        "3 40",
+        "üçü kırk geçe",
+        "dörde yirmi var",
+        "4'e 20 var",
+        "3 40 am",
+        "three forty",
+        "twenty to four",
+        "20 to 4"
+      ],
+      "nearMisses": [
+        {
+          "answer": "03:41",
+          "reply": "Bu, sesli mesajın kaydedildiği saat. Kyle'ın ne zaman geldiğini söylediği cümleyi dinle."
+        }
+      ],
+      "correctReply": "Doğru, Kyle dükkâna 03:40'ta ulaştığını söylüyor. Bu saat, saat 4'te depoda kimin olduğunu henüz söylemiyor.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Ses Kayıtları'ndaki sesli mesajları dinle.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Kyle'ın 14 Mart sabahına ait sesli mesajını aç.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "Kyle varış saatini sesli mesajın ikinci cümlesinde veriyor.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "Kyle'ın geliş saatini buldun. Tedarikçinin e-postası teslim edilen un çuvalı sayısını, Nora'nın notu ise kullanılan ve sayılan çuvalları veriyor.",
+      "prompt": "Depodan kaç pound un eksik?",
+      "accepted": [
+        "300 lb",
+        "300lb",
+        "300 lbs",
+        "300lbs",
+        "300",
+        "300 pound",
+        "üç yüz",
+        "üç yüz pound",
+        "300 lb.",
+        "300 pounds",
+        "three hundred",
+        "three hundred pounds"
+      ],
+      "nearMisses": [
+        {
+          "answer": "31 çuval",
+          "reply": "Bu, sayılan çuval sayısı. Önce eksik çuvalları hesapla."
+        },
+        {
+          "answer": "40 çuval",
+          "reply": "Bu, teslim edilen çuval sayısı. Kullanılan ve sayılan çuvalları çıkar."
+        },
+        {
+          "answer": "6 çuval",
+          "reply": "Bu, eksik çuval sayısı. Çuval başına 50 lb olarak pounda çevir."
+        }
+      ],
+      "correctReply": "Doğru, eksik un 300 lb. Bu açık, unu kimin aldığını henüz söylemiyor.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Un tedarikçisinin e-postasını ve çuval sayım notunu oku.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Tedarikçinin e-postası teslim edilen çuvalları veriyor. Çuval sayım notu kullanılan ve sayılan çuvalları veriyor.",
+          "appId": "mail",
+          "itemId": "m1"
+        },
+        {
+          "level": 3,
+          "text": "40 eksi 3 eksi 31 hesapla, sonra 50 lb ile çarp.",
+          "appId": "mail",
+          "itemId": "m1"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "Eksik un belli oldu. Dosyalar uygulaması açık; şifresi telefonda zaten bulunan iki parçadan oluşuyor.",
+      "prompt": "Stok çıkış defteri, 04:12'de 6 çuval unun kime verildiğini kaydediyor?",
+      "accepted": [
+        "Kyle",
+        "Kyle Rourke",
+        "Rourke",
+        "Bay Kyle",
+        "Bay Rourke",
+        "Bay Kyle Rourke",
+        "Mr. Kyle",
+        "Mr. Rourke",
+        "Mr. Kyle Rourke"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Wade",
+          "reply": "Bu isim 04:12 satırında yok. 04:12'deki stok çıkış kaydını yeniden oku."
+        },
+        {
+          "answer": "Holly",
+          "reply": "Bu isim 04:12 satırında yok. 04:12'deki stok çıkış kaydını yeniden oku."
+        }
+      ],
+      "correctReply": "Doğru, defter 6 çuval unun Kyle'a verildiğini kaydediyor. Bu kayıt, onu kimin yazdığını henüz söylemiyor.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p12",
+            "label": "Dükkânın önündeki motosikletin fotoğrafı"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Dosyalar uygulamasını aç. Şifre, Bayan Tate'in mesajındaki ev numarasıyla Takvim'deki düğün tarihinin ay içindeki gününü birleştirir.",
+          "appId": "files"
+        },
+        {
+          "level": 2,
+          "text": "Dosyalar uygulamasındaki stok çıkış defterini aç.",
+          "appId": "files",
+          "itemId": "d1"
+        },
+        {
+          "level": 3,
+          "text": "04:12 satırında adı K ile başlayan bir alıcı kayıtlı.",
+          "appId": "files",
+          "itemId": "d1"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "Defterde adı görüyorsunuz. Dükkânın önündeki motosiklet fotoğrafı Fotoğraflar uygulamasında yeni belirdi.",
+      "prompt": "O fotoğrafta motosiklet selesinin üzerinde hangi nesne duruyor?",
+      "accepted": [
+        "kasket",
+        "şapka",
+        "beyzbol şapkası",
+        "beyzbol kasketi",
+        "çizgili şapka",
+        "çizgili kasket",
+        "mavi şapka",
+        "mavi kasket",
+        "mavi beyzbol şapkası",
+        "beyaz çizgili şapka",
+        "beyaz çizgili kasket",
+        "beyaz çizgili beyzbol şapkası",
+        "mavi çizgili şapka",
+        "cap",
+        "a cap",
+        "baseball cap",
+        "a baseball cap",
+        "ball cap",
+        "striped cap",
+        "white-striped cap",
+        "striped baseball cap",
+        "white-striped baseball cap",
+        "blue cap",
+        "blue baseball cap",
+        "blue striped cap",
+        "blue hat",
+        "blue cap with white stripes",
+        "hat"
+      ],
+      "nearMisses": [
+        {
+          "answer": "defter",
+          "reply": "Defter fotoğrafın sol köşesinde. Motosiklet selesinin üzerinde ne var, ona bak."
+        },
+        {
+          "answer": "un çuvalı",
+          "reply": "Un çuvalı motosikletin sağında. Motosiklet selesinin üzerinde ne var, ona bak."
+        }
+      ],
+      "correctReply": "Doğru, motosiklet selesinin üzerinde bir beyzbol şapkası var. Bu eşya, 14 Mart sabahı onu kimin taktığını henüz söylemiyor.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-rosa",
+            "label": "Rosa'dan mesaj"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Fotoğraflar uygulamasına, dükkânın önündeki motosiklet fotoğrafına bak.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Motosiklet fotoğrafını aç ve selenin üzerine bak.",
+          "appId": "photos",
+          "itemId": "p12"
+        },
+        {
+          "level": 3,
+          "text": "Aradığın şey bir başlık, tam selenin üzerinde duruyor.",
+          "appId": "photos",
+          "itemId": "p12"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "mediaOnly": true,
+      "context": "Motosiklet selesindeki eşyayı biliyorsunuz. Rosa'nın konuşması, ekli bir fotoğrafla birlikte yeni belirdi.",
+      "prompt": "Rosa'nın gönderdiği fotoğraftaki saat kaçı gösteriyor?",
+      "accepted": [
+        "04:10",
+        "4:10",
+        "410",
+        "0410",
+        "4.10",
+        "4:10 AM",
+        "4:10am",
+        "4 10",
+        "dördü on geçe",
+        "4'ü 10 geçe",
+        "dört on",
+        "sabah 4:10",
+        "ten past four",
+        "10 past 4",
+        "four ten"
+      ],
+      "nearMisses": [
+        {
+          "answer": "04:14",
+          "reply": "Bu mesajın gönderildiği saat. Fotoğraftaki saate bak."
+        },
+        {
+          "answer": "04:07",
+          "reply": "Bu fırın ekranındaki saat. Rosa'nın gönderdiği fotoğraftaki saate bak."
+        }
+      ],
+      "correctReply": "Doğru, Rosa'nın fotoğrafındaki saat 04:10'u gösteriyor. Bu saat, un çuvalını motosiklete kimin taşıdığını henüz söylemiyor.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Dükkânın önünden video"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Mesajlar'da Rosa'nın konuşmasını oku.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Rosa'nın konuşmasındaki ekli fotoğrafı aç.",
+          "appId": "messages",
+          "itemId": "c-rosa"
+        },
+        {
+          "level": 3,
+          "text": "Yelkovan tam 2'yi gösteriyor, akrep de 4'ü yeni geçmiş.",
+          "appId": "messages",
+          "itemId": "c-rosa"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "mediaOnly": true,
+      "context": "Rosa'nın fotoğrafındaki saati biliyorsunuz. Dükkânın önünden çekilen video Fotoğraflar uygulamasında yeni belirdi.",
+      "prompt": "Un çuvalını taşıyan kişi videoda hangi zaman damgasında görünüyor?",
+      "accepted": [
+        "04:13",
+        "4:13",
+        "413",
+        "0413",
+        "04:13:01",
+        "4:13:01",
+        "4:13 AM",
+        "4:13am",
+        "4 13",
+        "dördü on üç geçe",
+        "4'ü 13 geçe",
+        "dört on üç",
+        "sabah 4:13",
+        "thirteen past four",
+        "13 past 4",
+        "four thirteen"
+      ],
+      "nearMisses": [
+        {
+          "answer": "04:12",
+          "reply": "Bu stok çıkış defterindeki saat. Videodaki zaman damgasına bak."
+        },
+        {
+          "answer": "04:10",
+          "reply": "Bu hal kapısındaki saat. Videodaki zaman damgasına bak."
+        }
+      ],
+      "correctReply": "Doğru, un çuvalını taşıyan kişi 04:13 zaman damgasında görünüyor. Bu saat, o kişinin kim olduğunu henüz söylemiyor.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "voiceMemos.r5",
+            "label": "Yeni sesli mesaj"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Fotoğraflar uygulamasında dükkânın önünden çekilen videoyu izle.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Dükkânın önündeki videoyu aç ve klibin sonuna kadar izle.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "Kişi klibin yedinci saniyesinde görünüyor.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "Çuvalı taşıyan kişinin göründüğü saati biliyorsunuz. Ses Kayıtları'nda yeni bir sesli mesaj belirdi.",
+      "prompt": "Yeni sesli mesajda bir un teslimi için buluşma yerinden söz ediliyor. Neresi?",
+      "accepted": [
+        "toptancı hali",
+        "hal",
+        "toptan hali",
+        "toptancı pazarı",
+        "toptan pazarı",
+        "Elmsworth toptancı hali",
+        "toptancı",
+        "wholesale market",
+        "the wholesale market",
+        "at the wholesale market",
+        "wholesale",
+        "the wholesale",
+        "Elmsworth wholesale market"
+      ],
+      "nearMisses": [
+        {
+          "answer": "dükkân deposu",
+          "reply": "Dükkânın deposu başka bir yer. Sesli mesajdaki teslim cümlesini tekrar dinle."
+        }
+      ],
+      "correctReply": "Doğru, sesli mesajda un teslim yeri olarak toptancı hali geçiyor. Bu yer, un çuvalını motosiklete kimin taşıdığını henüz söylemiyor.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p15",
+            "label": "Personel dolaplarının fotoğrafı"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Ses Kayıtları'ndaki yeni sesli mesajı dinle.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Lena'nın sesli mesajını aç.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        },
+        {
+          "level": 3,
+          "text": "Teslim yeri sesli mesajın üçüncü cümlesinde geçiyor.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "context": "Un teslim yerini biliyorsunuz. Personel dolaplarının fotoğrafı Fotoğraflar uygulamasında yeni belirdi.",
+      "prompt": "O fotoğrafta beyaz cepli önlük kimin dolabında asılı?",
+      "accepted": [
+        "Wade",
+        "Wade Calloway",
+        "Calloway",
+        "Bay Wade",
+        "Bay Calloway",
+        "Bay Wade Calloway",
+        "Mr. Wade",
+        "Mr. Calloway",
+        "Mr. Wade Calloway"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Holly Barnes",
+          "reply": "O dolapta beyaz cepli önlük yok. Beyaz cepli önlüğün olduğu dolabı bul."
+        },
+        {
+          "answer": "Kyle Rourke",
+          "reply": "O dolapta beyaz cepli önlük yok. Beyaz cepli önlüğün olduğu dolabı bul."
+        }
+      ],
+      "correctReply": "Doğru, beyaz cepli önlük Wade Calloway'in dolabında asılı. Bu isim, telefondaki olay zincirini tamamlıyor.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Fotoğraflar uygulamasına, personel dolaplarının fotoğrafına bak.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Personel dolabı fotoğrafını aç ve beyaz cepli önlüğü bul.",
+          "appId": "photos",
+          "itemId": "p15"
+        },
+        {
+          "level": 3,
+          "text": "Beyaz cepli önlük fotoğrafın üçüncü sırasında.",
+          "appId": "photos",
+          "itemId": "p15"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Yanlış. Telefondaki bilgileri gözden geçir.",
+    "Uymuyor. Az önce açtığın öğeyi yeniden okumayı dene.",
+    "Yanlış. İhtiyacın olan bilgi hâlâ telefonda.",
+    "Uymuyor. Telefondaki saatlere ve sayılara tekrar bak."
+  ],
+  "finalePrompt": "Telefon yeterince bilgi verdi. Bu bilgilere göre dükkânın un çuvallarını kim aldı?",
+  "phone": {
+    "ownerName": "Nora Whitfield",
+    "clock": "07:00",
+    "today": "2026-03-18",
+    "wallpaperColor": "#8A5A33",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#C98A4B",
+        "symbol": "birthday.cake.fill",
+        "caption": "İlk ekmek",
+        "imageFile": "p04.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 3,
+        "markedDays": [
+          9,
+          10,
+          14,
+          30
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Mesajlar",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "Mesaj yok",
+        "placeholderCaption": "Nora'nın mesajları",
+        "badgeCount": 2
+      },
+      {
+        "id": "photos",
+        "name": "Fotoğraflar",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "Fotoğraf yok",
+        "placeholderCaption": "Telefondaki fotoğraflar",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notlar",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "Not yok",
+        "placeholderCaption": "Nora'nın notları",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Ses Kayıtları",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "Kayıt yok",
+        "placeholderCaption": "Kayıtlar ve sesli mesajlar",
+        "badgeCount": 0
+      },
+      {
+        "id": "bank",
+        "name": "Banka",
+        "symbol": "building.columns.fill",
+        "color": "#007AFF",
+        "unlockedAtStart": false,
+        "emptyMessage": "İşlem yok",
+        "placeholderCaption": "Nora'nın hesap özeti",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "Mail",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "Mail yok",
+        "placeholderCaption": "Nora'nın mailleri",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "Takvim",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": false,
+        "emptyMessage": "Etkinlik yok",
+        "placeholderCaption": "Nora'nın takvimi",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "Dosyalar",
+        "symbol": "folder.fill",
+        "color": "#8E8E93",
+        "unlockedAtStart": false,
+        "emptyMessage": "Dosya yok",
+        "placeholderCaption": "Parola korumalı dosyalar",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-tate",
+      "name": "Bayan Tate",
+      "color": "#C97B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-08T06:12",
+          "text": "Nora, ben sokağın sonunda 18 numarada oturuyorum. Her sabah kapının önünde otururum."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-08T06:20",
+          "text": "Evet efendim. İlk ekmeği sizin için ayıracağım."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T06:05",
+          "text": "Bu sabahki ekmek çok lezzetliydi, canım."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T06:12",
+          "text": "Teşekkürler. Yarın da her zamanki gibi sizinkini ayıracağım."
+        }
+      ]
+    },
+    {
+      "id": "c-zoe",
+      "name": "Zoe",
+      "color": "#5A7BC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-11T20:14",
+          "text": "Anne, yarın erken dersim var. İlacını almayı unutma."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-11T20:20",
+          "text": "Evet. Ay sonuna kadar yetecek kadar ilacım var."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T20:31",
+          "text": "Anne, un çuvallarını saymayı bitirdin mi?"
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T20:40",
+          "text": "Saydım. Yarın tekrar kontrol edeceğim."
+        }
+      ]
+    },
+    {
+      "id": "c-wade",
+      "name": "Wade Calloway",
+      "color": "#7BC95A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-12T09:15",
+          "text": "Bayan Whitfield, hamuru yoğurmayı bitirdim."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-12T09:22",
+          "text": "Tamam. Lütfen depoya bir bak benim için."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T19:00",
+          "text": "Yarın saat 4'te erkenden geleceğim. Siz biraz dinlenin."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T19:06",
+          "text": "Tamam. Stok çıkış defterine kayıt yapmayı unutma."
+        }
+      ]
+    },
+    {
+      "id": "c-hank",
+      "name": "Hank Pruitt",
+      "color": "#C95A7B",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-10T08:40",
+          "text": "Bayan Whitfield, kafem ekmeğini her zamanki gibi alıyor. Ödemeyi hafta sonunda yapacağım."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-10T08:52",
+          "text": "Tamam. Zamanında ödemeyi unutma."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-12T10:15",
+          "text": "Bir kısmını havale ettim. Kalanını sonra ödeyeceğim."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-12T10:24",
+          "text": "Anlaşıldı. Çok uzatma."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T17:30",
+          "text": "Siz ekmek getirmeye devam edin. Sizi dolandırmam."
+        }
+      ]
+    },
+    {
+      "id": "c-holly",
+      "name": "Holly Barnes",
+      "color": "#B45AC9",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-12T18:00",
+          "text": "Bayan Whitfield, yarın da her zamanki gibi sabah satış vardiyasında çalışacağım."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-12T18:08",
+          "text": "Tamam. Lütfen bozuk paraları benim için say."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T18:20",
+          "text": "Bayan Whitfield, memleketime gitmek için 14'ü ve 15'i izin alabilir miyim?"
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T18:28",
+          "text": "Tabii, git. O iki gün satışa ben bakarım."
+        }
+      ]
+    },
+    {
+      "id": "c-kyle",
+      "name": "Kyle Rourke",
+      "color": "#C9A65A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-10T07:30",
+          "text": "Bayan Whitfield, unu dükkâna teslim ettim."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-10T07:38",
+          "text": "Tamam. Lütfen iç depoya istifler misin."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T16:30",
+          "text": "Mayayı yarın sabah erkenden teslim edeceğim."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T16:38",
+          "text": "Tamam. Lütfen 4'ten önce burada ol."
+        }
+      ]
+    },
+    {
+      "id": "c-group",
+      "name": "Whitfield's Bakery",
+      "color": "#5AC9B4",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-11T08:00",
+          "text": "Holly: Ekmekler bu sabah erkenden tükendi, Bayan Whitfield."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-11T08:05",
+          "text": "Tamam. Yarın fazladan bir parti pişireceğiz."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-12T16:30",
+          "text": "Wade: Fırını temizlemeyi bitirdim."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T17:45",
+          "text": "Kyle: Mayayı yarın sabah 4'ten önce getireceğim."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T17:50",
+          "text": "Tamam. Yorgun olan varsa bana erkenden söylesin."
+        }
+      ]
+    },
+    {
+      "id": "c-rosa",
+      "name": "Rosa Delgado",
+      "color": "#8A6BC9",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-12T06:20",
+          "text": "Bayan Whitfield, sebzeler bu sabah çok taze."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-12T06:28",
+          "text": "Tamam. Yarın tezgâhınıza uğrarım."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-14T04:14",
+          "text": "Hank bu sabah tezgâhımdan sebze aldı. İşte pazar kapısında çektiğim bir fotoğraf.",
+          "imageFile": "chat01.jpg"
+        }
+      ],
+      "availableAfterQuestion": 8
+    }
+  ],
+  "photos": [
+    {
+      "id": "p15",
+      "fileName": "IMG_3101.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2026-03-09T08:00",
+      "location": "Fırın",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Dükkândaki dolaplar",
+      "description": "Personel dolaplarının dört bölmesinde Nora Whitfield, Holly Barnes, Wade Calloway, Kyle Rourke yazıyor. Wade Calloway'in bölmesinde büyük beyaz cepli bir önlük asılı.",
+      "availableAfterQuestion": 11
+    },
+    {
+      "id": "p18",
+      "fileName": "IMG_3110.HEIC",
+      "imageFile": "p18.jpg",
+      "takenAt": "2026-03-09T09:30",
+      "location": "Fırın",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Pişirme programı defteri",
+      "description": "Tarif defterinde hamur yoğurma 3:00, pişirme 4:00, sabah satışı 5:30, öğleden sonra ekmeği 15:00 olarak yazıyor."
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_3130.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2026-03-10T07:45",
+      "location": "Fırın",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Un teslimat evrakları",
+      "description": "Un teslimat faturasında teslimat tarihi 10 Mart 2026, teslim eden Dale Hutchins, teslim alan Nora Whitfield, mallar eksiksiz teslim alındı yazıyor."
+    },
+    {
+      "id": "p17",
+      "fileName": "IMG_3122.HEIC",
+      "imageFile": "p17.jpg",
+      "takenAt": "2026-03-10T05:40",
+      "location": "Dükkânın önündeki sokak",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Şafakta sokak",
+      "description": "Dükkânın önündeki sokak şafak vakti; çatılar ve bomboş bir yol görünüyor."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_3141.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2026-03-10T19:00",
+      "location": "Nora'nın evi",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Akşam yemeği",
+      "description": "Yuvarlak tabaklarda beş yemeklik bir aile sofrası."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_3155.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2026-03-11T06:00",
+      "location": "Üretici pazarı",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Üretici pazarı",
+      "description": "Tentelerle kaplı tezgâhları ve sergilenen sebzeleriyle üretici pazarı."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_3163.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2026-03-11T09:15",
+      "location": "Dükkânın deposu",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Depodaki un çuvalları",
+      "description": "Üst üste istiflenmiş altı un çuvalı; her birinin üzerinde 50 lb yazıyor."
+    },
+    {
+      "id": "p16",
+      "fileName": "IMG_3170.HEIC",
+      "imageFile": "p16.jpg",
+      "takenAt": "2026-03-11T12:00",
+      "location": "Dükkânın önü",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Dükkânın önündeki kedi",
+      "description": "Dükkânın önünde bir somun ekmeğin yanında yatan bir kedi."
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_3180.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2026-03-12T08:20",
+      "location": "Fırın",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Dükkândaki ekran",
+      "description": "Un terazisinin ekranında 50.0 lb yazıyor."
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_3188.HEIC",
+      "imageFile": "p11.jpg",
+      "takenAt": "2026-03-12T15:30",
+      "location": "Fırın",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Dükkân çatısında yağmur",
+      "description": "Dükkân çatısına yağan yağmur; yağmur damlaları ve çatı kiremitleri."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_3195.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2026-03-12T16:40",
+      "location": "Dükkânın önü",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Dükkânın önündeki motosiklet",
+      "description": "Dükkânın önünde bir motosiklet; selesinde beyaz çizgili bir beyzbol şapkası duruyor."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_3202.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2026-03-13T05:30",
+      "location": "Fırın",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Tabakta ekmek",
+      "description": "Yuvarlak bir tabakta bir somun ekmek."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_3210.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2026-03-13T06:10",
+      "location": "Fırın",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Sabah ekmek vitrini",
+      "description": "Üç rafa dizilmiş somunlarla sabah ekmek vitrini."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_3218.HEIC",
+      "imageFile": "p13.jpg",
+      "takenAt": "2026-03-13T07:00",
+      "location": "Fırın",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Dükkândaki ekmek",
+      "description": "Dükkândaki bir somun ekmeğin yakın çekimi."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_3225.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2026-03-13T17:20",
+      "location": "Dükkânın deposu",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Depoda istiflenmiş un çuvalları",
+      "description": "Depoda üst üste istiflenmiş üç un çuvalı. Öndeki çuvalın üzerinde LOT 2407 ve WHEAT FLOUR yazıyor.",
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_3233.HEIC",
+      "imageFile": "p12.jpg",
+      "takenAt": "2026-03-14T03:30",
+      "location": "Dükkânın önü",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Dükkânın önündeki motosiklet",
+      "description": "Karanlıkta dükkânın önünde bir motosiklet; yanında bir un çuvalı, selesinde beyaz çizgili bir beyzbol şapkası ve sol köşede bir defter var.",
+      "availableAfterQuestion": 7
+    },
+    {
+      "id": "p01",
+      "fileName": "IMG_3240.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-03-14T04:09",
+      "location": "Fırın",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Sabah fırını",
+      "description": "Ekranında 04:07 yazan ve içinde ekmekler olan dükkân fırını."
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_3247.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2026-03-14T10:00",
+      "location": "Kırsaldaki ev",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Kırsaldaki avlu",
+      "description": "Çatılı ve yeşil ağaçlı kırsal bir avlu."
+    }
+  ],
+  "videos": [
+    {
+      "id": "v02",
+      "fileName": "VID_2010.MOV",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2026-03-13T15:00",
+      "durationSec": 8,
+      "location": "Fırın",
+      "caption": "Dükkân içi kamerası",
+      "description": "Dükkân içindeki gündüz kamerası, ekmek vitrininin önünden geçen bir kişiyi kaydediyor; zaman damgası 13 Mart 2026 15:00."
+    },
+    {
+      "id": "v01",
+      "fileName": "VID_2021.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2026-03-14T04:12",
+      "durationSec": 8,
+      "location": "Dükkânın önü",
+      "caption": "Dükkân önü kamerası",
+      "description": "Dükkânın önündeki gece kamerası. İlk karede yalnızca dükkânın kapısı ve bir un çuvalı görünüyor. 04:13:01 zaman damgasında, beyaz çizgili beyzbol şapkası ve beyaz cepli önlük giyen biri un çuvalıyla dışarı çıkıyor.",
+      "availableAfterQuestion": 9
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Unutmamam gerekenler",
+      "modifiedAt": "2026-03-02T08:00",
+      "body": "Dosyalar uygulaması parolası: Bayan Tate'in kapı numarası, ardından evlilik yıldönümümüzün günü (iki hane).\nSaat 3'te hamuru yoğur.\nİlk somunu Bayan Tate için ayır."
+    },
+    {
+      "id": "n2",
+      "title": "13 Mart un çuvalı sayımı",
+      "modifiedAt": "2026-03-13T21:30",
+      "body": "İç depo: WF-01 partisinden 31 çuval sayıldı.\n11-13 Mart arasında 3 çuval kullanıldı.\nEski parti WF-02'den 4 çuval kaldı."
+    },
+    {
+      "id": "n3",
+      "title": "Un ve maya",
+      "modifiedAt": "2026-03-10T09:30",
+      "body": "Bu seferki un: 40 çuval, her biri 50 lb.\nToplam 2.000 lb.\nİç depoda, kapının yanında istifli."
+    },
+    {
+      "id": "n4",
+      "title": "Ekmek borcu",
+      "modifiedAt": "2026-03-10T09:00",
+      "body": "Hank ekmek için 320 $ borçlu.\nHank hafta sonunda ödeyeceğine söz verdi.\nKafe her sabah ekmek alıyor."
+    },
+    {
+      "id": "n5",
+      "title": "Nora'nın ilacı",
+      "modifiedAt": "2026-03-01T09:00",
+      "body": "1 Mart'ta 30 haplık bir kutu alındı.\nGünde 1 hap alınacak.\n30 Mart'ta biter."
+    },
+    {
+      "id": "n6",
+      "title": "Pişirme hazırlığı",
+      "modifiedAt": "2026-03-13T17:00",
+      "body": "Dükkânın motosikleti sabah ekmek teslimatlarında kullanılıyor.\nYoğurmadan önce mayayı kontrol et.\nEkmek tepsilerine kâğıt ser."
+    },
+    {
+      "id": "n7",
+      "title": "Çalışma programı",
+      "modifiedAt": "2026-03-06T08:00",
+      "body": "Holly: sabah satış vardiyası.\nWade: hamuru yoğur ve tükenen ürün defterini tut.\nKyle: un ve mayayı sefer sefer teslim et."
+    },
+    {
+      "id": "n8",
+      "title": "Ev işleri",
+      "modifiedAt": "2026-03-07T20:00",
+      "body": "Zoe'nin Pazartesi sabah dersi var.\nEv için daha fazla pirinç al.\nBayan Tate'in somununu kapının yanında ayrı tut."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Dale Hutchins",
+      "address": "dale@hutchinsmill.example",
+      "to": "Nora Whitfield",
+      "subject": "WF-01 un partisi teslimat makbuzu",
+      "time": "2026-03-10T08:40",
+      "unread": false,
+      "body": "Bayan Whitfield,\nBu sabah WF-01 partisinden 40 çuval un teslim ettim.\nToplam 760 $. Ödemenin tamamını aldım.\nDale Hutchins. Telefon (555) 010-2748.",
+      "attachments": [
+        {
+          "name": "receipt.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "from": "Hank Pruitt",
+      "address": "hank@pruittscafe.example",
+      "to": "Nora Whitfield",
+      "subject": "Günlük ekmek alımı onayı",
+      "time": "2026-03-09T10:15",
+      "unread": false,
+      "body": "Bayan Whitfield,\nKafem her sabah 30 somun alıyor.\nFiyat somun başına 4 $. Haftalık ödeyeceğim.\nHank.",
+      "attachments": []
+    },
+    {
+      "id": "m3",
+      "from": "Elmsworth Federal",
+      "address": "notices@elmsworthfed.example",
+      "to": "Nora Whitfield",
+      "subject": "Tasarruf faiz oranı duyurusu",
+      "time": "2026-03-08T09:00",
+      "unread": false,
+      "body": "Sayın müşterimiz,\nElmsworth Federal 6 aylık vadeli tasarruf faiz oranını duyurur.\nAyrıntılar hizmet gişesinde mevcuttur.",
+      "attachments": []
+    },
+    {
+      "id": "m4",
+      "from": "Frank Mercer",
+      "address": "frank@mercerproperties.example",
+      "to": "Nora Whitfield",
+      "subject": "Mart ayı dükkân kirası",
+      "time": "2026-03-09T08:00",
+      "unread": false,
+      "body": "Sevgili Nora,\nMart ayı dükkân kirası 2.400 $.\nLütfen bu hafta bana havale et.\nFrank Amca.",
+      "attachments": []
+    },
+    {
+      "id": "m5",
+      "from": "Dale Hutchins",
+      "address": "dale@hutchinsmill.example",
+      "to": "Nora Whitfield",
+      "subject": "Mart un fiyat listesi",
+      "time": "2026-03-12T07:30",
+      "unread": false,
+      "body": "Bayan Whitfield,\nMart un fiyat listesini gönderiyorum.\nUn fiyatları ay sonuna kadar aynı kalacak.\nDale Hutchins.",
+      "attachments": []
+    },
+    {
+      "id": "m6",
+      "from": "Maple Grove Hotel",
+      "address": "bookings@maplegrove.example",
+      "to": "Nora Whitfield",
+      "subject": "Kahvaltılık ekmek fiyat talebi",
+      "time": "2026-03-13T10:00",
+      "unread": true,
+      "body": "Merhaba fırın,\nOtel günde 100 somun kahvaltılık ekmek için fiyat istiyor.\nLütfen bize bir teklif gönderin.\nOtel ön büro.",
+      "attachments": []
+    }
+  ],
+  "bank": {
+    "bankName": "Elmsworth Federal",
+    "accountName": "Nora Whitfield",
+    "accountNumber": "7315",
+    "balance": 12480,
+    "transactions": [
+      {
+        "id": "t-sales-5",
+        "direction": "in",
+        "counterparty": "Gelen müşteriler",
+        "memo": "SABAH EKMEK SATIŞI",
+        "amount": 596,
+        "date": "2026-03-14",
+        "status": "completed"
+      },
+      {
+        "id": "t-bags",
+        "direction": "out",
+        "counterparty": "Ambalaj tedarikçisi",
+        "memo": "EKMEK POŞETİ ALIMI",
+        "amount": 240,
+        "date": "2026-03-13",
+        "status": "declined"
+      },
+      {
+        "id": "t-water",
+        "direction": "out",
+        "counterparty": "Elmsworth Water Utility",
+        "memo": "SU FATURASI",
+        "amount": 85,
+        "date": "2026-03-13",
+        "status": "completed"
+      },
+      {
+        "id": "t-yeast",
+        "direction": "out",
+        "counterparty": "Dale Hutchins",
+        "memo": "MAYA",
+        "amount": 65,
+        "date": "2026-03-13",
+        "status": "completed"
+      },
+      {
+        "id": "t-sales-4",
+        "direction": "in",
+        "counterparty": "Gelen müşteriler",
+        "memo": "SABAH EKMEK SATIŞI",
+        "amount": 590,
+        "date": "2026-03-13",
+        "status": "completed"
+      },
+      {
+        "id": "t-rent",
+        "direction": "out",
+        "counterparty": "Frank Mercer",
+        "memo": "MART DÜKKÂN KİRASI",
+        "amount": 2400,
+        "date": "2026-03-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-sales-3",
+        "direction": "in",
+        "counterparty": "Gelen müşteriler",
+        "memo": "SABAH EKMEK SATIŞI",
+        "amount": 610,
+        "date": "2026-03-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-gas",
+        "direction": "out",
+        "counterparty": "Harlan Gas & Fuel",
+        "memo": "FIRIN GAZI",
+        "amount": 180,
+        "date": "2026-03-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-hank-1",
+        "direction": "in",
+        "counterparty": "Hank Pruitt",
+        "memo": "EKMEK BORCU ÖDEMESİ",
+        "amount": 120,
+        "date": "2026-03-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-pay-wade",
+        "direction": "out",
+        "counterparty": "Wade Calloway",
+        "memo": "ŞUBAT MAAŞI",
+        "amount": 2750,
+        "date": "2026-03-11",
+        "status": "completed"
+      },
+      {
+        "id": "t-pay-holly",
+        "direction": "out",
+        "counterparty": "Holly Barnes",
+        "memo": "ŞUBAT MAAŞI",
+        "amount": 3000,
+        "date": "2026-03-11",
+        "status": "completed"
+      },
+      {
+        "id": "t-sales-2",
+        "direction": "in",
+        "counterparty": "Gelen müşteriler",
+        "memo": "SABAH EKMEK SATIŞI",
+        "amount": 580,
+        "date": "2026-03-10",
+        "status": "completed"
+      },
+      {
+        "id": "t-flour",
+        "direction": "out",
+        "counterparty": "Dale Hutchins",
+        "memo": "UN ÖDEMESİ WF01",
+        "amount": 760,
+        "date": "2026-03-10",
+        "status": "completed"
+      },
+      {
+        "id": "t-sales-1",
+        "direction": "in",
+        "counterparty": "Gelen müşteriler",
+        "memo": "SABAH EKMEK SATIŞI",
+        "amount": 600,
+        "date": "2026-03-08",
+        "status": "completed"
+      },
+      {
+        "id": "t-medicine",
+        "direction": "out",
+        "counterparty": "Dunmore Eczanesi",
+        "memo": "TANSİYON İLACI",
+        "amount": 38,
+        "date": "2026-03-01",
+        "status": "completed"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Tansiyon ilacı al",
+      "start": "2026-03-01T09:00",
+      "allDay": false,
+      "color": "#C98A4B",
+      "end": "2026-03-01T09:30",
+      "location": "Dunmore Eczanesi",
+      "note": "30 haplık kutu"
+    },
+    {
+      "id": "e2",
+      "title": "Evlilik günü",
+      "start": "2026-03-09",
+      "allDay": true,
+      "color": "#C98A4B",
+      "location": "Nora'nın evi",
+      "note": "Evlilik yıldönümü"
+    },
+    {
+      "id": "e3",
+      "title": "Buğday unu teslim alınacak",
+      "start": "2026-03-10T07:30",
+      "allDay": false,
+      "color": "#C98A4B",
+      "end": "2026-03-10T08:30",
+      "location": "Fırın",
+      "note": "Dale Hutchins getirecek"
+    },
+    {
+      "id": "e4",
+      "title": "Çalışanların maaşlarını öde",
+      "start": "2026-03-11T10:00",
+      "allDay": false,
+      "color": "#C98A4B",
+      "end": "2026-03-11T10:30",
+      "location": "Fırın"
+    },
+    {
+      "id": "e5",
+      "title": "Öğleden sonra pişirimi",
+      "start": "2026-03-12T15:00",
+      "allDay": false,
+      "color": "#C98A4B",
+      "end": "2026-03-12T16:00",
+      "location": "Fırın"
+    },
+    {
+      "id": "e6",
+      "title": "Semt pazarı turu",
+      "start": "2026-03-13T05:30",
+      "allDay": false,
+      "color": "#C98A4B",
+      "end": "2026-03-13T06:30",
+      "location": "Semt pazarı"
+    },
+    {
+      "id": "e7",
+      "title": "Un çuvallarını say",
+      "start": "2026-03-13T21:30",
+      "allDay": false,
+      "color": "#C98A4B",
+      "end": "2026-03-13T21:50",
+      "location": "Dükkân deposu"
+    },
+    {
+      "id": "e8",
+      "title": "Maya teslimatı",
+      "start": "2026-03-14",
+      "allDay": true,
+      "color": "#C98A4B",
+      "location": "Fırın",
+      "note": "Kyle getirecek"
+    },
+    {
+      "id": "e9",
+      "title": "Holly memleketine gidiyor",
+      "start": "2026-03-14",
+      "allDay": true,
+      "color": "#C98A4B",
+      "location": "Holly'nin memleketi",
+      "note": "14 ve 15 Mart olmak üzere iki gün izinli"
+    },
+    {
+      "id": "e10",
+      "title": "İlaç bitiyor",
+      "start": "2026-03-30",
+      "allDay": true,
+      "color": "#C98A4B",
+      "location": "Nora'nın evi",
+      "note": "30 haplık kutu bugüne kadar yetiyor"
+    },
+    {
+      "id": "e11",
+      "title": "Bayan Tate'in somununu ayır",
+      "start": "2026-03-14T05:30",
+      "allDay": false,
+      "color": "#C98A4B",
+      "end": "2026-03-14T05:45",
+      "location": "Sokağın sonu"
+    },
+    {
+      "id": "e12",
+      "title": "Mahalle grubu toplantısı",
+      "start": "2026-03-20T19:00",
+      "allDay": false,
+      "color": "#C98A4B",
+      "end": "2026-03-20T20:00",
+      "location": "Toplum merkezi"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r6",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-14T06:35",
+      "durationSec": 15,
+      "audioFile": "r6.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Bayan Tate",
+          "text": "Nora, ben Bayan Tate."
+        },
+        {
+          "t": 2.0,
+          "speaker": "Bayan Tate",
+          "text": "Bu sabah somunu göremedim."
+        },
+        {
+          "t": 3.9,
+          "speaker": "Bayan Tate",
+          "text": "Sabahın erken saatinden beri oturmuş bekliyorum."
+        },
+        {
+          "t": 5.5,
+          "speaker": "Bayan Tate",
+          "text": "İyisin değil mi, canım?"
+        },
+        {
+          "t": 6.8,
+          "speaker": "Bayan Tate",
+          "text": "Senin için biraz sütlaç sakladım."
+        },
+        {
+          "t": 8.6,
+          "speaker": "Bayan Tate",
+          "text": "Döndüğünde bana uğra."
+        },
+        {
+          "t": 10.5,
+          "speaker": "Bayan Tate",
+          "text": "Sokağın sonundaki evdeyim."
+        },
+        {
+          "t": 12.2,
+          "speaker": "Bayan Tate",
+          "text": "Beni geri ara, canım."
+        }
+      ],
+      "caller": "Bayan Tate"
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-13T18:30",
+      "durationSec": 17,
+      "audioFile": "r4.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Holly Barnes",
+          "text": "Bayan Whitfield, ben Holly."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Holly Barnes",
+          "text": "Memleketime dönmek için iki gün izin istiyorum."
+        },
+        {
+          "t": 3.7,
+          "speaker": "Holly Barnes",
+          "text": "Büyükbabamın anma törenine gidiyorum."
+        },
+        {
+          "t": 5.2,
+          "speaker": "Holly Barnes",
+          "text": "Sabah vardiyasına benim yerime bakabilir misiniz?"
+        },
+        {
+          "t": 6.7,
+          "speaker": "Holly Barnes",
+          "text": "Bozuk paraları çekmecede bıraktım."
+        },
+        {
+          "t": 8.4,
+          "speaker": "Holly Barnes",
+          "text": "Çok teşekkür ederim."
+        },
+        {
+          "t": 9.6,
+          "speaker": "Holly Barnes",
+          "text": "On altısında işbaşı yapacağım."
+        },
+        {
+          "t": 11.2,
+          "speaker": "Holly Barnes",
+          "text": "Lütfen beni geri arayın."
+        },
+        {
+          "t": 12.6,
+          "speaker": "Holly Barnes",
+          "text": "Anahtarı tezgâhta bıraktım."
+        },
+        {
+          "t": 14.2,
+          "speaker": "Holly Barnes",
+          "text": "Sağlığınıza dikkat edin."
+        }
+      ],
+      "caller": "Holly Barnes"
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-12T19:40",
+      "durationSec": 17,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Hank Pruitt",
+          "text": "Bayan Whitfield, ben Hank."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Hank Pruitt",
+          "text": "Kalan borç için biraz daha süre istiyorum."
+        },
+        {
+          "t": 3.9,
+          "speaker": "Hank Pruitt",
+          "text": "Kafem bu hafta biraz durgun geçti."
+        },
+        {
+          "t": 5.6,
+          "speaker": "Hank Pruitt",
+          "text": "Size kazık atmam."
+        },
+        {
+          "t": 6.9,
+          "speaker": "Hank Pruitt",
+          "text": "Lütfen ekmek getirmeye her zamanki gibi devam edin."
+        },
+        {
+          "t": 8.5,
+          "speaker": "Hank Pruitt",
+          "text": "Hafta sonunda daha fazla ödeme yapacağım."
+        },
+        {
+          "t": 9.8,
+          "speaker": "Hank Pruitt",
+          "text": "Çok teşekkür ederim."
+        },
+        {
+          "t": 11.4,
+          "speaker": "Hank Pruitt",
+          "text": "Lütfen beni geri arayın."
+        },
+        {
+          "t": 13.0,
+          "speaker": "Hank Pruitt",
+          "text": "Yarın sabah erkenden dükkâna uğrayacağım."
+        },
+        {
+          "t": 14.5,
+          "speaker": "Hank Pruitt",
+          "text": "Ekmeği her zamanki gibi alacağım."
+        }
+      ],
+      "caller": "Hank Pruitt"
+    },
+    {
+      "id": "r1",
+      "kind": "memo",
+      "recordedAt": "2026-03-13T21:40",
+      "durationSec": 22,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.3,
+          "speaker": "Nora Whitfield",
+          "text": "Bu gece dokuz buçukta depo sayımını bitirdim."
+        },
+        {
+          "t": 3.7,
+          "speaker": "Nora Whitfield",
+          "text": "Yeni undan otuz bir çuval kaldı."
+        },
+        {
+          "t": 6.5,
+          "speaker": "Nora Whitfield",
+          "text": "Yarın stok çıkış defterine tekrar bak."
+        },
+        {
+          "t": 9.4,
+          "speaker": "Nora Whitfield",
+          "text": "Bayan Tate'in somununu kapının yanında ayır."
+        },
+        {
+          "t": 12.6,
+          "speaker": "Nora Whitfield",
+          "text": "Hamuru sabah üçte yoğur."
+        },
+        {
+          "t": 15.3,
+          "speaker": "Nora Whitfield",
+          "text": "Yatmadan önce ilacımı almayı unutma."
+        },
+        {
+          "t": 18.1,
+          "speaker": "Nora Whitfield",
+          "text": "Eve gitmeden önce depo kapısını kilitle."
+        }
+      ],
+      "title": "Un çuvallarını sayarken"
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-14T03:41",
+      "durationSec": 15,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Kyle Rourke",
+          "text": "Bayan Whitfield, ben Kyle."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Kyle Rourke",
+          "text": "Dükkâna üç kırkta vardım."
+        },
+        {
+          "t": 4.0,
+          "speaker": "Kyle Rourke",
+          "text": "Mayayı teslim etmeyi bitirdim."
+        },
+        {
+          "t": 5.7,
+          "speaker": "Kyle Rourke",
+          "text": "Maya teslimat fişini imzaladım."
+        },
+        {
+          "t": 7.5,
+          "speaker": "Kyle Rourke",
+          "text": "Önce ben çıkıyorum; yarın erkenden uğrarım."
+        },
+        {
+          "t": 9.3,
+          "speaker": "Kyle Rourke",
+          "text": "Bisikletim bir süre kapının dışında park halindeydi."
+        },
+        {
+          "t": 11.0,
+          "speaker": "Kyle Rourke",
+          "text": "Bunu duyarsanız lütfen beni geri arayın."
+        },
+        {
+          "t": 12.7,
+          "speaker": "Kyle Rourke",
+          "text": "Çok teşekkür ederim."
+        }
+      ],
+      "caller": "Kyle Rourke"
+    },
+    {
+      "id": "r5",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-15T09:15",
+      "durationSec": 15,
+      "audioFile": "r5.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Lena",
+          "text": "Bayan Whitfield, ben Lena."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Lena",
+          "text": "Wade bana birkaç çuval buğday unu teklif etti."
+        },
+        {
+          "t": 3.8,
+          "speaker": "Lena",
+          "text": "Wade, yarın akşam toptan satış pazarında teslimat ayarladı."
+        },
+        {
+          "t": 5.9,
+          "speaker": "Lena",
+          "text": "Emin olmak için arıyorum."
+        },
+        {
+          "t": 7.3,
+          "speaker": "Lena",
+          "text": "Ekmek pişirmek için un alıyorum."
+        },
+        {
+          "t": 8.8,
+          "speaker": "Lena",
+          "text": "Wade'in fiyatı tedarikçininkinden ucuz."
+        },
+        {
+          "t": 10.8,
+          "speaker": "Lena",
+          "text": "Tuhaf geldi, o yüzden size sormak için arıyorum."
+        },
+        {
+          "t": 12.5,
+          "speaker": "Lena",
+          "text": "Lütfen beni geri arayın."
+        }
+      ],
+      "caller": "Lena",
+      "availableAfterQuestion": 10
+    }
+  ],
+  "files": {
+    "passcode": "1809",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "Stok çıkış defteri.pdf",
+        "type": "pdf",
+        "date": "2026-03-14",
+        "size": "84 KB",
+        "textBody": "STOK ÇIKIŞ DEFTERİ — 10 MART 2026 HAFTASI\n11 Mart  1 çuval çıkış — pişirim\n12 Mart  1 çuval çıkış — pişirim\n13 Mart  1 çuval çıkış — pişirim\n14 Mart 04:12  6 çuval çıkış — Kyle'a teslim edildi",
+        "description": "Hafta boyunca çıkışı yapılan un çuvallarının defteri."
+      },
+      {
+        "id": "d2",
+        "name": "Maya teslimat fişi 14-03.pdf",
+        "type": "pdf",
+        "date": "2026-03-14",
+        "size": "72 KB",
+        "textBody": "MAYA TESLİMAT FİŞİ\nTeslimat tarihi: 14 Mart 2026\nDükkâna varış saati: 03:40\nTeslimat bitişi: 03:55\nTeslim eden: Kyle Rourke\nTeslim alan: Nora Whitfield",
+        "description": "14 Mart sabahına ait maya teslimat fişi."
+      },
+      {
+        "id": "d3",
+        "name": "Dükkân kira sözleşmesi.pdf",
+        "type": "pdf",
+        "date": "2026-01-15",
+        "size": "120 KB",
+        "textBody": "DÜKKÂN KİRA SÖZLEŞMESİ\nKiraya veren: Frank Mercer\nKiracı: Nora Whitfield\nKira: Aylık $2,400\nSüre: 12 ay",
+        "description": "Fırının bulunduğu dükkânın kira sözleşmesi."
+      },
+      {
+        "id": "d4",
+        "name": "Ekmek fiyat listesi.txt",
+        "type": "text",
+        "date": "2026-03-05",
+        "size": "9 KB",
+        "textBody": "EKMEK FİYAT LİSTESİ\nNormal somun: tanesi $4\nÖzel somun: tanesi $6\nFiyatlar Mart sonuna kadar değişmeyecek.",
+        "description": "Dükkânın ekmek fiyat listesi."
+      },
+      {
+        "id": "d5",
+        "name": "Pişirim programı.txt",
+        "type": "text",
+        "date": "2026-03-06",
+        "size": "8 KB",
+        "textBody": "PİŞİRİM PROGRAMI\nHamur yoğurma: 3:00\nEkmek pişirme: 4:00\nSabah satışı: 5:30\nÖğleden sonra ekmeği: 15:00",
+        "description": "Dükkânın günlük pişirim programı."
+      }
+    ]
+  },
+  "suspects": [
+    {
+      "id": "wade",
+      "name": "Wade Calloway",
+      "role": "Fırın ustası yardımcısı",
+      "color": "#7BC95A",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "hank",
+      "name": "Hank Pruitt",
+      "role": "Borçlu müşteri",
+      "color": "#C95A7B",
+      "symbol": "cup.and.saucer.fill"
+    },
+    {
+      "id": "holly",
+      "name": "Holly Barnes",
+      "role": "Tezgâhtar",
+      "color": "#B45AC9",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "kyle",
+      "name": "Kyle Rourke",
+      "role": "Un teslimat şoförü",
+      "color": "#C9A65A",
+      "symbol": "car.fill"
+    }
+  ],
+  "culpritId": "wade",
+  "ending": {
+    "truth": [
+      "10 Mart'ta dükkâna WF-01 partisinden 40 çuval un geldi; bu, tedarikçinin e-postasında ve Nora'nın notlarında kayıtlı. Takip eden günlerde Wade iyi unu ucuz unla değiştirdi ve iyi unu başka dükkânlara sattı.",
+      "13 Mart akşamı Nora, 3 çuval kullandıktan sonra depoda 31 çuval kaldığını saydı; bu, teslim edilen 40 çuvaldan 6 çuval, yani 300 lb eksik demek. 14 Mart sabahı Nora kontrol etmeye gitti ve telefonunu dükkânın önünde düşürdü.",
+      "Defter, saat 04:12'de Kyle'a 6 çuval un çıkışı yapıldığını gösteriyor, ancak maya teslimat fişi Kyle'ın dükkândan 03:55'te ayrıldığını gösteriyor. Dükkânın önündeki kamera, beyaz çizgili beyzbol şapkalı ve beyaz cepli önlüklü bir kişinin 04:13'te bir un çuvalını bisiklete taşıdığını kaydetti.",
+      "Hank'in hâlâ ekmek için $200 borcu var, ancak pazar kapısındaki saatin 04:10'daki fotoğrafı Hank'i 14 Mart sabahı pazarda gösteriyor. Nora'nın takvimine göre Holly, 14 ve 15 Mart'ta memleketinde izinliydi.",
+      "Personel dolabı fotoğrafı, beyaz cepli önlüğün Wade Calloway'in dolabında asılı olduğunu gösteriyor; Lena'nın sesli mesajı ise Wade'in toptan satış pazarında teslimat ayarlayarak un satmayı teklif ettiğini ortaya koyuyor. Nora 18 Mart sabahı dükkâna sağ salim döndü.",
+      "Bu telefonu sonuna kadar okuduğunuz için teşekkürler. Bu sabah Nora, ilk somunu bir kez daha sokağın sonundaki yaşlı hanım için ayırdı."
+    ],
+    "wrongVerdictNote": "Yanlış kişi. Stok çıkış defterini maya teslimat fişiyle bir kez daha karşılaştırın; ayrıca pazar kapısındaki saatin gösterdiği zamanı, çuval taşıyan kişinin videoda göründüğü zamanla karşılaştırın."
+  }
+}

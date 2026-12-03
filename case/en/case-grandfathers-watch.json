@@ -1,0 +1,578 @@
+{
+  "id": "grandfathers-watch",
+  "title": "Grandfather's Watch",
+  "language": "en",
+  "voices": {
+    "Daniel": {"gender": "male"},
+    "Maya": {"gender": "female"},
+    "Uncle Len": {"gender": "male"}
+  },
+  "narrator": {
+    "name": "Maya",
+    "role": "Grandchild of Mr. Whitmore",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "title",
+      "text": "Evening of November 14",
+      "subtitle": "Mr. Whitmore's 80th birthday celebration"
+    },
+    {
+      "type": "lockscreen",
+      "time": "21:32",
+      "date": "Saturday, November 14",
+      "wallpaperColor": "#3A2E26",
+      "notifications": [
+        {
+          "app": "calendar",
+          "title": "Grandpa's 80th",
+          "body": "Today, 7:00 PM · Home",
+          "time": "18:00"
+        },
+        {
+          "app": "messages",
+          "title": "Daniel",
+          "body": "Dad, I put the cake in the fridge.",
+          "time": "19:05"
+        },
+        {
+          "app": "Reminders",
+          "title": "Blood pressure pill",
+          "body": "After dinner, 1 tablet.",
+          "time": "20:30"
+        },
+        {
+          "app": "messages",
+          "title": "Maya",
+          "body": "Grandpa, shall I call Uncle Len back to our house?",
+          "time": "21:31"
+        }
+      ]
+    },
+    {
+      "type": "calls",
+      "contact": "Uncle Len (watchmaker)",
+      "attempts": 3,
+      "answered": true,
+      "answeredBy": "Uncle Len",
+      "thoughts": [
+        "He left half an hour ago, he's probably on his bike.",
+        "Maybe he left his phone in the trunk?",
+        "One last try."
+      ],
+      "audioFile": "intro_call_len.m4a",
+      "lines": [
+        {
+          "t": 0.0,
+          "speaker": "Uncle Len",
+          "text": "Hello, Maya? I'm on my way home."
+        },
+        {
+          "t": 4.2,
+          "speaker": "Maya",
+          "text": "Uncle, Grandpa says this watch isn't his."
+        },
+        {
+          "t": 8.2,
+          "speaker": "Uncle Len",
+          "text": "He's getting on in years, he's probably mistaken. I'll come take a look tomorrow."
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "channel": "Elmsworth 6 News",
+      "headline": "Elmsworth: prolonged heavy rain leaves many streets deeply flooded overnight",
+      "videoFile": "intro_news.mp4",
+      "posterFile": "intro_news_poster.jpg",
+      "durationSec": 10,
+      "lines": [
+        {
+          "t": 0.0,
+          "text": "Heavy rain since this afternoon has left many streets in Elmsworth deeply flooded."
+        },
+        {
+          "t": 4.5,
+          "text": "Residents are advised to stay off the roads after 10 p.m."
+        }
+      ]
+    },
+    {
+      "type": "voicemail",
+      "from": "Daniel",
+      "receivedAt": "2026-11-14T18:12",
+      "audioFile": "intro_voicemail_daniel.m4a",
+      "transcript": [
+        {
+          "t": 0.0,
+          "speaker": "Daniel",
+          "text": "Dad, I'm stuck in traffic on Mill Street Bridge."
+        },
+        {
+          "t": 3.8,
+          "speaker": "Daniel",
+          "text": "I'll be there around seven thirty. Go ahead and let everyone eat first."
+        }
+      ]
+    },
+    {
+      "type": "document",
+      "title": "Birthday card",
+      "kind": "letter",
+      "stamp": "80 YEARS",
+      "body": "Warmest wishes on your eightieth birthday.\nMay you always be healthy, sharp, and happy among your children and grandchildren.\n\nThe whole family offers you this cake and a group photo taken before the cake-cutting.\n\n— Your children and grandchildren"
+    },
+    {
+      "type": "text",
+      "text": "Hello. I'm Maya, Mr. Whitmore's grandchild."
+    },
+    {
+      "type": "text",
+      "text": "When we cut the cake, Grandpa picked up the pocket watch and said: this isn't my watch."
+    },
+    {
+      "type": "image",
+      "color": "#3A2E26",
+      "symbol": "clock.fill",
+      "caption": "A gold-plated pocket watch lying on a lace cloth in the middle of the banquet table, its back cover smooth."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Why is he sure it was swapped?",
+          "replies": [
+            "He says this one is lighter, and the back cover has no engraving. His was Grandma's wedding gift."
+          ]
+        },
+        {
+          "text": "Who was here tonight?",
+          "replies": [
+            "Our family, Uncle Daniel, Aunt Hazel the housekeeper, and Uncle Len the watchmaker, who dropped by to give his birthday wishes."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Grandpa gave me his phone. He keeps his notes, messages, and photos all on this device."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Let me see his phone.",
+          "replies": [
+            "Here you go. I'll ask one question at a time, and you can look through the phone for me."
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "context": "Grandpa often puts appointments into his phone. Let's see where the watch was last week.",
+      "prompt": "Last week, who held Grandpa's watch?",
+      "accepted": [
+        "Leonard Marsh",
+        "Leonard",
+        "Len",
+        "Uncle Len",
+        "Mr. Marsh",
+        "Mr Marsh",
+        "Marsh",
+        "Uncle Leonard",
+        "the watchmaker",
+        "watchmaker"
+      ],
+      "nearMisses": [
+        {
+          "answer": "watch repair shop",
+          "reply": "Right, a watch repair shop. But who held it?"
+        }
+      ],
+      "correctReply": "That's right, Uncle Len the watchmaker. He kept it for five whole days to clean and oil it.",
+      "unlocks": {
+        "apps": [
+          "photos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Check Grandpa's Calendar for the week before the birthday party.",
+          "appId": "calendar"
+        },
+        {
+          "level": 2,
+          "text": "The morning event on November 8 says where he took the watch.",
+          "appId": "calendar",
+          "itemId": "e1"
+        },
+        {
+          "level": 3,
+          "text": "On November 8 Grandpa took the watch to Uncle Len to be cleaned and oiled, with return promised on November 13.",
+          "appId": "calendar",
+          "itemId": "e1"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Grandpa says he photographed the back of the watch before taking it in for repair.",
+      "prompt": "What year is engraved on the back cover of the real watch?",
+      "accepted": [
+        "1966",
+        "year 1966",
+        "P 1966",
+        "P1966"
+      ],
+      "nearMisses": [
+        {
+          "answer": "1996",
+          "reply": "Close. Zoom in on the photo and look at the number again."
+        }
+      ],
+      "correctReply": "1966, the year Grandpa and Grandma married. The one on the banquet table has a smooth back cover.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Open the Photos app and look for pictures taken before November 8.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "The photo from the evening of November 7 shows the back of the watch. Pinch with two fingers to zoom in.",
+          "appId": "photos",
+          "itemId": "ph2"
+        },
+        {
+          "level": 3,
+          "text": "The back cover is engraved with the letter P and the year 1966.",
+          "appId": "photos",
+          "itemId": "ph2"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "context": "Noah just sent Grandpa a message with a sale listing. It looks very familiar.",
+      "prompt": "Where is the real watch being offered for sale?",
+      "accepted": [
+        "Old Goldsmith Jewelers",
+        "Old Goldsmith",
+        "Old Goldsmith Jewellers",
+        "Old Goldsmith Jewelry",
+        "Old Goldsmith shop",
+        "the Old Goldsmith shop",
+        "the Old Goldsmith Jewelers shop",
+        "Goldsmith Jewelers"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Elmsworth",
+          "reply": "In Elmsworth, yes, but which shop?"
+        }
+      ],
+      "correctReply": "The Old Goldsmith Jewelers shop. Grandpa's note mentions this shop.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Read the newest message on the phone.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Noah sent a screenshot of the listing at 9:05 PM.",
+          "appId": "messages",
+          "itemId": "noah"
+        },
+        {
+          "level": 3,
+          "text": "The listing was posted by Old Goldsmith Jewelers, Elmsworth.",
+          "appId": "messages",
+          "itemId": "noah"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Not quite. Please look through the phone again for me.",
+    "That's not it. Try opening another app.",
+    "I don't think so. Try cross-checking the dates."
+  ],
+  "finalePrompt": "Enough. Who swapped Grandpa's watch?",
+  "phone": {
+    "ownerName": "Mr. Whitmore",
+    "clock": "21:40",
+    "wallpaperColor": "#1F1A17",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "calendar": {
+        "year": 2026,
+        "month": 11,
+        "markedDays": [
+          8,
+          13,
+          14
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Messages",
+        "symbol": "message.fill",
+        "color": "#2F7BF6",
+        "unlockedAtStart": true,
+        "emptyMessage": "No messages",
+        "placeholderCaption": "Messages on Grandpa's phone",
+        "badgeCount": 1
+      },
+      {
+        "id": "calendar",
+        "name": "Calendar",
+        "symbol": "calendar",
+        "color": "#E5484D",
+        "unlockedAtStart": true,
+        "emptyMessage": "No events",
+        "placeholderCaption": "November appointments",
+        "badgeCount": 0
+      },
+      {
+        "id": "photos",
+        "name": "Photos",
+        "symbol": "photo.fill",
+        "color": "#F2C94C",
+        "unlockedAtStart": false,
+        "emptyMessage": "No photos yet",
+        "placeholderCaption": "Photos Grandpa took",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notes",
+        "symbol": "note.text",
+        "color": "#E8B931",
+        "unlockedAtStart": false,
+        "emptyMessage": "No notes",
+        "placeholderCaption": "Grandpa's notebook",
+        "badgeCount": 0
+      }
+    ],
+    "today": "2026-11-14"
+  },
+  "messages": [
+    {
+      "id": "noah",
+      "name": "Noah",
+      "color": "#7A5AF8",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-11-14T21:05",
+          "text": "Grandpa, I saw a listing for a pocket watch just like yours, posted this afternoon."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-14T21:05",
+          "image": {
+            "color": "#2E3440",
+            "symbol": "rectangle.and.text.magnifyingglass",
+            "caption": "Screenshot of the listing: \"Gold-plated pocket watch, back cover engraved P 1966, price $1,800. Consigned at Old Goldsmith Jewelers, Elmsworth.\" Posted at 4:20 PM on November 14."
+          }
+        },
+        {
+          "from": "them",
+          "time": "2026-11-14T21:06",
+          "text": "The back cover has the same engraving as yours."
+        }
+      ]
+    },
+    {
+      "id": "len",
+      "name": "Leonard Marsh",
+      "color": "#4A6B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "me",
+          "time": "2026-11-08T08:30",
+          "text": "Len, I'll bring the pocket watch over this morning for a cleaning and oiling."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-08T08:41",
+          "text": "Yes sir, bring it by, I'll take good care of it."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-13T17:05",
+          "text": "The watch is done, sir. Since your party is tomorrow, I'll bring it to your house myself."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-13T17:20",
+          "text": "Thank you. Then stay for the party tomorrow."
+        }
+      ]
+    },
+    {
+      "id": "daniel",
+      "name": "Daniel",
+      "color": "#5B6B7F",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-11-12T19:00",
+          "text": "Dad, I've booked everything. 18:30 Saturday at our house, the restaurant will deliver the feast."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-12T19:12",
+          "text": "Good. Remember to invite Len."
+        }
+      ]
+    },
+    {
+      "id": "hazel",
+      "name": "Aunt Hazel",
+      "color": "#8A5A44",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-11-14T18:10",
+          "text": "Sir, Len brought the watch over. I've put it on the banquet table for you."
+        }
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Take watch for cleaning and oiling",
+      "start": "2026-11-08T09:00",
+      "end": "2026-11-08T09:30",
+      "allDay": false,
+      "location": "Marsh Watch Shop, 12 Linden Street",
+      "note": "Len promised to return it on November 13.",
+      "color": "#4CC38A"
+    },
+    {
+      "id": "e2",
+      "title": "Len returns the watch",
+      "start": "2026-11-13T17:00",
+      "end": "2026-11-13T17:00",
+      "allDay": false,
+      "location": null,
+      "note": "He said he'd bring it to the house tomorrow.",
+      "color": "#F5B83D"
+    },
+    {
+      "id": "e3",
+      "title": "80th birthday celebration",
+      "start": "2026-11-14T18:30",
+      "end": "2026-11-14T22:00",
+      "allDay": false,
+      "location": "Home",
+      "note": "Put Grandma's gift watch on the table.",
+      "color": "#E5484D"
+    }
+  ],
+  "photos": [
+    {
+      "id": "ph1",
+      "fileName": "IMG_0198.HEIC",
+      "takenAt": "2026-11-02T07:30",
+      "location": "Elmsworth",
+      "color": "#3A4A3A",
+      "symbol": "leaf.fill",
+      "caption": "Orchid pot on the porch",
+      "description": "A white moth orchid in a pot on a brick step, early sunlight slanting across it."
+    },
+    {
+      "id": "ph2",
+      "fileName": "IMG_0213.HEIC",
+      "takenAt": "2026-11-07T20:15",
+      "location": "Elmsworth",
+      "color": "#4A3B28",
+      "symbol": "clock.fill",
+      "caption": "Back of the watch before repair",
+      "description": "The back cover of the gold-plated pocket watch, engraved with the letter P and the year 1966, and a small line reading \"Paul – Helen\".",
+      "imageFile": "IMG_0213.jpg"
+    },
+    {
+      "id": "ph3",
+      "fileName": "IMG_0230.HEIC",
+      "takenAt": "2026-11-14T19:00",
+      "location": "Home",
+      "color": "#4A2E2E",
+      "symbol": "birthday.cake.fill",
+      "caption": "Birthday celebration",
+      "description": "The whole family gathered around the banquet table, the watch on the lace cloth in front of Grandpa; Len sits beside him."
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Watch",
+      "modifiedAt": "2026-11-14T21:30",
+      "body": "The one on the banquet table is lighter, the back is smooth, no engraving.\nOnly Len ever opened the watch case.\nOld Goldsmith Jewelers is one of Len's usual places; he often consigns antiques there."
+    }
+  ],
+  "suspects": [
+    {
+      "id": "leonard",
+      "name": "Leonard Marsh",
+      "role": "Watch repairman",
+      "color": "#2E3A33",
+      "symbol": "wrench.and.screwdriver.fill"
+    },
+    {
+      "id": "daniel",
+      "name": "Daniel Hayes",
+      "role": "Son-in-law, organized the party",
+      "color": "#2E3A4A",
+      "symbol": "briefcase.fill"
+    },
+    {
+      "id": "hazel",
+      "name": "Hazel Brooks",
+      "role": "Housekeeper",
+      "color": "#4A3B2E",
+      "symbol": "house.fill"
+    },
+    {
+      "id": "noah",
+      "name": "Noah Whitmore",
+      "role": "Grandchild",
+      "color": "#3D2E4A",
+      "symbol": "graduationcap.fill"
+    }
+  ],
+  "culpritId": "leonard",
+  "ending": {
+    "truth": [
+      "On November 8, Mr. Whitmore took the 1966 wedding-gift pocket watch to Leonard Marsh's shop to be cleaned and oiled.",
+      "Len made a copy identical on the outside but with a smooth back cover, then consigned the real one at Old Goldsmith Jewelers. On the night of the party, Len himself delivered the fake to the house so no one had time to compare.",
+      "Noah's listing and the photo Grandpa took of the back cover on the evening of November 7 were enough to claim the watch back. Old Goldsmith Jewelers returned it the very next morning."
+    ],
+    "wrongVerdictNote": "The real swapper is Leonard Marsh, the watch repairman."
+  }
+}

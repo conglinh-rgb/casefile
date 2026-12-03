@@ -1,0 +1,2074 @@
+{
+  "id": "ebike-repair-shop",
+  "title": "The E-Bike Repair Shop",
+  "language": "en",
+  "voices": {
+    "Brian Keane": {"gender": "male"},
+    "Carl Dixon": {"gender": "male"},
+    "Derek": {"gender": "male"},
+    "Gabe Thornton": {"gender": "male"},
+    "Marnie Sutter": {"gender": "female"},
+    "Mom": {"gender": "female"}
+  },
+  "narrator": {
+    "name": "Laura Thornton",
+    "role": "Gabe Thornton's wife",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "calls",
+      "contact": "Gabe",
+      "attempts": 7,
+      "answered": false,
+      "thoughts": [
+        "10:15 PM. He's probably still counting batteries in the storeroom.",
+        "10:50 PM. It rang and rang. Nobody picked up.",
+        "12:10 AM. I left the porch light on, waiting for the sound of his bike.",
+        "1:30 AM. Still ringing. The phone still has battery.",
+        "5:20 AM. It's not light yet. I keep calling.",
+        "6:35 AM. It's already past the time he promised to deliver the batteries to the customer.",
+        "7:15 AM. I open the shop and call again. The phone rings inside the desk drawer, then goes to voicemail."
+      ],
+      "audioFile": "intro_calls.m4a",
+      "lines": [
+        {
+          "t": 9.0,
+          "speaker": "Voicemail",
+          "text": "Your call is being forwarded to voicemail."
+        },
+        {
+          "t": 12.8,
+          "speaker": "Voicemail",
+          "text": "Please leave a message after the beep."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "At that 7:15 AM call, the phone rang right inside the shop's desk drawer. Gabe's phone was there, but Gabe wasn't."
+    },
+    {
+      "type": "text",
+      "text": "I'm Laura Thornton, Gabe's wife. On the evening of January 20 Gabe texted that he'd recount the batteries in the storeroom and then come home. He never came home that night."
+    },
+    {
+      "type": "text",
+      "text": "The Eastside police concluded that Gabe ran off because a customer accused him of selling bad batteries. I don't believe it: on the morning of January 21 Gabe still had a battery delivery scheduled for a customer at 6:30."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Have the police looked at the phone?",
+          "replies": [
+            "I reported it and showed them the phone. They logged it, but no one has read all of it."
+          ]
+        },
+        {
+          "text": "Is there anything else?",
+          "replies": [
+            "I reported it to the police. They logged it, but no one has read this phone all the way through."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "I sell at the market from morning to night, and I can't read the small text on the phone. I need someone outside the family to read it for me; I'll ask one question at a time."
+    },
+    {
+      "type": "text",
+      "text": "I need the truth, not comfort. If I'm wrong, just say so."
+    },
+    {
+      "type": "text",
+      "text": "Little Tess's bicycle bell still hangs on the shop wall. Gabe told everyone not to take it down."
+    },
+    {
+      "type": "text",
+      "text": "The first task is a small one: open the Photos app and look at the photo of the inside of the shop taken on the evening of January 20."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "The phone is open on the Photos app. The photo inside the shop from the evening of January 20 is the newest photo on the phone.",
+      "prompt": "What time does the wall clock in that photo show?",
+      "accepted": [
+        "20:47",
+        "2047",
+        "20.47",
+        "20 47",
+        "8:47",
+        "8:47 PM",
+        "8:47pm",
+        "8:47 p.m.",
+        "8.47 pm",
+        "8 47 pm",
+        "eight forty-seven",
+        "eight forty seven",
+        "20 hours 47"
+      ],
+      "nearMisses": [
+        {
+          "answer": "20:52",
+          "reply": "That's the time the phone stamped on the photo. Look at the clock hands in the frame."
+        },
+        {
+          "answer": "20:45",
+          "reply": "Close. The minute hand is just past the 45 mark."
+        },
+        {
+          "answer": "20:44",
+          "reply": "Close. The minute hand is just past the 45 mark."
+        },
+        {
+          "answer": "20:43",
+          "reply": "Close. Count the minute marks clockwise from the 12; the minute hand is past the 45 mark."
+        }
+      ],
+      "correctReply": "Correct, the clock in the photo reads 20:47. This time doesn't yet say who was at the shop then.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Check the Photos app, the photo inside the shop from the evening of January 20.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the photo of the shop and zoom in on the top of the frame.",
+          "appId": "photos",
+          "itemId": "p01"
+        },
+        {
+          "level": 3,
+          "text": "The hour hand is near the 9 and the minute hand near the 10. Read the time from those two hands.",
+          "appId": "photos",
+          "itemId": "p01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "You have the time on the shop clock. Gabe's notes mention a separate battery lot in the storeroom.",
+      "prompt": "What code is the new battery lot in the storeroom recorded under?",
+      "accepted": [
+        "LP-26",
+        "LP26",
+        "lp 26",
+        "lot LP-26",
+        "lot LP26",
+        "LP 26"
+      ],
+      "nearMisses": [
+        {
+          "answer": "LP-19",
+          "reply": "That's the old battery lot. Look for the new lot."
+        }
+      ],
+      "correctReply": "Correct, the new battery lot is coded LP-26. This code doesn't yet say how many batteries are left.",
+      "unlocks": {
+        "apps": [
+          "calendar"
+        ],
+        "items": [
+          {
+            "id": "photos.p03",
+            "label": "Photo of the battery delivery vehicle"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Read the notes about counting batteries.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "Open the battery count note from January 20.",
+          "appId": "notes",
+          "itemId": "n2"
+        },
+        {
+          "level": 3,
+          "text": "The code starts with LP and is on the new battery lot line.",
+          "appId": "notes",
+          "itemId": "n2"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "mediaOnly": true,
+      "context": "The calendar shows a battery delivery to Marnie on the morning of January 21. The photo of the delivery vehicle has just appeared in the Photos app.",
+      "prompt": "What is the license plate on the vehicle in that photo?",
+      "accepted": [
+        "6HTV 482",
+        "6HTV482",
+        "6htv-482",
+        "6HTV-482",
+        "plate 6HTV 482",
+        "license plate 6HTV 482"
+      ],
+      "nearMisses": [
+        {
+          "answer": "482",
+          "reply": "You're missing the start of the plate. Read the whole plate."
+        },
+        {
+          "answer": "6HTV 428",
+          "reply": "The last two digits are swapped. Read the plate again."
+        }
+      ],
+      "correctReply": "Correct, the plate in the photo is 6HTV 482. This plate doesn't yet say who drove the vehicle on the evening of January 20.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Check the Photos app, the photo of the battery truck in the yard.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the delivery vehicle photo and zoom in on the lower part of the vehicle.",
+          "appId": "photos",
+          "itemId": "p03"
+        },
+        {
+          "level": 3,
+          "text": "The plate starts with the digit 6, followed by three letters and three digits.",
+          "appId": "photos",
+          "itemId": "p03"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "You have the delivery vehicle's plate. The statement shows two payments Marnie transferred before the delivery date.",
+      "prompt": "What do the two payments Marnie transferred add up to?",
+      "accepted": [
+        "12000",
+        "12,000",
+        "$12,000",
+        "12k",
+        "$12k",
+        "12 grand",
+        "twelve thousand",
+        "12000 dollars",
+        "12,000 dollars",
+        "12000 usd"
+      ],
+      "nearMisses": [
+        {
+          "answer": "$9,000",
+          "reply": "That's the second payment. Add the deposit."
+        },
+        {
+          "answer": "$3,000",
+          "reply": "That's the deposit. Add the second payment."
+        }
+      ],
+      "correctReply": "Correct, the two payments add up to $12,000. This sum doesn't yet say who took the batteries.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Check the bank statement and find the incoming payments from Marnie.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "Marnie's second payment is in the January 17 transaction.",
+          "appId": "bank",
+          "itemId": "t-marnie-2"
+        },
+        {
+          "level": 3,
+          "text": "Take $3,000 plus $9,000.",
+          "appId": "bank",
+          "itemId": "t-marnie-2"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "Marnie's payments are added up. In Voice Memos there's a voicemail from Brian on the evening of January 20.",
+      "prompt": "What time does Brian say he reached the shop gate?",
+      "accepted": [
+        "21:10",
+        "2110",
+        "21.10",
+        "21 10",
+        "9:10",
+        "9:10 PM",
+        "9:10pm",
+        "9:10 p.m.",
+        "9 10 pm",
+        "nine ten",
+        "nine ten pm",
+        "ten past nine",
+        "ten past nine pm",
+        "21 hours 10"
+      ],
+      "nearMisses": [
+        {
+          "answer": "21:00",
+          "reply": "Close. Listen again to the line where Brian gives the time he reached the gate."
+        }
+      ],
+      "correctReply": "Correct, Brian says he reached the shop gate at 21:10. This time doesn't yet say who was in the storeroom.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Listen to the voicemails in Voice Memos.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Open Brian's voicemail from the evening of January 20.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "Brian gives the time he reached the gate in the second line of the voicemail.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "You have the time Brian reached the shop gate. The supplier's email gives the number of LP-26 batteries delivered, and Gabe's note gives the number of batteries counted in the storeroom.",
+      "prompt": "How many batteries are missing from the storeroom?",
+      "accepted": [
+        "23",
+        "23 batteries",
+        "twenty-three",
+        "twenty three"
+      ],
+      "nearMisses": [
+        {
+          "answer": "97",
+          "reply": "That's the number counted. Subtract it from the number delivered."
+        },
+        {
+          "answer": "120",
+          "reply": "That's the number delivered. Subtract the number counted from it."
+        }
+      ],
+      "correctReply": "Correct, the storeroom is 23 batteries short. This shortfall doesn't yet say who took the batteries.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Read the supplier's email and the battery count note.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "The supplier's email gives the number of batteries delivered. The battery count note gives the number counted.",
+          "appId": "mail",
+          "itemId": "m1"
+        },
+        {
+          "level": 3,
+          "text": "Take 120 minus 97.",
+          "appId": "mail",
+          "itemId": "m1"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "The missing battery count is known. The Files app is open; its passcode is built from two pieces already on the phone.",
+      "prompt": "Which badge does the gate log record entering the storeroom at 21:20?",
+      "accepted": [
+        "ST-03",
+        "ST03",
+        "st 03",
+        "ST 03",
+        "badge ST-03"
+      ],
+      "nearMisses": [
+        {
+          "answer": "ST-02",
+          "reply": "That's the badge that left at 20:15. Find the entry at 21:20."
+        },
+        {
+          "answer": "ST-01",
+          "reply": "That badge has no evening entry. Find the entry at 21:20."
+        }
+      ],
+      "correctReply": "Correct, the gate log records badge ST-03 entering the storeroom at 21:20. This badge code doesn't yet say whose badge it is.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p12",
+            "label": "Photo of the shop desk"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Open the Files app. The passcode combines the house number in Mom's message with the birthday in the Calendar.",
+          "appId": "files"
+        },
+        {
+          "level": 2,
+          "text": "Open the storeroom gate log for January 20 in the Files app.",
+          "appId": "files",
+          "itemId": "d1"
+        },
+        {
+          "level": 3,
+          "text": "The 21:20 line records a badge code starting with ST-0.",
+          "appId": "files",
+          "itemId": "d1"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "You have the badge code that entered the storeroom at 21:20. The photo of the shop desk has just appeared in the Photos app.",
+      "prompt": "What object is the ST-03 badge next to in that photo?",
+      "accepted": [
+        "helmet",
+        "a helmet",
+        "green helmet",
+        "green and white helmet",
+        "green-and-white helmet",
+        "safety helmet",
+        "green striped helmet",
+        "green helmet with white stripes",
+        "green and white striped helmet",
+        "striped helmet",
+        "motorcycle helmet",
+        "bike helmet",
+        "hard hat",
+        "green and white hard hat"
+      ],
+      "nearMisses": [
+        {
+          "answer": "notebook",
+          "reply": "The notebook is farther from the badge. Look at the large object right to the left of badge ST-03."
+        },
+        {
+          "answer": "water bottle",
+          "reply": "The water bottle is in the right corner of the photo. Look at the large object right to the left of badge ST-03."
+        },
+        {
+          "answer": "badge ST-01",
+          "reply": "The other badge is above. Look at the large object right to the left of badge ST-03."
+        }
+      ],
+      "correctReply": "Correct, badge ST-03 sits next to a helmet. This item doesn't yet say who wore it on the evening of January 20.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-brian",
+            "label": "Message from Brian"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Check the Photos app, the photo of the shop desk.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the shop desk photo and find badge ST-03.",
+          "appId": "photos",
+          "itemId": "p12"
+        },
+        {
+          "level": 3,
+          "text": "The item you're looking for is headwear, right to the left of badge ST-03.",
+          "appId": "photos",
+          "itemId": "p12"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "mediaOnly": true,
+      "context": "You know the item next to badge ST-03. Brian's conversation has just appeared, with an attached photo.",
+      "prompt": "What time does the clock in the photo Brian sent show?",
+      "accepted": [
+        "20:40",
+        "2040",
+        "20.40",
+        "20 40",
+        "8:40",
+        "8:40 PM",
+        "8:40pm",
+        "8:40 p.m.",
+        "8 40 pm",
+        "eight forty",
+        "twenty to nine",
+        "twenty minutes to nine",
+        "20 hours 40"
+      ],
+      "nearMisses": [
+        {
+          "answer": "20:44",
+          "reply": "That's the time the message was sent. Look at the clock in the photo."
+        },
+        {
+          "answer": "20:47",
+          "reply": "That's the clock in the shop. Look at the clock in the photo Brian sent."
+        }
+      ],
+      "correctReply": "Correct, the clock in Brian's photo reads 20:40. This time doesn't yet say who entered the storeroom.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Storeroom gate video"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Read Brian's conversation in Messages.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Open the attached photo in Brian's conversation.",
+          "appId": "messages",
+          "itemId": "c-brian"
+        },
+        {
+          "level": 3,
+          "text": "The minute hand points exactly at the 8, and the hour hand is near the 9.",
+          "appId": "messages",
+          "itemId": "c-brian"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "mediaOnly": true,
+      "context": "You have the time on the clock in Brian's photo. The storeroom gate video has just appeared in the Photos app.",
+      "prompt": "What is the timestamp when the first person appears in the video?",
+      "accepted": [
+        "21:31",
+        "2131",
+        "21:31:01",
+        "213101",
+        "21.31",
+        "21 31",
+        "9:31 PM",
+        "9:31pm",
+        "9:31 p.m.",
+        "21 hours 31",
+        "nine thirty-one",
+        "nine thirty one"
+      ],
+      "nearMisses": [
+        {
+          "answer": "21:30",
+          "reply": "That's the minute the clip begins. Keep watching until someone steps into frame."
+        },
+        {
+          "answer": "21:20",
+          "reply": "That's the time in the gate log. Look at the timestamp on the video."
+        }
+      ],
+      "correctReply": "Correct, the first person appears at timestamp 21:31. This time doesn't yet say who that person is.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "voiceMemos.r5",
+            "label": "New voicemail"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Watch the storeroom gate video in the Photos app.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the storeroom gate video and watch to the end of the clip.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "The person appears at the seventh second of the clip.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "You have the time the person appears in the video. A new voicemail has just appeared in Voice Memos.",
+      "prompt": "The new voicemail mentions a meeting place for a battery handover. Where is it?",
+      "accepted": [
+        "night market",
+        "the night market",
+        "at the night market",
+        "eastside night market"
+      ],
+      "nearMisses": [
+        {
+          "answer": "shop storeroom",
+          "reply": "The shop storeroom is a different place. Listen again to the handover line in the voicemail."
+        }
+      ],
+      "correctReply": "Correct, the voicemail names the night market as the battery handover spot. This place doesn't yet say whose badge ST-03 is.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p15",
+            "label": "Photo of the staff board"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Listen to the new voicemail in Voice Memos.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Open Derek's voicemail.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        },
+        {
+          "level": 3,
+          "text": "The handover place is mentioned in the third line of the voicemail.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "context": "You have the battery handover spot. The photo of the staff board has just appeared in the Photos app.",
+      "prompt": "Whose name does the staff board list next to badge ST-03?",
+      "accepted": [
+        "Travis",
+        "Travis Lowell",
+        "Lowell",
+        "Mr. Lowell",
+        "Mr. Travis",
+        "Mr. Travis Lowell",
+        "travis l"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Gabe Thornton",
+          "reply": "That's the ST-01 badge line. Find the ST-03 badge line."
+        },
+        {
+          "answer": "Laura Thornton",
+          "reply": "That's the ST-02 badge line. Find the ST-03 badge line."
+        }
+      ],
+      "correctReply": "Correct, the staff board lists badge ST-03 next to the name Travis Lowell. This name closes the chain of facts on the phone.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Check the Photos app, the photo of the staff board.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the staff board photo and find the ST-03 badge line.",
+          "appId": "photos",
+          "itemId": "p15"
+        },
+        {
+          "level": 3,
+          "text": "The ST-03 badge line is in the third row of the board.",
+          "appId": "photos",
+          "itemId": "p15"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Not right. Review the facts on the phone.",
+    "That doesn't match. Try re-reading the item you just opened.",
+    "Not right. The fact you need is still on the phone.",
+    "That doesn't match. Check the times and numbers on the phone again."
+  ],
+  "finalePrompt": "The phone has given up enough facts. Based on those facts, who took the shop's batteries?",
+  "phone": {
+    "ownerName": "Gabe Thornton",
+    "clock": "08:15",
+    "today": "2026-01-25",
+    "wallpaperColor": "#3B4A5C",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#4A6B8A",
+        "symbol": "bicycle",
+        "caption": "Little Tess's bicycle",
+        "imageFile": "p04.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 1,
+        "markedDays": [
+          12,
+          20,
+          21,
+          25
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Messages",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "No messages",
+        "placeholderCaption": "Gabe's messages",
+        "badgeCount": 2
+      },
+      {
+        "id": "photos",
+        "name": "Photos",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "No photos",
+        "placeholderCaption": "Photos on the phone",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notes",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "No notes",
+        "placeholderCaption": "Gabe's notes",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Voice Memos",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "No recordings",
+        "placeholderCaption": "Recordings and voicemail",
+        "badgeCount": 0
+      },
+      {
+        "id": "bank",
+        "name": "Bank",
+        "symbol": "building.columns.fill",
+        "color": "#007AFF",
+        "unlockedAtStart": false,
+        "emptyMessage": "No transactions",
+        "placeholderCaption": "Gabe's statement",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "Mail",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "No mail",
+        "placeholderCaption": "Gabe's mail",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "Calendar",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": false,
+        "emptyMessage": "No events",
+        "placeholderCaption": "Gabe's calendar",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "Files",
+        "symbol": "folder.fill",
+        "color": "#8E8E93",
+        "unlockedAtStart": false,
+        "emptyMessage": "No files",
+        "placeholderCaption": "Passcode-protected files",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-mom",
+      "name": "Mom",
+      "color": "#C97B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-01-14T07:12",
+          "text": "Gabe, I'm at number 18 Larkspur Street. Come have a meal with me when you have time."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-14T07:20",
+          "text": "Yes, Mom. I'll come by this weekend. I've hung Tess's bicycle bell up at the shop."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-20T18:02",
+          "text": "I have 10 pills left. Remember to buy more for me."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-20T18:09",
+          "text": "Yes, I'll buy it tomorrow. Make sure you take your 2 pills every day, Mom."
+        }
+      ]
+    },
+    {
+      "id": "c-laura",
+      "name": "Wife Laura",
+      "color": "#5A7BC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-01-19T20:14",
+          "text": "Tomorrow I'll be selling at the market all day. I'll be home late tonight."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-19T20:20",
+          "text": "OK. I'll be at the shop until evening. I left your dinner in the fridge."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-20T19:31",
+          "text": "I'm home. Have you eaten?"
+        },
+        {
+          "from": "me",
+          "time": "2026-01-20T19:40",
+          "text": "I've eaten. I'll recount the batteries in the storeroom and then come home."
+        }
+      ]
+    },
+    {
+      "id": "c-carl",
+      "name": "Carl Dixon",
+      "color": "#C95A7B",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-01-19T18:40",
+          "text": "Gabe, the battery you replaced for me runs very weak. The bike dies halfway down the road."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-19T18:52",
+          "text": "Bring the bike by the shop and I'll check it again for you."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-19T18:55",
+          "text": "I'm warning you now: if this isn't fixed I'll report you to the police."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-19T19:03",
+          "text": "Just bring the bike over. I'll check it in front of you."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-20T19:50",
+          "text": "I was at the shop earlier and you hadn't finished checking. I'll stop by again tomorrow."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-20T19:57",
+          "text": "Come by tomorrow and I'll check it thoroughly for you."
+        }
+      ]
+    },
+    {
+      "id": "c-travis",
+      "name": "Travis Lowell",
+      "color": "#7BC95A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-01-17T09:15",
+          "text": "I'll take care of the vehicle for this battery delivery. Don't worry."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-17T09:22",
+          "text": "OK. Deliver the batteries to Marnie at 6:30 on the morning of January 21."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-20T19:00",
+          "text": "6:30 tomorrow, delivery to Marnie, I'll handle the vehicle. You get some rest early."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-20T19:06",
+          "text": "OK. Remember to check the battery crate before you leave."
+        }
+      ]
+    },
+    {
+      "id": "c-marnie",
+      "name": "Marnie Sutter",
+      "color": "#B45AC9",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-01-13T09:02",
+          "text": "I've transferred the deposit. The order is 30 new batteries."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-13T09:10",
+          "text": "Received. The price is $600 each, $18,000 total."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-17T14:20",
+          "text": "I've transferred more. I'll pay the rest on delivery."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-20T20:05",
+          "text": "Tomorrow morning at 6:30 I'll receive the batteries at the grocery shop. Please deliver on time."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-20T20:12",
+          "text": "OK, the vehicle will reach you at 6:30."
+        }
+      ]
+    },
+    {
+      "id": "c-group",
+      "name": "Thornton's E-Bike Repair",
+      "color": "#5AC9B4",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-01-15T08:00",
+          "text": "Travis: The new batteries are in, Gabe. I've stacked them in the storeroom."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-15T08:05",
+          "text": "OK. Please recount them for me."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-16T16:30",
+          "text": "Brian: I finished delivering batteries to the retail customers this afternoon."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-19T17:45",
+          "text": "Travis: The battery delivery schedule is a bit packed this week. Hang in there, everyone."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-19T17:50",
+          "text": "OK. If anyone's tired, tell me early."
+        }
+      ]
+    },
+    {
+      "id": "c-brian",
+      "name": "Brian Keane",
+      "color": "#C9A65A",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-01-17T15:40",
+          "text": "Gabe, I've finished loading the batteries onto the vehicle."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-17T15:47",
+          "text": "OK. Drive slowly."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-20T20:44",
+          "text": "I saw Carl at the bus depot tonight. Here's a photo I took.",
+          "imageFile": "chat01.jpg"
+        }
+      ],
+      "availableAfterQuestion": 8
+    }
+  ],
+  "photos": [
+    {
+      "id": "p15",
+      "fileName": "IMG_5201.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2026-01-10T09:00",
+      "location": "Shop desk",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Board hanging in the shop",
+      "description": "The shop staff board has three lines: Gabe Thornton ST-01, Laura Thornton ST-02, Travis Lowell ST-03.",
+      "availableAfterQuestion": 11
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_5210.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2026-01-12T08:25",
+      "location": "Shop desk",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Battery delivery paperwork",
+      "description": "The battery delivery receipt shows date January 12, 2026, delivered by Walt Brennan, received by Gabe Thornton, goods received in full."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_5230.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2026-01-14T19:15",
+      "location": "Gabe's home",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Dinner",
+      "description": "A family meal with five dishes on round plates."
+    },
+    {
+      "id": "p18",
+      "fileName": "IMG_5222.HEIC",
+      "imageFile": "p18.jpg",
+      "takenAt": "2026-01-14T08:30",
+      "location": "Shop desk",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Repair job log",
+      "description": "The repair log says bikes are received from 7 AM, returned before 6 PM, bikes awaiting batteries go in zone B, and the frame number is recorded when a bike is received."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_5241.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2026-01-15T06:50",
+      "location": "Market",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Morning market",
+      "description": "The morning market with canopy-covered stalls and bicycles on display."
+    },
+    {
+      "id": "p17",
+      "fileName": "IMG_5255.HEIC",
+      "imageFile": "p17.jpg",
+      "takenAt": "2026-01-15T17:45",
+      "location": "Riverside dock",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Riverside dock in the afternoon",
+      "description": "Wooden boats on the river in the afternoon, a quiet riverside dock."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_5263.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2026-01-16T09:12",
+      "location": "Shop storeroom",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Battery crates in the storeroom",
+      "description": "Six e-bike battery crates stacked up, each printed with 48V."
+    },
+    {
+      "id": "p16",
+      "fileName": "IMG_5270.HEIC",
+      "imageFile": "p16.jpg",
+      "takenAt": "2026-01-16T12:10",
+      "location": "Shop yard",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Cat in the shop yard",
+      "description": "A cat lying next to a battery in the shop yard."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_5288.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2026-01-17T17:30",
+      "location": "Shop yard",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Vehicle in the shop yard",
+      "description": "A scooter in the shop yard, with a green-and-white-striped helmet on the seat."
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_5280.HEIC",
+      "imageFile": "p11.jpg",
+      "takenAt": "2026-01-17T15:40",
+      "location": "In front of the shop",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Rain on the street",
+      "description": "Rain falling on the street in front of the shop, an e-bike parked nearby."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_5295.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2026-01-18T07:05",
+      "location": "Gabe's home",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Little Tess's bicycle",
+      "description": "Little Tess's bicycle with a small yellow bell on the handlebars."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_5302.HEIC",
+      "imageFile": "p13.jpg",
+      "takenAt": "2026-01-18T11:30",
+      "location": "Shop storeroom",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Battery in the storeroom",
+      "description": "A close-up of a 48V e-bike battery in the storeroom."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_5310.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2026-01-19T07:20",
+      "location": "In front of the shop",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Shop front",
+      "description": "The front of the e-bike repair shop with its sign and an e-bike out front."
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_5318.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2026-01-19T13:05",
+      "location": "Shop desk",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Battery meter display",
+      "description": "The battery voltage meter reads 48.2V."
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_5325.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2026-01-19T16:45",
+      "location": "Shop storeroom",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Storeroom shelf",
+      "description": "A storeroom shelf with batteries arranged on three levels."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_5333.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2026-01-20T16:40",
+      "location": "Shop yard",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Battery truck in the yard",
+      "description": "A small truck loaded with batteries in the shop yard, plate 6HTV 482.",
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_5340.HEIC",
+      "imageFile": "p12.jpg",
+      "takenAt": "2026-01-20T18:20",
+      "location": "Shop desk",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Shop desk",
+      "description": "The shop desk has three staff badges ST-01, ST-02, ST-03, a notebook, a water bottle, and a green-and-white-striped helmet right to the left of badge ST-03.",
+      "availableAfterQuestion": 7
+    },
+    {
+      "id": "p01",
+      "fileName": "IMG_5347.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-01-20T20:52",
+      "location": "Inside the shop",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Inside the shop in the evening",
+      "description": "The shop in the evening with batteries on the shelves, the wall clock reading 20:47, and a small bicycle bell hanging on the wall."
+    }
+  ],
+  "videos": [
+    {
+      "id": "v02",
+      "fileName": "VID_2020.MOV",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2026-01-17T15:00",
+      "durationSec": 8,
+      "location": "Shop yard",
+      "caption": "Shop yard camera",
+      "description": "Daytime shop yard camera records a person loading batteries onto a small truck, timestamp 01/17/2026 15:00."
+    },
+    {
+      "id": "v01",
+      "fileName": "VID_2031.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2026-01-20T21:30",
+      "durationSec": 8,
+      "location": "Storeroom gate",
+      "caption": "Storeroom gate camera",
+      "description": "Nighttime storeroom gate camera. The first frame shows only the storeroom gate and the batteries. At timestamp 21:31:01, a person wearing a green-and-white-striped helmet steps out carrying a battery.",
+      "availableAfterQuestion": 9
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Things to remember",
+      "modifiedAt": "2026-01-10T08:00",
+      "body": "Files app passcode: Mom's house number, then Tess's birthday.\nReceive bikes from 7 AM.\nTess's bicycle bell hangs on the shop wall."
+    },
+    {
+      "id": "n2",
+      "title": "Battery count January 20",
+      "modifiedAt": "2026-01-20T21:05",
+      "body": "New battery stock: lot LP-26 counted 97 units.\nOld battery stock: lot LP-19 counted 45 units.\nFinished counting at 21:05."
+    },
+    {
+      "id": "n3",
+      "title": "Old batteries",
+      "modifiedAt": "2026-01-16T09:30",
+      "body": "Old batteries awaiting exchange: 45 units, 9 lb each.\n405 lb in total.\nStacked in the storeroom, near the door."
+    },
+    {
+      "id": "n4",
+      "title": "Orders",
+      "modifiedAt": "2026-01-19T10:00",
+      "body": "Marnie: 30 batteries, delivery morning of January 21.\nRetail customer: 8 batteries, delivery January 23.\nGrocery shop: asked for a price on 10 units, not finalized."
+    },
+    {
+      "id": "n5",
+      "title": "Mom's medicine",
+      "modifiedAt": "2026-01-11T09:00",
+      "body": "Bought a box of 30 pills on January 11.\nMom takes 2 pills a day.\nThey run out on January 25."
+    },
+    {
+      "id": "n6",
+      "title": "Battery delivery prep",
+      "modifiedAt": "2026-01-20T17:00",
+      "body": "The shop vehicle is used for delivering batteries to Marnie.\nCheck the battery crate before leaving.\nLine the bottom of the crate with foam.\nBring spare tie-down straps."
+    },
+    {
+      "id": "n7",
+      "title": "Work schedule",
+      "modifiedAt": "2026-01-13T08:00",
+      "body": "Travis: repair bikes and handle the battery delivery vehicle.\nBrian: deliver batteries per trip.\nLaura: sales and keeping the books."
+    },
+    {
+      "id": "n8",
+      "title": "Household chores",
+      "modifiedAt": "2026-01-15T20:00",
+      "body": "Tess has drawing class Saturday afternoon.\nBuy more rice for Mom.\nTess's bicycle bell stays on the shop wall."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Walt Brennan",
+      "address": "walt@voltlinesupply.example",
+      "to": "Gabe Thornton",
+      "subject": "Delivery receipt for battery lot LP-26",
+      "time": "2026-01-12T08:40",
+      "unread": false,
+      "body": "Dear Gabe,\nThis morning I delivered 120 batteries from lot LP-26.\nTotal $51,000. You already transferred a $15,000 deposit.\nI've received the remainder in full.\nWalt. Phone (555) 017-1542.",
+      "attachments": [
+        {
+          "name": "battery-receipt.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "from": "Marnie Sutter",
+      "address": "marnie@sutterscorner.example",
+      "to": "Gabe Thornton",
+      "subject": "Order confirmation for 30 batteries",
+      "time": "2026-01-13T10:15",
+      "unread": false,
+      "body": "Gabe,\nI confirm the order for 30 batteries at $600 each.\nTotal $18,000. I'll pay in two installments.\nMarnie.",
+      "attachments": []
+    },
+    {
+      "id": "m3",
+      "from": "Calder Federal",
+      "address": "notices@calderfederal.example",
+      "to": "Gabe Thornton",
+      "subject": "Savings interest rate notice",
+      "time": "2026-01-15T09:00",
+      "unread": false,
+      "body": "Dear customer,\nCalder Federal announces its 6-month term savings interest rate.\nDetails are available at the service counter.",
+      "attachments": []
+    },
+    {
+      "id": "m4",
+      "from": "Ron Beckett",
+      "address": "ron@eastsideproperties.example",
+      "to": "Gabe Thornton",
+      "subject": "Q1 premises rent",
+      "time": "2026-01-14T08:00",
+      "unread": false,
+      "body": "Dear Gabe,\nThe Q1 premises rent is $6,000.\nPlease transfer it to me this week.\nRon.",
+      "attachments": []
+    },
+    {
+      "id": "m5",
+      "from": "Walt Brennan",
+      "address": "walt@voltlinesupply.example",
+      "to": "Gabe Thornton",
+      "subject": "Winter battery price list",
+      "time": "2026-01-19T07:30",
+      "unread": false,
+      "body": "Dear Gabe,\nI'm sending the winter battery price list.\nThe new lot's price stays the same until the end of the month.\nWalt.",
+      "attachments": []
+    },
+    {
+      "id": "m6",
+      "from": "Greenfield Grocery",
+      "address": "info@greenfieldgrocery.example",
+      "to": "Gabe Thornton",
+      "subject": "Winter battery price inquiry",
+      "time": "2026-01-20T10:00",
+      "unread": true,
+      "body": "Hello bike shop,\nThe grocery shop is asking for a price on 10 batteries for winter.\nPlease send us a quote.\nGrocery shop owner.",
+      "attachments": []
+    }
+  ],
+  "bank": {
+    "bankName": "Calder Federal",
+    "accountName": "Gabe Thornton",
+    "accountNumber": "7154",
+    "balance": 21220,
+    "transactions": [
+      {
+        "id": "t-spare",
+        "direction": "out",
+        "counterparty": "Battery dealer",
+        "memo": "SPARE BATTERY PURCHASE",
+        "amount": 5500,
+        "date": "2026-01-20",
+        "status": "declined"
+      },
+      {
+        "id": "t-fuel",
+        "direction": "out",
+        "counterparty": "Ridgeway Gas Station",
+        "memo": "FUEL FOR BATTERY DELIVERY VEHICLE",
+        "amount": 60,
+        "date": "2026-01-20",
+        "status": "completed"
+      },
+      {
+        "id": "t-water",
+        "direction": "out",
+        "counterparty": "Kestrel City Water",
+        "memo": "WATER BILL",
+        "amount": 85,
+        "date": "2026-01-19",
+        "status": "completed"
+      },
+      {
+        "id": "t-retail-2",
+        "direction": "in",
+        "counterparty": "Walk-in customer",
+        "memo": "RETAIL BIKE REPAIR",
+        "amount": 325,
+        "date": "2026-01-19",
+        "status": "completed"
+      },
+      {
+        "id": "t-parts",
+        "direction": "out",
+        "counterparty": "Eastside Parts Supply",
+        "memo": "PARTS PURCHASE",
+        "amount": 3800,
+        "date": "2026-01-17",
+        "status": "completed"
+      },
+      {
+        "id": "t-marnie-2",
+        "direction": "in",
+        "counterparty": "Marnie Sutter",
+        "memo": "ADDITIONAL TRANSFER 30 BATTERIES",
+        "amount": 9000,
+        "date": "2026-01-17",
+        "status": "completed"
+      },
+      {
+        "id": "t-retail-1",
+        "direction": "in",
+        "counterparty": "Walk-in customer",
+        "memo": "RETAIL BATTERY SALE",
+        "amount": 2400,
+        "date": "2026-01-16",
+        "status": "completed"
+      },
+      {
+        "id": "t-rent",
+        "direction": "out",
+        "counterparty": "Ron Beckett",
+        "memo": "Q1 PREMISES RENT",
+        "amount": 6000,
+        "date": "2026-01-15",
+        "status": "completed"
+      },
+      {
+        "id": "t-vehicle",
+        "direction": "out",
+        "counterparty": "Brian Keane",
+        "memo": "BATTERY DELIVERY VEHICLE FEE",
+        "amount": 280,
+        "date": "2026-01-15",
+        "status": "completed"
+      },
+      {
+        "id": "t-salary",
+        "direction": "out",
+        "counterparty": "Travis Lowell",
+        "memo": "DECEMBER SALARY",
+        "amount": 2850,
+        "date": "2026-01-14",
+        "status": "completed"
+      },
+      {
+        "id": "t-battery-2",
+        "direction": "out",
+        "counterparty": "Walt Brennan",
+        "memo": "LP26 BATTERY FINAL PAYMENT",
+        "amount": 36000,
+        "date": "2026-01-13",
+        "status": "completed"
+      },
+      {
+        "id": "t-marnie-1",
+        "direction": "in",
+        "counterparty": "Marnie Sutter",
+        "memo": "DEPOSIT 30 BATTERIES",
+        "amount": 3000,
+        "date": "2026-01-13",
+        "status": "completed"
+      },
+      {
+        "id": "t-battery-dep",
+        "direction": "out",
+        "counterparty": "Walt Brennan",
+        "memo": "DEPOSIT BATTERY LP26",
+        "amount": 15000,
+        "date": "2026-01-11",
+        "status": "completed"
+      },
+      {
+        "id": "t-medicine",
+        "direction": "out",
+        "counterparty": "Larkin Pharmacy",
+        "memo": "MEDICINE FOR MOM",
+        "amount": 42,
+        "date": "2026-01-11",
+        "status": "completed"
+      },
+      {
+        "id": "t-electric",
+        "direction": "out",
+        "counterparty": "Kestrel City Power",
+        "memo": "DECEMBER ELECTRICITY BILL",
+        "amount": 215,
+        "date": "2026-01-10",
+        "status": "completed"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Buy medicine for Mom",
+      "start": "2026-01-11T09:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2026-01-11T09:30",
+      "location": "Larkin Pharmacy",
+      "note": "Box of 30 pills"
+    },
+    {
+      "id": "e2",
+      "title": "Receive new batteries",
+      "start": "2026-01-12T08:20",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2026-01-12T09:00",
+      "location": "Bike shop",
+      "note": "Delivered by Walt Brennan"
+    },
+    {
+      "id": "e3",
+      "title": "Pay staff salaries",
+      "start": "2026-01-14T10:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2026-01-14T10:30",
+      "location": "Shop desk"
+    },
+    {
+      "id": "e4",
+      "title": "Receive parts",
+      "start": "2026-01-17T09:12",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2026-01-17T10:00",
+      "location": "Shop storeroom"
+    },
+    {
+      "id": "e5",
+      "title": "Battery delivery to Marnie, batch 1",
+      "start": "2026-01-17T15:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2026-01-17T16:00",
+      "location": "Marnie's grocery shop"
+    },
+    {
+      "id": "e6",
+      "title": "Parts market run",
+      "start": "2026-01-19T06:30",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2026-01-19T08:00",
+      "location": "Eastside Market"
+    },
+    {
+      "id": "e7",
+      "title": "Video call with Marnie",
+      "start": "2026-01-20T20:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2026-01-20T20:15",
+      "location": "Inside the shop",
+      "note": "Finalize battery delivery time"
+    },
+    {
+      "id": "e8",
+      "title": "Battery delivery to Marnie",
+      "start": "2026-01-21T06:30",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2026-01-21T07:30",
+      "location": "Marnie's grocery shop",
+      "note": "30 batteries"
+    },
+    {
+      "id": "e9",
+      "title": "Mom's medicine runs out",
+      "start": "2026-01-25",
+      "allDay": true,
+      "color": "#4A6B8A",
+      "location": "Mom's house",
+      "note": "Box of 30 pills lasts until today"
+    },
+    {
+      "id": "e10",
+      "title": "E-bike fair",
+      "start": "2026-01-28T08:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2026-01-28T11:00",
+      "location": "Fair center"
+    },
+    {
+      "id": "e11",
+      "title": "Take Tess to school",
+      "start": "2026-01-20T07:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2026-01-20T07:15",
+      "location": "Tess's school"
+    },
+    {
+      "id": "e12",
+      "title": "Little Tess's birthday",
+      "start": "2026-09-09",
+      "allDay": true,
+      "color": "#4A6B8A",
+      "location": "Gabe's home",
+      "note": "Tess turns 9"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r6",
+      "kind": "voicemail",
+      "recordedAt": "2026-01-17T07:40",
+      "durationSec": 16,
+      "audioFile": "r6.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Mom",
+          "text": "Gabe, it's Mom."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Mom",
+          "text": "My medicine is almost out."
+        },
+        {
+          "t": 4.0,
+          "speaker": "Mom",
+          "text": "Remember to buy more for me."
+        },
+        {
+          "t": 5.7,
+          "speaker": "Mom",
+          "text": "Tess's bicycle runs well now."
+        },
+        {
+          "t": 7.7,
+          "speaker": "Mom",
+          "text": "I left the bike near the window."
+        },
+        {
+          "t": 9.5,
+          "speaker": "Mom",
+          "text": "Come by for a meal with me this weekend."
+        },
+        {
+          "t": 11.5,
+          "speaker": "Mom",
+          "text": "I'm making chicken noodle soup."
+        },
+        {
+          "t": 12.9,
+          "speaker": "Mom",
+          "text": "Remember to bring little Tess along."
+        }
+      ],
+      "caller": "Mom"
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "recordedAt": "2026-01-17T16:05",
+      "durationSec": 23,
+      "audioFile": "r4.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Marnie Sutter",
+          "text": "Gabe, it's Marnie."
+        },
+        {
+          "t": 3.2,
+          "speaker": "Marnie Sutter",
+          "text": "I confirm the order for thirty batteries."
+        },
+        {
+          "t": 6.4,
+          "speaker": "Marnie Sutter",
+          "text": "I've transferred more money."
+        },
+        {
+          "t": 9.1,
+          "speaker": "Marnie Sutter",
+          "text": "I'll pay the rest when the batteries are delivered."
+        },
+        {
+          "t": 12.1,
+          "speaker": "Marnie Sutter",
+          "text": "My shop opens at six in the morning."
+        },
+        {
+          "t": 14.8,
+          "speaker": "Marnie Sutter",
+          "text": "Please deliver the batteries early."
+        },
+        {
+          "t": 17.2,
+          "speaker": "Marnie Sutter",
+          "text": "My customers are asking about winter batteries a lot."
+        },
+        {
+          "t": 20.0,
+          "speaker": "Marnie Sutter",
+          "text": "Thank you so much."
+        }
+      ],
+      "caller": "Marnie Sutter"
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "recordedAt": "2026-01-19T20:15",
+      "durationSec": 16,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Carl Dixon",
+          "text": "Gabe, it's Carl."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Carl Dixon",
+          "text": "The battery you replaced for me is very weak."
+        },
+        {
+          "t": 3.9,
+          "speaker": "Carl Dixon",
+          "text": "The bike dies halfway down the road."
+        },
+        {
+          "t": 5.6,
+          "speaker": "Carl Dixon",
+          "text": "Tomorrow I'll bring the bike to the shop."
+        },
+        {
+          "t": 7.1,
+          "speaker": "Carl Dixon",
+          "text": "Check it in front of me."
+        },
+        {
+          "t": 8.6,
+          "speaker": "Carl Dixon",
+          "text": "If it's not fixed, I'll report you to the police."
+        },
+        {
+          "t": 10.3,
+          "speaker": "Carl Dixon",
+          "text": "I'm just telling you now."
+        },
+        {
+          "t": 11.8,
+          "speaker": "Carl Dixon",
+          "text": "Call me back."
+        },
+        {
+          "t": 13.3,
+          "speaker": "Carl Dixon",
+          "text": "I'm waiting for your answer."
+        }
+      ],
+      "caller": "Carl Dixon"
+    },
+    {
+      "id": "r1",
+      "kind": "memo",
+      "recordedAt": "2026-01-20T20:30",
+      "durationSec": 22,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.3,
+          "speaker": "Gabe Thornton",
+          "text": "Finished checking the bikes awaiting batteries at seven in the evening."
+        },
+        {
+          "t": 3.8,
+          "speaker": "Gabe Thornton",
+          "text": "Tess's bicycle bell hangs on the shop wall."
+        },
+        {
+          "t": 6.9,
+          "speaker": "Gabe Thornton",
+          "text": "Deliver the batteries to Marnie at six thirty tomorrow."
+        },
+        {
+          "t": 10.0,
+          "speaker": "Gabe Thornton",
+          "text": "The battery crate is lined with foam."
+        },
+        {
+          "t": 12.4,
+          "speaker": "Gabe Thornton",
+          "text": "Bikes awaiting batteries go in zone B."
+        },
+        {
+          "t": 15.2,
+          "speaker": "Gabe Thornton",
+          "text": "Buy more medicine for Mom tomorrow."
+        },
+        {
+          "t": 18.0,
+          "speaker": "Gabe Thornton",
+          "text": "Remember to lock the storeroom gate before leaving."
+        }
+      ],
+      "title": "Shop tasks, evening of January 20"
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "recordedAt": "2026-01-20T21:11",
+      "durationSec": 16,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Brian Keane",
+          "text": "Gabe, it's Brian."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Brian Keane",
+          "text": "I reached the shop gate at nine ten in the evening."
+        },
+        {
+          "t": 4.2,
+          "speaker": "Brian Keane",
+          "text": "The gate was locked from outside, and nobody answered when I called."
+        },
+        {
+          "t": 6.2,
+          "speaker": "Brian Keane",
+          "text": "I'm heading out first; I'll drop by early tomorrow."
+        },
+        {
+          "t": 7.9,
+          "speaker": "Brian Keane",
+          "text": "I left the vehicle outside the gate for a while."
+        },
+        {
+          "t": 9.5,
+          "speaker": "Brian Keane",
+          "text": "The storeroom was pitch dark, nobody in sight."
+        },
+        {
+          "t": 11.5,
+          "speaker": "Brian Keane",
+          "text": "I'll come by the shop at five tomorrow."
+        },
+        {
+          "t": 13.0,
+          "speaker": "Brian Keane",
+          "text": "If you get this, please call me back."
+        }
+      ],
+      "caller": "Brian Keane"
+    },
+    {
+      "id": "r5",
+      "kind": "voicemail",
+      "recordedAt": "2026-01-22T09:30",
+      "durationSec": 15,
+      "audioFile": "r5.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Derek",
+          "text": "Gabe, it's Derek."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Derek",
+          "text": "Travis offered me some new batteries."
+        },
+        {
+          "t": 3.9,
+          "speaker": "Derek",
+          "text": "Travis arranged to deliver at the night market tomorrow evening."
+        },
+        {
+          "t": 5.8,
+          "speaker": "Derek",
+          "text": "I'm calling to double-check."
+        },
+        {
+          "t": 7.4,
+          "speaker": "Derek",
+          "text": "I'm buying batteries to sell for winter."
+        },
+        {
+          "t": 8.9,
+          "speaker": "Derek",
+          "text": "Travis's price is cheaper than the shop's."
+        },
+        {
+          "t": 10.8,
+          "speaker": "Derek",
+          "text": "It seemed odd, so I'm calling to ask you."
+        },
+        {
+          "t": 12.5,
+          "speaker": "Derek",
+          "text": "Please call me back."
+        }
+      ],
+      "caller": "Derek",
+      "availableAfterQuestion": 10
+    }
+  ],
+  "files": {
+    "passcode": "1809",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "Storeroom gate log Jan 20.pdf",
+        "type": "pdf",
+        "date": "2026-01-20",
+        "size": "84 KB",
+        "textBody": "STOREROOM GATE LOG — January 20, 2026\n20:15  ST-02  out\n21:20  ST-03  in\n22:05  ST-03  out",
+        "description": "Log of entry and exit times for staff badges on January 20."
+      },
+      {
+        "id": "d2",
+        "name": "Battery receipt Jan 12.pdf",
+        "type": "pdf",
+        "date": "2026-01-12",
+        "size": "96 KB",
+        "textBody": "BATTERY DELIVERY RECEIPT\nDelivery date: January 12, 2026\nBattery lot: LP-26\nUnits: 120\nTotal: $51,000\nDelivered by: Walt Brennan\nReceived by: Gabe Thornton",
+        "description": "Battery delivery receipt for January 12."
+      },
+      {
+        "id": "d3",
+        "name": "Premises lease contract.pdf",
+        "type": "pdf",
+        "date": "2025-12-20",
+        "size": "120 KB",
+        "textBody": "PREMISES LEASE CONTRACT\nLessor: Ron Beckett\nLessee: Gabe Thornton\nRent: $6,000 per quarter\nTerm: 12 months",
+        "description": "The shop's premises lease contract."
+      },
+      {
+        "id": "d4",
+        "name": "Winter battery price list.txt",
+        "type": "text",
+        "date": "2026-01-19",
+        "size": "12 KB",
+        "textBody": "WINTER BATTERY PRICE LIST\nNew 48V battery: $600 each\nOld 48V battery exchange: $225 each\nPrices unchanged until the end of January.",
+        "description": "The shop's winter battery price list."
+      },
+      {
+        "id": "d5",
+        "name": "Warranty book.txt",
+        "type": "text",
+        "date": "2026-01-18",
+        "size": "9 KB",
+        "textBody": "WARRANTY BOOK\nNew batteries carry a 12-month warranty.\nRecord the frame number when receiving a warranty bike.\nBikes awaiting warranty service go in zone B.",
+        "description": "The shop's warranty policy book."
+      }
+    ]
+  },
+  "suspects": [
+    {
+      "id": "travis",
+      "name": "Travis Lowell",
+      "role": "Shop assistant mechanic",
+      "color": "#7BC95A",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "carl",
+      "name": "Carl Dixon",
+      "role": "Complaining customer",
+      "color": "#C95A7B",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "marnie",
+      "name": "Marnie Sutter",
+      "role": "Battery buyer",
+      "color": "#B45AC9",
+      "symbol": "bag.fill"
+    },
+    {
+      "id": "brian",
+      "name": "Brian Keane",
+      "role": "Battery delivery driver",
+      "color": "#C9A65A",
+      "symbol": "car.fill"
+    }
+  ],
+  "culpritId": "travis",
+  "ending": {
+    "truth": [
+      "On January 12, the shop received 120 batteries from lot LP-26, recorded in the receipt in the Files app and in the supplier's email. Over the following weeks, Travis swapped the new batteries for weakened old ones, selling the new ones privately off the books.",
+      "On the evening of January 20, Gabe took a photo inside the shop when the wall clock read 20:47 and noted a count of 97 new batteries in the storeroom, 23 short of the 120 delivered. Gabe left the shop for the supplier's warehouse to reconcile the battery count and forgot his phone in the shop desk drawer.",
+      "On the night of January 20, the gate log records badge ST-03 entering the storeroom at 21:20 and leaving at 22:05. The storeroom gate camera recorded a person in a green-and-white-striped helmet carrying out a battery at timestamp 21:31, and the shop desk photo shows badge ST-03 lying next to that helmet.",
+      "Carl left the shop early on the evening of January 20; the photo Brian sent shows the bus depot clock at 20:40. Marnie had paid the full $12,000 deposit and video-called Gabe at 20:00 on the evening of January 20, while Brian reached the shop gate at 21:10 and found it locked from outside.",
+      "The staff board lists badge ST-03 next to the name Travis Lowell, and Derek's voicemail shows Travis offering batteries off the books, arranging delivery at the night market. Gabe made it home safely on the morning of January 25.",
+      "Thank you for reading this phone all the way through. Little Tess's bicycle bell still hangs on the shop wall, and this morning Gabe once again wiped the bell before opening up."
+    ],
+    "wrongVerdictNote": "Wrong person. Compare the storeroom gate log with the staff board again, and compare the time on the clock in the photo Brian sent with the badge's entry time."
+  }
+}

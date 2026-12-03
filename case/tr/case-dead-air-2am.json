@@ -1,0 +1,1827 @@
+{
+  "id": "dead-air-2am",
+  "title": "Saat 2'de Sessizlik",
+  "language": "tr",
+  "voices": {
+    "Arayan": {
+      "gender": "male",
+      "pitch": 0.7,
+      "rate": 0.9
+    },
+    "Diane": {
+      "gender": "female"
+    },
+    "Hannah": {
+      "gender": "female"
+    },
+    "Helen": {
+      "gender": "female"
+    },
+    "Jingle": {
+      "rate": 1.1
+    },
+    "Kelsey": {
+      "gender": "female"
+    },
+    "Marcus": {
+      "gender": "male"
+    },
+    "Ses efekti": {
+      "mute": true
+    }
+  },
+  "narrator": {
+    "name": "Hannah Doyle",
+    "role": "Ses teknisyeni",
+    "avatarSymbol": "waveform"
+  },
+  "intro": [
+    {
+      "type": "news",
+      "channel": "Glenmoor 7 Haber",
+      "headline": "Radyo sunucusu canlı yayında yere yığıldı",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "durationSec": 8,
+      "lines": [
+        {
+          "t": 0.5,
+          "speaker": "Spiker",
+          "text": "Radyo sunucusu Marcus Bell, bu sabah saat 02.07'de canlı yayında yere yığıldı."
+        },
+        {
+          "t": 4.5,
+          "speaker": "Spiker",
+          "text": "Dinleyiciler bir fincanın kırılma sesini, ardından sessizliği duydu. Polis, kahvenin zehirlenmiş olabileceğini söylüyor."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "27-28 Şubat gecesi. Riverbend 97.5 FM, A Stüdyosu. Dokuz saat boyunca kimse odada kimlerin bulunduğunu söyleyemedi."
+    },
+    {
+      "type": "calls",
+      "contact": "Glenmoor General Hospital, Yoğun Bakım hemşire istasyonu",
+      "attempts": 2,
+      "answered": true,
+      "answeredBy": "Hemşire Alder",
+      "thoughts": [
+        "28 Şubat, sabah 08.50. Marcus yoğun bakımda ve telefonu hâlâ eşya torbasında.",
+        "Ben onun ses teknisyeniyim. Polis sadece fotoğraflarını çekti, başka bir şey yapmadı."
+      ],
+      "audioFile": "intro_call.m4a",
+      "lines": [
+        {
+          "t": 0.4,
+          "speaker": "Hemşire Alder",
+          "text": "Yoğun bakım, Alder konuşuyor."
+        },
+        {
+          "t": 2.8,
+          "speaker": "Hannah",
+          "text": "Ben Hannah, Marcus'ın ses teknisyeniyim. Nasıl durumda?"
+        },
+        {
+          "t": 6.5,
+          "speaker": "Hemşire Alder",
+          "text": "Stabil. Doktorlar zakkum zehirlenmesi diyor. Henüz uyanmadı."
+        },
+        {
+          "t": 11.0,
+          "speaker": "Hannah",
+          "text": "Telefonu? Bütün hayatını onda tutar."
+        },
+        {
+          "t": 14.2,
+          "speaker": "Hemşire Alder",
+          "text": "Polis hiçbir şey kopyalamadı. Gelip alabilir, okuyabilirsiniz."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Ben Hannah Doyle, programın ses teknisyeniyim. Ambulansı arayan benim."
+    },
+    {
+      "type": "text",
+      "text": "Marcus yoğun bakımda. Polis, reyting için kendini zehirlediğini düşünüyor. Ben camın öbür tarafındaydım. O yapmadı."
+    },
+    {
+      "type": "text",
+      "text": "Stüdyo kapı kaydına göre içeri başka kimse girmemiş. Kahvesini gece stajyeri yapmış. Herkesin bir sebebi ve bir mazereti var."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Telefona neden güveneyim?",
+          "replies": [
+            "Çünkü telefonda program, para ve mesajlar var. Her saati, her numarayı oku."
+          ]
+        },
+        {
+          "text": "Peki. Ne gördüğümü sana açıkça söyleyeceğim.",
+          "replies": [
+            "Tek istediğim bu. Her saat, her numara, her ses."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Marcus'ın takviminde bugün için iki kayıt var. İlk görev küçük: Fotoğraflar'ı aç ve 02.08'de çekilen stüdyo fotoğrafına bak."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "Haberlere göre Marcus, 28 Şubat'ın erken saatlerinde canlı yayında yere yığıldı. Hemen ardından A Stüdyosu'nda çekilmiş bir fotoğraf telefonda duruyor.",
+      "prompt": "Marcus yayında saat kaçta yere yığıldı?",
+      "accepted": [
+        "02.07",
+        "2.07",
+        "02:07",
+        "2:07",
+        "0207",
+        "207",
+        "2:07 AM",
+        "gece 2.07",
+        "ikiyi yedi geçe",
+        "2'yi 7 geçe",
+        "iki sıfır yedi",
+        "2:07am",
+        "207am",
+        "2 07",
+        "seven past two",
+        "7 past 2",
+        "seven minutes past two",
+        "two oh seven",
+        "2:07 in the morning",
+        "2.07 AM"
+      ],
+      "nearMisses": [
+        {
+          "answer": "02.00",
+          "reply": "Program 02.00'de zaten yayındaydı. Stüdyo saatine tekrar bak."
+        },
+        {
+          "answer": "01.58",
+          "reply": "Bu, arayanın son aramasının saati. Yere yığıldığı anı bul."
+        }
+      ],
+      "correctReply": "Doğru, 02.07'de yere yığıldı. Saat, zehri oraya kimin koyduğunu söylemiyor.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-kelsey",
+            "label": "Kelsey'nin yazışması, 27 Şubat gecesi"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Fotoğraflar uygulamasına bak, yere yığılmasından hemen sonra çekilen stüdyo fotoğrafı.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "A Stüdyosu fotoğrafını aç ve duvar saatini oku.",
+          "appId": "photos",
+          "itemId": "p01"
+        },
+        {
+          "level": 3,
+          "text": "Saat ikiyi yedi geçiyor.",
+          "appId": "photos",
+          "itemId": "p01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Kelsey'nin mesajları açık. Kahveyi yapan stajyer o.",
+      "prompt": "Kelsey mutfak köşesinden ayrılacağını saat kaçta söyledi?",
+      "accepted": [
+        "01.30",
+        "1.30",
+        "01:30",
+        "1:30",
+        "0130",
+        "130",
+        "1:30 AM",
+        "gece 1.30",
+        "bir buçuk",
+        "1 buçuk",
+        "1:30am",
+        "130am",
+        "1 30",
+        "half past one",
+        "half one",
+        "1:30 in the morning",
+        "one thirty"
+      ],
+      "nearMisses": [
+        {
+          "answer": "01.36",
+          "reply": "Bu, döndüğünü söylediği saat. Ayrıldığı saati bul."
+        },
+        {
+          "answer": "01.12",
+          "reply": "O gecenin başka bir saati. Mutfak köşesinden ayrılmasıyla ilgili mesajını bul."
+        }
+      ],
+      "correctReply": "Doğru, Kelsey mutfak köşesinden 01.30'da ayrıldı. Mutfak köşesi başıboş kaldı ama içeri kimin girdiği belli değil.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Mesajlar uygulamasını, Kelsey'nin yazışmasını oku.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Kelsey'nin yazışmasını aç ve 27 Şubat gecesi attığı mesajı oku.",
+          "appId": "messages",
+          "itemId": "c-kelsey"
+        },
+        {
+          "level": 3,
+          "text": "Mesajında tuvalete gittiğini ve 5 dakikaya döneceğini yazıyor; 28 Şubat'ın erken saatlerinde, yere yığılmadan kısa süre önce gönderilmiş.",
+          "appId": "messages",
+          "itemId": "c-kelsey"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "context": "Marcus'ın notları açık. Polis kahvenin zehirlendiğini söylüyor; bir notta hangi bardağın gerçekten ona ait olduğu yazıyor.",
+      "prompt": "Marcus'ın kendi termosunun kapağı ne renk?",
+      "accepted": [
+        "sarı",
+        "sarı kapak",
+        "sarı kapaklı",
+        "sarı termos",
+        "parlak sarı",
+        "sarı kapağı",
+        "yellow",
+        "yellow lid",
+        "a yellow lid",
+        "yellow thermos",
+        "the yellow lid",
+        "yellow one",
+        "yellow cap",
+        "bright yellow",
+        "a yellow cap",
+        "the yellow cap",
+        "yellow top"
+      ],
+      "nearMisses": [
+        {
+          "answer": "beyaz",
+          "reply": "Beyaz stajyerin kupası, Marcus'ın termosu değil."
+        },
+        {
+          "answer": "kırmızı",
+          "reply": "Notta termos kapağı için yazılan ifadeye bak."
+        }
+      ],
+      "correctReply": "Doğru, kapak sarı. Termos, kimsenin dokunmaması gereken tek şeydi.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Notlar uygulamasına bak, Marcus'ın her programda ihtiyaç duyduğu şeylerin listesi.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "'Her program için gerekenler' adlı notu aç.",
+          "appId": "notes",
+          "itemId": "n1"
+        },
+        {
+          "level": 3,
+          "text": "Termos satırında bir kapak rengi geçiyor, termos fotoğrafında da görülebiliyor.",
+          "appId": "notes",
+          "itemId": "n1"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "r2 kaydı, geçen haftaki programdan bir kesit; sorunları başlatan arama.",
+      "prompt": "Geçen haftaki program kesitinde 'Yaşlı Lloyd' hangi kaynaktan para almayı itiraf etti?",
+      "accepted": [
+        "şapel fonu",
+        "şapel",
+        "şapel bağış fonu",
+        "şapel bağışları",
+        "şapelin bağış kutusu",
+        "bağış kutusu",
+        "kilise fonu",
+        "kilise",
+        "şapel parası",
+        "chapel fund",
+        "the chapel",
+        "chapel",
+        "a chapel",
+        "chapel donations",
+        "the chapel donation fund",
+        "chapel donation box",
+        "donation box",
+        "chapel money",
+        "the chapel's donation fund",
+        "church fund",
+        "the church",
+        "a church",
+        "church",
+        "the chapel fund",
+        "chapel collection"
+      ],
+      "nearMisses": [
+        {
+          "answer": "hayır kurumu",
+          "reply": "Belirli bir yerin adını veriyor. Tekrar dinle."
+        },
+        {
+          "answer": "radyo istasyonu",
+          "reply": "İstasyondan değil, dini bir yerden söz ediyor."
+        }
+      ],
+      "correctReply": "Doğru, bir şapel fonundan para aldı. Gerçek adını hiç vermedi.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Sesli Notlar uygulamasına bak, 20 Şubat programının kaydı.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "20 Şubat programındaki arayanlı kesiti çal.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "Arayan, belli bir ibadet yerinin bağış kutusuna baktığını söylüyor.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "Aynı kesit: Marcus sonunda arayana cevap veriyor.",
+      "prompt": "Marcus bir sonraki programda ne yapacağına söz veriyor?",
+      "accepted": [
+        "adını açıklamak",
+        "adını söylemek",
+        "adını yayında söylemek",
+        "arayanın adını söylemek",
+        "arayanın adını açıklamak",
+        "kimliğini açıklamak",
+        "ismini söylemek",
+        "ismini açıklamak",
+        "adını canlı yayında söylemek",
+        "reveal his name",
+        "say his name",
+        "say his name on air",
+        "reveal the caller's name",
+        "say the caller's name",
+        "name him on air",
+        "reveal his identity",
+        "tell his name",
+        "reveal who he is",
+        "name him",
+        "say the name",
+        "say his name live"
+      ],
+      "nearMisses": [
+        {
+          "answer": "onu affetmek",
+          "reply": "Parayı geri vermesi için bir hafta süre veriyor. Sonra ne yapacağına söz veriyor?"
+        },
+        {
+          "answer": "polisi aramak",
+          "reply": "Polis değil. Canlı yayında ne diyeceğini dinle."
+        }
+      ],
+      "correctReply": "Doğru, Marcus arayanın adını yayında söyleyeceğine söz verdi. Birinin bunu engellemek için bir haftası vardı.",
+      "unlocks": {
+        "apps": [
+          "calendar"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Sesli Notlar uygulamasına bak, 20 Şubat program kaydı.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "20 Şubat kesitinin son üçte birini dinle.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "Marcus, bir sonraki programda arayanın adıyla canlı yayında bir şey yapacağını söylüyor.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "Dylan, Marcus'ı yayında tehdit etmişti. Takvim ve mesaj fotoğrafı onun o gece nerede olduğunu söylüyor.",
+      "prompt": "Dylan saat 2'de hangi etkinliği sunuyordu?",
+      "accepted": [
+        "düğün",
+        "bir düğün",
+        "düğün sunuculuğu",
+        "düğün Port Calder",
+        "Port Calder'daki düğün",
+        "düğün sunucusu",
+        "düğün töreni",
+        "düğün resepsiyonu",
+        "düğünde sunuculuk",
+        "wedding",
+        "wedding mc",
+        "a wedding",
+        "wedding in port calder",
+        "mc at a wedding",
+        "hosting a wedding",
+        "wedding party",
+        "mc a wedding",
+        "wedding mc in port calder",
+        "wedding reception",
+        "a wedding in port calder",
+        "emcee at a wedding",
+        "wedding emcee",
+        "wedding host"
+      ],
+      "nearMisses": [
+        {
+          "answer": "konser",
+          "reply": "Nasıl bir etkinlik? Takvim kaydını oku."
+        },
+        {
+          "answer": "radyo programı",
+          "reply": "İstasyondan uzaktaydı. 27 Şubat'taki takvim kaydını oku."
+        }
+      ],
+      "correctReply": "Doğru, Dylan Port Calder'da bir düğünde sunuculuk yapıyordu. A Stüdyosu'ndan çok uzak.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Takvim uygulamasına bak, 27 Şubat gecesinin kaydı.",
+          "appId": "calendar"
+        },
+        {
+          "level": 2,
+          "text": "27 Şubat'taki Dylan kaydını, sonra da onun 01.58'de gönderdiği fotoğrafı aç.",
+          "appId": "calendar",
+          "itemId": "e5"
+        },
+        {
+          "level": 3,
+          "text": "Dylan o gece Port Calder'da bir düğünde çalışıyordu.",
+          "appId": "calendar",
+          "itemId": "e5"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "Marcus'ın e-postaları açık. İstasyon müdürünün de öfkelenmek için bir sebebi vardı.",
+      "prompt": "İstasyon müdürü yeni sözleşme için aylık ne kadar teklif etti?",
+      "accepted": [
+        "3600",
+        "3.600",
+        "$3,600",
+        "3600 dolar",
+        "3.600 dolar",
+        "üç bin altı yüz",
+        "üç bin altı yüz dolar",
+        "ayda 3600",
+        "3,600",
+        "3.6k",
+        "$3.6k",
+        "3600 dollars",
+        "3,600 dollars",
+        "thirty-six hundred",
+        "thirty six hundred",
+        "three thousand six hundred",
+        "three thousand six hundred dollars",
+        "3.6 thousand",
+        "3600 usd",
+        "3600 a month",
+        "3,600 a month",
+        "$3,600 a month",
+        "$3,600 per month",
+        "3600 per month",
+        "3600 monthly"
+      ],
+      "nearMisses": [
+        {
+          "answer": "5,200",
+          "reply": "Bu şimdiki maaşı. Yeni teklifi bul."
+        },
+        {
+          "answer": "2,400",
+          "reply": "Sözleşme teklifi e-postasını tekrar oku."
+        }
+      ],
+      "correctReply": "Doğru, ayda $3,600. Bu bir kin sebebi, mazereti çürütmez; Diane uçaktaydı.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p10",
+            "label": "Stüdyo kapı kaydı fotoğrafı"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Mail uygulamasına bak, istasyon müdüründen gelen e-posta.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "'Sözleşme yenileme – son teklif' e-postasını aç.",
+          "appId": "mail",
+          "itemId": "m-contract"
+        },
+        {
+          "level": 3,
+          "text": "Aylık tutar ikinci paragrafta, dolar cinsinden yazıyor.",
+          "appId": "mail",
+          "itemId": "m-contract"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "Kapı kayıt çizelgesinin fotoğrafı az önce ortaya çıktı. Polis, kaydın kimsenin içeri girmediğini kanıtladığını söylüyor.",
+      "prompt": "Kapı kaydı fotoğrafında, 01:00'den sonra yazılmış tek giriş saat kaçta?",
+      "accepted": [
+        "01:12",
+        "1:12",
+        "1:12 AM",
+        "0112",
+        "112",
+        "1.12",
+        "01.12",
+        "1 12",
+        "bir on iki",
+        "1'i 12 geçe",
+        "bir buçuk değil on iki geçe",
+        "gece 1:12",
+        "gece 01:12",
+        "1'i on iki geçe",
+        "1:12am",
+        "112am",
+        "twelve past one",
+        "12 past 1",
+        "twelve minutes past one",
+        "one twelve",
+        "1:12 in the morning"
+      ],
+      "nearMisses": [
+        {
+          "answer": "01:30",
+          "reply": "Bu Kelsey'nin mesajı, kayıt girişi değil. Çizelgenin kendisini oku."
+        },
+        {
+          "answer": "02:00",
+          "reply": "Bu sayfayı kapatan satır. 01:00'den sonraki gerçek girişi bul."
+        }
+      ],
+      "correctReply": "Doğru, 01:12; Kelsey sigara molasından dönüyor. Bundan sonra kayıt sessizliğe gömülüyor.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Koridor kamerası kaydı, 01:31"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Fotoğraflar uygulamasına bak; elle yazılmış kayıt çizelgesinin fotoğrafı orada.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Kayıt fotoğrafını aç ve gece yarısından sonraki satırları oku.",
+          "appId": "photos",
+          "itemId": "p10"
+        },
+        {
+          "level": 3,
+          "text": "01:00'den sonra tek bir satır var: bir isim ve GİRİŞ, Kelsey'nin sigara molasının başlamasından birkaç dakika sonra.",
+          "appId": "photos",
+          "itemId": "p10"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "mediaOnly": true,
+      "context": "Mutfak köşesinin arkasındaki koridor kamerası kaydı artık oynatılabiliyor. Kayıt kimsenin girmediğini söylüyor; kamera ise başka bir şey.",
+      "prompt": "01:31'deki koridor kamerası kaydında kişi ne taşıyor?",
+      "accepted": [
+        "el feneri",
+        "fener",
+        "bir el feneri",
+        "elfeneri",
+        "cep feneri",
+        "küçük el feneri",
+        "torch",
+        "flashlight",
+        "el fenerı",
+        "elde fener",
+        "a flashlight",
+        "a torch",
+        "flash light",
+        "a flash light",
+        "electric torch",
+        "hand torch",
+        "a hand torch",
+        "the flashlight",
+        "a handheld flashlight",
+        "small flashlight",
+        "pocket torch"
+      ],
+      "nearMisses": [
+        {
+          "answer": "çanta",
+          "reply": "Omzuna değil, eline bak."
+        },
+        {
+          "answer": "tepsi",
+          "reply": "Karanlık koridorda bir ışık kaynağı ara."
+        }
+      ],
+      "correctReply": "Doğru, bir el feneri. Üniformalı biri, karanlıkta, mutfak köşesine doğru yürüyor.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Fotoğraflar uygulamasını aç ve koridor kaydını oynat.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "01:31'deki koridor kaydını oynat ve figürün sağ eline dikkat et.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "Figür, koridor zeminini tarayan bir ışık tutuyor.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "context": "Marcus'ın banka hesap özeti açık ve bir yatırım dikkat çekiyor.",
+      "prompt": "Marcus, 'L.V. Nolan'dan 1.000$ havale aldı. Açıklama kısmında ne yazıyordu?",
+      "accepted": [
+        "sessizliğin için",
+        "sessizliğiniz için",
+        "sessizlik",
+        "sessizliğin karşılığı",
+        "sessizlik için",
+        "senin sessizliğin için",
+        "sessizliğin icin",
+        "sessizliğin için ödeme",
+        "sessiz kalman için",
+        "for your silence",
+        "silence",
+        "your silence",
+        "for silence",
+        "for his silence",
+        "keep silence",
+        "payment for your silence",
+        "for ur silence",
+        "for your silence."
+      ],
+      "nearMisses": [
+        {
+          "answer": "bağış",
+          "reply": "Açıklamayı tam olarak yazıldığı gibi oku."
+        },
+        {
+          "answer": "geri ödeme",
+          "reply": "Havale açıklamasını tekrar oku."
+        }
+      ],
+      "correctReply": "Doğru, açıklamada 'SESSİZLİĞİN İÇİN' yazıyor. Biri sunucuyu susturmak için para ödemeye çalışmış.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "voiceMemos.r5",
+            "label": "Şapel saymanından sesli mesaj"
+          },
+          {
+            "id": "notes.n3",
+            "label": "Marcus'ın havaleden sonraki notu"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Banka uygulamasına bak, 22 Şubat'taki gelen havaleler.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "L.V. NOLAN'dan gelen 1.000$'lık yatırımı aç.",
+          "appId": "bank",
+          "itemId": "t-lloyd"
+        },
+        {
+          "level": 3,
+          "text": "Açıklama iki kelime ve büyük harflerle yazılmış.",
+          "appId": "bank",
+          "itemId": "t-lloyd"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "Şapel saymanının sesli mesajının kilidi açıldı. İki ayrı açık sayıyor.",
+      "prompt": "Sayманın sesli mesajına göre Lloyd şapelden toplam ne kadar para zimmetine geçirdi?",
+      "accepted": [
+        "68000",
+        "68.000",
+        "68,000",
+        "$68,000",
+        "68.000$",
+        "68000$",
+        "68 bin",
+        "altmış sekiz bin",
+        "68 bin dolar",
+        "68.000 dolar",
+        "68000 dolar",
+        "altmış sekiz bin dolar",
+        "68k",
+        "$68k",
+        "68 thousand",
+        "sixty-eight thousand",
+        "sixty eight thousand",
+        "68000 dollars",
+        "68,000 dollars",
+        "sixty-eight thousand dollars",
+        "sixty eight thousand dollars",
+        "68 grand",
+        "$68 thousand"
+      ],
+      "nearMisses": [
+        {
+          "answer": "44,000",
+          "reply": "Bu yalnızca geçen yılın açığı. Bu yılınkini de ekle."
+        },
+        {
+          "answer": "24,000",
+          "reply": "Bu yalnızca bu yılın açığı. Geçen yılınkini de ekle."
+        }
+      ],
+      "correctReply": "Doğru, 44.000$ + 24.000$ = 68.000$. Sessiz kalmak için öldürmeye yeter.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p14",
+            "label": "Nöbetçi kulübesi penceresinin fotoğrafı"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Sesli Notlar uygulamasına bak, şapel saymanının sesli mesajı orada.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Helen Prescott'ın sesli mesajını dinle ve iki tutarı da not et.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        },
+        {
+          "level": 3,
+          "text": "Açıklardan biri 44.000$, diğeri 24.000$; topla.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "mediaOnly": true,
+      "context": "Nöbetçi kulübesinin fotoğrafı az önce ortaya çıktı. Pervazda bir bitki kuruyor.",
+      "prompt": "Nöbetçi kulübesi fotoğrafında, pencere pervazında hangi bitki kuruyor?",
+      "accepted": [
+        "zakkum",
+        "zakkum çiçeği",
+        "pembe zakkum",
+        "zakkumlar",
+        "zakkum bitkisi",
+        "oleander",
+        "nerium oleander",
+        "zakkum çiçekleri",
+        "oleanders",
+        "pink oleander",
+        "the oleander",
+        "oleander flowers",
+        "oleander plant",
+        "oleander blossoms",
+        "oleander flower",
+        "pink oleanders",
+        "an oleander",
+        "the oleander plant"
+      ],
+      "nearMisses": [
+        {
+          "answer": "yasemin",
+          "reply": "Çiçeklerin yanındaki karta bak."
+        },
+        {
+          "answer": "çay",
+          "reply": "Hangi bitki? Pervazdaki kartı oku."
+        }
+      ],
+      "correctReply": "Doğru, zakkum. Doktorlar Marcus'ın termosunda zakkum buldu.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Fotoğraflar uygulamasına bak, nöbetçi kulübesi penceresinin fotoğrafı.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Nöbetçi kulübesi fotoğrafını aç ve çiçeklerin yanındaki kartı oku.",
+          "appId": "photos",
+          "itemId": "p14"
+        },
+        {
+          "level": 3,
+          "text": "Pembe çiçekler; kartta zakkum yazıyor, zehirle aynı bitki.",
+          "appId": "photos",
+          "itemId": "p14"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Yanlış. Telefondaki bilgilere tekrar bak.",
+    "Uymuyor. Az önce açtığın öğeyi yeniden oku.",
+    "Yanlış. İhtiyacın olan bilgi hâlâ telefonda.",
+    "Uymuyor. Telefondaki saatlere ve sayılara tekrar bak."
+  ],
+  "finalePrompt": "Telefondaki her şey bu kadar. Bu bilgilere göre Marcus'ın termosunu kim zehirledi?",
+  "phone": {
+    "ownerName": "Marcus Bell",
+    "clock": "9:15 AM",
+    "today": "2026-02-28",
+    "wallpaperColor": "#2B1D2E",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#3C2A4A",
+        "symbol": "waveform",
+        "caption": "Fısıltılar",
+        "imageFile": "p05.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 2,
+        "markedDays": [
+          20,
+          23,
+          27,
+          28
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Mesajlar",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "Henüz mesaj yok",
+        "placeholderCaption": "Marcus'ın mesajları"
+      },
+      {
+        "id": "photos",
+        "name": "Fotoğraflar",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "Henüz fotoğraf yok",
+        "placeholderCaption": "Telefondaki fotoğraflar"
+      },
+      {
+        "id": "notes",
+        "name": "Notlar",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "Henüz not yok",
+        "placeholderCaption": "Marcus'ın notları"
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Sesli Notlar",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "Henüz kayıt yok",
+        "placeholderCaption": "Kayıtlar ve sesli mesajlar"
+      },
+      {
+        "id": "bank",
+        "name": "Banka",
+        "symbol": "building.columns.fill",
+        "color": "#007AFF",
+        "unlockedAtStart": false,
+        "emptyMessage": "Henüz işlem yok",
+        "placeholderCaption": "Marcus'ın hesap özeti"
+      },
+      {
+        "id": "mail",
+        "name": "Mail",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "Henüz e-posta yok",
+        "placeholderCaption": "Marcus'ın postaları"
+      },
+      {
+        "id": "calendar",
+        "name": "Takvim",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": false,
+        "emptyMessage": "Henüz etkinlik yok",
+        "placeholderCaption": "Marcus'ın takvimi"
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-hannah",
+      "name": "Hannah",
+      "color": "#5CC8D7",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-02-27T22:40",
+          "text": "Mikrofon kontrolü 12:45'te. Ayrıca lütfen bir şeyler ye."
+        },
+        {
+          "from": "me",
+          "time": "2026-02-27T22:47",
+          "text": "Yerim. Diane bu gece uçakla gidiyor. Bir kereliğine sakin bir gece."
+        },
+        {
+          "from": "them",
+          "time": "2026-02-27T22:50",
+          "text": "Ağzından yel alsın."
+        },
+        {
+          "from": "them",
+          "time": "2026-02-28T04:30",
+          "text": "Ön laboratuvar sonucu: kupa temiz, termos pozitif. Polis bunu reyting için yaptığını düşünüyor. Senin yapmadığını biliyorum. Bu işi bırakmayacağım."
+        },
+        {
+          "from": "them",
+          "time": "2026-02-28T04:35",
+          "text": "Lloyd, koridor kamerasının kayıt cihazının 'bozuk' olduğunu söylüyor. Bozulduğu tek an da bu, ne tesadüf."
+        }
+      ]
+    },
+    {
+      "id": "c-kelsey",
+      "name": "Kelsey",
+      "color": "#C97B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-02-27T17:05",
+          "text": "Marcus, ilk saat için zencefilli çay olsun mu? Misafirlere beyaz kupa, biliyorum."
+        },
+        {
+          "from": "me",
+          "time": "2026-02-27T17:12",
+          "text": "Beyaz fincanda sadece kahve, Kelsey. Termos benim."
+        },
+        {
+          "from": "them",
+          "time": "2026-02-28T01:30",
+          "text": "Marcus, şimdi mutfak köşesinden çıkıyorum, tuvalete gidiyorum, 5 dakikaya dönerim. Kahven tepside, beyaz fincanda."
+        },
+        {
+          "from": "them",
+          "time": "2026-02-28T01:36",
+          "text": "Döndüm. Termos hâlâ tezgâhta, kupa tepside."
+        },
+        {
+          "from": "me",
+          "time": "2026-02-28T01:38",
+          "text": "Termostan yeniden doldurmaya geliyorum."
+        },
+        {
+          "from": "them",
+          "time": "2026-02-28T02:09",
+          "text": "MARCUS!!!"
+        }
+      ],
+      "availableAfterQuestion": 1
+    },
+    {
+      "id": "c-dylan",
+      "name": "Dylan",
+      "color": "#B45AC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-02-27T19:40",
+          "text": "Gece 2 yayın diliminin son Cuma'sının tadını çıkar. Bu geceden sonra Diane onu bana devrediyor. Ben geç saate kadar Port Calder'da Parker–Reyes düğününde sunuculuk yapıyorum, arabada seni dinliyorum. Lütfen hata yap."
+        },
+        {
+          "from": "me",
+          "time": "2026-02-27T19:44",
+          "text": "Yayın dilimleri hak edilir, Dylan."
+        },
+        {
+          "from": "them",
+          "time": "2026-02-28T01:59",
+          "text": "Sabah 2'de nerede durduğuma bak. Daha çok ağla."
+        },
+        {
+          "from": "them",
+          "time": "2026-02-28T02:31",
+          "text": "Marcus? Şaka olduğunu söyle. Ara beni."
+        }
+      ]
+    },
+    {
+      "id": "c-mom",
+      "name": "Annem",
+      "color": "#C95A7B",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-02-27T20:00",
+          "text": "Ilık su iç, bütün gece oturup durma."
+        },
+        {
+          "from": "me",
+          "time": "2026-02-27T20:05",
+          "text": "İyi olacağım anne. Seni seviyorum."
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "p01",
+      "fileName": "IMG_4007.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-02-28T02:08",
+      "location": "Stüdyo A",
+      "color": "#7A1F2B",
+      "symbol": "clock.fill",
+      "caption": "Stüdyo A, hemen sonrası",
+      "description": "Stüdyo A. Duvar saati 02:07'yi gösteriyor. Sunucunun sandalyesi geriye itilmiş, Marcus kırmızı ON AIR ışığının altında konsolun üzerine yığılmış. Fotoğrafı Hannah, Marcus'ın telefonuyla çekti."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_4014.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2026-02-26T19:02",
+      "location": "Mutfak köşesi",
+      "color": "#B9962E",
+      "symbol": "cup.and.saucer.fill",
+      "caption": "Termosum",
+      "description": "Marcus'ın çelik termosu mutfak köşesinin tezgâhında. Kapak parlak sarı, üzerinde MARCUS – DON'T TOUCH yazan bir maskeleme bandı var. Yanında bir kutu Yasemin Çayı duruyor."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_4021.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2026-02-28T03:25",
+      "location": "Polis masası",
+      "color": "#8A8F99",
+      "symbol": "cup.and.saucer.fill",
+      "caption": "Kelsey'nin beyaz kupası",
+      "description": "Üzerinde kahve halkası olan beyaz seramik bir kupa; sapına polis delil etiketi bağlanmış."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_4028.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2026-02-28T03:30",
+      "location": "Mutfak köşesi",
+      "color": "#5C6B73",
+      "symbol": "building.2.fill",
+      "caption": "Mutfak köşesi",
+      "description": "Mutfak köşesi: bir tezgâh, bir su ısıtıcısı, bir buzdolabı. Sağ duvarda kart okuyucusu olmayan, üzerinde SERVİS KORİDORU – SADECE PERSONEL yazan sade bir kapı var."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_4035.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2026-01-10",
+      "location": "Stüdyo lobisi",
+      "color": "#3C2A4A",
+      "symbol": "waveform",
+      "caption": "Whispers afişi",
+      "description": "Whispers afişi: Marcus elinde mikrofonla, slogan: 'Başkasına anlatamayacağın sırlar.'"
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_4042.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2026-02-12",
+      "location": "Sokak",
+      "color": "#C97A2B",
+      "symbol": "person.fill",
+      "caption": "Dylan'ın reklam panosu",
+      "description": "Dylan Reeves'in programı Sunrise Drive için bir reklam panosu, 03:00 – 05:00, 97.5 FM."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_4049.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2026-02-24",
+      "location": "Müdür ofisi",
+      "color": "#5A4A3A",
+      "symbol": "briefcase.fill",
+      "caption": "Diane'in ofisi",
+      "description": "Müdür ofisi. Masa plakasında DIANE WHITFIELD – KANAL MÜDÜRÜ yazıyor. Altlığın üzerinde bir sözleşme yenileme belgesi duruyor."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_4056.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2026-02-28T01:58",
+      "location": "Liman Salonu, Port Calder",
+      "color": "#C9507A",
+      "symbol": "camera.fill",
+      "caption": "Dylan düğünde",
+      "description": "Dylan'ın mesajından kaydedildi. Koyu renk takım elbiseli Dylan, bir düğün pastasının yanında elinde mikrofonla duruyor. Afişte PARKER ♥ REYES – HARBOR HALL, PORT CALDER yazıyor. Duvar saati 01:58'i gösteriyor."
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_4063.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2026-02-28T00:58",
+      "location": "Yükleme alanı",
+      "color": "#4A5A6A",
+      "symbol": "person.fill",
+      "caption": "Kelsey'nin sigara molası",
+      "description": "Kelsey yükleme alanının basamaklarında elinde sigarayla oturuyor, arkasında sokağın ışıltısı var, askılı kartında STAJYER yazıyor. Telefonun zaman damgası 00:58."
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_4070.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2026-02-28T03:40",
+      "location": "Güvenlik kulübesi",
+      "color": "#8A7A4A",
+      "symbol": "doc.text.fill",
+      "caption": "Kapı kayıt çizelgesi",
+      "description": "El yazısıyla tutulmuş kapı kaydı, 22:00 – 02:00 sayfası: 22:05 Hannah GİRİŞ; 22:20 Kelsey GİRİŞ; 23:45 Marcus GİRİŞ; 00:55 Kelsey ÇIKIŞ (sigara); 01:12 Kelsey GİRİŞ. Altında çizilmiş bir çizgi ve not: 'sayfa kapatıldı 02:00 – LVN'. 01:12 satırı saat 01:00'den sonraki tek kayıt.",
+      "availableAfterQuestion": 7
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_4077.HEIC",
+      "imageFile": "p11.jpg",
+      "takenAt": "2026-02-20",
+      "location": "Servis koridoru",
+      "color": "#3A4A4A",
+      "symbol": "building.2.fill",
+      "caption": "Mutfak köşesinin arkasındaki koridor",
+      "description": "Mutfak köşesinin arka kapısından güvenlik kulübesine ve yükleme alanına uzanan dar bir koridor. Tavanda bir kubbe güvenlik kamerası. Tek bir çıplak ampul."
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_4084.HEIC",
+      "imageFile": "p12.jpg",
+      "takenAt": "2026-02-28T07:20",
+      "location": "Glenmoor General Hospital",
+      "color": "#4A6A7A",
+      "symbol": "cross.case.fill",
+      "caption": "Yoğun bakım koridoru",
+      "description": "Yoğun bakımın dışında bir hastane koridoru; bir hemşire arabası ve 'Yoğun Bakım Ünitesi – YBÜ' yazan bir tabela."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_4091.HEIC",
+      "imageFile": "p13.jpg",
+      "takenAt": "2026-02-14",
+      "location": "Stüdyo masası",
+      "color": "#7A5A4A",
+      "symbol": "envelope.fill",
+      "caption": "Hayran mektupları",
+      "description": "Bir kahve halkasının yanında, lastik bantla bağlanmış bir deste el yazısı dinleyici mektubu."
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_4098.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2026-02-26T15:40",
+      "location": "Güvenlik kulübesi",
+      "color": "#A04A6A",
+      "symbol": "leaf.fill",
+      "caption": "Lloyd'un penceresi",
+      "description": "Güvenlik kulübesinin pencere pervazı: güneşte kuruyan bir tepsi pembe çiçek, yanlarında el yazısıyla 'ZEHİRLİ DEFNE' yazan bir kart.",
+      "availableAfterQuestion": 11
+    },
+    {
+      "id": "p15",
+      "fileName": "IMG_4105.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2026-02-23T10:15",
+      "location": "Linden Hill Şapeli",
+      "color": "#8A6A3A",
+      "symbol": "building.columns.fill",
+      "caption": "Bağış kutusu",
+      "description": "Asma kilidi kırık, üzerinde elle boyanmış 'Chapel Fund' yazan tahta bir bağış kutusu."
+    }
+  ],
+  "videos": [
+    {
+      "id": "v01",
+      "fileName": "VID_5001.MOV",
+      "recordedAt": "2026-02-28T01:31",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "durationSec": 8,
+      "location": "Servis koridoru",
+      "caption": "Koridor güvenlik kamerası, bulut yedeği",
+      "description": "Bulanık koridor kamerası görüntüsü, zaman damgası 28/02/2026 01:31:08 – 01:31:16. Gri güvenlik üniforması ve kep giymiş, yüzü gizli bir figür, el fenerini yerde gezdirerek mutfak köşesinin arka kapısına yürüyor. Bina yönetimi tarafından 08:50'de gönderildi.",
+      "availableAfterQuestion": 8,
+      "color": "#1F2630"
+    },
+    {
+      "id": "v02",
+      "fileName": "VID_5002.MOV",
+      "recordedAt": "2026-02-28T06:30",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "durationSec": 8,
+      "location": "TV haberi",
+      "caption": "Sabah haber bülteni",
+      "description": "Glenmoor 7 News sabah bülteni: Gece yarısı programcısı Marcus Bell saat 02:07'de canlı yayında yere yığıldı ve yoğun bakımda.",
+      "color": "#1F2630"
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Her yayın için ihtiyacım olanlar",
+      "modifiedAt": "2026-02-10T20:00",
+      "body": "Termosumda ılık zencefil çayı. Sarı kapak. Benim. Kimse dokunmasın.\nBeyaz kupalar Kelsey'nin, konuklar için.\nTelefon sessizde.\nHannah'ya konuk listesini 23:30'da söyle."
+    },
+    {
+      "id": "n2",
+      "title": "Whispers akışı, 27 Şubat",
+      "modifiedAt": "2026-02-27T18:00",
+      "body": "00:45 termos mutfak köşesindeki tezgâhta.\n01:00 yayın.\n01:58 üçüncü hat: Yaşlı Lloyd tekrar arayabilir.\nKilise parasını 02:45'e kadar geri getirmediyse adını söylerim."
+    },
+    {
+      "id": "n3",
+      "title": "22'sinden sonra",
+      "modifiedAt": "2026-02-23T09:00",
+      "body": "L.V. Nolan'dan 1.000 $ yattı. Açıklama her şeyi anlatıyor.\nParaya dokunmayacağım.\nKim olduğunu tahmin ediyorum. Şapel saymanı doğrulayacak.\nHannah'ya henüz söylemedim.",
+      "availableAfterQuestion": 10
+    }
+  ],
+  "mail": [
+    {
+      "id": "m-contract",
+      "from": "Diane Whitfield",
+      "address": "diane@riverbend975.example",
+      "to": "Marcus Bell",
+      "subject": "Sözleşme yenileme – son teklif",
+      "time": "2026-02-24T16:10",
+      "body": "Marcus,\nYönetim kurulu mevcut 5.200 $ maaşınla yenilemeyecek.\nSon teklif: 12 ay boyunca aylık 3.600 $ ve Whispers 02:00 kuşağından çıkarılıyor.\nPazartesiye kadar imzala.\nDiane",
+      "unread": false
+    },
+    {
+      "id": "m-flight",
+      "from": "Diane Whitfield",
+      "address": "diane@riverbend975.example",
+      "to": "Marcus Bell",
+      "subject": "Bu gece Kestrel City uçuşu",
+      "time": "2026-02-27T21:15",
+      "body": "Marcus,\nYönetim kurulu toplantısı için 23:55 uçuşuyla Kestrel City'ye gidiyorum, iniş 02:05.\nBu gece radyonun yakınında bile olmayacağım.\nDiane",
+      "attachments": [
+        {
+          "name": "boarding-pass.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m-icu",
+      "from": "Glenmoor General Hospital",
+      "address": "icu@glenmoorgeneral.example",
+      "to": "Hannah (yakını)",
+      "subject": "Hasta Marcus Bell – Yoğun bakım bilgilendirmesi",
+      "time": "2026-02-28T08:10",
+      "body": "Bay Marcus Bell'in durumu stabil ancak yoğun bakımda. Toksikoloji sonuçlarında oleandrin saptandı. Lütfen kişisel eşyaları polis için güvende tutun.",
+      "unread": true
+    },
+    {
+      "id": "m-fan",
+      "from": "Bir dinleyici",
+      "address": "jo.listener@example.com",
+      "to": "Marcus Bell",
+      "subject": "Whispers için teşekkürler",
+      "time": "2026-02-22T23:40",
+      "body": "Marcus, gece 2'deki sesin kışı atlatmamı sağladı. Sakın bırakma."
+    }
+  ],
+  "bank": {
+    "bankName": "Riverside Federal",
+    "accountName": "Marcus Bell",
+    "accountNumber": "4821",
+    "balance": 5862,
+    "transactions": [
+      {
+        "id": "t-sal",
+        "direction": "in",
+        "counterparty": "Riverbend 97.5 FM",
+        "memo": "ŞUBAT MAAŞI",
+        "amount": 5200,
+        "date": "2026-02-05"
+      },
+      {
+        "id": "t-rent",
+        "direction": "out",
+        "counterparty": "Ev sahibi",
+        "memo": "KİRA",
+        "amount": 1700,
+        "date": "2026-02-06"
+      },
+      {
+        "id": "t-mom",
+        "direction": "out",
+        "counterparty": "Annem",
+        "memo": "ANNEM İÇİN",
+        "amount": 600,
+        "date": "2026-02-10"
+      },
+      {
+        "id": "t-lloyd",
+        "direction": "in",
+        "counterparty": "L.V. NOLAN",
+        "memo": "SUSMAN İÇİN",
+        "amount": 1000,
+        "date": "2026-02-22"
+      },
+      {
+        "id": "t-food",
+        "direction": "out",
+        "counterparty": "Birch Caddesi Lokantası",
+        "memo": "AKŞAM YEMEĞİ",
+        "amount": 38,
+        "date": "2026-02-26"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Whispers, 20 Şubat yayını",
+      "start": "2026-02-21T01:00",
+      "end": "2026-02-21T03:00",
+      "location": "Stüdyo A",
+      "color": "#FF2D55"
+    },
+    {
+      "id": "e2",
+      "title": "Şapel ziyareti, Linden Hill",
+      "start": "2026-02-23T10:00",
+      "end": "2026-02-23T11:00",
+      "location": "Linden Hill Şapeli",
+      "color": "#E8B04A"
+    },
+    {
+      "id": "e3",
+      "title": "Diane ile toplantı",
+      "start": "2026-02-27T17:00",
+      "end": "2026-02-27T17:45",
+      "location": "Müdür ofisi",
+      "color": "#4A7BA6"
+    },
+    {
+      "id": "e4",
+      "title": "Diane, Kestrel City uçuşu",
+      "start": "2026-02-27T23:55",
+      "end": "2026-02-28T02:05",
+      "location": "Glenmoor Havalimanı",
+      "color": "#8E8E93"
+    },
+    {
+      "id": "e5",
+      "title": "Dylan, düğün sunuculuğu",
+      "start": "2026-02-27T20:00",
+      "end": "2026-02-28T02:30",
+      "location": "Liman Salonu, Port Calder",
+      "note": "Dylan böbürlendi: Parker ♥ Reyes düğünü, bütün gece tutulmuş.",
+      "color": "#C9507A"
+    },
+    {
+      "id": "e6",
+      "title": "Whispers, 27 Şubat yayını",
+      "start": "2026-02-28T01:00",
+      "end": "2026-02-28T03:00",
+      "location": "Stüdyo A",
+      "color": "#FF2D55"
+    },
+    {
+      "id": "e7",
+      "title": "Hannah'yla 1.000 $ hakkında konuş",
+      "start": "2026-03-02T10:00",
+      "end": "2026-03-02T10:30",
+      "color": "#34C759"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r1",
+      "kind": "memo",
+      "title": "Yayında 01:58 – 02:07, 27 Şubat yayını",
+      "recordedAt": "2026-02-28T01:58",
+      "durationSec": 90,
+      "transcript": [
+        {
+          "t": 0.5,
+          "speaker": "Jingle",
+          "text": "Riverbend, doksan yedi virgül beş FM. Whispers."
+        },
+        {
+          "t": 3.2,
+          "speaker": "Marcus",
+          "text": "Saat ikiye iki var, Glenmoor. Whispers'tasınız. Üçüncü hat, yayındasınız. Kimsiniz?"
+        },
+        {
+          "t": 9.0,
+          "speaker": "Arayan",
+          "text": "Ben Yaşlı Lloyd, Marcus. Beni özledin mi?"
+        },
+        {
+          "t": 12.2,
+          "speaker": "Marcus",
+          "text": "Yaşlı Lloyd. Geçen hafta bu masaya bir sır bırakmıştın ve pek çok insan hâlâ bunu konuşuyor."
+        },
+        {
+          "t": 18.5,
+          "speaker": "Arayan",
+          "text": "Bazı sırlar ağırdır. Benim için bir tanesini saklayacağını söylemiştin."
+        },
+        {
+          "t": 23.0,
+          "speaker": "Marcus",
+          "text": "Doğruyu söyleyeceğimi söylemiştim, Lloyd. Bu gece, üçten önce. Adını. Bu söz geçerli."
+        },
+        {
+          "t": 29.5,
+          "speaker": "Arayan",
+          "text": "O zaman sıcak bir şey iç, Marcus. Bu gece hava soğuk."
+        },
+        {
+          "t": 33.0,
+          "speaker": "Ses efekti",
+          "text": "Klik. Hat kesilir."
+        },
+        {
+          "t": 35.0,
+          "speaker": "Marcus",
+          "text": "Kapattı. Tamam. Bir nefes alalım. İşte bir şarkı."
+        },
+        {
+          "t": 38.5,
+          "speaker": "Ses efekti",
+          "text": "Kanal jingle'ı. Piyano baladı yavaşça girer, sonra kaybolur."
+        },
+        {
+          "t": 47.0,
+          "speaker": "Marcus",
+          "text": "Tekrar hoş geldiniz. Gece saat iki yedi, Riverbend'i dinliyorsunuz."
+        },
+        {
+          "t": 54.0,
+          "speaker": "Marcus",
+          "text": "Whispers. Ben... ellerim garip hissediyor. Pardon. Bana bir saniye verin."
+        },
+        {
+          "t": 61.0,
+          "speaker": "Marcus",
+          "text": "Hannah? Oda... oda..."
+        },
+        {
+          "t": 65.0,
+          "speaker": "Ses efekti",
+          "text": "Bir fincan düşüp paramparça olur. Ağır bir gümbürtü. Bir sandalye devrilir."
+        },
+        {
+          "t": 68.0,
+          "speaker": "Hannah",
+          "text": "Marcus? Marcus! Kelsey, ambulans çağır!"
+        },
+        {
+          "t": 72.0,
+          "speaker": "Kelsey",
+          "text": "Aman Tanrım, Marcus!"
+        },
+        {
+          "t": 75.5,
+          "speaker": "Hannah",
+          "text": "Mikrofonu kapatmayın. Açık kalsın. Açık kalsın!"
+        },
+        {
+          "t": 80.0,
+          "speaker": "Ses efekti",
+          "text": "Açık mikrofonun uğultusu, uzakta bir siren, sonra sessizlik."
+        }
+      ],
+      "audioFile": "r1.m4a"
+    },
+    {
+      "id": "r2",
+      "kind": "memo",
+      "title": "Whispers, 20 Şubat yayını: arayan klibi",
+      "recordedAt": "2026-02-21T02:20",
+      "durationSec": 74,
+      "transcript": [
+        {
+          "t": 0.5,
+          "speaker": "Jingle",
+          "text": "Whispers. Başkasına anlatamayacağın sırlar."
+        },
+        {
+          "t": 3.5,
+          "speaker": "Marcus",
+          "text": "Cuma gecesi saat ikiyi yirmi geçiyor. Birinci hatta Yaşlı Lloyd diye anılmak isteyen bir arayan var. Buyurun Lloyd."
+        },
+        {
+          "t": 10.0,
+          "speaker": "Arayan",
+          "text": "Bunu bugüne kadar kimseye anlatmadım. Bir şapelin parasına bakıyordum. Emekli din görevlileri için bağış fonuydu. İki yıl boyunca azar azar aldım. Sonra azar da olmadı."
+        },
+        {
+          "t": 22.0,
+          "speaker": "Arayan",
+          "text": "Geri koyacağımı söyleyip durdum. Hiç koymadım. Şapel dışarıdan bir hırsızın girdiğini sanıyor."
+        },
+        {
+          "t": 30.0,
+          "speaker": "Marcus",
+          "text": "Neden şimdi anlatıyorsun?"
+        },
+        {
+          "t": 32.5,
+          "speaker": "Arayan",
+          "text": "Çünkü geceleri göğsüm ağrıyor. Çünkü geçen ay papaz bana teşekkür etti."
+        },
+        {
+          "t": 39.0,
+          "speaker": "Marcus",
+          "text": "Lloyd, bu şapelin parası. Emekli din görevlilerinin parası. Seni yayında affetmeyeceğim. Parayı geri vermen ve pastörün yanına kendin gitmen için sana bir hafta veriyorum."
+        },
+        {
+          "t": 50.0,
+          "speaker": "Arayan",
+          "text": "Ya yapamazsam?"
+        },
+        {
+          "t": 52.0,
+          "speaker": "Marcus",
+          "text": "O zaman bir sonraki yayında adını yayında söylerim. O sesi tanıyorum, Lloyd. Daha önce duydum. Haftaya, saat 02.00. Adın, canlı yayında."
+        },
+        {
+          "t": 63.0,
+          "speaker": "Arayan",
+          "text": "Yaşlı bir adama bunu yapar mısın?"
+        },
+        {
+          "t": 66.0,
+          "speaker": "Ses efekti",
+          "text": "Klik. Hat kapanır."
+        },
+        {
+          "t": 68.5,
+          "speaker": "Marcus",
+          "text": "Hat kapandı. Whispers, haberlerden sonra devam ediyor."
+        }
+      ],
+      "audioFile": "r2.m4a"
+    },
+    {
+      "id": "r3",
+      "kind": "memo",
+      "title": "Hannah, polis için notlar",
+      "recordedAt": "2026-02-28T04:12",
+      "durationSec": 40,
+      "transcript": [
+        {
+          "t": 0.5,
+          "speaker": "Hannah",
+          "text": "Ben Hannah, ayın yirmi sekizi, saat 04.12. Kayıt için."
+        },
+        {
+          "t": 5.0,
+          "speaker": "Hannah",
+          "text": "Marcus saat 02.07'de yığıldı. Kelsey ona beyaz kupada kahve yapmıştı ve polis kupanın temiz olduğunu söylüyor."
+        },
+        {
+          "t": 12.0,
+          "speaker": "Hannah",
+          "text": "Ama onu saat 01.40 civarında termosundan tekrar doldururken gördüm. Sarı kapaklı olandan. Kimse ona dokunmaz."
+        },
+        {
+          "t": 19.5,
+          "speaker": "Hannah",
+          "text": "Kapı kaydına göre saat 01.12'den sonra içeri kimse girmemiş. O kaydı Lloyd tutuyor ve kendisi imzalıyor."
+        },
+        {
+          "t": 26.0,
+          "speaker": "Hannah",
+          "text": "Mutfak köşesinin servis koridoruna açılan bir arka kapısı var. Kart okuyucu yok. Kayıt yok."
+        },
+        {
+          "t": 33.0,
+          "speaker": "Hannah",
+          "text": "Bunu yapan kişi o kapıyı biliyordu. O kamera görüntülerini bulacağım, bütün gün sürse bile."
+        }
+      ],
+      "audioFile": "r3.m4a"
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "caller": "Diane Whitfield",
+      "recordedAt": "2026-02-27T22:10",
+      "durationSec": 20,
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Diane",
+          "text": "Marcus, ben Diane. Glenmoor Havalimanı'na giden arabadayım. Kestrel City'ye son uçuş, sekizde yönetim kurulu toplantısı var."
+        },
+        {
+          "t": 8.0,
+          "speaker": "Diane",
+          "text": "Otuz altı yüz kesin. Pazartesiye kadar imzala, yoksa saat ikideki yayın kuşağı Dylan'a gider."
+        },
+        {
+          "t": 15.5,
+          "speaker": "Diane",
+          "text": "Bu geceki yayını dinlemeyeceğim. Beni yayında utandırma."
+        }
+      ],
+      "audioFile": "r4.m4a"
+    },
+    {
+      "id": "r5",
+      "kind": "voicemail",
+      "caller": "Helen Prescott",
+      "recordedAt": "2026-02-27T18:40",
+      "durationSec": 38,
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Helen",
+          "text": "Marcus, ben Helen Prescott, Linden Hill Şapeli'nin saymanıyım. Yirmi üçünde ziyaret ettikten sonra tekrar saydım."
+        },
+        {
+          "t": 9.0,
+          "speaker": "Helen",
+          "text": "Geçen yılın Hasat Yardımı fonunda kırk dört bin dolar eksik var."
+        },
+        {
+          "t": 15.0,
+          "speaker": "Helen",
+          "text": "Ocak ayından beri de yirmi dört bin dolar daha kayboldu."
+        },
+        {
+          "t": 21.5,
+          "speaker": "Helen",
+          "text": "Gece bağış odasının anahtarı yalnızca iki kişide var. Biri ben. Diğeri gönüllü bakıcımız Lloyd Nolan."
+        },
+        {
+          "t": 31.0,
+          "speaker": "Helen",
+          "text": "Lloyd aynı zamanda sizin binanızın gece bekçisi. Lütfen beni arayın. Pastör için korkuyorum."
+        }
+      ],
+      "audioFile": "r5.m4a",
+      "availableAfterQuestion": 10
+    }
+  ],
+  "suspects": [
+    {
+      "id": "diane",
+      "name": "Diane Whitfield",
+      "role": "Radyo müdürü",
+      "color": "#C97A2B",
+      "symbol": "briefcase.fill",
+      "imageFile": "s-diane.jpg"
+    },
+    {
+      "id": "dylan",
+      "name": "Dylan Reeves",
+      "role": "Rakip sunucu",
+      "color": "#B45AC9",
+      "symbol": "person.fill",
+      "imageFile": "s-dylan.jpg"
+    },
+    {
+      "id": "kelsey",
+      "name": "Kelsey Marsh",
+      "role": "Gece stajyeri",
+      "color": "#5CC8D7",
+      "symbol": "cup.and.saucer.fill",
+      "imageFile": "s-kelsey.jpg"
+    },
+    {
+      "id": "lloyd",
+      "name": "Lloyd Nolan",
+      "role": "Gece bekçisi",
+      "color": "#7BC95A",
+      "symbol": "person.badge.key.fill",
+      "imageFile": "s-lloyd.jpg"
+    }
+  ],
+  "culpritId": "lloyd",
+  "ending": {
+    "truth": [
+      "Lloyd, arayan 'Yaşlı Lloyd'du. 20 Şubat yayınında Linden Hill Şapeli'nin bağış fonunu çaldığını itiraf etti ve sesi tanıyan Marcus, bir sonraki yayında adını söyleyeceğine söz verdi.",
+      "Lloyd, Marcus'u 1.000 dolarla susturmaya çalıştı: notta 'FOR YOUR SILENCE' yazıyor. Şapel saymanının sayımına göre 44.000 dolar artı 24.000 dolar, toplam 68.000 dolar.",
+      "Gece bekçisi olarak Lloyd kapı kaydını tutuyor ve kendisi yazıyordu; bu yüzden kayıtta yalnızca Kelsey'nin 01.12'deki dönüşü görünüyor. Ama mutfak köşesinin, kaydın kapsamadığı, servis koridoruna açılan bir arka kapısı var.",
+      "Saat 01.30'da Kelsey tuvalete gitmek için mutfak köşesinden ayrıldı. 01.31'de koridor kamerası, el fenerli üniformalı bir silüetin içeri yürüdüğünü yakaladı ve Lloyd, kendi nöbet kulübesinin pencere kenarında kuruttuğu zakkumu Marcus'un sarı kapaklı termosuna döktü. Kelsey'nin beyaz kupası temiz çıktı.",
+      "Diane'in 3.600 dolarlık teklifi bir kin meselesiydi, cinayet nedeni değil; o, Kestrel City'ye giden 23.55 uçuşundaydı. Dylan, 01.58'de Port Calder'da bir düğünde sunuculuk yapıyordu. Kelsey yalnızca tuvalet molası veren bir stajyerdi; fincanı temiz çıktı.",
+      "Marcus üçüncü günde uyandı. Bir ay sonra yayındaki ilk sözleri, söyleyeceğine söz verdiği isim oldu."
+    ],
+    "wrongVerdictNote": "İki ipucu işi çözer: saat 01.31'deki koridor kamerası ve nöbet kulübesinin pencere kenarındaki zakkum."
+  }
+}

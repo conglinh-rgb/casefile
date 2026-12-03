@@ -1,0 +1,3304 @@
+{
+  "id": "unlit-13th-floor",
+  "title": "The Unlit 13th Floor",
+  "language": "en",
+  "voices": {
+    "Emma": {"gender": "female"},
+    "Frank": {"gender": "male"},
+    "Gus": {"gender": "male"},
+    "Maddox": {"gender": "male"},
+    "Walt": {"gender": "male"}
+  },
+  "narrator": {
+    "name": "Emma Mercer",
+    "role": "Mr. Mercer's daughter",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "lockscreen",
+      "time": "06:57",
+      "date": "Saturday, 14 November",
+      "wallpaperColor": "#1B1F2A",
+      "notifications": [
+        {
+          "app": "mail",
+          "title": "Ironbridge Timekeeping",
+          "body": "Card 0417: swiped OUT at 02:14 on November 14",
+          "time": "02:14"
+        },
+        {
+          "app": "messages",
+          "title": "BlueLine Mobile",
+          "body": "BlueLine: While your phone was unreachable, you had missed calls from…",
+          "time": "06:16"
+        },
+        {
+          "app": "messages",
+          "title": "BlueLine Mobile",
+          "body": "BlueLine: You have 01 new voicemail from (555) 010-0277.",
+          "time": "06:16"
+        },
+        {
+          "app": "messages",
+          "title": "Marlowe Security Team",
+          "body": "Maddox: Mr. Mercer has abandoned his shift since 2 AM. Anyone who can reach him, tell me right away.",
+          "time": "06:50"
+        },
+        {
+          "app": "messages",
+          "title": "Marlowe Security Team",
+          "body": "Walt: I've been calling and calling. He's not the type to walk off a shift, Captain.",
+          "time": "06:55"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "This morning I went to the guard post to pick up the lunchbox like every day. At the bottom compartment was Dad's phone wrapped in a hand towel, with the screen showing like this."
+    },
+    {
+      "type": "text",
+      "text": "I'm Emma, daughter of Frank Mercer, night-shift guard at the abandoned Marlowe office tower on Wharf Road."
+    },
+    {
+      "type": "text",
+      "text": "Dad went on shift last night like always. At 6 AM Uncle Walt came to take over and the post was empty. Dad's jacket and lunchbox were still there, and nobody answers when I call him."
+    },
+    {
+      "type": "text",
+      "text": "The company says Dad walked off the job, and a batch of cable went missing upstairs. On Monday they're filing a complaint against him."
+    },
+    {
+      "type": "text",
+      "text": "But my dad has high blood pressure and carries his pills everywhere. His pill strip is still in the jacket pocket hanging at the post."
+    },
+    {
+      "type": "text",
+      "text": "At 1:10 Dad texted me: the phone is in the lunchbox, and if you don't see me, give the phone to someone who can read it. I was asleep and only saw the message in the morning."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Have you reported it to the police?",
+          "replies": [
+            "I went to the precinct and reported it. They noted it, but since the company already said Dad walked off the job, they told me to wait."
+          ]
+        },
+        {
+          "text": "Why not give the phone to the police?",
+          "replies": [
+            "I did go to the precinct. They noted it, but since the company already said Dad walked off the job, they told me to wait, and nobody has asked about the phone yet."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "I only plugged it in to charge. The phone is full of counters and card codes, and there's a locked folder; I didn't dare tap around."
+    },
+    {
+      "type": "text",
+      "text": "The calendar on Dad's phone still says that this afternoon at 3 he's taking me to look at a used scooter."
+    },
+    {
+      "type": "text",
+      "text": "I don't need anyone to tell me Dad is innocent; if he did something wrong, just tell me straight. I only need to know what happened last night."
+    },
+    {
+      "type": "text",
+      "text": "Let's start with the smallest thing: I want to be sure Dad started his shift on time last night like always."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "context": "I want to be sure Dad started his shift last night like always. He writes all his shifts in the Calendar.",
+      "prompt": "What time does my dad's night shift start?",
+      "accepted": [
+        "22:00",
+        "22",
+        "2200",
+        "22:00 to 06:00",
+        "at 22:00",
+        "22:00 hours",
+        "2200 hours",
+        "twenty-two hundred",
+        "22 hundred",
+        "22 o'clock",
+        "10 pm",
+        "10pm",
+        "10:00 pm",
+        "10:00pm",
+        "10 p.m.",
+        "10:00 p.m.",
+        "at 10 pm",
+        "at 10pm",
+        "at 10",
+        "10 at night",
+        "10 o'clock",
+        "10 oclock",
+        "ten pm",
+        "ten o'clock",
+        "ten",
+        "10 pm to 6 am",
+        "10pm to 6am",
+        "10 pm - 6 am"
+      ],
+      "nearMisses": [
+        {
+          "answer": "21:52",
+          "reply": "Close, but that's when Dad arrives at the gate. His shift starts after that."
+        },
+        {
+          "answer": "2152",
+          "reply": "Close, but that's when Dad arrives at the gate. His shift starts after that."
+        },
+        {
+          "answer": "9:52 pm",
+          "reply": "Close, but that's when Dad arrives at the gate. His shift starts after that."
+        },
+        {
+          "answer": "9:52pm",
+          "reply": "Close, but that's when Dad arrives at the gate. His shift starts after that."
+        },
+        {
+          "answer": "9:52",
+          "reply": "Close, but that's when Dad arrives at the gate. His shift starts after that."
+        },
+        {
+          "answer": "952pm",
+          "reply": "Close, but that's when Dad arrives at the gate. His shift starts after that."
+        },
+        {
+          "answer": "06:00",
+          "reply": "That's when the shift ends. I'm asking for the start time."
+        },
+        {
+          "answer": "6:00",
+          "reply": "That's when the shift ends. I'm asking for the start time."
+        },
+        {
+          "answer": "0600",
+          "reply": "That's when the shift ends. I'm asking for the start time."
+        },
+        {
+          "answer": "6 am",
+          "reply": "That's when the shift ends. I'm asking for the start time."
+        },
+        {
+          "answer": "6am",
+          "reply": "That's when the shift ends. I'm asking for the start time."
+        },
+        {
+          "answer": "6:00 am",
+          "reply": "That's when the shift ends. I'm asking for the start time."
+        },
+        {
+          "answer": "six am",
+          "reply": "That's when the shift ends. I'm asking for the start time."
+        },
+        {
+          "answer": "6 in the morning",
+          "reply": "That's when the shift ends. I'm asking for the start time."
+        }
+      ],
+      "correctReply": "Correct, 22:00, and Dad did take over on time last night. But that doesn't explain why the post was empty in the morning.",
+      "unlocks": {
+        "apps": [
+          "photos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Dad writes every shift in the Calendar. Look at Friday evening, November 13.",
+          "appId": "calendar"
+        },
+        {
+          "level": 2,
+          "text": "The \"Night shift\" event on the evening of November 13 lists a start time and an end time.",
+          "appId": "calendar",
+          "itemId": "e01"
+        },
+        {
+          "level": 3,
+          "text": "Night shift at Marlowe: from 22:00 to 06:00 the next morning.",
+          "appId": "calendar",
+          "itemId": "e01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Dad's photos are open now. There's something I only learned last night: Friday night Dad was supposed to be off.",
+      "prompt": "According to the shift roster, whose shift is the night of November 13?",
+      "accepted": [
+        "Dean Whitaker",
+        "Dean",
+        "Whitaker",
+        "Mr. Whitaker",
+        "Mr. Dean Whitaker",
+        "Dean's shift",
+        "Whitaker's shift",
+        "Dean Whitaker's shift",
+        "Mr. Whitaker's shift",
+        "Dean's",
+        "Whitaker's",
+        "shift of Dean",
+        "Dean Whitaker's"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Frank",
+          "reply": "Dad is the one who really worked. But on the roster, whose name is in that cell?"
+        },
+        {
+          "answer": "Duane",
+          "reply": "Close, Duane is the Saturday night shift. Look at the Friday column again."
+        }
+      ],
+      "correctReply": "Dean. So Dad covered for him, and the swap was never reported to the captain. I still don't understand why he needed to swap so urgently.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Dad photographs the shift roster every week. Find the one for November 9–15.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "In the week 46 roster, find the \"Night\" row in the Friday November 13 column.",
+          "appId": "photos",
+          "itemId": "p06"
+        },
+        {
+          "level": 3,
+          "text": "The Friday November 13 night cell says Dean; that evening Dean texted Dad to ask him to cover at 20:40.",
+          "appId": "messages",
+          "itemId": "dean"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "context": "The recordings are open now. Mr. Novak the scrap dealer left a message: someone offered to sell six hundred pounds of the building's copper cable. And Dad photographed the cargo lift's control panel twice at the start of shifts, on the evenings of November 9 and November 11. I don't understand what Dad was counting.",
+      "prompt": "Between those two photos, how many more trips did the cargo lift's counter record?",
+      "accepted": [
+        "12",
+        "twelve",
+        "12 trips",
+        "twelve trips",
+        "12 runs",
+        "12 more",
+        "12 more trips",
+        "up 12",
+        "up by 12",
+        "plus 12",
+        "increased by 12",
+        "rose by 12",
+        "went up by 12",
+        "an increase of 12",
+        "12 trips more",
+        "12 lift trips"
+      ],
+      "nearMisses": [
+        {
+          "answer": "2418",
+          "reply": "That's the count on the evening of November 11. I'm asking how much it increased since the evening of November 9."
+        },
+        {
+          "answer": "002418",
+          "reply": "That's the count on the evening of November 11. I'm asking how much it increased since the evening of November 9."
+        },
+        {
+          "answer": "2,418",
+          "reply": "That's the count on the evening of November 11. I'm asking how much it increased since the evening of November 9."
+        },
+        {
+          "answer": "2406",
+          "reply": "That's the count on the evening of November 9. I'm asking how much it rose by the evening of November 11."
+        },
+        {
+          "answer": "002406",
+          "reply": "That's the count on the evening of November 9. I'm asking how much it rose by the evening of November 11."
+        },
+        {
+          "answer": "2,406",
+          "reply": "That's the count on the evening of November 9. I'm asking how much it rose by the evening of November 11."
+        },
+        {
+          "answer": "6",
+          "reply": "Close, 6 is the number of trips if you count both up and down. The counter counts each trip."
+        },
+        {
+          "answer": "six",
+          "reply": "Close, 6 is the number of trips if you count both up and down. The counter counts each trip."
+        },
+        {
+          "answer": "600",
+          "reply": "600 lb is the amount of copper cable Mr. Novak mentioned. I'm asking for the number of lift trips."
+        },
+        {
+          "answer": "600 lb",
+          "reply": "600 lb is the amount of copper cable Mr. Novak mentioned. I'm asking for the number of lift trips."
+        },
+        {
+          "answer": "600 pounds",
+          "reply": "600 lb is the amount of copper cable Mr. Novak mentioned. I'm asking for the number of lift trips."
+        },
+        {
+          "answer": "600 lbs",
+          "reply": "600 lb is the amount of copper cable Mr. Novak mentioned. I'm asking for the number of lift trips."
+        }
+      ],
+      "correctReply": "12 trips, and between the two photos there was only one night Dad wasn't on duty: Tuesday night, November 10. Who needs a cargo lift at midnight in an abandoned building? Mr. Novak's yard is right next to Gate B; he has a truck and knows the building well. The company says Dad was short on money; I want to look at Dad's finances.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": [
+          {
+            "id": "voiceMemos.r2",
+            "label": "Recording: Cargo lift count, November 11"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Dad photographed the cargo lift's control panel twice at the start of shifts. Find those two photos in Photos.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Compare the TRIP COUNT line in the November 9 evening photo with the November 11 evening photo, then subtract.",
+          "appId": "photos",
+          "itemId": "p08"
+        },
+        {
+          "level": 3,
+          "text": "002418 − 002406 = 12 trips, during the night of November 10 when Dad wasn't on duty.",
+          "appId": "photos",
+          "itemId": "p09"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "The statement is open now, and there's also a recording of Dad reading out the counter. The company says Dad was short on money and acted rashly. It's true that early in the month a large sum went out.",
+      "prompt": "How much money did my dad lend Dean?",
+      "accepted": [
+        "4500",
+        "4,500",
+        "$4,500",
+        "4500 dollars",
+        "4,500 dollars",
+        "4500 usd",
+        "4.5k",
+        "4.5K",
+        "4k5",
+        "four thousand five hundred",
+        "forty-five hundred",
+        "forty five hundred"
+      ],
+      "nearMisses": [
+        {
+          "answer": "3900",
+          "reply": "Close, that's the balance owed after Dean repaid part. I'm asking how much Dad lent at the start."
+        },
+        {
+          "answer": "3,900",
+          "reply": "Close, that's the balance owed after Dean repaid part. I'm asking how much Dad lent at the start."
+        },
+        {
+          "answer": "$3,900",
+          "reply": "Close, that's the balance owed after Dean repaid part. I'm asking how much Dad lent at the start."
+        },
+        {
+          "answer": "3.9k",
+          "reply": "Close, that's the balance owed after Dean repaid part. I'm asking how much Dad lent at the start."
+        },
+        {
+          "answer": "3.9K",
+          "reply": "Close, that's the balance owed after Dean repaid part. I'm asking how much Dad lent at the start."
+        },
+        {
+          "answer": "1500",
+          "reply": "The $1,500 on the evening of November 13 didn't go through. I'm asking about the amount that was successfully transferred."
+        },
+        {
+          "answer": "1,500",
+          "reply": "The $1,500 on the evening of November 13 didn't go through. I'm asking about the amount that was successfully transferred."
+        },
+        {
+          "answer": "$1,500",
+          "reply": "The $1,500 on the evening of November 13 didn't go through. I'm asking about the amount that was successfully transferred."
+        },
+        {
+          "answer": "1.5k",
+          "reply": "The $1,500 on the evening of November 13 didn't go through. I'm asking about the amount that was successfully transferred."
+        },
+        {
+          "answer": "1.5K",
+          "reply": "The $1,500 on the evening of November 13 didn't go through. I'm asking about the amount that was successfully transferred."
+        },
+        {
+          "answer": "6000",
+          "reply": "Close, but $6,000 includes the $1,500 that didn't go through. I'm asking about the amount successfully transferred."
+        },
+        {
+          "answer": "6,000",
+          "reply": "Close, but $6,000 includes the $1,500 that didn't go through. I'm asking about the amount successfully transferred."
+        },
+        {
+          "answer": "$6,000",
+          "reply": "Close, but $6,000 includes the $1,500 that didn't go through. I'm asking about the amount successfully transferred."
+        },
+        {
+          "answer": "6k",
+          "reply": "Close, but $6,000 includes the $1,500 that didn't go through. I'm asking about the amount successfully transferred."
+        },
+        {
+          "answer": "6K",
+          "reply": "Close, but $6,000 includes the $1,500 that didn't go through. I'm asking about the amount successfully transferred."
+        },
+        {
+          "answer": "600",
+          "reply": "That's the part Dean paid back. I'm asking how much Dad lent at the start."
+        },
+        {
+          "answer": "$600",
+          "reply": "That's the part Dean paid back. I'm asking how much Dad lent at the start."
+        }
+      ],
+      "correctReply": "$4,500, transferred on the evening of November 2. Dad was the lender, not the borrower. But someone who owed Dad asked to swap shifts exactly that night, and I can't set my mind at ease.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Look at the transfers out in early November in Bank.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "The transaction on the evening of November 2 has the recipient DEAN WHITAKER.",
+          "appId": "bank",
+          "itemId": "t09"
+        },
+        {
+          "level": 3,
+          "text": "Dad transferred $4,500 to Dean at 21:15 on November 2, with the memo \"Lend Dean\".",
+          "appId": "bank",
+          "itemId": "t09"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "The mailbox is open now. I remember Dad said he'd written a report about the missing cable, but he never said who he sent it to.",
+      "prompt": "Who did Dad send that report to?",
+      "accepted": [
+        "Graham Teague",
+        "Graham",
+        "Teague",
+        "Mr. Teague",
+        "Mr. Graham Teague",
+        "Mr. Graham",
+        "Graham Teague KAM",
+        "Teague KAM",
+        "Mr. Teague KAM",
+        "Graham from KAM",
+        "Mr. Teague from KAM",
+        "Mr. Teague at KAM",
+        "Graham Teague asset management",
+        "Mr. Teague asset management",
+        "Mr. Teague from asset management",
+        "Graham from asset management",
+        "graham.teague@kam-assets.com",
+        "Mr. Teague of KAM",
+        "Mr. Teague at Kestrel Asset Management",
+        "Graham Teague at Kestrel Asset Management",
+        "Graham Teague, KAM",
+        "Graham Teague - KAM",
+        "to Mr. Teague",
+        "to Graham Teague",
+        "to Graham"
+      ],
+      "nearMisses": [
+        {
+          "answer": "bank",
+          "reply": "You're on the right side. What's the recipient's name?"
+        },
+        {
+          "answer": "the bank side",
+          "reply": "You're on the right side. What's the recipient's name?"
+        },
+        {
+          "answer": "KAM",
+          "reply": "Right organization. Who there received the email?"
+        },
+        {
+          "answer": "KAM company",
+          "reply": "Right organization. Who there received the email?"
+        },
+        {
+          "answer": "AMC",
+          "reply": "Right organization. Who there received the email?"
+        },
+        {
+          "answer": "the asset management side",
+          "reply": "Right organization. Who there received the email?"
+        },
+        {
+          "answer": "asset management",
+          "reply": "Right organization. Who there received the email?"
+        },
+        {
+          "answer": "Maddox",
+          "reply": "Dad told the captain in the group chat from October 28. The written report went to someone else."
+        }
+      ],
+      "correctReply": "Mr. Graham Teague from asset management. A thief wouldn't write a report. But Mr. Teague's reply is strange: no follow-up questions, just telling Dad not to tell anyone. And Dad did one more thing without telling anyone.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.blueEyeShop",
+            "label": "Chat with Blue Eye Shop"
+          },
+          {
+            "id": "photos.p11",
+            "label": "Photo from November 10"
+          },
+          {
+            "id": "photos.p12",
+            "label": "Photo from November 11"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Search the mailbox for emails with \"Re:\".",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "The auto-reply on the morning of November 12 came from the very person who received the report.",
+          "appId": "mail",
+          "itemId": "m4"
+        },
+        {
+          "level": 3,
+          "text": "The recipient is Mr. Graham Teague, asset management specialist at KAM.",
+          "appId": "mail",
+          "itemId": "m5"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "A conversation and two photos have just appeared. In the Calendar, on the afternoon of November 11 Dad wrote \"install the eye at Gate B\". I don't understand what the \"eye\" is.",
+      "prompt": "What did my dad secretly install at Gate B?",
+      "accepted": [
+        "camera",
+        "a camera",
+        "the camera",
+        "mini camera",
+        "a mini camera",
+        "wifi camera",
+        "wi-fi camera",
+        "wifi mini camera",
+        "wi-fi mini camera",
+        "mini wifi camera",
+        "mini wi-fi camera",
+        "hidden camera",
+        "a hidden camera",
+        "security camera",
+        "a security camera",
+        "spy camera",
+        "battery camera",
+        "battery-powered camera",
+        "battery powered camera",
+        "small camera",
+        "a small camera",
+        "battery-powered mini camera",
+        "cam",
+        "mini cam",
+        "cctv",
+        "surveillance camera",
+        "motion camera",
+        "motion-activated camera",
+        "night vision camera",
+        "MX-2",
+        "MX2",
+        "MX 2",
+        "MX-2 camera",
+        "MX2 camera",
+        "MX-2 mini",
+        "MX2 mini",
+        "MX-2 mini camera",
+        "camera MX-2",
+        "mini camera MX-2",
+        "wifi mini camera MX-2",
+        "camcorder",
+        "video camera",
+        "a cam",
+        "a mini cam",
+        "1 camera",
+        "one camera"
+      ],
+      "nearMisses": [
+        {
+          "answer": "eye",
+          "reply": "That's just what Dad called it. What is it really?"
+        },
+        {
+          "answer": "peephole",
+          "reply": "That's just what Dad called it. What is it really?"
+        },
+        {
+          "answer": "light",
+          "reply": "Close, Gate B already has a light. Dad installed something that can see thanks to that light."
+        }
+      ],
+      "correctReply": "A mini camera, which Dad bought himself for $135. It records on its own when it detects motion and saves to Photos. I just saw a clip recorded last night, and also Dad's last recording at 01:09. I haven't dared to open either.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Clip at 01:21"
+          },
+          {
+            "id": "voiceMemos.r4",
+            "label": "Recording at 01:09"
+          },
+          {
+            "id": "messages.rita",
+            "label": "Message from number ending 0735"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "On the evening of November 10 Dad paid $135 to a shop. Look in Bank.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "Read the chat with Blue Eye Shop: Dad asked to buy a battery-powered device that can see at night.",
+          "appId": "messages",
+          "itemId": "blueEyeShop"
+        },
+        {
+          "level": 3,
+          "text": "Dad bought a wifi mini camera MX-2 and installed it at Gate B on the afternoon of November 11.",
+          "appId": "photos",
+          "itemId": "p11"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "Listen to the 01:09 recording first: Dad says the cargo lift just went up to the 13th floor, and the radio picked up a strange voice on channel 5. Twelve minutes later, the camera recorded its first clip. This morning Mr. Novak's wife also texted Dad's phone, with a report attached. Please take a close look at the truck in the clip for me.",
+      "prompt": "What color is the cab of the truck that entered Gate B at 01:21?",
+      "accepted": [
+        "white",
+        "white cab",
+        "white truck",
+        "white cabin",
+        "white van",
+        "white with blue tarp",
+        "white cab blue tarp",
+        "white cab, blue tarp",
+        "white and blue",
+        "white truck with blue tarp",
+        "white cab with blue tarp",
+        "white cab and blue tarp",
+        "a white cab",
+        "the cab is white",
+        "white truck blue tarp",
+        "white truck, blue tarp",
+        "white cab with a blue tarp",
+        "white cab, blue tarp on the bed",
+        "blue and white",
+        "white front",
+        "white cab, blue cargo tarp"
+      ],
+      "nearMisses": [
+        {
+          "answer": "blue",
+          "reply": "Blue is the tarp over the cargo bed. What about the cab?"
+        },
+        {
+          "answer": "light blue",
+          "reply": "Blue is the tarp over the cargo bed. What about the cab?"
+        },
+        {
+          "answer": "navy blue",
+          "reply": "Blue is the tarp over the cargo bed. What about the cab?"
+        }
+      ],
+      "correctReply": "White cab, cargo bed covered by a blue tarp. And according to the report Mr. Novak's wife sent, their truck is painted green and was in the impound lot from November 10 through the end of November 16, so it's not his truck. But the truck doesn't tell us who summoned it. I keep thinking of Dean, who was supposed to be on duty that night.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.julie",
+            "label": "Message from number ending 0394"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Open the new clip in Photos, recorded at 01:21.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Pause between seconds 3 and 6, when the truck passes under the gate light.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "White-cab truck, cargo bed covered by a blue tarp.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "context": "There's a message from an unknown number, sent close to 2 AM. It turns out Dean texted using his wife's phone. He owes Dad and asked urgently to swap shifts; he's the one I suspected most.",
+      "prompt": "What time was Dean's daughter born?",
+      "accepted": [
+        "01:42",
+        "1:42",
+        "0142",
+        "1:42 am",
+        "1:42am",
+        "01:42 am",
+        "1:42 a.m.",
+        "1.42",
+        "1 42",
+        "1 42 am",
+        "one forty-two",
+        "one forty two",
+        "one forty-two am",
+        "42 minutes past one",
+        "1:42 in the morning",
+        "1:42 at night",
+        "at 1:42",
+        "at 01:42",
+        "at 1:42 am",
+        "at 1:42am",
+        "18 minutes to two",
+        "18 to 2",
+        "0142 hours",
+        "01:42 hours",
+        "1:42 on november 14",
+        "1:42 am november 14",
+        "01:42 on november 14"
+      ],
+      "nearMisses": [
+        {
+          "answer": "01:55",
+          "reply": "Close, that's when the message was sent. The birth time is printed on the baby's wristband."
+        },
+        {
+          "answer": "1:55",
+          "reply": "Close, that's when the message was sent. The birth time is printed on the baby's wristband."
+        },
+        {
+          "answer": "155",
+          "reply": "Close, that's when the message was sent. The birth time is printed on the baby's wristband."
+        },
+        {
+          "answer": "1:55 am",
+          "reply": "Close, that's when the message was sent. The birth time is printed on the baby's wristband."
+        },
+        {
+          "answer": "1:55am",
+          "reply": "Close, that's when the message was sent. The birth time is printed on the baby's wristband."
+        },
+        {
+          "answer": "1.55",
+          "reply": "Close, that's when the message was sent. The birth time is printed on the baby's wristband."
+        },
+        {
+          "answer": "155 am",
+          "reply": "Close, that's when the message was sent. The birth time is printed on the baby's wristband."
+        },
+        {
+          "answer": "21:00",
+          "reply": "That's when they went into the hospital. I'm asking when the baby was born."
+        },
+        {
+          "answer": "9 pm",
+          "reply": "That's when they went into the hospital. I'm asking when the baby was born."
+        },
+        {
+          "answer": "9pm",
+          "reply": "That's when they went into the hospital. I'm asking when the baby was born."
+        },
+        {
+          "answer": "9:00 pm",
+          "reply": "That's when they went into the hospital. I'm asking when the baby was born."
+        },
+        {
+          "answer": "9:00",
+          "reply": "That's when they went into the hospital. I'm asking when the baby was born."
+        },
+        {
+          "answer": "21",
+          "reply": "That's when they went into the hospital. I'm asking when the baby was born."
+        },
+        {
+          "answer": "2100",
+          "reply": "That's when they went into the hospital. I'm asking when the baby was born."
+        },
+        {
+          "answer": "nine pm",
+          "reply": "That's when they went into the hospital. I'm asking when the baby was born."
+        }
+      ],
+      "correctReply": "01:42, at Eastside Maternity Hospital. When the truck entered Gate B, Dean was standing outside the delivery room, and the loan was to pay hospital fees. I wrongly suspected him. But Dad's card was still swiped out at 02:14, and Mr. Teague is still the one holding the card that goes up to the floor. I have no one else to rule out.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.uncleWalt",
+            "label": "Chat with Uncle Walt"
+          },
+          {
+            "id": "voiceMemos.r5",
+            "label": "Voicemail from Uncle Walt"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Read the new conversation from the number ending 0394 in Messages.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Zoom in on the photo sent at 01:57: the baby's wristband has the birth time printed on it.",
+          "appId": "messages",
+          "itemId": "julie"
+        },
+        {
+          "level": 3,
+          "text": "The wristband says: born at 01:42 on November 14, 2026.",
+          "appId": "messages",
+          "itemId": "julie"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "context": "The company says Dad swiped out of Gate B at 02:14 and vanished. Uncle Walt left a voicemail at 06:08, then sent Dad a photo taken in the lot at 06:20. I want to be sure what's in the photo is really Dad's.",
+      "prompt": "What license plate does the vehicle still in the lot on the morning of November 14 have?",
+      "accepted": [
+        "4TLC 318",
+        "4TLC318",
+        "4TLC-318",
+        "4 TLC 318",
+        "4TLC 318.",
+        "plate 4TLC 318",
+        "plate 4TLC318",
+        "license plate 4TLC 318",
+        "licence plate 4TLC 318",
+        "license plate is 4TLC 318",
+        "the plate is 4TLC 318",
+        "plate number 4TLC 318",
+        "plate number is 4TLC 318",
+        "motorcycle 4TLC 318",
+        "motorcycle plate 4TLC 318",
+        "motorcycle with plate 4TLC 318",
+        "bike 4TLC 318",
+        "his motorcycle 4TLC 318",
+        "4tlc 318",
+        "4tlc318"
+      ],
+      "nearMisses": [
+        {
+          "answer": "318",
+          "reply": "Close, the letters part of the plate is missing."
+        },
+        {
+          "answer": "4TLC",
+          "reply": "Close, the numbers part of the plate is missing."
+        },
+        {
+          "answer": "4 TLC",
+          "reply": "Close, the numbers part of the plate is missing."
+        },
+        {
+          "answer": "motorcycle",
+          "reply": "Right object. What's its plate number?"
+        },
+        {
+          "answer": "vehicle",
+          "reply": "Right object. What's its plate number?"
+        },
+        {
+          "answer": "bike",
+          "reply": "Right object. What's its plate number?"
+        },
+        {
+          "answer": "Dad's motorcycle",
+          "reply": "Right object. What's its plate number?"
+        },
+        {
+          "answer": "Dad's bike",
+          "reply": "Right object. What's its plate number?"
+        },
+        {
+          "answer": "Frank's motorcycle",
+          "reply": "Right object. What's its plate number?"
+        },
+        {
+          "answer": "Mr. Mercer's motorcycle",
+          "reply": "Right object. What's its plate number?"
+        },
+        {
+          "answer": "Mr. Mercer's bike",
+          "reply": "Right object. What's its plate number?"
+        },
+        {
+          "answer": "his motorcycle",
+          "reply": "Right object. What's its plate number?"
+        },
+        {
+          "answer": "scooter",
+          "reply": "Right object. What's its plate number?"
+        },
+        {
+          "answer": "moped",
+          "reply": "Right object. What's its plate number?"
+        },
+        {
+          "answer": "blue motorcycle",
+          "reply": "Right object. What's its plate number?"
+        },
+        {
+          "answer": "light-blue motorcycle",
+          "reply": "Right object. What's its plate number?"
+        },
+        {
+          "answer": "old motorcycle",
+          "reply": "Right object. What's its plate number?"
+        },
+        {
+          "answer": "motor",
+          "reply": "Right object. What's its plate number?"
+        },
+        {
+          "answer": "Honda",
+          "reply": "I don't know motorcycle makes. I'm asking for its plate number."
+        },
+        {
+          "answer": "Honda motorcycle",
+          "reply": "I don't know motorcycle makes. I'm asking for its plate number."
+        },
+        {
+          "answer": "Harley",
+          "reply": "I don't know motorcycle makes. I'm asking for its plate number."
+        },
+        {
+          "answer": "Harley Davidson",
+          "reply": "I don't know motorcycle makes. I'm asking for its plate number."
+        },
+        {
+          "answer": "Yamaha",
+          "reply": "I don't know motorcycle makes. I'm asking for its plate number."
+        },
+        {
+          "answer": "helmet",
+          "reply": "That's the helmet hanging on the motorcycle. I'm asking for the plate number of the vehicle."
+        },
+        {
+          "answer": "hat",
+          "reply": "That's the helmet hanging on the motorcycle. I'm asking for the plate number of the vehicle."
+        },
+        {
+          "answer": "lunchbox",
+          "reply": "The lunchbox was on the guard post desk; I took it home. I'm asking for the plate of the vehicle in the lot."
+        },
+        {
+          "answer": "jacket",
+          "reply": "The jacket is hanging at the post, Uncle Walt mentioned it in the voicemail. I'm asking for the plate of the vehicle in the lot."
+        }
+      ],
+      "correctReply": "4TLC 318. I just dug out Dad's vehicle registration note to compare: it's exactly Dad's motorcycle. Someone who walks off the shift at 2 AM but leaves his motorcycle behind, and leaves through the cargo gate. But that doesn't tell us who took Dad's card. Three things just arrived: Captain Maddox's voicemail, Mr. Teague's private message, and a carrier message.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.carrier",
+            "label": "Message from the carrier"
+          },
+          {
+            "id": "messages.graham",
+            "label": "Mr. Teague's private message"
+          },
+          {
+            "id": "voiceMemos.r6",
+            "label": "Captain's voicemail"
+          },
+          {
+            "id": "notes.n10",
+            "label": "Note: Vehicle papers"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Read the conversation with Uncle Walt, the morning of November 14.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Enlarge the photo Uncle Walt sent at 06:20 and read the white license plate at the back of the motorcycle.",
+          "appId": "messages",
+          "itemId": "uncleWalt"
+        },
+        {
+          "level": 3,
+          "text": "Plate in the photo: 4TLC 318.",
+          "appId": "messages",
+          "itemId": "uncleWalt"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "context": "Mr. Teague's private message: he's in Port Calder, and at 06:45 this morning security reported the cable missing even though nobody had gone up to the 13th floor. And the carrier reports a number called Dad three times in a row after 2 AM, when the captain hadn't been told Dad was covering.",
+      "prompt": "Whose number made the three missed calls at 02:20–02:31?",
+      "accepted": [
+        "Maddox",
+        "Captain Maddox",
+        "Dale Maddox",
+        "Dale",
+        "Mr. Maddox",
+        "Captain Dale Maddox",
+        "Maddox's number",
+        "Captain Maddox's number",
+        "Dale's number",
+        "Dale Maddox's number",
+        "Mr. Maddox's number",
+        "the captain",
+        "the captain's number",
+        "captain's number",
+        "Captain",
+        "security captain",
+        "captain Dale",
+        "(555) 010-0518",
+        "555-010-0518",
+        "555 010 0518",
+        "5550100518",
+        "555 0100518",
+        "010-0518",
+        "0100518",
+        "number (555) 010-0518",
+        "(555) 010-0518 Maddox",
+        "Maddox (555) 010-0518"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Dean",
+          "reply": "The number ending 0394 made one call at 02:04. I'm asking about the number that called three times."
+        },
+        {
+          "answer": "Whitaker",
+          "reply": "The number ending 0394 made one call at 02:04. I'm asking about the number that called three times."
+        },
+        {
+          "answer": "Dean Whitaker",
+          "reply": "The number ending 0394 made one call at 02:04. I'm asking about the number that called three times."
+        },
+        {
+          "answer": "Julie",
+          "reply": "The number ending 0394 made one call at 02:04. I'm asking about the number that called three times."
+        },
+        {
+          "answer": "Julie Whitaker",
+          "reply": "The number ending 0394 made one call at 02:04. I'm asking about the number that called three times."
+        },
+        {
+          "answer": "394",
+          "reply": "The number ending 0394 made one call at 02:04. I'm asking about the number that called three times."
+        },
+        {
+          "answer": "0394",
+          "reply": "The number ending 0394 made one call at 02:04. I'm asking about the number that called three times."
+        },
+        {
+          "answer": "ending 394",
+          "reply": "The number ending 0394 made one call at 02:04. I'm asking about the number that called three times."
+        },
+        {
+          "answer": "ending 0394",
+          "reply": "The number ending 0394 made one call at 02:04. I'm asking about the number that called three times."
+        },
+        {
+          "answer": "Walt",
+          "reply": "Uncle Walt called at 6 AM. I'm asking about the three calls just after 2."
+        },
+        {
+          "answer": "Uncle Walt",
+          "reply": "Uncle Walt called at 6 AM. I'm asking about the three calls just after 2."
+        },
+        {
+          "answer": "Pruitt",
+          "reply": "Uncle Walt called at 6 AM. I'm asking about the three calls just after 2."
+        },
+        {
+          "answer": "Graham",
+          "reply": "Mr. Teague only texted; he didn't call that night. Look up the number that called three times in Dad's contact list."
+        },
+        {
+          "answer": "Teague",
+          "reply": "Mr. Teague only texted; he didn't call that night. Look up the number that called three times in Dad's contact list."
+        },
+        {
+          "answer": "Mr. Teague",
+          "reply": "Mr. Teague only texted; he didn't call that night. Look up the number that called three times in Dad's contact list."
+        },
+        {
+          "answer": "Graham Teague",
+          "reply": "Mr. Teague only texted; he didn't call that night. Look up the number that called three times in Dad's contact list."
+        },
+        {
+          "answer": "518",
+          "reply": "Right last digits. Whose name did Dad save that number under?"
+        },
+        {
+          "answer": "number 518",
+          "reply": "Right last digits. Whose name did Dad save that number under?"
+        },
+        {
+          "answer": "ending 518",
+          "reply": "Right last digits. Whose name did Dad save that number under?"
+        },
+        {
+          "answer": "0518",
+          "reply": "Right last digits. Whose name did Dad save that number under?"
+        },
+        {
+          "answer": "ending 0518",
+          "reply": "Right last digits. Whose name did Dad save that number under?"
+        },
+        {
+          "answer": "number 0518",
+          "reply": "Right last digits. Whose name did Dad save that number under?"
+        }
+      ],
+      "correctReply": "Maddox's number. Three calls after 2 AM, while only by morning did Maddox call to scold Dean about the unreported shift swap. There may be another explanation; I don't dare say anything yet. Dad's Files app has just appeared, with a four-digit lock; Dad also left a note saying what the code is based on. And there's another photo Dad took of the cargo lift control panel on the night of November 12.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": [
+          {
+            "id": "photos.p14",
+            "label": "Photo from night of November 12"
+          },
+          {
+            "id": "notes.n1",
+            "label": "Note: Files folder code"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Read the carrier message that just appeared in Messages.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "The 06:16 message lists a number that called three times at 02:20, 02:22, 02:31. Look that number up in the \"Phone numbers\" note.",
+          "appId": "notes",
+          "itemId": "n8"
+        },
+        {
+          "level": 3,
+          "text": "Dad saved the number (555) 010-0518 as \"Captain Maddox\".",
+          "appId": "notes",
+          "itemId": "n8"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "Mr. Teague says his card TC-01 has been in the safe since October 22. Dad once wrote: to go up from the 6th floor, the cargo lift needs a technical card swiped, and the whole building has only two cards. The new photo is the lift's log page.",
+      "prompt": "On the nights the cargo lift went up to the 13th floor, which card was swiped?",
+      "accepted": [
+        "TC-02",
+        "TC02",
+        "TC 02",
+        "TC-2",
+        "TC2",
+        "TC 2",
+        "TC-O2",
+        "card TC-02",
+        "card TC02",
+        "card TC 02",
+        "card TC-2",
+        "card TC2",
+        "the TC-02 card",
+        "TC-02 card",
+        "technical card TC-02",
+        "technical card TC02",
+        "technical card TC 02",
+        "technical card 02",
+        "technical card 2",
+        "technical card #2",
+        "technical card number 2",
+        "tech card TC-02",
+        "tech card 02",
+        "card 02",
+        "card 2",
+        "card number 2",
+        "card #2",
+        "card no. 2",
+        "the second technical card",
+        "second technical card",
+        "TC-02 Maddox",
+        "TC-02 Captain Maddox",
+        "card TC-02 of Maddox",
+        "TC-02, Captain Maddox's card"
+      ],
+      "nearMisses": [
+        {
+          "answer": "TC-01",
+          "reply": "Close, but TC-01 appears only once, in the daytime on October 22. What about the 1 AM sessions?"
+        },
+        {
+          "answer": "TC 01",
+          "reply": "Close, but TC-01 appears only once, in the daytime on October 22. What about the 1 AM sessions?"
+        },
+        {
+          "answer": "TC01",
+          "reply": "Close, but TC-01 appears only once, in the daytime on October 22. What about the 1 AM sessions?"
+        },
+        {
+          "answer": "card TC-01",
+          "reply": "Close, but TC-01 appears only once, in the daytime on October 22. What about the 1 AM sessions?"
+        },
+        {
+          "answer": "card TC 01",
+          "reply": "Close, but TC-01 appears only once, in the daytime on October 22. What about the 1 AM sessions?"
+        },
+        {
+          "answer": "TC-1",
+          "reply": "Close, but TC-01 appears only once, in the daytime on October 22. What about the 1 AM sessions?"
+        },
+        {
+          "answer": "card TC-1",
+          "reply": "Close, but TC-01 appears only once, in the daytime on October 22. What about the 1 AM sessions?"
+        },
+        {
+          "answer": "technical card",
+          "reply": "Right kind of card. What's the card code?"
+        },
+        {
+          "answer": "a technical card",
+          "reply": "Right kind of card. What's the card code?"
+        },
+        {
+          "answer": "tech card",
+          "reply": "Right kind of card. What's the card code?"
+        },
+        {
+          "answer": "Maddox's card",
+          "reply": "Right holder. What's the card code printed in the log?"
+        },
+        {
+          "answer": "Captain Maddox's card",
+          "reply": "Right holder. What's the card code printed in the log?"
+        },
+        {
+          "answer": "Maddox",
+          "reply": "Right holder. What's the card code printed in the log?"
+        },
+        {
+          "answer": "Captain Maddox",
+          "reply": "Right holder. What's the card code printed in the log?"
+        },
+        {
+          "answer": "Dale Maddox",
+          "reply": "Right holder. What's the card code printed in the log?"
+        },
+        {
+          "answer": "Dale",
+          "reply": "Right holder. What's the card code printed in the log?"
+        },
+        {
+          "answer": "Mr. Maddox's card",
+          "reply": "Right holder. What's the card code printed in the log?"
+        },
+        {
+          "answer": "the captain's card",
+          "reply": "Right holder. What's the card code printed in the log?"
+        },
+        {
+          "answer": "captain's card",
+          "reply": "Right holder. What's the card code printed in the log?"
+        },
+        {
+          "answer": "Maddox card",
+          "reply": "Right holder. What's the card code printed in the log?"
+        },
+        {
+          "answer": "spare card",
+          "reply": "Right holder. What's the card code printed in the log?"
+        },
+        {
+          "answer": "security team's card",
+          "reply": "Right holder. What's the card code printed in the log?"
+        },
+        {
+          "answer": "the security team's card",
+          "reply": "Right holder. What's the card code printed in the log?"
+        },
+        {
+          "answer": "Maddox's technical card",
+          "reply": "Right holder. What's the card code printed in the log?"
+        },
+        {
+          "answer": "the captain's technical card",
+          "reply": "Right holder. What's the card code printed in the log?"
+        },
+        {
+          "answer": "Captain Maddox",
+          "reply": "Right holder. What's the card code printed in the log?"
+        },
+        {
+          "answer": "0417",
+          "reply": "Dad's card can't call the lift above the 6th floor. Look at the \"Card\" column in the log."
+        },
+        {
+          "answer": "card 0417",
+          "reply": "Dad's card can't call the lift above the 6th floor. Look at the \"Card\" column in the log."
+        },
+        {
+          "answer": "Dad's card",
+          "reply": "Dad's card can't call the lift above the 6th floor. Look at the \"Card\" column in the log."
+        }
+      ],
+      "correctReply": "TC-02, all five nights, exactly 12 trips every night; TC-01 appears only once in the daytime, matching Mr. Teague's statement. The card handover book in Files says who holds TC-02; I won't read that part for you. The Files code is the four digits printed on Dad's access card. There's one more clip, recorded exactly when Dad's card swiped out.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v02",
+            "label": "Clip at 02:14"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Open the photo that just appeared in Photos, taken 23:40 on the night of November 12.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "In the log, compare the \"Card\" column of the October 22 line with the nighttime lines.",
+          "appId": "photos",
+          "itemId": "p14"
+        },
+        {
+          "level": 3,
+          "text": "Every nighttime trip to floor 13 used card TC-02.",
+          "appId": "photos",
+          "itemId": "p14"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "context": "The second clip was recorded at 02:14, the exact second the timekeeping system reported card 0417 swiped out at Gate B. Look at both the helmet and the jacket of the person swiping, then open the issue record in Files.",
+      "prompt": "According to the issue record, which job title was the jacket and helmet of the person who swiped at 02:14 issued to?",
+      "accepted": [
+        "Captain",
+        "the captain",
+        "captain Maddox",
+        "Captain Maddox",
+        "Maddox",
+        "Dale Maddox",
+        "Dale",
+        "Mr. Maddox",
+        "Captain Dale Maddox",
+        "security captain",
+        "the security captain",
+        "guard captain",
+        "team captain",
+        "site captain",
+        "team leader",
+        "for the captain",
+        "the captain's",
+        "captain's",
+        "job title captain",
+        "the job title captain",
+        "captain job title"
+      ],
+      "nearMisses": [
+        {
+          "answer": "orange",
+          "reply": "Right color. Which job title does the record say that color was issued to?"
+        },
+        {
+          "answer": "orange jacket",
+          "reply": "Right color. Which job title does the record say that color was issued to?"
+        },
+        {
+          "answer": "yellow-orange",
+          "reply": "Right color. Which job title does the record say that color was issued to?"
+        },
+        {
+          "answer": "white helmet",
+          "reply": "Right helmet. Which job title does the record say that helmet was issued to?"
+        },
+        {
+          "answer": "orange jacket white helmet",
+          "reply": "Right outfit. Which job title does the record say that outfit was issued to?"
+        },
+        {
+          "answer": "staff",
+          "reply": "Shift staff are issued a different color jacket and no helmet. Review the clip and reread the record."
+        },
+        {
+          "answer": "shift staff",
+          "reply": "Shift staff are issued a different color jacket and no helmet. Review the clip and reread the record."
+        },
+        {
+          "answer": "guard",
+          "reply": "Which guard? The record lists by job title."
+        },
+        {
+          "answer": "1",
+          "reply": "Right, there is only one. Which job title was it issued to?"
+        }
+      ],
+      "correctReply": "Captain. The whole team has only one jacket of that color and one helmet like that; the person who opened the barrier for the truck at 01:21 was dressed exactly the same, while my dad and the men on shift wear a different color. From here I can't speak for you anymore.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Open the second clip in Photos and see what color jacket and what hat the person stepping up to the card reader is wearing.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open Files: the code is the four digits printed on Dad's access card, which he photographed in Photos. Then read the issue record.",
+          "appId": "files"
+        },
+        {
+          "level": 3,
+          "text": "The orange reflective jacket and white helmet are issued only to the captain (Files code: 0417).",
+          "appId": "photos",
+          "itemId": "v02"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "I don't think that's it. Please look again on the phone for me.",
+    "That doesn't match what I'm seeing. It may be in another app.",
+    "That doesn't seem right. Try comparing the dates and times.",
+    "I'm not sure. Read it carefully one more time."
+  ],
+  "finalePrompt": "I think I have enough now. Point it out for me: who caused my dad to be unable to come down from the 13th floor that night?",
+  "phone": {
+    "ownerName": "Mr. Mercer",
+    "clock": "21:30",
+    "today": "2026-11-14",
+    "wallpaperColor": "#1B1F2A",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#4A3B33",
+        "symbol": "figure.2.and.child.holdinghands",
+        "caption": "Last Christmas photo: Mr. Mercer standing between his two children, Emma and Daniel, in front of the house"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 11,
+        "markedDays": [
+          13,
+          14,
+          16,
+          22
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Messages",
+        "symbol": "message.fill",
+        "color": "#2F7BF6",
+        "unlockedAtStart": true,
+        "emptyMessage": "No messages",
+        "placeholderCaption": "Conversations on Mr. Mercer's phone",
+        "badgeCount": 1
+      },
+      {
+        "id": "photos",
+        "name": "Photos",
+        "symbol": "photo.fill",
+        "color": "#F2C94C",
+        "unlockedAtStart": false,
+        "emptyMessage": "No photos yet",
+        "placeholderCaption": "Photos Mr. Mercer took at the Marlowe tower",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notes",
+        "symbol": "note.text",
+        "color": "#E8B931",
+        "unlockedAtStart": true,
+        "emptyMessage": "No notes",
+        "placeholderCaption": "Mr. Mercer's notebook",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Voice Memos",
+        "symbol": "mic.fill",
+        "color": "#F0544F",
+        "unlockedAtStart": false,
+        "emptyMessage": "No recordings",
+        "placeholderCaption": "Voicemails and recordings",
+        "badgeCount": 2
+      },
+      {
+        "id": "bank",
+        "name": "Bank",
+        "symbol": "building.columns.fill",
+        "color": "#D8B56A",
+        "unlockedAtStart": false,
+        "emptyMessage": "No transactions",
+        "placeholderCaption": "Account and transaction history",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "Mail",
+        "symbol": "envelope.fill",
+        "color": "#3D9BF0",
+        "unlockedAtStart": false,
+        "emptyMessage": "No mail",
+        "placeholderCaption": "Mr. Mercer's inbox",
+        "badgeCount": 1
+      },
+      {
+        "id": "calendar",
+        "name": "Calendar",
+        "symbol": "calendar",
+        "color": "#E5484D",
+        "unlockedAtStart": true,
+        "emptyMessage": "No events",
+        "placeholderCaption": "November shift calendar",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "Files",
+        "symbol": "folder.fill",
+        "color": "#4FA3F7",
+        "unlockedAtStart": false,
+        "emptyMessage": "Folder empty",
+        "placeholderCaption": "Locked folder of documents",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "emma",
+      "name": "Emma (daughter)",
+      "color": "#D9467A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-10-18T21:45",
+          "text": "I sneaked a photo of you at the post 😄 In that reflective jacket you look like a street lamp.",
+          "imageFile": "chat01.jpg"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-18T21:50",
+          "text": "The company issued it. At night people only see you if you're lit up."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-05T12:40",
+          "text": "Mr. Teague from the bank scolded you again? You've looked grumpy since morning."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-05T12:55",
+          "text": "I just asked to borrow the card to go upstairs and he snapped like I was demanding the keys to the safe. He even threatened to replace me. Never mind him."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-06T21:20",
+          "text": "Tomorrow I'll take you to get your blood pressure checked, 8 o'clock. Don't skip out."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-06T21:25",
+          "text": "I remember."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-12T20:17",
+          "text": "I left your meal at the post, please listen to my message."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-12T22:40",
+          "text": "I ate. The baked fish was a bit salty. Next time less salt."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-13T20:50",
+          "text": "Tonight I'm covering for Dean. Can you bring the meal to the post?"
+        },
+        {
+          "from": "them",
+          "time": "2026-11-13T20:52",
+          "text": "Oh, but you're off tonight 😢 Okay, at 9:30 I'll bring it and leave it at the post, I'll ask Duane to keep an eye on it. Pot roast and steamed green beans, okay?"
+        },
+        {
+          "from": "them",
+          "time": "2026-11-13T21:45",
+          "text": "I left the meal at the post, and I'm back home now. When you get there eat right away before it gets cold. Don't forget to go look at scooters tomorrow."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-13T22:03",
+          "text": "I won't forget. Go to bed early."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-14T01:10",
+          "text": "I'm leaving the phone in the lunchbox. In the morning I'll come get the lunchbox like always. If you don't see me, give the phone to someone who can read it. Don't go upstairs."
+        }
+      ]
+    },
+    {
+      "id": "securityTeam",
+      "name": "Marlowe Security Team",
+      "color": "#5B6B7F",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-10-19T08:05",
+          "text": "Maddox: Notice. Asset management requires: from tomorrow, October 20, NO patrols from the 6th floor up; they're about to seal it. The Gate B camera is broken, I've reported it to them and am waiting for repair funds to be approved. Anyone going upstairs on their own, I'll write up. Understood?"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-19T08:20",
+          "text": "Walt: Understood. Is the cargo lift locked, Captain Maddox?"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-19T08:24",
+          "text": "Maddox: The cargo lift runs on a technical card, managed by the bank side. It's not your business."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-28T22:30",
+          "text": "Report to the captain: Gate B has fresh tire tracks and a piece of cable. Request an inspection."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-28T22:41",
+          "text": "Maddox: Write it in the shift handover book. The assets upstairs are the bank's business, I'll notify them. Our team just covers the guard post for the full hours."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-01T20:00",
+          "text": "Maddox: Week 45 schedule is posted at the post. Tuesday and Friday nights: Dean. No swapping shifts on your own. Swaps must be reported to me a day in advance."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-05T11:00",
+          "text": "Maddox: Mr. Mercer, Mr. Teague's side just sent an email about you asking to borrow the card. Don't make trouble for me with the property owner."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-08T20:03",
+          "text": "Maddox: Week 46 schedule is the same as last week. Tuesday November 10 and Friday November 13 nights: Dean."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-08T20:10",
+          "text": "Dean: Yes, got it."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-12T09:15",
+          "text": "Duane: Captain Maddox, the team's rain jackets are all torn."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-12T09:30",
+          "text": "Maddox: Will be issued next week. Make do for now."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-13T16:02",
+          "text": "Maddox: Tonight's night shift is Dean. Heavy rain forecast, remember to close the post's glass door. Show up on time. Understood?"
+        },
+        {
+          "from": "them",
+          "time": "2026-11-13T16:10",
+          "text": "Dean: Yes, understood."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-14T06:50",
+          "text": "Maddox: Mr. Mercer has abandoned his shift since 2 AM. Anyone who can reach him, tell me right away."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-14T06:55",
+          "text": "Walt: I've been calling and calling. He's not the type to walk off a shift, Captain."
+        }
+      ]
+    },
+    {
+      "id": "dean",
+      "name": "Dean (fellow guard)",
+      "color": "#7A5AF8",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-10-30T12:10",
+          "text": "Frank, are you there? Wanted to ask something"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-30T12:30",
+          "text": "Go ahead."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-30T12:33",
+          "text": "I'm in a tight spot with an urgent sum. Could you lend me some for now, I'll pay it all back by year-end. I don't dare ask anyone else."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-30T12:50",
+          "text": "Tell me honestly how much you need. And what's it for? I heard you're back to betting on the games."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-30T12:52",
+          "text": "It's not betting, I swear. It's a family matter, I'll tell you later."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-02T21:16",
+          "text": "I transferred it. Don't make me remind you."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-02T21:18",
+          "text": "Got it. I'm in your debt 🙏"
+        },
+        {
+          "from": "them",
+          "time": "2026-11-09T10:02",
+          "text": "I'm sending back a bit first, okay"
+        },
+        {
+          "from": "me",
+          "time": "2026-11-11T06:05",
+          "text": "Last night on duty, did you see any vehicle come through Gate B?"
+        },
+        {
+          "from": "them",
+          "time": "2026-11-11T06:20",
+          "text": "No. I sat at the front post the whole time, in that storm I never went out back. Why?"
+        },
+        {
+          "from": "me",
+          "time": "2026-11-11T06:22",
+          "text": "Nothing. I just asked."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-13T20:40",
+          "text": "Frank, please save me. Can you cover my shift tonight? Something urgent came up at home, I can't make it."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-13T20:44",
+          "text": "Okay. I'll come in at 22:00. Have you told the captain?"
+        },
+        {
+          "from": "them",
+          "time": "2026-11-13T20:46",
+          "text": "I haven't had time. Tomorrow I'll tell Maddox myself, don't say anything yet or I'll be fined. Also, could you lend me another $1,500?"
+        },
+        {
+          "from": "me",
+          "time": "2026-11-13T21:06",
+          "text": "I tried to transfer but the bank says it's under maintenance, it won't go through. I'll transfer again tomorrow."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-13T21:07",
+          "text": "Yes, thanks. My phone's about to die"
+        }
+      ]
+    },
+    {
+      "id": "gus",
+      "name": "Gus the scrap dealer",
+      "color": "#C9822B",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-10-28T17:50",
+          "text": "Chasing me off like I'm some evil spirit, is that right? I was standing outside the fence, I didn't go in."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-28T18:05",
+          "text": "Gate B isn't a place to park trucks. You know the rules."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-28T18:07",
+          "text": "Rules. Then whenever something goes missing, blame Gus the scrap man, right?"
+        },
+        {
+          "from": "them",
+          "time": "2026-11-11T19:22",
+          "text": "I just tried calling you but couldn't get through, left a message. Listen, it's about your building."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-11T21:40",
+          "text": "I heard it. Thank you. Do you remember the person's face?"
+        },
+        {
+          "from": "them",
+          "time": "2026-11-11T21:45",
+          "text": "Hat pulled low, mask covering everything. All I remember is the truck. Anyway, I want no part of it."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-13T19:05",
+          "text": "Tomorrow I'm going back to my hometown for my nephew's wedding. If anyone asks, say the yard is closed."
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "name": "Our family 🏠",
+      "color": "#2BA889",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-10-25T10:00",
+          "text": "Ray: Frank, for Hannah's memorial on November 22, Mom and I will come down the day before. I've sent you a bit toward the memorial."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-25T10:20",
+          "text": "You shouldn't have gone to the trouble. Is Mom okay after the ride?"
+        },
+        {
+          "from": "them",
+          "time": "2026-11-01T19:30",
+          "text": "Daniel: Dad, the school reminded me about fall semester tuition, due the 5th."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-01T19:42",
+          "text": "I transferred it straight to the school. You focus on your studies."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-01T19:43",
+          "text": "Daniel: Thank you Dad. I'll come home early for Christmas."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-08T12:05",
+          "text": "Emma: For Mom's memorial, I'm baking the apple pie, Dad don't buy any store-bought."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-08T12:30",
+          "text": "Okay. I'll buy a chicken. Your mom loved chicken noodle soup."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-12T07:10",
+          "text": "Ray: Can you take working nights all the time? Why not ask to move to day shift."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-12T07:40",
+          "text": "Night shift adds $360 in allowance. Daniel still has two more years."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-13T12:00",
+          "text": "Daniel: Saturday when you and Emma go look at scooters, take photos for me to see."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-13T12:15",
+          "text": "Okay. We'll look for a reliable one for your sister to commute."
+        }
+      ]
+    },
+    {
+      "id": "daniel",
+      "name": "Daniel (son)",
+      "color": "#3D7FD9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "me",
+          "time": "2026-11-08T08:02",
+          "text": "Dad sent November food money."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-08T08:10",
+          "text": "I got it. Dad, don't send so much, I can earn from tutoring."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-08T08:15",
+          "text": "Finish your studies first."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-09T23:10",
+          "text": "Dad, are you awake? Quick question: what kind of cable is 3x240, my teacher just mentioned it."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-09T23:20",
+          "text": "Three-core copper cable, 240 square millimeters per core. Thick as a wrist. Dad pulled that kind for over twenty years on ships. One foot weighs over four pounds."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-09T23:22",
+          "text": "Dad still remembers everything 😮"
+        },
+        {
+          "from": "me",
+          "time": "2026-11-09T23:25",
+          "text": "The trade soaks into you. Go to sleep."
+        }
+      ]
+    },
+    {
+      "id": "blueEyeShop",
+      "name": "Blue Eye Shop",
+      "color": "#1FA2A0",
+      "unread": false,
+      "availableAfterQuestion": 5,
+      "messages": [
+        {
+          "from": "me",
+          "time": "2026-11-10T20:20",
+          "text": "Do you still have a small, battery-powered camera that shows color at night?"
+        },
+        {
+          "from": "them",
+          "time": "2026-11-10T20:22",
+          "text": "Hello from the shop. We have the MX-2 mini, 10-day battery, color at night if the install spot has a light. On any motion it records a clip and sends it to your phone. $135, sir."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-10T20:25",
+          "text": "Where are clips saved?"
+        },
+        {
+          "from": "them",
+          "time": "2026-11-10T20:26",
+          "text": "Saved straight to Photos on your phone. If it loses signal, it uploads the backlog once signal returns."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-10T20:31",
+          "text": "I've transferred the money. I'll come pick it up tomorrow."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-10T20:32",
+          "text": "The shop received it. We're at 41 Cooper Street, open until 9 PM. Thank you ❤️"
+        },
+        {
+          "from": "me",
+          "time": "2026-11-11T17:05",
+          "text": "Installed. I can clearly see both the barrier and the card reader."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-11T17:06",
+          "text": "Enjoy it! Remember to put your phone on silent or it'll buzz with motion alerts all night."
+        }
+      ]
+    },
+    {
+      "id": "julie",
+      "color": "#B4513F",
+      "unread": true,
+      "phone": "(555) 010-0394",
+      "availableAfterQuestion": 7,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-11-14T01:55",
+          "text": "Frank, it's Dean, my phone died so I'm texting from my wife's phone, number ending 0394."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-14T01:56",
+          "text": "My wife gave birth, brother. A girl, 7 lb 1 oz. I've been at the hospital since 9 PM, only now daring to breathe."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-14T01:57",
+          "imageFile": "chat03.jpg"
+        },
+        {
+          "from": "them",
+          "time": "2026-11-14T01:58",
+          "text": "The money you lent me all went to hospital fees. I hid it because the pregnancy was weak, afraid saying it early would bring bad luck. I'm sorry."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-14T02:06",
+          "text": "Is your shift okay? I called but your phone is unreachable."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-14T07:10",
+          "text": "Maddox just called and yelled at me about swapping shifts without telling him. He says you walked off?? Where are you, call me back."
+        }
+      ]
+    },
+    {
+      "id": "uncleWalt",
+      "name": "Uncle Walt (morning shift)",
+      "color": "#8E6FD8",
+      "unread": true,
+      "availableAfterQuestion": 8,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-11-03T06:10",
+          "text": "Frank, yesterday I lost the 47 lottery number. I missed it by one digit. I've made tea, drink some when you get off shift."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-03T06:12",
+          "text": "Please quit the lottery for me."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-09T06:01",
+          "text": "Why do you keep going around to Gate B making things hard on yourself? The captain says no need."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-09T06:05",
+          "text": "I've done electrical work for over twenty years, I can tell at a glance what wire they've hauled off. Just leave me be."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-14T06:12",
+          "text": "Frank, where are you? I can't reach you."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-14T06:20",
+          "text": "This of yours is still sitting right here, cold to the touch. So what did you leave by?",
+          "imageFile": "chat04.jpg"
+        },
+        {
+          "from": "them",
+          "time": "2026-11-14T06:58",
+          "text": "Little Emma took the lunchbox home. Captain Maddox had barely arrived before saying you walked off. I don't believe it."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-14T07:20",
+          "text": "Duane says his wife works at the maternity hospital, and at 9 last night she saw Dean bringing his wife in. No wonder you had to cover."
+        }
+      ]
+    },
+    {
+      "id": "carrier",
+      "name": "BlueLine Mobile",
+      "color": "#6B7280",
+      "unread": true,
+      "availableAfterQuestion": 9,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-10-28T19:00",
+          "text": "BlueLine: You topped up $15. Balance: $18."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-05T09:00",
+          "text": "BlueLine: Your Flex30 plan will auto-renew on November 8. Text STOP FLEX30 to 9191 to cancel."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-08T00:05",
+          "text": "BlueLine: Flex30 plan renewed successfully, fee $9."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-14T06:16",
+          "text": "BlueLine: While your phone was unreachable, you had missed calls from: (555) 010-0394 (1 call: 02:04 on November 14); (555) 010-0518 (3 calls: 02:20, 02:22, 02:31 on November 14); (555) 010-0277 (2 calls: 06:05, 06:07 on November 14)."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-14T06:16",
+          "text": "BlueLine: You have 01 new voicemail from (555) 010-0277."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-14T06:41",
+          "text": "BlueLine: You have 01 new voicemail from (555) 010-0518."
+        }
+      ]
+    },
+    {
+      "id": "rita",
+      "color": "#A65F2B",
+      "unread": true,
+      "phone": "(555) 010-0735",
+      "availableAfterQuestion": 6,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-11-14T09:20",
+          "text": "Mr. Mercer, this is Rita, Mr. Novak's wife. This morning someone from security came to our yard asking where our truck went last night."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-14T09:21",
+          "imageFile": "chat02.jpg"
+        },
+        {
+          "from": "them",
+          "time": "2026-11-14T09:22",
+          "text": "Our truck has been in the Eastside impound lot since the 10th and can't be retrieved until after the 16th, here's the report."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-14T09:24",
+          "text": "Mr. Novak went back to his hometown early this morning for his nephew's wedding. The other day he called to tell you about the copper wire, remember?"
+        },
+        {
+          "from": "them",
+          "time": "2026-11-14T09:25",
+          "text": "Please say a word for us on your side, don't blame everything on our family."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-14T10:05",
+          "text": "If you read this, please text me back."
+        }
+      ]
+    },
+    {
+      "id": "graham",
+      "name": "Graham (KAM)",
+      "color": "#3F6B5A",
+      "unread": true,
+      "availableAfterQuestion": 9,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-11-13T17:12",
+          "text": "Frank, it's Graham. I'm texting your private number for discretion; many people can read company email."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-13T17:14",
+          "text": "I'm on a business trip in Port Calder until the end of November 15. My TC-01 card has been sealed in the safe since the October 22 inspection, and nobody has used it again. If the lift is still going up to the 13th floor, it's not with my card."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-13T17:16",
+          "text": "At 09:00 Monday November 16 I'm ordering a surprise inventory of the technical floor. I wrote the November 5 email harshly because I was told you intended to go upstairs on your own. Please forgive me."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-13T17:30",
+          "text": "I understand. I'll keep it quiet until Monday. Who told you that?"
+        },
+        {
+          "from": "them",
+          "time": "2026-11-13T17:33",
+          "text": "Come see me on Monday and I'll tell you. Keep working as usual, don't go up on your own."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-14T08:10",
+          "text": "Frank, security reports you walked off shift, and reports the whole cable batch missing since 06:45. When I asked who had gone up to the 13th floor to check, Maddox said nobody had. I'm changing my flight to come back tonight. Call me back."
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "p07",
+      "fileName": "IMG_2011.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2026-09-02T08:10",
+      "location": "Marlowe Tower, Kestrel City",
+      "color": "#2F4A6A",
+      "symbol": "person.text.rectangle.fill",
+      "caption": "Newly issued card",
+      "description": "A white plastic access card with a blue border from Ironbridge Security Company lies on a wooden desk: name FRANK MERCER, job title Security Guard, site Marlowe, card number 0417."
+    },
+    {
+      "id": "p01",
+      "fileName": "IMG_2188.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-10-18T21:40",
+      "location": "Marlowe Tower, Kestrel City",
+      "color": "#5A4A3A",
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "caption": "Meal brought by daughter",
+      "description": "A three-compartment stainless steel lunchbox on the security post desk, next to a yellow flashlight and a black radio; on the lid is a yellow sticky note in handwriting: \"Eat it all, Dad. E.\""
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_2203.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2026-10-21T22:15",
+      "location": "Marlowe Tower, Kestrel City",
+      "color": "#44403A",
+      "symbol": "doc.text.fill",
+      "caption": "Notice posted at the post",
+      "description": "A notice from Captain Dale Maddox posted on the post's board, stating it carries out a KAM request: from October 20, 2026 no patrols from the 6th floor up; cargo lift H1 runs only with a technical card; the Gate B camera is broken, reported to KAM, awaiting repair funding approval."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_2210.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2026-10-22T08:50",
+      "location": "Marlowe Tower, Kestrel City",
+      "color": "#2B3440",
+      "symbol": "list.bullet.rectangle.fill",
+      "caption": "Lobby directory",
+      "description": "Floor directory in the Marlowe Tower lobby: floors 14–18 and 6–12 are vacant offices, with red labels \"POWER CUT OFF\"; floor 13 is the technical floor with the generator room, main electrical cabinet room, and cable storage; floors 1–5 are the lobby and podium."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_2231.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2026-10-28T17:45",
+      "location": "Gate B, Marlowe Tower",
+      "color": "#3A3A36",
+      "symbol": "road.lanes",
+      "caption": "Concrete ground at Gate B",
+      "description": "Dusty concrete ground at Gate B: two fresh truck dual-wheel tracks; beside them lies a piece of black cable about a hand-span long, one end exposing the copper core, with white lettering printed on the sheath: \"MT-CU 3x240\"."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_2260.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2026-11-01T22:20",
+      "location": "Marlowe Tower, Kestrel City",
+      "color": "#3E3550",
+      "symbol": "tablecells.fill",
+      "caption": "Week 45 shift roster",
+      "description": "Week 45 shift roster (November 2–8) posted at the post, signed by Captain Dale Maddox. Night row: Monday Frank, Tuesday Dean, Wednesday Frank, Thursday Frank, Friday Dean, Saturday Duane, Sunday Frank."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_2274.HEIC",
+      "imageFile": "p13.jpg",
+      "takenAt": "2026-11-05T19:10",
+      "location": "Home, Eastside",
+      "color": "#4A4636",
+      "symbol": "bolt.fill",
+      "caption": "October electricity bill",
+      "description": "October 2026 electricity bill for the Frank Mercer household: 980 kWh, total $147, paid on November 5."
+    },
+    {
+      "id": "p15",
+      "fileName": "IMG_2281.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2026-11-07T08:40",
+      "location": "Cooper Street Clinic",
+      "color": "#36504A",
+      "symbol": "cross.case.fill",
+      "caption": "Prescription",
+      "description": "Prescription from Cooper Street General Clinic dated November 7, 2026 for Frank Mercer, age 52, diagnosis hypertension: amlodipine 5 mg, one tablet each morning after eating, 14 days; advised not to skip medication and not to stay up all night."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_2290.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2026-11-08T22:12",
+      "location": "Marlowe Tower, Kestrel City",
+      "color": "#3E3550",
+      "symbol": "tablecells.fill",
+      "caption": "Week 46 shift roster",
+      "description": "Week 46 shift roster (November 9–15) posted at the post, signed by Captain Dale Maddox. Night row: Monday November 9 Frank, Tuesday November 10 Dean, Wednesday November 11 Frank, Thursday November 12 Frank, Friday November 13 Dean, Saturday November 14 Duane, Sunday November 15 Frank."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_2296.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2026-11-09T22:05",
+      "location": "Cargo lift lobby, Marlowe Tower",
+      "color": "#1E2A24",
+      "symbol": "arrow.up.arrow.down.square.fill",
+      "caption": "Lift panel at start of shift",
+      "description": "Cargo lift H1 control panel in the lobby, green-text LCD screen: date 2026-11-09, 22:05, position T1, status IDLE, trip count 002406."
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_2299.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2026-11-09T23:30",
+      "location": "Stairwell A, 5th floor",
+      "color": "#3A3030",
+      "symbol": "lock.fill",
+      "caption": "Stairwell A door",
+      "description": "Iron door of stairwell A at the landing from floor 5 to floor 6: wrapped in a padlocked chain, red paper seal \"SEALED – KAM – OCT 22, 2026\", seal intact."
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_2305.PNG",
+      "imageFile": "p11.jpg",
+      "takenAt": "2026-11-10T20:33",
+      "color": "#1F4A4A",
+      "symbol": "cart.fill",
+      "caption": "Order screenshot",
+      "description": "Screenshot of Blue Eye Shop order: wifi mini camera MX-2, battery-powered, color at night, quantity 1, price $135, paid at 20:31 on November 10, 2026, pickup at 41 Cooper Street.",
+      "availableAfterQuestion": 5
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_2311.PNG",
+      "imageFile": "p12.jpg",
+      "takenAt": "2026-11-11T16:48",
+      "location": "Gate B, Marlowe Tower",
+      "color": "#26323A",
+      "symbol": "video.fill",
+      "caption": "Test screenshot",
+      "description": "Screenshot of the MX-2 camera app, channel \"GATE B\", live view at 16:48 on November 11: red-and-white striped barrier arm, card reader post on the left, wall with the text \"GATE B – CARGO VEHICLE ENTRANCE\", gate light above. Below it reads: motion detection ON, save clips to Photos ON.",
+      "availableAfterQuestion": 5
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_2318.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2026-11-11T22:05",
+      "location": "Cargo lift lobby, Marlowe Tower",
+      "color": "#1E2A24",
+      "symbol": "arrow.up.arrow.down.square.fill",
+      "caption": "Lift panel at start of shift",
+      "description": "Cargo lift H1 control panel in the lobby, green-text LCD screen: date 2026-11-11, 22:05, position T1, status IDLE, trip count 002418."
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_2327.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2026-11-12T23:40",
+      "location": "Cargo lift lobby, Marlowe Tower",
+      "color": "#1E2A24",
+      "symbol": "list.number",
+      "caption": "Cargo lift control panel",
+      "description": "Log page on the cargo lift H1 control panel. Line Oct 22: card TC-01, 09:14–10:26, floor 13, 2 trips. Lines Oct 28, Oct 31, Nov 4, Nov 7, Nov 11: all card TC-02, starting around 01:05–01:15, ending around 02:02–02:12, floor 13, 12 trips each night.",
+      "availableAfterQuestion": 10
+    },
+    {
+      "id": "p16",
+      "fileName": "IMG_2329.HEIC",
+      "imageFile": "p16.jpg",
+      "takenAt": "2026-11-12T23:55",
+      "location": "Stairwell B, 5th floor",
+      "color": "#33302A",
+      "symbol": "link",
+      "caption": "Stairwell B door",
+      "description": "Iron door of stairwell B at the landing from floor 5 to floor 6, at the back of the building: the chain has been cut, a broken link lies on the floor, the red seal is torn in two, and the door stands ajar into darkness."
+    },
+    {
+      "id": "p17",
+      "fileName": "IMG_2340.HEIC",
+      "imageFile": "p17.jpg",
+      "takenAt": "2026-11-13T22:10",
+      "location": "Marlowe Tower, Kestrel City",
+      "color": "#4A4238",
+      "symbol": "book.closed.fill",
+      "caption": "Shift handover book",
+      "description": "Shift handover book page dated November 13, 2026. Afternoon shift 14:00–22:00 Duane: nothing unusual. 22:00 night shift takeover: Frank Mercer, note \"covering for Dean\". Handover: radio 02, flashlight 02, 1 set of keys, lime-yellow reflective jackets complete. The 06:00 sign-out box is still empty."
+    },
+    {
+      "id": "p18",
+      "fileName": "IMG_2344.HEIC",
+      "imageFile": "p18.jpg",
+      "takenAt": "2026-11-14T01:07",
+      "location": "Cargo lift lobby, Marlowe Tower",
+      "color": "#14201A",
+      "symbol": "arrow.up.square.fill",
+      "caption": "Lift display",
+      "description": "A hurried, slightly tilted photo: cargo lift H1 control panel at 01:07 on November 14, 2026, the position display showing a very large 13 with an up arrow, status RUNNING, trip count 002419."
+    }
+  ],
+  "videos": [
+    {
+      "id": "v01",
+      "fileName": "MX2_20261114_012104.MP4",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2026-11-14T01:21",
+      "durationSec": 8,
+      "location": "Gate B, Marlowe Tower",
+      "caption": "Motion clip at Gate B",
+      "color": "#26323A",
+      "symbol": "video.fill",
+      "availableAfterQuestion": 6,
+      "description": "8-second clip from the MX-2 camera at Gate B, timestamp 2026-11-14 01:21:04 to 01:21:12. A person in an orange reflective jacket and white helmet raises the barrier; a small truck with a white cab and a deflated blue tarp over the cargo bed, headlights off, drives from right to left into the grounds."
+    },
+    {
+      "id": "v02",
+      "fileName": "MX2_20261114_021428.MP4",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2026-11-14T02:14",
+      "durationSec": 8,
+      "location": "Gate B, Marlowe Tower",
+      "caption": "Motion clip at Gate B",
+      "color": "#26323A",
+      "symbol": "video.fill",
+      "availableAfterQuestion": 11,
+      "description": "8-second clip from the MX-2 camera at Gate B, timestamp 2026-11-14 02:14:28 to 02:14:36. The white-cab truck drives from left to right outward, the blue tarp bulging high, two coils of black cable showing at the back of the bed. The person in the orange reflective jacket and white helmet steps up to the reader post and presses a white card with a blue border; the reader light turns green at 02:14:33."
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Files folder code",
+      "modifiedAt": "2026-11-12T08:40",
+      "body": "Important papers I keep in Files, locked.\nThe code is the four digits printed on my access card.\n\n- Don't write the code on paper\n- Emma knows what the card looks like",
+      "availableAfterQuestion": 10
+    },
+    {
+      "id": "n2",
+      "title": "Gate B",
+      "modifiedAt": "2026-10-28T23:10",
+      "body": "Afternoon October 28: fresh dual-wheel tracks at Gate B, small truck type.\nA piece of black cable dropped right at the barrier edge.\nThe Gate B camera has been \"broken\" since October 19; when asked, they say waiting for the bank to approve repair funds.\nReported in the group chat: told to log it, to be reported up to the bank.\nFor days now nobody has come down to look."
+    },
+    {
+      "id": "n3",
+      "title": "To do",
+      "modifiedAt": "2026-11-13T15:20",
+      "body": "- Buy AA batteries for the flashlight\n- Pay electricity bill (done)\n- Fix motorcycle brakes, before Saturday\n- Call Uncle Ray about the memorial\n- Saturday 15:00 take Emma to look at used scooters\n- Ask Emma to buy more medicine before November 20"
+    },
+    {
+      "id": "n4",
+      "title": "Draft – not sent",
+      "modifiedAt": "2026-11-13T23:40",
+      "body": "To: Eastside Precinct, Kestrel City Police.\nI am Frank Mercer, born 1974, night-shift security guard at the Marlowe building, 9 Wharf Road.\nI wish to report that someone has been taking electric cable from the building's technical floor at night…\n\n(unfinished)\nI haven't seen it with my own eyes so I don't dare write anyone's name. Tonight if the lift runs again, I'll go up to look and then finish writing."
+    },
+    {
+      "id": "n5",
+      "title": "Medication",
+      "modifiedAt": "2026-11-07T09:30",
+      "body": "Amlodipine 5 mg, 1 tablet in the morning, after eating.\n14-day prescription, ends November 20.\nEmma reminds: don't skip meals, don't drink strong tea on an empty stomach.\nThe strip in use is kept in the jacket pocket."
+    },
+    {
+      "id": "n6",
+      "title": "Hannah's memorial November 22",
+      "modifiedAt": "2026-11-08T12:45",
+      "body": "Roast chicken, chicken noodle soup, apple pie (Emma bakes), cornbread.\nUncle Ray and Mom come down from November 21.\nBuy white lilies, Hannah doesn't like roses.\nDaniel comes home Friday evening."
+    },
+    {
+      "id": "n7",
+      "title": "Cargo lift H1",
+      "modifiedAt": "2026-11-09T23:50",
+      "body": "Cargo lift H1 runs on its own power from the priority cabinet in the basement. If power to floors 6–18 is cut, the lift still runs.\nTo go up from floor 6 you must swipe a technical card. The whole building has only 2 cards.\nThe control panel in the lobby has a trip counter. Hold the MENU button for 3 seconds to get the log page.\nStaff access cards can't call the lift upward."
+    },
+    {
+      "id": "n8",
+      "title": "Phone numbers",
+      "modifiedAt": "2026-11-02T09:00",
+      "body": "Emma: (555) 010-0141\nDaniel: (555) 010-0620\nUncle Walt: (555) 010-0277\nDean: (555) 010-0393\nCaptain Maddox: (555) 010-0518\nGus the scrap dealer: (555) 010-0734\nCooper Street Clinic: (555) 017-0112"
+    },
+    {
+      "id": "n10",
+      "title": "Vehicle papers",
+      "modifiedAt": "2026-09-15T20:10",
+      "body": "Motorcycle plate 4TLC 318, registered under Frank Mercer.\nInsurance expires March 2027.\nOriginal registration kept in the drawer of the hall cabinet. Later transfer to Emma.",
+      "availableAfterQuestion": 9
+    },
+    {
+      "id": "n9",
+      "title": "November finances",
+      "modifiedAt": "2026-11-10T08:30",
+      "body": "Salary + night allowance: $2,840\nDaniel's tuition: paid\nDaniel's food money: $900\nElectricity: $147\nMedicine + checkup: just over $80\nDean's loan: see statement, promised by year-end\nSaving to buy Emma a scooter: not enough, ask prices first"
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Ironbridge Timekeeping",
+      "address": "timekeeping@ironbridge-security.com",
+      "to": "frank.mercer1974@mailnest.com",
+      "subject": "Card 0417: swiped OUT at 02:14 on November 14",
+      "time": "2026-11-14T02:14",
+      "unread": true,
+      "attachments": [],
+      "body": "Automatic notification.\n\nCard: 0417 – FRANK MERCER\nSite: Marlowe\nAction: OUT\nReader: Gate B (cargo vehicle entrance)\nTime: 02:14:33 on November 14, 2026\n\nSystem note: registered shift ends at 06:00. Early shift-end reports are sent to the captain at 06:30 daily."
+    },
+    {
+      "id": "m2",
+      "from": "Ironbridge Timekeeping",
+      "address": "timekeeping@ironbridge-security.com",
+      "to": "frank.mercer1974@mailnest.com",
+      "subject": "Card 0417: swiped IN at 21:52 on November 13",
+      "time": "2026-11-13T21:52",
+      "unread": false,
+      "attachments": [],
+      "body": "Automatic notification.\n\nCard: 0417 – FRANK MERCER\nSite: Marlowe\nAction: IN\nReader: Gate A (main gate)\nTime: 21:52:10 on November 13, 2026\n\nThis is an automatic email sent to the cardholder."
+    },
+    {
+      "id": "m3",
+      "from": "Graham Teague",
+      "address": "graham.teague@kam-assets.com",
+      "to": "frank.mercer1974@mailnest.com",
+      "subject": "Re: Use of technical card for cargo lift H1",
+      "time": "2026-11-05T10:20",
+      "unread": false,
+      "attachments": [],
+      "body": "To: Marlowe Site Security Team (Captain Maddox), cc Mr. Mercer.\n\nOn November 4 Mr. Frank Mercer asked to borrow the technical card for cargo lift H1 in order to \"inspect the 13th floor\".\n\nI remind you: security staff have no authority to enter the sealed area from the 6th floor up. The technical card is managed by me; I know who uses it and when. The 13th floor was inspected on October 22, the assets are intact, and no one needs to go up there again.\n\nI ask Mr. Mercer to stop recording and photographing the building's equipment without permission. All feedback should go through the captain.\n\nIf this recurs, KAM will ask Ironbridge to replace him. I am writing this plainly; is that clear?\n\nGraham Teague\nAsset Management Specialist, KAM"
+    },
+    {
+      "id": "m4",
+      "from": "Graham Teague",
+      "address": "graham.teague@kam-assets.com",
+      "to": "frank.mercer1974@mailnest.com",
+      "subject": "Auto-reply: Re: Report on cable loss at technical floor 13",
+      "time": "2026-11-12T08:31",
+      "unread": false,
+      "attachments": [],
+      "body": "I am currently out of the office and will reply slowly.\n\nFor urgent matters regarding Marlowe assets, please call the KAM Kestrel City office during business hours.\n\nGraham Teague"
+    },
+    {
+      "id": "m5",
+      "from": "Graham Teague",
+      "address": "graham.teague@kam-assets.com",
+      "to": "frank.mercer1974@mailnest.com",
+      "subject": "Re: Report on cable loss at technical floor 13",
+      "time": "2026-11-13T17:05",
+      "unread": false,
+      "attachments": [],
+      "body": "Mr. Mercer,\n\nI have received the report.\n\nDo not send this report to anyone else. Do not tell anyone on the security team, including the captain. Absolutely do not go up to the sealed area on your own.\n\nI will handle it Monday. I'll send you details privately; do not reply to this email.\n\nGraham"
+    },
+    {
+      "id": "m6",
+      "from": "Kestrel Federal",
+      "address": "notices@kestrelfederal.com",
+      "to": "frank.mercer1974@mailnest.com",
+      "subject": "Account balance change •••• 6603",
+      "time": "2026-11-02T21:16",
+      "unread": false,
+      "attachments": [],
+      "body": "Dear customer FRANK MERCER,\n\nAccount •••• 6603 just changed by -$4,500 at 21:15 on November 2, 2026.\nMemo: Lend Dean\nRecipient: DEAN WHITAKER\n\nThis is an automatic email, please do not reply."
+    },
+    {
+      "id": "m7",
+      "from": "Ridgemont University of Technology",
+      "address": "bursar@ridgemont-tech.edu",
+      "to": "frank.mercer1974@mailnest.com",
+      "subject": "Fall semester tuition notice, 2026–2027",
+      "time": "2026-10-30T09:00",
+      "unread": false,
+      "attachments": [
+        {
+          "name": "Tuition-notice-sem1.pdf",
+          "type": "pdf"
+        }
+      ],
+      "body": "Dear parent of student DANIEL MERCER (Electrical Engineering, Class of 2028),\n\nFall semester tuition: $3,200.\nDue date: November 5, 2026.\nParents may transfer directly to the school, clearly stating the student's full name in the memo.\n\nAccounting Office"
+    },
+    {
+      "id": "m8",
+      "from": "Ironbridge Administration Office",
+      "address": "admin@ironbridge-security.com",
+      "to": "frank.mercer1974@mailnest.com",
+      "subject": "October 2026 payslip",
+      "time": "2026-11-10T08:05",
+      "unread": false,
+      "attachments": [
+        {
+          "name": "Payslip-Oct-FrankMercer.pdf",
+          "type": "pdf"
+        }
+      ],
+      "body": "Mr. Frank Mercer,\n\nBase salary: $2,480\nNight shift allowance: $360\nNet pay: $2,840, transferred on November 10.\n\nQuestions about work hours should be raised through the captain before the 15th."
+    }
+  ],
+  "bank": {
+    "bankName": "Kestrel Federal",
+    "accountName": "Checking account",
+    "accountNumber": "6603",
+    "balance": 3420,
+    "transactions": [
+      {
+        "id": "t01",
+        "direction": "out",
+        "counterparty": "DEAN WHITAKER",
+        "memo": "Lend Dean some more",
+        "amount": -1500,
+        "date": "2026-11-13T21:05",
+        "status": "declined"
+      },
+      {
+        "id": "t02",
+        "direction": "out",
+        "counterparty": "DUNNE'S GROCERY STORE",
+        "memo": "AA batteries, extension cord",
+        "amount": -12,
+        "date": "2026-11-13T18:20",
+        "status": "completed"
+      },
+      {
+        "id": "t03",
+        "direction": "out",
+        "counterparty": "BLUE EYE SHOP",
+        "memo": "MX2 mini",
+        "amount": -135,
+        "date": "2026-11-10T20:31",
+        "status": "completed"
+      },
+      {
+        "id": "t04",
+        "direction": "in",
+        "counterparty": "IRONBRIDGE SECURITY SERVICES CO.",
+        "memo": "October salary",
+        "amount": 2840,
+        "date": "2026-11-10T08:00",
+        "status": "completed"
+      },
+      {
+        "id": "t05",
+        "direction": "in",
+        "counterparty": "DEAN WHITAKER",
+        "memo": "Dean repaying Frank part of it",
+        "amount": 600,
+        "date": "2026-11-09T10:01",
+        "status": "completed"
+      },
+      {
+        "id": "t06",
+        "direction": "out",
+        "counterparty": "DANIEL MERCER",
+        "memo": "Dad sent November food money",
+        "amount": -900,
+        "date": "2026-11-08T08:00",
+        "status": "completed"
+      },
+      {
+        "id": "t08",
+        "direction": "out",
+        "counterparty": "COOPER STREET PHARMACY",
+        "memo": "14-day blood pressure medicine",
+        "amount": -38,
+        "date": "2026-11-07T09:10",
+        "status": "completed"
+      },
+      {
+        "id": "t07",
+        "direction": "out",
+        "counterparty": "COOPER STREET GENERAL CLINIC",
+        "memo": "Blood pressure checkup",
+        "amount": -45,
+        "date": "2026-11-07T08:35",
+        "status": "completed"
+      },
+      {
+        "id": "t10",
+        "direction": "out",
+        "counterparty": "KESTREL POWER & LIGHT",
+        "memo": "October electricity bill",
+        "amount": -147,
+        "date": "2026-11-05T19:05",
+        "status": "completed"
+      },
+      {
+        "id": "t09",
+        "direction": "out",
+        "counterparty": "DEAN WHITAKER",
+        "memo": "Lend Dean",
+        "amount": -4500,
+        "date": "2026-11-02T21:15",
+        "status": "completed"
+      },
+      {
+        "id": "t11",
+        "direction": "out",
+        "counterparty": "RIDGEMONT UNIVERSITY OF TECHNOLOGY",
+        "memo": "Fall semester tuition, Daniel Mercer",
+        "amount": -3200,
+        "date": "2026-11-01T19:40",
+        "status": "completed"
+      },
+      {
+        "id": "t12",
+        "direction": "out",
+        "counterparty": "WHARF ROAD GAS STATION",
+        "amount": -21,
+        "date": "2026-10-30T21:30",
+        "status": "completed"
+      },
+      {
+        "id": "t13",
+        "direction": "out",
+        "counterparty": "BLUELINE MOBILE",
+        "memo": "Phone top-up",
+        "amount": -15,
+        "date": "2026-10-28T19:00",
+        "status": "completed"
+      },
+      {
+        "id": "t14",
+        "direction": "in",
+        "counterparty": "RAY MERCER",
+        "memo": "Sent Frank toward Hannah's memorial",
+        "amount": 300,
+        "date": "2026-10-25T09:50",
+        "status": "completed"
+      },
+      {
+        "id": "t15",
+        "direction": "out",
+        "counterparty": "SMS SERVICE FEE",
+        "amount": -3,
+        "date": "2026-10-20T23:59",
+        "status": "completed"
+      },
+      {
+        "id": "t16",
+        "direction": "in",
+        "counterparty": "IRONBRIDGE SECURITY SERVICES CO.",
+        "memo": "September salary",
+        "amount": 2660,
+        "date": "2026-10-10T08:00",
+        "status": "completed"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e01",
+      "title": "Night shift",
+      "start": "2026-11-13T22:00",
+      "end": "2026-11-14T06:00",
+      "allDay": false,
+      "location": "Marlowe Tower, 9 Wharf Road",
+      "note": "Last-minute shift swap, captain not told. Emma brings the meal before shift start.",
+      "color": "#2F7BF6"
+    },
+    {
+      "id": "e02",
+      "title": "Take Emma to look at used scooters",
+      "start": "2026-11-14T15:00",
+      "end": "2026-11-14T17:00",
+      "allDay": false,
+      "location": "Eastside used scooter lot",
+      "note": "Sleep in until noon then go. Bring the savings statement to check prices.",
+      "color": "#4CC38A"
+    },
+    {
+      "id": "e03",
+      "title": "Floor 13 inventory",
+      "start": "2026-11-16T09:00",
+      "end": "2026-11-16T11:00",
+      "allDay": false,
+      "location": "Marlowe Tower",
+      "note": "Monday. Haven't told anyone.",
+      "color": "#E5484D"
+    },
+    {
+      "id": "e04",
+      "title": "Night shift",
+      "start": "2026-11-15T22:00",
+      "end": "2026-11-16T06:00",
+      "allDay": false,
+      "location": "Marlowe Tower, 9 Wharf Road",
+      "color": "#2F7BF6"
+    },
+    {
+      "id": "e05",
+      "title": "Night shift",
+      "start": "2026-11-12T22:00",
+      "end": "2026-11-13T06:00",
+      "allDay": false,
+      "location": "Marlowe Tower, 9 Wharf Road",
+      "note": "Check the lift's log page when no one's around.",
+      "color": "#2F7BF6"
+    },
+    {
+      "id": "e06",
+      "title": "Send report to asset management",
+      "start": "2026-11-12T08:30",
+      "end": "2026-11-12T09:00",
+      "allDay": false,
+      "note": "Attach photos of Gate B and the counter table.",
+      "color": "#F5B83D"
+    },
+    {
+      "id": "e07",
+      "title": "Night shift",
+      "start": "2026-11-11T22:00",
+      "end": "2026-11-12T06:00",
+      "allDay": false,
+      "location": "Marlowe Tower, 9 Wharf Road",
+      "note": "Read the counter at start of shift.",
+      "color": "#2F7BF6"
+    },
+    {
+      "id": "e08",
+      "title": "Install the \"eye\" at Gate B",
+      "start": "2026-11-11T16:30",
+      "end": "2026-11-11T17:00",
+      "allDay": false,
+      "location": "Gate B",
+      "note": "While Duane is at dinner. Don't let anyone know.",
+      "color": "#E5484D"
+    },
+    {
+      "id": "e09",
+      "title": "Night shift",
+      "start": "2026-11-09T22:00",
+      "end": "2026-11-10T06:00",
+      "allDay": false,
+      "location": "Marlowe Tower, 9 Wharf Road",
+      "color": "#2F7BF6"
+    },
+    {
+      "id": "e10",
+      "title": "Blood pressure checkup",
+      "start": "2026-11-07T08:00",
+      "end": "2026-11-07T09:00",
+      "allDay": false,
+      "location": "Cooper Street General Clinic",
+      "note": "Emma takes me.",
+      "color": "#4CC38A"
+    },
+    {
+      "id": "e11",
+      "title": "Ask to borrow the technical card",
+      "start": "2026-11-04T14:00",
+      "end": "2026-11-04T14:30",
+      "allDay": false,
+      "note": "Call asset management. Refused.",
+      "color": "#F5B83D"
+    },
+    {
+      "id": "e12",
+      "title": "Security team meeting",
+      "start": "2026-10-28T21:30",
+      "end": "2026-10-28T22:00",
+      "allDay": false,
+      "location": "Gate A post",
+      "note": "Remind about duty schedule, issue rain jackets.",
+      "color": "#8E6FD8"
+    },
+    {
+      "id": "e13",
+      "title": "KAM team inspects technical floor",
+      "start": "2026-10-22T09:00",
+      "end": "2026-10-22T10:30",
+      "allDay": false,
+      "location": "Marlowe Tower, floor 13",
+      "note": "I carried the lamp along with the team. Generator, electrical cabinet, cable storage all complete. Sealed again.",
+      "color": "#F5B83D"
+    },
+    {
+      "id": "e14",
+      "title": "Hannah's memorial",
+      "start": "2026-11-22",
+      "allDay": true,
+      "location": "Home",
+      "note": "Roast chicken, chicken noodle soup, white lilies. Uncle Ray and Mom come down from November 21.",
+      "color": "#8E6FD8"
+    },
+    {
+      "id": "e15",
+      "title": "Deadline to pay Daniel's rent",
+      "start": "2026-11-28",
+      "allDay": true,
+      "note": "$720",
+      "color": "#4CC38A"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r1",
+      "kind": "voicemail",
+      "caller": "Gus the scrap dealer",
+      "recordedAt": "2026-11-11T19:20",
+      "transcript": [
+        {
+          "t": 0,
+          "speaker": "Gus",
+          "text": "Frank, it's Gus."
+        },
+        {
+          "t": 3,
+          "speaker": "Gus",
+          "text": "This afternoon a stranger offered to sell me six hundred pounds of copper wire."
+        },
+        {
+          "t": 10,
+          "speaker": "Gus",
+          "text": "The wire still has its black sheath, printed with M T. It's goods from your building, what else."
+        },
+        {
+          "t": 16,
+          "speaker": "Gus",
+          "text": "He drove a small truck, cargo bed fully covered with a tarp."
+        },
+        {
+          "t": 20,
+          "speaker": "Gus",
+          "text": "I'm not buying. Touch that stuff and you go to jail, I'm not that dumb."
+        },
+        {
+          "t": 25,
+          "speaker": "Gus",
+          "text": "I'm telling you so you know. If anything's missing, don't blame this Gus."
+        }
+      ],
+      "durationSec": 31,
+      "audioFile": "r1.m4a"
+    },
+    {
+      "id": "r2",
+      "kind": "memo",
+      "title": "Cargo lift count November 11",
+      "recordedAt": "2026-11-11T22:06",
+      "transcript": [
+        {
+          "t": 0,
+          "speaker": "Frank",
+          "text": "Twenty-two hours, six minutes, the eleventh of November. Start of shift."
+        },
+        {
+          "t": 6,
+          "speaker": "Frank",
+          "text": "Cargo lift count: two thousand four hundred eighteen."
+        },
+        {
+          "t": 10,
+          "speaker": "Frank",
+          "text": "Yesterday morning at handover it was two thousand four hundred and six."
+        },
+        {
+          "t": 15,
+          "speaker": "Frank",
+          "text": "Twelve trips in one night. And last night wasn't my shift."
+        },
+        {
+          "t": 21,
+          "speaker": "Frank",
+          "text": "Every time the number jumps by exactly twelve, and always on Tuesday and Friday nights."
+        }
+      ],
+      "durationSec": 28,
+      "audioFile": "r2.m4a",
+      "availableAfterQuestion": 3
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "caller": "Emma",
+      "recordedAt": "2026-11-12T20:15",
+      "transcript": [
+        {
+          "t": 0,
+          "speaker": "Emma",
+          "text": "Dad, it's Emma. You've put the phone on silent again."
+        },
+        {
+          "t": 5,
+          "speaker": "Emma",
+          "text": "I'm leaving the lunchbox at the post. Tomato soup and baked fish, eat it while it's hot."
+        },
+        {
+          "t": 11,
+          "speaker": "Emma",
+          "text": "I left your blood pressure pills in the jacket pocket, take one tomorrow morning."
+        },
+        {
+          "t": 17,
+          "speaker": "Emma",
+          "text": "Saturday don't forget to take me to look at scooters. Catch up on sleep first, then go."
+        }
+      ],
+      "durationSec": 24,
+      "audioFile": "r3.m4a"
+    },
+    {
+      "id": "r4",
+      "kind": "memo",
+      "title": "Quick note in the lift lobby",
+      "recordedAt": "2026-11-14T01:09",
+      "transcript": [
+        {
+          "t": 0,
+          "speaker": "Frank",
+          "text": "One oh nine in the morning, Saturday the fourteenth."
+        },
+        {
+          "t": 4,
+          "speaker": "Frank",
+          "text": "The cargo lift just ran. The lobby panel says floor thirteen."
+        },
+        {
+          "t": 9,
+          "speaker": "Frank",
+          "text": "Power's been cut up there for ages, there's no light."
+        },
+        {
+          "t": 13,
+          "speaker": "Radio",
+          "text": "Ten more minutes and the truck is at Gate B. Keep it tidy up there. Understood?"
+        },
+        {
+          "t": 19,
+          "speaker": "Frank",
+          "text": "Radio caught on channel five. The duty shift only uses channel two."
+        },
+        {
+          "t": 24,
+          "speaker": "Frank",
+          "text": "I'm leaving the phone in the lunchbox. Taking the flashlight, going up stairwell B to see for myself."
+        },
+        {
+          "t": 30,
+          "speaker": "Frank",
+          "text": "After I look I'll come right back down, then call Emma."
+        }
+      ],
+      "durationSec": 34,
+      "audioFile": "r4.m4a",
+      "availableAfterQuestion": 6
+    },
+    {
+      "id": "r5",
+      "kind": "voicemail",
+      "caller": "Uncle Walt",
+      "recordedAt": "2026-11-14T06:08",
+      "transcript": [
+        {
+          "t": 0,
+          "speaker": "Walt",
+          "text": "Frank, it's Walt. I came to take over the shift and there's nobody at the post."
+        },
+        {
+          "t": 6,
+          "speaker": "Walt",
+          "text": "The post light is still on, you haven't signed out in the handover book."
+        },
+        {
+          "t": 10,
+          "speaker": "Walt",
+          "text": "Your jacket is still hanging here, and the lunchbox is still on the desk."
+        },
+        {
+          "t": 15,
+          "speaker": "Walt",
+          "text": "Wherever you've gone, call me back. Little Emma will be coming over soon."
+        }
+      ],
+      "durationSec": 22,
+      "audioFile": "r5.m4a",
+      "availableAfterQuestion": 8
+    },
+    {
+      "id": "r6",
+      "kind": "voicemail",
+      "caller": "Captain Maddox",
+      "recordedAt": "2026-11-14T06:41",
+      "transcript": [
+        {
+          "t": 0,
+          "speaker": "Maddox",
+          "text": "Frank, it's Maddox. Where did you go leaving your shift?"
+        },
+        {
+          "t": 5,
+          "speaker": "Maddox",
+          "text": "The system says your card swiped out at Gate B at two fourteen."
+        },
+        {
+          "t": 10,
+          "speaker": "Maddox",
+          "text": "Leaving the post mid-shift gets the whole team fined by the company. You'd better explain."
+        },
+        {
+          "t": 16,
+          "speaker": "Maddox",
+          "text": "If you hear this, call me back immediately."
+        }
+      ],
+      "durationSec": 20,
+      "audioFile": "r6.m4a",
+      "availableAfterQuestion": 9
+    }
+  ],
+  "files": {
+    "passcode": "0417",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "Technical-card-handover-book.txt",
+        "type": "text",
+        "date": "2026-11-13T00:40",
+        "size": "2 KB",
+        "color": "#2F3A44",
+        "symbol": "creditcard.fill",
+        "textBody": "TECHNICAL CARD HANDOVER BOOK – CARGO LIFT H1\n(I copied this from the book in the post's filing cabinet, night of November 12)\n\nThe building has 02 technical cards. Only technical cards can call the lift to floors 6–18.\n\nTC-01\nHolder: KAM\nSigned by: Graham Teague, September 1, 2026\nNote: used October 22 (floor 13 inspection), then sealed in the KAM safe.\n\nTC-02\nHolder: Ironbridge Security Team\nSigned for by: Dale Maddox, September 1, 2026\nNote: \"incident backup\". No re-handover line.\n\nNo line records shift staff borrowing a card.",
+        "description": "Copy of the handover book for the two technical cards of cargo lift H1."
+      },
+      {
+        "id": "d2",
+        "name": "Uniform-issue-record.txt",
+        "type": "text",
+        "date": "2026-11-13T00:55",
+        "size": "2 KB",
+        "color": "#2F3A44",
+        "symbol": "tshirt.fill",
+        "textBody": "UNIFORM AND EQUIPMENT ISSUE RECORD – MARLOWE SITE\nDated September 1, 2026 (my copy)\n\n1. Lime-yellow reflective jackets: 04, for shift staff: Frank, Walt, Duane, Dean.\n2. Orange reflective jacket: 01, for the captain.\n3. White helmet: 01, for the captain (for site inspections).\n4. Radios: 03. 02 kept at the post, 01 held by the captain. Duty channel: channel 2.\n5. Yellow flashlights: 02, kept at the post.\n6. Access cards: 01 per person, swiped at Gate A when starting and ending a shift. Gate B is only for cargo vehicles with KAM papers.\n\nIssued by: Ironbridge Administration Office.\nReceived by: site captain.",
+        "description": "Copy of the issue record for reflective jackets, radios, flashlights for the security team."
+      },
+      {
+        "id": "d3",
+        "name": "Private-lift-count-log.txt",
+        "type": "text",
+        "date": "2026-11-13T22:05",
+        "size": "3 KB",
+        "color": "#2F3A44",
+        "symbol": "number",
+        "textBody": "CARGO LIFT H1 TRIP COUNTS\n(read from the lobby control panel, at the start of each of my shifts)\n\nNov 1 22:00  002382\nNov 2 22:00  002382\nNov 3 (Tuesday)  Dean's night shift\nNov 4 22:00  002394  (+12)\nNov 5 22:00  002394\nNov 6 (Friday)  Dean's night shift\nNov 7 (Saturday)  Duane's night shift\nNov 8 22:00  002406  (+12)\nNov 9 22:05  002406  photo taken\nNov 10 (Tuesday)  Dean's night shift\nNov 11 22:05  002418  (+12) photo taken\nNov 12 22:00  002418\nNov 13 22:02  002418  covering for Dean\n\nOn nights I'm on duty the count never jumps.\nAsked Duane: didn't hear the lift run on the night of Nov 7.\nAsked Dean: says the captain told him that on whichever nights Dean is on duty, just sit at the front post, no need to go around back.\n12 trips is 6 up-and-down rounds. Enough to move several large cable reels.\n\nNote: the lift log uses calendar days. 01:00 AM on Nov 11 means during the Tuesday Nov 10 night shift.",
+        "description": "Mr. Mercer's own table of the cargo lift's trip counts, night by night."
+      },
+      {
+        "id": "d4",
+        "name": "Report-sent-to-KAM.txt",
+        "type": "text",
+        "date": "2026-11-12T08:25",
+        "size": "2 KB",
+        "color": "#2F3A44",
+        "symbol": "doc.text.fill",
+        "textBody": "To: Mr. Graham Teague, KAM\nReporter: Frank Mercer, night-shift security guard, Marlowe site.\n\n1. Since October 28, Gate B has truck tire tracks and a piece of black cable printed MT-CU 3x240.\n2. The cargo lift H1 trip counter rose by exactly 12 trips after each Tuesday and Friday night, the nights I'm not on duty (table attached).\n3. On November 11 someone offered to sell a nearby scrap yard about 600 lb of copper cable with its sheath intact.\n4. I have no technical card so I haven't been able to go up to the 13th floor to confirm.\n\nI request that you order an inventory of the technical floor. I take responsibility for the content of this report.",
+        "description": "The report Mr. Mercer sent to KAM on the morning of November 12."
+      },
+      {
+        "id": "d5",
+        "name": "For-Emma.txt",
+        "type": "text",
+        "date": "2026-11-13T23:50",
+        "size": "1 KB",
+        "color": "#2F3A44",
+        "symbol": "heart.text.square.fill",
+        "textBody": "Emma,\n\nIf you're reading this, it means I didn't get to tell you myself.\n\nI didn't take anything from the building. Over twenty years pulling cable below deck, I know people are gutting the 13th floor, and I know they will need someone to pin it on.\n\nEverything I recorded is on the phone: lift counts, photos, clips at Gate B. I haven't seen it with my own eyes so I don't dare write anyone's name.\n\nMonday November 16 asset management comes for the inventory. You keep the phone until then and give it to the right person.\n\nI've paid Daniel's tuition. I take my medicine regularly. Saturday we're still going to look at scooters.\n\nDad.",
+        "description": "The letter Mr. Mercer wrote to his daughter on the night of November 13."
+      }
+    ]
+  },
+  "suspects": [
+    {
+      "id": "dean",
+      "name": "Dean Whitaker",
+      "role": "Fellow guard, owes Mr. Mercer",
+      "color": "#3D2E4A",
+      "symbol": "person.badge.clock.fill"
+    },
+    {
+      "id": "gus",
+      "name": "Gus Novak",
+      "role": "Owner of the scrap yard next to the building",
+      "color": "#4A3B2E",
+      "symbol": "shippingbox.fill"
+    },
+    {
+      "id": "graham",
+      "name": "Graham Teague",
+      "role": "Asset manager, KAM",
+      "color": "#2E3A4A",
+      "symbol": "briefcase.fill"
+    },
+    {
+      "id": "dale",
+      "name": "Dale Maddox",
+      "role": "Marlowe security captain",
+      "color": "#4A2E2E",
+      "symbol": "shield.lefthalf.filled"
+    }
+  ],
+  "culpritId": "dale",
+  "ending": {
+    "truth": [
+      "Since late October, every Tuesday and Friday night a crew has gone up to technical floor 13 to cut copper cable. The lift log shows all five nights the lift was called by card TC-02, exactly 12 trips each night; the handover book shows TC-02 was signed for by Captain Dale Maddox and never handed over again.",
+      "Maddox prepared the way in advance: invoking asset management's request to ban patrols from the 6th floor up, letting the Gate B camera stay broken, scheduling Dean on exactly those nights and telling Dean to sit at the front post. Mr. Mercer, with over twenty years as a ship electrician, recognized the cable piece at Gate B, kept his own lift counts, installed a $135 camera and sent a report to KAM.",
+      "On the evening of November 13 Dean's wife went into labor, Dean asked Mr. Mercer to cover without reporting to the captain; the baby girl was born at 01:42 at Eastside Maternity Hospital. Maddox therefore did not know the person at the post that night was Mr. Mercer. At 01:07 the cargo lift showed floor 13; at 01:09 Mr. Mercer recorded audio, put the phone into the lunchbox and went up via stairwell B.",
+      "At 01:21, Mr. Mercer's camera recorded the person in the orange reflective jacket opening the barrier for the truck; the whole team has only one orange jacket, issued to the captain. Mr. Mercer was caught on the 13th floor and locked in the electrical cabinet room. At 02:14, the same orange-jacketed person swiped card 0417 out at Gate B to stage Mr. Mercer walking off the job, then from Maddox's number there were three calls to his phone at 02:20–02:31 to probe where the phone was.",
+      "In the morning Mr. Mercer's motorcycle was still in the lot, his pill strip still in the jacket pocket. From 06:45 security had reported the whole cable batch missing, while Maddox himself told Mr. Teague that nobody had gone up to the 13th floor. The voice on the radio that night transmitted on channel 5, and the team's third radio is held by the captain. Mr. Novak's truck was impounded; Mr. Teague was on a business trip in Port Calder, his TC-01 card was used only once in the daytime on October 22, and he himself scheduled the November 16 inventory.",
+      "On the night of November 14, Emma took a copy of the phone to the precinct along with KAM staff. They opened stairwell B's door, went up to the unlit 13th floor and found Mr. Mercer in the electrical cabinet room: tired, thirsty, but alert. This is the investigation's conclusion from the phone; the rest belongs to the authorities. Emma texted: \"Dad asked where the lunchbox is. I told him I washed it, tomorrow I'll bring him a meal again.\""
+    ],
+    "wrongVerdictNote": "Doesn't match what's on the phone. Try comparing two things again: which card called the cargo lift to the 13th floor in the log and who signed for that card; and the jacket color of the person who swiped at 02:14 against the uniform issue record."
+  }
+}

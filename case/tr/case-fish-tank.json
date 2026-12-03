@@ -1,0 +1,2149 @@
+{
+  "id": "fish-tank",
+  "title": "Süs Balığı Akvaryumu",
+  "language": "tr",
+  "voices": {
+    "Ben Calloway": {
+      "gender": "male"
+    },
+    "Dean Ortiz": {
+      "gender": "male"
+    },
+    "Kyle Rhodes": {
+      "gender": "male"
+    },
+    "Lena Brooks": {
+      "gender": "female"
+    },
+    "Nora": {
+      "gender": "female"
+    },
+    "Walter Pruitt": {
+      "gender": "male"
+    }
+  },
+  "narrator": {
+    "name": "Nora Pruitt",
+    "role": "Walter Pruitt'in eşi",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "title",
+      "text": "10 Mart Salı sabahı",
+      "subtitle": "Walter Pruitt'in süs balığı dükkânı, Oakbridge"
+    },
+    {
+      "type": "lockscreen",
+      "time": "07:20",
+      "date": "10 Mart Salı",
+      "wallpaperColor": "#2E4C5C",
+      "notifications": [
+        {
+          "app": "Telefon",
+          "title": "Nora",
+          "body": "6 cevapsız arama",
+          "time": "23:52"
+        },
+        {
+          "app": "takvim",
+          "title": "Ben'e balık teslimi",
+          "body": "07:00 · Balık pazarı · 30 balık",
+          "time": "06:45"
+        },
+        {
+          "app": "Anımsatıcı",
+          "title": "Yaşlı balıkları besle",
+          "body": "Sabah 7. Yaşlı balıklar ayrı beslenir.",
+          "time": "07:00"
+        },
+        {
+          "app": "Telefon",
+          "title": "Ben Calloway",
+          "body": "2 cevapsız arama",
+          "time": "07:09"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "O sabah 7:20'de tezgâh çekmecesini açtım ve o ekranı gördüm. Walt'ın telefonu, bana söylediği yerde duruyordu."
+    },
+    {
+      "type": "text",
+      "text": "Ben Nora, balık dükkânı sahibi Walt'ın eşiyim. Walt 9 Mart akşamından beri eve dönmedi."
+    },
+    {
+      "type": "text",
+      "text": "Herkes Walt'ın balık alımından doğan borçlar yüzünden kaçtığını söylüyor. Ama o akşam ertesi sabah saat 7'de bir müşteriye balık teslimatı daha vardı."
+    },
+    {
+      "type": "text",
+      "text": "Polise bildirdim. Not aldılar ama bu telefonun hepsini okumadılar. Gözlerim zayıf; üstündeki küçük yazıları okuyamıyorum."
+    },
+    {
+      "type": "text",
+      "text": "Telefon her sabah saat 7'de yaşlı balıkları beslememi hatırlatıyor. Altı sabahtır onları onun yerine ben besliyorum."
+    },
+    {
+      "type": "text",
+      "text": "Teselli değil, gerçeği istiyorum. Yanılıyorsam, yanıldığımı söyle yeter."
+    },
+    {
+      "type": "text",
+      "text": "İlk adım küçük: Fotoğraflar uygulamasını aç ve 9 Mart akşamı çekilmiş su ölçer ekranı fotoğrafına bak."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "Telefonda Fotoğraflar uygulaması açık. 9 Mart akşamı çekilen su ölçer ekranı fotoğrafı telefondaki en yeni fotoğraf.",
+      "prompt": "O fotoğraftaki su ölçer ekranı kaç derece gösteriyor?",
+      "accepted": [
+        "26.5",
+        "26,5",
+        "26.5C",
+        "26,5C",
+        "26.5 C",
+        "26.5°C",
+        "26,5°C",
+        "26.5 derece",
+        "26,5 derece",
+        "yirmi altı virgül beş",
+        "26.5 °C",
+        "26.5 degrees",
+        "26.5 degrees C",
+        "26.5 degrees Celsius",
+        "twenty-six point five",
+        "twenty six point five",
+        "26 point 5"
+      ],
+      "nearMisses": [
+        {
+          "answer": "7.2",
+          "reply": "Bu pH değeri. Ekranın ortasındaki büyük sayıya bak."
+        },
+        {
+          "answer": "26",
+          "reply": "Ondalık kısım eksik. Ekrandaki sayının tamamını oku."
+        }
+      ],
+      "correctReply": "Doğru, ekran 26,5 derece gösteriyor. Bu sıcaklık o sırada dükkânda kimin olduğunu henüz söylemiyor.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Fotoğraflar uygulamasında, 9 Mart akşamına ait su ölçer ekranı fotoğrafına bak.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Su ölçer ekranı fotoğrafını aç ve karenin ortasını yakınlaştır.",
+          "appId": "photos",
+          "itemId": "p01"
+        },
+        {
+          "level": 3,
+          "text": "Okuman gereken sayı ekrandaki en büyük sayı ve ondalık kısmı var.",
+          "appId": "photos",
+          "itemId": "p01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Artık premium akvaryumun su sıcaklığını biliyorsun. Walt'ın notu premium akvaryumdan ayrı bir kodla söz ediyor.",
+      "prompt": "Premium akvaryumun etiketi hangi kod?",
+      "accepted": [
+        "K-03",
+        "K03",
+        "k 03",
+        "akvaryum K-03",
+        "K-03 akvaryumu",
+        "kod K-03",
+        "tank K-03",
+        "K-03 tank",
+        "tank K03",
+        "code K-03"
+      ],
+      "nearMisses": [
+        {
+          "answer": "K-01",
+          "reply": "Bu normal akvaryum. Premium akvaryumun kodunu bul."
+        }
+      ],
+      "correctReply": "Doğru, premium akvaryumun etiketi K-03. Bu kod kaç balık kaldığını henüz söylemiyor.",
+      "unlocks": {
+        "apps": [
+          "calendar"
+        ],
+        "items": [
+          {
+            "id": "photos.p03",
+            "label": "Balık kasası fotoğrafı"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Balık sayımıyla ilgili notları oku.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "9 Mart tarihli balık sayım notunu aç.",
+          "appId": "notes",
+          "itemId": "n2"
+        },
+        {
+          "level": 3,
+          "text": "Kod K harfiyle başlıyor ve premium akvaryum satırında.",
+          "appId": "notes",
+          "itemId": "n2"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "mediaOnly": true,
+      "context": "Takvimde 10 Mart sabahı Ben'e bir teslimat görünüyor. Balık kasası fotoğrafı Fotoğraflar uygulamasında yeni belirdi.",
+      "prompt": "O fotoğraftaki kasanın üzerindeki irsaliye kodu nedir?",
+      "accepted": [
+        "VC-7319",
+        "VC7319",
+        "vc 7319",
+        "irsaliye VC-7319",
+        "irsaliye kodu VC-7319",
+        "kod VC-7319",
+        "waybill VC-7319",
+        "waybill code VC-7319",
+        "code VC-7319"
+      ],
+      "nearMisses": [
+        {
+          "answer": "7319",
+          "reply": "Kodun harfleri eksik. Kasanın üzerindeki kodun tamamını oku."
+        },
+        {
+          "answer": "VC-7391",
+          "reply": "Son iki rakam yer değiştirmiş. Kasadaki kodu yeniden oku."
+        }
+      ],
+      "correctReply": "Doğru, fotoğraftaki irsaliye kodu VC-7319. Bu kod balık kasasını kimin gönderdiğini henüz söylemiyor.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Fotoğraflar uygulamasında balık teslimat kasası fotoğrafına bak.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Balık kasası fotoğrafını aç ve kasadaki etikete yakınlaştır.",
+          "appId": "photos",
+          "itemId": "p03"
+        },
+        {
+          "level": 3,
+          "text": "Kod VC ile başlıyor ve dört rakamı var.",
+          "appId": "photos",
+          "itemId": "p03"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "Balık kasasındaki irsaliye koduna ulaştın. Hesap özetinde teslimat tarihinden önce Ben'den gelen iki transfer görünüyor.",
+      "prompt": "Ben'in iki transferi toplam kaç eder?",
+      "accepted": [
+        "2200",
+        "2.200",
+        "$2,200",
+        "$2200",
+        "2.2k",
+        "2200 dolar",
+        "2.200 dolar",
+        "2200 usd",
+        "iki bin iki yüz",
+        "2,200",
+        "2200 dollars",
+        "twenty-two hundred",
+        "twenty two hundred",
+        "two thousand two hundred"
+      ],
+      "nearMisses": [
+        {
+          "answer": "1,400",
+          "reply": "Bu ikinci transfer. Kaporayı da ekle."
+        },
+        {
+          "answer": "800",
+          "reply": "Bu kapora. İkinci transferi de ekle."
+        },
+        {
+          "answer": "$1,400",
+          "reply": "Bu ikinci transfer. Kaporayı da ekle."
+        },
+        {
+          "answer": "$800",
+          "reply": "Bu kapora. İkinci transferi de ekle."
+        }
+      ],
+      "correctReply": "Doğru, iki transfer toplam $2.200 ediyor. Bu tutar balıkları kimin aldığını henüz söylemiyor.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Banka hesap özetine bak ve Ben'den gelen ödemeleri bul.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "Ben'in ikinci transferi 7 Mart işlemindedir.",
+          "appId": "bank",
+          "itemId": "t-ben-2"
+        },
+        {
+          "level": 3,
+          "text": "$800 ile $1.400'ı topla.",
+          "appId": "bank",
+          "itemId": "t-ben-2"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "Ben'in transferlerini topladın. Sesli Notlar'da Dean'in 9 Mart akşamından kalma sesli mesajı var.",
+      "prompt": "Dean dükkânın kapısına saat kaçta ulaştığını söylüyor?",
+      "accepted": [
+        "21:30",
+        "2130",
+        "9:30",
+        "9.30",
+        "21.30",
+        "akşam 9:30",
+        "dokuz buçuk",
+        "akşam dokuz buçuk",
+        "gece dokuz buçuk",
+        "9:30 pm",
+        "930pm",
+        "9.30 pm",
+        "nine thirty",
+        "nine thirty pm",
+        "nine thirty at night",
+        "half past nine",
+        "half past nine at night",
+        "half nine"
+      ],
+      "nearMisses": [
+        {
+          "answer": "21:00",
+          "reply": "Yaklaştın. Dean'in kapıya vardığı saati söylediği cümleyi tekrar dinle."
+        },
+        {
+          "answer": "21:00",
+          "reply": "Yaklaştın. Dean'in kapıya vardığı saati söylediği cümleyi tekrar dinle."
+        }
+      ],
+      "correctReply": "Doğru, Dean dükkânın kapısına 21:30'da ulaştığını söylüyor. Bu saat dükkânın içinde kimin olduğunu henüz söylemiyor.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Sesli Notlar'daki sesli mesajları dinle.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Dean'in 9 Mart akşamından kalma sesli mesajını aç.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "Dean kapıya vardığı saati sesli mesajın ikinci cümlesinde söylüyor.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "Dean'in dükkân kapısına ulaştığı saati biliyorsun. Tedarikçinin e-postası K-03 akvaryumu için kaç balık teslim edildiğini, Walt'ın notu ise akvaryumda kaç balık sayıldığını söylüyor.",
+      "prompt": "K-03 akvaryumundan kaç balık eksik?",
+      "accepted": [
+        "23",
+        "23 balık",
+        "yirmi üç",
+        "yirmi üç balık",
+        "23 fish",
+        "twenty-three",
+        "twenty three",
+        "twenty-three fish",
+        "twenty three fish"
+      ],
+      "nearMisses": [
+        {
+          "answer": "41",
+          "reply": "Bu sayılan sayı. Bunu teslim edilen sayıdan çıkar."
+        },
+        {
+          "answer": "64",
+          "reply": "Bu teslim edilen sayı. Sayılan sayıyı bundan çıkar."
+        }
+      ],
+      "correctReply": "Doğru, K-03 akvaryumundan 23 balık eksik. Bu eksiklik balıkları kimin aldığını henüz söylemiyor.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Tedarikçinin e-postasını ve balık sayım notunu oku.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Tedarikçinin e-postası teslim edilen balık sayısını verir. Balık sayım notu sayılan sayıyı verir.",
+          "appId": "mail",
+          "itemId": "m1"
+        },
+        {
+          "level": 3,
+          "text": "64'ten 41'i çıkar.",
+          "appId": "mail",
+          "itemId": "m1"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "Kaç balığın eksik olduğunu biliyorsun. Dosyalar uygulaması açık; parola, telefonda zaten bulunan iki parçadan oluşuyor.",
+      "prompt": "Teslimat kaydına göre 21:05'te balık gönderen kod hangisi?",
+      "accepted": [
+        "GH-07",
+        "GH07",
+        "gh 07",
+        "kod GH-07",
+        "kart GH-07",
+        "code GH-07",
+        "card GH-07"
+      ],
+      "nearMisses": [
+        {
+          "answer": "GH-02",
+          "reply": "Bu 18:20'de gönderen kod. 21:05 satırını bul."
+        },
+        {
+          "answer": "GH-05",
+          "reply": "Bu 19:40'ta gönderen kod. 21:05 satırını bul."
+        }
+      ],
+      "correctReply": "Doğru, teslimat kaydına göre 21:05'te balık gönderen kod GH-07. Bu kod kimin olduğunu henüz söylemiyor.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p12",
+            "label": "Tezgâh masası fotoğrafı"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Dosyalar uygulamasını aç. Parola, Nora'nın mesajındaki ev numarası ile Takvim'deki doğum gününden oluşuyor.",
+          "appId": "files"
+        },
+        {
+          "level": 2,
+          "text": "Dosyalar uygulamasında 9 Mart teslimat kaydını aç.",
+          "appId": "files",
+          "itemId": "d1"
+        },
+        {
+          "level": 3,
+          "text": "21:05 satırı GH-0 ile başlayan bir kod veriyor.",
+          "appId": "files",
+          "itemId": "d1"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "9:05 PM'de balık gönderen koda sahipsin. Tezgâh fotoğrafı Fotoğraflar uygulamasında yeni belirdi.",
+      "prompt": "GH-07 kartı o fotoğrafta neyin yanında duruyor?",
+      "accepted": [
+        "şapka",
+        "kep",
+        "beyzbol şapkası",
+        "beyzbol kepi",
+        "sarı şapka",
+        "sarı kep",
+        "sarı beyzbol şapkası",
+        "sarı beyzbol kepi",
+        "siyah çizgili sarı şapka",
+        "siyah çizgili sarı kep",
+        "siyah çizgili sarı beyzbol şapkası",
+        "sarı siyah şapka",
+        "sarı siyah kep",
+        "çizgili şapka",
+        "çizgili kep",
+        "çizgili beyzbol şapkası",
+        "cap",
+        "baseball cap",
+        "ball cap",
+        "yellow cap",
+        "yellow baseball cap",
+        "yellow ball cap",
+        "yellow cap with black stripes",
+        "yellow baseball cap with black stripes",
+        "yellow and black cap",
+        "yellow and black baseball cap",
+        "striped cap",
+        "striped baseball cap",
+        "black striped cap",
+        "hat",
+        "yellow hat",
+        "yellow hat with black stripes"
+      ],
+      "nearMisses": [
+        {
+          "answer": "defter",
+          "reply": "Defter karttan daha uzakta. GH-07 kartının hemen solundaki büyük nesneye bak."
+        },
+        {
+          "answer": "su şişesi",
+          "reply": "Su şişesi fotoğrafın sağ köşesinde. GH-07 kartının hemen solundaki büyük nesneye bak."
+        },
+        {
+          "answer": "GH-02 kartı",
+          "reply": "Diğer kartlar yukarıda. GH-07 kartının hemen solundaki büyük nesneye bak."
+        },
+        {
+          "answer": "şişe",
+          "reply": "Su şişesi fotoğrafın sağ köşesinde. GH-07 kartının hemen solundaki büyük nesneye bak."
+        }
+      ],
+      "correctReply": "Doğru, GH-07 kartı bir beyzbol şapkasının yanında duruyor. Bu nesne, 9 Mart akşamı onu kimin taktığını henüz söylemiyor.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-dean",
+            "label": "Dean'in mesajları"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Fotoğraflar uygulamasında tezgâh fotoğrafına bak.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Tezgâh fotoğrafını aç ve GH-07 kartını bul.",
+          "appId": "photos",
+          "itemId": "p12"
+        },
+        {
+          "level": 3,
+          "text": "Aradığın nesne bir baş giysisi ve GH-07 kartının hemen solunda.",
+          "appId": "photos",
+          "itemId": "p12"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "mediaOnly": true,
+      "context": "GH-07 kartının yanındaki nesneyi biliyorsun. Dean'in konuşması, ekli bir fotoğrafla birlikte yeni belirdi.",
+      "prompt": "Dean'in gönderdiği fotoğraftaki saat kaçı gösteriyor?",
+      "accepted": [
+        "8:50",
+        "8:50 pm",
+        "20:50",
+        "2050",
+        "850",
+        "850pm",
+        "8.50",
+        "20.50",
+        "dokuza on var",
+        "sekiz elli",
+        "akşam 8:50",
+        "8.50 pm",
+        "ten to nine",
+        "ten of nine",
+        "10 to 9",
+        "eight fifty"
+      ],
+      "nearMisses": [
+        {
+          "answer": "8:54 pm",
+          "reply": "Bu mesajın gönderildiği saat. Fotoğraftaki saate bak."
+        },
+        {
+          "answer": "20:54",
+          "reply": "Bu mesajın gönderildiği saat. Fotoğraftaki saate bak."
+        }
+      ],
+      "correctReply": "Doğru, Dean'in gönderdiği fotoğraftaki saat 8:50 PM'yi gösteriyor. Bu saat, balığı kimin gönderdiğini henüz söylemiyor.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Dükkân videosu"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Mesajlar'da Dean'in konuşmasını oku.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Dean'in konuşmasındaki ekli fotoğrafı aç.",
+          "appId": "messages",
+          "itemId": "c-dean"
+        },
+        {
+          "level": 3,
+          "text": "Yelkovan tam 10'u gösteriyor, akrep 9'a yakın.",
+          "appId": "messages",
+          "itemId": "c-dean"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "mediaOnly": true,
+      "context": "Dean'in fotoğrafındaki saati biliyorsun. Dükkân videosu Fotoğraflar uygulamasında yeni belirdi.",
+      "prompt": "Videoda ilk kişi hangi zaman damgasında görünüyor?",
+      "accepted": [
+        "9:12 pm",
+        "21:12",
+        "21:12:00",
+        "9:12",
+        "09:12",
+        "9:12:00 pm",
+        "9.12",
+        "912pm",
+        "dokuz on iki",
+        "akşam 9:12",
+        "09:12 pm",
+        "09:12:00 PM",
+        "9.12 pm",
+        "nine twelve"
+      ],
+      "nearMisses": [
+        {
+          "answer": "9:11 pm",
+          "reply": "Kaydın başladığı dakika bu. Biri görüntüye girene kadar izlemeye devam et."
+        },
+        {
+          "answer": "21:11",
+          "reply": "Kaydın başladığı dakika bu. Biri görüntüye girene kadar izlemeye devam et."
+        },
+        {
+          "answer": "9:05 pm",
+          "reply": "Bu, teslimat kaydındaki saat. Videonun zaman damgasına bak."
+        },
+        {
+          "answer": "21:05",
+          "reply": "Bu, teslimat kaydındaki saat. Videonun zaman damgasına bak."
+        }
+      ],
+      "correctReply": "Doğru, ilk kişi 9:12 PM zaman damgasında görünüyor. Bu saat, o kişinin kim olduğunu henüz söylemiyor.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "voiceMemos.r5",
+            "label": "Yeni sesli mesaj"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Fotoğraflar uygulamasında dükkân videosunu izle.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Dükkân videosunu aç ve kaydın sonuna kadar izle.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "Kişi kaydın yedinci saniyesinde görünüyor.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "Kişinin videoda göründüğü saati biliyorsun. Sesli Notlar'da yeni bir sesli mesaj belirdi.",
+      "prompt": "Yeni sesli mesajda balığın teslim edileceği bir yerden söz ediliyor. Neresi?",
+      "accepted": [
+        "vapur iskelesi",
+        "feribot iskelesi",
+        "iskele",
+        "vapur iskelesinde",
+        "feribot iskelesinde",
+        "feribot limanı",
+        "vapur",
+        "ferry landing",
+        "the ferry landing",
+        "at the ferry landing",
+        "ferry terminal",
+        "ferry dock",
+        "the ferry dock",
+        "the ferry"
+      ],
+      "nearMisses": [
+        {
+          "answer": "balık pazarı",
+          "reply": "Balık pazarı başka bir yer. Sesli mesajda teslimatla ilgili cümleyi tekrar dinle."
+        }
+      ],
+      "correctReply": "Doğru, sesli mesajda balığın teslim yeri olarak vapur iskelesi geçiyor. Bu yer, GH-07'nin kimin kodu olduğunu henüz söylemiyor.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p15",
+            "label": "Personel panosu fotoğrafı"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Sesli Notlar'da yeni sesli mesajı dinle.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Kyle'ın sesli mesajını aç.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        },
+        {
+          "level": 3,
+          "text": "Teslim yeri sesli mesajın üçüncü cümlesinde geçiyor.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "context": "Balığın teslim yerini biliyorsun. Personel panosu fotoğrafı Fotoğraflar uygulamasında yeni belirdi.",
+      "prompt": "Personel panosunda GH-07 kodunun yanında kimin adı var?",
+      "accepted": [
+        "Tyler",
+        "Tyler Marsh",
+        "Marsh",
+        "Tyler M",
+        "Bay Tyler",
+        "Bay Marsh",
+        "Bay Tyler Marsh",
+        "Mr. Tyler",
+        "Mr. Marsh",
+        "Mr Tyler",
+        "Mr Marsh",
+        "Mr. Tyler Marsh"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Dean Ortiz",
+          "reply": "Bu GH-02 satırı. GH-07 satırını bul."
+        },
+        {
+          "answer": "Lena Brooks",
+          "reply": "Bu GH-05 satırı. GH-07 satırını bul."
+        }
+      ],
+      "correctReply": "Doğru, personel panosunda GH-07 kodu Tyler Marsh adının yanında yazıyor. Bu isim, telefondaki kanıt zincirini tamamlıyor.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Fotoğraflar uygulamasında personel panosu fotoğrafına bak.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Personel panosu fotoğrafını aç ve GH-07 satırını bul.",
+          "appId": "photos",
+          "itemId": "p15"
+        },
+        {
+          "level": 3,
+          "text": "GH-07 satırı panonun üçüncü sırasında.",
+          "appId": "photos",
+          "itemId": "p15"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Yanlış. Telefondaki kanıtlara tekrar bak.",
+    "Uymuyor. Az önce açtığın öğeyi yeniden okumayı dene.",
+    "Yanlış. İhtiyacın olan ayrıntı hâlâ telefonda.",
+    "Uymuyor. Telefondaki saatleri ve sayıları tekrar kontrol et."
+  ],
+  "finalePrompt": "Artık telefondaki tüm kanıtlara sahipsin. Bunlara dayanarak, balığı dükkândan kim aldı?",
+  "phone": {
+    "ownerName": "Walter Pruitt",
+    "clock": "08:15",
+    "today": "2026-03-15",
+    "wallpaperColor": "#2E4C5C",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#5B8A9E",
+        "symbol": "fish.fill",
+        "caption": "Yaşlı balık kendi akvaryumunda",
+        "imageFile": "p04.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 3,
+        "markedDays": [
+          2,
+          9,
+          10,
+          12
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Mesajlar",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "Henüz mesaj yok",
+        "placeholderCaption": "Walt'ın mesajları",
+        "badgeCount": 2
+      },
+      {
+        "id": "photos",
+        "name": "Fotoğraflar",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "Henüz fotoğraf yok",
+        "placeholderCaption": "Telefondaki fotoğraflar",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notlar",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "Henüz not yok",
+        "placeholderCaption": "Walt'ın notları",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Sesli Notlar",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "Henüz kayıt yok",
+        "placeholderCaption": "Kayıtlar ve sesli mesajlar",
+        "badgeCount": 0
+      },
+      {
+        "id": "bank",
+        "name": "Banka",
+        "symbol": "building.columns.fill",
+        "color": "#007AFF",
+        "unlockedAtStart": false,
+        "emptyMessage": "Henüz işlem yok",
+        "placeholderCaption": "Walt'ın hesap özeti",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "Mail",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "Henüz mail yok",
+        "placeholderCaption": "Walt'ın mailleri",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "Takvim",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": false,
+        "emptyMessage": "Henüz etkinlik yok",
+        "placeholderCaption": "Walt'ın takvimi",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "Dosyalar",
+        "symbol": "folder.fill",
+        "color": "#8E8E93",
+        "unlockedAtStart": false,
+        "emptyMessage": "Henüz dosya yok",
+        "placeholderCaption": "Parolayla korunan dosyalar",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-nora",
+      "name": "Nora",
+      "color": "#C97B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-04T07:12",
+          "text": "Walt, evimiz 48 Linden Street'te. Bu akşam yemeğe eve gel."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-04T07:20",
+          "text": "Tamam. Yaşlı balığı zaten besledim. Bu akşam erken gelirim."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-09T18:02",
+          "text": "Daha fazla balık yemi almayı unutma. Eski paket neredeyse bitti."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-09T18:09",
+          "text": "Tamam, yarın alırım. Telefonum her zamanki gibi tezgâh çekmecesinde."
+        }
+      ]
+    },
+    {
+      "id": "c-tyler",
+      "name": "Tyler Marsh",
+      "color": "#7BC95A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-07T09:15",
+          "text": "Walt, bu sefer teslimat kasalarını ben hallederim. Merak etme."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-07T09:22",
+          "text": "Tamam. 10 Mart sabahı saat 7'de Ben'e teslimat var."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-09T19:00",
+          "text": "Yarın 7'de Ben'e teslimat, balık kasalarını ben hallederim. Sen erkenden dinlen."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-09T19:06",
+          "text": "Tamam. Çıkmadan önce balık poşetlerindeki suyu kontrol etmeyi unutma."
+        }
+      ]
+    },
+    {
+      "id": "c-ben",
+      "name": "Ben Calloway",
+      "color": "#B45AC9",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-05T09:02",
+          "text": "Kaporayı havale ettim. Sipariş 30 birinci sınıf balık."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-05T09:10",
+          "text": "Ulaştı. Balık başına $80, toplam $2,400."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-07T14:20",
+          "text": "Biraz daha havale ettim. Kalanını teslimatta öderim."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-09T20:05",
+          "text": "Yarın saat 7'de balıkları pazarda teslim alacağım. Lütfen zamanında getirin."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-09T20:12",
+          "text": "Tamam, kamyon saat 7'de pazarda olacak."
+        }
+      ]
+    },
+    {
+      "id": "c-lena",
+      "name": "Lena Brooks",
+      "color": "#C95A7B",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-08T19:40",
+          "text": "Walt, yarın sabah izin alabilir miyim?"
+        },
+        {
+          "from": "me",
+          "time": "2026-03-08T19:52",
+          "text": "Tamam, al. Yarın sabah tezgâha Tyler bakar."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-09T20:50",
+          "text": "Döndüm. Normal akvaryumların yemlemesini bitirdim."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-09T20:57",
+          "text": "Tamam. Birinci sınıf akvaryuma ben kendim bakarım."
+        }
+      ]
+    },
+    {
+      "id": "c-ray",
+      "name": "Ray Amca",
+      "color": "#5A7BC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-02T08:10",
+          "text": "Walt, balıkları teslim ettim. Lütfen benim için tekrar say."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-02T08:20",
+          "text": "Evet, Amca. Hepsini teslim aldım."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-09T17:30",
+          "text": "Bu gece balık çiftliğindeyim. Yarın dükkâna uğrarım."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-09T17:38",
+          "text": "Tamam, Amca. Yarın erkenden gel."
+        }
+      ]
+    },
+    {
+      "id": "c-group",
+      "name": "Walt's Fish Shop",
+      "color": "#5AC9B4",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-05T08:00",
+          "text": "Lena: Balık yemi geldi, Walt. Depoya istifledim."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-05T08:05",
+          "text": "Tamam. 12 çuval var, lütfen benim için bir daha say."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-06T16:30",
+          "text": "Dean: Bu öğleden sonra perakende müşteriye balık teslimatını bitirdim."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-08T17:45",
+          "text": "Tyler: Bu hafta balık teslimat programı biraz yoğun. Herkes dayansın."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-08T17:50",
+          "text": "Tamam. Yorulan olursa bana erkenden söylesin."
+        }
+      ]
+    },
+    {
+      "id": "c-dean",
+      "name": "Dean Ortiz",
+      "color": "#C9A65A",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-07T15:40",
+          "text": "Walt, balık kasalarını kamyona yüklemeyi bitirdim."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-07T15:47",
+          "text": "Tamam. Yavaş sür."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-09T20:54",
+          "text": "Bu gece Ben'i balık pazarının kapısında gördüm. Fotoğrafını çektim, buraya gönderiyorum.",
+          "imageFile": "chat01.jpg"
+        }
+      ],
+      "availableAfterQuestion": 8
+    }
+  ],
+  "photos": [
+    {
+      "id": "p15",
+      "fileName": "IMG_5201.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2026-03-01T09:00",
+      "location": "Dükkân tezgâhı",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Tezgâhta asılı pano",
+      "description": "Dükkânın personel panosunda dört satır var: Walter Pruitt GH-01, Dean Ortiz GH-02, Tyler Marsh GH-07, Lena Brooks GH-05.",
+      "availableAfterQuestion": 11
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_5210.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2026-03-02T08:25",
+      "location": "Dükkân tezgâhı",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Balık alım evrakları",
+      "description": "2 Mart 2026 tarihli balık alım fişi; teslim eden Ray Amca, teslim alan Walter Pruitt, mallar eksiksiz teslim alınmış."
+    },
+    {
+      "id": "p18",
+      "fileName": "IMG_5222.HEIC",
+      "imageFile": "p18.jpg",
+      "takenAt": "2026-03-03T08:30",
+      "location": "Dükkân tezgâhı",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Besleme defteri",
+      "description": "Balık besleme defterinde sabah 7:00, öğleden sonra 5:00 yazıyor; önce premium akvaryum besleniyor, yaşlı balık ayrı besleniyor."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_5230.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2026-03-03T19:15",
+      "location": "Walt'ın evi",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Akşam yemeği",
+      "description": "Yuvarlak tabaklarda beş yemekli bir aile sofrası: fırında tavuk, patates püresi, taze fasulye, bahçe salatası ve mısır ekmeği."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_5241.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2026-03-04T06:50",
+      "location": "Balık pazarı",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Sabah balık pazarı",
+      "description": "Brandayla örtülü tezgâhların ve sergilenen akvaryumların olduğu sabah balık pazarı."
+    },
+    {
+      "id": "p17",
+      "fileName": "IMG_5255.HEIC",
+      "imageFile": "p17.jpg",
+      "takenAt": "2026-03-04T17:45",
+      "location": "Vapur iskelesi",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Öğleden sonra vapur iskelesi",
+      "description": "Öğleden sonra nehirde ahşap bir vapur, sakin bir vapur iskelesi."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_5263.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2026-03-05T09:12",
+      "location": "Dükkân deposu",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Depodaki yem çuvalları",
+      "description": "Üst üste istiflenmiş, her birinde \"5 kg\" yazan altı balık yemi çuvalı."
+    },
+    {
+      "id": "p16",
+      "fileName": "IMG_5270.HEIC",
+      "imageFile": "p16.jpg",
+      "takenAt": "2026-03-05T12:10",
+      "location": "Balık dükkânı",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Dükkânda kedi",
+      "description": "Dükkânda bir akvaryumun yanında uzanan bir kedi."
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_5280.HEIC",
+      "imageFile": "p11.jpg",
+      "takenAt": "2026-03-06T15:40",
+      "location": "Dükkânın önü",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Dükkânın önünde yağmur",
+      "description": "Balık dükkânının önüne yağan yağmur, camın ardında akvaryumlar."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_5288.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2026-03-06T17:30",
+      "location": "Dükkân avlusu",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Dükkân avlusundaki motosiklet",
+      "description": "Dükkân avlusunda bir motosiklet; selesinin üzerinde siyah çizgili sarı bir beyzbol şapkası var."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_5295.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2026-03-07T07:05",
+      "location": "Balık dükkânı",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Yaşlı balık kendi akvaryumunda",
+      "description": "Kendi akvaryumunda tek başına yüzen gri, yaşlı bir balık."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_5302.HEIC",
+      "imageFile": "p13.jpg",
+      "takenAt": "2026-03-07T11:30",
+      "location": "Balık dükkânı",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Akvaryumdaki koi",
+      "description": "Akvaryumdaki turuncu bir koinin yakın çekimi."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_5310.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2026-03-08T07:20",
+      "location": "Balık dükkânı",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Dükkândaki akvaryumlar",
+      "description": "Dükkânda üst üste duran iki akvaryum, içlerinde yüzen birçok balık."
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_5318.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2026-03-08T13:05",
+      "location": "Balık dükkânı",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Filtre ekranı",
+      "description": "Su filtresi ekranında \"çalışıyor\" yazıyor."
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_5325.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2026-03-08T16:45",
+      "location": "Dükkân deposu",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Depodaki kasa rafı",
+      "description": "Üç katlı istiflenmiş balık teslimat kasalarının olduğu depo rafları."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_5333.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2026-03-09T16:40",
+      "location": "Dükkân avlusu",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Avludaki balık kasası",
+      "description": "Dükkân avlusunda bir balık teslimat kasası; etiketinde VC-7319 irsaliye kodu yazıyor.",
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_5340.HEIC",
+      "imageFile": "p12.jpg",
+      "takenAt": "2026-03-09T18:20",
+      "location": "Dükkân tezgâhı",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Tezgâh masası",
+      "description": "Üzerinde GH-02, GH-07, GH-05 kartları, bir defter, bir su şişesi ve GH-07 kartının hemen solunda siyah çizgili sarı bir beyzbol şapkası bulunan tezgâh masası.",
+      "availableAfterQuestion": 7
+    },
+    {
+      "id": "p01",
+      "fileName": "IMG_5347.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-03-09T20:19",
+      "location": "Balık dükkânı",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Su ölçer ekranı",
+      "description": "Premium akvaryumun su ölçer ekranı 26,5 °C sıcaklık ve pH 7,2 gösteriyor; altta akvaryum görünüyor."
+    }
+  ],
+  "videos": [
+    {
+      "id": "v02",
+      "fileName": "VID_2020.MOV",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2026-03-07T15:00",
+      "durationSec": 8,
+      "location": "Balık dükkânı",
+      "caption": "Dükkândaki kamera",
+      "description": "Gündüz çekilmiş dükkân kamerası kaydı: bir kişi balık poşetlerini teslimat kasasına yüklüyor, zaman damgası 03/07/2026 3:00:00 PM."
+    },
+    {
+      "id": "v01",
+      "fileName": "VID_2031.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2026-03-09T21:11",
+      "durationSec": 8,
+      "location": "Balık dükkânı",
+      "caption": "Dükkândaki kamera",
+      "description": "Gece dükkân kamerası. İlk karede yalnızca akvaryumlar ve dükkân kapısı görünüyor. 9:12:00 PM zaman damgasında siyah çizgili sarı beyzbol şapkalı bir kişi elinde bir balık poşetiyle çıkıyor.",
+      "availableAfterQuestion": 9
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Hatırlanacaklar",
+      "modifiedAt": "2026-03-01T08:00",
+      "body": "Dosyalar uygulaması parolası: ev numarası, ardından Sam'in doğum günü.\nBalıkları sabah 7'de besle.\nYaşlı balığı ayrı besle."
+    },
+    {
+      "id": "n2",
+      "title": "9 Mart balık sayımı",
+      "modifiedAt": "2026-03-09T20:25",
+      "body": "Premium akvaryum: K-03 kodlu, 41 balık sayıldı.\nNormal akvaryum: K-01 kodlu, 58 balık sayıldı.\nSayımı 8:25 PM'de bitirdim."
+    },
+    {
+      "id": "n3",
+      "title": "Balık yemi",
+      "modifiedAt": "2026-03-05T09:30",
+      "body": "Bu seferki yem: 12 çuval, her biri 5 kg.\nToplam 60 kg.\nDepoda, kapının yanında duruyor."
+    },
+    {
+      "id": "n4",
+      "title": "Balık siparişleri",
+      "modifiedAt": "2026-03-08T10:00",
+      "body": "Ben: 30 balık, 10 Mart sabahı teslim.\nPerakende müşteri: 6 balık, 12 Mart'ta teslim.\nOtel: 10 balık için fiyat soruyor, kesinleşmedi."
+    },
+    {
+      "id": "n5",
+      "title": "Balık ilacı",
+      "modifiedAt": "2026-03-03T09:00",
+      "body": "3 Mart'ta 20 haplık bir kutu aldım.\nNormal akvaryum günde 2 hap kullanıyor.\n12 Mart'ta bitiyor."
+    },
+    {
+      "id": "n6",
+      "title": "Teslimat hazırlığı",
+      "modifiedAt": "2026-03-09T17:00",
+      "body": "Ben'e balık teslim etmek için dükkân kasası kullanıldı.\nÇıkmadan önce balık poşetlerindeki suyu kontrol et.\nKasanın tabanına kâğıt ser.\nYedek poşet getir."
+    },
+    {
+      "id": "n7",
+      "title": "Çalışma programı",
+      "modifiedAt": "2026-03-03T08:00",
+      "body": "Tyler: satış ve balık teslimatı.\nLena: sabah ve öğleden sonra balıkları besle.\nDean: sefer başına balık teslim et."
+    },
+    {
+      "id": "n8",
+      "title": "Yapılacaklar",
+      "modifiedAt": "2026-03-04T20:00",
+      "body": "Sam'in cumartesi öğleden sonra resim dersi var.\nEv için market alışverişi yap.\nYaşlı balığı tezgâhın yanında kendi akvaryumunda tut."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Ray Amca",
+      "address": "ray@doylefishfarm.example",
+      "to": "Walter Pruitt",
+      "subject": "Balık teslim makbuzu, K-03 akvaryumu",
+      "time": "2026-03-02T08:40",
+      "unread": false,
+      "body": "Sayın Walt,\nBu sabah K-03 akvaryumu için 64 balık teslim ettim.\nToplam $3,200. $1,200 kaporayı zaten havale etmiştiniz.\nKalan bakiyenin tamamını aldım.\nRay Amca. Telefon (555) 015-5231.",
+      "attachments": [
+        {
+          "name": "receipt.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "from": "Ben Calloway",
+      "address": "ben@calloway-aquatics.example",
+      "to": "Walter Pruitt",
+      "subject": "Sipariş onayı: 30 premium balık",
+      "time": "2026-03-05T10:15",
+      "unread": false,
+      "body": "Walt,\ntanesi $80'dan 30 premium balık siparişini onaylıyorum.\nToplam $2,400. İki taksitle ödeyeceğim.\nBen.",
+      "attachments": []
+    },
+    {
+      "id": "m3",
+      "from": "Millrace Federal",
+      "address": "notices@millracefederal.example",
+      "to": "Walter Pruitt",
+      "subject": "Mevduat faiz oranı duyurusu",
+      "time": "2026-03-04T09:00",
+      "unread": false,
+      "body": "Sayın müşterimiz,\nMillrace Federal, 6 aylık mevduat vadeleri için faiz oranını duyurur.\nAyrıntılar hizmet gişesinde.",
+      "attachments": []
+    },
+    {
+      "id": "m4",
+      "from": "Frank Ellison",
+      "address": "frank@ellisonproperties.example",
+      "to": "Walter Pruitt",
+      "subject": "Mart ayı dükkân kirası",
+      "time": "2026-03-06T08:00",
+      "unread": false,
+      "body": "Sayın Walt,\nMart ayı dükkân kirası $1,400.\nLütfen bu hafta bana havale edin.\nFrank Ellison.",
+      "attachments": []
+    },
+    {
+      "id": "m5",
+      "from": "Ray Amca",
+      "address": "ray@doylefishfarm.example",
+      "to": "Walter Pruitt",
+      "subject": "Mart ayı balık stok fiyat listesi",
+      "time": "2026-03-08T07:30",
+      "unread": false,
+      "body": "Sayın Walt,\nMart ayı balık stok fiyat listesini gönderiyorum.\nFiyatlar ay sonuna kadar aynı kalacak.\nRay Amca.",
+      "attachments": []
+    },
+    {
+      "id": "m6",
+      "from": "Birchwood Hotel",
+      "address": "reservations@birchwoodhotel.example",
+      "to": "Walter Pruitt",
+      "subject": "Fiyat sorgusu: süs balığı",
+      "time": "2026-03-09T10:00",
+      "unread": true,
+      "body": "Merhaba balık dükkânı,\nOtel, lobideki akvaryum için 10 süs balığının fiyatını soruyor.\nLütfen bize bir teklif gönderin.\nOtel resepsiyonu.",
+      "attachments": []
+    }
+  ],
+  "bank": {
+    "bankName": "Millrace Federal",
+    "accountName": "Walter Pruitt",
+    "accountNumber": "9054",
+    "balance": 5880,
+    "transactions": [
+      {
+        "id": "t-tank",
+        "direction": "out",
+        "counterparty": "Akvaryum Satıcısı",
+        "memo": "YENİ AKVARYUM ALIMI",
+        "amount": 2200,
+        "date": "2026-03-09",
+        "status": "declined"
+      },
+      {
+        "id": "t-fuel",
+        "direction": "out",
+        "counterparty": "Pike Street Benzinliği",
+        "memo": "BALIK TESLİMATI YAKIT",
+        "amount": 45,
+        "date": "2026-03-09",
+        "status": "completed"
+      },
+      {
+        "id": "t-water",
+        "direction": "out",
+        "counterparty": "Oakbridge Su İdaresi",
+        "memo": "AKVARYUM SU FATURASI",
+        "amount": 72,
+        "date": "2026-03-08",
+        "status": "completed"
+      },
+      {
+        "id": "t-retail-2",
+        "direction": "in",
+        "counterparty": "Perakende müşteri",
+        "memo": "PERAKENDE BALIK SATIŞI",
+        "amount": 310,
+        "date": "2026-03-08",
+        "status": "completed"
+      },
+      {
+        "id": "t-rent",
+        "direction": "out",
+        "counterparty": "Frank Ellison",
+        "memo": "MART DÜKKÂN KİRASI",
+        "amount": 1400,
+        "date": "2026-03-07",
+        "status": "completed"
+      },
+      {
+        "id": "t-ben-2",
+        "direction": "in",
+        "counterparty": "Ben Calloway",
+        "memo": "EK HAVALE 30 BALIK",
+        "amount": 1400,
+        "date": "2026-03-07",
+        "status": "completed"
+      },
+      {
+        "id": "t-retail-1",
+        "direction": "in",
+        "counterparty": "Perakende müşteri",
+        "memo": "PERAKENDE BALIK SATIŞI",
+        "amount": 420,
+        "date": "2026-03-06",
+        "status": "completed"
+      },
+      {
+        "id": "t-food",
+        "direction": "out",
+        "counterparty": "Balık Yemi Satıcısı",
+        "memo": "BALIK YEMİ 12 ÇUVAL",
+        "amount": 900,
+        "date": "2026-03-05",
+        "status": "completed"
+      },
+      {
+        "id": "t-courier",
+        "direction": "out",
+        "counterparty": "Dean Ortiz",
+        "memo": "TESLİMAT KAMYONU ÜCRETİ",
+        "amount": 180,
+        "date": "2026-03-04",
+        "status": "completed"
+      },
+      {
+        "id": "t-salary",
+        "direction": "out",
+        "counterparty": "Tyler Marsh",
+        "memo": "ŞUBAT MAAŞI",
+        "amount": 2100,
+        "date": "2026-03-03",
+        "status": "completed"
+      },
+      {
+        "id": "t-fish-final",
+        "direction": "out",
+        "counterparty": "Ray Amca",
+        "memo": "K03 BALIK SON ÖDEME",
+        "amount": 2000,
+        "date": "2026-03-03",
+        "status": "completed"
+      },
+      {
+        "id": "t-ben-1",
+        "direction": "in",
+        "counterparty": "Ben Calloway",
+        "memo": "KAPORA 30 BALIK",
+        "amount": 800,
+        "date": "2026-03-05",
+        "status": "completed"
+      },
+      {
+        "id": "t-fish-deposit",
+        "direction": "out",
+        "counterparty": "Ray Amca",
+        "memo": "K03 BALIK KAPORASI",
+        "amount": 1200,
+        "date": "2026-03-01",
+        "status": "completed"
+      },
+      {
+        "id": "t-medicine",
+        "direction": "out",
+        "counterparty": "Balık İlacı Satıcısı",
+        "memo": "BALIK İLACI",
+        "amount": 38,
+        "date": "2026-03-03",
+        "status": "completed"
+      },
+      {
+        "id": "t-electric",
+        "direction": "out",
+        "counterparty": "Oakbridge Elektrik",
+        "memo": "ŞUBAT ELEKTRİK FATURASI",
+        "amount": 215,
+        "date": "2026-03-01",
+        "status": "completed"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Balık ilacı al",
+      "start": "2026-03-03T09:00",
+      "allDay": false,
+      "color": "#5B8A9E",
+      "end": "2026-03-03T09:30",
+      "location": "Balık İlacı Satıcısı",
+      "note": "20 haplık kutu"
+    },
+    {
+      "id": "e2",
+      "title": "Balık stoğunu teslim al",
+      "start": "2026-03-02T08:10",
+      "allDay": false,
+      "color": "#5B8A9E",
+      "end": "2026-03-02T09:00",
+      "location": "Balık dükkânı",
+      "note": "Ray Amca getiriyor"
+    },
+    {
+      "id": "e3",
+      "title": "Çalışanların maaşlarını öde",
+      "start": "2026-03-03T10:00",
+      "allDay": false,
+      "color": "#5B8A9E",
+      "end": "2026-03-03T10:30",
+      "location": "Dükkân kasası"
+    },
+    {
+      "id": "e4",
+      "title": "Balık yemini teslim al",
+      "start": "2026-03-05T09:12",
+      "allDay": false,
+      "color": "#5B8A9E",
+      "end": "2026-03-05T10:00",
+      "location": "Dükkân deposu",
+      "note": "12 çuval"
+    },
+    {
+      "id": "e5",
+      "title": "Ben'e balık teslimatı, 1. tur",
+      "start": "2026-03-07T15:00",
+      "allDay": false,
+      "color": "#5B8A9E",
+      "end": "2026-03-07T16:00",
+      "location": "Ben'in dükkânı"
+    },
+    {
+      "id": "e6",
+      "title": "Balık pazarına git",
+      "start": "2026-03-08T06:30",
+      "allDay": false,
+      "color": "#5B8A9E",
+      "end": "2026-03-08T08:00",
+      "location": "Oakbridge balık pazarı"
+    },
+    {
+      "id": "e7",
+      "title": "Ben ile görüntülü görüşme",
+      "start": "2026-03-09T19:30",
+      "allDay": false,
+      "color": "#5B8A9E",
+      "end": "2026-03-09T19:50",
+      "location": "Balık dükkânı",
+      "note": "Teslimat saatini doğrula"
+    },
+    {
+      "id": "e8",
+      "title": "Ben'e balık teslim et",
+      "start": "2026-03-10T07:00",
+      "allDay": false,
+      "color": "#5B8A9E",
+      "end": "2026-03-10T08:00",
+      "location": "Balık pazarı",
+      "note": "30 balık"
+    },
+    {
+      "id": "e9",
+      "title": "Normal akvaryum ilacı bitiyor",
+      "start": "2026-03-12",
+      "allDay": true,
+      "color": "#5B8A9E",
+      "location": "Balık dükkânı",
+      "note": "20 haplık kutu bugüne kadar yetiyor"
+    },
+    {
+      "id": "e10",
+      "title": "Süs balığı fuarı",
+      "start": "2026-03-20T08:00",
+      "allDay": false,
+      "color": "#5B8A9E",
+      "end": "2026-03-20T11:00",
+      "location": "Oakbridge balık pazarı"
+    },
+    {
+      "id": "e11",
+      "title": "Yaşlı balığı besle",
+      "start": "2026-03-09T07:00",
+      "allDay": false,
+      "color": "#5B8A9E",
+      "end": "2026-03-09T07:15",
+      "location": "Balık dükkânı"
+    },
+    {
+      "id": "e12",
+      "title": "Sam'in doğum günü",
+      "start": "2026-05-15",
+      "allDay": true,
+      "color": "#5B8A9E",
+      "location": "Walt'ın evi",
+      "note": "Sam 9 yaşına giriyor"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r6",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-06T07:40",
+      "durationSec": 15,
+      "audioFile": "r6.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Nora",
+          "text": "Walt, ben Nora."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Nora",
+          "text": "Evdeki balık yemi neredeyse bitti."
+        },
+        {
+          "t": 4.1,
+          "speaker": "Nora",
+          "text": "Biraz daha almayı unutma."
+        },
+        {
+          "t": 5.6,
+          "speaker": "Nora",
+          "text": "Yaşlı balık bu sabah iyi yedi."
+        },
+        {
+          "t": 7.4,
+          "speaker": "Nora",
+          "text": "Yemeğini buzdolabına bıraktım."
+        },
+        {
+          "t": 9.1,
+          "speaker": "Nora",
+          "text": "Bu hafta sonu hep birlikte, aile olarak yemek yiyeceğiz."
+        },
+        {
+          "t": 10.6,
+          "speaker": "Nora",
+          "text": "Küçük Sam'i de getirmeyi unutma."
+        },
+        {
+          "t": 12.4,
+          "speaker": "Nora",
+          "text": "Eve erken gel."
+        }
+      ],
+      "caller": "Nora"
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-07T16:05",
+      "durationSec": 15,
+      "audioFile": "r4.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Ben Calloway",
+          "text": "Walt, ben Ben."
+        },
+        {
+          "t": 2.0,
+          "speaker": "Ben Calloway",
+          "text": "Otuz adet birinci sınıf balık siparişini onaylıyorum."
+        },
+        {
+          "t": 3.9,
+          "speaker": "Ben Calloway",
+          "text": "Biraz daha para gönderdim."
+        },
+        {
+          "t": 5.5,
+          "speaker": "Ben Calloway",
+          "text": "Kalanını balıklar teslim edilince ödeyeceğim."
+        },
+        {
+          "t": 7.4,
+          "speaker": "Ben Calloway",
+          "text": "Dükkânım sabah altıda açılıyor."
+        },
+        {
+          "t": 9.2,
+          "speaker": "Ben Calloway",
+          "text": "Lütfen balıkları bana erkenden getir."
+        },
+        {
+          "t": 10.7,
+          "speaker": "Ben Calloway",
+          "text": "Müşterilerim sürekli birinci sınıf balığı soruyor."
+        },
+        {
+          "t": 12.5,
+          "speaker": "Ben Calloway",
+          "text": "Çok teşekkür ederim."
+        }
+      ],
+      "caller": "Ben Calloway"
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-08T20:15",
+      "durationSec": 15,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Lena Brooks",
+          "text": "Walt, ben Lena."
+        },
+        {
+          "t": 2.0,
+          "speaker": "Lena Brooks",
+          "text": "Yarın sabah izin alabilir miyim?"
+        },
+        {
+          "t": 3.7,
+          "speaker": "Lena Brooks",
+          "text": "Evde acil bir iş çıktı."
+        },
+        {
+          "t": 5.1,
+          "speaker": "Lena Brooks",
+          "text": "Normal akvaryumları besleme işini zaten bitirdim."
+        },
+        {
+          "t": 6.9,
+          "speaker": "Lena Brooks",
+          "text": "Yarın sabah dükkâna biraz geç geleceğim."
+        },
+        {
+          "t": 8.7,
+          "speaker": "Lena Brooks",
+          "text": "Lütfen bu seferlik sen bir bak."
+        },
+        {
+          "t": 10.1,
+          "speaker": "Lena Brooks",
+          "text": "Çok teşekkür ederim."
+        },
+        {
+          "t": 11.4,
+          "speaker": "Lena Brooks",
+          "text": "Lütfen beni geri ara."
+        },
+        {
+          "t": 12.8,
+          "speaker": "Lena Brooks",
+          "text": "Hoşça kal."
+        }
+      ],
+      "caller": "Lena Brooks"
+    },
+    {
+      "id": "r1",
+      "kind": "memo",
+      "recordedAt": "2026-03-09T19:45",
+      "durationSec": 21,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.3,
+          "speaker": "Walter Pruitt",
+          "text": "Birinci sınıf akvaryumu akşam yedide besle."
+        },
+        {
+          "t": 3.4,
+          "speaker": "Walter Pruitt",
+          "text": "Yaşlı balığı kasanın yanındaki kendi akvaryumunda tut."
+        },
+        {
+          "t": 6.4,
+          "speaker": "Walter Pruitt",
+          "text": "Yarın saat yedide Ben'e balık teslim et."
+        },
+        {
+          "t": 9.3,
+          "speaker": "Walter Pruitt",
+          "text": "Balık kasalarının içi kâğıtla kaplı."
+        },
+        {
+          "t": 11.7,
+          "speaker": "Walter Pruitt",
+          "text": "Normal akvaryumları yarın sabah besle."
+        },
+        {
+          "t": 14.6,
+          "speaker": "Walter Pruitt",
+          "text": "Yarın daha fazla balık yemi al."
+        },
+        {
+          "t": 17.5,
+          "speaker": "Walter Pruitt",
+          "text": "Eve gitmeden önce dükkânın kapısını kilitlemeyi unutma."
+        }
+      ],
+      "title": "Besleme görevleri, 9 Mart akşamı"
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-09T21:31",
+      "durationSec": 16,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Dean Ortiz",
+          "text": "Walt, ben Dean."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Dean Ortiz",
+          "text": "Gece dokuz buçukta dükkânın kapısına vardım."
+        },
+        {
+          "t": 4.3,
+          "speaker": "Dean Ortiz",
+          "text": "Kapı dışarıdan kilitliydi, aradım ama kimse cevap vermedi."
+        },
+        {
+          "t": 6.2,
+          "speaker": "Dean Ortiz",
+          "text": "Şimdilik geri dönüyorum, yarın erkenden uğrarım."
+        },
+        {
+          "t": 8.0,
+          "speaker": "Dean Ortiz",
+          "text": "Bir süre kapının önünde park ettim."
+        },
+        {
+          "t": 9.6,
+          "speaker": "Dean Ortiz",
+          "text": "Dükkânın içi zifiri karanlık, kimseyi göremedim."
+        },
+        {
+          "t": 11.4,
+          "speaker": "Dean Ortiz",
+          "text": "Yarın saat beşte dükkâna geleceğim."
+        },
+        {
+          "t": 12.9,
+          "speaker": "Dean Ortiz",
+          "text": "Bunu duyarsan beni geri ara."
+        }
+      ],
+      "caller": "Dean Ortiz"
+    },
+    {
+      "id": "r5",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-11T09:30",
+      "durationSec": 15,
+      "audioFile": "r5.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Kyle Rhodes",
+          "text": "Walt, ben Kyle."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Kyle Rhodes",
+          "text": "Tyler bana birinci sınıf balık teklif etti."
+        },
+        {
+          "t": 3.9,
+          "speaker": "Kyle Rhodes",
+          "text": "Tyler yarın gece vapur iskelesinde teslim etmeyi ayarladı."
+        },
+        {
+          "t": 6.0,
+          "speaker": "Kyle Rhodes",
+          "text": "Emin olmak için tekrar sormak amacıyla arıyorum."
+        },
+        {
+          "t": 7.5,
+          "speaker": "Kyle Rhodes",
+          "text": "Balıkları yeniden satmak için alıyorum."
+        },
+        {
+          "t": 9.2,
+          "speaker": "Kyle Rhodes",
+          "text": "Tyler'ın teklif ettiği fiyat dükkânın fiyatından daha ucuz."
+        },
+        {
+          "t": 11.2,
+          "speaker": "Kyle Rhodes",
+          "text": "Tuhaf geldi, o yüzden sana sormak için arıyorum."
+        },
+        {
+          "t": 12.9,
+          "speaker": "Kyle Rhodes",
+          "text": "Lütfen beni geri ara."
+        }
+      ],
+      "caller": "Kyle Rhodes",
+      "availableAfterQuestion": 10
+    }
+  ],
+  "files": {
+    "passcode": "4815",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "Teslimat kaydı 9 Mart.pdf",
+        "type": "pdf",
+        "date": "2026-03-09",
+        "size": "82 KB",
+        "textBody": "TESLİMAT KAYDI — 9 Mart 2026\n18:20  GH-02  balık gönderdi\n19:40  GH-05  balık gönderdi\n21:05  GH-07  balık gönderdi",
+        "description": "9 Mart'ta personel koduna göre balık gönderim saatlerinin kaydı."
+      },
+      {
+        "id": "d2",
+        "name": "Balık makbuzu 2 Mart.pdf",
+        "type": "pdf",
+        "date": "2026-03-02",
+        "size": "94 KB",
+        "textBody": "BALIK TESLİMAT MAKBUZU\nTeslimat tarihi: 2 Mart 2026\nBirinci sınıf akvaryum: kod K-03\nBalık sayısı: 64\nToplam: $3,200\nTeslim eden: Ray Amca\nTeslim alan: Walter Pruitt",
+        "description": "2 Mart tarihli balık teslimat makbuzu."
+      },
+      {
+        "id": "d3",
+        "name": "Dükkân kira sözleşmesi.pdf",
+        "type": "pdf",
+        "date": "2026-02-20",
+        "size": "118 KB",
+        "textBody": "DÜKKÂN KİRA SÖZLEŞMESİ\nMülk sahibi: Frank Ellison\nKiracı: Walter Pruitt\nKira: aylık $1,400\nSüre: 12 ay",
+        "description": "Dükkânın kira sözleşmesi."
+      },
+      {
+        "id": "d4",
+        "name": "Mart balık fiyat listesi.txt",
+        "type": "text",
+        "date": "2026-03-08",
+        "size": "11 KB",
+        "textBody": "MART BALIK FİYAT LİSTESİ\nBirinci sınıf balık: tanesi $80\nNormal balık: tanesi $12\nFiyatlar Mart sonuna kadar değişmez.",
+        "description": "Dükkânın Mart ayı balık fiyat listesi."
+      },
+      {
+        "id": "d5",
+        "name": "Birinci sınıf akvaryum besleme kaydı.txt",
+        "type": "text",
+        "date": "2026-03-07",
+        "size": "9 KB",
+        "textBody": "BİRİNCİ SINIF AKVARYUM BESLEME KAYDI\nSabah: 07:00\nÖğleden sonra: 17:00\nSu değişimi günlerinde daha az besle.",
+        "description": "Birinci sınıf akvaryumun besleme saatlerinin kaydı."
+      }
+    ]
+  },
+  "suspects": [
+    {
+      "id": "tyler",
+      "name": "Tyler Marsh",
+      "role": "Satış elemanı",
+      "color": "#7BC95A",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "ben",
+      "name": "Ben Calloway",
+      "role": "Toptan alıcı",
+      "color": "#B45AC9",
+      "symbol": "bag.fill"
+    },
+    {
+      "id": "ray",
+      "name": "Ray Amca",
+      "role": "Balık stoğu tedarikçisi",
+      "color": "#5A7BC9",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "dean",
+      "name": "Dean Ortiz",
+      "role": "Balık kuryesi",
+      "color": "#C9A65A",
+      "symbol": "car.fill"
+    }
+  ],
+  "culpritId": "tyler",
+  "ending": {
+    "truth": [
+      "2 Mart'ta dükkân K-03 akvaryumu için 64 balık teslim aldı; bu, Dosyalar uygulamasındaki makbuzda ve tedarikçinin mailinde kayıtlı. Sonraki haftalarda Tyler birinci sınıf balıkları internetten sattı ve kendi teslimat koduyla gönderdi.",
+      "9 Mart akşamı Walt su sayacı ekranının fotoğrafını çekti ve K-03 akvaryumunda 41 balık olduğunu not etti; bu, teslim edilen 64 balığın 23 eksiği. Walt dükkândan Ray Amca'nın balık çiftliğine gitti ve telefonunu kasadaki çekmeceye bıraktı.",
+      "9 Mart gecesi teslimat kaydında GH-07 kodunun saat 21:05'te balık gönderdiği görünüyor. Dükkân kamerası 21:12 zaman damgasında sarı beyzbol şapkalı bir kişinin balık torbasını dışarı taşıdığını kaydetti ve kasa masasındaki fotoğrafta GH-07 kartı o şapkanın yanında duruyor.",
+      "Ben, $2,200'lik kaporanın tamamını gönderdi ve Dean tarafından saat 20:50'yi gösterirken balık pazarı kapısında fotoğraflandı. Dean dükkân kapısına 21:30'da vardı ve kapıyı dışarıdan kilitli buldu; Ray Amca da makbuza ve ifadesine göre 2 Mart'ta 64 balığın hepsini teslim etti, yani eksiklik stok teslimatından kaynaklanmıyor.",
+      "Personel panosunda GH-07 kodu Tyler Marsh'ın adının yanında yazıyor ve Kyle'ın sesli mesajı Tyler'ın birinci sınıf balıkları kayıt dışı teklif ettiğini, teslimatı vapur iskelesinde ayarladığını gösteriyor. Walt 15 Mart sabahı eve sağ salim döndü.",
+      "Bu telefonun tamamını okuduğunuz için teşekkürler. Dükkândaki yaşlı balık, bu sabah Walt onu yine ayrı olarak saat 7'de besledi."
+    ],
+    "wrongVerdictNote": "Yanlış kişi. Teslimat kaydını personel panosuyla karşılaştırın, ayrıca Dean'in gönderdiği fotoğraftaki saati kayıttaki balık gönderim saatiyle karşılaştırın."
+  }
+}

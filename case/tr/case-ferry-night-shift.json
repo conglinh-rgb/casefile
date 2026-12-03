@@ -1,0 +1,2314 @@
+{
+  "id": "ferry-night-shift",
+  "title": "Feribotta Gece Vardiyası",
+  "language": "tr",
+  "voices": {
+    "Dennis Cole": {
+      "gender": "male"
+    },
+    "Annem": {
+      "gender": "female"
+    },
+    "Bayan Dunn": {
+      "gender": "female"
+    },
+    "Nora Brandt": {
+      "gender": "female"
+    },
+    "Owen": {
+      "gender": "male"
+    },
+    "Tessa Marlow": {
+      "gender": "female"
+    },
+    "Tanımadık kadın sesi": {
+      "gender": "female"
+    },
+    "Victor Shaw": {
+      "gender": "male"
+    },
+    "Wes Dalton": {
+      "gender": "male"
+    }
+  },
+  "narrator": {
+    "name": "Owen Hale",
+    "role": "Sigorta müfettişi",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "calls",
+      "contact": "Nora Brandt – Hollins Crossing feribot iskelesi bilet ofisi",
+      "attempts": 4,
+      "answered": true,
+      "answeredBy": "Tanımadık kadın sesi",
+      "thoughts": [
+        "15 Mart, sabah 6.40. Hollins Crossing feribot iskelesi dün gece tarifede olmayan bir feribot seferi bildirdi.",
+        "O gece vardiyasındaki bilet satıcısı Nora Brandt'ti. Telefon çaldı, çaldı, sonra kesildi.",
+        "İskele, sabah vardiyası 5.50'de geldiğinde nöbet odasının boş olduğunu söylüyor.",
+        "Sabah 7.52. Dördüncü deneme."
+      ],
+      "audioFile": "intro_call.m4a",
+      "lines": [
+        {
+          "t": 0.4,
+          "speaker": "Bayan Dunn",
+          "text": "Alo? Bu telefon nöbet odasındaki dolapta bunca zamandır çalıyor."
+        },
+        {
+          "t": 5.0,
+          "speaker": "Owen",
+          "text": "Ben Owen, yük sigortacısından arıyorum. Nora orada mı?"
+        },
+        {
+          "t": 8.3,
+          "speaker": "Bayan Dunn",
+          "text": "Hayır. Ben Rhoda Dunn, Hollins Crossing feribot iskelesinin müdürüyüm."
+        },
+        {
+          "t": 11.9,
+          "speaker": "Bayan Dunn",
+          "text": "Sabah vardiyası geldiğinde nöbet odası boştu. Nora'nın beslenme çantası masanın üstünde dokunulmamış duruyordu."
+        },
+        {
+          "t": 17.7,
+          "speaker": "Bayan Dunn",
+          "text": "Nora bu telefonu dolabında tutardı. Sigortacı gelip alacaksa bir teslim tutanağı hazırlarım."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "15 Mart sabahı o dolapta çalan telefon Nora'nın ikinci telefonuydu. Aynı gün sabah 8.30'da Bayan Dunn onu imzalı bir tutanakla bana teslim etti."
+    },
+    {
+      "type": "text",
+      "text": "Ben Owen Hale, yük sigortası müfettişiyim. Nora Brandt, Hollins Crossing feribot iskelesinde gece vardiyasında bilet satıyordu ve 14 Mart gecesinden beri kayıp."
+    },
+    {
+      "type": "text",
+      "text": "İskelenin ilk sonucu şu: Nora gece yarısı bir kamyonun tarife dışı feribotla geçmesine izin verdi, sonra çekip gitti."
+    },
+    {
+      "type": "text",
+      "text": "Bir ayrıntı uymuyor: nöbet masasındaki bilet koçanları kuruydu ve düzgünce hizalanmıştı, oysa o gece vardiya boyunca yağmur yağmıştı."
+    },
+    {
+      "type": "text",
+      "text": "Polise haber verdim. Dosya, telefonun ikinci bir kişi tarafından bağımsız olarak okunmasını gerektiriyor, bu yüzden telefonu kendim açmıyorum."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Ne kadar dikkatli okumam gerekiyor?",
+          "replies": [
+            "Telefondaki her saate, her dakikaya, her delile kadar. Yanılıyorsam söyle: dosyanın ihtiyacı olan şey teselli değil, gerçek."
+          ]
+        },
+        {
+          "text": "Peki. Ama ne görürsem açıkça söylerim.",
+          "replies": [
+            "Tam da ihtiyacım olan bu. Her saat, her dakika, her delil; dosyanın ihtiyacı olan şey teselli değil, gerçek."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Telefondaki Takvim'de bugün için tek bir görev var: 16.00, Ivy'yi resim kursundan almak."
+    },
+    {
+      "type": "text",
+      "text": "İlk görev küçük: Fotoğraflar uygulamasını açıp 14 Mart akşamı çekilen feribot tarifesi fotoğrafına bak."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "Telefonda Fotoğraflar uygulaması açık. İlk bakılacak şey 14 Mart akşamına ait feribot tarifesi fotoğrafı.",
+      "prompt": "Tarifede son sefer için hangi saat yazıyor?",
+      "accepted": [
+        "22.30",
+        "22:30",
+        "2230",
+        "22h30",
+        "akşam 10.30",
+        "akşam 10:30",
+        "10.30",
+        "10:30",
+        "onu yarım geçe",
+        "yirmi iki otuz",
+        "10.30 PM",
+        "1030",
+        "1030 PM",
+        "1030PM",
+        "10:30 PM",
+        "10:30PM",
+        "22:30 sharp",
+        "half past ten",
+        "half past ten pm",
+        "ten thirty",
+        "ten thirty pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "18.00",
+          "reply": "O öğleden sonraki sefer. Son sefer satırını oku."
+        },
+        {
+          "answer": "akşam 6",
+          "reply": "O öğleden sonraki sefer. Son sefer satırını oku."
+        },
+        {
+          "answer": "18:00",
+          "reply": "O öğleden sonraki sefer. Son sefer satırını oku."
+        },
+        {
+          "answer": "12.00",
+          "reply": "O öğle seferi. Son sefer satırını oku."
+        },
+        {
+          "answer": "öğle",
+          "reply": "O öğle seferi. Son sefer satırını oku."
+        },
+        {
+          "answer": "12:00",
+          "reply": "O öğle seferi. Son sefer satırını oku."
+        }
+      ],
+      "correctReply": "Doğru, tarifede son sefer 22.30 görünüyor. Bu saat, ondan sonraki herhangi bir seferi kimin yaptığını söylemiyor.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Fotoğraflar uygulamasına, feribot tarifesi fotoğrafına bak.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Feribot tarifesi fotoğrafını aç ve son satırı oku.",
+          "appId": "photos",
+          "itemId": "p01"
+        },
+        {
+          "level": 3,
+          "text": "Son sefer satırı tablonun dördüncü sırasında.",
+          "appId": "photos",
+          "itemId": "p01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Son tarifeli sefer saati belli. Nora'nın notunda 14 Mart'taki nöbetçi feribottan söz ediliyor.",
+      "prompt": "14 Mart'taki nöbetçi feribot hangi kodla kayıtlı?",
+      "accepted": [
+        "F-07",
+        "F07",
+        "f 07",
+        "f7",
+        "F-7",
+        "kod F-07",
+        "feribot F-07",
+        "feribot F07",
+        "code F-07",
+        "ferry F-07",
+        "ferry F07"
+      ],
+      "nearMisses": [
+        {
+          "answer": "F-03",
+          "reply": "O yedek feribot. 14 Mart'taki nöbetçi feribotu bul."
+        }
+      ],
+      "correctReply": "Doğru, 14 Mart'taki nöbetçi feribot F-07 koduyla kayıtlı. Bu kod, gece yarısı feribotu kimin kullandığını söylemiyor.",
+      "unlocks": {
+        "apps": [
+          "calendar"
+        ],
+        "items": [
+          {
+            "id": "photos.p03",
+            "label": "Bekleme sahasındaki kamyonun fotoğrafı"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Nöbet vardiyasıyla ilgili notları oku.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "14 Mart gece vardiyası notunu aç.",
+          "appId": "notes",
+          "itemId": "n2"
+        },
+        {
+          "level": 3,
+          "text": "Feribot kodu F harfiyle başlıyor ve notun ilk satırında.",
+          "appId": "notes",
+          "itemId": "n2"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "mediaOnly": true,
+      "context": "Takvimde Tessa'nın 14 Mart sabahı yük seferi görünüyor. Bekleme sahasındaki kamyonun fotoğrafı Fotoğraflar uygulamasında yeni belirdi.",
+      "prompt": "Fotoğraftaki kamyonun plakası nedir?",
+      "accepted": [
+        "6HTP 271",
+        "6HTP271",
+        "6htp-271",
+        "plaka 6HTP 271",
+        "plaka 6HTP271",
+        "plate 6HTP 271",
+        "license plate 6HTP 271",
+        "license plate 6HTP271",
+        "plate 6HTP271"
+      ],
+      "nearMisses": [
+        {
+          "answer": "271",
+          "reply": "Plakanın ilk kısmı eksik. Plakanın tamamını oku."
+        },
+        {
+          "answer": "6HTP 217",
+          "reply": "Son iki rakamın yeri değişmiş. Plakayı yeniden oku."
+        },
+        {
+          "answer": "6HTP217",
+          "reply": "Son iki rakamın yeri değişmiş. Plakayı yeniden oku."
+        }
+      ],
+      "correctReply": "Doğru, fotoğraftaki plaka 6HTP 271. Bu plaka, kamyonun feribotla ne zaman geçtiğini söylemiyor.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Fotoğraflar uygulamasına, bekleme sahasındaki kamyon fotoğrafına bak.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Kamyon fotoğrafını aç ve kasaya yakınlaştır.",
+          "appId": "photos",
+          "itemId": "p03"
+        },
+        {
+          "level": 3,
+          "text": "Plaka 6H ile başlıyor, ardından iki harf daha, sonra üç rakam geliyor.",
+          "appId": "photos",
+          "itemId": "p03"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "Kamyonun plakası belli. Hesap özetinde Tessa'nın yük ücreti için yaptığı iki ödeme görünüyor.",
+      "prompt": "Tessa'nın iki ödemesi toplam ne kadar eder?",
+      "accepted": [
+        "2200",
+        "2.200",
+        "$2,200",
+        "$2200",
+        "$2.200",
+        "2200 dolar",
+        "2.200 dolar",
+        "iki bin iki yüz",
+        "iki bin iki yüz dolar",
+        "2,200",
+        "2.2k",
+        "2.2 k",
+        "twenty-two hundred",
+        "twenty two hundred",
+        "two thousand two hundred",
+        "2200 dollars",
+        "2,200 dollars",
+        "2,200 bucks"
+      ],
+      "nearMisses": [
+        {
+          "answer": "1360",
+          "reply": "Bu ikinci ödeme. İlk taksiti de ekle."
+        },
+        {
+          "answer": "1,360",
+          "reply": "Bu ikinci ödeme. İlk taksiti de ekle."
+        },
+        {
+          "answer": "$1,360",
+          "reply": "Bu ikinci ödeme. İlk taksiti de ekle."
+        },
+        {
+          "answer": "840",
+          "reply": "Bu ilk taksit. İkinci ödemeyi de ekle."
+        },
+        {
+          "answer": "$840",
+          "reply": "Bu ilk taksit. İkinci ödemeyi de ekle."
+        }
+      ],
+      "correctReply": "Doğru, iki ödeme toplam $2,200 ediyor. Bu tutar, fazladan yükü kimin taşıdığını söylemiyor.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Banka hesap özetine bak ve Tessa'dan gelen parayı bul.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "Tessa'nın ikinci ödemesi 13 Mart işleminde.",
+          "appId": "bank",
+          "itemId": "t-tessa-2"
+        },
+        {
+          "level": 3,
+          "text": "$840 ile $1,360'ı topla.",
+          "appId": "bank",
+          "itemId": "t-tessa-2"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "Tessa'nın ödemeleri toplandı. Sesli Notlar uygulamasında Wes'in 14 Mart gecesinden kalma sesli mesajı var.",
+      "prompt": "Wes feribot çanının saat kaçta çaldığını söylüyor?",
+      "accepted": [
+        "00.40",
+        "00:40",
+        "0040",
+        "00h40",
+        "0:40",
+        "12.40",
+        "12:40",
+        "1240",
+        "gece 12.40",
+        "gece 12:40",
+        "on ikiyi kırk geçe",
+        "gece yarısından kırk dakika sonra",
+        "bire yirmi var",
+        "0.40",
+        "0h40",
+        "12.40 AM",
+        "1240 AM",
+        "1240AM",
+        "12:40 AM",
+        "12:40 at night",
+        "12:40AM",
+        "forty minutes past midnight",
+        "forty past midnight",
+        "twelve forty",
+        "twelve forty am",
+        "twelve forty in the morning",
+        "twenty to one",
+        "twenty to one am"
+      ],
+      "nearMisses": [
+        {
+          "answer": "00.47",
+          "reply": "Bu, sesli mesajın kaydedildiği saat. Wes'in çanın saatini söylediği cümleyi dinle."
+        },
+        {
+          "answer": "12:47",
+          "reply": "Bu, sesli mesajın kaydedildiği saat. Wes'in çanın saatini söylediği cümleyi dinle."
+        },
+        {
+          "answer": "00:47",
+          "reply": "Bu, sesli mesajın kaydedildiği saat. Wes'in çanın saatini söylediği cümleyi dinle."
+        },
+        {
+          "answer": "12.47",
+          "reply": "Bu, sesli mesajın kaydedildiği saat. Wes'in çanın saatini söylediği cümleyi dinle."
+        }
+      ],
+      "correctReply": "Doğru, Wes feribot çanının 00.40'ta çaldığını söylüyor. Bu saat, feribotu kimin kullandığını söylemiyor.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Sesli Notlar'daki sesli mesajları dinle.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Wes'in 14 Mart gecesine ait sesli mesajını aç.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "Wes, çanın saatini sesli mesajın ikinci cümlesinde söylüyor.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "Feribot çanı saati biliniyor. Kargo beyannamesi Tessa'nın beyan ettiği sandık sayısını, Nora'nın notu ise bekleme sahasında sayılan sandık sayısını belirtiyor.",
+      "prompt": "Bekleme sahasında kaç fazla sandık var?",
+      "accepted": [
+        "42",
+        "42 sandık",
+        "kırk iki",
+        "kırk iki sandık",
+        "42 crates",
+        "forty-two",
+        "forty two",
+        "forty-two crates",
+        "forty two crates"
+      ],
+      "nearMisses": [
+        {
+          "answer": "126",
+          "reply": "Bu sayılan sandık sayısı. Beyan edilen sayıyı bundan çıkar."
+        },
+        {
+          "answer": "84",
+          "reply": "Bu beyan edilen sayı. Bunu sayılan sayıdan çıkar."
+        }
+      ],
+      "correctReply": "Doğru, bekleme sahasında 42 fazla sandık var. Bu fazlalık, sandıkları kimin taşıdığını söylemiyor.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Kargo beyannamesini ve sandık sayım notunu oku.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Kargo beyannamesi beyan edilen sandık sayısını, sandık sayım notu ise sayılan sayıyı belirtiyor.",
+          "appId": "mail",
+          "itemId": "m1"
+        },
+        {
+          "level": 3,
+          "text": "126'dan 84'ü çıkar.",
+          "appId": "mail",
+          "itemId": "m1"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "Fazla sandık sayısı biliniyor. Dosyalar uygulaması açık; parola, telefonda zaten bulunan iki parçadan oluşuyor.",
+      "prompt": "Yakıt kaydında 12:40'ta hangi nöbet kodu yazıyor?",
+      "accepted": [
+        "W-3",
+        "W3",
+        "W 3",
+        "nöbet W-3",
+        "kod W-3",
+        "nöbet kodu W-3",
+        "nöbet W3",
+        "watch W-3",
+        "code W-3",
+        "watch code W-3",
+        "watch W3"
+      ],
+      "nearMisses": [
+        {
+          "answer": "W-1",
+          "reply": "Bu, 21:50'de çıkan nöbet kodu. 00:40 satırını bul."
+        },
+        {
+          "answer": "W-2",
+          "reply": "Bu, 22:05'te giren nöbet kodu. 00:40 satırını bul."
+        }
+      ],
+      "correctReply": "Doğru, yakıt kaydında 00:40'ta nöbet kodu W-3 yazıyor. Bu nöbet kodu, saatin kime ait olduğunu söylemiyor.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p12",
+            "label": "Nöbet masasının fotoğrafı"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Dosyalar uygulamasını aç. Parola, Annem'in mesajındaki ev numarası ile Takvim'deki Ivy'nin doğum günü gününün birleşiminden oluşuyor.",
+          "appId": "files"
+        },
+        {
+          "level": 2,
+          "text": "Dosyalar uygulamasında 14 Mart gece yakıt kaydını aç.",
+          "appId": "files",
+          "itemId": "d1"
+        },
+        {
+          "level": 3,
+          "text": "00:40 satırında W- ile başlayan bir nöbet kodu yazıyor.",
+          "appId": "files",
+          "itemId": "d1"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "00:40'taki nöbet kodu biliniyor. Nöbet masası fotoğrafı Fotoğraflar uygulamasında yeni belirdi.",
+      "prompt": "Fotoğrafta W-3 etiketi hangi nesnenin yanında?",
+      "accepted": [
+        "yağmurluk",
+        "sarı yağmurluk",
+        "beyaz çizgili sarı yağmurluk",
+        "beyaz çizgili yağmurluk",
+        "yağmur ceketi",
+        "sarı yağmur ceketi",
+        "muşamba",
+        "sarı muşamba",
+        "raincoat",
+        "rain coat",
+        "yellow raincoat",
+        "yellow raincoat with white stripes",
+        "raincoat with white stripes",
+        "rain jacket",
+        "yellow rain jacket",
+        "rain jacket with white stripes",
+        "yellow rain jacket with white stripes",
+        "slicker",
+        "yellow slicker"
+      ],
+      "nearMisses": [
+        {
+          "answer": "nöbet defteri",
+          "reply": "Nöbet defteri etiketin altında. W-3 etiketinin hemen yanındaki, solundaki büyük nesneye bak."
+        },
+        {
+          "answer": "el feneri",
+          "reply": "El feneri fotoğrafın sol köşesinde. W-3 etiketinin hemen yanındaki, solundaki büyük nesneye bak."
+        },
+        {
+          "answer": "su şişesi",
+          "reply": "Su şişesi fotoğrafın sağ köşesinde. W-3 etiketinin hemen yanındaki, solundaki büyük nesneye bak."
+        },
+        {
+          "answer": "W-1 etiketi",
+          "reply": "Diğer etiket yukarıda. W-3 etiketinin hemen yanındaki, solundaki büyük nesneye bak."
+        }
+      ],
+      "correctReply": "Doğru, W-3 etiketi bir yağmurluğun yanında. Bu nesne, gece yarısı onu kimin giydiğini söylemiyor.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-marcus",
+            "label": "Şoför Marcus'tan mesaj"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Fotoğraflar uygulamasındaki nöbet masası fotoğrafına bak.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Nöbet masası fotoğrafını aç ve W-3 etiketini bul.",
+          "appId": "photos",
+          "itemId": "p12"
+        },
+        {
+          "level": 3,
+          "text": "Aradığın nesne yağmurda giyilen bir şey ve W-3 etiketinin hemen solunda.",
+          "appId": "photos",
+          "itemId": "p12"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "mediaOnly": true,
+      "context": "W-3 etiketinin yanındaki nesne biliniyor. Şoför Marcus'un sohbeti, ekli bir fotoğrafla birlikte yeni belirdi.",
+      "prompt": "Şoför Marcus'un gönderdiği fotoğraftaki saat kaçı gösteriyor?",
+      "accepted": [
+        "00:55",
+        "0:55",
+        "00.55",
+        "0055",
+        "00h55",
+        "0h55",
+        "12:55",
+        "12.55",
+        "1255",
+        "12:55 AM",
+        "gece 12:55",
+        "bire beş var",
+        "on iki elli beş",
+        "sıfır elli beş",
+        "0.55",
+        "12.55 AM",
+        "1255 AM",
+        "1255AM",
+        "12:55AM",
+        "five minutes to one",
+        "five to one",
+        "five to one am",
+        "twelve fifty five",
+        "twelve fifty five am",
+        "twelve fifty-five",
+        "twelve fifty-five am"
+      ],
+      "nearMisses": [
+        {
+          "answer": "01:02",
+          "reply": "Bu mesajın gönderildiği saat. Fotoğraftaki saate bak."
+        },
+        {
+          "answer": "1:02",
+          "reply": "Bu mesajın gönderildiği saat. Fotoğraftaki saate bak."
+        },
+        {
+          "answer": "01:02",
+          "reply": "Bu mesajın gönderildiği saat. Fotoğraftaki saate bak."
+        },
+        {
+          "answer": "00:40",
+          "reply": "Bu feribot çanının saati. Şoför Marcus'un gönderdiği fotoğraftaki saate bak."
+        },
+        {
+          "answer": "12:40",
+          "reply": "Bu feribot çanının saati. Şoför Marcus'un gönderdiği fotoğraftaki saate bak."
+        },
+        {
+          "answer": "00:40",
+          "reply": "Bu feribot çanının saati. Şoför Marcus'un gönderdiği fotoğraftaki saate bak."
+        }
+      ],
+      "correctReply": "Doğru, Şoför Marcus'un gönderdiği fotoğraftaki saat 00:55'i gösteriyor. Bu saat, feribotu kimin kullandığını söylemiyor.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Feribot köprüsü videosu"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Mesajlar'daki Şoför Marcus'un sohbetini oku.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Şoför Marcus'un sohbetindeki ekli fotoğrafı aç.",
+          "appId": "messages",
+          "itemId": "c-marcus"
+        },
+        {
+          "level": 3,
+          "text": "Yelkovan tam 11'i gösteriyor, akrep ise 1'e yakın.",
+          "appId": "messages",
+          "itemId": "c-marcus"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "mediaOnly": true,
+      "context": "Şoför Marcus'un gönderdiği fotoğraftaki saat biliniyor. Feribot köprüsü videosu Fotoğraflar uygulamasında yeni belirdi.",
+      "prompt": "Videoda ilk kamyon göründüğünde zaman damgası kaçı gösteriyor?",
+      "accepted": [
+        "00:41",
+        "0:41",
+        "00.41",
+        "0041",
+        "00:41:01",
+        "00h41",
+        "0h41",
+        "12:41",
+        "12.41",
+        "1241",
+        "12:41 AM",
+        "12:41:01 AM",
+        "on iki kırk bir",
+        "sıfır kırk bir",
+        "0.41",
+        "12.41 AM",
+        "1241 AM",
+        "1241AM",
+        "12:41AM",
+        "twelve forty one",
+        "twelve forty one am",
+        "twelve forty-one",
+        "twelve forty-one am"
+      ],
+      "nearMisses": [
+        {
+          "answer": "00:40",
+          "reply": "Bu kaydın başladığı dakika. Kamyon kadraja girene kadar izlemeye devam et."
+        },
+        {
+          "answer": "12:40",
+          "reply": "Bu kaydın başladığı dakika. Kamyon kadraja girene kadar izlemeye devam et."
+        },
+        {
+          "answer": "00:40",
+          "reply": "Bu kaydın başladığı dakika. Kamyon kadraja girene kadar izlemeye devam et."
+        },
+        {
+          "answer": "00:40:55",
+          "reply": "Bu kaydın başladığı dakika. Kamyon kadraja girene kadar izlemeye devam et."
+        },
+        {
+          "answer": "00:55",
+          "reply": "Bu otogar saatinin gösterdiği saat. Videonun zaman damgasına bak."
+        },
+        {
+          "answer": "12:55",
+          "reply": "Bu otogar saatinin gösterdiği saat. Videonun zaman damgasına bak."
+        },
+        {
+          "answer": "00:55",
+          "reply": "Bu otogar saatinin gösterdiği saat. Videonun zaman damgasına bak."
+        }
+      ],
+      "correctReply": "Doğru, ilk kamyon 00:41 zaman damgasında görünüyor. Bu saat, kamyonu feribota kimin aldığını söylemiyor.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "voiceMemos.r5",
+            "label": "Yeni sesli mesaj"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Fotoğraflar uygulamasındaki feribot köprüsü videosunu izle.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Feribot köprüsü videosunu aç ve kaydın sonuna kadar izle.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "Kamyon kaydın yedinci saniyesinde görünüyor.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "Kamyonun videoda göründüğü saat biliniyor. Sesli Notlar'da yeni bir sesli mesaj belirdi.",
+      "prompt": "Yeni sesli mesaj bir teslimat buluşma yerinden söz ediyor. Neresi?",
+      "accepted": [
+        "kum seti",
+        "kumsal",
+        "nehir kenarındaki kum seti",
+        "nehir kumsalı",
+        "kum adası",
+        "kum bankı",
+        "kum yığını",
+        "nehir kenarındaki kumsal",
+        "sandbank",
+        "the sandbank",
+        "at the sandbank",
+        "riverside sandbank",
+        "the riverside sandbank",
+        "sandbar",
+        "the sandbar",
+        "at the sandbar",
+        "sand bar",
+        "riverside sandbar"
+      ],
+      "nearMisses": [
+        {
+          "answer": "feribot iskelesi",
+          "reply": "Feribot iskelesi başka bir yer. Sesli mesajdaki teslimat buluşması cümlesini tekrar dinle."
+        }
+      ],
+      "correctReply": "Doğru, sesli mesaj teslimat buluşma yeri olarak kum setini söylüyor. Bu yer, W-3'ün kime ait olduğunu söylemiyor.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p15",
+            "label": "Vardiya çizelgesi fotoğrafı"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Sesli Notlar'daki yeni sesli mesajı dinle.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Dennis'in sesli mesajını aç.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        },
+        {
+          "level": 3,
+          "text": "Teslimat buluşma yeri sesli mesajın üçüncü cümlesinde söyleniyor.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "context": "Teslimat buluşma yeri biliniyor. Vardiya çizelgesi fotoğrafı Fotoğraflar uygulamasında yeni belirdi.",
+      "prompt": "Çizelgede W-3 kodunun yanında kimin adı yazıyor?",
+      "accepted": [
+        "Gordon",
+        "Gordon Hayes",
+        "Kaptan Gordon Hayes",
+        "Kaptan Gordon",
+        "Kaptan Hayes",
+        "Bay Gordon",
+        "Bay Hayes",
+        "Hayes",
+        "Bay Gordon Hayes",
+        "Captain Gordon Hayes",
+        "Captain Gordon",
+        "Captain Hayes",
+        "Mr. Gordon",
+        "Mr. Hayes",
+        "Mr. Gordon Hayes"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Frank Tully",
+          "reply": "Bu W-1 satırı. W-3 satırını bul."
+        },
+        {
+          "answer": "Frank",
+          "reply": "Bu W-1 satırı. W-3 satırını bul."
+        },
+        {
+          "answer": "Wes Dalton",
+          "reply": "Bu W-2 satırı. W-3 satırını bul."
+        },
+        {
+          "answer": "Wes",
+          "reply": "Bu W-2 satırı. W-3 satırını bul."
+        }
+      ],
+      "correctReply": "Doğru, çizelgede W-3 kodunun yanında Gordon Hayes yazıyor. Bu isim, telefondaki olgu zincirini tamamlıyor.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Fotoğraflar uygulamasındaki vardiya çizelgesi fotoğrafına bak.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Vardiya çizelgesi fotoğrafını aç ve W-3 satırını bul.",
+          "appId": "photos",
+          "itemId": "p15"
+        },
+        {
+          "level": 3,
+          "text": "W-3 satırı tablonun üçüncü sırasında.",
+          "appId": "photos",
+          "itemId": "p15"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Doğru değil. Telefondaki bilgilere bir daha bak.",
+    "Uymuyor. Az önce açtığın öğeyi tekrar oku.",
+    "Doğru değil. İhtiyacın olan bilgi hâlâ telefonda.",
+    "Uymuyor. Telefondaki saatlere ve sayılara bir daha göz at."
+  ],
+  "finalePrompt": "Telefondaki bütün bilgiler bu kadar. Bu bilgilere göre gece yük seferini kim yaptı?",
+  "phone": {
+    "ownerName": "Nora Brandt",
+    "clock": "07:30",
+    "today": "2026-03-21",
+    "wallpaperColor": "#2E4A66",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#4A7BA6",
+        "symbol": "ferry.fill",
+        "caption": "Hollins Crossing feribot iskelesi",
+        "imageFile": "p02.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 3,
+        "markedDays": [
+          13,
+          14,
+          15,
+          21
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Mesajlar",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "Henüz mesaj yok",
+        "placeholderCaption": "Nora'nın mesajları",
+        "badgeCount": 2
+      },
+      {
+        "id": "photos",
+        "name": "Fotoğraflar",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "Henüz fotoğraf yok",
+        "placeholderCaption": "Telefondaki fotoğraflar",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notlar",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "Henüz not yok",
+        "placeholderCaption": "Nora'nın notları",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Sesli Notlar",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "Henüz kayıt yok",
+        "placeholderCaption": "Kayıtlar ve sesli mesajlar",
+        "badgeCount": 0
+      },
+      {
+        "id": "bank",
+        "name": "Banka",
+        "symbol": "building.columns.fill",
+        "color": "#007AFF",
+        "unlockedAtStart": false,
+        "emptyMessage": "Henüz işlem yok",
+        "placeholderCaption": "Nora'nın hesap özeti",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "Mail",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "Henüz mail yok",
+        "placeholderCaption": "Nora'nın maili",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "Takvim",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": false,
+        "emptyMessage": "Henüz etkinlik yok",
+        "placeholderCaption": "Nora'nın takvimi",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "Dosyalar",
+        "symbol": "folder.fill",
+        "color": "#8E8E93",
+        "unlockedAtStart": false,
+        "emptyMessage": "Henüz dosya yok",
+        "placeholderCaption": "Parola korumalı dosyalar",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-mom",
+      "name": "Annem",
+      "color": "#C97B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-10T07:12",
+          "text": "Nora, annen Millrace Sokağı 18 numarada oturuyor. Vaktin olunca yemeğe uğra."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-10T07:20",
+          "text": "Tamam anne. Bu hafta sonu uğrarım. Gece vardiyası yemeklerimi kendim hallederim."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-14T17:02",
+          "text": "Bu gece nöbette yemek yemeyi unutma, canım."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-14T17:09",
+          "text": "Evet anne, beslenme çantamı getirdim."
+        }
+      ]
+    },
+    {
+      "id": "c-gordon",
+      "name": "Gordon Hayes",
+      "color": "#7BC95A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-13T09:15",
+          "text": "Bu haftaki feribot programı aynı kalıyor. Nora, merak etme."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T09:22",
+          "text": "Tamam. 14 Mart sabahı Tessa'nın yük seferi var."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-14T19:00",
+          "text": "Bu gece yağmur yağıyor. Nora, son seferden önce feribot rampasına bir bak."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-14T19:06",
+          "text": "Tamam. Kontrolü bitirdim."
+        }
+      ]
+    },
+    {
+      "id": "c-victor",
+      "name": "Victor Shaw",
+      "color": "#C95A7B",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-14T22:10",
+          "text": "Motosiklet ücreti neden böyle? Ben bu seferi hep yapıyorum."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-14T22:14",
+          "text": "Ücret gişedeki fiyat panosunda yazıyor. Lütfen bir bakın."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-14T22:16",
+          "text": "Bu fiyatı kabul etmiyorum."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-14T22:20",
+          "text": "Ben tam olarak ilan edilen fiyatı alıyorum. Lütfen son sefere binin, efendim."
+        }
+      ]
+    },
+    {
+      "id": "c-tessa",
+      "name": "Tessa Marlow",
+      "color": "#B45AC9",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-13T09:02",
+          "text": "Yük beyannamesini gönderdim hanımefendi. Kamyonum avluda bekliyor."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T09:10",
+          "text": "Alındı. 14 Mart sabahı kamyon ilk feribotla karşıya geçecek."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T16:40",
+          "text": "Yük ücretini ödedim hanımefendi."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T16:47",
+          "text": "Tamam. Kamyonunu erkenden depoya al, olur mu?"
+        }
+      ]
+    },
+    {
+      "id": "c-frank",
+      "name": "Frank Tully",
+      "color": "#5A7BC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-13T20:14",
+          "text": "Feribotun motoru gayet iyi çalışıyor. Yarın gece makine nöbeti sende."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T20:20",
+          "text": "Tamam. Bir şey olursa nöbet odasından beni ara."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-14T23:20",
+          "text": "Jeneratörü onarmak için karşı yakadaki atölyeye gidiyorum. Wes iskelede kalıyor."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-14T23:26",
+          "text": "Tamam. Nöbet defterine yazdım."
+        }
+      ]
+    },
+    {
+      "id": "c-landing",
+      "name": "Hollins Crossing feribot iskelesi",
+      "color": "#5AC9B4",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-12T08:00",
+          "text": "Wes: Feribot rampası yağmurda kayganlaşıyor. Herkes yavaş olsun."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-12T08:05",
+          "text": "Tamam. Yolculara rampadan yavaş geçmelerini hatırlatırım."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T16:30",
+          "text": "Rhoda: 14 Mart sabahı Tessa'nın yük seferi var."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-14T17:45",
+          "text": "Gordon: Bu geceki vardiyada yağmur yağıyor. Herkes elinden geleni yapsın."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-14T17:50",
+          "text": "Tamam. Vardiyama akşam 6:00'da başlıyorum."
+        }
+      ]
+    },
+    {
+      "id": "c-rhoda",
+      "name": "Bayan Dunn",
+      "color": "#C9A65A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-11T10:00",
+          "text": "Nora, bu hafta cumartesi gece vardiyasındasın."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-11T10:06",
+          "text": "Evet hanımefendi. Wes'le vardiya değiştirebilir miyim?"
+        },
+        {
+          "from": "them",
+          "time": "2026-03-11T10:12",
+          "text": "Wes seninle yedek nöbette. Asıl vardiya sende kalıyor."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-11T10:18",
+          "text": "Tamam. Beslenme çantamı hazırlarım."
+        }
+      ]
+    },
+    {
+      "id": "c-marcus",
+      "name": "Şoför Marcus",
+      "color": "#8A6BC9",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-13T15:40",
+          "text": "Bayan Brandt, otobüs bu gece yolcuyla dolu."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T15:47",
+          "text": "Tamam. Dikkatli sür."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-15T01:02",
+          "text": "Bu gece otogarda Victor'ı gördüm. Fotoğrafını çekip buraya gönderdim.",
+          "imageFile": "chat01.jpg"
+        }
+      ],
+      "availableAfterQuestion": 8
+    }
+  ],
+  "photos": [
+    {
+      "id": "p15",
+      "fileName": "IMG_5201.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2026-03-08T09:00",
+      "location": "Nöbet odası",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Nöbet odasında asılı pano",
+      "description": "İskelenin vardiya çizelgesinde dört satır var: Nora Brandt W-4, Frank Tully W-1, Gordon Hayes W-3, Wes Dalton W-2.",
+      "availableAfterQuestion": 11
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_5210.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2026-03-09T19:15",
+      "location": "Nora'nın evi",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Akşam yemeği",
+      "description": "Yuvarlak bir servis tabağında beş küçük yemekten oluşan bir aile sofrası."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_5220.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2026-03-10T06:50",
+      "location": "Feribot iskelesi",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Sabah nehri",
+      "description": "Sabahın erken ışığında nehir; uzakta bir feribot görünüyor."
+    },
+    {
+      "id": "p18",
+      "fileName": "IMG_5230.HEIC",
+      "imageFile": "p18.jpg",
+      "takenAt": "2026-03-10T08:30",
+      "location": "Nöbet odası",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Nöbet defteri",
+      "description": "Nöbet defterinde gece vardiyası akşam 6:00, devir teslim sabah 6:00, feribot rampası kontrolü ve her seferden sonra kayıt tutulması yazıyor."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_5241.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2026-03-11T09:12",
+      "location": "Bilet gişesi",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Gişedeki bilet rulolar��",
+      "description": "Bilet gişesinde üç bilet rulosu ve bir bilet damgası."
+    },
+    {
+      "id": "p17",
+      "fileName": "IMG_5255.HEIC",
+      "imageFile": "p17.jpg",
+      "takenAt": "2026-03-11T17:45",
+      "location": "Feribot iskelesi",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Öğleden sonra feribotu",
+      "description": "Feribot öğleden sonra nehirde iskeleden ayrılıyor."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_5263.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2026-03-12T17:30",
+      "location": "Nöbet odası",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Nöbet odasında asılı eşyalar",
+      "description": "Nöbet odasında bir askıda asılı, beyaz çizgili sarı bir yağmurluk."
+    },
+    {
+      "id": "p16",
+      "fileName": "IMG_5270.HEIC",
+      "imageFile": "p16.jpg",
+      "takenAt": "2026-03-12T12:10",
+      "location": "Feribot iskelesi",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Feribot iskelesindeki kedi",
+      "description": "Feribot iskelesinde yatan bir kedi."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_5280.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2026-03-13T07:20",
+      "location": "Feribot iskelesi",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Feribot yanaşıyor",
+      "description": "Feribot gün ışığında nehirde yanaşıyor."
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_5288.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2026-03-13T08:25",
+      "location": "Bilet gişesi",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Bilet gişesindeki evraklar",
+      "description": "Yük beyannamesinde beyan tarihi 13 Mart 2026, yük sahibi Tessa Marlow, tarım ürünü, tüm evrak teslim alındı yazıyor."
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_5295.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2026-03-13T13:05",
+      "location": "Makine dairesi",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Makine dairesindeki monitör",
+      "description": "Feribot motoru gösterge ekranında 418 sayısı görünüyor."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_5302.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2026-03-14T16:40",
+      "location": "Bekleme avlusu",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Bekleme avlusundaki kamyon",
+      "description": "Bekleme avlusunda kasa taşıyan bir kamyon, plaka 6HTP 271.",
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_5310.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2026-03-14T18:10",
+      "location": "Nöbet odası",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Vardiya başı nöbet masası",
+      "description": "Gece vardiyasının başında nöbet masasında duran bir beslenme çantası."
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_5318.HEIC",
+      "imageFile": "p12.jpg",
+      "takenAt": "2026-03-14T19:20",
+      "location": "Nöbet odası",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Nöbet masası",
+      "description": "Nöbet masasında W-1, W-2, W-3 yazan üç nöbet künyesi, bir nöbet defteri, bir el feneri, bir su şişesi ve W-3 künyesinin hemen solunda beyaz çizgili sarı bir yağmurluk var.",
+      "availableAfterQuestion": 7
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_5325.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2026-03-14T20:30",
+      "location": "Karşı yakadaki atölye",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Tamir atölyesi",
+      "description": "Karşı yakadaki tamir atölyesinde bir jeneratör."
+    },
+    {
+      "id": "p01",
+      "fileName": "IMG_5333.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-03-14T21:35",
+      "location": "Nöbet odası",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Feribot tarifesi",
+      "description": "Tarifede ilk sefer 5:30, öğle seferi 12:00, öğleden sonra seferi 18:00, son sefer 22:30 yazıyor."
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_5340.HEIC",
+      "imageFile": "p11.jpg",
+      "takenAt": "2026-03-14T23:40",
+      "location": "Feribot rampası",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Feribot rampasında yağmur",
+      "description": "Geceleyin feribot rampasına yağan yağmur."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_5347.HEIC",
+      "imageFile": "p13.jpg",
+      "takenAt": "2026-03-15T05:55",
+      "location": "Nöbet odası",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Sabah nöbet masası",
+      "description": "Nöbet masasında düzgünce dizilmiş, kuru bilet koçanları; üzerlerinde Victor Shaw adı yazıyor."
+    }
+  ],
+  "videos": [
+    {
+      "id": "v02",
+      "fileName": "VID_2010.MOV",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2026-03-13T15:00",
+      "durationSec": 8,
+      "location": "Feribot iskelesi",
+      "caption": "Feribot iskelesi kamerası",
+      "description": "Gündüz çalışan feribot iskelesi kamerası feribotun yanaşmasını kaydediyor, zaman damgası 13 Mart 2026 15:00."
+    },
+    {
+      "id": "v01",
+      "fileName": "VID_2021.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2026-03-15T00:40",
+      "durationSec": 8,
+      "location": "Feribot rampası",
+      "caption": "Feribot rampası kamerası",
+      "description": "Feribot rampasındaki gece kamerası. İlk karede yalnızca rampa ve feribot görünüyor. 00:41:01 zaman damgasında kasa taşıyan bir kamyon feribota çıkıyor ve kamyonun yanında beyaz çizgili sarı yağmurluklu bir kişi duruyor.",
+      "availableAfterQuestion": 9
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Hatırlanacaklar",
+      "modifiedAt": "2026-03-08T08:00",
+      "body": "Dosyalar uygulaması parolası: Annemin ev numarası, ardından Ivy'nin doğum günü.\nGece vardiyası akşam 6:00'da başlıyor.\nBeslenme çantası nöbet masasına konacak."
+    },
+    {
+      "id": "n2",
+      "title": "14 Mart vardiyası",
+      "modifiedAt": "2026-03-14T18:05",
+      "body": "14 Mart gece nöbeti feribotu: F-07.\nYedek feribot: F-03.\nVardiya akşam 6:00'da başlıyor."
+    },
+    {
+      "id": "n3",
+      "title": "14 Mart kasa sayımı",
+      "modifiedAt": "2026-03-14T23:08",
+      "body": "Bekleme avlusunda 126 kasa sayıldı.\nSayım 11:08 PM'de bitti.\nTüm vardiya boyunca yağmur yağdı."
+    },
+    {
+      "id": "n4",
+      "title": "Gece vardiyası bilet parası",
+      "modifiedAt": "2026-03-12T21:00",
+      "body": "Motosiklet bileti: tanesi 4 $.\nGece vardiyası 30 motosiklet bileti sattı.\nToplam 120 $."
+    },
+    {
+      "id": "n5",
+      "title": "Vardiya yemek parası",
+      "modifiedAt": "2026-03-10T12:00",
+      "body": "Vardiya yemek parası: 6 kişi, kişi başı 7 $.\nToplam 42 $.\nVardiya bitince eşit olarak bölüşülecek."
+    },
+    {
+      "id": "n6",
+      "title": "Yağmurlu gün işleri",
+      "modifiedAt": "2026-03-11T18:00",
+      "body": "Son seferden önce feribot rampasını kontrol et.\nYolculara rampada yavaş yürümelerini söyle.\nVardiya bitince nöbet masasını kurula."
+    },
+    {
+      "id": "n7",
+      "title": "Çalışma programı",
+      "modifiedAt": "2026-03-09T08:00",
+      "body": "Nora: gece vardiyası bilet satışı.\nWes: iskelede ve rampada yardım.\nFrank: feribot motoru nöbeti.\nGordon: feribotu programa göre kullanmak."
+    },
+    {
+      "id": "n8",
+      "title": "Ev işleri",
+      "modifiedAt": "2026-03-10T20:00",
+      "body": "Ivy'nin cumartesi öğleden sonra resim dersi var.\nAnnem için daha fazla market alışverişi yap.\nGece vardiyasından sonra beslenme çantasını yıka."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Tessa Marlow",
+      "address": "tessa@marlowfarms.example",
+      "to": "Nora Brandt",
+      "subject": "Kargo beyanı, 84 kasa",
+      "time": "2026-03-13T09:00",
+      "unread": false,
+      "body": "Nora,\n14 Mart sabah seferi için 84 kasa tarım ürünü beyan ediyorum.\nKamyonum bekleme sahasında bekliyor.\nKargo ücretini iki taksitle ödüyorum.\nTessa. Telefon (555) 013-2714.",
+      "attachments": [
+        {
+          "name": "kargo-beyani.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "from": "Riverbend Savings",
+      "address": "notices@riverbendsavings.example",
+      "to": "Nora Brandt",
+      "subject": "Tasarruf faiz oranı duyurusu",
+      "time": "2026-03-11T09:00",
+      "unread": false,
+      "body": "Sayın müşterimiz,\nRiverbend Savings 6 aylık vadeli tasarruf faiz oranını duyurur.\nAyrıntılar hizmet gişesinde.",
+      "attachments": []
+    },
+    {
+      "id": "m3",
+      "from": "Bayan Dunn",
+      "address": "rdunn@hollinslanding.example",
+      "to": "Nora Brandt",
+      "subject": "Bu haftanın nöbet çizelgesi",
+      "time": "2026-03-11T10:30",
+      "unread": false,
+      "body": "Nora,\nBu hafta cumartesi gece vardiyasındasın.\nWes rampada seninle yedek nöbette olacak.\nRhoda.",
+      "attachments": []
+    },
+    {
+      "id": "m4",
+      "from": "Harlan Yakıt Tedarik",
+      "address": "billing@harlanfuel.example",
+      "to": "Nora Brandt",
+      "subject": "Mart yakıt faturası",
+      "time": "2026-03-12T08:00",
+      "unread": false,
+      "body": "Sayın feribot iskelesi,\nMart yakıt faturası ekte.\nLütfen hafta içinde ödeyiniz.\nHarlan Yakıt Tedarik.",
+      "attachments": []
+    },
+    {
+      "id": "m5",
+      "from": "Eastbank Tamir Atölyesi",
+      "address": "service@eastbankworks.example",
+      "to": "Nora Brandt",
+      "subject": "Jeneratör tamir fişi",
+      "time": "2026-03-15T02:30",
+      "unread": false,
+      "body": "Sayın feribot iskelesi,\nTamirci Frank Tully, jeneratörü atölyede 14 Mart 23:50 ile 15 Mart 01:10 arasında onardı.\nJeneratör yeniden normal çalışıyor.\nEastbank Tamir Atölyesi.",
+      "attachments": []
+    },
+    {
+      "id": "m6",
+      "from": "Hollins Crossing Depo",
+      "address": "dispatch@hollinswarehouse.example",
+      "to": "Nora Brandt",
+      "subject": "Kamyon depoya girdi",
+      "time": "2026-03-14T23:15",
+      "unread": true,
+      "body": "Merhaba Nora,\nKargo sahibi Tessa Marlow'un kamyonu saat 23:15'te depoya girdi.\nKargo depoya tamamen boşaltıldı.\nHollins Crossing Depo.",
+      "attachments": []
+    }
+  ],
+  "bank": {
+    "bankName": "Riverbend Savings",
+    "accountName": "Nora Brandt",
+    "accountNumber": "7315",
+    "balance": 8928,
+    "transactions": [
+      {
+        "id": "t-tickets-4",
+        "direction": "in",
+        "counterparty": "Sabah vardiyası bilet satışı",
+        "memo": "SABAH VARDİYASI BİLET SATIŞI",
+        "amount": 196,
+        "date": "2026-03-15",
+        "status": "completed"
+      },
+      {
+        "id": "t-rope",
+        "direction": "out",
+        "counterparty": "Palamar halatı tedarikçisi",
+        "memo": "PALAMAR HALATI ALIMI",
+        "amount": 1400,
+        "date": "2026-03-14",
+        "status": "declined"
+      },
+      {
+        "id": "t-gas",
+        "direction": "out",
+        "counterparty": "Harlan Akaryakıt İstasyonu",
+        "memo": "İSKELE ARACI YAKITI",
+        "amount": 90,
+        "date": "2026-03-14",
+        "status": "completed"
+      },
+      {
+        "id": "t-water",
+        "direction": "out",
+        "counterparty": "Hollins Crossing Su İdaresi",
+        "memo": "İSKELE SU FATURASI",
+        "amount": 108,
+        "date": "2026-03-14",
+        "status": "completed"
+      },
+      {
+        "id": "t-tickets-3",
+        "direction": "in",
+        "counterparty": "Gece vardiyası bilet satışı",
+        "memo": "GECE VARDİYASI BİLET SATIŞI",
+        "amount": 144,
+        "date": "2026-03-14",
+        "status": "completed"
+      },
+      {
+        "id": "t-dock-fee",
+        "direction": "out",
+        "counterparty": "İskele yönetim ofisi",
+        "memo": "İSKELE RIHTIM ÜCRETİ MART",
+        "amount": 900,
+        "date": "2026-03-13",
+        "status": "completed"
+      },
+      {
+        "id": "t-tessa-2",
+        "direction": "in",
+        "counterparty": "Tessa Marlow",
+        "memo": "KARGO ÜCRETİ İKİNCİ TAKSİT",
+        "amount": 1360,
+        "date": "2026-03-13",
+        "status": "completed"
+      },
+      {
+        "id": "t-tessa-1",
+        "direction": "in",
+        "counterparty": "Tessa Marlow",
+        "memo": "KARGO ÜCRETİ BİRİNCİ TAKSİT",
+        "amount": 840,
+        "date": "2026-03-13",
+        "status": "completed"
+      },
+      {
+        "id": "t-repair",
+        "direction": "out",
+        "counterparty": "Eastbank Tamir Atölyesi",
+        "memo": "JENERATÖR TAMİRİ",
+        "amount": 640,
+        "date": "2026-03-10",
+        "status": "completed"
+      },
+      {
+        "id": "t-tickets-2",
+        "direction": "in",
+        "counterparty": "Gündüz vardiyası bilet satışı",
+        "memo": "GÜNDÜZ VARDİYASI BİLET SATIŞI",
+        "amount": 490,
+        "date": "2026-03-09",
+        "status": "completed"
+      },
+      {
+        "id": "t-fuel",
+        "direction": "out",
+        "counterparty": "Harlan Yakıt Tedarik",
+        "memo": "FERİBOT YAKITI",
+        "amount": 1960,
+        "date": "2026-03-07",
+        "status": "completed"
+      },
+      {
+        "id": "t-tickets-1",
+        "direction": "in",
+        "counterparty": "Gece vardiyası bilet satışı",
+        "memo": "GECE VARDİYASI BİLET SATIŞI",
+        "amount": 120,
+        "date": "2026-03-06",
+        "status": "completed"
+      },
+      {
+        "id": "t-crew-pay",
+        "direction": "out",
+        "counterparty": "Gece vardiyası ekibi",
+        "memo": "GECE VARDİYASI MAAŞI",
+        "amount": 2200,
+        "date": "2026-03-05",
+        "status": "completed"
+      },
+      {
+        "id": "t-groceries",
+        "direction": "out",
+        "counterparty": "Hartley's Bakkal",
+        "memo": "ANNEM İÇİN MARKET",
+        "amount": 76,
+        "date": "2026-03-03",
+        "status": "completed"
+      },
+      {
+        "id": "t-electric",
+        "direction": "out",
+        "counterparty": "Hollins Crossing Elektrik",
+        "memo": "ŞUBAT ELEKTRİK FATURASI",
+        "amount": 248,
+        "date": "2026-03-02",
+        "status": "completed"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "İskele toplantısı, hafta başı",
+      "start": "2026-03-09T08:00",
+      "allDay": false,
+      "color": "#4A7BA6",
+      "end": "2026-03-09T09:00",
+      "location": "Nöbet odası"
+    },
+    {
+      "id": "e2",
+      "title": "Feribot bakımı",
+      "start": "2026-03-10T13:00",
+      "allDay": false,
+      "color": "#4A7BA6",
+      "end": "2026-03-10T15:00",
+      "location": "Feribot iskelesi",
+      "note": "Motor kontrolü"
+    },
+    {
+      "id": "e3",
+      "title": "Kargo beyanını teslim al",
+      "start": "2026-03-13T09:00",
+      "allDay": false,
+      "color": "#4A7BA6",
+      "end": "2026-03-13T09:30",
+      "location": "Bilet gişesi",
+      "note": "Tessa'nın kargosu"
+    },
+    {
+      "id": "e4",
+      "title": "Sabah kargo seferi",
+      "start": "2026-03-14T05:30",
+      "allDay": false,
+      "color": "#4A7BA6",
+      "end": "2026-03-14T06:30",
+      "location": "Feribot iskelesi",
+      "note": "Tessa'nın kamyonu"
+    },
+    {
+      "id": "e5",
+      "title": "Gece vardiyası başlangıcı",
+      "start": "2026-03-14T18:00",
+      "allDay": false,
+      "color": "#4A7BA6",
+      "end": "2026-03-14T18:15",
+      "location": "Nöbet odası"
+    },
+    {
+      "id": "e6",
+      "title": "Sabah vardiyası devri",
+      "start": "2026-03-15T06:00",
+      "allDay": false,
+      "color": "#4A7BA6",
+      "end": "2026-03-15T06:30",
+      "location": "Nöbet odası"
+    },
+    {
+      "id": "e7",
+      "title": "Annem için market işi",
+      "start": "2026-03-16T07:00",
+      "allDay": false,
+      "color": "#4A7BA6",
+      "end": "2026-03-16T08:00",
+      "location": "Hollins Crossing Pazarı"
+    },
+    {
+      "id": "e8",
+      "title": "Feribot rampası kontrolü",
+      "start": "2026-03-17T16:00",
+      "allDay": false,
+      "color": "#4A7BA6",
+      "end": "2026-03-17T17:00",
+      "location": "Feribot rampası"
+    },
+    {
+      "id": "e9",
+      "title": "İskele güvenlik toplantısı",
+      "start": "2026-03-19T08:00",
+      "allDay": false,
+      "color": "#4A7BA6",
+      "end": "2026-03-19T09:30",
+      "location": "Nöbet odası"
+    },
+    {
+      "id": "e10",
+      "title": "Ivy'nin doğum günü",
+      "start": "2026-06-09",
+      "allDay": true,
+      "color": "#4A7BA6",
+      "location": "Nora'nın evi",
+      "note": "Ivy 9 yaşına giriyor"
+    },
+    {
+      "id": "e11",
+      "title": "Vardiya yemek parasını öde",
+      "start": "2026-03-15T12:00",
+      "allDay": false,
+      "color": "#4A7BA6",
+      "end": "2026-03-15T12:30",
+      "location": "Nöbet odası"
+    },
+    {
+      "id": "e12",
+      "title": "Ivy'yi resim dersinden al",
+      "start": "2026-03-21T16:00",
+      "allDay": false,
+      "color": "#4A7BA6",
+      "end": "2026-03-21T16:30",
+      "location": "Toplum Sanat Merkezi"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r6",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-12T07:40",
+      "durationSec": 16,
+      "audioFile": "r6.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Annem",
+          "text": "Nora, ben annen."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Annem",
+          "text": "Gece nöbetindeyken yemek yemeyi unutma canım."
+        },
+        {
+          "t": 4.1,
+          "speaker": "Annem",
+          "text": "Sana evde biraz çorba bıraktım."
+        },
+        {
+          "t": 6.0,
+          "speaker": "Annem",
+          "text": "Bu hafta sonu bana yemeğe gel."
+        },
+        {
+          "t": 8.0,
+          "speaker": "Annem",
+          "text": "Etli güveç yapıyorum."
+        },
+        {
+          "t": 9.5,
+          "speaker": "Annem",
+          "text": "Küçük Ivy'yi de getirmeyi unutma."
+        },
+        {
+          "t": 11.4,
+          "speaker": "Annem",
+          "text": "Yağmur yağarsa yavaş git."
+        },
+        {
+          "t": 13.1,
+          "speaker": "Annem",
+          "text": "Hafta sonu seni bekliyor olacağım."
+        }
+      ],
+      "caller": "Annem"
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-13T17:05",
+      "durationSec": 16,
+      "audioFile": "r4.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Tessa Marlow",
+          "text": "Bayan Brandt, ben Tessa."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Tessa Marlow",
+          "text": "Kargonun tamamen beyan edildiğini onaylıyorum."
+        },
+        {
+          "t": 3.9,
+          "speaker": "Tessa Marlow",
+          "text": "Kargo ücretini ödedim hanımefendi."
+        },
+        {
+          "t": 5.5,
+          "speaker": "Tessa Marlow",
+          "text": "Kamyonum bekleme sahasında bekliyor."
+        },
+        {
+          "t": 7.4,
+          "speaker": "Tessa Marlow",
+          "text": "Yarın sabah kamyon ilk feribotla karşıya geçecek."
+        },
+        {
+          "t": 9.1,
+          "speaker": "Tessa Marlow",
+          "text": "Kargom tarım ürünü."
+        },
+        {
+          "t": 10.6,
+          "speaker": "Tessa Marlow",
+          "text": "Lütfen evrakları benim için kontrol edin."
+        },
+        {
+          "t": 12.0,
+          "speaker": "Tessa Marlow",
+          "text": "Çok teşekkür ederim."
+        },
+        {
+          "t": 13.5,
+          "speaker": "Tessa Marlow",
+          "text": "Yarın erkenden iskeleye uğrayacağım."
+        }
+      ],
+      "caller": "Tessa Marlow"
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-14T22:25",
+      "durationSec": 16,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Victor Shaw",
+          "text": "Bayan Brandt, ben Victor."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Victor Shaw",
+          "text": "Motosiklet ücreti çok yüksek."
+        },
+        {
+          "t": 3.7,
+          "speaker": "Victor Shaw",
+          "text": "Bu seferi hep yapıyorum."
+        },
+        {
+          "t": 5.2,
+          "speaker": "Victor Shaw",
+          "text": "Lütfen ücrete benim için tekrar bakın."
+        },
+        {
+          "t": 6.6,
+          "speaker": "Victor Shaw",
+          "text": "Şimdi son sefere biniyorum."
+        },
+        {
+          "t": 8.0,
+          "speaker": "Victor Shaw",
+          "text": "Hâlâ otogara gitmem gerekiyor."
+        },
+        {
+          "t": 9.5,
+          "speaker": "Victor Shaw",
+          "text": "Beni geri arayın."
+        },
+        {
+          "t": 10.8,
+          "speaker": "Victor Shaw",
+          "text": "Bilet gişesinde bekleyeceğim."
+        },
+        {
+          "t": 12.2,
+          "speaker": "Victor Shaw",
+          "text": "Sağanak yağıyor hanımefendi."
+        },
+        {
+          "t": 13.5,
+          "speaker": "Victor Shaw",
+          "text": "Eve gidiyorum hanımefendi."
+        }
+      ],
+      "caller": "Victor Shaw"
+    },
+    {
+      "id": "r1",
+      "kind": "memo",
+      "recordedAt": "2026-03-15T00:20",
+      "durationSec": 19,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.3,
+          "speaker": "Nora Brandt",
+          "text": "Bekleme sahasında kasa sayımı bitti."
+        },
+        {
+          "t": 2.9,
+          "speaker": "Nora Brandt",
+          "text": "Bütün gece vardiyası boyunca yağmur yağdı."
+        },
+        {
+          "t": 5.2,
+          "speaker": "Nora Brandt",
+          "text": "Rampa kaygan, yolcular yavaş yürüyor."
+        },
+        {
+          "t": 8.4,
+          "speaker": "Nora Brandt",
+          "text": "Beslenme çantası hâlâ nöbet masasında."
+        },
+        {
+          "t": 10.6,
+          "speaker": "Nora Brandt",
+          "text": "İkinci telefon dolapta."
+        },
+        {
+          "t": 13.1,
+          "speaker": "Nora Brandt",
+          "text": "Yarın sabah vardiya devri altıda."
+        },
+        {
+          "t": 16.0,
+          "speaker": "Nora Brandt",
+          "text": "Her seferden sonra kayıt tutmayı unutma."
+        }
+      ],
+      "title": "Nöbet görevleri, 14 Mart gecesi"
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-15T00:47",
+      "durationSec": 15,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Wes Dalton",
+          "text": "Bayan Brandt, ben Wes."
+        },
+        {
+          "t": 2.3,
+          "speaker": "Wes Dalton",
+          "text": "Feribot çanı on ikiyi kırk geçe çaldı."
+        },
+        {
+          "t": 4.2,
+          "speaker": "Wes Dalton",
+          "text": "Feribot rampasının başındayım."
+        },
+        {
+          "t": 5.8,
+          "speaker": "Wes Dalton",
+          "text": "Sağanak yağıyor hanımefendi."
+        },
+        {
+          "t": 7.4,
+          "speaker": "Wes Dalton",
+          "text": "Sizi aradım ama açmadınız."
+        },
+        {
+          "t": 9.1,
+          "speaker": "Wes Dalton",
+          "text": "Nöbet odasına dönüyorum."
+        },
+        {
+          "t": 10.4,
+          "speaker": "Wes Dalton",
+          "text": "Yarın sabah vardiyayı devredeceğim."
+        },
+        {
+          "t": 12.1,
+          "speaker": "Wes Dalton",
+          "text": "Bunu duyarsanız beni geri arayın."
+        }
+      ],
+      "caller": "Wes Dalton"
+    },
+    {
+      "id": "r5",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-16T09:15",
+      "durationSec": 15,
+      "audioFile": "r5.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Dennis Cole",
+          "text": "Bayan Brandt, ben Dennis."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Dennis Cole",
+          "text": "Bay Hayes bana birkaç kasa mal teklif etti."
+        },
+        {
+          "t": 4.0,
+          "speaker": "Dennis Cole",
+          "text": "Bay Hayes yarın gece kum setinde teslimat ayarladı."
+        },
+        {
+          "t": 5.9,
+          "speaker": "Dennis Cole",
+          "text": "Tekrar doğrulamak için arıyorum."
+        },
+        {
+          "t": 7.5,
+          "speaker": "Dennis Cole",
+          "text": "Yeniden satmak için mal alıyorum."
+        },
+        {
+          "t": 9.1,
+          "speaker": "Dennis Cole",
+          "text": "Bay Hayes'in fiyatı iskelenin fiyatından ucuz."
+        },
+        {
+          "t": 10.9,
+          "speaker": "Dennis Cole",
+          "text": "Tuhaf geldi, o yüzden size sormak için aradım."
+        },
+        {
+          "t": 12.7,
+          "speaker": "Dennis Cole",
+          "text": "Beni geri arayın hanımefendi."
+        }
+      ],
+      "caller": "Dennis Cole",
+      "availableAfterQuestion": 10
+    }
+  ],
+  "files": {
+    "passcode": "1809",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "Yakıt kaydı 14 Mart.pdf",
+        "type": "pdf",
+        "date": "2026-03-14",
+        "size": "82 KB",
+        "textBody": "YAKIT KAYDI — 14 Mart 2026 GECESİ\n21:50  W-1  çıkış\n22:05  W-2  giriş\n00:40  W-3  motor açık\n02:10  W-3  motor kapalı",
+        "description": "14 Mart gecesine ait nöbet kodları ve motor çalışma saatleri kaydı."
+      },
+      {
+        "id": "d2",
+        "name": "Kargo beyanı 13 Mart.pdf",
+        "type": "pdf",
+        "date": "2026-03-13",
+        "size": "94 KB",
+        "textBody": "KARGO BEYANI\nBeyan tarihi: 13 Mart 2026\nKargo sahibi: Tessa Marlow\nKasa: 84\nKargo: tarım ürünü\nEvrak alıcısı: Nora Brandt",
+        "description": "Kargo sahibi Tessa'dan kargo beyanı."
+      },
+      {
+        "id": "d3",
+        "name": "Bilet koçanı kaydı 14 Mart.txt",
+        "type": "text",
+        "date": "2026-03-14",
+        "size": "11 KB",
+        "textBody": "BİLET KOÇANI KAYDI — 14 Mart 2026\nTK-8810  satıldı\nTK-8811  satıldı\nTK-8812  satıldı\nTK-8813  satılmadı",
+        "description": "14 Mart'a ait bilet koçanı numaraları kaydı."
+      },
+      {
+        "id": "d4",
+        "name": "Kasa sayımı 15 Mart.txt",
+        "type": "text",
+        "date": "2026-03-15",
+        "size": "10 KB",
+        "textBody": "KASA SAYIMI — 15 Mart 2026 SABAHI\nSahaya iade edilen boş kasa: 42 kasa\nHasarlı kasa: 6 kasa\nSayım kaydedildi.",
+        "description": "Sandık envanter fişi, 15 Mart sabahı."
+      },
+      {
+        "id": "d5",
+        "name": "Feribot iskelesi kuralları.pdf",
+        "type": "pdf",
+        "date": "2026-01-05",
+        "size": "110 KB",
+        "textBody": "FERİBOT İSKELESİ KURALLARI\nFeribot yalnızca ilan edilen tarifeye göre çalışır.\nFeribotla geçen yüklerin yük beyannamesi olmak zorundadır.\nNöbetçi vardiyalar her seferden sonra kayıt tutar.",
+        "description": "İskele işletme kuralları."
+      }
+    ]
+  },
+  "suspects": [
+    {
+      "id": "gordon",
+      "name": "Gordon Hayes",
+      "role": "Kaptan",
+      "color": "#7BC95A",
+      "symbol": "ferry.fill"
+    },
+    {
+      "id": "victor",
+      "name": "Victor Shaw",
+      "role": "Yolcu",
+      "color": "#C95A7B",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "frank",
+      "name": "Frank Tully",
+      "role": "Feribot tamircisi",
+      "color": "#5A7BC9",
+      "symbol": "wrench.fill"
+    },
+    {
+      "id": "tessa",
+      "name": "Tessa Marlow",
+      "role": "Tarım ürünleri sahibi",
+      "color": "#B45AC9",
+      "symbol": "bag.fill"
+    }
+  ],
+  "culpritId": "gordon",
+  "ending": {
+    "truth": [
+      "13 Mart'ta Tessa 84 sandık beyan etti ve 2.200 $'lık yük ücretinin tamamını ödedi; bu, yük beyannamesinde ve ifadede kayıtlı. Tarifede son sefer 22:30 olarak görünüyor, ama feribot çanı 00:40'ta çaldı.",
+      "14 Mart gecesi Nora, bekleme sahasında 126 sandık saydı; bu, beyan edilen 84 sandıktan 42 fazla. Yakıt kaydına göre W-3 nöbet kodu motoru 00:40'ta çalıştırmış ve 02:10'da durdurmuş.",
+      "Feribot rampası kamerası, kamyonun 00:41 zaman damgasıyla feribota bindiğini ve kamyonun yanında beyaz çizgili sarı yağmurluklu birinin durduğunu kaydediyor. Nöbet masası fotoğrafında W-3 künyesi bu yağmurluğun yanında görünüyor.",
+      "Victor saat 22:10'da bir bilet yüzünden tartıştı, ama Şoför Marcus'un fotoğrafında otogar saati 00:55'i gösteriyor. Frank, 23:50 ile 01:10 arasında karşı yakadaki atölyede jeneratörü tamir ediyordu ve Tessa'nın beyan ettiği kamyon depoya 23:15'te girdi.",
+      "Nöbet çizelgesinde W-3 kodu Gordon Hayes'in yanında yazıyor; Dennis'in sesli mesajı ise Gordon'ın yükü manifesto dışında taşımayı teklif ettiğini ve teslimatı kum adasında ayarladığını gösteriyor. Nora 21 Mart sabahı eve sağ salim ulaştı.",
+      "Bu telefonun tamamını okuduğunuz için teşekkürler. Nöbet masasındaki beslenme çantası — Nora bu sabah onu yıkamak için eve götürdü."
+    ],
+    "wrongVerdictNote": "Yanlış kişi. Yakıt kaydını nöbet çizelgesiyle yeniden karşılaştırın ve Şoför Marcus'un fotoğrafındaki saat ile videoda kamyonun feribota bindiği saati karşılaştırın."
+  }
+}

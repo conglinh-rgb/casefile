@@ -1,0 +1,2080 @@
+{
+  "id": "fish-tank",
+  "title": "The Ornamental Fish Tank",
+  "language": "en",
+  "voices": {
+    "Ben Calloway": {"gender": "male"},
+    "Dean Ortiz": {"gender": "male"},
+    "Kyle Rhodes": {"gender": "male"},
+    "Lena Brooks": {"gender": "female"},
+    "Nora": {"gender": "female"},
+    "Walter Pruitt": {"gender": "male"}
+  },
+  "narrator": {
+    "name": "Nora Pruitt",
+    "role": "Walter Pruitt's wife",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "title",
+      "text": "Tuesday morning, March 10",
+      "subtitle": "Walter Pruitt's ornamental fish shop, Oakbridge"
+    },
+    {
+      "type": "lockscreen",
+      "time": "07:20",
+      "date": "Tuesday, March 10",
+      "wallpaperColor": "#2E4C5C",
+      "notifications": [
+        {
+          "app": "Phone",
+          "title": "Nora",
+          "body": "6 missed calls",
+          "time": "23:52"
+        },
+        {
+          "app": "calendar",
+          "title": "Deliver fish to Ben",
+          "body": "7:00 AM · Fish market · 30 fish",
+          "time": "06:45"
+        },
+        {
+          "app": "Reminder",
+          "title": "Feed the old fish",
+          "body": "7 AM. The old fish are fed separately.",
+          "time": "07:00"
+        },
+        {
+          "app": "Phone",
+          "title": "Ben Calloway",
+          "body": "2 missed calls",
+          "time": "07:09"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "I opened the counter drawer at 7:20 that morning and saw that screen. Walt's phone was lying exactly where he'd told me it would be."
+    },
+    {
+      "type": "text",
+      "text": "I'm Nora, wife of Walt, the fish shop owner. Walt hasn't come home since the evening of March 9."
+    },
+    {
+      "type": "text",
+      "text": "Everyone says Walt ran off because of the debts for buying fish. But that evening he still had a fish delivery for a customer at 7 the next morning."
+    },
+    {
+      "type": "text",
+      "text": "I reported it to the police. They took note, but haven't read through this whole phone. My eyes are poor; I can't read the small print on it."
+    },
+    {
+      "type": "text",
+      "text": "Every morning the phone reminds me at 7 to feed the old fish. For six mornings now I've been feeding them in his place."
+    },
+    {
+      "type": "text",
+      "text": "I need the truth, not comfort. If I'm wrong, just say I'm wrong."
+    },
+    {
+      "type": "text",
+      "text": "The first step is a small one: open the Photos app and look at the water meter screen photo taken on the evening of March 9."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "The phone is open to the Photos app. The water meter screen photo taken on the evening of March 9 is the newest photo on the phone.",
+      "prompt": "What temperature does the water meter screen in that photo show?",
+      "accepted": [
+        "26.5",
+        "26.5C",
+        "26.5 C",
+        "26.5°C",
+        "26.5 °C",
+        "26.5 degrees",
+        "26.5 degrees C",
+        "26.5 degrees Celsius",
+        "twenty-six point five",
+        "twenty six point five",
+        "26 point 5"
+      ],
+      "nearMisses": [
+        {
+          "answer": "7.2",
+          "reply": "That's the pH reading. Look at the large number in the middle of the screen."
+        },
+        {
+          "answer": "26",
+          "reply": "The decimal part is missing. Read the whole number on the screen."
+        }
+      ],
+      "correctReply": "Correct, the screen shows 26.5 degrees. This temperature doesn't yet say who was at the shop then.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Look in the Photos app, the water meter screen photo from the evening of March 9.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the water meter screen photo and zoom in on the middle of the frame.",
+          "appId": "photos",
+          "itemId": "p01"
+        },
+        {
+          "level": 3,
+          "text": "The number to read is the largest one on the screen, with a decimal part.",
+          "appId": "photos",
+          "itemId": "p01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "You now have the water temperature of the premium tank. Walt's note refers to the premium tank by a separate code.",
+      "prompt": "What code is the premium tank labeled with?",
+      "accepted": [
+        "K-03",
+        "K03",
+        "k 03",
+        "tank K-03",
+        "K-03 tank",
+        "tank K03",
+        "code K-03"
+      ],
+      "nearMisses": [
+        {
+          "answer": "K-01",
+          "reply": "That's the regular tank. Find the premium tank's code."
+        }
+      ],
+      "correctReply": "Correct, the premium tank is labeled K-03. This code doesn't yet say how many fish remain.",
+      "unlocks": {
+        "apps": [
+          "calendar"
+        ],
+        "items": [
+          {
+            "id": "photos.p03",
+            "label": "Fish crate photo"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Read the notes about counting fish.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "Open the fish count note from March 9.",
+          "appId": "notes",
+          "itemId": "n2"
+        },
+        {
+          "level": 3,
+          "text": "The code starts with the letter K and is on the premium tank line.",
+          "appId": "notes",
+          "itemId": "n2"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "mediaOnly": true,
+      "context": "The calendar lists a delivery to Ben on the morning of March 10. The fish crate photo has just appeared in the Photos app.",
+      "prompt": "What is the waybill code on the crate in that photo?",
+      "accepted": [
+        "VC-7319",
+        "VC7319",
+        "vc 7319",
+        "VC 7319",
+        "waybill VC-7319",
+        "waybill code VC-7319",
+        "code VC-7319"
+      ],
+      "nearMisses": [
+        {
+          "answer": "7319",
+          "reply": "The letters of the code are missing. Read the whole code on the crate."
+        },
+        {
+          "answer": "VC-7391",
+          "reply": "The last two digits are swapped. Read the code on the crate again."
+        }
+      ],
+      "correctReply": "Correct, the waybill code in the photo is VC-7319. This code doesn't yet say who sent the fish crate.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Look in the Photos app, the fish delivery crate photo.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the fish crate photo and zoom in on the label on the crate.",
+          "appId": "photos",
+          "itemId": "p03"
+        },
+        {
+          "level": 3,
+          "text": "The code starts with VC and has four digits.",
+          "appId": "photos",
+          "itemId": "p03"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "You have the waybill code on the fish crate. The statement shows two transfers from Ben before the delivery date.",
+      "prompt": "What do Ben's two transfers add up to?",
+      "accepted": [
+        "2200",
+        "2,200",
+        "$2,200",
+        "$2200",
+        "2.2k",
+        "2200 dollars",
+        "2200 usd",
+        "twenty-two hundred",
+        "twenty two hundred",
+        "two thousand two hundred"
+      ],
+      "nearMisses": [
+        {
+          "answer": "1,400",
+          "reply": "That's the second transfer. Add the deposit too."
+        },
+        {
+          "answer": "800",
+          "reply": "That's the deposit. Add the second transfer too."
+        },
+        {
+          "answer": "$1,400",
+          "reply": "That's the second transfer. Add the deposit too."
+        },
+        {
+          "answer": "$800",
+          "reply": "That's the deposit. Add the second transfer too."
+        }
+      ],
+      "correctReply": "Correct, the two transfers add up to $2,200. This amount doesn't yet say who took the fish.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Look at the bank statement and find the incoming payments from Ben.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "Ben's second transfer is in the March 7 transaction.",
+          "appId": "bank",
+          "itemId": "t-ben-2"
+        },
+        {
+          "level": 3,
+          "text": "Add $800 and $1,400.",
+          "appId": "bank",
+          "itemId": "t-ben-2"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "You've added up Ben's transfers. Voice Memos has Dean's voicemail from the evening of March 9.",
+      "prompt": "What time does Dean say he reached the shop gate?",
+      "accepted": [
+        "9:30 pm",
+        "9:30 PM",
+        "930pm",
+        "9:30",
+        "21:30",
+        "2130",
+        "9.30 pm",
+        "nine thirty",
+        "nine thirty pm",
+        "nine thirty at night",
+        "half past nine",
+        "half past nine at night",
+        "half nine"
+      ],
+      "nearMisses": [
+        {
+          "answer": "21:00",
+          "reply": "Close. Listen again to the sentence where Dean gives the time he arrived at the gate."
+        },
+        {
+          "answer": "9:00 pm",
+          "reply": "Close. Listen again to the sentence where Dean gives the time he arrived at the gate."
+        }
+      ],
+      "correctReply": "Correct, Dean says he reached the shop gate at 9:30 PM. This time doesn't yet say who was inside the shop.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Listen to the voicemails in Voice Memos.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Open Dean's voicemail from the evening of March 9.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "Dean gives the time he arrived at the gate in the second sentence of the voicemail.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "You have the time Dean reached the shop gate. The supplier's email says how many fish were delivered for tank K-03, and Walt's note says how many were counted in the tank.",
+      "prompt": "How many fish are missing from tank K-03?",
+      "accepted": [
+        "23",
+        "23 fish",
+        "twenty-three",
+        "twenty three",
+        "twenty-three fish",
+        "twenty three fish"
+      ],
+      "nearMisses": [
+        {
+          "answer": "41",
+          "reply": "That's the number counted. Subtract it from the number delivered."
+        },
+        {
+          "answer": "64",
+          "reply": "That's the number delivered. Subtract the number counted from it."
+        }
+      ],
+      "correctReply": "Correct, tank K-03 is missing 23 fish. This shortage doesn't yet say who took the fish.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Read the supplier's email and the fish count note.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "The supplier's email gives the number of fish delivered. The fish count note gives the number counted.",
+          "appId": "mail",
+          "itemId": "m1"
+        },
+        {
+          "level": 3,
+          "text": "Subtract 41 from 64.",
+          "appId": "mail",
+          "itemId": "m1"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "You know how many fish are missing. The Files app is open; the passcode is built from two pieces already on the phone.",
+      "prompt": "Which code does the delivery log record sending fish at 9:05 PM?",
+      "accepted": [
+        "GH-07",
+        "GH07",
+        "gh 07",
+        "GH 07",
+        "code GH-07",
+        "card GH-07"
+      ],
+      "nearMisses": [
+        {
+          "answer": "GH-02",
+          "reply": "That's the code that sent at 6:20 PM. Find the line for 9:05 PM."
+        },
+        {
+          "answer": "GH-05",
+          "reply": "That's the code that sent at 7:40 PM. Find the line for 9:05 PM."
+        }
+      ],
+      "correctReply": "Correct, the delivery log records code GH-07 sending fish at 9:05 PM. This code doesn't yet say whose code it is.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p12",
+            "label": "Counter desk photo"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Open the Files app. The passcode is built from the house number in Nora's message and the birthday in the Calendar.",
+          "appId": "files"
+        },
+        {
+          "level": 2,
+          "text": "Open the delivery log for March 9 in the Files app.",
+          "appId": "files",
+          "itemId": "d1"
+        },
+        {
+          "level": 3,
+          "text": "The 9:05 PM line gives a code starting with GH-0.",
+          "appId": "files",
+          "itemId": "d1"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "You have the code that sent fish at 9:05 PM. The counter desk photo has just appeared in the Photos app.",
+      "prompt": "What is card GH-07 lying next to in that photo?",
+      "accepted": [
+        "cap",
+        "baseball cap",
+        "ball cap",
+        "yellow cap",
+        "yellow baseball cap",
+        "yellow ball cap",
+        "yellow cap with black stripes",
+        "yellow baseball cap with black stripes",
+        "yellow and black cap",
+        "yellow and black baseball cap",
+        "striped cap",
+        "striped baseball cap",
+        "black striped cap",
+        "hat",
+        "yellow hat",
+        "yellow hat with black stripes"
+      ],
+      "nearMisses": [
+        {
+          "answer": "notebook",
+          "reply": "The notebook is farther from the card. Look at the large object right to the left of card GH-07."
+        },
+        {
+          "answer": "water bottle",
+          "reply": "The water bottle is in the right corner of the photo. Look at the large object right to the left of card GH-07."
+        },
+        {
+          "answer": "card GH-02",
+          "reply": "The other cards are above. Look at the large object right to the left of card GH-07."
+        },
+        {
+          "answer": "bottle",
+          "reply": "The water bottle is in the right corner of the photo. Look at the large object right to the left of card GH-07."
+        }
+      ],
+      "correctReply": "Correct, card GH-07 is lying next to a baseball cap. This object doesn't yet say who wore it on the evening of March 9.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-dean",
+            "label": "Dean's messages"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Look in the Photos app, the counter desk photo.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the counter desk photo and find card GH-07.",
+          "appId": "photos",
+          "itemId": "p12"
+        },
+        {
+          "level": 3,
+          "text": "The object you're looking for is headgear, right to the left of card GH-07.",
+          "appId": "photos",
+          "itemId": "p12"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "mediaOnly": true,
+      "context": "You know the object next to card GH-07. Dean's conversation has just appeared, with an attached photo.",
+      "prompt": "What time does the clock in the photo Dean sent show?",
+      "accepted": [
+        "8:50",
+        "8:50 pm",
+        "8:50 PM",
+        "850",
+        "850pm",
+        "8.50 pm",
+        "20:50",
+        "2050",
+        "ten to nine",
+        "ten of nine",
+        "10 to 9",
+        "eight fifty"
+      ],
+      "nearMisses": [
+        {
+          "answer": "8:54 pm",
+          "reply": "That's the time the message was sent. Look at the clock in the photo."
+        },
+        {
+          "answer": "20:54",
+          "reply": "That's the time the message was sent. Look at the clock in the photo."
+        }
+      ],
+      "correctReply": "Correct, the clock in the photo Dean sent shows 8:50 PM. This time doesn't yet say who sent the fish.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Shop video"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Read Dean's conversation in Messages.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Open the attached photo in Dean's conversation.",
+          "appId": "messages",
+          "itemId": "c-dean"
+        },
+        {
+          "level": 3,
+          "text": "The minute hand points exactly at 10, the hour hand is near 9.",
+          "appId": "messages",
+          "itemId": "c-dean"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "mediaOnly": true,
+      "context": "You have the time on the clock in Dean's photo. The shop video has just appeared in the Photos app.",
+      "prompt": "What is the timestamp when the first person appears in the video?",
+      "accepted": [
+        "9:12 pm",
+        "9:12 PM",
+        "09:12 pm",
+        "9:12:00 pm",
+        "09:12:00 PM",
+        "9.12 pm",
+        "912pm",
+        "9:12",
+        "21:12",
+        "21:12:00",
+        "nine twelve"
+      ],
+      "nearMisses": [
+        {
+          "answer": "9:11 pm",
+          "reply": "That's the minute the recording starts. Keep watching until someone steps into the frame."
+        },
+        {
+          "answer": "21:11",
+          "reply": "That's the minute the recording starts. Keep watching until someone steps into the frame."
+        },
+        {
+          "answer": "9:05 pm",
+          "reply": "That's the time in the delivery log. Look at the timestamp on the video."
+        },
+        {
+          "answer": "21:05",
+          "reply": "That's the time in the delivery log. Look at the timestamp on the video."
+        }
+      ],
+      "correctReply": "Correct, the first person appears at timestamp 9:12 PM. This time doesn't yet say who that person is.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "voiceMemos.r5",
+            "label": "New voicemail"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Watch the shop video in the Photos app.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the shop video and watch to the end of the recording.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "The person appears at the seventh second of the recording.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "You have the time the person appeared in the video. A new voicemail has just appeared in Voice Memos.",
+      "prompt": "The new voicemail mentions a place to hand over fish. Where is it?",
+      "accepted": [
+        "ferry landing",
+        "the ferry landing",
+        "at the ferry landing",
+        "ferry terminal",
+        "ferry dock",
+        "the ferry dock",
+        "the ferry"
+      ],
+      "nearMisses": [
+        {
+          "answer": "fish market",
+          "reply": "The fish market is a different place. Listen again to the line about the handover in the voicemail."
+        }
+      ],
+      "correctReply": "Correct, the voicemail mentions the handover place for the fish is the ferry landing. This place doesn't yet say whose code GH-07 is.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p15",
+            "label": "Staff board photo"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Listen to the new voicemail in Voice Memos.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Open Kyle's voicemail.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        },
+        {
+          "level": 3,
+          "text": "The handover place is mentioned in the third sentence of the voicemail.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "context": "You have the fish handover place. The staff board photo has just appeared in the Photos app.",
+      "prompt": "On the staff board, whose name is next to code GH-07?",
+      "accepted": [
+        "Tyler",
+        "Tyler Marsh",
+        "Marsh",
+        "Tyler M",
+        "Mr. Tyler",
+        "Mr. Marsh",
+        "Mr Tyler",
+        "Mr Marsh",
+        "Mr. Tyler Marsh"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Dean Ortiz",
+          "reply": "That's the GH-02 line. Find the GH-07 line."
+        },
+        {
+          "answer": "Lena Brooks",
+          "reply": "That's the GH-05 line. Find the GH-07 line."
+        }
+      ],
+      "correctReply": "Correct, the staff board lists code GH-07 next to the name Tyler Marsh. This name closes the chain of evidence on the phone.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Look in the Photos app, the staff board photo.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the staff board photo and find the GH-07 line.",
+          "appId": "photos",
+          "itemId": "p15"
+        },
+        {
+          "level": 3,
+          "text": "The GH-07 line is in the third row of the board.",
+          "appId": "photos",
+          "itemId": "p15"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Not right. Look at the evidence on the phone again.",
+    "Doesn't match. Try rereading the item you just opened.",
+    "Not right. The detail you need is still on the phone.",
+    "Doesn't match. Check the times and numbers on the phone again."
+  ],
+  "finalePrompt": "You now have all the evidence on the phone. Based on it, who took the fish from the shop?",
+  "phone": {
+    "ownerName": "Walter Pruitt",
+    "clock": "08:15",
+    "today": "2026-03-15",
+    "wallpaperColor": "#2E4C5C",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#5B8A9E",
+        "symbol": "fish.fill",
+        "caption": "The old fish in its own tank",
+        "imageFile": "p04.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 3,
+        "markedDays": [
+          2,
+          9,
+          10,
+          12
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Messages",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "No messages yet",
+        "placeholderCaption": "Walt's messages",
+        "badgeCount": 2
+      },
+      {
+        "id": "photos",
+        "name": "Photos",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "No photos yet",
+        "placeholderCaption": "Photos on the phone",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notes",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "No notes yet",
+        "placeholderCaption": "Walt's notes",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Voice Memos",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "No recordings yet",
+        "placeholderCaption": "Recordings and voicemail",
+        "badgeCount": 0
+      },
+      {
+        "id": "bank",
+        "name": "Bank",
+        "symbol": "building.columns.fill",
+        "color": "#007AFF",
+        "unlockedAtStart": false,
+        "emptyMessage": "No transactions yet",
+        "placeholderCaption": "Walt's statement",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "Mail",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "No mail yet",
+        "placeholderCaption": "Walt's mail",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "Calendar",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": false,
+        "emptyMessage": "No events yet",
+        "placeholderCaption": "Walt's calendar",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "Files",
+        "symbol": "folder.fill",
+        "color": "#8E8E93",
+        "unlockedAtStart": false,
+        "emptyMessage": "No files yet",
+        "placeholderCaption": "Passcode-protected files",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-nora",
+      "name": "Nora",
+      "color": "#C97B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-04T07:12",
+          "text": "Walt, our house is at 48 Linden Street. Come home for dinner tonight."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-04T07:20",
+          "text": "Okay. I fed the old fish already. I'll be home early tonight."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-09T18:02",
+          "text": "Remember to buy more fish food. The old bag is almost gone."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-09T18:09",
+          "text": "Okay, I'll buy it tomorrow. My phone is in the counter drawer like always."
+        }
+      ]
+    },
+    {
+      "id": "c-tyler",
+      "name": "Tyler Marsh",
+      "color": "#7BC95A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-07T09:15",
+          "text": "Walt, I'll handle the delivery crates this time. Don't worry."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-07T09:22",
+          "text": "Okay. Delivering to Ben on the morning of March 10 at 7."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-09T19:00",
+          "text": "Tomorrow at 7 delivery to Ben, I'll take care of the fish crates. Get some rest early."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-09T19:06",
+          "text": "Okay. Remember to check the water in the fish bags before you leave."
+        }
+      ]
+    },
+    {
+      "id": "c-ben",
+      "name": "Ben Calloway",
+      "color": "#B45AC9",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-05T09:02",
+          "text": "I've transferred the deposit. The order is 30 premium fish."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-05T09:10",
+          "text": "Received. $80 per fish, $2,400 total."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-07T14:20",
+          "text": "I've transferred more. I'll pay the rest on delivery."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-09T20:05",
+          "text": "Tomorrow at 7 I'll receive the fish at the market. Please deliver on time."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-09T20:12",
+          "text": "Okay, the truck will be at the market at 7."
+        }
+      ]
+    },
+    {
+      "id": "c-lena",
+      "name": "Lena Brooks",
+      "color": "#C95A7B",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-08T19:40",
+          "text": "Walt, may I take tomorrow morning off?"
+        },
+        {
+          "from": "me",
+          "time": "2026-03-08T19:52",
+          "text": "Okay, take it off. Tyler will mind the counter tomorrow morning."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-09T20:50",
+          "text": "I'm back. I've finished feeding the regular tanks."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-09T20:57",
+          "text": "Okay. I'll check the premium tank myself."
+        }
+      ]
+    },
+    {
+      "id": "c-ray",
+      "name": "Uncle Ray",
+      "color": "#5A7BC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-02T08:10",
+          "text": "Walt, I delivered the fish. Please recount them for me."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-02T08:20",
+          "text": "Yes, Uncle. I received them all."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-09T17:30",
+          "text": "Tonight I'm at the fish farm. I'll stop by the shop tomorrow."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-09T17:38",
+          "text": "Yes, Uncle. Come by early tomorrow."
+        }
+      ]
+    },
+    {
+      "id": "c-group",
+      "name": "Walt's Fish Shop",
+      "color": "#5AC9B4",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-05T08:00",
+          "text": "Lena: The fish food arrived, Walt. I stacked it in the warehouse."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-05T08:05",
+          "text": "Okay. 12 bags — please count them again for me."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-06T16:30",
+          "text": "Dean: I finished delivering fish to the retail customer this afternoon."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-08T17:45",
+          "text": "Tyler: The fish delivery schedule is a bit packed this week. Everyone hang in there."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-08T17:50",
+          "text": "Okay. If anyone's tired, tell me early."
+        }
+      ]
+    },
+    {
+      "id": "c-dean",
+      "name": "Dean Ortiz",
+      "color": "#C9A65A",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-07T15:40",
+          "text": "Walt, I've finished loading the fish crates onto the truck."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-07T15:47",
+          "text": "Okay. Drive slowly."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-09T20:54",
+          "text": "I saw Ben at the fish market gate tonight. I took a photo, sending it here.",
+          "imageFile": "chat01.jpg"
+        }
+      ],
+      "availableAfterQuestion": 8
+    }
+  ],
+  "photos": [
+    {
+      "id": "p15",
+      "fileName": "IMG_5201.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2026-03-01T09:00",
+      "location": "Shop counter",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Board hanging at the counter",
+      "description": "The shop's staff board has four lines: Walter Pruitt GH-01, Dean Ortiz GH-02, Tyler Marsh GH-07, Lena Brooks GH-05.",
+      "availableAfterQuestion": 11
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_5210.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2026-03-02T08:25",
+      "location": "Shop counter",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Fish purchase papers",
+      "description": "Fish purchase receipt dated March 2, 2026, delivered by Uncle Ray, received by Walter Pruitt, goods received in full."
+    },
+    {
+      "id": "p18",
+      "fileName": "IMG_5222.HEIC",
+      "imageFile": "p18.jpg",
+      "takenAt": "2026-03-03T08:30",
+      "location": "Shop counter",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Feeding log",
+      "description": "The fish feeding log says morning 7:00 AM, afternoon 5:00 PM, premium tank fed first, old fish fed separately."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_5230.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2026-03-03T19:15",
+      "location": "Walt's house",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Dinner",
+      "description": "A family meal with five dishes on round plates: roast chicken, mashed potatoes, green beans, a garden salad and corn bread."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_5241.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2026-03-04T06:50",
+      "location": "Fish market",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Fish market in the morning",
+      "description": "A morning fish market with tarp-covered stalls and fish tanks on display."
+    },
+    {
+      "id": "p17",
+      "fileName": "IMG_5255.HEIC",
+      "imageFile": "p17.jpg",
+      "takenAt": "2026-03-04T17:45",
+      "location": "Ferry landing",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Ferry landing in the afternoon",
+      "description": "A wooden ferry on the river in the afternoon, a quiet ferry landing."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_5263.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2026-03-05T09:12",
+      "location": "Shop warehouse",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Food bags in the warehouse",
+      "description": "Six stacked bags of fish food, each printed with \"5 kg\"."
+    },
+    {
+      "id": "p16",
+      "fileName": "IMG_5270.HEIC",
+      "imageFile": "p16.jpg",
+      "takenAt": "2026-03-05T12:10",
+      "location": "Fish shop",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Cat in the shop",
+      "description": "A cat lying next to a fish tank in the shop."
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_5280.HEIC",
+      "imageFile": "p11.jpg",
+      "takenAt": "2026-03-06T15:40",
+      "location": "In front of the shop",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Rain in front of the shop",
+      "description": "Rain falling in front of the fish shop, the fish tanks behind the glass."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_5288.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2026-03-06T17:30",
+      "location": "Shop yard",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Motorcycle in the shop yard",
+      "description": "A motorcycle in the shop yard, with a yellow baseball cap with black stripes on the seat."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_5295.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2026-03-07T07:05",
+      "location": "Fish shop",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "The old fish in its own tank",
+      "description": "A gray old fish swimming alone in its own tank."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_5302.HEIC",
+      "imageFile": "p13.jpg",
+      "takenAt": "2026-03-07T11:30",
+      "location": "Fish shop",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Koi in the tank",
+      "description": "Close-up of an orange koi in the tank."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_5310.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2026-03-08T07:20",
+      "location": "Fish shop",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Fish tanks in the shop",
+      "description": "Two stacked fish tanks in the shop, many fish swimming in the tanks."
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_5318.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2026-03-08T13:05",
+      "location": "Fish shop",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Filter display",
+      "description": "The water filter display shows the word \"running\"."
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_5325.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2026-03-08T16:45",
+      "location": "Shop warehouse",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Crate shelf in the warehouse",
+      "description": "Warehouse shelves with fish delivery crates stacked in three tiers."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_5333.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2026-03-09T16:40",
+      "location": "Shop yard",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Fish crate in the yard",
+      "description": "A fish delivery crate in the shop yard, with a label showing waybill code VC-7319.",
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_5340.HEIC",
+      "imageFile": "p12.jpg",
+      "takenAt": "2026-03-09T18:20",
+      "location": "Shop counter",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Counter desk",
+      "description": "A counter desk with three cards GH-02, GH-07, GH-05, a notebook, a water bottle, and a yellow baseball cap with black stripes right to the left of card GH-07.",
+      "availableAfterQuestion": 7
+    },
+    {
+      "id": "p01",
+      "fileName": "IMG_5347.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-03-09T20:19",
+      "location": "Fish shop",
+      "color": "#5B8A9E",
+      "symbol": "fish.fill",
+      "caption": "Water meter display",
+      "description": "The premium tank's water meter display shows a temperature of 26.5 °C and pH 7.2, with the fish tank below."
+    }
+  ],
+  "videos": [
+    {
+      "id": "v02",
+      "fileName": "VID_2020.MOV",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2026-03-07T15:00",
+      "durationSec": 8,
+      "location": "Fish shop",
+      "caption": "Camera in the shop",
+      "description": "Daytime shop camera recording a person loading fish bags into a delivery crate, timestamp 03/07/2026 3:00:00 PM."
+    },
+    {
+      "id": "v01",
+      "fileName": "VID_2031.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2026-03-09T21:11",
+      "durationSec": 8,
+      "location": "Fish shop",
+      "caption": "Camera in the shop",
+      "description": "Nighttime shop camera. The first frame shows only the fish tanks and the shop door. At timestamp 9:12:00 PM, a person in a yellow baseball cap with black stripes walks out carrying a bag of fish.",
+      "availableAfterQuestion": 9
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Things to remember",
+      "modifiedAt": "2026-03-01T08:00",
+      "body": "Files app passcode: house number, then Sam's birthday.\nFeed the fish at 7 in the morning.\nFeed the old fish separately."
+    },
+    {
+      "id": "n2",
+      "title": "Fish count March 9",
+      "modifiedAt": "2026-03-09T20:25",
+      "body": "Premium tank: code K-03 counted 41 fish.\nRegular tank: code K-01 counted 58 fish.\nFinished counting at 8:25 PM."
+    },
+    {
+      "id": "n3",
+      "title": "Fish food",
+      "modifiedAt": "2026-03-05T09:30",
+      "body": "This round of food: 12 bags, 5 kg each.\nTotal 60 kg.\nStored in the warehouse, near the door."
+    },
+    {
+      "id": "n4",
+      "title": "Fish orders",
+      "modifiedAt": "2026-03-08T10:00",
+      "body": "Ben: 30 fish, deliver morning of March 10.\nRetail customer: 6 fish, deliver March 12.\nHotel: asking price for 10 fish, not confirmed."
+    },
+    {
+      "id": "n5",
+      "title": "Fish medicine",
+      "modifiedAt": "2026-03-03T09:00",
+      "body": "Bought a box of 20 pills on March 3.\nRegular tank uses 2 pills a day.\nThey run out on March 12."
+    },
+    {
+      "id": "n6",
+      "title": "Delivery prep",
+      "modifiedAt": "2026-03-09T17:00",
+      "body": "Shop crate used to deliver fish to Ben.\nCheck the water in the fish bags before leaving.\nLine the bottom of the crate with paper.\nBring spare bags."
+    },
+    {
+      "id": "n7",
+      "title": "Work schedule",
+      "modifiedAt": "2026-03-03T08:00",
+      "body": "Tyler: sales and delivering fish.\nLena: feed the fish, morning and afternoon.\nDean: deliver fish per trip."
+    },
+    {
+      "id": "n8",
+      "title": "Chores",
+      "modifiedAt": "2026-03-04T20:00",
+      "body": "Sam has drawing class Saturday afternoon.\nBuy groceries for the house.\nKeep the old fish in its own tank near the counter."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Uncle Ray",
+      "address": "ray@doylefishfarm.example",
+      "to": "Walter Pruitt",
+      "subject": "Fish delivery receipt, tank K-03",
+      "time": "2026-03-02T08:40",
+      "unread": false,
+      "body": "Dear Walt,\nThis morning I delivered 64 fish for tank K-03.\nTotal $3,200. You already transferred a $1,200 deposit.\nI have received the full remaining balance.\nUncle Ray. Phone (555) 015-5231.",
+      "attachments": [
+        {
+          "name": "receipt.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "from": "Ben Calloway",
+      "address": "ben@calloway-aquatics.example",
+      "to": "Walter Pruitt",
+      "subject": "Order confirmation: 30 premium fish",
+      "time": "2026-03-05T10:15",
+      "unread": false,
+      "body": "Walt,\nI confirm the order of 30 premium fish at $80 each.\nTotal $2,400. I'll pay in two installments.\nBen.",
+      "attachments": []
+    },
+    {
+      "id": "m3",
+      "from": "Millrace Federal",
+      "address": "notices@millracefederal.example",
+      "to": "Walter Pruitt",
+      "subject": "Savings interest rate notice",
+      "time": "2026-03-04T09:00",
+      "unread": false,
+      "body": "Dear customer,\nMillrace Federal announces the interest rate for 6-month savings terms.\nDetails at the service counter.",
+      "attachments": []
+    },
+    {
+      "id": "m4",
+      "from": "Frank Ellison",
+      "address": "frank@ellisonproperties.example",
+      "to": "Walter Pruitt",
+      "subject": "March shop rent",
+      "time": "2026-03-06T08:00",
+      "unread": false,
+      "body": "Dear Walt,\nThe March shop rent is $1,400.\nPlease transfer it to me this week.\nFrank Ellison.",
+      "attachments": []
+    },
+    {
+      "id": "m5",
+      "from": "Uncle Ray",
+      "address": "ray@doylefishfarm.example",
+      "to": "Walter Pruitt",
+      "subject": "March fish stock price list",
+      "time": "2026-03-08T07:30",
+      "unread": false,
+      "body": "Dear Walt,\nI'm sending the March fish stock price list.\nPrices stay the same until the end of the month.\nUncle Ray.",
+      "attachments": []
+    },
+    {
+      "id": "m6",
+      "from": "Birchwood Hotel",
+      "address": "reservations@birchwoodhotel.example",
+      "to": "Walter Pruitt",
+      "subject": "Price inquiry: decorative fish",
+      "time": "2026-03-09T10:00",
+      "unread": true,
+      "body": "Hello fish shop,\nThe hotel is asking the price of 10 decorative fish for the lobby tank.\nPlease send us a quote.\nHotel front desk.",
+      "attachments": []
+    }
+  ],
+  "bank": {
+    "bankName": "Millrace Federal",
+    "accountName": "Walter Pruitt",
+    "accountNumber": "9054",
+    "balance": 5880,
+    "transactions": [
+      {
+        "id": "t-tank",
+        "direction": "out",
+        "counterparty": "Fish Tank Dealer",
+        "memo": "BUY NEW FISH TANK",
+        "amount": 2200,
+        "date": "2026-03-09",
+        "status": "declined"
+      },
+      {
+        "id": "t-fuel",
+        "direction": "out",
+        "counterparty": "Pike Street Gas Station",
+        "memo": "FUEL FOR FISH DELIVERY",
+        "amount": 45,
+        "date": "2026-03-09",
+        "status": "completed"
+      },
+      {
+        "id": "t-water",
+        "direction": "out",
+        "counterparty": "Oakbridge Water Supply",
+        "memo": "FISH TANK WATER BILL",
+        "amount": 72,
+        "date": "2026-03-08",
+        "status": "completed"
+      },
+      {
+        "id": "t-retail-2",
+        "direction": "in",
+        "counterparty": "Retail customer",
+        "memo": "RETAIL FISH SALE",
+        "amount": 310,
+        "date": "2026-03-08",
+        "status": "completed"
+      },
+      {
+        "id": "t-rent",
+        "direction": "out",
+        "counterparty": "Frank Ellison",
+        "memo": "MARCH SHOP RENT",
+        "amount": 1400,
+        "date": "2026-03-07",
+        "status": "completed"
+      },
+      {
+        "id": "t-ben-2",
+        "direction": "in",
+        "counterparty": "Ben Calloway",
+        "memo": "ADDITIONAL TRANSFER 30 FISH",
+        "amount": 1400,
+        "date": "2026-03-07",
+        "status": "completed"
+      },
+      {
+        "id": "t-retail-1",
+        "direction": "in",
+        "counterparty": "Retail customer",
+        "memo": "RETAIL FISH SALE",
+        "amount": 420,
+        "date": "2026-03-06",
+        "status": "completed"
+      },
+      {
+        "id": "t-food",
+        "direction": "out",
+        "counterparty": "Fish Food Dealer",
+        "memo": "FISH FOOD 12 BAGS",
+        "amount": 900,
+        "date": "2026-03-05",
+        "status": "completed"
+      },
+      {
+        "id": "t-courier",
+        "direction": "out",
+        "counterparty": "Dean Ortiz",
+        "memo": "DELIVERY TRUCK PAY",
+        "amount": 180,
+        "date": "2026-03-04",
+        "status": "completed"
+      },
+      {
+        "id": "t-salary",
+        "direction": "out",
+        "counterparty": "Tyler Marsh",
+        "memo": "FEBRUARY SALARY",
+        "amount": 2100,
+        "date": "2026-03-03",
+        "status": "completed"
+      },
+      {
+        "id": "t-fish-final",
+        "direction": "out",
+        "counterparty": "Uncle Ray",
+        "memo": "K03 FISH FINAL PAYMENT",
+        "amount": 2000,
+        "date": "2026-03-03",
+        "status": "completed"
+      },
+      {
+        "id": "t-ben-1",
+        "direction": "in",
+        "counterparty": "Ben Calloway",
+        "memo": "DEPOSIT 30 FISH",
+        "amount": 800,
+        "date": "2026-03-05",
+        "status": "completed"
+      },
+      {
+        "id": "t-fish-deposit",
+        "direction": "out",
+        "counterparty": "Uncle Ray",
+        "memo": "K03 FISH DEPOSIT",
+        "amount": 1200,
+        "date": "2026-03-01",
+        "status": "completed"
+      },
+      {
+        "id": "t-medicine",
+        "direction": "out",
+        "counterparty": "Fish Medicine Dealer",
+        "memo": "FISH MEDICINE",
+        "amount": 38,
+        "date": "2026-03-03",
+        "status": "completed"
+      },
+      {
+        "id": "t-electric",
+        "direction": "out",
+        "counterparty": "Oakbridge Electricity",
+        "memo": "FEBRUARY ELECTRICITY BILL",
+        "amount": 215,
+        "date": "2026-03-01",
+        "status": "completed"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Buy fish medicine",
+      "start": "2026-03-03T09:00",
+      "allDay": false,
+      "color": "#5B8A9E",
+      "end": "2026-03-03T09:30",
+      "location": "Fish Medicine Dealer",
+      "note": "Box of 20 pills"
+    },
+    {
+      "id": "e2",
+      "title": "Receive fish stock",
+      "start": "2026-03-02T08:10",
+      "allDay": false,
+      "color": "#5B8A9E",
+      "end": "2026-03-02T09:00",
+      "location": "Fish shop",
+      "note": "Uncle Ray delivers"
+    },
+    {
+      "id": "e3",
+      "title": "Pay staff salaries",
+      "start": "2026-03-03T10:00",
+      "allDay": false,
+      "color": "#5B8A9E",
+      "end": "2026-03-03T10:30",
+      "location": "Shop counter"
+    },
+    {
+      "id": "e4",
+      "title": "Receive fish food",
+      "start": "2026-03-05T09:12",
+      "allDay": false,
+      "color": "#5B8A9E",
+      "end": "2026-03-05T10:00",
+      "location": "Shop warehouse",
+      "note": "12 bags"
+    },
+    {
+      "id": "e5",
+      "title": "Deliver fish to Ben, round 1",
+      "start": "2026-03-07T15:00",
+      "allDay": false,
+      "color": "#5B8A9E",
+      "end": "2026-03-07T16:00",
+      "location": "Ben's shop"
+    },
+    {
+      "id": "e6",
+      "title": "Go to the fish market",
+      "start": "2026-03-08T06:30",
+      "allDay": false,
+      "color": "#5B8A9E",
+      "end": "2026-03-08T08:00",
+      "location": "Oakbridge fish market"
+    },
+    {
+      "id": "e7",
+      "title": "Video call with Ben",
+      "start": "2026-03-09T19:30",
+      "allDay": false,
+      "color": "#5B8A9E",
+      "end": "2026-03-09T19:50",
+      "location": "Fish shop",
+      "note": "Confirm delivery time"
+    },
+    {
+      "id": "e8",
+      "title": "Deliver fish to Ben",
+      "start": "2026-03-10T07:00",
+      "allDay": false,
+      "color": "#5B8A9E",
+      "end": "2026-03-10T08:00",
+      "location": "Fish market",
+      "note": "30 fish"
+    },
+    {
+      "id": "e9",
+      "title": "Regular tank medicine runs out",
+      "start": "2026-03-12",
+      "allDay": true,
+      "color": "#5B8A9E",
+      "location": "Fish shop",
+      "note": "Box of 20 pills lasts until today"
+    },
+    {
+      "id": "e10",
+      "title": "Ornamental fish fair",
+      "start": "2026-03-20T08:00",
+      "allDay": false,
+      "color": "#5B8A9E",
+      "end": "2026-03-20T11:00",
+      "location": "Oakbridge fish market"
+    },
+    {
+      "id": "e11",
+      "title": "Feed the old fish",
+      "start": "2026-03-09T07:00",
+      "allDay": false,
+      "color": "#5B8A9E",
+      "end": "2026-03-09T07:15",
+      "location": "Fish shop"
+    },
+    {
+      "id": "e12",
+      "title": "Sam's birthday",
+      "start": "2026-05-15",
+      "allDay": true,
+      "color": "#5B8A9E",
+      "location": "Walt's house",
+      "note": "Sam turns 9"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r6",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-06T07:40",
+      "durationSec": 15,
+      "audioFile": "r6.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Nora",
+          "text": "Walt, it's Nora."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Nora",
+          "text": "The fish food at home is almost gone."
+        },
+        {
+          "t": 4.1,
+          "speaker": "Nora",
+          "text": "Remember to buy more."
+        },
+        {
+          "t": 5.6,
+          "speaker": "Nora",
+          "text": "The old fish ate well this morning."
+        },
+        {
+          "t": 7.4,
+          "speaker": "Nora",
+          "text": "I left your meal in the fridge."
+        },
+        {
+          "t": 9.1,
+          "speaker": "Nora",
+          "text": "This weekend we'll eat together as a family."
+        },
+        {
+          "t": 10.6,
+          "speaker": "Nora",
+          "text": "Remember to bring little Sam along."
+        },
+        {
+          "t": 12.4,
+          "speaker": "Nora",
+          "text": "Come home early."
+        }
+      ],
+      "caller": "Nora"
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-07T16:05",
+      "durationSec": 15,
+      "audioFile": "r4.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Ben Calloway",
+          "text": "Walt, it's Ben."
+        },
+        {
+          "t": 2.0,
+          "speaker": "Ben Calloway",
+          "text": "I confirm the order of thirty premium fish."
+        },
+        {
+          "t": 3.9,
+          "speaker": "Ben Calloway",
+          "text": "I've transferred more money."
+        },
+        {
+          "t": 5.5,
+          "speaker": "Ben Calloway",
+          "text": "I'll pay the rest when the fish are delivered."
+        },
+        {
+          "t": 7.4,
+          "speaker": "Ben Calloway",
+          "text": "My shop opens at six in the morning."
+        },
+        {
+          "t": 9.2,
+          "speaker": "Ben Calloway",
+          "text": "Please deliver the fish early for me."
+        },
+        {
+          "t": 10.7,
+          "speaker": "Ben Calloway",
+          "text": "My customers keep asking about premium fish."
+        },
+        {
+          "t": 12.5,
+          "speaker": "Ben Calloway",
+          "text": "Thank you so much."
+        }
+      ],
+      "caller": "Ben Calloway"
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-08T20:15",
+      "durationSec": 15,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Lena Brooks",
+          "text": "Walt, it's Lena."
+        },
+        {
+          "t": 2.0,
+          "speaker": "Lena Brooks",
+          "text": "May I take tomorrow morning off?"
+        },
+        {
+          "t": 3.7,
+          "speaker": "Lena Brooks",
+          "text": "Something urgent came up at home."
+        },
+        {
+          "t": 5.1,
+          "speaker": "Lena Brooks",
+          "text": "I've already finished feeding the regular tanks."
+        },
+        {
+          "t": 6.9,
+          "speaker": "Lena Brooks",
+          "text": "I'll come to the shop a little late tomorrow morning."
+        },
+        {
+          "t": 8.7,
+          "speaker": "Lena Brooks",
+          "text": "Please look at it for me this time."
+        },
+        {
+          "t": 10.1,
+          "speaker": "Lena Brooks",
+          "text": "Thank you so much."
+        },
+        {
+          "t": 11.4,
+          "speaker": "Lena Brooks",
+          "text": "Please call me back."
+        },
+        {
+          "t": 12.8,
+          "speaker": "Lena Brooks",
+          "text": "Goodbye."
+        }
+      ],
+      "caller": "Lena Brooks"
+    },
+    {
+      "id": "r1",
+      "kind": "memo",
+      "recordedAt": "2026-03-09T19:45",
+      "durationSec": 21,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.3,
+          "speaker": "Walter Pruitt",
+          "text": "Feed the premium tank at seven in the evening."
+        },
+        {
+          "t": 3.4,
+          "speaker": "Walter Pruitt",
+          "text": "Keep the old fish in its own tank near the counter."
+        },
+        {
+          "t": 6.4,
+          "speaker": "Walter Pruitt",
+          "text": "Tomorrow at seven, deliver fish to Ben."
+        },
+        {
+          "t": 9.3,
+          "speaker": "Walter Pruitt",
+          "text": "The fish crates are lined with paper."
+        },
+        {
+          "t": 11.7,
+          "speaker": "Walter Pruitt",
+          "text": "Feed the regular tanks tomorrow morning."
+        },
+        {
+          "t": 14.6,
+          "speaker": "Walter Pruitt",
+          "text": "Buy more fish food tomorrow."
+        },
+        {
+          "t": 17.5,
+          "speaker": "Walter Pruitt",
+          "text": "Remember to lock the shop gate before going home."
+        }
+      ],
+      "title": "Feeding tasks, evening of March 9"
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-09T21:31",
+      "durationSec": 16,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Dean Ortiz",
+          "text": "Walt, it's Dean."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Dean Ortiz",
+          "text": "I got to the shop gate at nine thirty at night."
+        },
+        {
+          "t": 4.3,
+          "speaker": "Dean Ortiz",
+          "text": "The gate was locked from outside, I called and no one answered."
+        },
+        {
+          "t": 6.2,
+          "speaker": "Dean Ortiz",
+          "text": "I'm heading back first, I'll come by early tomorrow."
+        },
+        {
+          "t": 8.0,
+          "speaker": "Dean Ortiz",
+          "text": "I parked outside the gate for a while."
+        },
+        {
+          "t": 9.6,
+          "speaker": "Dean Ortiz",
+          "text": "It's pitch dark inside the shop, I couldn't see anyone."
+        },
+        {
+          "t": 11.4,
+          "speaker": "Dean Ortiz",
+          "text": "Tomorrow at five I'll come to the shop."
+        },
+        {
+          "t": 12.9,
+          "speaker": "Dean Ortiz",
+          "text": "If you hear this, call me back."
+        }
+      ],
+      "caller": "Dean Ortiz"
+    },
+    {
+      "id": "r5",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-11T09:30",
+      "durationSec": 15,
+      "audioFile": "r5.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Kyle Rhodes",
+          "text": "Walt, it's Kyle."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Kyle Rhodes",
+          "text": "Tyler offered me some premium fish."
+        },
+        {
+          "t": 3.9,
+          "speaker": "Kyle Rhodes",
+          "text": "Tyler arranged to deliver them at the ferry landing tomorrow night."
+        },
+        {
+          "t": 6.0,
+          "speaker": "Kyle Rhodes",
+          "text": "I'm calling to ask again to be sure."
+        },
+        {
+          "t": 7.5,
+          "speaker": "Kyle Rhodes",
+          "text": "I buy fish to resell."
+        },
+        {
+          "t": 9.2,
+          "speaker": "Kyle Rhodes",
+          "text": "The price Tyler offered is cheaper than the shop's price."
+        },
+        {
+          "t": 11.2,
+          "speaker": "Kyle Rhodes",
+          "text": "It seemed strange so I'm calling to ask you."
+        },
+        {
+          "t": 12.9,
+          "speaker": "Kyle Rhodes",
+          "text": "Please call me back."
+        }
+      ],
+      "caller": "Kyle Rhodes",
+      "availableAfterQuestion": 10
+    }
+  ],
+  "files": {
+    "passcode": "4815",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "Delivery log March 9.pdf",
+        "type": "pdf",
+        "date": "2026-03-09",
+        "size": "82 KB",
+        "textBody": "DELIVERY LOG — March 9, 2026\n6:20 PM  GH-02  sent fish\n7:40 PM  GH-05  sent fish\n9:05 PM  GH-07  sent fish",
+        "description": "Log of fish-sending times by staff code on March 9."
+      },
+      {
+        "id": "d2",
+        "name": "Fish receipt March 2.pdf",
+        "type": "pdf",
+        "date": "2026-03-02",
+        "size": "94 KB",
+        "textBody": "FISH DELIVERY RECEIPT\nDelivery date: March 2, 2026\nPremium tank: code K-03\nNumber of fish: 64\nTotal: $3,200\nDelivered by: Uncle Ray\nReceived by: Walter Pruitt",
+        "description": "Fish delivery receipt dated March 2."
+      },
+      {
+        "id": "d3",
+        "name": "Shop lease.pdf",
+        "type": "pdf",
+        "date": "2026-02-20",
+        "size": "118 KB",
+        "textBody": "SHOP LEASE\nLandlord: Frank Ellison\nTenant: Walter Pruitt\nRent: $1,400 per month\nTerm: 12 months",
+        "description": "The shop's premises lease."
+      },
+      {
+        "id": "d4",
+        "name": "March fish price list.txt",
+        "type": "text",
+        "date": "2026-03-08",
+        "size": "11 KB",
+        "textBody": "MARCH FISH PRICE LIST\nPremium fish: $80 each\nRegular fish: $12 each\nPrices stay the same until the end of March.",
+        "description": "The shop's March fish price list."
+      },
+      {
+        "id": "d5",
+        "name": "Premium tank feeding log.txt",
+        "type": "text",
+        "date": "2026-03-07",
+        "size": "9 KB",
+        "textBody": "PREMIUM TANK FEEDING LOG\nMorning: 7:00 AM\nAfternoon: 5:00 PM\nOn water-change days feed less.",
+        "description": "Log of premium tank feeding times."
+      }
+    ]
+  },
+  "suspects": [
+    {
+      "id": "tyler",
+      "name": "Tyler Marsh",
+      "role": "Sales staff",
+      "color": "#7BC95A",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "ben",
+      "name": "Ben Calloway",
+      "role": "Wholesale buyer",
+      "color": "#B45AC9",
+      "symbol": "bag.fill"
+    },
+    {
+      "id": "ray",
+      "name": "Uncle Ray",
+      "role": "Fish stock supplier",
+      "color": "#5A7BC9",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "dean",
+      "name": "Dean Ortiz",
+      "role": "Fish courier",
+      "color": "#C9A65A",
+      "symbol": "car.fill"
+    }
+  ],
+  "culpritId": "tyler",
+  "ending": {
+    "truth": [
+      "On March 2, the shop received 64 fish for tank K-03, recorded in the receipt in the Files app and in the supplier's email. In the weeks after that, Tyler sold premium fish online and shipped them under his own delivery code.",
+      "On the evening of March 9, Walt photographed the water meter screen and noted a count of 41 fish in tank K-03 — 23 short of the 64 delivered. Walt left the shop for Uncle Ray's fish farm and left his phone behind in the counter drawer.",
+      "On the night of March 9, the delivery log records code GH-07 sending fish at 9:05 PM. The shop camera recorded a person in a yellow baseball cap carrying a bag of fish out at timestamp 9:12 PM, and the counter desk photo shows card GH-07 lying next to that cap.",
+      "Ben transferred the full $2,200 in deposits and was photographed by Dean at the fish market gate when the clock read 8:50 PM. Dean reached the shop gate at 9:30 PM and found it locked from outside, and Uncle Ray delivered all 64 fish on March 2 per the receipt and statement, so the shortage isn't from the stock delivery.",
+      "The staff board lists code GH-07 next to Tyler Marsh's name, and Kyle's voicemail shows Tyler offering premium fish off the books, arranging delivery at the ferry landing. Walt returned home safely on the morning of March 15.",
+      "Thank you for reading through this whole phone. The old fish in the shop — this morning Walt fed it separately again at 7."
+    ],
+    "wrongVerdictNote": "Wrong person. Compare the delivery log with the staff board, and compare the clock time in the photo Dean sent with the fish-sending time in the log."
+  }
+}

@@ -1,0 +1,2152 @@
+{
+  "id": "bakery-at-4am",
+  "title": "A Padaria às 4 da Manhã",
+  "language": "pt",
+  "voices": {
+    "Hank Pruitt": {
+      "gender": "male"
+    },
+    "Holly Barnes": {
+      "gender": "female"
+    },
+    "Kyle Rourke": {
+      "gender": "male"
+    },
+    "Lena": {
+      "gender": "female"
+    },
+    "Sra. Tate": {
+      "gender": "female"
+    },
+    "Nora Whitfield": {
+      "gender": "female"
+    }
+  },
+  "narrator": {
+    "name": "Nate Brooks",
+    "role": "Entregador de pão contratado",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "news",
+      "channel": "Jornal das 6 · Elmsworth Canal 6",
+      "headline": "Padaria no fim da Alder Lane é flagrada usando farinha de má qualidade",
+      "videoFile": "intro_news.mp4",
+      "posterFile": "intro_news_poster.jpg",
+      "durationSec": 19,
+      "lines": [
+        {
+          "t": 0.8,
+          "text": "Boletim da manhã de terça-feira, 17 de março."
+        },
+        {
+          "t": 4.3,
+          "text": "A vigilância sanitária da cidade concluiu que uma padaria no fim da Alder Lane usava farinha de má qualidade."
+        },
+        {
+          "t": 8.5,
+          "text": "Todas as 4 amostras de farinha coletadas no depósito foram reprovadas."
+        },
+        {
+          "t": 11.6,
+          "text": "O órgão recebeu 27 reclamações sobre pão azedo e solado."
+        },
+        {
+          "t": 15.7,
+          "text": "A dona não apareceu para dar explicações."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "A padaria da reportagem é a da Sra. Whitfield. O celular dela está comigo."
+    },
+    {
+      "type": "text",
+      "text": "Sou Nate Brooks, entregador de pão contratado para a manhã. Às 4h20 do dia 14 de março, peguei este celular na calçada perto da padaria."
+    },
+    {
+      "type": "text",
+      "text": "Não vejo a Sra. Whitfield desde aquela manhã. O veredito saiu, mas quem precisa dar explicações está desaparecida."
+    },
+    {
+      "type": "text",
+      "text": "O celular da dona caiu em frente à loja às 4h da manhã, e ela nunca mais voltou. A reportagem não diz nada sobre isso."
+    },
+    {
+      "type": "text",
+      "text": "Entreguei o celular à polícia de Elmsworth. Eles registraram, mas ninguém o leu."
+    },
+    {
+      "type": "text",
+      "text": "Começo minha rota às 4h e não posso ficar lendo o celular. Preciso de alguém de fora para ler por mim; vou fazer uma pergunta de cada vez."
+    },
+    {
+      "type": "text",
+      "text": "Preciso da verdade, não de consolo. Se eu estiver errado, diga."
+    },
+    {
+      "type": "text",
+      "text": "Toda manhã, a Sra. Whitfield separa o primeiro pão para a velhinha do fim da rua. Nesses últimos dias, ela continua sentada na frente, esperando."
+    },
+    {
+      "type": "text",
+      "text": "A primeira tarefa é pequena: abra o app Fotos e olhe a foto do forno tirada na manhã de 14 de março."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "O celular está aberto no app Fotos. A foto do forno da manhã de 14 de março é a mais recente do celular.",
+      "prompt": "Que horas o visor do forno mostra nessa foto?",
+      "accepted": [
+        "04:07",
+        "4:07",
+        "407",
+        "0407",
+        "4.07",
+        "4:07 AM",
+        "4h07",
+        "4 07",
+        "quatro e sete",
+        "4 e 07",
+        "4:07am",
+        "four oh seven",
+        "seven past four",
+        "7 past 4"
+      ],
+      "nearMisses": [
+        {
+          "answer": "04:09",
+          "reply": "Essa é a hora que o celular registrou na foto. Olhe o visor do forno na imagem."
+        },
+        {
+          "answer": "04:00",
+          "reply": "Quase. O visor do forno marca alguns minutos depois das 4."
+        }
+      ],
+      "correctReply": "Correto, o visor do forno na foto marca 04:07. Essa hora ainda não diz quem estava na loja naquele momento.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Veja o app Fotos, a foto do forno da manhã de 14 de março.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abra a foto do forno e dê zoom no visor.",
+          "appId": "photos",
+          "itemId": "p01"
+        },
+        {
+          "level": 3,
+          "text": "O visor começa com o número 4, e os minutos têm um único dígito.",
+          "appId": "photos",
+          "itemId": "p01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Você tem a hora do visor do forno. As notas da Nora mencionam um lote separado de farinha no depósito.",
+      "prompt": "Sob qual código está registrado o lote de farinha do depósito?",
+      "accepted": [
+        "WF-01",
+        "WF01",
+        "WF 01",
+        "lote WF-01",
+        "lote WF01",
+        "código WF-01",
+        "batch WF-01",
+        "batch WF01",
+        "code WF-01"
+      ],
+      "nearMisses": [
+        {
+          "answer": "WF-02",
+          "reply": "Esse é o lote antigo de farinha. Procure o lote que está guardado no depósito."
+        }
+      ],
+      "correctReply": "Correto, o lote de farinha do depósito tem o código WF-01. Esse código ainda não diz quantos sacos restam.",
+      "unlocks": {
+        "apps": [
+          "calendar"
+        ],
+        "items": [
+          {
+            "id": "photos.p03",
+            "label": "Foto dos sacos de farinha no depósito"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Leia as notas sobre a contagem dos sacos de farinha.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "Abra a nota da contagem dos sacos de farinha de 13 de março.",
+          "appId": "notes",
+          "itemId": "n2"
+        },
+        {
+          "level": 3,
+          "text": "O código começa com WF e está na linha interna do depósito.",
+          "appId": "notes",
+          "itemId": "n2"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "mediaOnly": true,
+      "context": "O calendário mostra uma entrega de farinha em 10 de março. A foto dos sacos de farinha no depósito acabou de aparecer no app Fotos.",
+      "prompt": "Qual código de lote está impresso no saco da frente nessa foto?",
+      "accepted": [
+        "2407",
+        "lote 2407",
+        "código do lote 2407",
+        "número do lote 2407",
+        "nº do lote 2407",
+        "#2407",
+        "lote #2407",
+        "lot 2407",
+        "lot code 2407",
+        "lot number 2407",
+        "lot no 2407",
+        "lot #2407"
+      ],
+      "nearMisses": [
+        {
+          "answer": "50",
+          "reply": "Esse é o peso impresso no saco de trás. Olhe o saco da frente."
+        },
+        {
+          "answer": "50 lb",
+          "reply": "Esse é o peso do saco. Olhe as letras grandes no saco da frente."
+        }
+      ],
+      "correctReply": "Correto, o saco de farinha da frente tem o código de lote 2407. Esse código ainda não diz quem levou a farinha.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Veja o app Fotos, a foto dos sacos de farinha empilhados no depósito.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abra a foto dos sacos de farinha e dê zoom no saco da frente.",
+          "appId": "photos",
+          "itemId": "p03"
+        },
+        {
+          "level": 3,
+          "text": "O código do lote tem quatro dígitos, começando com 2.",
+          "appId": "photos",
+          "itemId": "p03"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "Você tem o código de lote do saco de farinha. Uma nota registra a dívida de pão do Hank, e o extrato registra o que o Hank já pagou.",
+      "prompt": "Depois do pagamento já feito, quanto o Hank ainda deve?",
+      "accepted": [
+        "200",
+        "200.00",
+        "$200",
+        "$200.00",
+        "200 dólares",
+        "duzentos",
+        "duzentos dólares",
+        "200 usd",
+        "200 pratas",
+        "200 dollars",
+        "two hundred",
+        "two hundred dollars",
+        "200 bucks"
+      ],
+      "nearMisses": [
+        {
+          "answer": "320",
+          "reply": "Essa é a dívida original. Subtraia o que o Hank pagou."
+        },
+        {
+          "answer": "120",
+          "reply": "Isso é o que o Hank pagou. Subtraia da dívida original."
+        }
+      ],
+      "correctReply": "Correto, o Hank ainda deve $200. Essa dívida ainda não diz quem levou a farinha.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Leia a nota sobre a dívida e o extrato bancário.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "O pagamento do Hank está na transação de 12 de março.",
+          "appId": "bank",
+          "itemId": "t-hank-1"
+        },
+        {
+          "level": 3,
+          "text": "Faça $320 menos $120.",
+          "appId": "bank",
+          "itemId": "t-hank-1"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "A dívida restante foi calculada. No Gravador de Voz há uma mensagem de voz do Kyle na manhã de 14 de março.",
+      "prompt": "A que horas o Kyle diz que chegou à loja?",
+      "accepted": [
+        "03:40",
+        "3:40",
+        "340",
+        "0340",
+        "3.40",
+        "3:40 AM",
+        "3h40",
+        "3 40",
+        "três e quarenta",
+        "20 para as 4",
+        "vinte para as quatro",
+        "3:40am",
+        "three forty",
+        "twenty to four",
+        "20 to 4",
+        "3 40 am"
+      ],
+      "nearMisses": [
+        {
+          "answer": "03:41",
+          "reply": "Essa é a hora em que a mensagem de voz foi gravada. Ouça o trecho em que o Kyle diz quando chegou."
+        }
+      ],
+      "correctReply": "Correto, o Kyle diz que chegou à loja às 03:40. Essa hora ainda não diz quem estava no depósito às 4.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Ouça as mensagens de voz no Gravador de Voz.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Abra a mensagem de voz do Kyle da manhã de 14 de março.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "O Kyle diz a hora de chegada na segunda linha da mensagem de voz.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "Você tem a hora em que o Kyle chegou. O e-mail do fornecedor informa o número de sacos de farinha entregues, e a nota da Nora informa os sacos usados e os sacos contados.",
+      "prompt": "Quantas libras de farinha estão faltando no depósito?",
+      "accepted": [
+        "300 lb",
+        "300lb",
+        "300 lbs",
+        "300lbs",
+        "300",
+        "300 libras",
+        "trezentos",
+        "trezentas libras",
+        "300 lb.",
+        "300 pounds",
+        "three hundred",
+        "three hundred pounds"
+      ],
+      "nearMisses": [
+        {
+          "answer": "31 sacos",
+          "reply": "Esse é o número de sacos contados. Calcule primeiro os sacos que faltam."
+        },
+        {
+          "answer": "40 sacos",
+          "reply": "Esse é o número de sacos entregues. Subtraia o número usado e o número contado."
+        },
+        {
+          "answer": "6 sacos",
+          "reply": "Esse é o número de sacos que faltam. Converta para libras, 50 lb por saco."
+        }
+      ],
+      "correctReply": "Correto, a farinha que falta são 300 lb. Esse desfalque ainda não diz quem levou a farinha.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Leia o e-mail do fornecedor de farinha e a nota da contagem de sacos.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "O e-mail do fornecedor informa os sacos entregues. A nota da contagem informa o número usado e o número contado.",
+          "appId": "mail",
+          "itemId": "m1"
+        },
+        {
+          "level": 3,
+          "text": "Faça 40 menos 3 menos 31, depois multiplique por 50 lb.",
+          "appId": "mail",
+          "itemId": "m1"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "A farinha que falta é conhecida. O app Arquivos está aberto; a senha é formada por duas informações que já estão no celular.",
+      "prompt": "Para quem o livro de saída de estoque registra 6 sacos de farinha liberados às 04:12?",
+      "accepted": [
+        "Kyle",
+        "Kyle Rourke",
+        "Rourke",
+        "Sr. Kyle",
+        "Sr. Rourke",
+        "Sr. Kyle Rourke",
+        "Mr. Kyle",
+        "Mr. Rourke",
+        "Mr. Kyle Rourke"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Wade",
+          "reply": "Esse nome não está na linha das 04:12. Releia o registro de saída das 04:12."
+        },
+        {
+          "answer": "Holly",
+          "reply": "Esse nome não está na linha das 04:12. Releia o registro de saída das 04:12."
+        }
+      ],
+      "correctReply": "Correto, o livro registra 6 sacos de farinha liberados para o Kyle. Esse registro ainda não diz quem o escreveu.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p12",
+            "label": "Foto da moto em frente à loja"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Abra o app Arquivos. A senha combina o número da casa na mensagem da Sra. Tate com o dia do mês da data do casamento no Calendário.",
+          "appId": "files"
+        },
+        {
+          "level": 2,
+          "text": "Abra o livro de saída de estoque no app Arquivos.",
+          "appId": "files",
+          "itemId": "d1"
+        },
+        {
+          "level": 3,
+          "text": "A linha das 04:12 registra um destinatário cujo nome começa com K.",
+          "appId": "files",
+          "itemId": "d1"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "Você tem o nome no livro-caixa. A foto da moto em frente à loja acabou de aparecer no app Fotos.",
+      "prompt": "Que objeto está colocado no assento da moto nessa foto?",
+      "accepted": [
+        "boné",
+        "um boné",
+        "boné de beisebol",
+        "boné listrado",
+        "boné com listras brancas",
+        "boné azul",
+        "boné azul listrado",
+        "chapéu",
+        "cap",
+        "a cap",
+        "baseball cap",
+        "a baseball cap",
+        "ball cap",
+        "striped cap",
+        "white-striped cap",
+        "striped baseball cap",
+        "white-striped baseball cap",
+        "blue cap",
+        "blue baseball cap",
+        "blue striped cap",
+        "blue hat",
+        "blue cap with white stripes",
+        "hat"
+      ],
+      "nearMisses": [
+        {
+          "answer": "caderno",
+          "reply": "O caderno está no canto esquerdo da foto. Olhe o que está no assento da moto."
+        },
+        {
+          "answer": "saco de farinha",
+          "reply": "O saco de farinha está à direita da moto. Olhe o que está no assento da moto."
+        }
+      ],
+      "correctReply": "Correto, há um boné de beisebol no assento da moto. Esse item ainda não diz quem o usou na manhã de 14 de março.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-rosa",
+            "label": "Mensagem da Rosa"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Veja o app Fotos, a foto da moto em frente à loja.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abra a foto da moto e procure o assento.",
+          "appId": "photos",
+          "itemId": "p12"
+        },
+        {
+          "level": 3,
+          "text": "O item que você procura é algo que se usa na cabeça, bem em cima do assento.",
+          "appId": "photos",
+          "itemId": "p12"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "mediaOnly": true,
+      "context": "Você sabe qual é o item no assento da moto. A conversa da Rosa acabou de aparecer, com uma foto anexada.",
+      "prompt": "Que horas o relógio da foto enviada pela Rosa marca?",
+      "accepted": [
+        "04:10",
+        "4:10",
+        "410",
+        "0410",
+        "4.10",
+        "4:10 AM",
+        "4:10am",
+        "4h10",
+        "4 10",
+        "quatro e dez",
+        "4 e 10",
+        "ten past four",
+        "10 past 4",
+        "four ten"
+      ],
+      "nearMisses": [
+        {
+          "answer": "04:14",
+          "reply": "Essa é a hora em que a mensagem foi enviada. Olhe o relógio da foto."
+        },
+        {
+          "answer": "04:07",
+          "reply": "Esse é o visor do forno. Olhe o relógio da foto que a Rosa enviou."
+        }
+      ],
+      "correctReply": "Correto, o relógio da foto da Rosa marca 04:10. Essa hora ainda não diz quem levou o saco de farinha até a moto.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Vídeo em frente à loja"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Leia a conversa da Rosa em Mensagens.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Abra a foto anexada na conversa da Rosa.",
+          "appId": "messages",
+          "itemId": "c-rosa"
+        },
+        {
+          "level": 3,
+          "text": "O ponteiro dos minutos aponta exatamente para o 2, e o das horas está logo depois do 4.",
+          "appId": "messages",
+          "itemId": "c-rosa"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "mediaOnly": true,
+      "context": "Você tem a hora do relógio na foto da Rosa. O vídeo em frente à loja acabou de aparecer no app Fotos.",
+      "prompt": "Em que marca de tempo do vídeo aparece a pessoa carregando o saco de farinha?",
+      "accepted": [
+        "04:13",
+        "4:13",
+        "413",
+        "0413",
+        "04:13:01",
+        "4:13:01",
+        "4:13 AM",
+        "4:13am",
+        "4h13",
+        "4 13",
+        "quatro e treze",
+        "4 e 13",
+        "thirteen past four",
+        "13 past 4",
+        "four thirteen"
+      ],
+      "nearMisses": [
+        {
+          "answer": "04:12",
+          "reply": "Essa é a hora do livro de baixa de estoque. Olhe a marca de tempo do vídeo."
+        },
+        {
+          "answer": "04:10",
+          "reply": "Esse é o relógio do portão do mercado. Olhe a marca de tempo do vídeo."
+        }
+      ],
+      "correctReply": "Correto, a pessoa carregando o saco de farinha aparece na marca de 04:13. Essa hora ainda não diz quem é essa pessoa.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "voiceMemos.r5",
+            "label": "Novo recado de voz"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Assista ao vídeo em frente à loja no app Fotos.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abra o vídeo em frente à loja e assista até o fim do trecho.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "A pessoa aparece no sétimo segundo do vídeo.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "Você tem a hora em que o carregador do saco aparece. Um novo recado de voz acabou de aparecer no Gravador de Voz.",
+      "prompt": "O novo recado de voz menciona um local de encontro para a entrega de farinha. Onde é?",
+      "accepted": [
+        "mercado atacadista",
+        "o mercado atacadista",
+        "no mercado atacadista",
+        "atacadista",
+        "o atacadista",
+        "mercado atacadista de Elmsworth",
+        "wholesale market",
+        "the wholesale market",
+        "at the wholesale market",
+        "wholesale",
+        "the wholesale",
+        "Elmsworth wholesale market"
+      ],
+      "nearMisses": [
+        {
+          "answer": "depósito da loja",
+          "reply": "O depósito da loja é outro lugar. Ouça de novo a fala sobre a entrega no recado de voz."
+        }
+      ],
+      "correctReply": "Correto, o recado de voz cita o mercado atacadista como local da entrega de farinha. Esse lugar ainda não diz quem levou o saco de farinha até a moto.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p15",
+            "label": "Foto dos armários dos funcionários"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Ouça o novo recado de voz no Gravador de Voz.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Abra o recado de voz da Lena.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        },
+        {
+          "level": 3,
+          "text": "O local da entrega é mencionado na terceira frase do recado de voz.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "context": "Você tem o local da entrega de farinha. A foto dos armários dos funcionários acabou de aparecer no app Fotos.",
+      "prompt": "Em qual armário, nessa foto, está pendurado o avental com o bolso branco?",
+      "accepted": [
+        "Wade",
+        "Wade Calloway",
+        "Calloway",
+        "Sr. Wade",
+        "Sr. Calloway",
+        "Sr. Wade Calloway",
+        "Mr. Wade",
+        "Mr. Calloway",
+        "Mr. Wade Calloway"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Holly Barnes",
+          "reply": "Esse armário não tem avental com bolso branco. Procure o armário com o avental de bolso branco."
+        },
+        {
+          "answer": "Kyle Rourke",
+          "reply": "Esse armário não tem avental com bolso branco. Procure o armário com o avental de bolso branco."
+        }
+      ],
+      "correctReply": "Correto, o avental com o bolso branco está no armário de Wade Calloway. Esse nome fecha a cadeia de fatos no celular.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Veja o app Fotos, a foto dos armários dos funcionários.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abra a foto dos armários dos funcionários e procure o avental com o bolso branco.",
+          "appId": "photos",
+          "itemId": "p15"
+        },
+        {
+          "level": 3,
+          "text": "O avental com o bolso branco está na terceira fileira da foto.",
+          "appId": "photos",
+          "itemId": "p15"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Não é isso. Revise os fatos no celular.",
+    "Não confere. Tente reler o item que você acabou de abrir.",
+    "Não é isso. O fato de que você precisa ainda está no celular.",
+    "Não confere. Verifique de novo os horários e números no celular."
+  ],
+  "finalePrompt": "O celular já revelou fatos suficientes. Com base neles, quem levou os sacos de farinha da loja?",
+  "phone": {
+    "ownerName": "Nora Whitfield",
+    "clock": "07:00",
+    "today": "2026-03-18",
+    "wallpaperColor": "#8A5A33",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#C98A4B",
+        "symbol": "birthday.cake.fill",
+        "caption": "O primeiro pão",
+        "imageFile": "p04.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 3,
+        "markedDays": [
+          9,
+          10,
+          14,
+          30
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Mensagens",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "Nenhuma mensagem",
+        "placeholderCaption": "Mensagens da Nora",
+        "badgeCount": 2
+      },
+      {
+        "id": "photos",
+        "name": "Fotos",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "Nenhuma foto",
+        "placeholderCaption": "Fotos do celular",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notas",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nenhuma nota",
+        "placeholderCaption": "Notas da Nora",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Gravador de Voz",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nenhuma gravação",
+        "placeholderCaption": "Gravações e recados de voz",
+        "badgeCount": 0
+      },
+      {
+        "id": "bank",
+        "name": "Banco",
+        "symbol": "building.columns.fill",
+        "color": "#007AFF",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nenhuma transação",
+        "placeholderCaption": "Extrato da Nora",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "E-mail",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nenhum e-mail",
+        "placeholderCaption": "E-mails da Nora",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "Calendário",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nenhum evento",
+        "placeholderCaption": "Calendário da Nora",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "Arquivos",
+        "symbol": "folder.fill",
+        "color": "#8E8E93",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nenhum arquivo",
+        "placeholderCaption": "Arquivos protegidos por senha",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-tate",
+      "name": "Sra. Tate",
+      "color": "#C97B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-08T06:12",
+          "text": "Nora, eu moro no número 18, no fim da travessa. Fico sentada na frente de casa toda manhã."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-08T06:20",
+          "text": "Sim, senhora. Vou separar o primeiro pão para a senhora."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T06:05",
+          "text": "O pão desta manhã estava delicioso, querida."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T06:12",
+          "text": "Obrigada. Amanhã separo o seu como sempre."
+        }
+      ]
+    },
+    {
+      "id": "c-zoe",
+      "name": "Zoe",
+      "color": "#5A7BC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-11T20:14",
+          "text": "Mãe, tenho aula cedo amanhã. Lembre de tomar o remédio."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-11T20:20",
+          "text": "Sim. Tenho remédio suficiente até o fim do mês."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T20:31",
+          "text": "Mãe, você já terminou de contar os sacos de farinha?"
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T20:40",
+          "text": "Já contei. Amanhã confiro de novo."
+        }
+      ]
+    },
+    {
+      "id": "c-wade",
+      "name": "Wade Calloway",
+      "color": "#7BC95A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-12T09:15",
+          "text": "Sra. Whitfield, terminei de sovar a massa."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-12T09:22",
+          "text": "Ok. Por favor, confira o depósito para mim."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T19:00",
+          "text": "Amanhã chego cedo, às 4. A senhora descansa um pouco."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T19:06",
+          "text": "Ok. Lembre de registrar no livro de baixa de estoque."
+        }
+      ]
+    },
+    {
+      "id": "c-hank",
+      "name": "Hank Pruitt",
+      "color": "#C95A7B",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-10T08:40",
+          "text": "Sra. Whitfield, minha cafeteria vai levar o pão como sempre. Pago no fim da semana."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-10T08:52",
+          "text": "Ok. Lembre de pagar em dia."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-12T10:15",
+          "text": "Transferi uma parte. O resto pago depois."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-12T10:24",
+          "text": "Entendi. Não demore demais."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T17:30",
+          "text": "Continue entregando o pão. Não vou dar calote."
+        }
+      ]
+    },
+    {
+      "id": "c-holly",
+      "name": "Holly Barnes",
+      "color": "#B45AC9",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-12T18:00",
+          "text": "Sra. Whitfield, amanhã faço o turno de vendas da manhã como de costume."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-12T18:08",
+          "text": "Ok. Por favor, conte o troco miúdo para mim."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T18:20",
+          "text": "Sra. Whitfield, posso folgar nos dias 14 e 15 para voltar à minha cidade natal?"
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T18:28",
+          "text": "Claro, pode ir. Eu cuido das vendas nesses dois dias."
+        }
+      ]
+    },
+    {
+      "id": "c-kyle",
+      "name": "Kyle Rourke",
+      "color": "#C9A65A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-10T07:30",
+          "text": "Sra. Whitfield, entreguei a farinha na loja."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-10T07:38",
+          "text": "Ok. Por favor, empilhe no depósito interno para mim."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T16:30",
+          "text": "Amanhã cedo entrego o fermento."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T16:38",
+          "text": "Ok. Por favor, esteja aqui antes das 4."
+        }
+      ]
+    },
+    {
+      "id": "c-group",
+      "name": "Whitfield's Bakery",
+      "color": "#5AC9B4",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-11T08:00",
+          "text": "Holly: O pão esgotou cedo hoje de manhã, Sra. Whitfield."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-11T08:05",
+          "text": "Ok. Amanhã vamos assar uma fornada extra."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-12T16:30",
+          "text": "Wade: Terminei de limpar o forno."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T17:45",
+          "text": "Kyle: Vou entregar o fermento antes das 4 da manhã de amanhã."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T17:50",
+          "text": "Ok. Se alguém estiver cansado, me avise cedo."
+        }
+      ]
+    },
+    {
+      "id": "c-rosa",
+      "name": "Rosa Delgado",
+      "color": "#8A6BC9",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-12T06:20",
+          "text": "Sra. Whitfield, as verduras estão muito frescas hoje de manhã."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-12T06:28",
+          "text": "Ok. Amanhã passo na sua barraca."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-14T04:14",
+          "text": "O Hank comprou verduras na minha barraca hoje de manhã. Aqui está uma foto do portão da feira que eu tirei.",
+          "imageFile": "chat01.jpg"
+        }
+      ],
+      "availableAfterQuestion": 8
+    }
+  ],
+  "photos": [
+    {
+      "id": "p15",
+      "fileName": "IMG_3101.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2026-03-09T08:00",
+      "location": "Padaria",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Armários na loja",
+      "description": "Os armários dos funcionários têm quatro compartimentos identificados como Nora Whitfield, Holly Barnes, Wade Calloway, Kyle Rourke. No compartimento de Wade Calloway há um avental com um grande bolso branco pendurado.",
+      "availableAfterQuestion": 11
+    },
+    {
+      "id": "p18",
+      "fileName": "IMG_3110.HEIC",
+      "imageFile": "p18.jpg",
+      "takenAt": "2026-03-09T09:30",
+      "location": "Padaria",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Caderno de horários de panificação",
+      "description": "O livro de receitas indica: sova da massa às 3:00, assar às 4:00, vendas da manhã às 5:30, pão da tarde às 15:00."
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_3130.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2026-03-10T07:45",
+      "location": "Padaria",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Documentos da entrega de farinha",
+      "description": "A nota de entrega da farinha mostra data de entrega 10 de março de 2026, entregue por Dale Hutchins, recebida por Nora Whitfield, mercadoria recebida completa."
+    },
+    {
+      "id": "p17",
+      "fileName": "IMG_3122.HEIC",
+      "imageFile": "p17.jpg",
+      "takenAt": "2026-03-10T05:40",
+      "location": "Rua em frente à loja",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Rua ao amanhecer",
+      "description": "A rua em frente à loja ao amanhecer, com telhados e uma rua vazia."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_3141.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2026-03-10T19:00",
+      "location": "Casa da Nora",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Jantar",
+      "description": "Uma refeição em família com cinco pratos em pratos redondos."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_3155.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2026-03-11T06:00",
+      "location": "Feira livre",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Feira livre",
+      "description": "A feira livre com barracas cobertas por toldos e verduras expostas."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_3163.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2026-03-11T09:15",
+      "location": "Depósito da loja",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Sacos de farinha no depósito",
+      "description": "Seis sacos de farinha empilhados, cada um com a inscrição 50 lb."
+    },
+    {
+      "id": "p16",
+      "fileName": "IMG_3170.HEIC",
+      "imageFile": "p16.jpg",
+      "takenAt": "2026-03-11T12:00",
+      "location": "Em frente à loja",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Gato em frente à loja",
+      "description": "Um gato deitado ao lado de um pão em frente à loja."
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_3180.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2026-03-12T08:20",
+      "location": "Padaria",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Visor na loja",
+      "description": "O visor da balança de farinha marca 50.0 lb."
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_3188.HEIC",
+      "imageFile": "p11.jpg",
+      "takenAt": "2026-03-12T15:30",
+      "location": "Padaria",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Chuva no telhado da loja",
+      "description": "Chuva caindo no telhado da loja, gotas de chuva e telhas."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_3195.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2026-03-12T16:40",
+      "location": "Em frente à loja",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Moto em frente à loja",
+      "description": "Uma moto em frente à loja, com um boné de beisebol de listra branca sobre o banco."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_3202.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2026-03-13T05:30",
+      "location": "Padaria",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Pão em um prato",
+      "description": "Um pão em um prato redondo."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_3210.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2026-03-13T06:10",
+      "location": "Padaria",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Vitrine de pães da manhã",
+      "description": "A vitrine de pães da manhã com pães dispostos em três prateleiras."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_3218.HEIC",
+      "imageFile": "p13.jpg",
+      "takenAt": "2026-03-13T07:00",
+      "location": "Padaria",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Pão na loja",
+      "description": "Um close de um pão na loja."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_3225.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2026-03-13T17:20",
+      "location": "Depósito da loja",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Sacos de farinha empilhados no depósito",
+      "description": "Três sacos de farinha empilhados no depósito. O saco da frente tem impresso LOT 2407 e WHEAT FLOUR.",
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_3233.HEIC",
+      "imageFile": "p12.jpg",
+      "takenAt": "2026-03-14T03:30",
+      "location": "Em frente à loja",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Moto em frente à loja",
+      "description": "Uma moto em frente à loja no escuro, com um saco de farinha ao lado, um boné de beisebol de listra branca sobre o banco e um caderno no canto esquerdo.",
+      "availableAfterQuestion": 7
+    },
+    {
+      "id": "p01",
+      "fileName": "IMG_3240.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-03-14T04:09",
+      "location": "Padaria",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Forno de manhã",
+      "description": "O forno da loja com o visor marcando 04:07 e pães dentro."
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_3247.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2026-03-14T10:00",
+      "location": "Casa no campo",
+      "color": "#C98A4B",
+      "symbol": "birthday.cake.fill",
+      "caption": "Quintal no campo",
+      "description": "Um quintal no campo com um telhado e árvores verdes."
+    }
+  ],
+  "videos": [
+    {
+      "id": "v02",
+      "fileName": "VID_2010.MOV",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2026-03-13T15:00",
+      "durationSec": 8,
+      "location": "Padaria",
+      "caption": "Câmera dentro da loja",
+      "description": "A câmera diurna dentro da loja registra uma pessoa passando pela vitrine de pães, data e hora 13 de março de 2026 15:00."
+    },
+    {
+      "id": "v01",
+      "fileName": "VID_2021.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2026-03-14T04:12",
+      "durationSec": 8,
+      "location": "Em frente à loja",
+      "caption": "Câmera em frente à loja",
+      "description": "Câmera noturna em frente à loja. O primeiro quadro mostra apenas a porta da loja e um saco de farinha. No horário 04:13:01, uma pessoa usando um boné de beisebol de listra branca e um avental com bolso branco sai carregando um saco de farinha.",
+      "availableAfterQuestion": 9
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Coisas para lembrar",
+      "modifiedAt": "2026-03-02T08:00",
+      "body": "Senha do app Arquivos: o número da casa da Sra. Tate, depois o dia do nosso aniversário de casamento (dois dígitos).\nSovar a massa às 3 da manhã.\nSeparar o primeiro pão para a Sra. Tate."
+    },
+    {
+      "id": "n2",
+      "title": "Contagem de sacos de farinha 13 de março",
+      "modifiedAt": "2026-03-13T21:30",
+      "body": "Depósito interno: lote WF-01 contou 31 sacos.\n3 sacos usados de 11 a 13 de março.\nO lote antigo WF-02 tem 4 sacos restantes."
+    },
+    {
+      "id": "n3",
+      "title": "Farinha e fermento",
+      "modifiedAt": "2026-03-10T09:30",
+      "body": "Esta remessa de farinha: 40 sacos, 50 lb cada.\n2.000 lb no total.\nEmpilhados no depósito interno, perto da porta."
+    },
+    {
+      "id": "n4",
+      "title": "Dívida de pão",
+      "modifiedAt": "2026-03-10T09:00",
+      "body": "Hank deve $320 de pão.\nHank prometeu pagar no fim da semana.\nO café leva pão todas as manhãs."
+    },
+    {
+      "id": "n5",
+      "title": "Remédio da Nora",
+      "modifiedAt": "2026-03-01T09:00",
+      "body": "Comprei uma caixa de 30 comprimidos em 1º de março.\nTomar 1 comprimido por dia.\nAcabam em 30 de março."
+    },
+    {
+      "id": "n6",
+      "title": "Preparo da panificação",
+      "modifiedAt": "2026-03-13T17:00",
+      "body": "A bicicleta da loja é usada para as entregas de pão de manhã.\nVerificar o fermento antes de sovar.\nForrar as assadeiras de pão com papel."
+    },
+    {
+      "id": "n7",
+      "title": "Escala de trabalho",
+      "modifiedAt": "2026-03-06T08:00",
+      "body": "Holly: turno de vendas da manhã.\nWade: sovar a massa e registrar o livro de itens esgotados.\nKyle: entregar farinha e fermento a cada viagem."
+    },
+    {
+      "id": "n8",
+      "title": "Tarefas de casa",
+      "modifiedAt": "2026-03-07T20:00",
+      "body": "A Zoe tem aula cedo na segunda-feira.\nComprar mais arroz para casa.\nManter o pão da Sra. Tate separado, perto da porta."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Dale Hutchins",
+      "address": "dale@hutchinsmill.example",
+      "to": "Nora Whitfield",
+      "subject": "Recibo de entrega do lote de farinha WF-01",
+      "time": "2026-03-10T08:40",
+      "unread": false,
+      "body": "Sra. Whitfield,\nEsta manhã entreguei 40 sacos de farinha do lote WF-01.\nTotal de $760. Recebi o pagamento integral.\nDale Hutchins. Telefone (555) 010-2748.",
+      "attachments": [
+        {
+          "name": "receipt.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "from": "Hank Pruitt",
+      "address": "hank@pruittscafe.example",
+      "to": "Nora Whitfield",
+      "subject": "Confirmação da retirada diária de pão",
+      "time": "2026-03-09T10:15",
+      "unread": false,
+      "body": "Sra. Whitfield,\nMeu café leva 30 pães toda manhã.\nO preço é $4 por pão. Pagarei semanalmente.\nHank.",
+      "attachments": []
+    },
+    {
+      "id": "m3",
+      "from": "Elmsworth Federal",
+      "address": "notices@elmsworthfed.example",
+      "to": "Nora Whitfield",
+      "subject": "Aviso de taxa de juros da poupança",
+      "time": "2026-03-08T09:00",
+      "unread": false,
+      "body": "Prezado cliente,\nO Elmsworth Federal anuncia sua taxa de juros para poupança a prazo de 6 meses.\nOs detalhes estão disponíveis no balcão de atendimento.",
+      "attachments": []
+    },
+    {
+      "id": "m4",
+      "from": "Frank Mercer",
+      "address": "frank@mercerproperties.example",
+      "to": "Nora Whitfield",
+      "subject": "Aluguel do imóvel de março",
+      "time": "2026-03-09T08:00",
+      "unread": false,
+      "body": "Querida Nora,\nO aluguel do imóvel de março é $2.400.\nPor favor, transfira para mim esta semana.\nTio Frank.",
+      "attachments": []
+    },
+    {
+      "id": "m5",
+      "from": "Dale Hutchins",
+      "address": "dale@hutchinsmill.example",
+      "to": "Nora Whitfield",
+      "subject": "Lista de preços da farinha de março",
+      "time": "2026-03-12T07:30",
+      "unread": false,
+      "body": "Sra. Whitfield,\nEstou enviando a lista de preços da farinha de março.\nOs preços da farinha permanecem os mesmos até o fim do mês.\nDale Hutchins.",
+      "attachments": []
+    },
+    {
+      "id": "m6",
+      "from": "Maple Grove Hotel",
+      "address": "bookings@maplegrove.example",
+      "to": "Nora Whitfield",
+      "subject": "Consulta de preço do pão de café da manhã",
+      "time": "2026-03-13T10:00",
+      "unread": true,
+      "body": "Olá, padaria,\nO hotel está pedindo preço para 100 pães de café da manhã por dia.\nPor favor, envie-nos um orçamento.\nRecepção do hotel.",
+      "attachments": []
+    }
+  ],
+  "bank": {
+    "bankName": "Elmsworth Federal",
+    "accountName": "Nora Whitfield",
+    "accountNumber": "7315",
+    "balance": 12480,
+    "transactions": [
+      {
+        "id": "t-sales-5",
+        "direction": "in",
+        "counterparty": "Clientes de balcão",
+        "memo": "VENDAS DE PÃO DA MANHÃ",
+        "amount": 596,
+        "date": "2026-03-14",
+        "status": "completed"
+      },
+      {
+        "id": "t-bags",
+        "direction": "out",
+        "counterparty": "Fornecedor de embalagens",
+        "memo": "COMPRA DE SACOS PARA PÃO",
+        "amount": 240,
+        "date": "2026-03-13",
+        "status": "declined"
+      },
+      {
+        "id": "t-water",
+        "direction": "out",
+        "counterparty": "Elmsworth Water Utility",
+        "memo": "CONTA DE ÁGUA",
+        "amount": 85,
+        "date": "2026-03-13",
+        "status": "completed"
+      },
+      {
+        "id": "t-yeast",
+        "direction": "out",
+        "counterparty": "Dale Hutchins",
+        "memo": "FERMENTO",
+        "amount": 65,
+        "date": "2026-03-13",
+        "status": "completed"
+      },
+      {
+        "id": "t-sales-4",
+        "direction": "in",
+        "counterparty": "Clientes de balcão",
+        "memo": "VENDAS DE PÃO DA MANHÃ",
+        "amount": 590,
+        "date": "2026-03-13",
+        "status": "completed"
+      },
+      {
+        "id": "t-rent",
+        "direction": "out",
+        "counterparty": "Frank Mercer",
+        "memo": "ALUGUEL DO IMÓVEL DE MARÇO",
+        "amount": 2400,
+        "date": "2026-03-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-sales-3",
+        "direction": "in",
+        "counterparty": "Clientes de balcão",
+        "memo": "VENDAS DE PÃO DA MANHÃ",
+        "amount": 610,
+        "date": "2026-03-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-gas",
+        "direction": "out",
+        "counterparty": "Harlan Gas & Fuel",
+        "memo": "GÁS DO FORNO",
+        "amount": 180,
+        "date": "2026-03-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-hank-1",
+        "direction": "in",
+        "counterparty": "Hank Pruitt",
+        "memo": "PAGAMENTO DE DÍVIDA DE PÃO",
+        "amount": 120,
+        "date": "2026-03-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-pay-wade",
+        "direction": "out",
+        "counterparty": "Wade Calloway",
+        "memo": "SALÁRIO DE FEVEREIRO",
+        "amount": 2750,
+        "date": "2026-03-11",
+        "status": "completed"
+      },
+      {
+        "id": "t-pay-holly",
+        "direction": "out",
+        "counterparty": "Holly Barnes",
+        "memo": "SALÁRIO DE FEVEREIRO",
+        "amount": 3000,
+        "date": "2026-03-11",
+        "status": "completed"
+      },
+      {
+        "id": "t-sales-2",
+        "direction": "in",
+        "counterparty": "Clientes de balcão",
+        "memo": "VENDAS DE PÃO DA MANHÃ",
+        "amount": 580,
+        "date": "2026-03-10",
+        "status": "completed"
+      },
+      {
+        "id": "t-flour",
+        "direction": "out",
+        "counterparty": "Dale Hutchins",
+        "memo": "PAGAMENTO DE FARINHA WF01",
+        "amount": 760,
+        "date": "2026-03-10",
+        "status": "completed"
+      },
+      {
+        "id": "t-sales-1",
+        "direction": "in",
+        "counterparty": "Clientes de balcão",
+        "memo": "VENDAS DE PÃO DA MANHÃ",
+        "amount": 600,
+        "date": "2026-03-08",
+        "status": "completed"
+      },
+      {
+        "id": "t-medicine",
+        "direction": "out",
+        "counterparty": "Farmácia Dunmore",
+        "memo": "REMÉDIO DE PRESSÃO ARTERIAL",
+        "amount": 38,
+        "date": "2026-03-01",
+        "status": "completed"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Comprar remédio de pressão arterial",
+      "start": "2026-03-01T09:00",
+      "allDay": false,
+      "color": "#C98A4B",
+      "end": "2026-03-01T09:30",
+      "location": "Farmácia Dunmore",
+      "note": "Caixa com 30 comprimidos"
+    },
+    {
+      "id": "e2",
+      "title": "Dia do casamento",
+      "start": "2026-03-09",
+      "allDay": true,
+      "color": "#C98A4B",
+      "location": "Casa da Nora",
+      "note": "Aniversário de casamento"
+    },
+    {
+      "id": "e3",
+      "title": "Receber farinha de trigo",
+      "start": "2026-03-10T07:30",
+      "allDay": false,
+      "color": "#C98A4B",
+      "end": "2026-03-10T08:30",
+      "location": "Padaria",
+      "note": "Entrega feita por Dale Hutchins"
+    },
+    {
+      "id": "e4",
+      "title": "Pagar os salários dos funcionários",
+      "start": "2026-03-11T10:00",
+      "allDay": false,
+      "color": "#C98A4B",
+      "end": "2026-03-11T10:30",
+      "location": "Padaria"
+    },
+    {
+      "id": "e5",
+      "title": "Fornada da tarde",
+      "start": "2026-03-12T15:00",
+      "allDay": false,
+      "color": "#C98A4B",
+      "end": "2026-03-12T16:00",
+      "location": "Padaria"
+    },
+    {
+      "id": "e6",
+      "title": "Ida à feira",
+      "start": "2026-03-13T05:30",
+      "allDay": false,
+      "color": "#C98A4B",
+      "end": "2026-03-13T06:30",
+      "location": "Feira"
+    },
+    {
+      "id": "e7",
+      "title": "Contar os sacos de farinha",
+      "start": "2026-03-13T21:30",
+      "allDay": false,
+      "color": "#C98A4B",
+      "end": "2026-03-13T21:50",
+      "location": "Depósito da loja"
+    },
+    {
+      "id": "e8",
+      "title": "Entrega de fermento",
+      "start": "2026-03-14",
+      "allDay": true,
+      "color": "#C98A4B",
+      "location": "Padaria",
+      "note": "Entrega feita por Kyle"
+    },
+    {
+      "id": "e9",
+      "title": "Holly viaja para sua cidade natal",
+      "start": "2026-03-14",
+      "allDay": true,
+      "color": "#C98A4B",
+      "location": "Cidade natal da Holly",
+      "note": "Folga de dois dias, 14 e 15 de março"
+    },
+    {
+      "id": "e10",
+      "title": "O remédio acaba",
+      "start": "2026-03-30",
+      "allDay": true,
+      "color": "#C98A4B",
+      "location": "Casa da Nora",
+      "note": "A caixa com 30 comprimidos dura até hoje"
+    },
+    {
+      "id": "e11",
+      "title": "Separar o pão da Sra. Tate",
+      "start": "2026-03-14T05:30",
+      "allDay": false,
+      "color": "#C98A4B",
+      "end": "2026-03-14T05:45",
+      "location": "Fim da rua"
+    },
+    {
+      "id": "e12",
+      "title": "Reunião do grupo de moradores",
+      "start": "2026-03-20T19:00",
+      "allDay": false,
+      "color": "#C98A4B",
+      "end": "2026-03-20T20:00",
+      "location": "Salão comunitário"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r6",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-14T06:35",
+      "durationSec": 15,
+      "audioFile": "r6.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Sra. Tate",
+          "text": "Nora, aqui é a Sra. Tate."
+        },
+        {
+          "t": 2.0,
+          "speaker": "Sra. Tate",
+          "text": "Hoje de manhã eu não vi o pão."
+        },
+        {
+          "t": 3.9,
+          "speaker": "Sra. Tate",
+          "text": "Estou sentada esperando desde cedo."
+        },
+        {
+          "t": 5.5,
+          "speaker": "Sra. Tate",
+          "text": "Você está bem, querida?"
+        },
+        {
+          "t": 6.8,
+          "speaker": "Sra. Tate",
+          "text": "Guardei um pouquinho de arroz-doce para você."
+        },
+        {
+          "t": 8.6,
+          "speaker": "Sra. Tate",
+          "text": "Quando voltar, venha me ver."
+        },
+        {
+          "t": 10.5,
+          "speaker": "Sra. Tate",
+          "text": "Estou na casa do fim da rua."
+        },
+        {
+          "t": 12.2,
+          "speaker": "Sra. Tate",
+          "text": "Ligue de volta, querida."
+        }
+      ],
+      "caller": "Sra. Tate"
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-13T18:30",
+      "durationSec": 17,
+      "audioFile": "r4.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Holly Barnes",
+          "text": "Sra. Whitfield, aqui é a Holly."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Holly Barnes",
+          "text": "Gostaria de pedir dois dias de folga para voltar à minha cidade natal."
+        },
+        {
+          "t": 3.7,
+          "speaker": "Holly Barnes",
+          "text": "Vou voltar para a missa de sétimo dia do meu avô."
+        },
+        {
+          "t": 5.2,
+          "speaker": "Holly Barnes",
+          "text": "A senhora poderia cobrir o turno da manhã para mim?"
+        },
+        {
+          "t": 6.7,
+          "speaker": "Holly Barnes",
+          "text": "Deixei o troco miúdo na gaveta."
+        },
+        {
+          "t": 8.4,
+          "speaker": "Holly Barnes",
+          "text": "Muito obrigada."
+        },
+        {
+          "t": 9.6,
+          "speaker": "Holly Barnes",
+          "text": "Volto ao trabalho no dia dezesseis."
+        },
+        {
+          "t": 11.2,
+          "speaker": "Holly Barnes",
+          "text": "Por favor, ligue de volta."
+        },
+        {
+          "t": 12.6,
+          "speaker": "Holly Barnes",
+          "text": "Deixei a chave no balcão."
+        },
+        {
+          "t": 14.2,
+          "speaker": "Holly Barnes",
+          "text": "Cuide da sua saúde."
+        }
+      ],
+      "caller": "Holly Barnes"
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-12T19:40",
+      "durationSec": 17,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Hank Pruitt",
+          "text": "Sra. Whitfield, aqui é o Hank."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Hank Pruitt",
+          "text": "Gostaria de pedir mais prazo para a dívida que ainda resta."
+        },
+        {
+          "t": 3.9,
+          "speaker": "Hank Pruitt",
+          "text": "Meu café está meio parado essa semana."
+        },
+        {
+          "t": 5.6,
+          "speaker": "Hank Pruitt",
+          "text": "Não vou dar o calote na senhora."
+        },
+        {
+          "t": 6.9,
+          "speaker": "Hank Pruitt",
+          "text": "Por favor, continue entregando o pão como sempre."
+        },
+        {
+          "t": 8.5,
+          "speaker": "Hank Pruitt",
+          "text": "Vou pagar mais no fim da semana."
+        },
+        {
+          "t": 9.8,
+          "speaker": "Hank Pruitt",
+          "text": "Muito obrigado."
+        },
+        {
+          "t": 11.4,
+          "speaker": "Hank Pruitt",
+          "text": "Por favor, ligue de volta."
+        },
+        {
+          "t": 13.0,
+          "speaker": "Hank Pruitt",
+          "text": "Passo na loja amanhã cedo."
+        },
+        {
+          "t": 14.5,
+          "speaker": "Hank Pruitt",
+          "text": "Pego o pão como de costume."
+        }
+      ],
+      "caller": "Hank Pruitt"
+    },
+    {
+      "id": "r1",
+      "kind": "memo",
+      "recordedAt": "2026-03-13T21:40",
+      "durationSec": 22,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.3,
+          "speaker": "Nora Whitfield",
+          "text": "Terminei de contar o depósito às nove e meia da noite."
+        },
+        {
+          "t": 3.7,
+          "speaker": "Nora Whitfield",
+          "text": "Restam trinta e um sacos de farinha nova."
+        },
+        {
+          "t": 6.5,
+          "speaker": "Nora Whitfield",
+          "text": "Confira o livro de saída de estoque de novo amanhã."
+        },
+        {
+          "t": 9.4,
+          "speaker": "Nora Whitfield",
+          "text": "Deixe o pão da Sra. Tate separado perto da porta."
+        },
+        {
+          "t": 12.6,
+          "speaker": "Nora Whitfield",
+          "text": "Sovar a massa às três da manhã."
+        },
+        {
+          "t": 15.3,
+          "speaker": "Nora Whitfield",
+          "text": "Lembrar de tomar o remédio antes de dormir."
+        },
+        {
+          "t": 18.1,
+          "speaker": "Nora Whitfield",
+          "text": "Trancar o portão do depósito antes de ir para casa."
+        }
+      ],
+      "title": "Contagem dos sacos de farinha"
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-14T03:41",
+      "durationSec": 15,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Kyle Rourke",
+          "text": "Sra. Whitfield, aqui é o Kyle."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Kyle Rourke",
+          "text": "Cheguei à loja às três e quarenta."
+        },
+        {
+          "t": 4.0,
+          "speaker": "Kyle Rourke",
+          "text": "Terminei de entregar o fermento."
+        },
+        {
+          "t": 5.7,
+          "speaker": "Kyle Rourke",
+          "text": "Assinei o comprovante de entrega do fermento."
+        },
+        {
+          "t": 7.5,
+          "speaker": "Kyle Rourke",
+          "text": "Vou saindo primeiro; passo aí amanhã cedo."
+        },
+        {
+          "t": 9.3,
+          "speaker": "Kyle Rourke",
+          "text": "Minha bicicleta ficou estacionada um tempo do lado de fora do portão."
+        },
+        {
+          "t": 11.0,
+          "speaker": "Kyle Rourke",
+          "text": "Se receber este recado, por favor, ligue de volta."
+        },
+        {
+          "t": 12.7,
+          "speaker": "Kyle Rourke",
+          "text": "Muito obrigado."
+        }
+      ],
+      "caller": "Kyle Rourke"
+    },
+    {
+      "id": "r5",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-15T09:15",
+      "durationSec": 15,
+      "audioFile": "r5.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Lena",
+          "text": "Sra. Whitfield, aqui é a Lena."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Lena",
+          "text": "O Wade me ofereceu alguns sacos de farinha de trigo."
+        },
+        {
+          "t": 3.8,
+          "speaker": "Lena",
+          "text": "O Wade combinou de entregar no mercado atacadista amanhã à noite."
+        },
+        {
+          "t": 5.9,
+          "speaker": "Lena",
+          "text": "Estou ligando para confirmar."
+        },
+        {
+          "t": 7.3,
+          "speaker": "Lena",
+          "text": "Estou comprando farinha para assar pão."
+        },
+        {
+          "t": 8.8,
+          "speaker": "Lena",
+          "text": "O preço do Wade é mais barato que o do fornecedor."
+        },
+        {
+          "t": 10.8,
+          "speaker": "Lena",
+          "text": "Achei estranho, por isso estou ligando para perguntar à senhora."
+        },
+        {
+          "t": 12.5,
+          "speaker": "Lena",
+          "text": "Por favor, ligue de volta."
+        }
+      ],
+      "caller": "Lena",
+      "availableAfterQuestion": 10
+    }
+  ],
+  "files": {
+    "passcode": "1809",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "Livro de saída de estoque.pdf",
+        "type": "pdf",
+        "date": "2026-03-14",
+        "size": "84 KB",
+        "textBody": "LIVRO DE SAÍDA DE ESTOQUE — SEMANA DE 10 DE MARÇO DE 2026\n11 de março  saída de 1 saco — panificação\n12 de março  saída de 1 saco — panificação\n13 de março  saída de 1 saco — panificação\n14 de março 04:12  saída de 6 sacos — entregues ao Kyle",
+        "description": "Registro dos sacos de farinha retirados durante a semana."
+      },
+      {
+        "id": "d2",
+        "name": "Comprovante de entrega de fermento 14-03.pdf",
+        "type": "pdf",
+        "date": "2026-03-14",
+        "size": "72 KB",
+        "textBody": "COMPROVANTE DE ENTREGA DE FERMENTO\nData da entrega: 14 de março de 2026\nHorário de chegada à loja: 03:40\nEntrega concluída: 03:55\nEntregue por: Kyle Rourke\nRecebido por: Nora Whitfield",
+        "description": "Comprovante de entrega de fermento da manhã de 14 de março."
+      },
+      {
+        "id": "d3",
+        "name": "Contrato de locação do imóvel.pdf",
+        "type": "pdf",
+        "date": "2026-01-15",
+        "size": "120 KB",
+        "textBody": "CONTRATO DE LOCAÇÃO DO IMÓVEL\nLocador: Frank Mercer\nLocatária: Nora Whitfield\nAluguel: $2,400 por mês\nPrazo: 12 meses",
+        "description": "Contrato de locação do imóvel da padaria."
+      },
+      {
+        "id": "d4",
+        "name": "Tabela de preços do pão.txt",
+        "type": "text",
+        "date": "2026-03-05",
+        "size": "9 KB",
+        "textBody": "TABELA DE PREÇOS DO PÃO\nPão comum: $4 cada\nPão especial: $6 cada\nPreços mantidos até o fim de março.",
+        "description": "Tabela de preços do pão da loja."
+      },
+      {
+        "id": "d5",
+        "name": "Cronograma de panificação.txt",
+        "type": "text",
+        "date": "2026-03-06",
+        "size": "8 KB",
+        "textBody": "CRONOGRAMA DE PANIFICAÇÃO\nSovar a massa: 3:00\nAssar o pão: 4:00\nVendas da manhã: 5:30\nPão da tarde: 15:00",
+        "description": "Cronograma diário de panificação da loja."
+      }
+    ]
+  },
+  "suspects": [
+    {
+      "id": "wade",
+      "name": "Wade Calloway",
+      "role": "Ajudante de padeiro",
+      "color": "#7BC95A",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "hank",
+      "name": "Hank Pruitt",
+      "role": "Cliente endividado",
+      "color": "#C95A7B",
+      "symbol": "cup.and.saucer.fill"
+    },
+    {
+      "id": "holly",
+      "name": "Holly Barnes",
+      "role": "Atendente",
+      "color": "#B45AC9",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "kyle",
+      "name": "Kyle Rourke",
+      "role": "Motorista de entrega de farinha",
+      "color": "#C9A65A",
+      "symbol": "car.fill"
+    }
+  ],
+  "culpritId": "wade",
+  "ending": {
+    "truth": [
+      "Em 10 de março, a loja recebeu 40 sacos de farinha do lote WF-01, registrados no e-mail do fornecedor e nas notas da Nora. Nos dias seguintes, o Wade trocou a farinha boa por farinha barata e vendeu a boa para outras lojas.",
+      "Na noite de 13 de março, a Nora contou 31 sacos restantes no depósito depois de usar 3, ou seja, 6 sacos, ou 300 lb, a menos que os 40 entregues. Na manhã de 14 de março, a Nora foi conferir e deixou o celular cair em frente à loja.",
+      "O livro registra 6 sacos de farinha retirados pelo Kyle às 04:12, mas o comprovante de entrega de fermento mostra que o Kyle saiu da loja às 03:55. A câmera em frente à loja gravou uma pessoa de boné de beisebol com listras brancas e avental com bolso branco carregando um saco de farinha até a bicicleta às 04:13.",
+      "O Hank ainda deve $200 pelo pão, mas a foto do relógio do portão da feira às 04:10 coloca o Hank na feira na manhã de 14 de março. A Holly estava de folga na cidade natal em 14 e 15 de março, segundo o calendário da Nora.",
+      "A foto do armário dos funcionários mostra o avental com bolso branco pendurado no armário do Wade Calloway, e o recado de voz da Lena mostra o Wade oferecendo farinha à venda, combinando a entrega no mercado atacadista. A Nora voltou à loja em segurança na manhã de 18 de março.",
+      "Obrigado por ler este celular até o fim. Hoje de manhã, a Nora mais uma vez separou o primeiro pão para a senhora do fim da rua."
+    ],
+    "wrongVerdictNote": "Pessoa errada. Compare novamente o livro de saída de estoque com o comprovante de entrega de fermento, e compare o horário do relógio do portão da feira com o horário em que o carregador do saco aparece no vídeo."
+  }
+}

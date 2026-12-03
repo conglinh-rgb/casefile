@@ -1,0 +1,4213 @@
+{
+  "id": "lunchtime-weigh-slips",
+  "title": "De weegbonnen van de lunchpauze",
+  "language": "nl",
+  "voices": {
+    "Ben": {
+      "gender": "male"
+    },
+    "Mama": {
+      "gender": "female"
+    },
+    "Dhr. Crane": {
+      "gender": "male"
+    },
+    "Dhr. Pruitt": {
+      "gender": "male"
+    },
+    "Nora": {
+      "gender": "female"
+    }
+  },
+  "narrator": {
+    "name": "Advocaat Julian Merrick",
+    "role": "Nora's advocaat",
+    "avatarSymbol": "briefcase.fill"
+  },
+  "intro": [
+    {
+      "type": "document",
+      "title": "Overdrachtsverslag",
+      "kind": "report",
+      "imageFile": "intro_record.jpg",
+      "body": "OVERDRACHTSVERSLAG\nOm 07:30 uur op 27 oktober 2026, op het kantoor van advocaat Julian Merrick.\n\nOverdragende partij: Benjamin Whitfield, geboren 2005, jongere broer van mevrouw Nora Whitfield.\nOntvangende partij: advocaat Julian Merrick, raadsman van mevrouw Nora Whitfield.\n\nOvergedragen object: 01 oude tablet, grijze hoes, gebarsten schermhoek. De tablet bevat een automatische back-up van de telefoon van mevrouw Whitfield, aangemaakt om 23:40 uur op 20 oktober 2026.\n\nReden: de originele telefoon van mevrouw Whitfield is verzegeld bij haar aanhouding in de ochtend van 21 oktober 2026.\n\nStaat: de overdragende partij heeft uitsluitend de back-up teruggezet en geen inhoud verwijderd of gewijzigd. De map Bestanden is beveiligd met de toegangscode van mevrouw Whitfield; de overdragende partij kent deze code niet.",
+      "stamp": "OVERGEDRAGEN"
+    },
+    {
+      "type": "text",
+      "text": "Dat verslag heb ik vanochtend om half acht met Ben ondertekend. Ik ben advocaat Julian Merrick, Nora's raadsman."
+    },
+    {
+      "type": "text",
+      "text": "Nora is 28, weegmeester bij de graanmolen van Redmill Grain in Redmill, en zit sinds de ochtend van 21 oktober vast."
+    },
+    {
+      "type": "text",
+      "text": "De molen hield op 19 oktober een inventarisatie en ontdekte een graantekort in het magazijn. Bij zes weegbonnen is er geen goederenontvangst in het magazijn, en alle zes zijn aangemaakt onder Nora's account op de weegschaal."
+    },
+    {
+      "type": "text",
+      "text": "Op 17 oktober kwam er bovendien $9,000 binnen op haar salarisrekening. De hele molen denkt dat Nora gewichten heeft vervalst en er een deel van heeft opgestreken."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Zo gesteld valt er weinig tegenin te brengen.",
+          "replies": [
+            "Klopt, als je negeert dat iemand die twee weken lang gewichten vervalst, haar eigen naam op alle zes bonnen laat staan en het geld gewoon op haar eigen salarisrekening laat storten. Te netjes, alsof iemand het in scène heeft gezet."
+          ]
+        },
+        {
+          "text": "Dus wat klopt er niet?",
+          "replies": [
+            "Iemand die twee weken lang gewichten vervalst, laat haar eigen naam op alle zes bonnen staan en laat het geld dan gewoon op haar eigen salarisrekening storten. Te netjes, alsof iemand het in scène heeft gezet."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "De rechercheurs hebben de originele telefoon. De voorlopige hechtenis loopt af op vrijdag 30 oktober om 17:00 uur, en dan beslissen ze of ze tot vervolging overgaan."
+    },
+    {
+      "type": "text",
+      "text": "Ik heb het twee nachten doorgelezen, maar ik word betaald om haar te geloven. Ik heb iemand nodig die niemand bij die molen kent om het opnieuw te lezen."
+    },
+    {
+      "type": "text",
+      "text": "Ik hoef niet te horen dat Nora onschuldig is. Als ze het wél heeft gedaan, moet ik dat voor vrijdag weten, zodat ik haar op een andere manier kan verdedigen."
+    },
+    {
+      "type": "text",
+      "text": "Bij haar aanhouding zat er een oude weegbon in Nora's portemonnee. Op de achterkant staat een boodschappenlijstje voor haar moeder, die een hoge bloeddruk heeft: zes regels, maar twee doorgestreept."
+    },
+    {
+      "type": "text",
+      "text": "De eerste opdracht is heel klein: in Mail staat de schorsingsbrief die de directeur op 20 oktober naar Nora stuurde. Zoek het tekortcijfer van het graan dat daarin staat."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "context": "Begin met het cijfer dat de hele molen gebruikt om Nora de schuld te geven.",
+      "prompt": "Hoeveel kilogram graan is het magazijn volgens de schorsingsbrief van de directeur tekort?",
+      "accepted": [
+        "58920",
+        "58.920",
+        "58920 kg",
+        "58.920 kg",
+        "58920 kilo",
+        "58920 kilogram",
+        "58,92 ton",
+        "59 ton",
+        "58,920",
+        "58 920",
+        "58,920 kg",
+        "58920kg",
+        "58920 kilograms",
+        "58,920 kilograms",
+        "58920 kilos",
+        "58920 kgs",
+        "58.92 tonnes",
+        "58.92 tons",
+        "58.9 tonnes",
+        "59 tonnes",
+        "59 tons",
+        "about 59 tonnes",
+        "almost 59 tonnes",
+        "58 tonnes 920 kg",
+        "58 tonnes 920",
+        "58920 kg of grain",
+        "58,920 kg of wheat",
+        "fifty-eight thousand nine hundred twenty",
+        "fifty eight thousand nine hundred twenty kilograms",
+        "58920 k",
+        "short 58920 kg",
+        "short by 58,920 kg"
+      ],
+      "nearMisses": [
+        {
+          "answer": "6",
+          "reply": "Zes is het aantal bonnen. Ik vraag naar het aantal kilogram ontbrekend graan, in de zin vlak daarvoor in de brief."
+        },
+        {
+          "answer": "6 bonnen",
+          "reply": "Zes is het aantal bonnen. Ik vraag naar het aantal kilogram ontbrekend graan, in de zin vlak daarvoor in de brief."
+        },
+        {
+          "answer": "zes bonnen",
+          "reply": "Zes is het aantal bonnen. Ik vraag naar het aantal kilogram ontbrekend graan, in de zin vlak daarvoor in de brief."
+        },
+        {
+          "answer": "zes",
+          "reply": "Zes is het aantal bonnen. Ik vraag naar het aantal kilogram ontbrekend graan, in de zin vlak daarvoor in de brief."
+        },
+        {
+          "answer": "$9,000",
+          "reply": "$9,000 is het bedrag dat ik in het begin noemde. In de brief van de directeur staat een ander cijfer, in kilogram."
+        },
+        {
+          "answer": "9000",
+          "reply": "$9,000 is het bedrag dat ik in het begin noemde. In de brief van de directeur staat een ander cijfer, in kilogram."
+        },
+        {
+          "answer": "9,000",
+          "reply": "$9,000 is het bedrag dat ik in het begin noemde. In de brief van de directeur staat een ander cijfer, in kilogram."
+        },
+        {
+          "answer": "9000 dollar",
+          "reply": "$9,000 is het bedrag dat ik in het begin noemde. In de brief van de directeur staat een ander cijfer, in kilogram."
+        },
+        {
+          "answer": "9k",
+          "reply": "$9,000 is het bedrag dat ik in het begin noemde. In de brief van de directeur staat een ander cijfer, in kilogram."
+        },
+        {
+          "answer": "$9k",
+          "reply": "$9,000 is het bedrag dat ik in het begin noemde. In de brief van de directeur staat een ander cijfer, in kilogram."
+        },
+        {
+          "answer": "negenduizend",
+          "reply": "$9,000 is het bedrag dat ik in het begin noemde. In de brief van de directeur staat een ander cijfer, in kilogram."
+        },
+        {
+          "answer": "9000 usd",
+          "reply": "$9,000 is het bedrag dat ik in het begin noemde. In de brief van de directeur staat een ander cijfer, in kilogram."
+        }
+      ],
+      "correctReply": "Klopt, 58.920 kg, verdeeld over zes bonnen van 5 tot en met 16 oktober. Dit cijfer zegt dat het graan nooit in het magazijn is aangekomen; het zegt niet wie die zes bonnen heeft ingevoerd.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "De brief staat in Mail, het nieuwste bericht van de molen.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Open de e-mail 'Kennisgeving van tijdelijke schorsing' van directeur Gerald Aldridge en lees het stuk over het inventarisatierapport van 19 oktober.",
+          "appId": "mail",
+          "itemId": "m1"
+        },
+        {
+          "level": 3,
+          "text": "Volgens de e-mail is het daadwerkelijk in het magazijn ontvangen graan achtenvijftigduizend negenhonderdtwintig kilogram minder dan in het weegregister.",
+          "appId": "mail",
+          "itemId": "m1"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "In de brief staat ook dat alle zes bonnen tussen 20:33 en 20:47 uur zijn aangemaakt. Ik weet nog niet wat Nora op het weegstation in dat tijdvak moest doen; ik heb net Notities geopend, maar Nora heeft het dienstrooster alleen gefotografeerd.",
+      "prompt": "Hoe laat begint volgens het dienstrooster van oktober de maaltijdpauze van de middagdienst?",
+      "accepted": [
+        "20:30",
+        "2030",
+        "20.30",
+        "half negen",
+        "half 9",
+        "20:30 - 20:50",
+        "20:30 tot 20:50",
+        "half negen 's avonds",
+        "8:30 PM",
+        "8:30pm",
+        "830pm",
+        "8:30",
+        "830",
+        "8.30 pm",
+        "at 8:30 PM",
+        "8:30 in the evening",
+        "20:30 to 20:50",
+        "8:30 PM to 8:50 PM",
+        "from 8:30 PM",
+        "from 20:30",
+        "half past eight",
+        "half past 8",
+        "half past eight pm",
+        "half past 8 pm",
+        "eight thirty",
+        "eight thirty pm",
+        "8 30 pm",
+        "8.30"
+      ],
+      "nearMisses": [
+        {
+          "answer": "20:50",
+          "reply": "Om 20:50 uur eindigt de maaltijdpauze. Ik vraag naar de begintijd."
+        },
+        {
+          "answer": "20.50",
+          "reply": "Om 20:50 uur eindigt de maaltijdpauze. Ik vraag naar de begintijd."
+        },
+        {
+          "answer": "2050",
+          "reply": "Om 20:50 uur eindigt de maaltijdpauze. Ik vraag naar de begintijd."
+        },
+        {
+          "answer": "20:50",
+          "reply": "Om 20:50 uur eindigt de maaltijdpauze. Ik vraag naar de begintijd."
+        },
+        {
+          "answer": "2050",
+          "reply": "Om 20:50 uur eindigt de maaltijdpauze. Ik vraag naar de begintijd."
+        },
+        {
+          "answer": "8:50",
+          "reply": "Om 20:50 uur eindigt de maaltijdpauze. Ik vraag naar de begintijd."
+        },
+        {
+          "answer": "850",
+          "reply": "Om 20:50 uur eindigt de maaltijdpauze. Ik vraag naar de begintijd."
+        },
+        {
+          "answer": "20.50 uur",
+          "reply": "Om 20:50 uur eindigt de maaltijdpauze. Ik vraag naar de begintijd."
+        },
+        {
+          "answer": "om 20:50",
+          "reply": "Om 20:50 uur eindigt de maaltijdpauze. Ik vraag naar de begintijd."
+        },
+        {
+          "answer": "8:50 's avonds",
+          "reply": "Om 20:50 uur eindigt de maaltijdpauze. Ik vraag naar de begintijd."
+        },
+        {
+          "answer": "tien voor negen",
+          "reply": "Om 20:50 uur eindigt de maaltijdpauze. Ik vraag naar de begintijd."
+        },
+        {
+          "answer": "10 voor 9",
+          "reply": "Om 20:50 uur eindigt de maaltijdpauze. Ik vraag naar de begintijd."
+        },
+        {
+          "answer": "21:00",
+          "reply": "Om 21:00 uur eindigt de middagdienst. De maaltijdpauze staat op de regel eronder."
+        },
+        {
+          "answer": "21 uur",
+          "reply": "Om 21:00 uur eindigt de middagdienst. De maaltijdpauze staat op de regel eronder."
+        },
+        {
+          "answer": "21u",
+          "reply": "Om 21:00 uur eindigt de middagdienst. De maaltijdpauze staat op de regel eronder."
+        },
+        {
+          "answer": "2100",
+          "reply": "Om 21:00 uur eindigt de middagdienst. De maaltijdpauze staat op de regel eronder."
+        },
+        {
+          "answer": "21:00",
+          "reply": "Om 21:00 uur eindigt de middagdienst. De maaltijdpauze staat op de regel eronder."
+        },
+        {
+          "answer": "2100",
+          "reply": "Om 21:00 uur eindigt de middagdienst. De maaltijdpauze staat op de regel eronder."
+        },
+        {
+          "answer": "negen uur 's avonds",
+          "reply": "Om 21:00 uur eindigt de middagdienst. De maaltijdpauze staat op de regel eronder."
+        },
+        {
+          "answer": "9 uur 's avonds",
+          "reply": "Om 21:00 uur eindigt de middagdienst. De maaltijdpauze staat op de regel eronder."
+        },
+        {
+          "answer": "21.00 uur",
+          "reply": "Om 21:00 uur eindigt de middagdienst. De maaltijdpauze staat op de regel eronder."
+        },
+        {
+          "answer": "09:00",
+          "reply": "09:00 uur is de maaltijdpauze van de ochtenddienst, de dienst van Travis. Nora werkt in de middagdienst."
+        },
+        {
+          "answer": "9:00",
+          "reply": "09:00 uur is de maaltijdpauze van de ochtenddienst, de dienst van Travis. Nora werkt in de middagdienst."
+        },
+        {
+          "answer": "9 uur",
+          "reply": "09:00 uur is de maaltijdpauze van de ochtenddienst, de dienst van Travis. Nora werkt in de middagdienst."
+        },
+        {
+          "answer": "0900",
+          "reply": "09:00 uur is de maaltijdpauze van de ochtenddienst, de dienst van Travis. Nora werkt in de middagdienst."
+        },
+        {
+          "answer": "09:00",
+          "reply": "09:00 uur is de maaltijdpauze van de ochtenddienst, de dienst van Travis. Nora werkt in de middagdienst."
+        },
+        {
+          "answer": "9:00",
+          "reply": "09:00 uur is de maaltijdpauze van de ochtenddienst, de dienst van Travis. Nora werkt in de middagdienst."
+        },
+        {
+          "answer": "900",
+          "reply": "09:00 uur is de maaltijdpauze van de ochtenddienst, de dienst van Travis. Nora werkt in de middagdienst."
+        },
+        {
+          "answer": "9 uur 's ochtends",
+          "reply": "09:00 uur is de maaltijdpauze van de ochtenddienst, de dienst van Travis. Nora werkt in de middagdienst."
+        },
+        {
+          "answer": "negen uur 's ochtends",
+          "reply": "09:00 uur is de maaltijdpauze van de ochtenddienst, de dienst van Travis. Nora werkt in de middagdienst."
+        },
+        {
+          "answer": "13:00",
+          "reply": "Om 13:00 uur begint de middagdienst. Ik vraag naar de maaltijdpauze van die dienst."
+        },
+        {
+          "answer": "13 uur",
+          "reply": "Om 13:00 uur begint de middagdienst. Ik vraag naar de maaltijdpauze van die dienst."
+        },
+        {
+          "answer": "13u",
+          "reply": "Om 13:00 uur begint de middagdienst. Ik vraag naar de maaltijdpauze van die dienst."
+        },
+        {
+          "answer": "13:00",
+          "reply": "Om 13:00 uur begint de middagdienst. Ik vraag naar de maaltijdpauze van die dienst."
+        },
+        {
+          "answer": "1300",
+          "reply": "Om 13:00 uur begint de middagdienst. Ik vraag naar de maaltijdpauze van die dienst."
+        },
+        {
+          "answer": "1:00",
+          "reply": "Om 13:00 uur begint de middagdienst. Ik vraag naar de maaltijdpauze van die dienst."
+        },
+        {
+          "answer": "een uur 's middags",
+          "reply": "Om 13:00 uur begint de middagdienst. Ik vraag naar de maaltijdpauze van die dienst."
+        },
+        {
+          "answer": "1 uur 's middags",
+          "reply": "Om 13:00 uur begint de middagdienst. Ik vraag naar de maaltijdpauze van die dienst."
+        }
+      ],
+      "correctReply": "Klopt, de maaltijdpauze van de middagdienst loopt van 20:30 tot 20:50 uur, en op het rooster staat dat de weegschaal in die tijd op stand-by blijft: niet uitgezet, niet uitgelogd. Maar een dienstrooster is maar papier: het bewijst niet dat Nora die twintig minuten echt het weeghokje uit was.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p05",
+            "label": "Foto: notitieboekpagina 12 oktober"
+          },
+          {
+            "id": "photos.p06",
+            "label": "Foto: scherm weegschaal 12 oktober"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Het dienstrooster staat niet in Notities. Kijk in Foto's, tussen de opnames van eind september.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de foto van het 'Dienstrooster oktober 2026' op het groene prikbord en lees de regel 'Maaltijdpauze middagdienst'.",
+          "appId": "photos",
+          "itemId": "p04"
+        },
+        {
+          "level": 3,
+          "text": "De regel 'Maaltijdpauze middagdienst' noemt twee tijden; de eerste is half negen 's avonds.",
+          "appId": "photos",
+          "itemId": "p04"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "context": "De notitie 'Telling vrachtwagens' laat zien dat Nora vanaf de avond van 12 oktober zelf vrachtwagens telde in een notitieboekje, omdat de machine meer weegbonnen meldde dan er vrachtwagens waren. Ik heb net de twee foto's geopend die ze die avond maakte: de pagina uit het notitieboekje en het scherm van de weegmachine.",
+      "prompt": "Vergelijk de twee foto's van 12 oktober: welk bonnummer staat wel op de weegmachine maar niet in het notitieboekje?",
+      "accepted": [
+        "4215",
+        "bon 4215",
+        "weegbon 4215",
+        "bonnummer 4215",
+        "nummer 4215",
+        "nr 4215",
+        "#4215",
+        "bon 4215 om 20:47",
+        "slip 4215",
+        "slip no 4215",
+        "slip no. 4215",
+        "slip number 4215",
+        "no 4215",
+        "number 4215",
+        "4,215",
+        "weigh slip 4215",
+        "ticket 4215",
+        "slip4215",
+        "slip 4215 at 8:47 PM",
+        "4215 at 8:47 PM",
+        "four two one five",
+        "forty-two fifteen",
+        "forty two fifteen",
+        "the slip 4215",
+        "slip #4215"
+      ],
+      "nearMisses": [
+        {
+          "answer": "4210",
+          "reply": "Bon 4210 heeft hetzelfde kenteken, maar die staat om 18:58 in het notitieboekje. Zoek de regel die het notitieboekje niet heeft."
+        },
+        {
+          "answer": "bon 4210",
+          "reply": "Bon 4210 heeft hetzelfde kenteken, maar die staat om 18:58 in het notitieboekje. Zoek de regel die het notitieboekje niet heeft."
+        },
+        {
+          "answer": "bon nr 4210",
+          "reply": "Bon 4210 heeft hetzelfde kenteken, maar die staat om 18:58 in het notitieboekje. Zoek de regel die het notitieboekje niet heeft."
+        },
+        {
+          "answer": "bonnummer 4210",
+          "reply": "Bon 4210 heeft hetzelfde kenteken, maar die staat om 18:58 in het notitieboekje. Zoek de regel die het notitieboekje niet heeft."
+        },
+        {
+          "answer": "nr 4210",
+          "reply": "Bon 4210 heeft hetzelfde kenteken, maar die staat om 18:58 in het notitieboekje. Zoek de regel die het notitieboekje niet heeft."
+        },
+        {
+          "answer": "nummer 4210",
+          "reply": "Bon 4210 heeft hetzelfde kenteken, maar die staat om 18:58 in het notitieboekje. Zoek de regel die het notitieboekje niet heeft."
+        },
+        {
+          "answer": "4216",
+          "reply": "Bon 4216 staat in het notitieboekje, direct na de regel over de maaltijdpauze. Kijk naar de regel net daarvoor op het scherm."
+        },
+        {
+          "answer": "bon 4216",
+          "reply": "Bon 4216 staat in het notitieboekje, direct na de regel over de maaltijdpauze. Kijk naar de regel net daarvoor op het scherm."
+        },
+        {
+          "answer": "bon nr 4216",
+          "reply": "Bon 4216 staat in het notitieboekje, direct na de regel over de maaltijdpauze. Kijk naar de regel net daarvoor op het scherm."
+        },
+        {
+          "answer": "bonnummer 4216",
+          "reply": "Bon 4216 staat in het notitieboekje, direct na de regel over de maaltijdpauze. Kijk naar de regel net daarvoor op het scherm."
+        },
+        {
+          "answer": "nr 4216",
+          "reply": "Bon 4216 staat in het notitieboekje, direct na de regel over de maaltijdpauze. Kijk naar de regel net daarvoor op het scherm."
+        },
+        {
+          "answer": "nummer 4216",
+          "reply": "Bon 4216 staat in het notitieboekje, direct na de regel over de maaltijdpauze. Kijk naar de regel net daarvoor op het scherm."
+        },
+        {
+          "answer": "4214",
+          "reply": "Bon 4214 staat om 20:11 in het notitieboekje. De regel die ik zoek zit tussen 4214 en 4216."
+        },
+        {
+          "answer": "bon 4214",
+          "reply": "Bon 4214 staat om 20:11 in het notitieboekje. De regel die ik zoek zit tussen 4214 en 4216."
+        },
+        {
+          "answer": "bon nr 4214",
+          "reply": "Bon 4214 staat om 20:11 in het notitieboekje. De regel die ik zoek zit tussen 4214 en 4216."
+        },
+        {
+          "answer": "bonnummer 4214",
+          "reply": "Bon 4214 staat om 20:11 in het notitieboekje. De regel die ik zoek zit tussen 4214 en 4216."
+        },
+        {
+          "answer": "nr 4214",
+          "reply": "Bon 4214 staat om 20:11 in het notitieboekje. De regel die ik zoek zit tussen 4214 en 4216."
+        },
+        {
+          "answer": "nummer 4214",
+          "reply": "Bon 4214 staat om 20:11 in het notitieboekje. De regel die ik zoek zit tussen 4214 en 4216."
+        },
+        {
+          "answer": "3RPT 208",
+          "reply": "Dat is het kenteken op de bon. Ik zoek het bonnummer, de eerste kolom op het scherm."
+        },
+        {
+          "answer": "3RPT208",
+          "reply": "Dat is het kenteken op de bon. Ik zoek het bonnummer, de eerste kolom op het scherm."
+        },
+        {
+          "answer": "3RPT-208",
+          "reply": "Dat is het kenteken op de bon. Ik zoek het bonnummer, de eerste kolom op het scherm."
+        },
+        {
+          "answer": "3rpt",
+          "reply": "Dat is het kenteken op de bon. Ik zoek het bonnummer, de eerste kolom op het scherm."
+        },
+        {
+          "answer": "vrachtwagen 3RPT 208",
+          "reply": "Dat is het kenteken op de bon. Ik zoek het bonnummer, de eerste kolom op het scherm."
+        },
+        {
+          "answer": "kenteken 3RPT 208",
+          "reply": "Dat is het kenteken op de bon. Ik zoek het bonnummer, de eerste kolom op het scherm."
+        },
+        {
+          "answer": "208",
+          "reply": "Dat is het kenteken op de bon. Ik zoek het bonnummer, de eerste kolom op het scherm."
+        },
+        {
+          "answer": "20:47",
+          "reply": "Dat is het tijdstip waarop de bon is geprint. Ik zoek het bonnummer, de eerste kolom op het scherm."
+        },
+        {
+          "answer": "20.47",
+          "reply": "Dat is het tijdstip waarop de bon is geprint. Ik zoek het bonnummer, de eerste kolom op het scherm."
+        },
+        {
+          "answer": "2047",
+          "reply": "Dat is het tijdstip waarop de bon is geprint. Ik zoek het bonnummer, de eerste kolom op het scherm."
+        },
+        {
+          "answer": "20:47",
+          "reply": "Dat is het tijdstip waarop de bon is geprint. Ik zoek het bonnummer, de eerste kolom op het scherm."
+        },
+        {
+          "answer": "2047",
+          "reply": "Dat is het tijdstip waarop de bon is geprint. Ik zoek het bonnummer, de eerste kolom op het scherm."
+        },
+        {
+          "answer": "8:47",
+          "reply": "Dat is het tijdstip waarop de bon is geprint. Ik zoek het bonnummer, de eerste kolom op het scherm."
+        },
+        {
+          "answer": "847",
+          "reply": "Dat is het tijdstip waarop de bon is geprint. Ik zoek het bonnummer, de eerste kolom op het scherm."
+        },
+        {
+          "answer": "20.47 uur",
+          "reply": "Dat is het tijdstip waarop de bon is geprint. Ik zoek het bonnummer, de eerste kolom op het scherm."
+        },
+        {
+          "answer": "om 20:47",
+          "reply": "Dat is het tijdstip waarop de bon is geprint. Ik zoek het bonnummer, de eerste kolom op het scherm."
+        },
+        {
+          "answer": "8:47 's avonds",
+          "reply": "Dat is het tijdstip waarop de bon is geprint. Ik zoek het bonnummer, de eerste kolom op het scherm."
+        },
+        {
+          "answer": "847",
+          "reply": "Dat is het tijdstip waarop de bon is geprint. Ik zoek het bonnummer, de eerste kolom op het scherm."
+        },
+        {
+          "answer": "10",
+          "reply": "Dat is een aantal. Ik zoek het nummer dat op de overtollige bon zelf staat."
+        },
+        {
+          "answer": "10 bonnen",
+          "reply": "Dat is een aantal. Ik zoek het nummer dat op de overtollige bon zelf staat."
+        },
+        {
+          "answer": "tien",
+          "reply": "Dat is een aantal. Ik zoek het nummer dat op de overtollige bon zelf staat."
+        },
+        {
+          "answer": "tien bonnen",
+          "reply": "Dat is een aantal. Ik zoek het nummer dat op de overtollige bon zelf staat."
+        },
+        {
+          "answer": "9",
+          "reply": "Dat is een aantal. Ik zoek het nummer dat op de overtollige bon zelf staat."
+        },
+        {
+          "answer": "9 vrachtwagens",
+          "reply": "Dat is een aantal. Ik zoek het nummer dat op de overtollige bon zelf staat."
+        },
+        {
+          "answer": "negen",
+          "reply": "Dat is een aantal. Ik zoek het nummer dat op de overtollige bon zelf staat."
+        },
+        {
+          "answer": "negen vrachtwagens",
+          "reply": "Dat is een aantal. Ik zoek het nummer dat op de overtollige bon zelf staat."
+        },
+        {
+          "answer": "1",
+          "reply": "Dat is een aantal. Ik zoek het nummer dat op de overtollige bon zelf staat."
+        },
+        {
+          "answer": "1 bon",
+          "reply": "Dat is een aantal. Ik zoek het nummer dat op de overtollige bon zelf staat."
+        },
+        {
+          "answer": "één bon",
+          "reply": "Dat is een aantal. Ik zoek het nummer dat op de overtollige bon zelf staat."
+        },
+        {
+          "answer": "één",
+          "reply": "Dat is een aantal. Ik zoek het nummer dat op de overtollige bon zelf staat."
+        }
+      ],
+      "correctReply": "Klopt, bon 4215: geprint om 20:47, vrachtwagen 3RPT 208, klant vermeld als Cross Canal Coop. Een overtollige bon laat zien dat er een bon is aangemaakt terwijl het notitieboekje geen vrachtwagen zag; hij laat niet zien wie hem heeft aangemaakt.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Er staan twee nieuwe foto's in Foto's, allebei gemaakt op de avond van 12 oktober. De ene is handschrift, de andere een scherm.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de schermfoto 'WeighMaster 5 – Weigh Slip List', loop de kolom 'Slip No.' vanaf 4207 naar beneden door en noteer welk nummer niet op de pagina uit het notitieboekje staat.",
+          "appId": "photos",
+          "itemId": "p06"
+        },
+        {
+          "level": 3,
+          "text": "Het notitieboekje springt van 4214 naar 4216, met de woorden 'maaltijdpauze dienst' ertussen. Op het scherm staat tussen die twee nummers nog één regel, om 20:47.",
+          "appId": "photos",
+          "itemId": "p06"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "De vrachtwagen 3RPT 208 op bon 4215 komt ook voor op bon 4210 om 18:58, maar onder een andere klantnaam. Nu die $9,000; ik heb Bank geopend.",
+      "prompt": "Op welke naam staat de rekening waar de $9,000 van 17 oktober vandaan kwam?",
+      "accepted": [
+        "Cross Canal Trading",
+        "Cross Canal",
+        "crosscanal trading",
+        "Cross Canal Trading eenmanszaak",
+        "rekening Cross Canal Trading",
+        "Cross Canal Trading Co",
+        "afzender Cross Canal Trading",
+        "Cross Canal Tradin",
+        "crosscanal",
+        "cross canal trading sole proprietorship",
+        "Cross Canal Trading (a sole proprietorship)",
+        "the Cross Canal Trading account",
+        "account Cross Canal Trading",
+        "Cross Canal Trading account",
+        "Cross Canal Trading business",
+        "sender Cross Canal Trading",
+        "name Cross Canal Trading",
+        "Cross Canal Trading, a sole proprietorship"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Roy Pruitt",
+          "reply": "Dhr. Pruitt heeft wel geld gestuurd, maar dat was $400 op 3 oktober. Ik vraag naar de $9,000 van 17 oktober."
+        },
+        {
+          "answer": "Pruitt",
+          "reply": "Dhr. Pruitt heeft wel geld gestuurd, maar dat was $400 op 3 oktober. Ik vraag naar de $9,000 van 17 oktober."
+        },
+        {
+          "answer": "Dhr. Pruitt",
+          "reply": "Dhr. Pruitt heeft wel geld gestuurd, maar dat was $400 op 3 oktober. Ik vraag naar de $9,000 van 17 oktober."
+        },
+        {
+          "answer": "meneer Pruitt",
+          "reply": "Dhr. Pruitt heeft wel geld gestuurd, maar dat was $400 op 3 oktober. Ik vraag naar de $9,000 van 17 oktober."
+        },
+        {
+          "answer": "Roy",
+          "reply": "Dhr. Pruitt heeft wel geld gestuurd, maar dat was $400 op 3 oktober. Ik vraag naar de $9,000 van 17 oktober."
+        },
+        {
+          "answer": "ROY PRUITT",
+          "reply": "Dhr. Pruitt heeft wel geld gestuurd, maar dat was $400 op 3 oktober. Ik vraag naar de $9,000 van 17 oktober."
+        },
+        {
+          "answer": "Dhr. Roy Pruitt",
+          "reply": "Dhr. Pruitt heeft wel geld gestuurd, maar dat was $400 op 3 oktober. Ik vraag naar de $9,000 van 17 oktober."
+        },
+        {
+          "answer": "Redmill Grain Co",
+          "reply": "Het geld van de maalderij zijn de twee salarisbetalingen op de 5e. De $9,000 komt van een andere afzender."
+        },
+        {
+          "answer": "Redmill Grain Co.",
+          "reply": "Het geld van de maalderij zijn de twee salarisbetalingen op de 5e. De $9,000 komt van een andere afzender."
+        },
+        {
+          "answer": "REDMILL GRAIN CO",
+          "reply": "Het geld van de maalderij zijn de twee salarisbetalingen op de 5e. De $9,000 komt van een andere afzender."
+        },
+        {
+          "answer": "Redmill Grain",
+          "reply": "Het geld van de maalderij zijn de twee salarisbetalingen op de 5e. De $9,000 komt van een andere afzender."
+        },
+        {
+          "answer": "de maalderij",
+          "reply": "Het geld van de maalderij zijn de twee salarisbetalingen op de 5e. De $9,000 komt van een andere afzender."
+        },
+        {
+          "answer": "het bedrijf",
+          "reply": "Het geld van de maalderij zijn de twee salarisbetalingen op de 5e. De $9,000 komt van een andere afzender."
+        },
+        {
+          "answer": "de fabriek",
+          "reply": "Het geld van de maalderij zijn de twee salarisbetalingen op de 5e. De $9,000 komt van een andere afzender."
+        },
+        {
+          "answer": "de maalderij zelf",
+          "reply": "Het geld van de maalderij zijn de twee salarisbetalingen op de 5e. De $9,000 komt van een andere afzender."
+        },
+        {
+          "answer": "salaris",
+          "reply": "Het geld van de maalderij zijn de twee salarisbetalingen op de 5e. De $9,000 komt van een andere afzender."
+        },
+        {
+          "answer": "loonadministratie",
+          "reply": "Het geld van de maalderij zijn de twee salarisbetalingen op de 5e. De $9,000 komt van een andere afzender."
+        },
+        {
+          "answer": "Redmill Grain maalderij",
+          "reply": "Het geld van de maalderij zijn de twee salarisbetalingen op de 5e. De $9,000 komt van een andere afzender."
+        },
+        {
+          "answer": "Victor Shaw",
+          "reply": "Die naam staat bij een betaling die Nora in september zelf heeft verstuurd. Ik vraag wie de $9,000 heeft gestuurd."
+        },
+        {
+          "answer": "Victor",
+          "reply": "Die naam staat bij een betaling die Nora in september zelf heeft verstuurd. Ik vraag wie de $9,000 heeft gestuurd."
+        },
+        {
+          "answer": "Shaw",
+          "reply": "Die naam staat bij een betaling die Nora in september zelf heeft verstuurd. Ik vraag wie de $9,000 heeft gestuurd."
+        },
+        {
+          "answer": "Dhr. Shaw",
+          "reply": "Die naam staat bij een betaling die Nora in september zelf heeft verstuurd. Ik vraag wie de $9,000 heeft gestuurd."
+        },
+        {
+          "answer": "VICTOR SHAW",
+          "reply": "Die naam staat bij een betaling die Nora in september zelf heeft verstuurd. Ik vraag wie de $9,000 heeft gestuurd."
+        },
+        {
+          "answer": "Dhr. Victor Shaw",
+          "reply": "Die naam staat bij een betaling die Nora in september zelf heeft verstuurd. Ik vraag wie de $9,000 heeft gestuurd."
+        },
+        {
+          "answer": "Walter Crane",
+          "reply": "Dhr. Crane heeft Nora alleen de $600 terugbetaald die hij had geleend. De $9,000 staat op 17 oktober."
+        },
+        {
+          "answer": "Crane",
+          "reply": "Dhr. Crane heeft Nora alleen de $600 terugbetaald die hij had geleend. De $9,000 staat op 17 oktober."
+        },
+        {
+          "answer": "Dhr. Crane",
+          "reply": "Dhr. Crane heeft Nora alleen de $600 terugbetaald die hij had geleend. De $9,000 staat op 17 oktober."
+        },
+        {
+          "answer": "Walter",
+          "reply": "Dhr. Crane heeft Nora alleen de $600 terugbetaald die hij had geleend. De $9,000 staat op 17 oktober."
+        },
+        {
+          "answer": "WALTER CRANE",
+          "reply": "Dhr. Crane heeft Nora alleen de $600 terugbetaald die hij had geleend. De $9,000 staat op 17 oktober."
+        },
+        {
+          "answer": "meneer Crane",
+          "reply": "Dhr. Crane heeft Nora alleen de $600 terugbetaald die hij had geleend. De $9,000 staat op 17 oktober."
+        }
+      ],
+      "correctReply": "Klopt, Cross Canal Trading (een eenmanszaak), met dezelfde twee woorden Cross Canal als de klant op bon 4215. Op dezelfde dag, 17 oktober, toont het afschrift een geweigerde opdracht om $9,000 terug te maken naar diezelfde rekening; geld op Nora's rekening bewijst niet dat ze er vooraf van wist.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Bank is net geopend. Zoek de grootste inkomende transactie in oktober.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "Op het afschrift staat bij de regel van 17 oktober +$9,000; lees het veld met de naam van de afzender.",
+          "appId": "bank",
+          "itemId": "t15"
+        },
+        {
+          "level": 3,
+          "text": "De naam van de afzender begint met dezelfde twee woorden, die een kanaal noemen, als de klant op bon 4215.",
+          "appId": "bank",
+          "itemId": "t15"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "In Berichten zegt stationschef Walter Crane tegen Nora dat ze haar privénotitieboekje moet laten varen en moet ophouden de bewakers vragen te stellen. Op de middag van 13 oktober zette Nora een opname aan terwijl ze met hem praatte; ik heb Dictafoon geopend.",
+      "prompt": "Na hoe laat zijn binnenkomende vrachtwagens volgens Dhr. Crane in die opname zijn eigen zaak?",
+      "accepted": [
+        "21:00",
+        "21 uur",
+        "2100",
+        "21",
+        "9 uur 's avonds",
+        "negen uur 's avonds",
+        "na 21:00",
+        "na negen uur",
+        "9 pm",
+        "9pm",
+        "9:00 pm",
+        "900pm",
+        "9",
+        "9:00",
+        "9 in the evening",
+        "9 o'clock",
+        "9 oclock",
+        "nine",
+        "nine pm",
+        "nine in the evening",
+        "nine o'clock",
+        "nine oclock",
+        "after 9",
+        "after 9 pm",
+        "after 9pm",
+        "after nine",
+        "after nine pm",
+        "after nine in the evening",
+        "after 21:00",
+        "after 9:00 pm",
+        "after 9 in the evening",
+        "9 pm onwards",
+        "9 pm and later",
+        "after nine o'clock"
+      ],
+      "nearMisses": [
+        {
+          "answer": "20:30",
+          "reply": "Dat is de tijd van de maaltijdpauze op het dienstrooster. Ik vraag naar de tijd die Dhr. Crane zelf noemt in de opname."
+        },
+        {
+          "answer": "20.30",
+          "reply": "Dat is de tijd van de maaltijdpauze op het dienstrooster. Ik vraag naar de tijd die Dhr. Crane zelf noemt in de opname."
+        },
+        {
+          "answer": "2030",
+          "reply": "Dat is de tijd van de maaltijdpauze op het dienstrooster. Ik vraag naar de tijd die Dhr. Crane zelf noemt in de opname."
+        },
+        {
+          "answer": "20:30",
+          "reply": "Dat is de tijd van de maaltijdpauze op het dienstrooster. Ik vraag naar de tijd die Dhr. Crane zelf noemt in de opname."
+        },
+        {
+          "answer": "2030",
+          "reply": "Dat is de tijd van de maaltijdpauze op het dienstrooster. Ik vraag naar de tijd die Dhr. Crane zelf noemt in de opname."
+        },
+        {
+          "answer": "8:30",
+          "reply": "Dat is de tijd van de maaltijdpauze op het dienstrooster. Ik vraag naar de tijd die Dhr. Crane zelf noemt in de opname."
+        },
+        {
+          "answer": "830",
+          "reply": "Dat is de tijd van de maaltijdpauze op het dienstrooster. Ik vraag naar de tijd die Dhr. Crane zelf noemt in de opname."
+        },
+        {
+          "answer": "20.30 uur",
+          "reply": "Dat is de tijd van de maaltijdpauze op het dienstrooster. Ik vraag naar de tijd die Dhr. Crane zelf noemt in de opname."
+        },
+        {
+          "answer": "om 20:30",
+          "reply": "Dat is de tijd van de maaltijdpauze op het dienstrooster. Ik vraag naar de tijd die Dhr. Crane zelf noemt in de opname."
+        },
+        {
+          "answer": "half negen 's avonds",
+          "reply": "Dat is de tijd van de maaltijdpauze op het dienstrooster. Ik vraag naar de tijd die Dhr. Crane zelf noemt in de opname."
+        },
+        {
+          "answer": "half negen",
+          "reply": "Dat is de tijd van de maaltijdpauze op het dienstrooster. Ik vraag naar de tijd die Dhr. Crane zelf noemt in de opname."
+        },
+        {
+          "answer": "half 9",
+          "reply": "Dat is de tijd van de maaltijdpauze op het dienstrooster. Ik vraag naar de tijd die Dhr. Crane zelf noemt in de opname."
+        },
+        {
+          "answer": "8.30",
+          "reply": "Dat is de tijd van de maaltijdpauze op het dienstrooster. Ik vraag naar de tijd die Dhr. Crane zelf noemt in de opname."
+        },
+        {
+          "answer": "20 uur",
+          "reply": "Luister nog eens naar de vierde regel van de opname; Dhr. Crane noemt een later uur dan dat."
+        },
+        {
+          "answer": "20u",
+          "reply": "Luister nog eens naar de vierde regel van de opname; Dhr. Crane noemt een later uur dan dat."
+        },
+        {
+          "answer": "20:00",
+          "reply": "Luister nog eens naar de vierde regel van de opname; Dhr. Crane noemt een later uur dan dat."
+        },
+        {
+          "answer": "20.00",
+          "reply": "Luister nog eens naar de vierde regel van de opname; Dhr. Crane noemt een later uur dan dat."
+        },
+        {
+          "answer": "2000",
+          "reply": "Luister nog eens naar de vierde regel van de opname; Dhr. Crane noemt een later uur dan dat."
+        },
+        {
+          "answer": "20:00",
+          "reply": "Luister nog eens naar de vierde regel van de opname; Dhr. Crane noemt een later uur dan dat."
+        },
+        {
+          "answer": "2000",
+          "reply": "Luister nog eens naar de vierde regel van de opname; Dhr. Crane noemt een later uur dan dat."
+        },
+        {
+          "answer": "8 uur 's avonds",
+          "reply": "Luister nog eens naar de vierde regel van de opname; Dhr. Crane noemt een later uur dan dat."
+        },
+        {
+          "answer": "acht uur 's avonds",
+          "reply": "Luister nog eens naar de vierde regel van de opname; Dhr. Crane noemt een later uur dan dat."
+        },
+        {
+          "answer": "acht",
+          "reply": "Luister nog eens naar de vierde regel van de opname; Dhr. Crane noemt een later uur dan dat."
+        },
+        {
+          "answer": "8",
+          "reply": "Luister nog eens naar de vierde regel van de opname; Dhr. Crane noemt een later uur dan dat."
+        },
+        {
+          "answer": "8 uur",
+          "reply": "Luister nog eens naar de vierde regel van de opname; Dhr. Crane noemt een later uur dan dat."
+        },
+        {
+          "answer": "8u",
+          "reply": "Luister nog eens naar de vierde regel van de opname; Dhr. Crane noemt een later uur dan dat."
+        },
+        {
+          "answer": "acht uur",
+          "reply": "Luister nog eens naar de vierde regel van de opname; Dhr. Crane noemt een later uur dan dat."
+        },
+        {
+          "answer": "13 oktober",
+          "reply": "Dat is de datum en tijd van de opname. Ik vraag naar de tijd die Dhr. Crane in zijn woorden noemt."
+        },
+        {
+          "answer": "13 okt",
+          "reply": "Dat is de datum en tijd van de opname. Ik vraag naar de tijd die Dhr. Crane in zijn woorden noemt."
+        },
+        {
+          "answer": "10/13",
+          "reply": "Dat is de datum en tijd van de opname. Ik vraag naar de tijd die Dhr. Crane in zijn woorden noemt."
+        },
+        {
+          "answer": "10-13",
+          "reply": "Dat is de datum en tijd van de opname. Ik vraag naar de tijd die Dhr. Crane in zijn woorden noemt."
+        },
+        {
+          "answer": "13-10",
+          "reply": "Dat is de datum en tijd van de opname. Ik vraag naar de tijd die Dhr. Crane in zijn woorden noemt."
+        },
+        {
+          "answer": "17:45",
+          "reply": "Dat is de datum en tijd van de opname. Ik vraag naar de tijd die Dhr. Crane in zijn woorden noemt."
+        },
+        {
+          "answer": "17.45",
+          "reply": "Dat is de datum en tijd van de opname. Ik vraag naar de tijd die Dhr. Crane in zijn woorden noemt."
+        },
+        {
+          "answer": "1745",
+          "reply": "Dat is de datum en tijd van de opname. Ik vraag naar de tijd die Dhr. Crane in zijn woorden noemt."
+        },
+        {
+          "answer": "17:45",
+          "reply": "Dat is de datum en tijd van de opname. Ik vraag naar de tijd die Dhr. Crane in zijn woorden noemt."
+        },
+        {
+          "answer": "1745",
+          "reply": "Dat is de datum en tijd van de opname. Ik vraag naar de tijd die Dhr. Crane in zijn woorden noemt."
+        },
+        {
+          "answer": "5:45",
+          "reply": "Dat is de datum en tijd van de opname. Ik vraag naar de tijd die Dhr. Crane in zijn woorden noemt."
+        },
+        {
+          "answer": "545",
+          "reply": "Dat is de datum en tijd van de opname. Ik vraag naar de tijd die Dhr. Crane in zijn woorden noemt."
+        },
+        {
+          "answer": "17.45 uur",
+          "reply": "Dat is de datum en tijd van de opname. Ik vraag naar de tijd die Dhr. Crane in zijn woorden noemt."
+        },
+        {
+          "answer": "om 17:45",
+          "reply": "Dat is de datum en tijd van de opname. Ik vraag naar de tijd die Dhr. Crane in zijn woorden noemt."
+        },
+        {
+          "answer": "kwart voor zes 's avonds",
+          "reply": "Dat is de datum en tijd van de opname. Ik vraag naar de tijd die Dhr. Crane in zijn woorden noemt."
+        }
+      ],
+      "correctReply": "Klopt, Dhr. Crane zegt dat vrachtwagens die na 21:00 binnenkomen zijn zaak zijn, en zegt tegen Nora dat ze er niet mee naar het kantoor van de directeur moet stappen. Die zin laat zien dat Dhr. Crane iets heeft wat hij niet op band wil hebben; wát dat is, laat hij niet zien.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p10",
+            "label": "Foto: weegbon van 16 oktober"
+          },
+          {
+            "id": "photos.p11",
+            "label": "Foto: dienstdiner 16 oktober"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Dictafoon is net geopend. Zoek de opname van 13 oktober waarin twee mensen praten.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Luister naar 'Gesprek met Dhr. Crane' en let op de tweede regel van de man, die begint met 'Vrachtwagens die na…'.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "De man zegt: vrachtwagens die na negen uur 's avonds binnenkomen zijn mijn zaak.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "De laatste overschotbon is op 16 oktober aangemaakt. Nora hield de archiefkopie van die bon en fotografeerde hem; diezelfde avond maakte ze ook een foto in de kantine. Ik heb ze allebei net geopend.",
+      "prompt": "Hoe laat registreert de weegbon van 16 oktober op naam van Nora weging 1?",
+      "accepted": [
+        "20:41",
+        "20.41",
+        "2041",
+        "20.41 uur",
+        "8:41",
+        "841",
+        "acht uur eenenveertig",
+        "twintig uur eenenveertig",
+        "8:41 PM",
+        "8:41pm",
+        "841pm",
+        "8.41 pm",
+        "at 8:41 PM",
+        "8:41 in the evening",
+        "twenty forty-one",
+        "eight forty-one",
+        "eight forty one",
+        "eight forty-one pm",
+        "eight forty one pm",
+        "8 41 pm",
+        "41 past 8 pm",
+        "8:41 PM on October 16",
+        "20:41 on October 16",
+        "8:41 p.m."
+      ],
+      "nearMisses": [
+        {
+          "answer": "20:43",
+          "reply": "20:43 is weging 2, met de vrachtwagen leeg. Ik vraag naar weging 1."
+        },
+        {
+          "answer": "20.43",
+          "reply": "20:43 is weging 2, met de vrachtwagen leeg. Ik vraag naar weging 1."
+        },
+        {
+          "answer": "2043",
+          "reply": "20:43 is weging 2, met de vrachtwagen leeg. Ik vraag naar weging 1."
+        },
+        {
+          "answer": "20:43",
+          "reply": "20:43 is weging 2, met de vrachtwagen leeg. Ik vraag naar weging 1."
+        },
+        {
+          "answer": "2043",
+          "reply": "20:43 is weging 2, met de vrachtwagen leeg. Ik vraag naar weging 1."
+        },
+        {
+          "answer": "8:43",
+          "reply": "20:43 is weging 2, met de vrachtwagen leeg. Ik vraag naar weging 1."
+        },
+        {
+          "answer": "843",
+          "reply": "20:43 is weging 2, met de vrachtwagen leeg. Ik vraag naar weging 1."
+        },
+        {
+          "answer": "20.43 uur",
+          "reply": "20:43 is weging 2, met de vrachtwagen leeg. Ik vraag naar weging 1."
+        },
+        {
+          "answer": "om 20:43",
+          "reply": "20:43 is weging 2, met de vrachtwagen leeg. Ik vraag naar weging 1."
+        },
+        {
+          "answer": "8:43 's avonds",
+          "reply": "20:43 is weging 2, met de vrachtwagen leeg. Ik vraag naar weging 1."
+        },
+        {
+          "answer": "843",
+          "reply": "20:43 is weging 2, met de vrachtwagen leeg. Ik vraag naar weging 1."
+        },
+        {
+          "answer": "20:38",
+          "reply": "20:38 is het tijdstip waarop de kantinefoto is gemaakt. Ik vraag naar de printtijd op de weegbon."
+        },
+        {
+          "answer": "20.38",
+          "reply": "20:38 is het tijdstip waarop de kantinefoto is gemaakt. Ik vraag naar de printtijd op de weegbon."
+        },
+        {
+          "answer": "2038",
+          "reply": "20:38 is het tijdstip waarop de kantinefoto is gemaakt. Ik vraag naar de printtijd op de weegbon."
+        },
+        {
+          "answer": "20:38",
+          "reply": "20:38 is het tijdstip waarop de kantinefoto is gemaakt. Ik vraag naar de printtijd op de weegbon."
+        },
+        {
+          "answer": "2038",
+          "reply": "20:38 is het tijdstip waarop de kantinefoto is gemaakt. Ik vraag naar de printtijd op de weegbon."
+        },
+        {
+          "answer": "8:38",
+          "reply": "20:38 is het tijdstip waarop de kantinefoto is gemaakt. Ik vraag naar de printtijd op de weegbon."
+        },
+        {
+          "answer": "838",
+          "reply": "20:38 is het tijdstip waarop de kantinefoto is gemaakt. Ik vraag naar de printtijd op de weegbon."
+        },
+        {
+          "answer": "20.38 uur",
+          "reply": "20:38 is het tijdstip waarop de kantinefoto is gemaakt. Ik vraag naar de printtijd op de weegbon."
+        },
+        {
+          "answer": "om 20:38",
+          "reply": "20:38 is het tijdstip waarop de kantinefoto is gemaakt. Ik vraag naar de printtijd op de weegbon."
+        },
+        {
+          "answer": "8:38 's avonds",
+          "reply": "20:38 is het tijdstip waarop de kantinefoto is gemaakt. Ik vraag naar de printtijd op de weegbon."
+        },
+        {
+          "answer": "838",
+          "reply": "20:38 is het tijdstip waarop de kantinefoto is gemaakt. Ik vraag naar de printtijd op de weegbon."
+        },
+        {
+          "answer": "20:47",
+          "reply": "20:47 is bon 4215 van 12 oktober. Ik vraag naar de bon van 16 oktober."
+        },
+        {
+          "answer": "20.47",
+          "reply": "20:47 is bon 4215 van 12 oktober. Ik vraag naar de bon van 16 oktober."
+        },
+        {
+          "answer": "2047",
+          "reply": "20:47 is bon 4215 van 12 oktober. Ik vraag naar de bon van 16 oktober."
+        },
+        {
+          "answer": "20:47",
+          "reply": "20:47 is bon 4215 van 12 oktober. Ik vraag naar de bon van 16 oktober."
+        },
+        {
+          "answer": "2047",
+          "reply": "20:47 is bon 4215 van 12 oktober. Ik vraag naar de bon van 16 oktober."
+        },
+        {
+          "answer": "8:47",
+          "reply": "20:47 is bon 4215 van 12 oktober. Ik vraag naar de bon van 16 oktober."
+        },
+        {
+          "answer": "847",
+          "reply": "20:47 is bon 4215 van 12 oktober. Ik vraag naar de bon van 16 oktober."
+        },
+        {
+          "answer": "20.47 uur",
+          "reply": "20:47 is bon 4215 van 12 oktober. Ik vraag naar de bon van 16 oktober."
+        },
+        {
+          "answer": "om 20:47",
+          "reply": "20:47 is bon 4215 van 12 oktober. Ik vraag naar de bon van 16 oktober."
+        },
+        {
+          "answer": "8:47 's avonds",
+          "reply": "20:47 is bon 4215 van 12 oktober. Ik vraag naar de bon van 16 oktober."
+        },
+        {
+          "answer": "847",
+          "reply": "20:47 is bon 4215 van 12 oktober. Ik vraag naar de bon van 16 oktober."
+        },
+        {
+          "answer": "4367",
+          "reply": "Dat is een ander getal op dezelfde bon. Ik heb de printtijd nodig rechts van de regel 'Weging 1'."
+        },
+        {
+          "answer": "bon 4367",
+          "reply": "Dat is een ander getal op dezelfde bon. Ik heb de printtijd nodig rechts van de regel 'Weging 1'."
+        },
+        {
+          "answer": "bon nr 4367",
+          "reply": "Dat is een ander getal op dezelfde bon. Ik heb de printtijd nodig rechts van de regel 'Weging 1'."
+        },
+        {
+          "answer": "bonnummer 4367",
+          "reply": "Dat is een ander getal op dezelfde bon. Ik heb de printtijd nodig rechts van de regel 'Weging 1'."
+        },
+        {
+          "answer": "nr 4367",
+          "reply": "Dat is een ander getal op dezelfde bon. Ik heb de printtijd nodig rechts van de regel 'Weging 1'."
+        },
+        {
+          "answer": "14,620",
+          "reply": "Dat is een ander getal op dezelfde bon. Ik heb de printtijd nodig rechts van de regel 'Weging 1'."
+        },
+        {
+          "answer": "14620",
+          "reply": "Dat is een ander getal op dezelfde bon. Ik heb de printtijd nodig rechts van de regel 'Weging 1'."
+        },
+        {
+          "answer": "14620 kg",
+          "reply": "Dat is een ander getal op dezelfde bon. Ik heb de printtijd nodig rechts van de regel 'Weging 1'."
+        },
+        {
+          "answer": "14.620 kg",
+          "reply": "Dat is een ander getal op dezelfde bon. Ik heb de printtijd nodig rechts van de regel 'Weging 1'."
+        },
+        {
+          "answer": "9,840",
+          "reply": "Dat is een ander getal op dezelfde bon. Ik heb de printtijd nodig rechts van de regel 'Weging 1'."
+        },
+        {
+          "answer": "9840",
+          "reply": "Dat is een ander getal op dezelfde bon. Ik heb de printtijd nodig rechts van de regel 'Weging 1'."
+        },
+        {
+          "answer": "9840 kg",
+          "reply": "Dat is een ander getal op dezelfde bon. Ik heb de printtijd nodig rechts van de regel 'Weging 1'."
+        },
+        {
+          "answer": "9.840 kg",
+          "reply": "Dat is een ander getal op dezelfde bon. Ik heb de printtijd nodig rechts van de regel 'Weging 1'."
+        },
+        {
+          "answer": "4,780",
+          "reply": "Dat is een ander getal op dezelfde bon. Ik heb de printtijd nodig rechts van de regel 'Weging 1'."
+        },
+        {
+          "answer": "4780",
+          "reply": "Dat is een ander getal op dezelfde bon. Ik heb de printtijd nodig rechts van de regel 'Weging 1'."
+        },
+        {
+          "answer": "4780 kg",
+          "reply": "Dat is een ander getal op dezelfde bon. Ik heb de printtijd nodig rechts van de regel 'Weging 1'."
+        },
+        {
+          "answer": "4.780 kg",
+          "reply": "Dat is een ander getal op dezelfde bon. Ik heb de printtijd nodig rechts van de regel 'Weging 1'."
+        }
+      ],
+      "correctReply": "Klopt, 20:41, en weging 2 om 20:43: volgens de bon ging er in twee minuten 9.840 kg graan van de vrachtwagen, en beide handtekeningvakken zijn leeg. Nora's foto van het dienstdiner in de kantine heeft een tijdstempel van 20:38; of drie minuten genoeg is om terug te zijn in het weeghokje, daar geeft de foto geen antwoord op.",
+      "unlocks": {
+        "apps": [
+          "calendar"
+        ],
+        "items": [
+          {
+            "id": "mail.m6",
+            "label": "Mail: Kestrel Metrologie Opleidingscentrum"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Er staan twee nieuwe foto's in Foto's, allebei van 16 oktober.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de foto van de 'WEEGBON VOERTUIG – Kopie 2', bonnummer 4367, en kijk naar de tijdkolom rechts van de regel 'Weging 1'.",
+          "appId": "photos",
+          "itemId": "p10"
+        },
+        {
+          "level": 3,
+          "text": "De regel 'Weging 1 (vrachtwagen + lading) 14.620 kg' heeft als printtijd negen minuten voor kwart voor negen 's avonds: 20:41.",
+          "appId": "photos",
+          "itemId": "p10"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "Degene die de wachtwoorden voor de weegmachine uitgeeft en wilde dat Nora stopte met haar notitieboekje, is Dhr. Crane. Ik moet weten waar hij was om 20:41 op de avond van 16 oktober; er is net een nieuwe e-mail binnengekomen in Mail en ik heb ook de Agenda geopend.",
+      "prompt": "In welke stad was Dhr. Crane op de avond van 16 oktober, toen bon 4367 werd aangemaakt?",
+      "accepted": [
+        "Kestrel City",
+        "Kestrel",
+        "in Kestrel City",
+        "cursus in Kestrel City",
+        "training in Kestrel City",
+        "de stad Kestrel",
+        "in Kestrel",
+        "kalibratiecursus in Kestrel City",
+        "at Kestrel City",
+        "Kestrel City training",
+        "Kestrel City training course",
+        "the training in Kestrel City",
+        "at the training in Kestrel City",
+        "he was in Kestrel City",
+        "the city of Kestrel",
+        "at the course in Kestrel City",
+        "at the calibration course in Kestrel City",
+        "Kestrel City, at the training course",
+        "in the city of Kestrel"
+      ],
+      "nearMisses": [
+        {
+          "answer": "de molen",
+          "reply": "De e-mail van het meetcentrum zegt iets anders. Lees de regel over het examen op de avond van 16 oktober nog eens."
+        },
+        {
+          "answer": "Redmill Grain-molen",
+          "reply": "De e-mail van het meetcentrum zegt iets anders. Lees de regel over het examen op de avond van 16 oktober nog eens."
+        },
+        {
+          "answer": "Redmill",
+          "reply": "De e-mail van het meetcentrum zegt iets anders. Lees de regel over het examen op de avond van 16 oktober nog eens."
+        },
+        {
+          "answer": "Redmill Grain Co",
+          "reply": "De e-mail van het meetcentrum zegt iets anders. Lees de regel over het examen op de avond van 16 oktober nog eens."
+        },
+        {
+          "answer": "het weegstation",
+          "reply": "De e-mail van het meetcentrum zegt iets anders. Lees de regel over het examen op de avond van 16 oktober nog eens."
+        },
+        {
+          "answer": "weegstation",
+          "reply": "De e-mail van het meetcentrum zegt iets anders. Lees de regel over het examen op de avond van 16 oktober nog eens."
+        },
+        {
+          "answer": "het weeghokje",
+          "reply": "De e-mail van het meetcentrum zegt iets anders. Lees de regel over het examen op de avond van 16 oktober nog eens."
+        },
+        {
+          "answer": "weeghokje",
+          "reply": "De e-mail van het meetcentrum zegt iets anders. Lees de regel over het examen op de avond van 16 oktober nog eens."
+        },
+        {
+          "answer": "hokje",
+          "reply": "De e-mail van het meetcentrum zegt iets anders. Lees de regel over het examen op de avond van 16 oktober nog eens."
+        },
+        {
+          "answer": "het station",
+          "reply": "De e-mail van het meetcentrum zegt iets anders. Lees de regel over het examen op de avond van 16 oktober nog eens."
+        },
+        {
+          "answer": "Redmill Grain",
+          "reply": "De e-mail van het meetcentrum zegt iets anders. Lees de regel over het examen op de avond van 16 oktober nog eens."
+        },
+        {
+          "answer": "voetbalveld",
+          "reply": "De voetbalwedstrijd op de avond van 16 oktober was van Travis en het team van het weegstation. Dhr. Crane wordt in een andere e-mail genoemd."
+        },
+        {
+          "answer": "het voetbalveld",
+          "reply": "De voetbalwedstrijd op de avond van 16 oktober was van Travis en het team van het weegstation. Dhr. Crane wordt in een andere e-mail genoemd."
+        },
+        {
+          "answer": "gemeentelijk sportveld",
+          "reply": "De voetbalwedstrijd op de avond van 16 oktober was van Travis en het team van het weegstation. Dhr. Crane wordt in een andere e-mail genoemd."
+        },
+        {
+          "answer": "het veld",
+          "reply": "De voetbalwedstrijd op de avond van 16 oktober was van Travis en het team van het weegstation. Dhr. Crane wordt in een andere e-mail genoemd."
+        },
+        {
+          "answer": "voetbal",
+          "reply": "De voetbalwedstrijd op de avond van 16 oktober was van Travis en het team van het weegstation. Dhr. Crane wordt in een andere e-mail genoemd."
+        },
+        {
+          "answer": "de voetbalwedstrijd",
+          "reply": "De voetbalwedstrijd op de avond van 16 oktober was van Travis en het team van het weegstation. Dhr. Crane wordt in een andere e-mail genoemd."
+        },
+        {
+          "answer": "de wedstrijd",
+          "reply": "De voetbalwedstrijd op de avond van 16 oktober was van Travis en het team van het weegstation. Dhr. Crane wordt in een andere e-mail genoemd."
+        },
+        {
+          "answer": "voetbalveld Redmill",
+          "reply": "De voetbalwedstrijd op de avond van 16 oktober was van Travis en het team van het weegstation. Dhr. Crane wordt in een andere e-mail genoemd."
+        },
+        {
+          "answer": "gemeentelijk voetbalveld Redmill",
+          "reply": "De voetbalwedstrijd op de avond van 16 oktober was van Travis en het team van het weegstation. Dhr. Crane wordt in een andere e-mail genoemd."
+        },
+        {
+          "answer": "Kestrel Metrology",
+          "reply": "Goede plek, maar ik heb de naam nodig van de stad die in de e-mail staat."
+        },
+        {
+          "answer": "Kestrel Metrology Training Center",
+          "reply": "Goede plek, maar ik heb de naam nodig van de stad die in de e-mail staat."
+        },
+        {
+          "answer": "Kestrel Institute of Technology",
+          "reply": "Goede plek, maar ik heb de naam nodig van de stad die in de e-mail staat."
+        },
+        {
+          "answer": "de cursus",
+          "reply": "Goede plek, maar ik heb de naam nodig van de stad die in de e-mail staat."
+        },
+        {
+          "answer": "cursus",
+          "reply": "Goede plek, maar ik heb de naam nodig van de stad die in de e-mail staat."
+        },
+        {
+          "answer": "training",
+          "reply": "Goede plek, maar ik heb de naam nodig van de stad die in de e-mail staat."
+        },
+        {
+          "answer": "het meetcentrum",
+          "reply": "Goede plek, maar ik heb de naam nodig van de stad die in de e-mail staat."
+        },
+        {
+          "answer": "meetcentrum",
+          "reply": "Goede plek, maar ik heb de naam nodig van de stad die in de e-mail staat."
+        },
+        {
+          "answer": "kalibratiecursus",
+          "reply": "Goede plek, maar ik heb de naam nodig van de stad die in de e-mail staat."
+        },
+        {
+          "answer": "het opleidingscentrum",
+          "reply": "Goede plek, maar ik heb de naam nodig van de stad die in de e-mail staat."
+        },
+        {
+          "answer": "opleidingscentrum",
+          "reply": "Goede plek, maar ik heb de naam nodig van de stad die in de e-mail staat."
+        }
+      ],
+      "correctReply": "Juist, Kestrel City: volgens de e-mail van het meetcentrum deed Dhr. Crane op de avond van 16 oktober vanaf 18:30 examen en tekende hij om 21:15 de presentielijst. De e-mail gaat alleen over de avond van 16 oktober; over de vijf eerdere bonnen zegt hij niets.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c_hank",
+            "label": "Berichten: Oom Hank de bewaker"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Er staat een nieuwe e-mail in Mail van buiten de molen, en een tweedaags evenement in de Agenda.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Open de e-mail 'Bevestiging van deelname aan cursus' van het Kestrel Metrology Training Center en lees de regel over het examen op de avond van 16 oktober.",
+          "appId": "mail",
+          "itemId": "m6"
+        },
+        {
+          "level": 3,
+          "text": "De les en het examen vonden plaats in de stad waar Ben studeert, meer dan twee uur rijden van de molen.",
+          "appId": "calendar",
+          "itemId": "e07"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "context": "Bon 4367 registreert de vrachtwagen 3RPT 208 van Dhr. Pruitt om 20:41 op de weegbrug. Nora had de poortwachter, Oom Hank, gevraagd de pagina van die avond uit het in-/uitlogboek voor vrachtwagens te fotograferen; dat gesprek is net verschenen.",
+      "prompt": "Hoe laat reed volgens het poortlogboek van de avond van 16 oktober de laatste vrachtwagen de poort binnen?",
+      "accepted": [
+        "19:26",
+        "1926",
+        "7:26",
+        "19.26",
+        "19:26 uur",
+        "om 19:26",
+        "zeven uur zesentwintig",
+        "7:26 's avonds",
+        "7:26 PM",
+        "7:26pm",
+        "726pm",
+        "726",
+        "7.26 pm",
+        "at 7:26 PM",
+        "7:26 in the evening",
+        "seven twenty-six",
+        "seven twenty six",
+        "seven twenty-six pm",
+        "7:26 PM on October 16",
+        "19:26 on October 16",
+        "twenty-six past seven",
+        "26 past 7"
+      ],
+      "nearMisses": [
+        {
+          "answer": "19:58",
+          "reply": "Om 19:58 verliet die vrachtwagen de poort. Ik vraag naar de tijd van binnenkomst."
+        },
+        {
+          "answer": "19.58",
+          "reply": "Om 19:58 verliet die vrachtwagen de poort. Ik vraag naar de tijd van binnenkomst."
+        },
+        {
+          "answer": "1958",
+          "reply": "Om 19:58 verliet die vrachtwagen de poort. Ik vraag naar de tijd van binnenkomst."
+        },
+        {
+          "answer": "19:58",
+          "reply": "Om 19:58 verliet die vrachtwagen de poort. Ik vraag naar de tijd van binnenkomst."
+        },
+        {
+          "answer": "1958",
+          "reply": "Om 19:58 verliet die vrachtwagen de poort. Ik vraag naar de tijd van binnenkomst."
+        },
+        {
+          "answer": "7:58",
+          "reply": "Om 19:58 verliet die vrachtwagen de poort. Ik vraag naar de tijd van binnenkomst."
+        },
+        {
+          "answer": "758",
+          "reply": "Om 19:58 verliet die vrachtwagen de poort. Ik vraag naar de tijd van binnenkomst."
+        },
+        {
+          "answer": "7:58",
+          "reply": "Om 19:58 verliet die vrachtwagen de poort. Ik vraag naar de tijd van binnenkomst."
+        },
+        {
+          "answer": "om 19:58",
+          "reply": "Om 19:58 verliet die vrachtwagen de poort. Ik vraag naar de tijd van binnenkomst."
+        },
+        {
+          "answer": "7:58 's avonds",
+          "reply": "Om 19:58 verliet die vrachtwagen de poort. Ik vraag naar de tijd van binnenkomst."
+        },
+        {
+          "answer": "758",
+          "reply": "Om 19:58 verliet die vrachtwagen de poort. Ik vraag naar de tijd van binnenkomst."
+        },
+        {
+          "answer": "17:40",
+          "reply": "Dat zijn de in- en uitrijtijden van vrachtwagen 3RPT 208. Ik vraag naar de laatste vrachtwagen van de avond."
+        },
+        {
+          "answer": "17.40",
+          "reply": "Dat zijn de in- en uitrijtijden van vrachtwagen 3RPT 208. Ik vraag naar de laatste vrachtwagen van de avond."
+        },
+        {
+          "answer": "1740",
+          "reply": "Dat zijn de in- en uitrijtijden van vrachtwagen 3RPT 208. Ik vraag naar de laatste vrachtwagen van de avond."
+        },
+        {
+          "answer": "17:40",
+          "reply": "Dat zijn de in- en uitrijtijden van vrachtwagen 3RPT 208. Ik vraag naar de laatste vrachtwagen van de avond."
+        },
+        {
+          "answer": "1740",
+          "reply": "Dat zijn de in- en uitrijtijden van vrachtwagen 3RPT 208. Ik vraag naar de laatste vrachtwagen van de avond."
+        },
+        {
+          "answer": "5:40",
+          "reply": "Dat zijn de in- en uitrijtijden van vrachtwagen 3RPT 208. Ik vraag naar de laatste vrachtwagen van de avond."
+        },
+        {
+          "answer": "540",
+          "reply": "Dat zijn de in- en uitrijtijden van vrachtwagen 3RPT 208. Ik vraag naar de laatste vrachtwagen van de avond."
+        },
+        {
+          "answer": "5:40",
+          "reply": "Dat zijn de in- en uitrijtijden van vrachtwagen 3RPT 208. Ik vraag naar de laatste vrachtwagen van de avond."
+        },
+        {
+          "answer": "om 17:40",
+          "reply": "Dat zijn de in- en uitrijtijden van vrachtwagen 3RPT 208. Ik vraag naar de laatste vrachtwagen van de avond."
+        },
+        {
+          "answer": "5:40 's middags",
+          "reply": "Dat zijn de in- en uitrijtijden van vrachtwagen 3RPT 208. Ik vraag naar de laatste vrachtwagen van de avond."
+        },
+        {
+          "answer": "540",
+          "reply": "Dat zijn de in- en uitrijtijden van vrachtwagen 3RPT 208. Ik vraag naar de laatste vrachtwagen van de avond."
+        },
+        {
+          "answer": "18:15",
+          "reply": "Dat zijn de in- en uitrijtijden van vrachtwagen 3RPT 208. Ik vraag naar de laatste vrachtwagen van de avond."
+        },
+        {
+          "answer": "18.15",
+          "reply": "Dat zijn de in- en uitrijtijden van vrachtwagen 3RPT 208. Ik vraag naar de laatste vrachtwagen van de avond."
+        },
+        {
+          "answer": "1815",
+          "reply": "Dat zijn de in- en uitrijtijden van vrachtwagen 3RPT 208. Ik vraag naar de laatste vrachtwagen van de avond."
+        },
+        {
+          "answer": "18:15",
+          "reply": "Dat zijn de in- en uitrijtijden van vrachtwagen 3RPT 208. Ik vraag naar de laatste vrachtwagen van de avond."
+        },
+        {
+          "answer": "1815",
+          "reply": "Dat zijn de in- en uitrijtijden van vrachtwagen 3RPT 208. Ik vraag naar de laatste vrachtwagen van de avond."
+        },
+        {
+          "answer": "6:15",
+          "reply": "Dat zijn de in- en uitrijtijden van vrachtwagen 3RPT 208. Ik vraag naar de laatste vrachtwagen van de avond."
+        },
+        {
+          "answer": "615",
+          "reply": "Dat zijn de in- en uitrijtijden van vrachtwagen 3RPT 208. Ik vraag naar de laatste vrachtwagen van de avond."
+        },
+        {
+          "answer": "6:15",
+          "reply": "Dat zijn de in- en uitrijtijden van vrachtwagen 3RPT 208. Ik vraag naar de laatste vrachtwagen van de avond."
+        },
+        {
+          "answer": "om 18:15",
+          "reply": "Dat zijn de in- en uitrijtijden van vrachtwagen 3RPT 208. Ik vraag naar de laatste vrachtwagen van de avond."
+        },
+        {
+          "answer": "6:15 's avonds",
+          "reply": "Dat zijn de in- en uitrijtijden van vrachtwagen 3RPT 208. Ik vraag naar de laatste vrachtwagen van de avond."
+        },
+        {
+          "answer": "615",
+          "reply": "Dat zijn de in- en uitrijtijden van vrachtwagen 3RPT 208. Ik vraag naar de laatste vrachtwagen van de avond."
+        },
+        {
+          "answer": "19:20",
+          "reply": "Dat is de vrachtwagen van Hartley. Er staat nog een regel onder."
+        },
+        {
+          "answer": "19.20",
+          "reply": "Dat is de vrachtwagen van Hartley. Er staat nog een regel onder."
+        },
+        {
+          "answer": "1920",
+          "reply": "Dat is de vrachtwagen van Hartley. Er staat nog een regel onder."
+        },
+        {
+          "answer": "19:20",
+          "reply": "Dat is de vrachtwagen van Hartley. Er staat nog een regel onder."
+        },
+        {
+          "answer": "1920",
+          "reply": "Dat is de vrachtwagen van Hartley. Er staat nog een regel onder."
+        },
+        {
+          "answer": "7:20",
+          "reply": "Dat is de vrachtwagen van Hartley. Er staat nog een regel onder."
+        },
+        {
+          "answer": "720",
+          "reply": "Dat is de vrachtwagen van Hartley. Er staat nog een regel onder."
+        },
+        {
+          "answer": "7:20",
+          "reply": "Dat is de vrachtwagen van Hartley. Er staat nog een regel onder."
+        },
+        {
+          "answer": "om 19:20",
+          "reply": "Dat is de vrachtwagen van Hartley. Er staat nog een regel onder."
+        },
+        {
+          "answer": "7:20 's avonds",
+          "reply": "Dat is de vrachtwagen van Hartley. Er staat nog een regel onder."
+        },
+        {
+          "answer": "720",
+          "reply": "Dat is de vrachtwagen van Hartley. Er staat nog een regel onder."
+        },
+        {
+          "answer": "18:48",
+          "reply": "Dat is de vrachtwagen van Hartley. Er staat nog een regel onder."
+        },
+        {
+          "answer": "18.48",
+          "reply": "Dat is de vrachtwagen van Hartley. Er staat nog een regel onder."
+        },
+        {
+          "answer": "1848",
+          "reply": "Dat is de vrachtwagen van Hartley. Er staat nog een regel onder."
+        },
+        {
+          "answer": "18:48",
+          "reply": "Dat is de vrachtwagen van Hartley. Er staat nog een regel onder."
+        },
+        {
+          "answer": "1848",
+          "reply": "Dat is de vrachtwagen van Hartley. Er staat nog een regel onder."
+        },
+        {
+          "answer": "6:48",
+          "reply": "Dat is de vrachtwagen van Hartley. Er staat nog een regel onder."
+        },
+        {
+          "answer": "648",
+          "reply": "Dat is de vrachtwagen van Hartley. Er staat nog een regel onder."
+        },
+        {
+          "answer": "6:48",
+          "reply": "Dat is de vrachtwagen van Hartley. Er staat nog een regel onder."
+        },
+        {
+          "answer": "om 18:48",
+          "reply": "Dat is de vrachtwagen van Hartley. Er staat nog een regel onder."
+        },
+        {
+          "answer": "6:48 's avonds",
+          "reply": "Dat is de vrachtwagen van Hartley. Er staat nog een regel onder."
+        },
+        {
+          "answer": "648",
+          "reply": "Dat is de vrachtwagen van Hartley. Er staat nog een regel onder."
+        },
+        {
+          "answer": "21:00",
+          "reply": "Om 21:00 sloot Oom Hank het logboek af. Ik vraag naar de tijd van binnenkomst van de laatste vrachtwagen."
+        },
+        {
+          "answer": "21 uur",
+          "reply": "Om 21:00 sloot Oom Hank het logboek af. Ik vraag naar de tijd van binnenkomst van de laatste vrachtwagen."
+        },
+        {
+          "answer": "2100",
+          "reply": "Om 21:00 sloot Oom Hank het logboek af. Ik vraag naar de tijd van binnenkomst van de laatste vrachtwagen."
+        },
+        {
+          "answer": "21:00",
+          "reply": "Om 21:00 sloot Oom Hank het logboek af. Ik vraag naar de tijd van binnenkomst van de laatste vrachtwagen."
+        },
+        {
+          "answer": "2100",
+          "reply": "Om 21:00 sloot Oom Hank het logboek af. Ik vraag naar de tijd van binnenkomst van de laatste vrachtwagen."
+        },
+        {
+          "answer": "9",
+          "reply": "Om 21:00 sloot Oom Hank het logboek af. Ik vraag naar de tijd van binnenkomst van de laatste vrachtwagen."
+        },
+        {
+          "answer": "negen uur 's avonds",
+          "reply": "Om 21:00 sloot Oom Hank het logboek af. Ik vraag naar de tijd van binnenkomst van de laatste vrachtwagen."
+        },
+        {
+          "answer": "20:41",
+          "reply": "20:41 is de tijd op de weegbon. Geen enkele regel in het poortlogboek heeft die tijd; lees de laatste regel waarin een vrachtwagen staat."
+        },
+        {
+          "answer": "20.41",
+          "reply": "20:41 is de tijd op de weegbon. Geen enkele regel in het poortlogboek heeft die tijd; lees de laatste regel waarin een vrachtwagen staat."
+        },
+        {
+          "answer": "2041",
+          "reply": "20:41 is de tijd op de weegbon. Geen enkele regel in het poortlogboek heeft die tijd; lees de laatste regel waarin een vrachtwagen staat."
+        },
+        {
+          "answer": "20:41",
+          "reply": "20:41 is de tijd op de weegbon. Geen enkele regel in het poortlogboek heeft die tijd; lees de laatste regel waarin een vrachtwagen staat."
+        },
+        {
+          "answer": "2041",
+          "reply": "20:41 is de tijd op de weegbon. Geen enkele regel in het poortlogboek heeft die tijd; lees de laatste regel waarin een vrachtwagen staat."
+        },
+        {
+          "answer": "8:41",
+          "reply": "20:41 is de tijd op de weegbon. Geen enkele regel in het poortlogboek heeft die tijd; lees de laatste regel waarin een vrachtwagen staat."
+        },
+        {
+          "answer": "841",
+          "reply": "20:41 is de tijd op de weegbon. Geen enkele regel in het poortlogboek heeft die tijd; lees de laatste regel waarin een vrachtwagen staat."
+        },
+        {
+          "answer": "8:41",
+          "reply": "20:41 is de tijd op de weegbon. Geen enkele regel in het poortlogboek heeft die tijd; lees de laatste regel waarin een vrachtwagen staat."
+        },
+        {
+          "answer": "om 20:41",
+          "reply": "20:41 is de tijd op de weegbon. Geen enkele regel in het poortlogboek heeft die tijd; lees de laatste regel waarin een vrachtwagen staat."
+        },
+        {
+          "answer": "8:41 's avonds",
+          "reply": "20:41 is de tijd op de weegbon. Geen enkele regel in het poortlogboek heeft die tijd; lees de laatste regel waarin een vrachtwagen staat."
+        },
+        {
+          "answer": "841",
+          "reply": "20:41 is de tijd op de weegbon. Geen enkele regel in het poortlogboek heeft die tijd; lees de laatste regel waarin een vrachtwagen staat."
+        }
+      ],
+      "correctReply": "Juist, 19:26, vrachtwagen 3SUT 072 van Sutter, uit om 19:58; vrachtwagen 3RPT 208 had de poort al om 18:15 verlaten. Dit logboek registreert alleen vrachtwagens: het zegt niet wie er na dat tijdstip te voet of op een motor naar het weeghokje ging.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": [
+          {
+            "id": "mail.m7",
+            "label": "Mail: Maya van Inkoop"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Er is een nieuw gesprek verschenen in Berichten, met een foto als bijlage.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Open het gesprek met 'Oom Hank de bewaker', zoom in op de foto van de pagina van 16 oktober uit het 'In-/uitlogboek vrachtwagens' en lees de kolom 'Tijd in' van de laatste regel.",
+          "appId": "messages",
+          "itemId": "c_hank"
+        },
+        {
+          "level": 3,
+          "text": "De laatste regel met een vrachtwagen is 3SUT 072 van Sutter, binnen om zesentwintig minuten over zeven 's avonds.",
+          "appId": "messages",
+          "itemId": "c_hank"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "context": "Het geld voor de zes weegbonnen werd betaald aan leverancierscode NCC-0117, gedrukt op weegbon 4367. Maya van Inkoop stuurde Nora het dossier van deze code, en Nora bewaarde het in Bestanden, vergrendeld met vier cijfers; de toegangscode moet je samenstellen uit twee plekken op de telefoon.",
+      "prompt": "Wie staat in het dossier NCC-0117 vermeld als vertegenwoordiger van de Cross Canal Cooperative Group?",
+      "accepted": [
+        "Victor Shaw",
+        "Victor",
+        "Dhr. Victor Shaw",
+        "Shaw Victor",
+        "V. Shaw",
+        "Vivians broer",
+        "Vivians oudere broer",
+        "oudere broer",
+        "Mr. Victor Shaw",
+        "Mr Victor Shaw",
+        "Victor Shaw, Vivian's brother",
+        "Victor Shaw (Vivian's older brother)",
+        "Victor, Vivian's brother",
+        "Vivian's older brother",
+        "Vivian's brother",
+        "Vivian Shaw's older brother",
+        "Vivian Shaw's brother",
+        "her older brother",
+        "older brother",
+        "Vivian's older brother Victor",
+        "the person named Victor",
+        "Mr. Shaw Victor"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Vivian",
+          "reply": "Die naam staat in geen enkel vak van het dossier. Ik vraag naar het vak 'Vertegenwoordiger'."
+        },
+        {
+          "answer": "Vivian Shaw",
+          "reply": "Die naam staat in geen enkel vak van het dossier. Ik vraag naar het vak 'Vertegenwoordiger'."
+        },
+        {
+          "answer": "Mevr. Shaw",
+          "reply": "Die naam staat in geen enkel vak van het dossier. Ik vraag naar het vak 'Vertegenwoordiger'."
+        },
+        {
+          "answer": "Mevrouw Shaw",
+          "reply": "Die naam staat in geen enkel vak van het dossier. Ik vraag naar het vak 'Vertegenwoordiger'."
+        },
+        {
+          "answer": "Juffrouw Shaw",
+          "reply": "Die naam staat in geen enkel vak van het dossier. Ik vraag naar het vak 'Vertegenwoordiger'."
+        },
+        {
+          "answer": "VIVIAN SHAW",
+          "reply": "Die naam staat in geen enkel vak van het dossier. Ik vraag naar het vak 'Vertegenwoordiger'."
+        },
+        {
+          "answer": "Mevr. Vivian Shaw",
+          "reply": "Die naam staat in geen enkel vak van het dossier. Ik vraag naar het vak 'Vertegenwoordiger'."
+        },
+        {
+          "answer": "Roy Pruitt",
+          "reply": "Dhr. Pruitt heeft code NCC-0042, een ander dossier. Lees het vak 'Vertegenwoordiger' van NCC-0117."
+        },
+        {
+          "answer": "Pruitt",
+          "reply": "Dhr. Pruitt heeft code NCC-0042, een ander dossier. Lees het vak 'Vertegenwoordiger' van NCC-0117."
+        },
+        {
+          "answer": "Dhr. Pruitt",
+          "reply": "Dhr. Pruitt heeft code NCC-0042, een ander dossier. Lees het vak 'Vertegenwoordiger' van NCC-0117."
+        },
+        {
+          "answer": "Meneer Pruitt",
+          "reply": "Dhr. Pruitt heeft code NCC-0042, een ander dossier. Lees het vak 'Vertegenwoordiger' van NCC-0117."
+        },
+        {
+          "answer": "Roy",
+          "reply": "Dhr. Pruitt heeft code NCC-0042, een ander dossier. Lees het vak 'Vertegenwoordiger' van NCC-0117."
+        },
+        {
+          "answer": "ROY PRUITT",
+          "reply": "Dhr. Pruitt heeft code NCC-0042, een ander dossier. Lees het vak 'Vertegenwoordiger' van NCC-0117."
+        },
+        {
+          "answer": "Clara Voss",
+          "reply": "Het vak 'Goedgekeurd door' van dit dossier is leeg; de naam van mevr. Voss staat er niet. Ik vraag naar het vak 'Vertegenwoordiger'."
+        },
+        {
+          "answer": "Voss",
+          "reply": "Het vak 'Goedgekeurd door' van dit dossier is leeg; de naam van mevr. Voss staat er niet. Ik vraag naar het vak 'Vertegenwoordiger'."
+        },
+        {
+          "answer": "Mevr. Voss",
+          "reply": "Het vak 'Goedgekeurd door' van dit dossier is leeg; de naam van mevr. Voss staat er niet. Ik vraag naar het vak 'Vertegenwoordiger'."
+        },
+        {
+          "answer": "Mevrouw Voss",
+          "reply": "Het vak 'Goedgekeurd door' van dit dossier is leeg; de naam van mevr. Voss staat er niet. Ik vraag naar het vak 'Vertegenwoordiger'."
+        },
+        {
+          "answer": "Clara",
+          "reply": "Het vak 'Goedgekeurd door' van dit dossier is leeg; de naam van mevr. Voss staat er niet. Ik vraag naar het vak 'Vertegenwoordiger'."
+        },
+        {
+          "answer": "CLARA VOSS",
+          "reply": "Het vak 'Goedgekeurd door' van dit dossier is leeg; de naam van mevr. Voss staat er niet. Ik vraag naar het vak 'Vertegenwoordiger'."
+        },
+        {
+          "answer": "Maya",
+          "reply": "Maya heeft alleen een notitie onderaan het dossier gezet. Ik vraag naar het vak 'Vertegenwoordiger'."
+        },
+        {
+          "answer": "Maya Delgado",
+          "reply": "Maya heeft alleen een notitie onderaan het dossier gezet. Ik vraag naar het vak 'Vertegenwoordiger'."
+        },
+        {
+          "answer": "Delgado",
+          "reply": "Maya heeft alleen een notitie onderaan het dossier gezet. Ik vraag naar het vak 'Vertegenwoordiger'."
+        },
+        {
+          "answer": "Mevr. Delgado",
+          "reply": "Maya heeft alleen een notitie onderaan het dossier gezet. Ik vraag naar het vak 'Vertegenwoordiger'."
+        },
+        {
+          "answer": "M. Delgado",
+          "reply": "Maya heeft alleen een notitie onderaan het dossier gezet. Ik vraag naar het vak 'Vertegenwoordiger'."
+        },
+        {
+          "answer": "Maya D",
+          "reply": "Maya heeft alleen een notitie onderaan het dossier gezet. Ik vraag naar het vak 'Vertegenwoordiger'."
+        },
+        {
+          "answer": "Cross Canal Trading",
+          "reply": "Dat is de naam van de rekening die het geld ontvangt. Ik heb de naam van de persoon in het vak 'Vertegenwoordiger' nodig."
+        },
+        {
+          "answer": "Cross Canal",
+          "reply": "Dat is de naam van de rekening die het geld ontvangt. Ik heb de naam van de persoon in het vak 'Vertegenwoordiger' nodig."
+        },
+        {
+          "answer": "CROSS CANAL TRADING",
+          "reply": "Dat is de naam van de rekening die het geld ontvangt. Ik heb de naam van de persoon in het vak 'Vertegenwoordiger' nodig."
+        },
+        {
+          "answer": "Cross Canal Cooperative Group",
+          "reply": "Dat is de naam van de rekening die het geld ontvangt. Ik heb de naam van de persoon in het vak 'Vertegenwoordiger' nodig."
+        },
+        {
+          "answer": "Cross Canal Coop",
+          "reply": "Dat is de naam van de rekening die het geld ontvangt. Ik heb de naam van de persoon in het vak 'Vertegenwoordiger' nodig."
+        },
+        {
+          "answer": "Cross Canal Coöp.",
+          "reply": "Dat is de naam van de rekening die het geld ontvangt. Ik heb de naam van de persoon in het vak 'Vertegenwoordiger' nodig."
+        },
+        {
+          "answer": "Shaw",
+          "reply": "Shaw is de achternaam van twee mensen op deze telefoon. Ik heb de volledige naam in het vak 'Vertegenwoordiger' nodig."
+        },
+        {
+          "answer": "Dhr. Shaw",
+          "reply": "Shaw is de achternaam van twee mensen op deze telefoon. Ik heb de volledige naam in het vak 'Vertegenwoordiger' nodig."
+        },
+        {
+          "answer": "Meneer Shaw",
+          "reply": "Shaw is de achternaam van twee mensen op deze telefoon. Ik heb de volledige naam in het vak 'Vertegenwoordiger' nodig."
+        }
+      ],
+      "correctReply": "Klopt, Victor Shaw, en de ontvangende rekening is Cross Canal Trading. Die naam is niet nieuw op deze telefoon; de papieren laten alleen zien waar het geld naartoe ging, niet wie er op de avond van 16 oktober in het weeghuisje zat.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Video: camera weeghuisje 16 oktober"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Bestanden is verschenen maar nog vergrendeld. De notitie 'Codes & wachtwoorden' zegt dat de toegangscode een herdenkingsdatum is; die datum staat in de Agenda.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "De notitie zegt: vier cijfers, papa's herdenkingsdag, maand vóór dag. In de agenda van november staat de afspraak 'Herdenkingsdag papa'. Open Bestanden met die vier cijfers en lees het bestand 'Profile_NCC-0117.pdf'.",
+          "appId": "files",
+          "itemId": "d1"
+        },
+        {
+          "level": 3,
+          "text": "Papa's herdenkingsdag is 8 november, dus de toegangscode is 1108. In het dossier staat in het vak 'Vertegenwoordiger' iemand met de achternaam Shaw en een voornaam die met een V begint.",
+          "appId": "files",
+          "itemId": "d1"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "context": "Op zondagmiddag 18 oktober kopieerde Nora twee camerafragmenten bij de bewakerspost. Het eerste is net verschenen in Foto's: de camera van het weeghuisje, precies op de minuut dat weegbon 4367 werd aangemaakt. De weegbon vermeldt weging 1 als 14.620 kg.",
+      "prompt": "Welk aantal kilogram licht er op het displaybord van de weegkop op in het fragment van de camera in het weeghuisje?",
+      "accepted": [
+        "20 kg",
+        "20kg",
+        "20",
+        "20 kilo",
+        "20 kilogram",
+        "twintig kilo",
+        "twintig",
+        "00020",
+        "20 kilos",
+        "20 kilograms",
+        "20 kgs",
+        "twenty kg",
+        "twenty kilos",
+        "twenty kilograms",
+        "twenty",
+        "020",
+        "0020",
+        "00020 kg",
+        "20 k",
+        "number 20",
+        "the number 20",
+        "20 kg only",
+        "20.0 kg"
+      ],
+      "nearMisses": [
+        {
+          "answer": "0",
+          "reply": "Bijna, maar het displaybord toont geen 0. Kijk opnieuw vanaf de derde seconde, als het bord oplicht."
+        },
+        {
+          "answer": "0 kg",
+          "reply": "Bijna, maar het displaybord toont geen 0. Kijk opnieuw vanaf de derde seconde, als het bord oplicht."
+        },
+        {
+          "answer": "0kg",
+          "reply": "Bijna, maar het displaybord toont geen 0. Kijk opnieuw vanaf de derde seconde, als het bord oplicht."
+        },
+        {
+          "answer": "nul",
+          "reply": "Bijna, maar het displaybord toont geen 0. Kijk opnieuw vanaf de derde seconde, als het bord oplicht."
+        },
+        {
+          "answer": "nul kg",
+          "reply": "Bijna, maar het displaybord toont geen 0. Kijk opnieuw vanaf de derde seconde, als het bord oplicht."
+        },
+        {
+          "answer": "getal 0",
+          "reply": "Bijna, maar het displaybord toont geen 0. Kijk opnieuw vanaf de derde seconde, als het bord oplicht."
+        },
+        {
+          "answer": "0 kilo",
+          "reply": "Bijna, maar het displaybord toont geen 0. Kijk opnieuw vanaf de derde seconde, als het bord oplicht."
+        },
+        {
+          "answer": "0 kilogram",
+          "reply": "Bijna, maar het displaybord toont geen 0. Kijk opnieuw vanaf de derde seconde, als het bord oplicht."
+        },
+        {
+          "answer": "niets",
+          "reply": "Bijna, maar het displaybord toont geen 0. Kijk opnieuw vanaf de derde seconde, als het bord oplicht."
+        },
+        {
+          "answer": "14,620",
+          "reply": "14.620 kg is het gewicht dat op de weegbon staat. Ik vraag naar het getal dat de camera op het displaybord vastlegde."
+        },
+        {
+          "answer": "14620",
+          "reply": "14.620 kg is het gewicht dat op de weegbon staat. Ik vraag naar het getal dat de camera op het displaybord vastlegde."
+        },
+        {
+          "answer": "14620 kg",
+          "reply": "14.620 kg is het gewicht dat op de weegbon staat. Ik vraag naar het getal dat de camera op het displaybord vastlegde."
+        },
+        {
+          "answer": "14.620 kg",
+          "reply": "14.620 kg is het gewicht dat op de weegbon staat. Ik vraag naar het getal dat de camera op het displaybord vastlegde."
+        },
+        {
+          "answer": "14620kg",
+          "reply": "14.620 kg is het gewicht dat op de weegbon staat. Ik vraag naar het getal dat de camera op het displaybord vastlegde."
+        },
+        {
+          "answer": "14.620kg",
+          "reply": "14.620 kg is het gewicht dat op de weegbon staat. Ik vraag naar het getal dat de camera op het displaybord vastlegde."
+        },
+        {
+          "answer": "14.620 kilo",
+          "reply": "14.620 kg is het gewicht dat op de weegbon staat. Ik vraag naar het getal dat de camera op het displaybord vastlegde."
+        },
+        {
+          "answer": "14620 kilo",
+          "reply": "14.620 kg is het gewicht dat op de weegbon staat. Ik vraag naar het getal dat de camera op het displaybord vastlegde."
+        },
+        {
+          "answer": "9,840",
+          "reply": "Dat is een getal op de weegbon. Ik vraag naar het getal dat de camera op het displaybord vastlegde."
+        },
+        {
+          "answer": "9840",
+          "reply": "Dat is een getal op de weegbon. Ik vraag naar het getal dat de camera op het displaybord vastlegde."
+        },
+        {
+          "answer": "9840 kg",
+          "reply": "Dat is een getal op de weegbon. Ik vraag naar het getal dat de camera op het displaybord vastlegde."
+        },
+        {
+          "answer": "9.840 kg",
+          "reply": "Dat is een getal op de weegbon. Ik vraag naar het getal dat de camera op het displaybord vastlegde."
+        },
+        {
+          "answer": "4,780",
+          "reply": "Dat is een getal op de weegbon. Ik vraag naar het getal dat de camera op het displaybord vastlegde."
+        },
+        {
+          "answer": "4780",
+          "reply": "Dat is een getal op de weegbon. Ik vraag naar het getal dat de camera op het displaybord vastlegde."
+        },
+        {
+          "answer": "4780 kg",
+          "reply": "Dat is een getal op de weegbon. Ik vraag naar het getal dat de camera op het displaybord vastlegde."
+        },
+        {
+          "answer": "4.780 kg",
+          "reply": "Dat is een getal op de weegbon. Ik vraag naar het getal dat de camera op het displaybord vastlegde."
+        },
+        {
+          "answer": "20:41",
+          "reply": "Dat is de klok van de camera. Ik vraag naar het rode getal op het displaybord, met 'kg' ernaast."
+        },
+        {
+          "answer": "20.41",
+          "reply": "Dat is de klok van de camera. Ik vraag naar het rode getal op het displaybord, met 'kg' ernaast."
+        },
+        {
+          "answer": "2041",
+          "reply": "Dat is de klok van de camera. Ik vraag naar het rode getal op het displaybord, met 'kg' ernaast."
+        },
+        {
+          "answer": "20:41",
+          "reply": "Dat is de klok van de camera. Ik vraag naar het rode getal op het displaybord, met 'kg' ernaast."
+        },
+        {
+          "answer": "2041",
+          "reply": "Dat is de klok van de camera. Ik vraag naar het rode getal op het displaybord, met 'kg' ernaast."
+        },
+        {
+          "answer": "8:41",
+          "reply": "Dat is de klok van de camera. Ik vraag naar het rode getal op het displaybord, met 'kg' ernaast."
+        },
+        {
+          "answer": "841",
+          "reply": "Dat is de klok van de camera. Ik vraag naar het rode getal op het displaybord, met 'kg' ernaast."
+        },
+        {
+          "answer": "20.41 uur",
+          "reply": "Dat is de klok van de camera. Ik vraag naar het rode getal op het displaybord, met 'kg' ernaast."
+        },
+        {
+          "answer": "om 20:41",
+          "reply": "Dat is de klok van de camera. Ik vraag naar het rode getal op het displaybord, met 'kg' ernaast."
+        },
+        {
+          "answer": "8:41 's avonds",
+          "reply": "Dat is de klok van de camera. Ik vraag naar het rode getal op het displaybord, met 'kg' ernaast."
+        },
+        {
+          "answer": "20:40",
+          "reply": "Dat is de klok van de camera. Ik vraag naar het rode getal op het displaybord, met 'kg' ernaast."
+        },
+        {
+          "answer": "20.40",
+          "reply": "Dat is de klok van de camera. Ik vraag naar het rode getal op het displaybord, met 'kg' ernaast."
+        },
+        {
+          "answer": "2040",
+          "reply": "Dat is de klok van de camera. Ik vraag naar het rode getal op het displaybord, met 'kg' ernaast."
+        },
+        {
+          "answer": "20:40",
+          "reply": "Dat is de klok van de camera. Ik vraag naar het rode getal op het displaybord, met 'kg' ernaast."
+        },
+        {
+          "answer": "2040",
+          "reply": "Dat is de klok van de camera. Ik vraag naar het rode getal op het displaybord, met 'kg' ernaast."
+        },
+        {
+          "answer": "8:40",
+          "reply": "Dat is de klok van de camera. Ik vraag naar het rode getal op het displaybord, met 'kg' ernaast."
+        },
+        {
+          "answer": "840",
+          "reply": "Dat is de klok van de camera. Ik vraag naar het rode getal op het displaybord, met 'kg' ernaast."
+        },
+        {
+          "answer": "20.40 uur",
+          "reply": "Dat is de klok van de camera. Ik vraag naar het rode getal op het displaybord, met 'kg' ernaast."
+        },
+        {
+          "answer": "om 20:40",
+          "reply": "Dat is de klok van de camera. Ik vraag naar het rode getal op het displaybord, met 'kg' ernaast."
+        },
+        {
+          "answer": "8:40 's avonds",
+          "reply": "Dat is de klok van de camera. Ik vraag naar het rode getal op het displaybord, met 'kg' ernaast."
+        }
+      ],
+      "correctReply": "Klopt, 20 kg op een weegbrug zonder vrachtwagen erop, terwijl de weegbon 14.620 kg vermeldt. Het fragment toont iemand met een capuchon die van een motor naar de weegmachine loopt en gaat zitten; je ziet geen gezicht en ook niet van wie de motor is.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v02",
+            "label": "Video: camera hoofdpoort 16 oktober"
+          },
+          {
+            "id": "photos.p16",
+            "label": "Foto: parkeerkaartenboekje"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Het fragment staat in Foto's, de nieuwste video.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Speel het fragment 'CAM 03 – weeghuisje' af en kijk naar het zwarte bord aan de paal naast de weegbrug; de eerste drie seconden staat het bord nog uit.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "Vanaf de derde seconde toont het bord twee rode cijfers gevolgd door 'kg': een rond tiental, kleiner dan 50.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "De tweede clip is van de camera bij de hoofdpoort, elf minuten later. De laatste foto die Nora bij de wachtpost maakte, is van het registratieboek voor parkeerkaarten van het personeel. Ik heb ze allebei net geopend.",
+      "prompt": "De motor die om 20:52 de poort uitrijdt, heeft een kenteken dat geregistreerd staat onder welk parkeerkaartnummer?",
+      "accepted": [
+        "31",
+        "kaart 31",
+        "kaartnummer 31",
+        "nummer 31",
+        "nr 31",
+        "parkeerkaart 31",
+        "eenendertig",
+        "31 Vivian Shaw",
+        "card 31",
+        "card number 31",
+        "number 31",
+        "no 31",
+        "no. 31",
+        "card no 31",
+        "card no. 31",
+        "parking card 31",
+        "parking card number 31",
+        "card #31",
+        "#31",
+        "thirty-one",
+        "thirty one",
+        "card thirty-one",
+        "card thirty one",
+        "line 31",
+        "card31",
+        "card 31 Vivian Shaw",
+        "card 31 Vivian",
+        "card 31 is Vivian Shaw",
+        "31 Vivian",
+        "31 accounting",
+        "card 31 accounting",
+        "parking card no. 31"
+      ],
+      "nearMisses": [
+        {
+          "answer": "18",
+          "reply": "Kaart 18 hoort bij kenteken 6KXT 428: dezelfde reeks, maar andere laatste drie cijfers. Lees het kenteken in de clip nog eens goed als de motor bij de slagboom stopt."
+        },
+        {
+          "answer": "kaart 18",
+          "reply": "Kaart 18 hoort bij kenteken 6KXT 428: dezelfde reeks, maar andere laatste drie cijfers. Lees het kenteken in de clip nog eens goed als de motor bij de slagboom stopt."
+        },
+        {
+          "answer": "nummer 18",
+          "reply": "Kaart 18 hoort bij kenteken 6KXT 428: dezelfde reeks, maar andere laatste drie cijfers. Lees het kenteken in de clip nog eens goed als de motor bij de slagboom stopt."
+        },
+        {
+          "answer": "kaartnummer 18",
+          "reply": "Kaart 18 hoort bij kenteken 6KXT 428: dezelfde reeks, maar andere laatste drie cijfers. Lees het kenteken in de clip nog eens goed als de motor bij de slagboom stopt."
+        },
+        {
+          "answer": "nr 18",
+          "reply": "Kaart 18 hoort bij kenteken 6KXT 428: dezelfde reeks, maar andere laatste drie cijfers. Lees het kenteken in de clip nog eens goed als de motor bij de slagboom stopt."
+        },
+        {
+          "answer": "kaart nr 18",
+          "reply": "Kaart 18 hoort bij kenteken 6KXT 428: dezelfde reeks, maar andere laatste drie cijfers. Lees het kenteken in de clip nog eens goed als de motor bij de slagboom stopt."
+        },
+        {
+          "answer": "achttien",
+          "reply": "Kaart 18 hoort bij kenteken 6KXT 428: dezelfde reeks, maar andere laatste drie cijfers. Lees het kenteken in de clip nog eens goed als de motor bij de slagboom stopt."
+        },
+        {
+          "answer": "6KXT 482",
+          "reply": "Dat is inderdaad het kenteken in de clip. Zoek dat kenteken nu op in het registratieboek en geef me het kaartnummer."
+        },
+        {
+          "answer": "6KXT482",
+          "reply": "Dat is inderdaad het kenteken in de clip. Zoek dat kenteken nu op in het registratieboek en geef me het kaartnummer."
+        },
+        {
+          "answer": "6KXT-482",
+          "reply": "Dat is inderdaad het kenteken in de clip. Zoek dat kenteken nu op in het registratieboek en geef me het kaartnummer."
+        },
+        {
+          "answer": "6kxt 482",
+          "reply": "Dat is inderdaad het kenteken in de clip. Zoek dat kenteken nu op in het registratieboek en geef me het kaartnummer."
+        },
+        {
+          "answer": "kenteken 6KXT 482",
+          "reply": "Dat is inderdaad het kenteken in de clip. Zoek dat kenteken nu op in het registratieboek en geef me het kaartnummer."
+        },
+        {
+          "answer": "482",
+          "reply": "Dat is inderdaad het kenteken in de clip. Zoek dat kenteken nu op in het registratieboek en geef me het kaartnummer."
+        },
+        {
+          "answer": "6KXT",
+          "reply": "Dat is inderdaad het kenteken in de clip. Zoek dat kenteken nu op in het registratieboek en geef me het kaartnummer."
+        },
+        {
+          "answer": "07",
+          "reply": "Kaart 07 is Nora's motor, kenteken 6HJM 207. Het kenteken in de clip is een ander nummer."
+        },
+        {
+          "answer": "7",
+          "reply": "Kaart 07 is Nora's motor, kenteken 6HJM 207. Het kenteken in de clip is een ander nummer."
+        },
+        {
+          "answer": "kaart 07",
+          "reply": "Kaart 07 is Nora's motor, kenteken 6HJM 207. Het kenteken in de clip is een ander nummer."
+        },
+        {
+          "answer": "kaart 7",
+          "reply": "Kaart 07 is Nora's motor, kenteken 6HJM 207. Het kenteken in de clip is een ander nummer."
+        },
+        {
+          "answer": "kaartnummer 7",
+          "reply": "Kaart 07 is Nora's motor, kenteken 6HJM 207. Het kenteken in de clip is een ander nummer."
+        },
+        {
+          "answer": "nr 7",
+          "reply": "Kaart 07 is Nora's motor, kenteken 6HJM 207. Het kenteken in de clip is een ander nummer."
+        },
+        {
+          "answer": "zeven",
+          "reply": "Kaart 07 is Nora's motor, kenteken 6HJM 207. Het kenteken in de clip is een ander nummer."
+        },
+        {
+          "answer": "12",
+          "reply": "Kaart 12 is de motor van Dhr. Crane, kenteken 6FRP 118. Het kenteken in de clip is een ander nummer."
+        },
+        {
+          "answer": "kaart 12",
+          "reply": "Kaart 12 is de motor van Dhr. Crane, kenteken 6FRP 118. Het kenteken in de clip is een ander nummer."
+        },
+        {
+          "answer": "kaartnummer 12",
+          "reply": "Kaart 12 is de motor van Dhr. Crane, kenteken 6FRP 118. Het kenteken in de clip is een ander nummer."
+        },
+        {
+          "answer": "nr 12",
+          "reply": "Kaart 12 is de motor van Dhr. Crane, kenteken 6FRP 118. Het kenteken in de clip is een ander nummer."
+        },
+        {
+          "answer": "twaalf",
+          "reply": "Kaart 12 is de motor van Dhr. Crane, kenteken 6FRP 118. Het kenteken in de clip is een ander nummer."
+        },
+        {
+          "answer": "02",
+          "reply": "Die kaart hoort bij een auto. In de clip zie je een motor."
+        },
+        {
+          "answer": "2",
+          "reply": "Die kaart hoort bij een auto. In de clip zie je een motor."
+        },
+        {
+          "answer": "kaart 02",
+          "reply": "Die kaart hoort bij een auto. In de clip zie je een motor."
+        },
+        {
+          "answer": "kaart 2",
+          "reply": "Die kaart hoort bij een auto. In de clip zie je een motor."
+        },
+        {
+          "answer": "kaartnummer 2",
+          "reply": "Die kaart hoort bij een auto. In de clip zie je een motor."
+        },
+        {
+          "answer": "34",
+          "reply": "Die kaart hoort bij een auto. In de clip zie je een motor."
+        },
+        {
+          "answer": "kaart 34",
+          "reply": "Die kaart hoort bij een auto. In de clip zie je een motor."
+        },
+        {
+          "answer": "kaartnummer 34",
+          "reply": "Die kaart hoort bij een auto. In de clip zie je een motor."
+        },
+        {
+          "answer": "nr 34",
+          "reply": "Die kaart hoort bij een auto. In de clip zie je een motor."
+        },
+        {
+          "answer": "26",
+          "reply": "Het kenteken van die kaart klopt niet. Vergelijk het teken voor teken met het kenteken in de clip."
+        },
+        {
+          "answer": "kaart 26",
+          "reply": "Het kenteken van die kaart klopt niet. Vergelijk het teken voor teken met het kenteken in de clip."
+        },
+        {
+          "answer": "kaartnummer 26",
+          "reply": "Het kenteken van die kaart klopt niet. Vergelijk het teken voor teken met het kenteken in de clip."
+        },
+        {
+          "answer": "29",
+          "reply": "Het kenteken van die kaart klopt niet. Vergelijk het teken voor teken met het kenteken in de clip."
+        },
+        {
+          "answer": "kaart 29",
+          "reply": "Het kenteken van die kaart klopt niet. Vergelijk het teken voor teken met het kenteken in de clip."
+        },
+        {
+          "answer": "kaartnummer 29",
+          "reply": "Het kenteken van die kaart klopt niet. Vergelijk het teken voor teken met het kenteken in de clip."
+        },
+        {
+          "answer": "Vivian",
+          "reply": "Ik heb niet om een naam gevraagd. Geef me het kaartnummer aan het begin van die regel."
+        },
+        {
+          "answer": "Vivian Shaw",
+          "reply": "Ik heb niet om een naam gevraagd. Geef me het kaartnummer aan het begin van die regel."
+        },
+        {
+          "answer": "mevr. Shaw",
+          "reply": "Ik heb niet om een naam gevraagd. Geef me het kaartnummer aan het begin van die regel."
+        },
+        {
+          "answer": "mevrouw Shaw",
+          "reply": "Ik heb niet om een naam gevraagd. Geef me het kaartnummer aan het begin van die regel."
+        },
+        {
+          "answer": "VIVIAN SHAW",
+          "reply": "Ik heb niet om een naam gevraagd. Geef me het kaartnummer aan het begin van die regel."
+        }
+      ],
+      "correctReply": "Klopt, kaartnummer 31. De naam van de kaarthouder staat gewoon op die regel; die ga ik niet voor je voorlezen. Kijk voordat je de laatste vraag beantwoordt nog eens naar wat er in de clip van het weeghuisje op het zadel van de motor werd gelegd.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "In Foto's staan een nieuwe clip en een foto van een gelinieerde bladzijde uit een register.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Speel de clip 'CAM 01 – main gate' af, lees het tweeregelige kenteken als de motor bij de slagboom stopt, open dan de foto 'Registratieboek parkeerkaarten' en loop de kolom 'Kenteken' na.",
+          "appId": "photos",
+          "itemId": "v02"
+        },
+        {
+          "level": 3,
+          "text": "Het kenteken in de clip is 6KXT 482. In het boek staat dat kenteken op de zevende regel, met een kaartnummer hoger dan 30 en lager dan 34.",
+          "appId": "photos",
+          "itemId": "p16"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Dat klopt niet met wat ik hier heb. Kijk nog eens.",
+    "Nee. Lees de vraag nog eens; ik heb precies één feit nodig.",
+    "Met dat antwoord kan ik niets. Bekijk de bron die je net hebt geopend nog eens.",
+    "Niet goed. Kom je er niet uit, tik dan op een hint; die reken ik je niet aan."
+  ],
+  "finalePrompt": "Ik heb alles wat ik nodig heb voor vrijdagochtend. Voordat ik het verzoekschrift schrijf: wie van de vier mensen hieronder heeft de zes weegbonnen aangemaakt met het account van Nora?",
+  "phone": {
+    "ownerName": "Nora Whitfield",
+    "clock": "23:40",
+    "today": "2026-10-20",
+    "wallpaperColor": "#27455C",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#C9B58F",
+        "symbol": "cat.fill",
+        "caption": "Cyperse kat die het magazijn bewaakt",
+        "imageFile": "p01.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 10,
+        "markedDays": [
+          5,
+          16,
+          20,
+          21,
+          22
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Berichten",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "Hier staat nog niets.",
+        "placeholderCaption": "Advocaat Merrick heeft dit onderdeel nog niet geopend.",
+        "badgeCount": 1
+      },
+      {
+        "id": "photos",
+        "name": "Foto's",
+        "symbol": "photo.on.rectangle.angled",
+        "color": "#FF9F0A",
+        "unlockedAtStart": true,
+        "emptyMessage": "Hier staat nog niets.",
+        "placeholderCaption": "Advocaat Merrick heeft dit onderdeel nog niet geopend.",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "Mail",
+        "symbol": "envelope.fill",
+        "color": "#0A84FF",
+        "unlockedAtStart": true,
+        "emptyMessage": "Hier staat nog niets.",
+        "placeholderCaption": "Advocaat Merrick heeft dit onderdeel nog niet geopend.",
+        "badgeCount": 1
+      },
+      {
+        "id": "notes",
+        "name": "Notities",
+        "symbol": "note.text",
+        "color": "#FFD60A",
+        "unlockedAtStart": false,
+        "emptyMessage": "Hier staat nog niets.",
+        "placeholderCaption": "Advocaat Merrick heeft dit onderdeel nog niet geopend.",
+        "badgeCount": 0
+      },
+      {
+        "id": "bank",
+        "name": "Bank",
+        "symbol": "building.columns.fill",
+        "color": "#0B6E4F",
+        "unlockedAtStart": false,
+        "emptyMessage": "Hier staat nog niets.",
+        "placeholderCaption": "Advocaat Merrick heeft dit onderdeel nog niet geopend.",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Dictafoon",
+        "symbol": "waveform",
+        "color": "#FF453A",
+        "unlockedAtStart": false,
+        "emptyMessage": "Hier staat nog niets.",
+        "placeholderCaption": "Advocaat Merrick heeft dit onderdeel nog niet geopend.",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "Agenda",
+        "symbol": "calendar",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "Hier staat nog niets.",
+        "placeholderCaption": "Advocaat Merrick heeft dit onderdeel nog niet geopend.",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "Bestanden",
+        "symbol": "folder.fill",
+        "color": "#5E5CE6",
+        "unlockedAtStart": false,
+        "emptyMessage": "Hier staat nog niets.",
+        "placeholderCaption": "Advocaat Merrick heeft dit onderdeel nog niet geopend.",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c_mom",
+      "name": "Mama",
+      "color": "#C2185B",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-09-28T19:05",
+          "text": "nora lieverd mama's bloeddrukpillen zijn over twee weken op hoor schat"
+        },
+        {
+          "from": "me",
+          "time": "2026-09-28T19:08",
+          "text": "Ja, ik heb het opgeschreven. Zodra ik betaald word koop ik ze, ik laat je geen dag zonder zitten, mam."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-03T08:15",
+          "text": "Roy Pruitt heeft nog 5 kilo gerookte forel besteld. hij zei dat hij het geld al naar jou had gestuurd"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-03T08:20",
+          "text": "Ja, hij heeft me $400 gestuurd, mam. Ik kom zondag naar huis en geef het je dan."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-04T17:40",
+          "text": "ben je al terug op je kamer. het keukendak lekt weer dus ik zet er een teil onder"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-04T17:52",
+          "text": "Ik ben terug, mam. Hou het nog vol tot eind deze maand, dan heb ik genoeg om oom Dale het hele dak opnieuw te laten leggen, geen lapwerk meer."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-11T20:55",
+          "text": "ik belde maar kreeg je niet te pakken. je werkt zo laat"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-11T21:20",
+          "text": "Ik ben net klaar met mijn dienst. Dit seizoen ga ik pas om 9 uur het hokje uit, mam."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-17T21:40",
+          "text": "Slaap je al, mam? Eén vraag: als iemand per ongeluk geld naar ons overmaakt, geven we het meteen terug, toch?"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-17T21:44",
+          "text": "meteen teruggeven lieverd. geld dat niet van ons is in huis betekent geen rustige nacht"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-20T23:10",
+          "text": "nora waarom zei ben dat je verdachte bent. bel me"
+        }
+      ]
+    },
+    {
+      "id": "c_ben",
+      "name": "Ben",
+      "color": "#1565C0",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-09-30T12:15",
+          "text": "zus school heeft de diploma-uitreiking bekendgemaakt, 5 december. kunnen jij en mama komen"
+        },
+        {
+          "from": "me",
+          "time": "2026-09-30T12:40",
+          "text": "Natuurlijk. Ik vraag een maand van tevoren verlof aan. Ik laat een jurk maken voor mama."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-06T22:05",
+          "text": "die oude tablet die je me gaf laat ik nog steeds elke nacht een back-up van je telefoon maken. als je je wachtwoord verandert zeg het dan"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-06T22:11",
+          "text": "Ja, laat dat maar zo. Als mijn telefoon op de weegbrug valt, kan ik het in elk geval ergens van terughalen."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-13T22:02",
+          "text": "Ben, bewaart de back-up ook de dingen die ik in Bestanden heb vergrendeld?"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-13T22:04",
+          "text": "bewaart alles zus, maar om het te openen heb je je toegangscode nodig. hoezo"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-13T22:06",
+          "text": "Niks. Ik bewaar gewoon wat werkpapieren."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-20T22:30",
+          "text": "Morgen moet ik om 8 uur naar de politie van Redmill. Zeg nog niks tegen mama."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-20T22:33",
+          "text": "zus!! wat is er aan de hand. ik pak nu meteen de bus naar huis"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-20T22:44",
+          "text": "Ik heb het niet gedaan. Al mijn papieren staan op deze telefoon."
+        }
+      ]
+    },
+    {
+      "id": "c_group",
+      "name": "Lunchpauze dienst 12:00 🥪",
+      "color": "#EF6C00",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-10-01T11:40",
+          "text": "Maya: De kantine heeft vandaag clam chowder, mensen. Kom snel naar beneden voordat het op is."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-01T11:42",
+          "text": "Vivian: Bewaar een portie voor mij en een voor kleine Nora, Maya 💛"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-01T11:45",
+          "text": "Ik ren naar beneden zodra ik deze vrachtwagen gewogen heb."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-05T12:10",
+          "text": "Travis: Hé dames, het is betaaldag, ik trakteer vandaag op ijsthee met citroen 🧋"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-05T12:12",
+          "text": "Maya: Trakteer je echt, of trakteer je en leen je het eind van de maand weer terug."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-09T17:20",
+          "text": "Vivian: Dit seizoen blijft de boekhouding op maandag, woensdag en vrijdag tot 's avonds laat de crediteuren afsluiten. Wie laat naar huis gaat, kom even langs voor taart."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-09T17:24",
+          "text": "Maya: Laat mevrouw Voss de hele afdeling overblijven? Nou, hou vol, na het seizoen compensatie-uren."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-14T12:02",
+          "text": "Travis: Deze vrijdag speelt het weegstationteam tegen het magazijnteam, 19.30 uur op het dorpsveld. Maya, kom ons aanmoedigen."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-14T12:05",
+          "text": "Maya: Ik kom. Als jullie verliezen, betalen jullie de drankjes."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-16T17:28",
+          "text": "Vivian: Ik ga er alvast vandoor, mensen, kleine Max heeft sinds vanmiddag koorts 😢"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-16T17:30",
+          "text": "Maya: Ga maar. Alleen mevrouw Voss blijft om de boeken af te sluiten."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-16T17:33",
+          "text": "Kom veilig thuis. Geef kleine Max een kus van me."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-16T20:46",
+          "text": "Maya: Travis miste de penalty, mensen 😂 het magazijnteam staat 3-1 voor."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-16T21:08",
+          "text": "Ik ben net klaar met mijn dienst. Wie heeft er gewonnen?"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-16T21:35",
+          "text": "Maya: Verloren met 2-4. Travis betaalt drankjes voor het hele team."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-19T08:05",
+          "text": "Maya: Er is vanochtend een onaangekondigde inventarisatie van het hele magazijn, wisten jullie dat?"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-19T08:09",
+          "text": "Travis: Ja, ik zag de magazijndeur vanaf 6 uur vanochtend op slot."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-20T11:20",
+          "text": "Travis: Nora, gaat het wel? Ik hoorde iets over jou vanuit het kantoor van de directeur."
+        }
+      ]
+    },
+    {
+      "id": "c_crane",
+      "name": "Dhr. Crane (stationschef)",
+      "color": "#455A64",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-09-25T19:10",
+          "text": "Nora. Leen me $600 tot betaaldag. Ik zit krap met het schoolgeld van de kinderen."
+        },
+        {
+          "from": "me",
+          "time": "2026-09-25T19:14",
+          "text": "Ja, ik maak het meteen over."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-02T06:10",
+          "text": "Dit seizoen weeg jij tot het eind van de maand de middagdienst. Travis doet de ochtenden. Volg gewoon het dienstrooster in het hokje."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-02T06:15",
+          "text": "Ja."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-08T21:12",
+          "text": "Dhr. Crane, ik zag gisteren dat het totaal aantal bonnen in de machine hoger was dan het aantal vrachtwagens dat ik me herinner. Kunt u morgen even kijken?"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-08T21:30",
+          "text": "Je herinnert het je verkeerd. De machine zit er niet naast."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-12T21:25",
+          "text": "Vanavond heb ik elke vrachtwagen in mijn notitieboekje opgeschreven. De machine heeft nog steeds één bon te veel."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-12T21:40",
+          "text": "Wie heeft gezegd dat je een eigen notitieboekje moet bijhouden. We praten morgen. Stuur zulke dingen niet via de telefoon."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-13T18:02",
+          "text": "Ik heb het je vanmiddag gezegd. Laat dat notitieboekje. Stop met de bewakers vragen te stellen."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-14T07:15",
+          "text": "Jij houdt de sleutel van de bonnenkast tot het eind van de week."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-14T07:20",
+          "text": "Ja."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-20T12:30",
+          "text": "Ik heb het gehoord. Ik heb niks over jou tegen de directeur gezegd."
+        }
+      ]
+    },
+    {
+      "id": "c_vivian",
+      "name": "Vivian 💛",
+      "color": "#F9A825",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-09-06T10:02",
+          "text": "Lieverd, ik heb een doos ginsengthee voor je moeder gekocht, $60. Maak het alsjeblieft over naar de rekening van mijn oudere broer, mijn pas is geblokkeerd."
+        },
+        {
+          "from": "me",
+          "time": "2026-09-06T10:05",
+          "text": "Ja, ik maak het meteen over. Dankjewel."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-05T12:30",
+          "text": "Het is betaaldag, lieverd. Deze maand reken ik de oogstseizoenbonus uit, het weegstation zou het meeste moeten krijgen 😘"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-05T12:33",
+          "text": "Echt? Ik spaar om het dak van mama's huis opnieuw te laten leggen."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-05T12:34",
+          "text": "Weet ik. Hou vol, lieverd."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T19:40",
+          "text": "Kleine Max vraagt steeds of 'tante Nora' hem meeneemt om naar de vrachtwagens te kijken 🥰 Kom eens langs voor de zondagse lunch."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-10T19:48",
+          "text": "Ah, wat lief. Ik kom na het seizoen."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-15T15:10",
+          "text": "Mevrouw Voss heeft gemaild om rekeningnummers voor de uitbetaling van de bonus, heb je haar al geantwoord?"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-15T15:22",
+          "text": "Ja, ik heb het gestuurd."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-17T10:12",
+          "text": "Heb je tijd tijdens de lunch? Ik wil je onder vier ogen iets vragen over het station, ik snap er niks van."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-17T10:15",
+          "text": "Ik heb tijd, lieverd. 12:00 in de kantine, het tafeltje in de hoek 💛"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-17T21:14",
+          "text": "Slaap je al? Mag ik even bellen. Het is dringend."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-17T21:16",
+          "text": "Bel me maar, lieverd."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-17T21:52",
+          "text": "Denk aan wat ik zei. Ik zoek het maandag uit. Doe nu niks, ga slapen, lieverd 💛"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-20T12:05",
+          "text": "Ik hoorde wat er gebeurd is. Ik ben echt geschokt. Laat het weten als je iets nodig hebt."
+        }
+      ]
+    },
+    {
+      "id": "c_pruitt",
+      "name": "Dhr. Pruitt",
+      "color": "#6D4C41",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-10-03T07:50",
+          "text": "Hé meid. Ik heb $400 gestuurd, oké. Zeg tegen je moeder dat ze de gerookte vis wat zout maakt."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-03T07:58",
+          "text": "Ja, ik heb het ontvangen, Roy. Ik zeg het tegen mama als ik zondag thuis ben."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-05T18:20",
+          "text": "Mijn vrachtwagen komt vanavond laat binnen, waarschijnlijk tegen 7 uur. Wees flexibel en wacht op mijn laatste rit, oké."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-05T18:22",
+          "text": "Prima, ik weeg nog tot 9 uur."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-12T18:50",
+          "text": "Mijn vrachtwagen 3RPT 208 staat bij de poort."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-12T18:52",
+          "text": "Oké, rij maar meteen de weegbrug op."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-13T09:10",
+          "text": "Roy, hoeveel ritten heeft je vrachtwagen gisteren naar de molen gemaakt?"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-13T09:25",
+          "text": "Maar één rit. Ik heb één vrachtwagen, hoe zou ik twee ritten kunnen maken. Hoezo?"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-13T09:27",
+          "text": "Ik ben gewoon het grootboek aan het afstemmen."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-16T18:20",
+          "text": "Ik was vandaag vroeg klaar. De vrachtwagen staat weer op het terrein, morgen ga ik naar een familiebruiloft."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-19T15:00",
+          "text": "Hé meid, waarom blijft de maalderij me bellen over mijn kenteken? Ik heb geen extra graan verkocht."
+        }
+      ]
+    },
+    {
+      "id": "c_travis",
+      "name": "Travis (ochtenddienst)",
+      "color": "#00897B",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-10-02T05:20",
+          "text": "Zus, ik ben het wachtwoord van de weegmachine wéér vergeten 😭 mag ik even jouw login lenen"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-02T05:31",
+          "text": "Het gele briefje onderaan het scherm. Vraag Dhr. Crane volgende keer om een nieuw wachtwoord."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-07T13:05",
+          "text": "Ik draag de dienst over. Ik heb de machine op jouw login laten staan, je hoeft niet opnieuw in te loggen."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-07T13:06",
+          "text": "Ja, laat maar staan."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-10T16:45",
+          "text": "Zus, ik heb net een nieuwe motor, op afbetaling over 2 jaar 😎 morgen laat ik mijn parkeerkaart omzetten."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-15T13:02",
+          "text": "Zus, iemand heeft het gele briefje weggehaald. Maar maakt niet uit, de machine gaat toch nooit uit."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-18T09:10",
+          "text": "Travis, tot hoe laat duurde je voetbalwedstrijd vrijdagavond?"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-18T09:14",
+          "text": "Pas om half tien was het afgelopen, zus. Hoezo?"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-18T09:15",
+          "text": "Zomaar."
+        }
+      ]
+    },
+    {
+      "id": "c_hank",
+      "name": "Oom Hank de bewaker",
+      "color": "#5D4037",
+      "unread": false,
+      "messages": [
+        {
+          "from": "me",
+          "time": "2026-10-17T22:20",
+          "text": "Oom Hank, ik heb een vraag. Is er vrijdagavond na 8 uur een vrachtwagen door de poort gekomen?"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-18T06:40",
+          "text": "Ik heb het logboek nagekeken, meisje. Ik stuur je de pagina van vrijdagavond."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-18T06:42",
+          "imageFile": "chat01.jpg"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-18T06:43",
+          "text": "Van elke vrachtwagen door de poort noteer ik de tijd van binnenkomst en vertrek. De motoren van het personeel halen hun parkeerkaart door de lezer, die noteer ik niet."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-18T06:50",
+          "text": "Dank je, oom. Zijn de beelden van de poortcamera en de camera van het weeghuisje van die avond nog bewaard?"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-18T06:58",
+          "text": "Ja. De recorder bewaart dertig dagen. Ik heb vanmiddag om drie uur dienst, kom maar langs de post en kopieer wat je wilt."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-18T16:20",
+          "text": "Ik heb beide fragmenten gekopieerd, oom. Ik maak ook even een foto van het parkeerkaartenboek, goed?"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-18T16:24",
+          "text": "Goed. Ik weet niet wat je zoekt. Wat er ook in het boek of op de recorder staat, je mag het hebben."
+        }
+      ],
+      "availableAfterQuestion": 7
+    }
+  ],
+  "photos": [
+    {
+      "id": "p01",
+      "fileName": "IMG_5102.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-09-27T16:20",
+      "color": "#C9B58F",
+      "symbol": "cat.fill",
+      "caption": "Cyperse kat bewaakt het pakhuis",
+      "description": "Vlakke illustratie: een grijze cyperse kat slaapt op drie opgestapelde zakken tarwe, op de bovenste zak staat 'HR-18 WHEAT', op de twee daaronder '50 KG'; daarachter een houten wand en een raam.",
+      "location": "Redmill Grain Mill, Redmill"
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_5110.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2026-09-29T13:10",
+      "color": "#B7C4CA",
+      "symbol": "desktopcomputer",
+      "caption": "Mijn werkplek dit seizoen",
+      "description": "Vlakke illustratie van het bureau in het weeghuisje: een raam met uitzicht op de weegbrug van 80 ton; het scherm toont de software WeighMaster 5; onderaan het scherm een geel briefje met twee handgeschreven regels 'NWHITFIELD' en 'Maple1998'; de weegkop geeft 0 aan; bonnenprinter, toetsenbord, een glas ijsthee.",
+      "location": "Weeghuisje, Redmill Grain Mill, Redmill"
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_5106.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2026-09-28T19:20",
+      "color": "#8A6A48",
+      "symbol": "cross.case.fill",
+      "caption": "Mama's recept",
+      "description": "Foto van een recept van Eastgate General Clinic voor mevr. Ruth Whitfield, geboren 1965, diagnose hoge bloeddruk, onderzocht op 12 september 2026: Amlodipine 5 mg 30 tabletten, vitamine B 30 tabletten; controle 22 oktober 2026; ondertekend door dr. Alan Pierce.",
+      "location": "Pension"
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_5121.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2026-09-30T13:05",
+      "color": "#3F6B55",
+      "symbol": "calendar.badge.clock",
+      "caption": "Nieuw rooster, opgehangen in het weeghuisje",
+      "description": "Foto van het 'Dienstrooster oktober 2026' van het weegstation, vastgeprikt op het groene bord. Ochtenddienst 05:00–13:00 Travis Boone, maaltijdpauze ochtend 09:00–09:20. Middagdienst 13:00–21:00 Nora Whitfield, maaltijdpauze middag 20:30–20:50 (samen met de nachtploeg van de droogafdeling). Let op: tijdens de maaltijdpauze blijft de weegmachine op stand-by, niet uitgezet, niet uitgelogd; de deur van het weeghuisje wordt dichtgetrokken, niet op slot gedaan. Ondertekend door stationschef Walter Crane op 30 september 2026.",
+      "location": "Weeghuisje, Redmill Grain Mill, Redmill"
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_5188.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2026-10-12T21:04",
+      "color": "#8A6A48",
+      "symbol": "pencil.and.list.clipboard",
+      "caption": "Notitieboekje van vanavond",
+      "description": "Foto van een gelinieerde notitieboekpagina, handgeschreven in blauwe inkt, kop 'Avonddienst 12 oktober (maandag) – zelf geteld'. Negen regels vrachtwagens met tijd, bonnummer, kenteken, van wie: 18:04 4207 3FCL 117 Fairview Coop.; 18:21 4208 3HRT 045 Hartley; 18:40 4209 3KTL 390 Kittrell; 18:58 4210 3RPT 208 Roy Pruitt; 19:15 4211 3SUT 072 Sutter; 19:33 4212 3FCL 117 Fairview Coop.; 19:52 4213 3HRT 045 Hartley; 20:11 4214 3KTL 390 Kittrell; een regel 'maaltijdpauze dienst'; 20:56 4216 3SUT 072 Sutter. Onderaan de pagina: 'Mijn telling: 9 vrachtwagens'. Geen enkele regel heeft bonnummer 4215.",
+      "location": "Weeghuisje, Redmill Grain Mill, Redmill",
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_5189.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2026-10-12T21:06",
+      "color": "#15171A",
+      "symbol": "list.bullet.rectangle",
+      "caption": "Dit zegt de machine",
+      "description": "Foto van het scherm van de weegmachine, software WeighMaster 5, lijst met weegbonnen van 12 oktober 2026 vanaf 18:00, gebruiker NWHITFIELD. Tien regels: 4207 18:04 3FCL 117 Fairview Coop. 11.240; 4208 18:21 3HRT 045 Hartley Depot 8.460; 4209 18:40 3KTL 390 Kittrell 12.080; 4210 18:58 3RPT 208 Roy Pruitt 10.320; 4211 19:15 3SUT 072 Sutter 7.940; 4212 19:33 3FCL 117 Fairview Coop. 11.060; 4213 19:52 3HRT 045 Hartley Depot 8.720; 4214 20:11 3KTL 390 Kittrell 12.300; 4215 20:47 3RPT 208 Cross Canal Coop. 9.900; 4216 20:56 3SUT 072 Sutter 8.180. Totaalregel: 10 bonnen, 100.200 kg.",
+      "location": "Weeghuisje, Redmill Grain Mill, Redmill",
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_5126.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2026-10-01T20:15",
+      "color": "#7A5A12",
+      "symbol": "graduationcap.fill",
+      "caption": "Ben studeert af!",
+      "description": "Foto van een uitnodiging voor de diploma-uitreiking van het Kestrel Institute of Technology aan de familie van student Benjamin Whitfield, Informatietechnologie, lichting 2022, afgestudeerd met onderscheiding; uitreiking om 08:00 op zaterdag 5 december 2026 in Zaal A, elke student mag 02 familieleden uitnodigen; Kestrel City, 28 september 2026.",
+      "location": "Pension"
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_5170.PNG",
+      "imageFile": "p08.jpg",
+      "takenAt": "2026-10-10T21:47",
+      "color": "#0F4C75",
+      "symbol": "cloud.heavyrain.fill",
+      "caption": "Het water stijgt weer",
+      "description": "Screenshot van de app Valley Weather voor Redmill, zaterdag 10 oktober, 27 graden, middagbuien. Staafdiagram van het hoogwaterpeil stroomopwaarts, gestaag stijgend van 5 oktober tot 30 oktober; vandaag 3,42 m, 6 cm per dag erbij, piek van het hoogwater verwacht eind oktober. Waarschuwing: huizen met lage daken en lekkende daken moeten vóór 25 oktober worden versterkt."
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_5098.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2026-09-20T10:30",
+      "color": "#0D4A7A",
+      "symbol": "house.fill",
+      "caption": "Offerte van oom Dale",
+      "description": "Foto van een offerte van Dale Harker Roofing voor mevr. Ruth Whitfield, woning in Fernvale: vervangen van het keukendak en het dak van de achterveranda, 62 m². Gegalvaniseerde platen $1,984; gordingen, schroeven, kit $776; dakgoten $280; arbeid $680; totaal $3,720; prijs geldig tot eind november 2026. Handgeschreven in de hoek onderaan: 'zodra er genoeg geld is, oom Dale bellen!'.",
+      "location": "Markt Redmill Main Street"
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_5231.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2026-10-17T13:20",
+      "color": "#7D8790",
+      "symbol": "doc.text.fill",
+      "caption": "Archiefkopie uit de bonnenkast",
+      "description": "Foto van een weegbon voor voertuigen, Kopie 2 bewaard op het station, van Redmill Grain Co. Bon nr. 4367, gedateerd 16 oktober 2026, kenteken 3RPT 208, klant NCC-0117 Cross Canal Cooperative Group, goederen verse HR-18-tarwe. Weging 1 (vrachtwagen + lading) 14.620 kg om 20:41; weging 2 (lege vrachtwagen) 4.780 kg om 20:43; nettogewicht 9.840 kg. Modus: HANDMATIGE INVOER (MAN). Weger: NWHITFIELD. De handtekeningvakken van zowel de chauffeur als de weger zijn leeg.",
+      "location": "Weeghuisje, Redmill Grain Mill, Redmill",
+      "availableAfterQuestion": 5
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_5224.HEIC",
+      "imageFile": "p11.jpg",
+      "takenAt": "2026-10-16T20:38",
+      "color": "#B8BFC4",
+      "symbol": "fork.knife",
+      "caption": "Dienstmaaltijd, ijskoud",
+      "description": "Vlakke illustratie van bovenaf van een roestvrijstalen maaltijdblad met vijf vakken op de tegelvloer van de kantine: aardappelpuree, gestoofd varkensvlees, groente, gebakken ei, worst; een vork en mes en een glas thee. Naast het blad ligt het bonnetje 'Maaltijdbon middagdienst – 16 oktober – Portie 14 – Redmill Cafeteria'.",
+      "location": "Kantine, Redmill Grain Mill, Redmill",
+      "availableAfterQuestion": 5
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_5140.HEIC",
+      "imageFile": "p12.jpg",
+      "takenAt": "2026-10-04T17:05",
+      "color": "#F6A56B",
+      "symbol": "sailboat.fill",
+      "caption": "Graanschuit net op tijd terug voor de zon",
+      "description": "Vlakke illustratie van een kade aan de rivier in de middag: een houten schuit geladen met goudgele tarwe, een persoon met een strohoed op de schuit, een transportband naar de maalderij, de zon laag achter een rij bomen en een den.",
+      "location": "Rivierkade Redmill"
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_5176.PNG",
+      "imageFile": "p13.jpg",
+      "takenAt": "2026-10-11T07:12",
+      "color": "#0B6E4F",
+      "symbol": "banknote.fill",
+      "caption": "Nog steeds $880 tekort",
+      "description": "Screenshot van de Redmill Federal-app, spaardoel 'Dak voor mama' gekoppeld aan de rekening eindigend op 4471: $2,840 gespaard van $3,720, 76% bereikt, nog $880 te gaan, zelfgekozen deadline 25 oktober 2026; de laatste drie stortingen waren elk $400 op 20 augustus, 20 september en 10 oktober 2026."
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_5150.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2026-10-05T13:02",
+      "color": "#3F6B55",
+      "symbol": "tag.fill",
+      "caption": "Nieuwe prijs vanaf vandaag",
+      "description": "Foto van het blad 'Inkoopprijzen verse tarwe' van de inkoopafdeling, geldig vanaf 5 oktober 2026: HR-18 à $1,500 per ton; Golden Prairie 8 à $1,580; Plains 5040 à $1,360; Durum DR-25 à $1,640. Prijzen af weegbrug molen, betaling per bankoverschrijving volgens de weegbon binnen 1–2 werkdagen. Ondertekend Maya Delgado.",
+      "location": "Redmill Grain-molen, Redmill"
+    },
+    {
+      "id": "p15",
+      "fileName": "IMG_5201.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2026-10-14T18:10",
+      "color": "#16233A",
+      "symbol": "soccerball",
+      "caption": "Training weegbrugteam",
+      "description": "Vlakke illustratie van vier spelers met de rug naar ons toe onder de lichtmasten van het voetbalveld, oranje shirts met de nummers 4, 9, 7, 1, een bal voor hen; de tekst 'WEIGH STATION TEAM · town field'.",
+      "location": "Gemeentelijk voetbalveld Redmill"
+    },
+    {
+      "id": "p16",
+      "fileName": "IMG_5240.HEIC",
+      "imageFile": "p16.jpg",
+      "takenAt": "2026-10-18T16:18",
+      "color": "#8A6A48",
+      "symbol": "parkingsign",
+      "caption": "Boek bij de portiersloge",
+      "description": "Foto van pagina 2 van het 'Registratieboek parkeerkaarten personeel' 2026, vier kolommen: kaartnummer, volledige naam, afdeling, kenteken: 02 Clara Voss, Boekhouding, 9CVS 061; 07 Nora Whitfield, Weegbrug, 6HJM 207; 12 Walter Crane, Weegbrug, 6FRP 118; 18 Travis Boone, Weegbrug, 6KXT 428; 26 Maya Delgado, Inkoop, 6BLQ 305; 29 Henry Kowalski, Beveiliging, 6GZD 090; 31 Vivian Shaw, Boekhouding, 6KXT 482; 34 Gerald Aldridge, Directeur, 9DRB 100. Opmerking: kaarten 02 en 34 zijn auto's, de rest zijn motoren.",
+      "location": "Portiersloge, Redmill Grain-molen, Redmill",
+      "availableAfterQuestion": 10
+    },
+    {
+      "id": "p17",
+      "fileName": "IMG_5246.HEIC",
+      "imageFile": "p17.jpg",
+      "takenAt": "2026-10-19T22:15",
+      "color": "#8A6A48",
+      "symbol": "list.bullet",
+      "caption": "Nog vier dingen",
+      "description": "Foto van de achterkant van een oude weegbon, met blauwe inkt beschreven, kop 'Kopen voor mama'. Zes regels: 1. Bloeddrukpillen – 2 doosjes (doorgestreept); 2. Medicinale olie (doorgestreept); 3. Steunkousen; 4. Batterijen voor de bloeddrukmeter; 5. Suikerarme melk; 6. Nieuw montuur voor de leesbril.",
+      "location": "Pension"
+    }
+  ],
+  "videos": [
+    {
+      "id": "v01",
+      "fileName": "CAM03_20261016_2040.MP4",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2026-10-16T20:40",
+      "durationSec": 8,
+      "location": "Weeghokje, Redmill Grain-molen, Redmill",
+      "caption": "Gekopieerd van de recorder in de portiersloge (1)",
+      "description": "Beveiligingsbeelden 'CAM 03 – WEIGH BOOTH', klok loopt van 20:40:56 tot 20:41:03 op 16-10-2026, nachtopname. Links het weeghokje met het licht aan, een scooter ernaast geparkeerd, een witte helm met twee puntige oortjes op het zadel. Het weegplateau rechts is leeg, geen vrachtwagen. De eerste drie seconden loopt iemand in een jas met capuchon van de scooter naar de deur van het hokje; het display op de paal bij de weegbrug staat nog uit. Vanaf de derde seconde zit de persoon voor het scherm in het hokje, het display licht op met het rode getal '20 kg' en blijft zo tot het einde van de clip.",
+      "availableAfterQuestion": 9
+    },
+    {
+      "id": "v02",
+      "fileName": "CAM01_20261016_2052.MP4",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2026-10-16T20:52",
+      "durationSec": 8,
+      "location": "Hoofdpoort, Redmill Grain-molen, Redmill",
+      "caption": "Gekopieerd van de recorder in de portiersloge (2)",
+      "description": "Beveiligingsbeelden 'CAM 01 – MAIN GATE', klok loopt van 20:52:10 tot 20:52:17 op 16-10-2026, gezien vanaf het terrein richting de poort. In de eerste seconde is de poort leeg, de gestreepte slagboom is dicht, het silhouet van de bewaker met baseballpet in de loge. Een scooter komt van onder in beeld en stopt ongeveer tweeënhalve seconde voor de slagboom; de bestuurder draagt een jas met capuchon en een witte helm met twee puntige oortjes; het kenteken staat op twee regels, zwart op wit, '6KXT' boven '482'. De slagboom gaat omhoog en de scooter rijdt de poort uit.",
+      "availableAfterQuestion": 10
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Kopen voor mama",
+      "modifiedAt": "2026-10-11T19:30",
+      "body": "Bloeddrukpillen op recept, 2 doosjes ✔\nMedicinale olie ✔\nSteunkousen\nBatterijen voor de bloeddrukmeter\nSuikerarme melk\nNieuw montuur voor de leesbril\n\nControle mama: 22 oktober, niet vergeten de ochtend vrij te vragen."
+    },
+    {
+      "id": "n2",
+      "title": "Codes & wachtwoorden",
+      "modifiedAt": "2026-10-13T22:10",
+      "body": "Wifi pension: boarding_c4 / goldenwheat2022\nWeegmachine: geel briefje in het hokje (moet ik veranderen, iedereen die langsloopt kan het lezen!!)\nBestanden op deze telefoon: vier cijfers, papa's sterfdag, maand vóór dag."
+    },
+    {
+      "id": "n3",
+      "title": "Logboek vrachtwagens",
+      "modifiedAt": "2026-10-12T17:55",
+      "body": "Sinds begin van de maand klopt er iets niet: sommige dagen geeft de machine aan het eind van de dienst precies één bon meer aan dan de vrachtwagens die ik me herinner.\nDhr. Crane gevraagd, hij zei dat ik me vergiste.\nVanaf vanavond (12 oktober) schrijf ik elke vrachtwagen van de avonddienst op in een schriftje: tijd, bonnummer, kenteken, van wie. Aan het eind van de dienst maak ik een screenshot van de machine om te vergelijken.\nNiemand iets over het schriftje verteld."
+    },
+    {
+      "id": "n4",
+      "title": "Uitgaven oktober",
+      "modifiedAt": "2026-10-11T08:00",
+      "body": "Salaris sept: $1,720\n– Huur: $320\n– Naar mama gestuurd: $600\n– Dak: $400\n– Medicijnen mama: $84\n– Eten, benzine: binnen $300 zien te blijven\nDhr. Crane heeft de $600 terugbetaald.\nGeld voor de gerookte vis van Roy: de volle $400 al aan mama gegeven."
+    },
+    {
+      "id": "n5",
+      "title": "Mama's gerookte forel",
+      "modifiedAt": "2026-09-14T20:40",
+      "body": "Hele forel van 1 kg of meer, langs de rug opengesneden, graten eruit.\nGrof zout + bruine suiker + peper + chili, 4 uur laten pekelen.\n2 dagen roken boven appelhout, een nacht laten rusten.\nRoy Pruitt houdt van zout. Vivian van zoet, met weinig chili zodat kleine Max mee kan eten."
+    },
+    {
+      "id": "n6",
+      "title": "Dak voor mama",
+      "modifiedAt": "2026-10-10T21:50",
+      "body": "Oom Dale rekent $3,720, prijs geldig tot eind november.\nTot nu toe gespaard: $2,840.\nNog tekort: $880.\nAls de oogstbonus op tijd komt is het genoeg; vóór de 25e de werklui bellen, vóór het hoogwater."
+    },
+    {
+      "id": "n7",
+      "title": "Diploma-uitreiking Ben 5 december",
+      "modifiedAt": "2026-10-01T20:30",
+      "body": "Ceremonie zaterdag om 8:00 uur, Zaal A. Twee gasten toegestaan: mama en ik.\nJurk laten maken voor mama (ze houdt van pruimkleur).\nBus om 4:30 uur.\nWas papa er maar, hij had vast dat witte overhemd met die gerafelde kraag aangetrokken."
+    },
+    {
+      "id": "n8",
+      "title": "Avond van 17 oktober",
+      "modifiedAt": "2026-10-17T22:35",
+      "body": "Vanmiddag kwam er uit het niets $9,000 op mijn rekening. Geen salaris, geen bonus.\nAls ik het meteen terugstuur, staat de bank het niet toe omdat het boven de daglimiet zit. Als ik het opsplits, ben ik bang dat later niemand gelooft dat ik alles heb teruggegeven.\nMaandag naar het loket, in één keer overmaken, om een bevestigingsbewijs vragen. Ik raak geen dollar van dit geld aan."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Gerald Aldridge – Directeur",
+      "address": "director@redmillgrain.example",
+      "to": "nora.whitfield@redmillgrain.example",
+      "subject": "Kennisgeving tijdelijke schorsing",
+      "time": "2026-10-20T10:40",
+      "unread": false,
+      "attachments": [
+        {
+          "name": "Inventarisrapport_2026-10-19.pdf",
+          "type": "pdf"
+        }
+      ],
+      "body": "Aan mevr. Nora Whitfield, medewerker weegbrug.\n\nOp basis van de anonieme klacht die het bedrijf op 18 oktober 2026 ontving en het inventarisrapport van het magazijn van 19 oktober 2026:\n\n1. Het daadwerkelijk in het magazijn ontvangen graan komt 58.920 kg tekort ten opzichte van het weegregister (na aftrek van de standaard verliesmarge).\n2. Het tekort komt overeen met 6 weegbonnen die van 5 tot en met 16 oktober 2026 zijn aangemaakt zonder dat er goederen in het magazijn zijn ontvangen.\n3. Alle 6 bonnen zijn aangemaakt onder het account NWHITFIELD, tussen 20:33 en 20:47 uur.\n\nHet bedrijf schorst u tijdelijk vanaf 20 oktober 2026 om de zaak uit te zoeken. U wordt verzocht op 21 oktober 2026 om 8:00 uur te verschijnen bij de politie van Redmill.\n\nGerald Aldridge"
+    },
+    {
+      "id": "m2",
+      "from": "Clara Voss – Hoofdboekhouder",
+      "address": "clara.voss@redmillgrain.example",
+      "to": "weighstation@redmillgrain.example",
+      "subject": "Re: afgedrukte weegbonnen",
+      "time": "2026-10-06T08:02",
+      "unread": false,
+      "attachments": [],
+      "body": "Aan de weegbrug,\n\nHerinnering: de weegbrug mag afgedrukte bonnen niet zelf wijzigen of annuleren. Alle vragen over weegbonnen komen rechtstreeks bij mij, niet via andere afdelingen.\n\nDit seizoen betaalt de boekhouding per bon uit binnen 1–2 dagen; één verkeerde bon is één verkeerde betaalopdracht.\n\nClara"
+    },
+    {
+      "id": "m3",
+      "from": "Clara Voss – Hoofdboekhouder",
+      "address": "clara.voss@redmillgrain.example",
+      "to": "weighstation@redmillgrain.example",
+      "subject": "Verzoek om rekeningnummers voor de najaarsoogstbonus",
+      "time": "2026-10-15T14:30",
+      "unread": false,
+      "attachments": [],
+      "body": "Aan de collega's van de weegbrug,\n\nDe boekhouding stelt de lijst voor de najaarsoogstbonus op. Beantwoord deze e-mail vóór 16 oktober 17:00 uur met het rekeningnummer dat je momenteel voor je salaris gebruikt, zodat we het kunnen controleren.\n\nClara"
+    },
+    {
+      "id": "m4",
+      "from": "Personeelsvereniging Redmill Grain",
+      "address": "social@redmillgrain.example",
+      "to": "allstaff@redmillgrain.example",
+      "subject": "Vriendschappelijke voetbalwedstrijd: Weegbrug – Magazijn",
+      "time": "2026-10-12T09:15",
+      "unread": false,
+      "attachments": [],
+      "body": "Je bent uitgenodigd om te komen aanmoedigen bij de vriendschappelijke wedstrijd tussen het team van de Weegbrug en het team van het Magazijn.\n\nTijd: 19:30 tot 21:30 uur, vrijdag 16 oktober 2026.\nLocatie: gemeentelijk voetbalveld Redmill.\nDe vakbond zorgt voor drankjes."
+    },
+    {
+      "id": "m5",
+      "from": "Redmill Federal",
+      "address": "notices@redmillfederal.example",
+      "to": "nora.whitfield@postbox.example",
+      "subject": "Wijziging overboekingslimiet vanaf 1 oktober 2026",
+      "time": "2026-10-01T07:00",
+      "unread": false,
+      "attachments": [],
+      "body": "Geachte klant NORA WHITFIELD,\n\nVanaf 1 oktober 2026 kunnen rekeningen zonder gezichtsverificatie aan het loket via de app maximaal $4,000 per dag overmaken. Opdrachten boven de limiet worden geweigerd.\n\nKom met uw identiteitskaart naar een filiaal om uw limiet te verhogen.\n\nRedmill Federal"
+    },
+    {
+      "id": "m6",
+      "from": "Kestrel Metrology Training Center",
+      "address": "training@kestrelmetrology.example",
+      "to": "weighstation@redmillgrain.example",
+      "subject": "Bevestiging van deelname aan de cursus kalibratie voertuigweegbruggen",
+      "time": "2026-10-17T08:30",
+      "unread": true,
+      "availableAfterQuestion": 6,
+      "attachments": [
+        {
+          "name": "Aanwezigheid_Klas_KDC-10.pdf",
+          "type": "pdf"
+        }
+      ],
+      "body": "Aan het Weegstation – Redmill Grain Co.,\n\nHet Centrum bevestigt dat cursist WALTER CRANE de volledige twee dagen, 15 en 16 oktober 2026, van de beroepsopleiding kalibratie van voertuigweegbruggen heeft bijgewoond, gehouden in de faciliteit van het Centrum in Kestrel City.\n\nHet praktijkexamen op de avond van 16 oktober begon om 18:30. Cursist Crane tekende de presentielijst bij vertrek om 21:15.\n\nHet certificaat wordt in november naar het station gestuurd. Wilt u het, mevrouw Whitfield, namens hem in ontvangst nemen?\n\nOpleidingsafdeling"
+    },
+    {
+      "id": "m7",
+      "from": "Maya Delgado – Inkoopafdeling",
+      "address": "maya.delgado@redmillgrain.example",
+      "to": "nora.whitfield@redmillgrain.example",
+      "subject": "De bestanden waar je om vroeg",
+      "time": "2026-10-19T20:15",
+      "unread": true,
+      "availableAfterQuestion": 8,
+      "attachments": [
+        {
+          "name": "Profiel_NCC-0117.pdf",
+          "type": "pdf"
+        },
+        {
+          "name": "Betalingsoverzicht_NCC-0117.pdf",
+          "type": "pdf"
+        },
+        {
+          "name": "Betalingsreglement_2026.pdf",
+          "type": "pdf"
+        }
+      ],
+      "body": "Nora,\n\nIk stuur je de drie bestanden waar je om vroeg. Ik stuur alleen wat in het systeem staat, ik weet niet wat het betekent.\n\nDe inkoopafdeling heeft geen contract met deze coöperatie, ik heb een notitie onderaan het bestand gezet.\n\nBewaar ze alsjeblieft ergens achter slot en verwijder deze mail voor me.\n\nMaya"
+    },
+    {
+      "id": "m8",
+      "from": "Opleidingsafdeling – Kestrel Institute of Technology",
+      "address": "registrar@kestrel-tech.example",
+      "to": "nora.whitfield@postbox.example",
+      "subject": "Bevestiging gasten diploma-uitreiking 5 december 2026",
+      "time": "2026-10-20T22:50",
+      "unread": true,
+      "attachments": [],
+      "body": "Geachte mevrouw Nora Whitfield,\n\nDe universiteit heeft 02 gasten geregistreerd van student Benjamin Whitfield: mevrouw Ruth Whitfield en mevrouw Nora Whitfield.\n\nDe plaatsen van uw familie bevinden zich in rij C. Gelieve vóór 7:30 aanwezig te zijn.\n\nMet vriendelijke groet."
+    }
+  ],
+  "bank": {
+    "bankName": "Redmill Federal",
+    "accountName": "NORA WHITFIELD",
+    "accountNumber": "4471",
+    "balance": 10008,
+    "transactions": [
+      {
+        "id": "t16",
+        "direction": "out",
+        "counterparty": "CROSS CANAL TRADING",
+        "memo": "NORA RETOUR ONTERECHTE OVERBOEKING",
+        "amount": 9000,
+        "date": "2026-10-17",
+        "status": "declined"
+      },
+      {
+        "id": "t15",
+        "direction": "in",
+        "counterparty": "CROSS CANAL TRADING",
+        "memo": "BETALING GEDEELD DANK JE ZUS",
+        "amount": 9000,
+        "date": "2026-10-17",
+        "status": "completed"
+      },
+      {
+        "id": "t14",
+        "direction": "out",
+        "counterparty": "EASTGATE APOTHEEK",
+        "memo": "BLOEDDRUKMEDICIJN VOOR MAMA",
+        "amount": 84,
+        "date": "2026-10-11",
+        "status": "completed"
+      },
+      {
+        "id": "t13",
+        "direction": "out",
+        "counterparty": "SPAARDOEL",
+        "memo": "DAK VOOR MAMA",
+        "amount": 400,
+        "date": "2026-10-10",
+        "status": "completed"
+      },
+      {
+        "id": "t12",
+        "direction": "out",
+        "counterparty": "RUTH WHITFIELD",
+        "memo": "NORA AAN MAMA OKTOBER",
+        "amount": 600,
+        "date": "2026-10-06",
+        "status": "completed"
+      },
+      {
+        "id": "t11",
+        "direction": "out",
+        "counterparty": "HELEN CARTER",
+        "memo": "NORA HUUR OKT KAMER C4",
+        "amount": 320,
+        "date": "2026-10-05",
+        "status": "completed"
+      },
+      {
+        "id": "t10",
+        "direction": "in",
+        "counterparty": "WALTER CRANE",
+        "memo": "CRANE LOST LENING AF",
+        "amount": 600,
+        "date": "2026-10-05",
+        "status": "completed"
+      },
+      {
+        "id": "t09",
+        "direction": "in",
+        "counterparty": "REDMILL GRAIN CO",
+        "memo": "SALARIS SEP/2026",
+        "amount": 1720,
+        "date": "2026-10-05",
+        "status": "completed"
+      },
+      {
+        "id": "t08",
+        "direction": "out",
+        "counterparty": "RUTH WHITFIELD",
+        "memo": "ROY GERookTE VIS GELD VOOR MAMA",
+        "amount": 400,
+        "date": "2026-10-04",
+        "status": "completed"
+      },
+      {
+        "id": "t07",
+        "direction": "in",
+        "counterparty": "ROY PRUITT",
+        "memo": "BEDANKT MEISJE",
+        "amount": 400,
+        "date": "2026-10-03",
+        "status": "completed"
+      },
+      {
+        "id": "t06",
+        "direction": "out",
+        "counterparty": "WALTER CRANE",
+        "memo": "NORA LEENDE AAN DHR CRANE",
+        "amount": 600,
+        "date": "2026-09-25",
+        "status": "completed"
+      },
+      {
+        "id": "t05",
+        "direction": "out",
+        "counterparty": "SPAARDOEL",
+        "memo": "DAK VOOR MAMA",
+        "amount": 400,
+        "date": "2026-09-20",
+        "status": "completed"
+      },
+      {
+        "id": "t04",
+        "direction": "out",
+        "counterparty": "RUTH WHITFIELD",
+        "memo": "NORA AAN MAMA SEPTEMBER",
+        "amount": 600,
+        "date": "2026-09-07",
+        "status": "completed"
+      },
+      {
+        "id": "t03",
+        "direction": "out",
+        "counterparty": "VICTOR SHAW",
+        "memo": "NORA BETAALDE VIVIAN VOOR THEEDOOS",
+        "amount": 60,
+        "date": "2026-09-06",
+        "status": "completed"
+      },
+      {
+        "id": "t02",
+        "direction": "out",
+        "counterparty": "HELEN CARTER",
+        "memo": "NORA HUUR SEP KAMER C4",
+        "amount": 320,
+        "date": "2026-09-05",
+        "status": "completed"
+      },
+      {
+        "id": "t01",
+        "direction": "in",
+        "counterparty": "REDMILL GRAIN CO",
+        "memo": "SALARIS AUG/2026",
+        "amount": 1690,
+        "date": "2026-09-05",
+        "status": "completed"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e01",
+      "title": "Stationsvergadering begin seizoen",
+      "start": "2026-10-01T12:30",
+      "allDay": false,
+      "color": "#0A84FF",
+      "end": "2026-10-01T13:00",
+      "location": "Weeghokje",
+      "note": "Het werk voor het seizoen regelen. Printerpapier en inkt controleren."
+    },
+    {
+      "id": "e02",
+      "title": "Mama bezoeken",
+      "start": "2026-10-04T07:00",
+      "allDay": false,
+      "color": "#34C759",
+      "end": "2026-10-04T17:00",
+      "location": "Fernvale",
+      "note": "Roys geld voor de gerookte vis meenemen. Keukendak controleren."
+    },
+    {
+      "id": "e03",
+      "title": "Huur pension betalen",
+      "start": "2026-10-05T18:00",
+      "allDay": false,
+      "color": "#8E8E93",
+      "note": "$320, kamer C4."
+    },
+    {
+      "id": "e04",
+      "title": "Storting spaargeld dak",
+      "start": "2026-10-10T20:00",
+      "allDay": false,
+      "color": "#34C759",
+      "note": "$400."
+    },
+    {
+      "id": "e05",
+      "title": "Mama's medicijnen kopen",
+      "start": "2026-10-11T08:00",
+      "allDay": false,
+      "color": "#34C759",
+      "location": "Eastgate Apotheek"
+    },
+    {
+      "id": "e06",
+      "title": "Beginnen met avonddienst-notitieboekje",
+      "start": "2026-10-12T18:00",
+      "allDay": false,
+      "color": "#FF9F0A",
+      "note": "Elke vrachtwagen opschrijven. Aan het eind van de dienst een screenshot van de machine maken."
+    },
+    {
+      "id": "e07",
+      "title": "Dhr. Crane op cursus",
+      "start": "2026-10-15T00:00",
+      "allDay": true,
+      "color": "#8E8E93",
+      "end": "2026-10-16T23:59",
+      "location": "Kestrel City",
+      "note": "Cursus kalibratie voertuigweegbruggen, twee dagen, examen vrijdagavond. Het station heeft geen stationschef."
+    },
+    {
+      "id": "e08",
+      "title": "Weegstation speelt tegen het Magazijnteam",
+      "start": "2026-10-16T19:30",
+      "allDay": false,
+      "color": "#0A84FF",
+      "end": "2026-10-16T21:30",
+      "location": "Voetbalveld Redmill",
+      "note": "Travis speelt. Ik heb dienst, dus ik ga niet."
+    },
+    {
+      "id": "e09",
+      "title": "Lunch met Vivian",
+      "start": "2026-10-17T12:00",
+      "allDay": false,
+      "color": "#0A84FF",
+      "end": "2026-10-17T12:45",
+      "location": "Kantine"
+    },
+    {
+      "id": "e10",
+      "title": "Langs de wachtpost",
+      "start": "2026-10-18T15:00",
+      "allDay": false,
+      "color": "#FF9F0A",
+      "end": "2026-10-18T16:30",
+      "location": "Hoofdpoort",
+      "note": "Oom Hank heeft dienst. Kabel meenemen om te kopiëren."
+    },
+    {
+      "id": "e11",
+      "title": "Naar het kantoor van de directeur",
+      "start": "2026-10-20T09:00",
+      "allDay": false,
+      "color": "#FF3B30",
+      "end": "2026-10-20T10:00",
+      "location": "Molenkantoor",
+      "note": "Telefoon meenemen."
+    },
+    {
+      "id": "e12",
+      "title": "Uitnodiging politie Redmill voor gesprek",
+      "start": "2026-10-21T08:00",
+      "allDay": false,
+      "color": "#FF3B30",
+      "location": "Politiebureau Redmill"
+    },
+    {
+      "id": "e13",
+      "title": "Controle bloeddruk mama",
+      "start": "2026-10-22T07:30",
+      "allDay": false,
+      "color": "#34C759",
+      "location": "Eastgate Kliniek",
+      "note": "Ochtend vrij vragen."
+    },
+    {
+      "id": "e14",
+      "title": "Verjaardag kleine Max",
+      "start": "2026-10-24T00:00",
+      "allDay": true,
+      "color": "#FF2D55",
+      "note": "Bouwblokkenset kopen. Max wordt 3."
+    },
+    {
+      "id": "e15",
+      "title": "Deadline dakdekkers bellen",
+      "start": "2026-10-25T00:00",
+      "allDay": true,
+      "color": "#34C759",
+      "note": "Vóór het hoogwater."
+    },
+    {
+      "id": "e16",
+      "title": "Herdenkingsdag papa",
+      "start": "2026-11-08T00:00",
+      "allDay": true,
+      "color": "#AF52DE",
+      "location": "Huis van mama",
+      "note": "Zevende jaar. De middag ervoor naar huis om mama te helpen koken."
+    },
+    {
+      "id": "e17",
+      "title": "Diploma-uitreiking Ben",
+      "start": "2026-12-05T08:00",
+      "allDay": false,
+      "color": "#AF52DE",
+      "end": "2026-12-05T11:00",
+      "location": "Kestrel City",
+      "note": "Bus om 4:30. Mama's jurk meenemen."
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r6",
+      "kind": "voicemail",
+      "recordedAt": "2026-10-19T21:30",
+      "durationSec": 20,
+      "audioFile": "r6.m4a",
+      "transcript": [
+        {
+          "t": 1.2,
+          "speaker": "Ben",
+          "text": "Grote zus, met Ben. Ik heb twee plaatsen voor jou en mama geregistreerd, de uitreiking is op vijf december."
+        },
+        {
+          "t": 8.7,
+          "speaker": "Ben",
+          "text": "Ik laat die oude tablet nog steeds elke nacht een back-up van je telefoon maken, zet hem alsjeblieft niet uit."
+        },
+        {
+          "t": 14.2,
+          "speaker": "Ben",
+          "text": "Maar waarom vroeg je me laatst naar het bewaren van bestanden? Als er iets is, zeg het me."
+        }
+      ],
+      "caller": "Ben"
+    },
+    {
+      "id": "r5",
+      "kind": "memo",
+      "recordedAt": "2026-10-14T21:06",
+      "durationSec": 21,
+      "audioFile": "r5.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Nora",
+          "text": "Woensdag veertien oktober. In de avonddienst heb ik elf vrachtwagens geteld."
+        },
+        {
+          "t": 5.5,
+          "speaker": "Nora",
+          "text": "De machine meldt twaalf weegbonnen. Weer één bon te veel."
+        },
+        {
+          "t": 9.3,
+          "speaker": "Nora",
+          "text": "Op de extra bon staat vrachtwagen drie-R-P-T-twee-nul-acht, maar die vrachtwagen is om zes uur 's avonds de poort uit gegaan."
+        },
+        {
+          "t": 15.4,
+          "speaker": "Nora",
+          "text": "De bon werd geprint precies toen ik aan de dienstmaaltijd zat. Voor de tweede keer, met het notitieboekje als getuige."
+        }
+      ],
+      "title": "Vrachtwagentelling 14 oktober"
+    },
+    {
+      "id": "r2",
+      "kind": "memo",
+      "recordedAt": "2026-10-13T17:45",
+      "durationSec": 30,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Nora",
+          "text": "Dhr. Crane, gisteravond heb ik elke vrachtwagen opgeschreven. De machine heeft nog steeds één bon te veel."
+        },
+        {
+          "t": 5.9,
+          "speaker": "Dhr. Crane",
+          "text": "Ik heb het je al gezegd. Laat dat notitieboekje."
+        },
+        {
+          "t": 9.6,
+          "speaker": "Nora",
+          "text": "Maar op die bon staat mijn naam, meneer."
+        },
+        {
+          "t": 12.7,
+          "speaker": "Dhr. Crane",
+          "text": "Vrachtwagens die na negen uur 's avonds binnenkomen zijn mijn zaak. Als je dienst erop zit ga je naar huis, en hou op de bewakers te ondervragen."
+        },
+        {
+          "t": 20.1,
+          "speaker": "Nora",
+          "text": "Deze bon is vóór negen uur geprint, meneer."
+        },
+        {
+          "t": 23.1,
+          "speaker": "Dhr. Crane",
+          "text": "Dan weet ik het niet. Ga hier niet mee naar het kantoor van de directeur, dan komt het hele station in de problemen."
+        }
+      ],
+      "title": "Gesprek met Dhr. Crane"
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "recordedAt": "2026-10-11T20:50",
+      "durationSec": 22,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 1.2,
+          "speaker": "Mama",
+          "text": "Nora, met mama. Ik belde en je nam niet op."
+        },
+        {
+          "t": 6.6,
+          "speaker": "Mama",
+          "text": "Het keukendak lekt weer, ik vang het op in een teil. Maak je geen zorgen."
+        },
+        {
+          "t": 12.7,
+          "speaker": "Mama",
+          "text": "Ik heb beide doosjes medicijnen die je stuurde gekregen."
+        },
+        {
+          "t": 16.6,
+          "speaker": "Mama",
+          "text": "Als je laat werkt, denk eraan goed te eten, hoor."
+        }
+      ],
+      "caller": "Mama"
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "recordedAt": "2026-10-03T07:45",
+      "durationSec": 19,
+      "audioFile": "r4.m4a",
+      "transcript": [
+        {
+          "t": 1.2,
+          "speaker": "Dhr. Pruitt",
+          "text": "Ben jij dat, meisje? Met Roy Pruitt. Ik heb vierhonderd dollar gestuurd, oké."
+        },
+        {
+          "t": 6.6,
+          "speaker": "Dhr. Pruitt",
+          "text": "Als mijn vrachtwagen laat binnenkomt, wees dan soepel en wacht even op me, zoals altijd."
+        },
+        {
+          "t": 12.0,
+          "speaker": "Dhr. Pruitt",
+          "text": "Ik heb maar één vrachtwagen, drie-R-P-T-twee-nul-acht, onthoud die voor me. Bedankt, meisje."
+        }
+      ],
+      "caller": "Dhr. Pruitt"
+    },
+    {
+      "id": "r1",
+      "kind": "memo",
+      "recordedAt": "2026-09-28T19:12",
+      "durationSec": 21,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Nora",
+          "text": "Achtentwintig september. Mama's bloeddrukpillen zijn over twee weken op."
+        },
+        {
+          "t": 6.2,
+          "speaker": "Nora",
+          "text": "Na betaaldag langs de apotheek, twee doosjes volgens recept kopen. Ook een flesje medicinale olie."
+        },
+        {
+          "t": 12.2,
+          "speaker": "Nora",
+          "text": "Niet vergeten te vragen wat batterijen voor de bloeddrukmeter kosten."
+        },
+        {
+          "t": 15.1,
+          "speaker": "Nora",
+          "text": "Nog $1,280 tekort voor het dak. Deze maand niet te veel uitgeven."
+        }
+      ],
+      "title": "Herinnering"
+    }
+  ],
+  "files": {
+    "passcode": "1108",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "Profiel_NCC-0117.pdf",
+        "type": "pdf",
+        "date": "2026-10-19",
+        "size": "184 KB",
+        "color": "#C0392B",
+        "symbol": "doc.richtext.fill",
+        "description": "Registratieformulier leverancier, code NCC-0117, één pagina, geëxporteerd uit het boekhoudsysteem.",
+        "textBody": "REGISTRATIEFORMULIER LEVERANCIER\nCode: NCC-0117\n\nNaam leverancier: Cross Canal Cooperative Group\nAdres: Cross Canal Road, Redmill\nVertegenwoordiger: Victor Shaw\nTelefoon: (leeg)\nGoederen: verse HR-18-tarwe\nGeregistreerd voertuig: (leeg)\nOntvangende rekening: CROSS CANAL TRADING – Redmill Federal – eindigend op 8823\n\nAanmaakdatum: 28 september 2026\nGoedgekeurd door: (niet ondertekend)\n\nNotitie inkoopafdeling (M. Delgado, 19 oktober 2026): de inkoopafdeling heeft geen contract en geen bemonsteringsregistratie met deze coöperatie."
+      },
+      {
+        "id": "d2",
+        "name": "Betalingsoverzicht_NCC-0117.pdf",
+        "type": "pdf",
+        "date": "2026-10-19",
+        "size": "96 KB",
+        "color": "#C0392B",
+        "symbol": "tablecells.fill",
+        "description": "Overzicht van zes betalingsopdrachten aan leverancier NCC-0117 in oktober 2026.",
+        "textBody": "BETALINGSOVERZICHT – NCC-0117 – OKTOBER 2026\nEenheidsprijs tarwe HR-18: $1,500/ton\nOntvangende rekening: CROSS CANAL TRADING – Redmill Federal – eindigend op 8823\n\nWeegbon van 5 oktober – 9,780 kg – $14,670 – betaald 6 oktober\nWeegbon van 7 oktober – 9,860 kg – $14,790 – betaald 8 oktober\nWeegbon van 9 oktober – 9,720 kg – $14,580 – betaald 10 oktober\nWeegbon van 12 oktober – 9,900 kg – $14,850 – betaald 13 oktober\nWeegbon van 14 oktober – 9,820 kg – $14,730 – betaald 15 oktober\nWeegbon van 16 oktober – 9,840 kg – $14,760 – betaald 17 oktober\n\nTotaal: 58,920 kg – $88,380\nGoedkeurder: niet vereist (elke opdracht ligt onder de limiet van $20,000)"
+      },
+      {
+        "id": "d3",
+        "name": "Betalingsreglement_2026.pdf",
+        "type": "pdf",
+        "date": "2026-10-19",
+        "size": "212 KB",
+        "color": "#2C3E50",
+        "symbol": "doc.text.fill",
+        "description": "Uittreksel uit het betalingsreglement voor tarweaankopen 2026 van het bedrijf, artikel 6.",
+        "textBody": "BETALINGSREGLEMENT TARWEAANKOPEN 2026 (uittreksel)\n\nArtikel 6. Betalingsbevoegdheid\n6.1. Betalingsopdrachten onder $20,000: de betalingsboekhouder stelt ze op en maakt ze dezelfde dag over op basis van de weegbon. De hoofdboekhouder voert aan het eind van het kwartaal een controle achteraf uit.\n6.2. Betalingsopdrachten van $20,000 of meer: de hoofdboekhouder en de directeur tekenen voor goedkeuring vóór overmaking.\n6.3. Nieuwe leveranciersdossiers worden aangemaakt door de betalingsboekhouder; de hoofdboekhouder tekent binnen 30 dagen voor goedkeuring."
+      },
+      {
+        "id": "d4",
+        "name": "WeighMaster5_Handleiding_uittreksel.pdf",
+        "type": "pdf",
+        "date": "2026-10-14",
+        "size": "340 KB",
+        "color": "#1F4E8C",
+        "symbol": "book.closed.fill",
+        "description": "Uittreksel uit de handleiding van de weegsoftware WeighMaster 5: handmatige invoermodus en buitendisplay.",
+        "textBody": "WEIGHMASTER 5 – GEBRUIKERSHANDLEIDING (uittreksel)\n\n4.3. Modus HANDMATIGE INVOER\nWordt gebruikt bij een signaalstoring van de weegkop. De ingelogde gebruiker typt beide gewichten rechtstreeks in de weegbon. Op de geprinte weegbon staat de regel 'Modus: HANDMATIGE INVOER (MAN)'. De software vraagt niet opnieuw om het wachtwoord.\n\n4.7. Buitendisplay\nHet display schakelt zichzelf uit na 5 minuten zonder weegbon. Wanneer een gebruiker een nieuwe weegbon opent, licht het display weer op en toont het het werkelijke gewicht op het weegplatform, ook als de weegbon in handmatige invoermodus staat. Een leeg platform kan bij vochtig weer enkele tientallen kilo's van nul afwijken.\n\n5.1. Uitloggen\nDe software logt niet automatisch uit. De weegbon registreert de naam van het ingelogde account, niet wie er achter de machine zit."
+      },
+      {
+        "id": "d5",
+        "name": "Verklaring_concept.txt",
+        "type": "text",
+        "date": "2026-10-20",
+        "size": "3 KB",
+        "color": "#7F8C8D",
+        "symbol": "pencil.line",
+        "description": "Verklaring die Nora in de nacht van 20 oktober begon te typen, midden in een zin gestopt.",
+        "textBody": "VERKLARING (concept, onvoltooid)\n\nIk ben Nora Whitfield, medewerker van het weegstation, sinds 2022 werkzaam bij de maalderij.\n\n- Sinds begin oktober merkte ik dat de weegmachine op sommige dagen één weegbon meer had dan het aantal vrachtwagens. Ik heb het op 8 oktober aan Dhr. Crane gemeld, hij zei dat ik het me verkeerd herinnerde.\n- Op de avonden van 12 en 14 oktober hield ik een notitieboekje bij. Beide avonden was er één extra weegbon, geprint tijdens mijn maaltijdpauze.\n- Op de middag van 13 oktober verbood Dhr. Crane me het notitieboekje bij te houden. Later begreep ik waarom: na het einde van mijn dienst laat hij als bijverdienste vrachtwagens van buiten op de weegbrug, voor $10 per rit in de stationskas, zonder dat er een weegbon wordt geprint. Die vrachtwagens bestaan echt, Oom Hank de bewaker heeft ze allemaal gezien.\n- Op 17 oktober rond het middaguur vertelde ik iemand van de boekhouding over het notitieboekje en vroeg haar de betalingsopdrachten na te kijken.\n- Om 16:05 uur op de middag van 17 oktober kwam er $9,000 op mijn rekening. Die avond lukte het me niet het terug te storten.\n- Op de middag van 18 oktober ging ik langs bij de bewakerspost om de camerabeelden van vrijdagavond te bekijken. Ik"
+      }
+    ]
+  },
+  "suspects": [
+    {
+      "id": "crane",
+      "name": "Walter Crane",
+      "role": "Chef weegstation",
+      "color": "#455A64",
+      "symbol": "person.badge.key.fill"
+    },
+    {
+      "id": "pruitt",
+      "name": "Roy Pruitt",
+      "role": "Handelaar, vrachtwageneigenaar",
+      "color": "#6D4C41",
+      "symbol": "truck.box.fill"
+    },
+    {
+      "id": "voss",
+      "name": "Clara Voss",
+      "role": "Hoofdboekhouder",
+      "color": "#7B1FA2",
+      "symbol": "signature"
+    },
+    {
+      "id": "shaw",
+      "name": "Vivian Shaw",
+      "role": "Betalingsboekhouder",
+      "color": "#F9A825",
+      "symbol": "banknote.fill"
+    }
+  ],
+  "culpritId": "shaw",
+  "ending": {
+    "truth": [
+      "Eind september maakte Vivian Shaw leverancierscode NCC-0117 aan voor een coöperatie die nooit een kilo graan had verkocht, met haar eigen oudere broer Victor Shaw als vertegenwoordiger. Het dossier in Bestanden laat de vakken voor telefoon en goedkeurder leeg en vermeldt als ontvangende rekening Cross Canal Trading; Nora's afschrift van september laat zien dat Victor de 'oudere broer' is aan wie Vivian vroeg om namens haar geld te ontvangen.",
+      "Van 5 tot en met 16 oktober, precies tijdens de maaltijdpauze van de middagdienst volgens het dienstrooster, ging Vivian achter de weegmachine zitten die nooit uitlogt en voerde ze handmatig zes weegbonnen in op Nora's naam, met het kenteken van Roy Pruitts vrachtwagen. Elke betalingsopdracht lag onder $20,000, dus de betalingsboekhouder maakte ze zelf over en mevrouw Voss deed alleen de controle achteraf aan het eind van het kwartaal.",
+      "Nora merkte dat de machine extra weegbonnen had en begon het notitieboekje bij te houden; op de pagina van 12 oktober ontbreekt precies weegbon 4215. Dhr. Crane verbood haar het bij te houden uit angst dat de bijverdienste met weegbeurten voor vrachtwagens van buiten na 21:00 uur aan het licht zou komen, en op de avond van 16 oktober tekende hij om 21:15 uur de presentielijst in Kestrel City.",
+      "Op de avond van 16 oktober fotografeerde Nora om 20:38 uur het maaltijddienblad in de kantine. Om 20:41 uur legde de camera in het weeghokje vast dat het display 20 kg aangaf bij een lege weegbrug, terwijl op de weegbon 14,620 kg staat, en het poortlogboek toont na 19:26 uur geen binnenkomende vrachtwagen. Om 20:52 uur verliet de motor met parkeerkaart nr. 31 de poort, hoewel de kaarthouder de hele groep had verteld dat ze om 17:28 uur naar huis was gegaan; kaart 02, die van mevrouw Voss, hoort bij een auto.",
+      "Op 17 oktober rond het middaguur vertelde Nora Vivian over het notitieboekje. Om 16:05 uur die middag kwam er $9,000 van Cross Canal Trading op Nora's rekening, haar terugstorting werd geweigerd wegens overschrijding van de limiet, en de volgende dag ontving de maalderij een anonieme klacht.",
+      "Ik heb vrijdagochtend om 8 uur het verzoekschrift met dit alles ingediend. Bedankt dat je las zonder vooraf iemand te vertrouwen, mij inbegrepen. Nora's moeder stuurde net een bericht met de vraag of het lijstje in de portemonnee van haar dochter er nog in zit, want er staan nog vier dingen op die niet gekocht zijn."
+    ],
+    "wrongVerdictNote": "Klopt niet met het dossier. Leg het kenteken in de poortcamerabeelden van 20:52 uur naast de naam van de vertegenwoordiger in dossier NCC-0117, en kijk naar wie ze allebei wijzen."
+  }
+}

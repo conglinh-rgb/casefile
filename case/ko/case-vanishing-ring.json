@@ -1,0 +1,1259 @@
+{
+  "id": "vanishing-ring",
+  "title": "사라진 반지",
+  "language": "ko",
+  "voices": {
+    "Grace": {
+      "gender": "female"
+    },
+    "Logan": {
+      "gender": "male"
+    },
+    "Nora": {
+      "gender": "female"
+    },
+    "Dana 간호사": {
+      "gender": "female"
+    }
+  },
+  "narrator": {
+    "name": "Grace Holloway",
+    "role": "신부",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "calls",
+      "contact": "Nora Keane – Brindle Bay Harbor 클리닉",
+      "attempts": 3,
+      "answered": true,
+      "answeredBy": "Dana 간호사",
+      "thoughts": [
+        "5월 16일 06:52. Nora의 전화가 두 번이나 음성사서함으로 넘어간다.",
+        "동트기 세 시간 전, 클리닉이 그녀를 받았다. 진정제에 취해 숨도 겨우 쉬는 상태로.",
+        "07:05. 세 번째 시도."
+      ],
+      "audioFile": "intro_call.m4a",
+      "lines": [
+        {
+          "t": 0.4,
+          "speaker": "Dana 간호사",
+          "text": "Brindle Bay Harbor 클리닉 야간 병동입니다. 이 전화로 연락하신 분은 누구시죠?"
+        },
+        {
+          "t": 4.0,
+          "speaker": "Grace",
+          "text": "Nora 친구 Grace예요. 깨어났나요? 제발요, 상태가 어때요?"
+        },
+        {
+          "t": 7.8,
+          "speaker": "Dana 간호사",
+          "text": "자고 있어요. 의사 선생님이 혈액에서 강한 진정제를 찾아냈어요. 누군가 차에 탄 거예요."
+        },
+        {
+          "t": 14.0,
+          "speaker": "Grace",
+          "text": "차에... 그런데 스위트룸에서 반지가 사라졌어요."
+        },
+        {
+          "t": 17.6,
+          "speaker": "Dana 간호사",
+          "text": "방금 리조트 매니저가 다녀갔어요. 다들 그 방에 있던 사람은 그녀뿐이었다고 하더군요."
+        },
+        {
+          "t": 23.0,
+          "speaker": "Grace",
+          "text": "그녀 휴대폰 잘 보관해 주세요. 한 시간 안에 누군가 저 대신 살펴볼 거예요."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "내 이름은 Grace Holloway. 아홉 시간 뒤면 결혼식을 올려야 한다. 그런데 지금 나는 클리닉 병실 앞에 앉아 있다."
+    },
+    {
+      "type": "text",
+      "text": "어젯밤, 예식에서 끼기로 한 할머니의 비취 반지가 신부 대기 스위트룸에서 사라졌다. 204호는 잠겨 있었다. 안에 있던 사람은 내 들러리, Nora Keane뿐이었다."
+    },
+    {
+      "type": "text",
+      "text": "21:00에 Nora는 깊이 잠든 채 발견됐다. 의사들 말로는 누군가 그녀의 차에 수면제를 탔다고 한다. 리조트 매니저는 자꾸 그녀를 두고 '도둑'이라고 수군댄다."
+    },
+    {
+      "type": "text",
+      "text": "Nora는 나를 위해서라면 불속에도 뛰어들 사람이다. 그녀가 한 짓이 아니다. 하지만 우리에게 남은 증인은 그녀의 휴대폰뿐이다."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "휴대폰이 진실을 말한다는 걸 어떻게 알죠?",
+          "replies": [
+            "휴대폰은 정확한 시간을 남겨요. 사진, 메시지, 녹음까지. 사람은 거짓말을 해도 타임스탬프는 거짓말을 안 하죠."
+          ]
+        },
+        {
+          "text": "전부 살펴볼게요. 어디서부터 시작하죠?",
+          "replies": [
+            "좋아요. 한 시간, 일 분이 다 중요하니까 하나하나 꼼꼼히 읽어 주세요."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "5월 16일 토요일 07:10. 예식은 16:00에 시작한다. Nora는 어젯밤 반지 사진을 찍어 두었다."
+    },
+    {
+      "type": "text",
+      "text": "거기서부터 시작하자. 사진 앱을 열고 화장대 위 반지 사진을 찾아라."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "휴대폰에 사진 앱이 열려 있다. Nora는 결혼식 전날 저녁, 스위트룸 화장대 위의 반지를 찍었다.",
+      "prompt": "Nora가 화장대 위 반지를 찍은 시간은 몇 시인가?",
+      "accepted": [
+        "19:34",
+        "1934",
+        "19.34",
+        "19 34",
+        "오후 7:34",
+        "오후 7시 34분",
+        "19시 34분",
+        "7시 34분",
+        "7:34 pm",
+        "7:34pm",
+        "734 pm",
+        "734pm",
+        "7.34 pm",
+        "7 34 pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "19:30",
+          "reply": "가까워요. 하지만 사진에는 정확한 분이 찍혀 있어요. 타임스탬프를 읽어 보세요."
+        },
+        {
+          "answer": "20:18",
+          "reply": "그건 훨씬 나중이에요. 파란 상자에 든 반지 사진을 찾으세요."
+        }
+      ],
+      "correctReply": "정답, 19:34. 그 시각 반지는 아직 화장대 위 파란 벨벳 상자 안에 있었다. 그날 저녁 누가 또 일하고 있었는지는 Nora의 메모에 있을지도 모른다.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "사진 앱을 열고 반지 상자를 찾으세요.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "화장대 위 파란 상자에 든 반지 사진을 열고 촬영 시간을 확인하세요.",
+          "appId": "photos",
+          "itemId": "p01"
+        },
+        {
+          "level": 3,
+          "text": "시간은 19:30에서 19:40 사이입니다.",
+          "appId": "photos",
+          "itemId": "p01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Nora의 메모가 열려 있다. 이제 차 문제다. Nora가 약에 취했다면, 누군가 그녀에게 찻잔을 건넸다는 뜻이다.",
+      "prompt": "Nora에게 차를 가져다준 사람은 누구인가?",
+      "accepted": [
+        "Miles",
+        "Miles Draper",
+        "Draper",
+        "마일스",
+        "마일스 드레이퍼",
+        "사진작가",
+        "웨딩 사진작가",
+        "사진작가 Miles",
+        "Draper Miles",
+        "Mr Miles",
+        "Mr Draper",
+        "Mr. Miles",
+        "Mr. Draper",
+        "the photographer",
+        "photographer",
+        "Miles the photographer",
+        "the wedding photographer",
+        "wedding photographer"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Hazel",
+          "reply": "Hazel은 카드키를 빌렸지만 차는 가져오지 않았어요. Nora가 Grace에게 보낸 메시지를 읽어 보세요."
+        },
+        {
+          "answer": "Logan",
+          "reply": "Logan은 다른 곳에서 시끄럽게 굴고 있었어요. Nora는 누가 차를 가져왔다고 했죠?"
+        }
+      ],
+      "correctReply": "정답, 사진작가 Miles가 19:55쯤 차를 가져왔다. 친절한 행동 하나, 그리고 Nora는 곯아떨어졌다. 일정표를 계속 따라가자. 모든 게 정확히 언제 일어나기로 되어 있었을까?",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "5월 15일 저녁 Nora와 Grace의 채팅을 읽어 보세요.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Grace와의 채팅을 열고 Nora의 19:57 메시지를 읽으세요.",
+          "appId": "messages",
+          "itemId": "c-grace"
+        },
+        {
+          "level": 3,
+          "text": "Nora가 이렇게 썼어요: 'Miles가 차 가져다줬어, 너무 다정해'. 메시지에 이름이 나와 있어요.",
+          "appId": "messages",
+          "itemId": "c-grace"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "context": "Nora는 결혼식 전날 사진작가 일정을 적은 메모를 가지고 있다.",
+      "prompt": "촬영 리스트 메모에 따르면 일몰은 몇 시인가?",
+      "accepted": [
+        "18:21",
+        "1821",
+        "18.21",
+        "18 21",
+        "오후 6:21",
+        "오후 6시 21분",
+        "18시 21분",
+        "6시 21분",
+        "6:21 pm",
+        "6:21pm",
+        "621 pm",
+        "621pm",
+        "6.21 pm",
+        "6 21 pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "17:50",
+          "reply": "그건 Miles가 골든아워 촬영을 시작하는 시간이에요. '일몰'이라고 적힌 줄을 찾으세요."
+        },
+        {
+          "answer": "18:30",
+          "reply": "그건 촬영이 끝나는 시간이에요. 일몰 줄을 찾으세요."
+        }
+      ],
+      "correctReply": "정답, 일몰은 18:21이었다. 기억해 두자. 하늘이 나중에 중요해진다. 이제 Nora의 음성 메모가 열렸다.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "메모 앱을 살펴보세요.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "'촬영 리스트 (Miles 제공)'라는 제목의 메모를 여세요.",
+          "appId": "notes",
+          "itemId": "n1"
+        },
+        {
+          "level": 3,
+          "text": "일몰 줄은 골든아워 줄 바로 아래에 있어요.",
+          "appId": "notes",
+          "itemId": "n1"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "플로리스트 Tobias는 청구서 문제로 언짢아했다. 리조트 보안팀 메일에 그가 떠난 시간이 나와 있을 것이다.",
+      "prompt": "플로리스트가 리조트 게이트를 나간 시간은 몇 시인가?",
+      "accepted": [
+        "19:45",
+        "1945",
+        "19.45",
+        "19 45",
+        "오후 7:45",
+        "오후 7시 45분",
+        "19시 45분",
+        "7시 45분",
+        "7:45 pm",
+        "7:45pm",
+        "745 pm",
+        "745pm",
+        "7.45 pm",
+        "7 45 pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "17:42",
+          "reply": "그건 그가 도착한 시간이에요. 나간 기록을 찾으세요."
+        },
+        {
+          "answer": "21:10",
+          "reply": "그건 케이터링 트럭이에요. 플로리스트가 아니고요."
+        }
+      ],
+      "correctReply": "정답, 플로리스트의 밴은 19:45에 떠났다. 차를 건네기 전, 반지가 사라지기 전이다. Tobias는 혐의를 벗었다. 사진에 동영상이 하나 나타났다.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Hazel의 꽃 장식 동영상"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "메일 앱에서 게이트 기록을 확인하세요.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "리조트 보안팀 메일 '게이트 기록, 5월 15일'을 열고 플로리스트의 밴을 찾으세요.",
+          "appId": "mail",
+          "itemId": "m-gate"
+        },
+        {
+          "level": 3,
+          "text": "플로리스트는 Tobias Marsh, 꽃 배달 밴, 방향 OUT으로 기록되어 있어요.",
+          "appId": "mail",
+          "itemId": "m-gate"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "mediaOnly": true,
+      "context": "웨딩플래너 Hazel은 10분 동안 Nora의 카드키를 갖고 있었다. 그녀는 홀에서 꽃 아치를 촬영하고 있었다고 말한다.",
+      "prompt": "Hazel의 꽃 장식 동영상은 몇 시에 시작하는가?",
+      "accepted": [
+        "20:20",
+        "2020",
+        "20.20",
+        "20 20",
+        "오후 8:20",
+        "오후 8시 20분",
+        "20시 20분",
+        "8시 20분",
+        "8:20 pm",
+        "8:20pm",
+        "820 pm",
+        "820pm",
+        "8.20 pm",
+        "8 20 pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "20:00",
+          "reply": "그건 카드키를 돌려준 시간이에요. 동영상은 더 나중에 시작해요."
+        },
+        {
+          "answer": "20:45",
+          "reply": "그건 촬영을 멈췄다고 그녀가 말한 시간이에요. 동영상 시작 부분의 시계를 읽으세요."
+        }
+      ],
+      "correctReply": "정답, 동영상은 20:20에 시작한다. 반지가 사라지는 동안 Hazel은 홀에서 카메라에 찍히고 있었다. 메시지에 새 채팅이 나타났다.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-logan-bar",
+            "label": "Logan과의 채팅"
+          },
+          {
+            "id": "photos.p07",
+            "label": "바 영수증"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "사진 앱에서 동영상을 여세요.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 2,
+          "text": "동영상을 보고 왼쪽 위 모서리의 타임스탬프를 읽으세요.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "첫 프레임의 표시는 05/15/2026 20:20:00입니다.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "Logan은 돈 문제로 다퉜다. 그는 20:24에 Nora에게 음성 메시지를 남겼고, 영수증 사진도 나왔다.",
+      "prompt": "Logan은 음성 메시지를 남길 때 어디에 있었는가?",
+      "accepted": [
+        "바",
+        "리조트 바",
+        "호텔 바",
+        "술집",
+        "Gullcrest 바",
+        "Gullcrest 리조트 바",
+        "바에",
+        "리조트 바에",
+        "bar",
+        "the bar",
+        "resort bar",
+        "the resort bar",
+        "at the bar",
+        "in the bar",
+        "at the resort bar",
+        "in the resort bar",
+        "the hotel bar",
+        "hotel bar",
+        "bar at the resort",
+        "the bar at the resort",
+        "Gullcrest Resort Bar",
+        "Gullcrest bar",
+        "the Gullcrest bar"
+      ],
+      "nearMisses": [
+        {
+          "answer": "스위트룸",
+          "reply": "Logan은 Nora의 스위트룸 근처에 없었어요. 음악 소리를 듣고 영수증을 읽어 보세요."
+        },
+        {
+          "answer": "홀",
+          "reply": "홀에 있던 건 Hazel이에요. Logan은 더 시끄러운 곳에 있었어요."
+        }
+      ],
+      "correctReply": "정답, Logan은 리조트 바에 있었다. 음성 메시지와 20:31 영수증 둘 다 그가 거기 있었음을 보여준다. Logan은 혐의를 벗었다. 사진이 하나 더 나타났다.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p09",
+            "label": "Miles의 일몰 사진"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "음성 메모에서 Logan의 음성 메시지를 들어 보세요.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "20:24 Logan의 음성 메시지를 열고 음악에 대해 뭐라고 하는지 읽으세요.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "두 번째 줄에서 말해요. 그는 리조트 ...에 있다고요.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "mediaOnly": true,
+      "context": "20:25에 Miles는 단톡방에 '만에서 보는 실시간 일몰' 사진을 올렸다. Nora는 그 사진을 휴대폰에 저장했다.",
+      "prompt": "Miles의 '실시간 일몰' 사진은 실제로 언제 찍혔는가?",
+      "accepted": [
+        "18:22",
+        "1822",
+        "18.22",
+        "18 22",
+        "오후 6:22",
+        "오후 6시 22분",
+        "18시 22분",
+        "6시 22분",
+        "6:22 pm",
+        "6:22pm",
+        "622 pm",
+        "622pm",
+        "6.22 pm",
+        "6 22 pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "20:25",
+          "reply": "그건 그가 사진을 보낸 시간이에요. 사진이 찍힌 시간을 읽으세요."
+        },
+        {
+          "answer": "18:21",
+          "reply": "그건 일몰 시간이에요. 사진 자체의 타임스탬프를 읽으세요."
+        }
+      ],
+      "correctReply": "정답, 사진은 18:22에 찍혔다. Miles가 '실시간'이라고 한 시점보다 두 시간 전이다. 그는 20:25의 알리바이를 조작하고 있었다. 새 채팅이 나타났다.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-miles",
+            "label": "Miles와의 채팅"
+          },
+          {
+            "id": "photos.p10",
+            "label": "Miles의 리허설 묶음 사진"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Miles가 보낸 사진들을 살펴보세요.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Miles의 일몰 사진을 열고 언제 찍혔는지 확인하세요.",
+          "appId": "photos",
+          "itemId": "p09"
+        },
+        {
+          "level": 3,
+          "text": "촬영 시간은 일몰(18:21) 몇 분 뒤예요.",
+          "appId": "photos",
+          "itemId": "p09"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "23:40에 Miles가 Nora에게 '리허설 사진'을 보냈다. 그중 한 장은 묶음에 들어가면 안 되는 사진이었다.",
+      "prompt": "20:18 거울 사진에서 카메라 스트랩은 무슨 색인가?",
+      "accepted": [
+        "주황색",
+        "주황",
+        "오렌지색",
+        "오렌지",
+        "주황색 스트랩",
+        "밝은 주황색",
+        "귤색",
+        "주홍색",
+        "orange",
+        "orange strap",
+        "an orange strap",
+        "the strap is orange",
+        "it's orange",
+        "it is orange",
+        "bright orange",
+        "orange colour",
+        "orange color",
+        "a bright orange strap",
+        "tangerine"
+      ],
+      "nearMisses": [
+        {
+          "answer": "빨간색",
+          "reply": "빨간색이 아니다. 거울에 비친 스트랩을 확대해 봐."
+        },
+        {
+          "answer": "검은색",
+          "reply": "거울에 비친 건 검은색보다 훨씬 밝은 색이다."
+        }
+      ],
+      "correctReply": "정답, 주황색. 20:18, 텅 빈 화장대의 거울에 Miles의 주황색 스트랩이 비쳐 있다. 이게 휴대폰에 남은 마지막 단서다.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Miles가 채팅방에 보낸 사진을 확인해 봐.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "스위트룸 화장대를 찍은 20:18 사진을 열고 거울을 살펴봐.",
+          "appId": "photos",
+          "itemId": "p10"
+        },
+        {
+          "level": 3,
+          "text": "거울 속에 귤 빛깔의 스트랩이 걸려 있다.",
+          "appId": "photos",
+          "itemId": "p10"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "틀렸다. 휴대폰 속 사실들을 다시 살펴봐.",
+    "맞지 않는다. 방금 연 항목을 다시 읽어 봐.",
+    "틀렸다. 필요한 사실은 아직 휴대폰 안에 있다.",
+    "맞지 않는다. 휴대폰 속 시간과 이름을 다시 확인해 봐."
+  ],
+  "finalePrompt": "Nora의 휴대폰에 있는 사실은 이게 전부다. 이 사실들로 볼 때, 반지를 가져간 사람은 누구인가?",
+  "phone": {
+    "ownerName": "Nora Keane",
+    "clock": "07:10",
+    "today": "2026-05-16",
+    "wallpaperColor": "#6B3A52",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#E87BA6",
+        "symbol": "person.2.fill",
+        "caption": "Nora와 Grace",
+        "imageFile": "p04.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 5,
+        "markedDays": [
+          15,
+          16
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "메시지",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "아직 아무것도 없음",
+        "placeholderCaption": "Nora의 메시지",
+        "badgeCount": 3
+      },
+      {
+        "id": "photos",
+        "name": "사진",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "아직 아무것도 없음",
+        "placeholderCaption": "휴대폰 속 사진",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "메모",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "아직 아무것도 없음",
+        "placeholderCaption": "Nora의 메모",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "음성 메모",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "아직 아무것도 없음",
+        "placeholderCaption": "녹음 및 음성 메시지",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "메일",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "아직 아무것도 없음",
+        "placeholderCaption": "Nora의 메일",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-grace",
+      "name": "Grace (신부)",
+      "color": "#E87BA6",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-05-15T17:20",
+          "text": "Nora, 오늘 밤 완벽할 거야. 리허설 전에 나 울게 하지 마!"
+        },
+        {
+          "from": "me",
+          "time": "2026-05-15T17:24",
+          "text": "안 울 거야. 휴지랑 키 카드 내가 챙겼어."
+        },
+        {
+          "from": "me",
+          "time": "2026-05-15T18:50",
+          "text": "Miles가 할머니 반지 얼마나 하냐고 물어보더라. 사진작가가 묻기엔 좀 이상한 질문이지."
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T18:53",
+          "text": "아, 신경 쓰지 마. 디테일에 집착하는 사람이야. 반지는 스위트룸에 잘 잠가 둬."
+        },
+        {
+          "from": "me",
+          "time": "2026-05-15T19:34",
+          "text": "반지는 화장대 위 파란 상자에 있어. 204호 스위트룸 잠갔어."
+        },
+        {
+          "from": "me",
+          "time": "2026-05-15T19:57",
+          "text": "Miles가 차 갖다줬어, 너무 친절하다. 긴장 풀라고 캐모마일이래."
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T20:00",
+          "text": "아이고, 다 마셔. 리허설 디너 끝났으니까 푹 쉬어."
+        },
+        {
+          "from": "me",
+          "time": "2026-05-15T20:14",
+          "text": "너무 조려 5분만 누울게"
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T20:20",
+          "text": "Nora? 괜찮아? 오타 투성이야!"
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T21:05",
+          "text": "NORA, 어디야? Hazel이 반지 상자가 비었대!!"
+        },
+        {
+          "from": "them",
+          "time": "2026-05-16T06:52",
+          "text": "깨는 대로 바로 전화해. 나 클리닉 문 앞이야."
+        }
+      ]
+    },
+    {
+      "id": "c-crew",
+      "name": "웨딩 크루 💍",
+      "color": "#F2A13C",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-05-15T17:45",
+          "text": "5분 뒤 골든아워 시작! Miles, 출동!"
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T19:02",
+          "text": "여러분, 테라스에서 리허설 디너 시작해요! 배 든든히 비워 오세요."
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T20:25",
+          "text": "지금 만에서 LIVE로! 골든아워는 언제 봐도 질리지 않네."
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T20:25",
+          "text": "(사진)",
+          "imageFile": "p09.jpg"
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T20:27",
+          "text": "너무 예쁘다!!"
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T20:31",
+          "text": "잠깐, 해 진 지 한참 됐는데?"
+        }
+      ]
+    },
+    {
+      "id": "c-hazel",
+      "name": "Hazel (웨딩플래너)",
+      "color": "#5AC9B4",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-05-15T19:50",
+          "text": "Nora, 키 카드 10분만 빌려줄 수 있어요? 꽃을 홀로 옮겨야 해서요."
+        },
+        {
+          "from": "me",
+          "time": "2026-05-15T19:52",
+          "text": "그럼요. 문 옆 테이블 위에 있어요."
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T20:00",
+          "text": "카드 테이블에 다시 뒀어요. 고마워요, 덕분에 살았어요!"
+        },
+        {
+          "from": "me",
+          "time": "2026-05-15T20:02",
+          "text": "확인했어요, 고마워요!"
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T21:00",
+          "text": "Nora, 노크했는데 대답이 없어서 예비 카드로 들어갔어요. 반지 상자가 비어 있어요."
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T21:03",
+          "text": "지금 바로 Grace랑 보안팀에 연락할게요."
+        }
+      ]
+    },
+    {
+      "id": "c-mom",
+      "name": "엄마",
+      "color": "#C97B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-05-14T21:10",
+          "text": "Nora, Grace 어머님 숄 잊지 마."
+        },
+        {
+          "from": "me",
+          "time": "2026-05-14T21:15",
+          "text": "챙겼어, 엄마. 사랑해."
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T12:30",
+          "text": "뛰어다니기 전에 밥부터 먹어, 얘야."
+        }
+      ]
+    },
+    {
+      "id": "c-logan-bar",
+      "name": "Logan (신랑 사촌)",
+      "color": "#C95A5A",
+      "unread": true,
+      "availableAfterQuestion": 5,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-05-15T19:10",
+          "text": "네 친구 신랑이 나한테 $3,000 안 빌려준대. 가족인데! 네가 말 좀 해 봐."
+        },
+        {
+          "from": "me",
+          "time": "2026-05-15T19:13",
+          "text": "Logan, 오늘 밤은 안 돼. 제발."
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T19:14",
+          "text": "알았어. 바에 갈 거야. 기다리지 마."
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T20:35",
+          "text": "소리 질러서 미안. 내 음성 메시지 받았어? 아니, 내가 남긴 거."
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T20:36",
+          "text": "영수증이야, 나 8시부터 여기 있었다는 거 못 믿겠으면.",
+          "imageFile": "p07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "c-miles",
+      "name": "Miles (사진작가)",
+      "color": "#E8761A",
+      "unread": true,
+      "availableAfterQuestion": 7,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-05-15T19:52",
+          "text": "차 가는 중이에요. 긴장 풀리게 캐모마일로."
+        },
+        {
+          "from": "me",
+          "time": "2026-05-15T19:56",
+          "text": "고마워요, Miles. 최고예요."
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T23:40",
+          "text": "약속한 리허설 사진이에요!"
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T23:40",
+          "text": "(묶음 7)",
+          "imageFile": "p10.jpg"
+        },
+        {
+          "from": "them",
+          "time": "2026-05-16T07:15",
+          "text": "그 묶음 지워 주세요, 제 실수예요, 폴더를 잘못 골랐어요."
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "p01",
+      "fileName": "IMG_6012.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-05-15T19:34",
+      "location": "204호 스위트룸",
+      "color": "#6B8DB5",
+      "symbol": "sparkles",
+      "caption": "반지 상자",
+      "description": "19:34에 촬영된 사진. 스위트룸 화장대 위에 파란 벨벳 반지 상자가 열려 있고, 그 안에 집안 대대로 내려온 비취 반지가 들어 있다. 화장대 뒤로 204호 스위트룸의 거울이 보인다."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_6003.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2026-05-15T19:01",
+      "location": "테라스",
+      "color": "#C99A5A",
+      "symbol": "photo.fill",
+      "caption": "리허설 테이블",
+      "description": "19:01, 만이 내려다보이는 테라스의 긴 리허설 디너 테이블. 유리 랜턴과 흰 꽃, 이름표가 놓여 있다."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_5987.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2026-05-15T17:15",
+      "location": "복도",
+      "color": "#8E8E93",
+      "symbol": "person.badge.key.fill",
+      "caption": "스위트룸 문",
+      "description": "'Suite 204'라고 적힌 황동 명패가 달린 스위트룸 문. 옆에 키 카드 리더기가 있다."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_5990.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2026-05-15T17:30",
+      "location": "204호 스위트룸",
+      "color": "#E87BA6",
+      "symbol": "person.2.fill",
+      "caption": "Nora와 Grace",
+      "description": "커플 가운을 입은 Nora와 신부 Grace가 신부 대기실 창가 앞에서 웃으며 찍은 셀카."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_6020.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2026-05-15T19:15",
+      "location": "홀",
+      "color": "#7BC95A",
+      "symbol": "leaf.fill",
+      "caption": "꽃 아치",
+      "description": "예식 홀에 설치 중인 키 큰 흰색·분홍색 꽃 아치 두 개. 아래에 사다리와 양동이가 놓여 있다."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_6001.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2026-05-15T19:05",
+      "location": "테라스",
+      "color": "#E8761A",
+      "symbol": "camera.fill",
+      "caption": "단체 사진",
+      "description": "Grace, 신랑, Hazel, Logan, Nora, Miles의 단체 사진. Miles는 목에 건 밝은 주황색 스트랩으로 카메라를 들고 있다."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_6044.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2026-05-15T20:31",
+      "location": "리조트 바",
+      "color": "#C95A5A",
+      "symbol": "doc.text.fill",
+      "caption": "바 영수증",
+      "description": "'Gullcrest Resort Bar, 05/15/2026, 20:31'이라고 인쇄된 바 영수증. 맥주 세 잔과 땅콩 한 접시, 테이블명은 LOGAN.",
+      "availableAfterQuestion": 5
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_6015.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2026-05-15T18:05",
+      "location": "만 데크",
+      "color": "#E89A3C",
+      "symbol": "water.waves",
+      "caption": "골든아워의 만",
+      "description": "18:05에 Nora가 데크에서 찍은 만 사진. 주황빛 해가 수면 위에 낮게 걸려 있고, 왼쪽에 나무 보트가 있다."
+    },
+    {
+      "id": "p09",
+      "fileName": "DSC_8841.JPG",
+      "imageFile": "p09.jpg",
+      "takenAt": "2026-05-15T18:22",
+      "location": "만 데크",
+      "color": "#E89A3C",
+      "symbol": "water.waves",
+      "caption": "Miles의 'LIVE' 사진",
+      "description": "해가 수평선에 막 닿은 골든아워의 만, 왼쪽에 나무 보트. 5월 15일 18:22 촬영. Miles가 20:25에 단체 채팅방에 보낸 것을 저장한 사진.",
+      "availableAfterQuestion": 6
+    },
+    {
+      "id": "p10",
+      "fileName": "DSC_8867.JPG",
+      "imageFile": "p10.jpg",
+      "takenAt": "2026-05-15T20:18",
+      "location": "204호 스위트룸",
+      "color": "#E8761A",
+      "symbol": "camera.fill",
+      "caption": "리허설 묶음 #7",
+      "description": "20:18, 204호 스위트룸 안에서 촬영. 화장대는 비어 있고 반지 상자도 없다. 거울에는 밝은 주황색 스트랩에 매달린 카메라가 비친다.",
+      "availableAfterQuestion": 7
+    }
+  ],
+  "videos": [
+    {
+      "id": "v01",
+      "fileName": "VID_6030.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2026-05-15T20:20",
+      "durationSec": 8,
+      "location": "홀",
+      "caption": "꽃 아치",
+      "description": "Hazel이 홀의 꽃 아치를 찍은 영상. 첫 프레임의 오버레이는 05/15/2026 20:20:00이고 20:20:08까지 이어진다. Hazel이 마지막 리본을 다는 중이라고 말하는 목소리가 들린다.",
+      "availableAfterQuestion": 4
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "촬영 목록 (Miles 제공)",
+      "modifiedAt": "2026-05-15T09:00",
+      "body": "5월 15일 촬영 목록:\n17:50 골든아워 시작, 만 데크.\n일몰 18:21.\n18:30 골든아워 종료.\n19:00 리허설 디너, 테라스.\n19:05 단체 사진."
+    },
+    {
+      "id": "n2",
+      "title": "스위트룸 체크리스트",
+      "modifiedAt": "2026-05-15T17:20",
+      "body": "204호 스위트룸 키 카드: 나만 사용.\n반지 상자는 화장대 위, 파란 벨벳.\n문은 내가 복도에 있을 때만 걸쇠만 걸어 둘 것.\n반지 상자를 절대 방치하지 말 것."
+    },
+    {
+      "id": "n3",
+      "title": "신부 들러리 할 일",
+      "modifiedAt": "2026-05-14T22:00",
+      "body": "Grace 베일 찾아오기.\nHazel이랑 꽃 아치 확인.\n서약 때 쓸 휴지.\nMiles 카메라 앞에서 웃기."
+    },
+    {
+      "id": "n4",
+      "title": "축사 초안",
+      "modifiedAt": "2026-05-13T23:30",
+      "body": "Grace, 넌 네 농담에 웃어 주는 단 한 사람을 찾았어.\n신부를 위해, 신랑을 위해, 영원을 위해."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m-gate",
+      "from": "Gullcrest 리조트 보안팀",
+      "address": "security@gullcrest-resort.example",
+      "to": "Nora Keane",
+      "subject": "출입 기록, 5월 15일",
+      "time": "2026-05-16T06:30",
+      "unread": true,
+      "body": "출입 기록, 5월 15일 금요일:\n17:42 IN 꽃 배달 밴, Tobias Marsh\n18:50 IN 케이터링 트럭\n19:45 OUT 꽃 배달 밴, Tobias Marsh\n21:10 OUT 케이터링 트럭\n19:45 이후 21:10까지 정문을 통과한 다른 차량은 없음.",
+      "attachments": [
+        {
+          "name": "gate-log-15-05.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m-tobias",
+      "from": "Tobias Marsh",
+      "address": "tobias@marshflowers.example",
+      "to": "Nora Keane",
+      "subject": "2차 독촉: 미납 꽃 대금 청구서",
+      "time": "2026-05-14T18:00",
+      "body": "Nora,\n벌써 세 번째 말씀드립니다. 아치 대금 $2,400 청구서가 아직도 미결제 상태예요.\n내일 납품은 하겠지만, 필요 이상으로 단 1분도 더 머물지 않을 겁니다.\nTobias.",
+      "attachments": []
+    },
+    {
+      "id": "m-venue",
+      "from": "Hazel Brandt",
+      "address": "hazel@brandtevents.example",
+      "to": "Nora Keane",
+      "subject": "진행표, 5월 15일 금요일",
+      "time": "2026-05-15T08:00",
+      "body": "진행표:\n19:00 리허설 디너, 테라스.\n20:20 홀에 꽃 아치 설치 (Grace에게 보여줄 진행 상황 촬영 예정).\n21:00 신부 대기실 점검.\nHazel.",
+      "attachments": []
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r1",
+      "kind": "memo",
+      "title": "나에게 남기는 메모",
+      "recordedAt": "2026-05-15T20:11",
+      "durationSec": 17,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Nora",
+          "text": "좋아... 나한테 남기는 메모. 반지는 파란 상자 안에 잘 있어."
+        },
+        {
+          "t": 5.0,
+          "speaker": "Nora",
+          "text": "Miles가 가져온 차 받으러 나가면서 문을 걸쇠만 걸어 놨어."
+        },
+        {
+          "t": 9.6,
+          "speaker": "Nora",
+          "text": "왜 이렇게... 졸리지? 방이... 좀 빙글빙글 돌아."
+        },
+        {
+          "t": 14.0,
+          "speaker": "Nora",
+          "text": "딱 5분만. 5분만."
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "caller": "Logan Pike",
+      "recordedAt": "2026-05-15T20:24",
+      "durationSec": 15,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.5,
+          "speaker": "Logan",
+          "text": "Nora, 나 Logan이야. 전화 좀 받아!"
+        },
+        {
+          "t": 2.8,
+          "speaker": "Logan",
+          "text": "나 리조트 바에 있는데, 밴드 소리가 너무 커서 그냥 들어."
+        },
+        {
+          "t": 7.0,
+          "speaker": "Logan",
+          "text": "오늘 저녁에 그 대출 얘기로 소리 지른 거, 내가 선을 넘었어."
+        },
+        {
+          "t": 11.2,
+          "speaker": "Logan",
+          "text": "Grace한테 미안하다고 전해 줘. 꼭 갚을게, 맹세해. 전화 줘."
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "caller": "Grace Holloway",
+      "recordedAt": "2026-05-16T06:50",
+      "durationSec": 18,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Grace",
+          "text": "Nora, 나야. 지금 클리닉 앞이야."
+        },
+        {
+          "t": 3.4,
+          "speaker": "Grace",
+          "text": "누가 네 차에 약을 탔대. 네가 그런 게 아니라는 거 알아."
+        },
+        {
+          "t": 8.4,
+          "speaker": "Grace",
+          "text": "다들 네가 반지를 가져갔다고 생각해. 반지 따윈 상관없어, 난 네가 걱정이야."
+        },
+        {
+          "t": 14.0,
+          "speaker": "Grace",
+          "text": "예식은 4시야. 일어나. 제발."
+        }
+      ]
+    }
+  ],
+  "suspects": [
+    {
+      "id": "logan",
+      "name": "Logan Pike",
+      "role": "신랑 사촌",
+      "color": "#C95A5A",
+      "symbol": "person.fill",
+      "imageFile": "s-logan.jpg"
+    },
+    {
+      "id": "hazel",
+      "name": "Hazel Brandt",
+      "role": "웨딩플래너",
+      "color": "#5AC9B4",
+      "symbol": "pencil.and.list.clipboard",
+      "imageFile": "s-hazel.jpg"
+    },
+    {
+      "id": "miles",
+      "name": "Miles Draper",
+      "role": "웨딩 사진작가",
+      "color": "#E8761A",
+      "symbol": "camera.fill",
+      "imageFile": "s-miles.jpg"
+    },
+    {
+      "id": "tobias",
+      "name": "Tobias Marsh",
+      "role": "리조트 플로리스트",
+      "color": "#7BC95A",
+      "symbol": "leaf.fill",
+      "imageFile": "s-tobias.jpg"
+    }
+  ],
+  "culpritId": "miles",
+  "ending": {
+    "truth": [
+      "19:34에 Nora는 화장대 위 파란 상자에 든 가보 반지를 사진으로 찍었다. 19:55경 Miles가 '긴장 풀라고' 캐모마일 차를 가져다주었다. 차에는 수면제 가루가 섞여 있었다. 20:11에 남긴 음성 메모는 발음이 꼬여 있었고, 20:14에는 '너무 졸려어'라는 문자를 보내고 있었다.",
+      "Nora는 Miles에게 차를 받으려고 문을 걸쇠만 걸어 둔 채였다. 20:18에 Miles는 다시 방에 들어와 반지를 가져갔고, 그 과정에서 텅 빈 화장대를 실수로 찍었다. 그 사진 속 거울에 그의 주황색 카메라 스트랩이 비치고 있다.",
+      "20:25에 Miles는 단체 채팅방에 '실시간 노을' 사진을 올렸다. EXIF를 보면 그 사진은 18:22에 찍힌 것으로, 그가 직접 만든 촬영 리스트에 적힌 일몰 시각 18:21 직후다. 알리바이용이었지만, 하객들은 해가 진 지 한참 됐다는 걸 눈치챘다.",
+      "다른 용의자들은 모두 알리바이가 있다. Tobias는 19:45에 게이트로 나갔다. Hazel은 20:00에 키 카드를 반납했고 20:20부터 아치를 촬영하고 있었다. Logan은 빚 문제로 소리를 질렀지만, 20:24의 음성 메시지와 20:31의 바 영수증이 그가 리조트 바에 있었음을 증명한다.",
+      "23:40에 Miles는 Nora에게 '리허설 사진'을 보냈다. 그런데 그 묶음에 거울 사진이 실수로 섞여 있었다. 경찰은 Brindle Bay의 한 전당포에서 Miles의 신분증으로 맡겨진 반지를 찾아냈다. 브로커에게 진 $18,000의 빚을 갚으려고 저당 잡힌 것이었다. Nora는 오후에 깨어나 16:00에 Grace의 손을 잡고 버진 로드를 걸었다.",
+      "Nora의 휴대폰을 꼼꼼히 살펴봐 주셔서 감사합니다. 반지는 다시 Grace의 손가락에 돌아왔습니다."
+    ],
+    "wrongVerdictNote": "엉뚱한 사람입니다. Miles의 '실시간' 노을 사진이 실제로 찍힌 시각을 일몰 시각 18:21과 비교해 보고, 20:18 거울 사진 속 스트랩을 살펴보세요."
+  }
+}

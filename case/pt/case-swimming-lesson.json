@@ -1,0 +1,2068 @@
+{
+  "id": "swimming-lesson",
+  "title": "A Aula de Natação",
+  "language": "pt",
+  "voices": {
+    "Caixa Joan": {
+      "gender": "female"
+    },
+    "Claire Dawson": {
+      "gender": "female"
+    },
+    "Derek Holt": {
+      "gender": "male"
+    },
+    "Marcus Reed": {
+      "gender": "male"
+    },
+    "Sra. Tate": {
+      "gender": "female"
+    },
+    "Tessa Lang": {
+      "gender": "female"
+    }
+  },
+  "narrator": {
+    "name": "Hannah Brooks",
+    "role": "Pai/mãe de aluno da aula de natação",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "news",
+      "channel": "Plantão de Notícias Willow Creek",
+      "headline": "Criança escorrega na piscina de Willow Creek, pais exigem a suspensão da professora",
+      "videoFile": "intro_news.mp4",
+      "posterFile": "intro_news_poster.jpg",
+      "durationSec": 17,
+      "lines": [
+        {
+          "t": 1.0,
+          "text": "Na manhã de 13 de junho, um jovem aluno escorregou nos degraus da piscina de Willow Creek."
+        },
+        {
+          "t": 6.6,
+          "text": "Muitos pais culparam a professora responsável pela turma."
+        },
+        {
+          "t": 9.7,
+          "text": "A administração da piscina disse que o livro de presença estava de acordo com as regras."
+        },
+        {
+          "t": 13.3,
+          "text": "A professora parou de dar aulas e não se pronunciou."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Essa reportagem foi publicada na noite de 16 de junho. Já assisti várias e várias vezes, e ainda vejo uma coisa que não faz sentido."
+    },
+    {
+      "type": "text",
+      "text": "Por favor, não pergunte meu nome agora. Estou com o celular antigo que a professora usava para fotografar a turma."
+    },
+    {
+      "type": "text",
+      "text": "A Sra. Tate, da limpeza, pegou o celular no armário da professora e me entregou na tarde de 18 de junho."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Por que a Sra. Tate deu o celular a você?",
+          "replies": [
+            "Meu filho está na turma da professora. A Sra. Tate sabe que eu não vou na onda da multidão."
+          ]
+        },
+        {
+          "text": "Continue.",
+          "replies": [
+            "Meu filho está na turma da professora, então a Sra. Tate confiou o celular a mim."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Sou Hannah Brooks, mãe de um aluno da aula de natação da professora."
+    },
+    {
+      "type": "text",
+      "text": "A reportagem diz que o livro de presença estava de acordo com as regras. Mas no início de cada aula, a professora sempre fotografava a turma, e com este mesmo celular."
+    },
+    {
+      "type": "text",
+      "text": "Denunciei à polícia de Willow Creek. Eles anotaram, mas ninguém leu este celular."
+    },
+    {
+      "type": "text",
+      "text": "Minha visão é muito ruim, não consigo ler as letras pequenas do celular. Preciso de alguém de fora da piscina para ler para mim, respondendo a cada pergunta que eu fizer."
+    },
+    {
+      "type": "text",
+      "text": "Preciso da verdade, não de consolo. Se eu estiver errada, diga."
+    },
+    {
+      "type": "text",
+      "text": "A boia vermelha, a professora mandou as crianças deixarem no último degrau. Ontem passei pela piscina e ela ainda estava lá."
+    },
+    {
+      "type": "text",
+      "text": "A primeira tarefa é simples: abra o app Fotos e olhe a foto do quadro de horários das aulas da piscina."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "O celular está aberto no app Fotos. A foto do quadro de horários das aulas da piscina é a foto mais nítida do celular.",
+      "prompt": "A que horas o quadro de horários diz que começa a aula de sábado de manhã?",
+      "accepted": [
+        "7:30",
+        "7:30 am",
+        "7h30",
+        "07:30",
+        "0730",
+        "7.30",
+        "sete e meia",
+        "sete e trinta",
+        "7:30am",
+        "half past seven",
+        "seven thirty"
+      ],
+      "nearMisses": [
+        {
+          "answer": "17:00",
+          "reply": "Esse é o horário da aula em dia de semana. Procure a linha de sábado."
+        },
+        {
+          "answer": "17:00",
+          "reply": "Esse é o horário da aula em dia de semana. Procure a linha de sábado."
+        },
+        {
+          "answer": "7:35",
+          "reply": "Quase. Leia de novo os minutos no quadro."
+        }
+      ],
+      "correctReply": "Correto, o quadro de horários diz que a aula de sábado de manhã começa às 7h30. Esse horário não diz quantos alunos a turma tinha.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Veja o app Fotos, a foto do quadro de horários das aulas.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abra a foto do quadro de horários e procure a linha de sábado.",
+          "appId": "photos",
+          "itemId": "p01"
+        },
+        {
+          "level": 3,
+          "text": "A linha de sábado está destacada com um fundo diferente das outras linhas.",
+          "appId": "photos",
+          "itemId": "p01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Já temos o horário de início da aula de sábado de manhã. A nota da Claire menciona a regra da piscina sobre o tamanho das turmas.",
+      "prompt": "Qual é o número máximo de alunos por turma, segundo a regra?",
+      "accepted": [
+        "12",
+        "12 alunos",
+        "doze",
+        "doze alunos",
+        "12 crianças",
+        "12 students",
+        "twelve",
+        "twelve students",
+        "12 kids"
+      ],
+      "nearMisses": [
+        {
+          "answer": "17",
+          "reply": "Esse é o número de alunos de outra aula. Procure o número na regra."
+        },
+        {
+          "answer": "18",
+          "reply": "Esse é o número de alunos em uma foto da turma. Procure o número na regra."
+        }
+      ],
+      "correctReply": "Correto, a regra diz que cada turma tem no máximo 12 alunos. Esse número não diz quantos alunos havia em 13 de junho.",
+      "unlocks": {
+        "apps": [
+          "calendar"
+        ],
+        "items": [
+          {
+            "id": "photos.p03",
+            "label": "Foto da turma de natação"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Leia as notas sobre as regras da piscina.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "Abra a nota da regra de tamanho das turmas.",
+          "appId": "notes",
+          "itemId": "n2"
+        },
+        {
+          "level": 3,
+          "text": "O número está na primeira linha da nota da regra.",
+          "appId": "notes",
+          "itemId": "n2"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "mediaOnly": true,
+      "context": "Já temos o número máximo de uma turma. A foto da turma de natação da manhã de 13 de junho acabou de aparecer no app Fotos.",
+      "prompt": "Quantos alunos na foto da turma estão usando touca de natação?",
+      "accepted": [
+        "18",
+        "18 alunos",
+        "dezoito",
+        "dezoito alunos",
+        "18 students",
+        "eighteen",
+        "eighteen students"
+      ],
+      "nearMisses": [
+        {
+          "answer": "12",
+          "reply": "Esse é o número máximo da regra. Conte os alunos na foto."
+        },
+        {
+          "answer": "17",
+          "reply": "Conte de novo, fileira por fileira na foto."
+        }
+      ],
+      "correctReply": "Correto, 18 alunos na foto da turma estão usando touca de natação. Esse número não diz quem vendeu os ingressos extras.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Veja o app Fotos, a foto da turma de natação da manhã de 13 de junho.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abra a foto da turma de natação e conte os alunos fileira por fileira.",
+          "appId": "photos",
+          "itemId": "p03"
+        },
+        {
+          "level": 3,
+          "text": "A foto tem três fileiras de alunos. Conte as três fileiras.",
+          "appId": "photos",
+          "itemId": "p03"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "Contamos os alunos na foto da turma. A regra do tamanho das turmas estava na pergunta anterior.",
+      "prompt": "Quantos alunos estão acima do limite estabelecido pela regra?",
+      "accepted": [
+        "6",
+        "6 alunos",
+        "seis",
+        "seis alunos",
+        "6 crianças",
+        "6 students",
+        "six",
+        "six students",
+        "6 kids"
+      ],
+      "nearMisses": [
+        {
+          "answer": "18",
+          "reply": "Esse é o número de alunos na foto. Subtraia o máximo dele."
+        },
+        {
+          "answer": "12",
+          "reply": "Esse é o número máximo. Subtraia-o do número na foto."
+        }
+      ],
+      "correctReply": "Correto, o número de alunos acima do limite é 6. Esse excesso não diz quem ficou com o dinheiro dos alunos extras.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Compare o número de alunos na foto da turma com a nota da regra.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "A foto da turma mostra 18 alunos. A nota da regra informa o máximo.",
+          "appId": "photos",
+          "itemId": "p03"
+        },
+        {
+          "level": 3,
+          "text": "Subtraia 12 de 18.",
+          "appId": "photos",
+          "itemId": "p03"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "Já temos o número de alunos extras. O extrato bancário mostra a mensalidade paga pelo pai Derek Holt.",
+      "prompt": "Quanto de mensalidade Derek Holt transferiu para Claire?",
+      "accepted": [
+        "240",
+        "$240",
+        "240 dólares",
+        "duzentos e quarenta",
+        "duzentos e quarenta dólares",
+        "240 dollars",
+        "two hundred forty",
+        "two hundred and forty",
+        "two hundred forty dollars"
+      ],
+      "nearMisses": [
+        {
+          "answer": "200",
+          "reply": "Essa é a mensalidade da aula da tarde. Leia de novo a transferência de 1º de junho."
+        }
+      ],
+      "correctReply": "Correto, Derek Holt transferiu uma mensalidade de $240. Esse valor não diz quem alterou o livro de presença.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Veja o extrato do Banco e procure depósitos de Derek Holt.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "O pagamento da mensalidade está na transação de 1º de junho.",
+          "appId": "bank",
+          "itemId": "t-derek"
+        },
+        {
+          "level": 3,
+          "text": "O depósito de 1º de junho começa com o número 2.",
+          "appId": "bank",
+          "itemId": "t-derek"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "Já temos o pagamento da mensalidade de Derek Holt. O e-mail da empresa da piscina responde à reclamação de Claire sobre a aula da semana passada.",
+      "prompt": "Quantos alunos o e-mail da empresa diz que a aula de 6 de junho teve?",
+      "accepted": [
+        "17",
+        "17 alunos",
+        "dezessete",
+        "dezessete alunos",
+        "17 crianças",
+        "17 students",
+        "seventeen",
+        "seventeen students",
+        "17 kids"
+      ],
+      "nearMisses": [
+        {
+          "answer": "18",
+          "reply": "Esse é o número de alunos de 13 de junho. Procure o número no e-mail sobre 6 de junho."
+        },
+        {
+          "answer": "12",
+          "reply": "Esse é o número máximo da regra. Procure o número no e-mail."
+        }
+      ],
+      "correctReply": "Correto, o e-mail da empresa diz que a aula de 6 de junho teve 17 alunos. Esse número não diz quem alterou o livro de presença.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Leia o e-mail da empresa da piscina no app E-mail.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Abra o e-mail que responde à reclamação de Claire.",
+          "appId": "mail",
+          "itemId": "m2"
+        },
+        {
+          "level": 3,
+          "text": "O número está na frase sobre a aula de 6 de junho.",
+          "appId": "mail",
+          "itemId": "m2"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "Entendido: a aula de 6 de junho também estava superlotada. O app Arquivos está aberto, e sua senha é formada por duas peças que já estão no celular.",
+      "prompt": "Qual é o número do último ingresso do talão de ingressos da manhã de 13 de junho?",
+      "accepted": [
+        "T-118",
+        "T118",
+        "t 118",
+        "ingresso T-118",
+        "ingresso 118",
+        "118",
+        "ticket T-118",
+        "ticket 118"
+      ],
+      "nearMisses": [
+        {
+          "answer": "T-101",
+          "reply": "Esse é o primeiro ingresso da manhã. Procure o último ingresso."
+        },
+        {
+          "answer": "T-112",
+          "reply": "Esse é o décimo segundo ingresso. O talão continua."
+        }
+      ],
+      "correctReply": "Correto, o último ingresso do talão é o número T-118. Esse número não diz de quem é o talão.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p12",
+            "label": "Foto da mesa do escritório"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Abra o app Arquivos. A senha é formada pelo número do armário na mensagem do grupo e pelo aniversário no Calendário.",
+          "appId": "files"
+        },
+        {
+          "level": 2,
+          "text": "Abra o talão de ingressos da manhã de 13 de junho no app Arquivos.",
+          "appId": "files",
+          "itemId": "d1"
+        },
+        {
+          "level": 3,
+          "text": "A última linha do talão mostra um número de ingresso começando com T-1.",
+          "appId": "files",
+          "itemId": "d1"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "Peguei o número do último ingresso da manhã. A foto da mesa do escritório acabou de aparecer no app Fotos.",
+      "prompt": "Na foto, o talão de ingressos está ao lado de um boné com listras brancas. Qual é a cor desse boné?",
+      "accepted": [
+        "amarelo",
+        "boné amarelo",
+        "capacete amarelo",
+        "chapéu amarelo",
+        "a cor amarela",
+        "boné amarelo com listras brancas",
+        "yellow",
+        "yellow cap",
+        "yellow hard hat",
+        "yellow hat",
+        "the color yellow",
+        "yellow cap with white stripes"
+      ],
+      "nearMisses": [
+        {
+          "answer": "vermelho",
+          "reply": "Vermelho é a cor da boia da piscina. Olhe o boné ao lado do talão de ingressos."
+        },
+        {
+          "answer": "branco",
+          "reply": "As listras do boné são brancas. A pergunta é sobre a cor do boné inteiro."
+        }
+      ],
+      "correctReply": "Correto, o boné ao lado do talão de ingressos é amarelo. A cor do boné não diz quem o usou na manhã de 13 de junho.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-tate",
+            "label": "Mensagens da Sra. Tate"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Veja o app Fotos, a foto da mesa do escritório.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abra a foto da mesa do escritório e encontre o talão de ingressos.",
+          "appId": "photos",
+          "itemId": "p12"
+        },
+        {
+          "level": 3,
+          "text": "O boné que você procura está logo à esquerda do talão de ingressos.",
+          "appId": "photos",
+          "itemId": "p12"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "mediaOnly": true,
+      "context": "Descobri a cor do boné ao lado do talão de ingressos. A conversa da Sra. Tate apareceu, com uma foto anexada.",
+      "prompt": "Que horas o relógio da foto enviada pela Sra. Tate mostra?",
+      "accepted": [
+        "7:40",
+        "7:40 am",
+        "7:40am",
+        "07:40",
+        "0740",
+        "7.40",
+        "sete e quarenta",
+        "oito menos vinte",
+        "7h40",
+        "seven forty",
+        "twenty to eight"
+      ],
+      "nearMisses": [
+        {
+          "answer": "7:44",
+          "reply": "Essa é a hora em que a mensagem foi enviada. Olhe o relógio da foto."
+        },
+        {
+          "answer": "7:30",
+          "reply": "Essa é a hora em que a aula começa. Olhe o relógio da foto enviada pela Sra. Tate."
+        }
+      ],
+      "correctReply": "Correto, o relógio da foto enviada pela Sra. Tate mostra 7:40. Esse horário não diz quem entrou no escritório.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Vídeo da porta do escritório"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Leia a conversa da Sra. Tate em Mensagens.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Abra a foto anexada na conversa da Sra. Tate.",
+          "appId": "messages",
+          "itemId": "c-tate"
+        },
+        {
+          "level": 3,
+          "text": "O ponteiro dos minutos aponta exatamente para o 8, e o das horas está perto do 8.",
+          "appId": "messages",
+          "itemId": "c-tate"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "mediaOnly": true,
+      "context": "Descobri a hora do relógio do portão principal. O vídeo da porta do escritório acabou de aparecer no app Fotos.",
+      "prompt": "Qual é o carimbo de tempo em que a primeira pessoa aparece no vídeo?",
+      "accepted": [
+        "8:17",
+        "8:17 am",
+        "8:17am",
+        "08:17",
+        "0817",
+        "8.17",
+        "8:17:00",
+        "08:17:00",
+        "oito e dezessete",
+        "8h17",
+        "eight seventeen"
+      ],
+      "nearMisses": [
+        {
+          "answer": "8:16",
+          "reply": "Esse é o minuto em que a gravação começa. Continue assistindo até alguém entrar em quadro."
+        },
+        {
+          "answer": "8:40",
+          "reply": "Essa é a hora do livro de presença afixado no quadro de avisos. Olhe o carimbo de tempo do vídeo."
+        }
+      ],
+      "correctReply": "Correto, a primeira pessoa aparece no carimbo 8:17. Esse horário não diz quem é essa pessoa.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "voiceMemos.r5",
+            "label": "Novo correio de voz"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Veja o vídeo da porta do escritório no app Fotos.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abra o vídeo da porta do escritório e assista até o fim do trecho.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "A pessoa aparece depois do quinto segundo do vídeo.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "Descobri a hora em que a pessoa aparece no vídeo. Um novo correio de voz acabou de aparecer no Gravador de Voz.",
+      "prompt": "O novo correio de voz menciona um lugar onde se vendem ingressos fora do balcão. Qual é?",
+      "accepted": [
+        "portão lateral",
+        "no portão lateral",
+        "portão lateral da piscina",
+        "side gate",
+        "at the side gate",
+        "pool side gate"
+      ],
+      "nearMisses": [
+        {
+          "answer": "portão principal",
+          "reply": "O portão principal é onde normalmente se vendem ingressos. Ouça de novo a frase que cita onde os ingressos são vendidos no correio de voz."
+        }
+      ],
+      "correctReply": "Correto, o correio de voz menciona o portão lateral como o lugar onde se vendem ingressos fora do balcão. Esse lugar não diz de quem é o código do talão de ingressos.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p15",
+            "label": "Foto do quadro da equipe"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Ouça o novo correio de voz no Gravador de Voz.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Abra o correio de voz da Caixa Joan.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        },
+        {
+          "level": 3,
+          "text": "O lugar onde se vendem ingressos é dito na terceira frase do correio de voz.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "context": "Descobri o lugar onde se vendem ingressos fora do balcão. A foto do quadro da equipe acabou de aparecer no app Fotos.",
+      "prompt": "Ao lado de qual nome o quadro da equipe lista o código MG-01?",
+      "accepted": [
+        "Gordon Hale",
+        "Gordon",
+        "Hale",
+        "Sr. Hale",
+        "Sr Hale",
+        "Sr. Gordon Hale",
+        "Mr. Hale",
+        "Mr Hale",
+        "Mr. Gordon Hale"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Marcus Reed",
+          "reply": "Essa é a linha do código LG-03. Encontre a linha do código MG-01."
+        },
+        {
+          "answer": "Claire Dawson",
+          "reply": "Essa é a linha do código CO-02. Encontre a linha do código MG-01."
+        }
+      ],
+      "correctReply": "Correto, o quadro da equipe lista o código MG-01 ao lado do nome Gordon Hale. Esse nome fecha a cadeia de fatos no celular.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Veja o app Fotos, a foto do quadro da equipe.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abra a foto do quadro da equipe e encontre a linha do código MG-01.",
+          "appId": "photos",
+          "itemId": "p15"
+        },
+        {
+          "level": 3,
+          "text": "A linha do código MG-01 está na terceira fileira do quadro.",
+          "appId": "photos",
+          "itemId": "p15"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Incorreto. Revise os fatos no celular.",
+    "Não confere. Tente reler o item que você acabou de abrir.",
+    "Incorreto. O fato de que você precisa ainda está no celular.",
+    "Não confere. Verifique de novo os horários e números no celular."
+  ],
+  "finalePrompt": "Já há fatos suficientes no celular. De acordo com eles, quem alterou o livro de presença?",
+  "phone": {
+    "ownerName": "Claire Dawson",
+    "clock": "08:15",
+    "today": "2026-06-20",
+    "wallpaperColor": "#2E6E9E",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#4FA8DC",
+        "symbol": "figure.pool.swim",
+        "caption": "Piscina de manhã",
+        "imageFile": "p02.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 6,
+        "markedDays": [
+          6,
+          13,
+          14,
+          15
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Mensagens",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "Nenhuma mensagem ainda",
+        "placeholderCaption": "Mensagens da Claire",
+        "badgeCount": 2
+      },
+      {
+        "id": "photos",
+        "name": "Fotos",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "Nenhuma foto ainda",
+        "placeholderCaption": "Fotos no celular",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notas",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nenhuma nota ainda",
+        "placeholderCaption": "Notas da Claire",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Gravador de Voz",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nenhuma gravação ainda",
+        "placeholderCaption": "Gravações e correios de voz",
+        "badgeCount": 0
+      },
+      {
+        "id": "bank",
+        "name": "Banco",
+        "symbol": "building.columns.fill",
+        "color": "#007AFF",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nenhuma transação ainda",
+        "placeholderCaption": "Extrato da Claire",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "E-mail",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nenhum e-mail ainda",
+        "placeholderCaption": "E-mail da Claire",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "Calendário",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nenhum evento ainda",
+        "placeholderCaption": "Calendário da Claire",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "Arquivos",
+        "symbol": "folder.fill",
+        "color": "#8E8E93",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nenhum arquivo ainda",
+        "placeholderCaption": "Arquivos protegidos por senha",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-derek",
+      "name": "Derek Holt",
+      "color": "#C95A5A",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-06-01T09:10",
+          "text": "Professora Claire, transferi a mensalidade do pequeno Finn. Você recebeu?"
+        },
+        {
+          "from": "me",
+          "time": "2026-06-01T09:18",
+          "text": "Sim, recebi. O pequeno Finn está na turma de sábado de manhã."
+        },
+        {
+          "from": "them",
+          "time": "2026-06-13T08:30",
+          "text": "Hoje de manhã o pequeno Finn chorou na escada. Estou tão preocupada, professora."
+        },
+        {
+          "from": "me",
+          "time": "2026-06-13T08:42",
+          "text": "A criança está bem. Estou revisando a aula."
+        }
+      ]
+    },
+    {
+      "id": "c-gordon",
+      "name": "Gordon Hale",
+      "color": "#5A7BC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-06-08T10:00",
+          "text": "A grade de aulas está meio pesada esta semana. Dê aula normalmente."
+        },
+        {
+          "from": "me",
+          "time": "2026-06-10T19:20",
+          "text": "Sr. Hale, a turma de sábado de manhã está lotada demais. Há um limite para cada turma."
+        },
+        {
+          "from": "them",
+          "time": "2026-06-10T19:35",
+          "text": "Apenas dê aula. Eu cuido dos ingressos."
+        },
+        {
+          "from": "me",
+          "time": "2026-06-10T19:41",
+          "text": "Já mandei um e-mail para a empresa."
+        }
+      ]
+    },
+    {
+      "id": "c-tessa",
+      "name": "Tessa Lang",
+      "color": "#B45AC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-06-11T20:14",
+          "text": "Claire, no sábado de manhã vou dar aula na outra piscina. Não posso ajudar com a sua turma."
+        },
+        {
+          "from": "me",
+          "time": "2026-06-11T20:20",
+          "text": "Tudo bem. Você dá aula lá. Eu me viro com a minha turma."
+        },
+        {
+          "from": "them",
+          "time": "2026-06-14T09:00",
+          "text": "Fiquei sabendo do sábado de manhã. Se cuide."
+        }
+      ]
+    },
+    {
+      "id": "c-marcus",
+      "name": "Marcus Reed",
+      "color": "#5AC9B4",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-06-12T18:00",
+          "text": "Claire, amanhã de manhã estou de plantão como salva-vidas."
+        },
+        {
+          "from": "me",
+          "time": "2026-06-12T18:06",
+          "text": "Certo. Lembre-se de deixar a boia no último degrau."
+        },
+        {
+          "from": "them",
+          "time": "2026-06-13T09:20",
+          "text": "Terminei o plantão, Claire. Fiquei na cadeira de salva-vidas durante toda a sessão desta manhã."
+        }
+      ]
+    },
+    {
+      "id": "c-parents",
+      "name": "Grupo de pais da aula de natação",
+      "color": "#C9A65A",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-06-12T20:00",
+          "text": "Hannah: A aula é cedo amanhã, crianças, lembrem-se de trazer a touca de natação."
+        },
+        {
+          "from": "them",
+          "time": "2026-06-14T20:30",
+          "text": "Laura: No sábado de manhã a aula estava lotada demais. A professora não deu conta."
+        },
+        {
+          "from": "them",
+          "time": "2026-06-14T20:36",
+          "text": "Doug: Acho que a professora foi descuidada. Meu filho chorou a sessão inteira."
+        },
+        {
+          "from": "them",
+          "time": "2026-06-14T20:45",
+          "text": "Hannah: Calma, pessoal. Não está claro o que aconteceu."
+        }
+      ]
+    },
+    {
+      "id": "c-staff",
+      "name": "Equipe da piscina",
+      "color": "#7BC95A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-06-09T08:00",
+          "text": "Joan: O balcão de ingressos abre às 6h, pessoal."
+        },
+        {
+          "from": "them",
+          "time": "2026-06-11T16:30",
+          "text": "Marcus: O armário da Claire é o número 18, perto da porta do vestiário."
+        },
+        {
+          "from": "me",
+          "time": "2026-06-11T16:36",
+          "text": "Sim. Deixei o celular antigo nesse armário."
+        },
+        {
+          "from": "them",
+          "time": "2026-06-12T17:45",
+          "text": "Tessa: Esta tarde terminei de arrumar a prateleira de toucas de natação."
+        }
+      ]
+    },
+    {
+      "id": "c-tate",
+      "name": "Sra. Tate",
+      "color": "#C97B5A",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-06-10T07:30",
+          "text": "Claire, terminei de varrer a área da piscina."
+        },
+        {
+          "from": "me",
+          "time": "2026-06-10T07:36",
+          "text": "Sim, Sra. Tate. Faça uma pausa e tome um pouco de água."
+        },
+        {
+          "from": "them",
+          "time": "2026-06-13T07:44",
+          "text": "Tirei uma foto do portão principal esta manhã. O Sr. Holt comprou o ingresso no portão principal.",
+          "imageFile": "chat01.jpg"
+        }
+      ],
+      "availableAfterQuestion": 8
+    }
+  ],
+  "photos": [
+    {
+      "id": "p15",
+      "fileName": "IMG_5201.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2026-06-04T09:00",
+      "location": "Escritório da piscina",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Quadro pendurado no escritório",
+      "description": "O quadro da equipe da piscina tem quatro linhas: Claire Dawson CO-02, Marcus Reed LG-03, Gordon Hale MG-01, Tessa Lang CO-05.",
+      "availableAfterQuestion": 11
+    },
+    {
+      "id": "p18",
+      "fileName": "IMG_5210.HEIC",
+      "imageFile": "p18.jpg",
+      "takenAt": "2026-06-06T08:30",
+      "location": "Escritório da piscina",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Diário de aulas",
+      "description": "O caderno de aulas de natação lista aquecimento na borda, prática de flutuação com prancha, prática de pernada, descanso no meio da aula."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_5222.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2026-06-06T19:15",
+      "location": "Casa da Claire",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Jantar",
+      "description": "Uma refeição em família com cinco pratos em travessas redondas."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_5230.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2026-06-07T06:50",
+      "location": "Feira de produtores",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Feira de produtores",
+      "description": "Uma feira de produtores com barracas cobertas por toldos e mercadorias expostas."
+    },
+    {
+      "id": "p17",
+      "fileName": "IMG_5241.HEIC",
+      "imageFile": "p17.jpg",
+      "takenAt": "2026-06-07T17:45",
+      "location": "Área da piscina",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Área da piscina à tarde",
+      "description": "A área da piscina à tarde, com a água calma."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_5255.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2026-06-08T09:12",
+      "location": "Vestiário",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Prateleira de toucas",
+      "description": "Uma prateleira com toucas de natação coloridas em três níveis."
+    },
+    {
+      "id": "p16",
+      "fileName": "IMG_5263.HEIC",
+      "imageFile": "p16.jpg",
+      "takenAt": "2026-06-08T12:10",
+      "location": "Área da piscina",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Gato na área da piscina",
+      "description": "Um gato deitado ao lado de uma boia na área da piscina."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_5270.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2026-06-09T16:30",
+      "location": "Escritório da piscina",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Escritório da piscina",
+      "description": "O escritório da piscina, com uma touca amarela de listras brancas pendurada em um gancho."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_5280.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2026-06-10T07:05",
+      "location": "Piscina",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Degraus da piscina",
+      "description": "Os degraus que descem para a piscina, com a boia vermelha deixada no degrau mais baixo."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_5288.HEIC",
+      "imageFile": "p13.jpg",
+      "takenAt": "2026-06-10T11:30",
+      "location": "Piscina",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Alunos praticando flutuação",
+      "description": "Três alunos de touca praticando flutuação na água."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_5295.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2026-06-11T07:10",
+      "location": "Piscina",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Piscina de manhã",
+      "description": "A piscina de manhã, com raias e água azul."
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_5302.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2026-06-11T13:05",
+      "location": "Piscina",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Painel na piscina",
+      "description": "O painel de temperatura da água marca 83°F."
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_5310.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2026-06-11T16:45",
+      "location": "Vestiário",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Armários do vestiário",
+      "description": "Uma fileira de armários do vestiário numerados de 16 a 24."
+    },
+    {
+      "id": "p01",
+      "fileName": "IMG_5318.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-06-12T17:20",
+      "location": "Piscina",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Quadro de horários das aulas",
+      "description": "O quadro de horários das aulas de natação lista segunda 17:00, quarta 17:00, sexta 17:00, sábado 7:30, domingo 7:30."
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_5325.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2026-06-13T07:15",
+      "location": "Piscina",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Livro de presença da manhã",
+      "description": "O livro de presença da aula da manhã de 13 de junho lista 18 nomes de alunos: Alex, Ben, Chloe, Dylan, Emma, Harry, Isla, Jack, Lily, Maya, Noah, Nora, Owen, Quinn, Poppy, Theo, Willa, Finn."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_5333.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2026-06-13T07:35",
+      "location": "Piscina",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Aula de natação da manhã",
+      "description": "A foto da aula de natação da manhã de 13 de junho mostra 18 alunos de touca em três fileiras.",
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_5340.HEIC",
+      "imageFile": "p11.jpg",
+      "takenAt": "2026-06-13T08:40",
+      "location": "Quadro de avisos da piscina",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Livro de presença no quadro de avisos",
+      "description": "O livro de presença da aula da manhã de 13 de junho afixado no quadro de avisos lista 12 nomes de alunos: Alex, Ben, Chloe, Dylan, Emma, Harry, Isla, Jack, Lily, Maya, Noah, Nora."
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_5347.HEIC",
+      "imageFile": "p12.jpg",
+      "takenAt": "2026-06-13T08:50",
+      "location": "Escritório da piscina",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Mesa do escritório",
+      "description": "A mesa do escritório tem o talão de ingressos MG-01, um caderno, uma garrafa de água e uma touca amarela de listras brancas imediatamente à esquerda do talão de ingressos.",
+      "availableAfterQuestion": 7
+    }
+  ],
+  "videos": [
+    {
+      "id": "v02",
+      "fileName": "VID_2010.MOV",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2026-06-13T07:50",
+      "durationSec": 8,
+      "location": "Beira da piscina",
+      "caption": "Câmera da beira da piscina",
+      "description": "A câmera da beira da piscina, de manhã, registra o salva-vidas sentado na cadeira de salva-vidas, a boia vermelha no degrau mais baixo, alunos praticando natação, data e hora 13 de junho de 2026 07:50."
+    },
+    {
+      "id": "v01",
+      "fileName": "VID_2021.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2026-06-13T08:16",
+      "durationSec": 8,
+      "location": "Porta do escritório",
+      "caption": "Câmera da porta do escritório",
+      "description": "Câmera da porta do escritório. O primeiro quadro mostra apenas a porta do escritório. No horário 08:17:00, uma pessoa de touca amarela de listras brancas, segurando um talão de ingressos, entra no escritório.",
+      "availableAfterQuestion": 9
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Coisas para lembrar",
+      "modifiedAt": "2026-06-02T08:00",
+      "body": "Senha do app Arquivos: número do armário, depois o aniversário da pequena Poppy.\nA boia vermelha fica no degrau mais baixo.\nDistribuir as toucas antes da aula."
+    },
+    {
+      "id": "n2",
+      "title": "Regra de tamanho da turma",
+      "modifiedAt": "2026-06-03T08:30",
+      "body": "Regra da piscina: cada turma tem no máximo 12 alunos.\nCada aula tem seu próprio talão de ingressos.\nO talão de ingressos registra o número de série de cada ingresso."
+    },
+    {
+      "id": "n3",
+      "title": "Aula de 6 de junho",
+      "modifiedAt": "2026-06-06T09:00",
+      "body": "Na manhã de 6 de junho a turma estava maior que o normal.\nEnviei um e-mail de reclamação para a empresa.\nAguardando a resposta da empresa."
+    },
+    {
+      "id": "n4",
+      "title": "Material da aula de natação",
+      "modifiedAt": "2026-06-05T10:00",
+      "body": "Toucas de natação: 24.\nBoias de braço: 12 pares.\nÓculos sobressalentes: 5."
+    },
+    {
+      "id": "n5",
+      "title": "Remédio da mamãe",
+      "modifiedAt": "2026-06-01T09:00",
+      "body": "Comprei uma caixa de 30 comprimidos em 1º de junho.\nMamãe toma 2 comprimidos por dia.\nDuram até 15 de junho."
+    },
+    {
+      "id": "n6",
+      "title": "Preparação da aula",
+      "modifiedAt": "2026-06-12T17:00",
+      "body": "Verificar as boias antes da aula.\nContar as toucas antes de distribuir.\nFotografar a turma no início da aula."
+    },
+    {
+      "id": "n7",
+      "title": "Escala de aulas desta semana",
+      "modifiedAt": "2026-06-08T08:00",
+      "body": "Claire: aula de sábado de manhã.\nMarcus: plantão na cadeira de salva-vidas.\nTessa: dando aula na outra piscina no sábado de manhã."
+    },
+    {
+      "id": "n8",
+      "title": "Tarefas",
+      "modifiedAt": "2026-06-07T20:00",
+      "body": "Comprar mais mantimentos para a mamãe.\nA pequena Poppy tem aula de desenho no domingo à tarde.\nRegar as plantas da varanda."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Willow Creek Pool Company",
+      "address": "office@willowcreekpool.example",
+      "to": "Claire Dawson",
+      "subject": "Regra de tamanho da turma",
+      "time": "2026-06-03T08:00",
+      "unread": false,
+      "body": "Prezados professores,\nCada aula de natação tem no máximo 12 alunos.\nCada aula usa um talão de ingressos com código próprio.\nWillow Creek Pool Company.",
+      "attachments": [
+        {
+          "name": "class-size-rule.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "from": "Willow Creek Pool Company",
+      "address": "office@willowcreekpool.example",
+      "to": "Claire Dawson",
+      "subject": "Resposta à reclamação sobre a aula de 6 de junho",
+      "time": "2026-06-09T10:15",
+      "unread": false,
+      "body": "Prezada Professora Claire,\nA empresa recebeu sua reclamação sobre a aula de 6 de junho ter tido 17 alunos.\nA empresa vai reexaminar as vendas de ingressos.\nWillow Creek Pool Company.",
+      "attachments": []
+    },
+    {
+      "id": "m3",
+      "from": "Hannah Brooks",
+      "address": "hannah@parents.example",
+      "to": "Claire Dawson",
+      "subject": "Obrigada, professora",
+      "time": "2026-06-07T09:00",
+      "unread": false,
+      "body": "Professora Claire,\nA pequena Poppy chegou em casa se gabando de que agora sabe flutuar.\nObrigada por ensiná-la.\nHannah.",
+      "attachments": []
+    },
+    {
+      "id": "m4",
+      "from": "Tessa Lang",
+      "address": "tessa@swimcoach.example",
+      "to": "Claire Dawson",
+      "subject": "Minha escala de aulas de sábado de manhã",
+      "time": "2026-06-11T07:30",
+      "unread": false,
+      "body": "Claire,\nNo sábado de manhã, 13 de junho, vou dar aula na piscina de Elmsworth.\nEu estava na piscina de Elmsworth às 6:45.\nTessa.",
+      "attachments": []
+    },
+    {
+      "id": "m5",
+      "from": "Creekside Federal",
+      "address": "notices@creekside.example",
+      "to": "Claire Dawson",
+      "subject": "Aviso de taxa de juros da poupança",
+      "time": "2026-06-08T09:00",
+      "unread": false,
+      "body": "Prezado cliente,\nO Creekside Federal anuncia a taxa de juros da poupança para o prazo de 6 meses.\nDetalhes no balcão de atendimento.",
+      "attachments": []
+    },
+    {
+      "id": "m6",
+      "from": "Administração da piscina",
+      "address": "management@willowcreekpool.example",
+      "to": "Claire Dawson",
+      "subject": "Manutenção do sistema de filtragem de água",
+      "time": "2026-06-12T10:00",
+      "unread": true,
+      "body": "Prezados funcionários,\nO sistema de filtragem de água passará por manutenção na noite de 14 de junho.\nAs aulas diurnas continuam normalmente.\nAdministração da piscina.",
+      "attachments": []
+    }
+  ],
+  "bank": {
+    "bankName": "Creekside Federal",
+    "accountName": "Claire Dawson",
+    "accountNumber": "7315",
+    "balance": 4137,
+    "transactions": [
+      {
+        "id": "t-tuition-4",
+        "direction": "in",
+        "counterparty": "Pais da aula de natação",
+        "memo": "MENSALIDADE AULA DA MANHÃ",
+        "amount": 180,
+        "date": "2026-06-13",
+        "status": "completed"
+      },
+      {
+        "id": "t-declined",
+        "direction": "out",
+        "counterparty": "Loja de moda praia",
+        "memo": "EQUIPAMENTO DE NATAÇÃO",
+        "amount": 2500,
+        "date": "2026-06-12",
+        "status": "declined"
+      },
+      {
+        "id": "t-groceries",
+        "direction": "out",
+        "counterparty": "Feira de produtores",
+        "memo": "MERCADO",
+        "amount": 85,
+        "date": "2026-06-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-water",
+        "direction": "out",
+        "counterparty": "Willow Creek Water Dept",
+        "memo": "CONTA DE ÁGUA",
+        "amount": 42,
+        "date": "2026-06-11",
+        "status": "completed"
+      },
+      {
+        "id": "t-tuition-3",
+        "direction": "in",
+        "counterparty": "Pais da aula de natação",
+        "memo": "MENSALIDADE AULA DA MANHÃ",
+        "amount": 120,
+        "date": "2026-06-10",
+        "status": "completed"
+      },
+      {
+        "id": "t-goggles",
+        "direction": "out",
+        "counterparty": "Loja de esportes",
+        "memo": "ÓCULOS SOBRESSALENTES",
+        "amount": 60,
+        "date": "2026-06-09",
+        "status": "completed"
+      },
+      {
+        "id": "t-gas",
+        "direction": "out",
+        "counterparty": "Route 9 Gas & Go",
+        "memo": "GASOLINA",
+        "amount": 45,
+        "date": "2026-06-08",
+        "status": "completed"
+      },
+      {
+        "id": "t-tuition-2",
+        "direction": "in",
+        "counterparty": "Pais da aula de natação",
+        "memo": "MENSALIDADE AULA DA TARDE",
+        "amount": 275,
+        "date": "2026-06-07",
+        "status": "completed"
+      },
+      {
+        "id": "t-rent",
+        "direction": "out",
+        "counterparty": "Senhorio",
+        "memo": "ALUGUEL DE JUNHO",
+        "amount": 1350,
+        "date": "2026-06-06",
+        "status": "completed"
+      },
+      {
+        "id": "t-tuition-1",
+        "direction": "in",
+        "counterparty": "Pais da aula de natação",
+        "memo": "MENSALIDADE AULA DA MANHÃ",
+        "amount": 360,
+        "date": "2026-06-05",
+        "status": "completed"
+      },
+      {
+        "id": "t-caps",
+        "direction": "out",
+        "counterparty": "Loja de esportes",
+        "memo": "TOUCAS DE NATAÇÃO",
+        "amount": 110,
+        "date": "2026-06-04",
+        "status": "completed"
+      },
+      {
+        "id": "t-electric",
+        "direction": "out",
+        "counterparty": "Willow Creek Electric",
+        "memo": "CONTA DE LUZ DE MAIO",
+        "amount": 95,
+        "date": "2026-06-03",
+        "status": "completed"
+      },
+      {
+        "id": "t-salary-5",
+        "direction": "in",
+        "counterparty": "Willow Creek Pool Company",
+        "memo": "SALÁRIO DE MAIO",
+        "amount": 3200,
+        "date": "2026-06-02",
+        "status": "completed"
+      },
+      {
+        "id": "t-pharmacy",
+        "direction": "out",
+        "counterparty": "Farmácia Greenleaf",
+        "memo": "REMÉDIO DA MAMÃE",
+        "amount": 38,
+        "date": "2026-06-01",
+        "status": "completed"
+      },
+      {
+        "id": "t-derek",
+        "direction": "in",
+        "counterparty": "Derek Holt",
+        "memo": "MENSALIDADE DO PEQUENO FINN",
+        "amount": 240,
+        "date": "2026-06-01",
+        "status": "completed"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Comprar remédio para a mamãe",
+      "start": "2026-06-01T09:00",
+      "allDay": false,
+      "color": "#4FA8DC",
+      "end": "2026-06-01T09:30",
+      "location": "Farmácia Greenleaf",
+      "note": "Caixa de 30 comprimidos"
+    },
+    {
+      "id": "e2",
+      "title": "Recebida a regra de tamanho da turma",
+      "start": "2026-06-03T08:30",
+      "allDay": false,
+      "color": "#4FA8DC",
+      "end": "2026-06-03T09:00",
+      "location": "Piscina"
+    },
+    {
+      "id": "e3",
+      "title": "Aula de sábado de manhã",
+      "start": "2026-06-06T07:30",
+      "allDay": false,
+      "color": "#4FA8DC",
+      "end": "2026-06-06T08:30",
+      "location": "Piscina"
+    },
+    {
+      "id": "e4",
+      "title": "Comprar toucas de natação",
+      "start": "2026-06-04T10:00",
+      "allDay": false,
+      "color": "#4FA8DC",
+      "end": "2026-06-04T10:30",
+      "location": "Loja de esportes"
+    },
+    {
+      "id": "e5",
+      "title": "Reunião da equipe da piscina",
+      "start": "2026-06-08T15:00",
+      "allDay": false,
+      "color": "#4FA8DC",
+      "end": "2026-06-08T16:00",
+      "location": "Escritório da piscina"
+    },
+    {
+      "id": "e6",
+      "title": "Aula de quarta à tarde",
+      "start": "2026-06-10T17:00",
+      "allDay": false,
+      "color": "#4FA8DC",
+      "end": "2026-06-10T18:00",
+      "location": "Piscina"
+    },
+    {
+      "id": "e7",
+      "title": "Aula de sábado de manhã",
+      "start": "2026-06-13T07:30",
+      "allDay": false,
+      "color": "#4FA8DC",
+      "end": "2026-06-13T08:30",
+      "location": "Piscina",
+      "note": "Fotografar a turma no início da aula"
+    },
+    {
+      "id": "e8",
+      "title": "O remédio da mamãe acaba",
+      "start": "2026-06-15",
+      "allDay": true,
+      "color": "#4FA8DC",
+      "location": "Casa da mamãe",
+      "note": "A caixa de 30 comprimidos dura até hoje"
+    },
+    {
+      "id": "e9",
+      "title": "Manutenção do filtro",
+      "start": "2026-06-14T20:00",
+      "allDay": false,
+      "color": "#4FA8DC",
+      "end": "2026-06-14T22:00",
+      "location": "Piscina"
+    },
+    {
+      "id": "e10",
+      "title": "Aula de domingo de manhã",
+      "start": "2026-06-14T07:30",
+      "allDay": false,
+      "color": "#4FA8DC",
+      "end": "2026-06-14T08:30",
+      "location": "Piscina"
+    },
+    {
+      "id": "e11",
+      "title": "Visitar a irmã mais velha em Elmsworth",
+      "start": "2026-06-15T06:00",
+      "allDay": false,
+      "color": "#4FA8DC",
+      "end": "2026-06-15T10:00",
+      "location": "Rodoviária"
+    },
+    {
+      "id": "e12",
+      "title": "Aniversário da pequena Poppy",
+      "start": "2026-08-09",
+      "allDay": true,
+      "color": "#4FA8DC",
+      "location": "Casa da Hannah",
+      "note": "Poppy faz 8 anos"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r6",
+      "kind": "voicemail",
+      "recordedAt": "2026-06-09T07:40",
+      "durationSec": 15,
+      "audioFile": "r6.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Sra. Tate",
+          "text": "Claire, aqui é a Sra. Tate."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Sra. Tate",
+          "text": "Deixei o seu armário limpinho."
+        },
+        {
+          "t": 4.1,
+          "speaker": "Sra. Tate",
+          "text": "Seu celular antigo está no armário, tá bom?"
+        },
+        {
+          "t": 6.0,
+          "speaker": "Sra. Tate",
+          "text": "Deixei uma toalha seca na cadeira."
+        },
+        {
+          "t": 7.6,
+          "speaker": "Sra. Tate",
+          "text": "O pátio da piscina estava muito cheio hoje de manhã."
+        },
+        {
+          "t": 9.3,
+          "speaker": "Sra. Tate",
+          "text": "Lembre-se de tomar café da manhã, querida."
+        },
+        {
+          "t": 10.9,
+          "speaker": "Sra. Tate",
+          "text": "Só liguei para lembrar você."
+        },
+        {
+          "t": 12.5,
+          "speaker": "Sra. Tate",
+          "text": "Vou para casa mais cedo uma tarde dessas."
+        }
+      ],
+      "caller": "Sra. Tate"
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "recordedAt": "2026-06-12T16:05",
+      "durationSec": 17,
+      "audioFile": "r4.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Tessa Lang",
+          "text": "Claire, é a Tessa."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Tessa Lang",
+          "text": "Amanhã de manhã vou dar aula na outra piscina."
+        },
+        {
+          "t": 3.9,
+          "speaker": "Tessa Lang",
+          "text": "Não posso ir ajudar na sua aula, Claire."
+        },
+        {
+          "t": 5.3,
+          "speaker": "Tessa Lang",
+          "text": "A outra piscina me agendou bem cedo."
+        },
+        {
+          "t": 6.7,
+          "speaker": "Tessa Lang",
+          "text": "Cuide-se, Claire."
+        },
+        {
+          "t": 8.1,
+          "speaker": "Tessa Lang",
+          "text": "Semana que vem volto a ajudar na aula."
+        },
+        {
+          "t": 9.6,
+          "speaker": "Tessa Lang",
+          "text": "Muito obrigada."
+        },
+        {
+          "t": 10.9,
+          "speaker": "Tessa Lang",
+          "text": "Me ligue de volta, Claire."
+        },
+        {
+          "t": 12.3,
+          "speaker": "Tessa Lang",
+          "text": "Deixei uma toalha seca no vestiário."
+        },
+        {
+          "t": 14.1,
+          "speaker": "Tessa Lang",
+          "text": "Amanhã passo na piscina para ver você."
+        }
+      ],
+      "caller": "Tessa Lang"
+    },
+    {
+      "id": "r1",
+      "kind": "memo",
+      "recordedAt": "2026-06-13T07:20",
+      "durationSec": 20,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.7,
+          "speaker": "Claire Dawson",
+          "text": "Terminei de fotografar a lista de presença às sete e quinze."
+        },
+        {
+          "t": 3.7,
+          "speaker": "Claire Dawson",
+          "text": "A boia vermelha fica no degrau de baixo."
+        },
+        {
+          "t": 6.6,
+          "speaker": "Claire Dawson",
+          "text": "Distribuir as toucas de natação antes da sessão."
+        },
+        {
+          "t": 9.0,
+          "speaker": "Claire Dawson",
+          "text": "Fotografar a turma no início da sessão."
+        },
+        {
+          "t": 11.1,
+          "speaker": "Claire Dawson",
+          "text": "Lembrar de contar os alunos duas vezes."
+        },
+        {
+          "t": 13.5,
+          "speaker": "Claire Dawson",
+          "text": "Comprar mais remédio para a mamãe amanhã."
+        },
+        {
+          "t": 16.5,
+          "speaker": "Claire Dawson",
+          "text": "Trancar o armário antes de ir para casa."
+        }
+      ],
+      "title": "Tarefas da aula de 13 de junho de manhã"
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "recordedAt": "2026-06-13T08:30",
+      "durationSec": 15,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Derek Holt",
+          "text": "Professora Claire, aqui é o Derek Holt."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Derek Holt",
+          "text": "Hoje de manhã o pequeno Finn chorou nos degraus."
+        },
+        {
+          "t": 4.0,
+          "speaker": "Derek Holt",
+          "text": "Estou muito preocupado, professora."
+        },
+        {
+          "t": 5.5,
+          "speaker": "Derek Holt",
+          "text": "Com uma turma tão cheia, como a senhora dá conta?"
+        },
+        {
+          "t": 7.3,
+          "speaker": "Derek Holt",
+          "text": "Paguei a mensalidade integral."
+        },
+        {
+          "t": 8.9,
+          "speaker": "Derek Holt",
+          "text": "Por favor, me ligue de volta."
+        },
+        {
+          "t": 10.5,
+          "speaker": "Derek Holt",
+          "text": "Quero ouvir claramente o que aconteceu hoje de manhã."
+        },
+        {
+          "t": 12.1,
+          "speaker": "Derek Holt",
+          "text": "O pequeno Finn está em casa, professora."
+        }
+      ],
+      "caller": "Derek Holt"
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "recordedAt": "2026-06-13T09:05",
+      "durationSec": 16,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Marcus Reed",
+          "text": "Claire, é o Marcus."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Marcus Reed",
+          "text": "Hoje de manhã fiquei na cadeira de salva-vidas durante a sessão inteira."
+        },
+        {
+          "t": 4.2,
+          "speaker": "Marcus Reed",
+          "text": "Vi o gerente no escritório um pouco depois das oito."
+        },
+        {
+          "t": 6.4,
+          "speaker": "Marcus Reed",
+          "text": "A boia vermelha ainda estava no degrau de baixo."
+        },
+        {
+          "t": 8.2,
+          "speaker": "Marcus Reed",
+          "text": "A criança escorregou e chorou um pouco."
+        },
+        {
+          "t": 9.9,
+          "speaker": "Marcus Reed",
+          "text": "Levei a criança até o deque para descansar."
+        },
+        {
+          "t": 11.8,
+          "speaker": "Marcus Reed",
+          "text": "Me ligue de volta quando ouvir isto."
+        },
+        {
+          "t": 13.5,
+          "speaker": "Marcus Reed",
+          "text": "Terminei o turno da manhã."
+        }
+      ],
+      "caller": "Marcus Reed"
+    },
+    {
+      "id": "r5",
+      "kind": "voicemail",
+      "recordedAt": "2026-06-16T09:30",
+      "durationSec": 15,
+      "audioFile": "r5.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Caixa Joan",
+          "text": "Claire, é a Joan."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Caixa Joan",
+          "text": "É um pouco difícil de dizer."
+        },
+        {
+          "t": 3.6,
+          "speaker": "Caixa Joan",
+          "text": "O gerente vende ingressos no portão lateral nas manhãs de sábado."
+        },
+        {
+          "t": 5.7,
+          "speaker": "Caixa Joan",
+          "text": "Os ingressos do portão lateral não passam pelo meu balcão."
+        },
+        {
+          "t": 7.6,
+          "speaker": "Caixa Joan",
+          "text": "Vejo isso há várias semanas."
+        },
+        {
+          "t": 9.3,
+          "speaker": "Caixa Joan",
+          "text": "Tive medo de perder o emprego, então não ousei dizer nada."
+        },
+        {
+          "t": 11.1,
+          "speaker": "Caixa Joan",
+          "text": "Me ligue de volta quando ouvir isto."
+        },
+        {
+          "t": 12.8,
+          "speaker": "Caixa Joan",
+          "text": "Muito obrigada."
+        }
+      ],
+      "caller": "Caixa Joan",
+      "availableAfterQuestion": 10
+    }
+  ],
+  "files": {
+    "passcode": "1809",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "Talão de ingressos da manhã 13 de junho.pdf",
+        "type": "pdf",
+        "date": "2026-06-13",
+        "size": "84 KB",
+        "textBody": "TALÃO DE INGRESSOS DA MANHÃ 13 DE JUNHO DE 2026\nCódigo do talão: MG-01\nPrimeiro ingresso: T-101\nÚltimo ingresso: T-118\nIngressos vendidos: 18",
+        "description": "Registro dos ingressos vendidos na manhã de 13 de junho."
+      },
+      {
+        "id": "d2",
+        "name": "Lista de presença 13 de junho.pdf",
+        "type": "pdf",
+        "date": "2026-06-13",
+        "size": "96 KB",
+        "textBody": "LISTA DE PRESENÇA DA AULA DA MANHÃ 13 DE JUNHO\n1. Alex\n2. Ben\n3. Chloe\n4. Dylan\n5. Emma\n6. Harry\n7. Isla\n8. Jack\n9. Lily\n10. Maya\n11. Noah\n12. Nora",
+        "description": "Cópia da lista de presença salva no celular."
+      },
+      {
+        "id": "d3",
+        "name": "Regras da piscina.pdf",
+        "type": "pdf",
+        "date": "2026-06-03",
+        "size": "120 KB",
+        "textBody": "REGRAS DA PISCINA\nCada turma tem no máximo 12 alunos.\nCada sessão usa um talão de ingressos com código próprio.\nOs ingressos são vendidos no balcão do portão principal.",
+        "description": "As regras da empresa da piscina."
+      },
+      {
+        "id": "d4",
+        "name": "Tabela de mensalidades.txt",
+        "type": "text",
+        "date": "2026-06-01",
+        "size": "12 KB",
+        "textBody": "TABELA DE MENSALIDADES\nAula de sábado de manhã: $240 por curso\nAula da tarde: $200 por curso\nA mensalidade é paga por transferência bancária ou no balcão de ingressos.",
+        "description": "Tabela de mensalidades das aulas de natação."
+      },
+      {
+        "id": "d5",
+        "name": "Escala de salva-vidas.txt",
+        "type": "text",
+        "date": "2026-06-10",
+        "size": "9 KB",
+        "textBody": "ESCALA DE SALVA-VIDAS\nSábado de manhã: Marcus Reed\nSábado à tarde: plantão rotativo\nA cadeira de salva-vidas tem uma boia reserva.",
+        "description": "A escala de plantão dos salva-vidas da piscina."
+      }
+    ]
+  },
+  "suspects": [
+    {
+      "id": "gordon",
+      "name": "Gordon Hale",
+      "role": "Gerente da piscina",
+      "color": "#5A7BC9",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "derek",
+      "name": "Derek Holt",
+      "role": "Pai de pavio curto",
+      "color": "#C95A5A",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "marcus",
+      "name": "Marcus Reed",
+      "role": "Salva-vidas",
+      "color": "#5AC9B4",
+      "symbol": "lifepreserver.fill"
+    },
+    {
+      "id": "tessa",
+      "name": "Tessa Lang",
+      "role": "Assistente de ensino",
+      "color": "#B45AC9",
+      "symbol": "person.fill"
+    }
+  ],
+  "culpritId": "gordon",
+  "ending": {
+    "truth": [
+      "As regras da piscina dizem que cada turma tem no máximo 12 alunos, mas a turma da manhã de 13 de junho tinha 18 alunos na foto da turma e 18 ingressos vendidos no talão. Na semana anterior, a turma de 6 de junho também tinha 17 alunos e Claire havia enviado um e-mail de reclamação.",
+      "Na manhã de 13 de junho, Claire fotografou a lista de presença original com 18 nomes antes da sessão. Depois que uma criança escorregou no degrau de baixo, a lista de presença afixada no mural mostra apenas 12 nomes.",
+      "A câmera da porta do escritório registrou uma pessoa de boné amarelo com listras brancas levando um talão de ingressos para o escritório às 8:17. A foto da mesa do escritório mostra o talão MG-01 ao lado desse boné, e o quadro da equipe lista o código MG-01 ao lado do nome Gordon Hale.",
+      "Derek Holt pagou a mensalidade por transferência bancária e estava no portão principal às 7:40, segundo a foto da Sra. Tate. Marcus ficou na cadeira de salva-vidas durante a sessão inteira, a boia vermelha permaneceu no degrau de baixo, e Tessa estava dando aula em outra piscina naquela manhã.",
+      "A Caixa Joan deixou uma mensagem de voz dizendo que o gerente vendia ingressos no portão lateral havia semanas. Claire chegou em casa em segurança e agradece ao pai que guardou o celular antigo.",
+      "Obrigado por ler este celular inteiro. A boia vermelha continua no degrau de baixo esta manhã."
+    ],
+    "wrongVerdictNote": "Não é a pessoa certa. Compare o talão de ingressos com o quadro da equipe, e compare a hora do relógio do portão principal com a hora em que a pessoa aparece no vídeo."
+  }
+}

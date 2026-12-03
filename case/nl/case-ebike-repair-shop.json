@@ -1,0 +1,2122 @@
+{
+  "id": "ebike-repair-shop",
+  "title": "De e-bikewerkplaats",
+  "language": "nl",
+  "voices": {
+    "Brian Keane": {
+      "gender": "male"
+    },
+    "Carl Dixon": {
+      "gender": "male"
+    },
+    "Derek": {
+      "gender": "male"
+    },
+    "Gabe Thornton": {
+      "gender": "male"
+    },
+    "Marnie Sutter": {
+      "gender": "female"
+    },
+    "Mama": {
+      "gender": "female"
+    }
+  },
+  "narrator": {
+    "name": "Laura Thornton",
+    "role": "Vrouw van Gabe Thornton",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "calls",
+      "contact": "Gabe",
+      "attempts": 7,
+      "answered": false,
+      "thoughts": [
+        "22:15. Hij is vast nog accu's aan het tellen in het magazijn.",
+        "22:50. Hij ging over en over. Niemand nam op.",
+        "00:10. Ik heb de buitenlamp aangelaten en wacht op het geluid van zijn fiets.",
+        "01:30. Hij gaat nog steeds over. De telefoon is dus nog niet leeg.",
+        "05:20. Het is nog donker. Ik blijf bellen.",
+        "06:35. Het is al later dan de tijd waarop hij de accu's bij de klant zou afleveren.",
+        "07:15. Ik open de winkel en bel opnieuw. De telefoon gaat over in de bureaula en schakelt dan door naar de voicemail."
+      ],
+      "audioFile": "intro_calls.m4a",
+      "lines": [
+        {
+          "t": 9.0,
+          "speaker": "Voicemail",
+          "text": "Uw oproep wordt doorgeschakeld naar de voicemail."
+        },
+        {
+          "t": 12.8,
+          "speaker": "Voicemail",
+          "text": "Spreek na de pieptoon een bericht in."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Bij dat telefoontje van 07:15 ging de telefoon over in de bureaula van de winkel. Gabes telefoon lag er, maar Gabe niet."
+    },
+    {
+      "type": "text",
+      "text": "Ik ben Laura Thornton, de vrouw van Gabe. Op de avond van 20 januari appte Gabe dat hij de accu's in het magazijn nog een keer zou tellen en dan naar huis zou komen. Die nacht is hij nooit thuisgekomen."
+    },
+    {
+      "type": "text",
+      "text": "De politie van Eastside concludeerde dat Gabe ervandoor is gegaan omdat een klant hem beschuldigde van het verkopen van slechte accu's. Ik geloof het niet: op de ochtend van 21 januari had Gabe om 6:30 nog een acculevering bij een klant gepland."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Heeft de politie de telefoon bekeken?",
+          "replies": [
+            "Ik heb aangifte gedaan en ze de telefoon laten zien. Ze hebben het genoteerd, maar niemand heeft alles doorgelezen."
+          ]
+        },
+        {
+          "text": "Is er nog iets anders?",
+          "replies": [
+            "Ik heb aangifte gedaan bij de politie. Ze hebben het genoteerd, maar niemand heeft deze telefoon helemaal doorgelezen."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Ik sta van 's ochtends tot 's avonds op de markt en ik kan de kleine letters op de telefoon niet lezen. Ik heb iemand van buiten de familie nodig die het voor me leest; ik stel één vraag tegelijk."
+    },
+    {
+      "type": "text",
+      "text": "Ik wil de waarheid, geen troost. Als ik het mis heb, zeg het dan gewoon."
+    },
+    {
+      "type": "text",
+      "text": "Het fietsbelletje van kleine Tess hangt nog aan de muur van de winkel. Gabe zei tegen iedereen dat ze het niet mochten weghalen."
+    },
+    {
+      "type": "text",
+      "text": "De eerste opdracht is een kleine: open de app Foto's en bekijk de foto van de binnenkant van de winkel, genomen op de avond van 20 januari."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "De telefoon staat open op de app Foto's. De foto in de winkel van de avond van 20 januari is de nieuwste foto op de telefoon.",
+      "prompt": "Hoe laat geeft de wandklok op die foto aan?",
+      "accepted": [
+        "20:47",
+        "2047",
+        "20.47",
+        "20 47",
+        "8:47",
+        "kwart voor negen plus twee",
+        "achtentwintig over acht",
+        "13 voor 9",
+        "8:47 PM",
+        "8:47pm",
+        "8:47 p.m.",
+        "8.47 pm",
+        "8 47 pm",
+        "eight forty-seven",
+        "eight forty seven",
+        "20 hours 47"
+      ],
+      "nearMisses": [
+        {
+          "answer": "20:52",
+          "reply": "Dat is de tijd die de telefoon op de foto heeft gezet. Kijk naar de wijzers van de klok in beeld."
+        },
+        {
+          "answer": "20:45",
+          "reply": "Bijna. De grote wijzer staat net voorbij het streepje van 45."
+        },
+        {
+          "answer": "20:44",
+          "reply": "Bijna. De grote wijzer staat net voorbij het streepje van 45."
+        },
+        {
+          "answer": "20:43",
+          "reply": "Bijna. Tel de minuutstreepjes met de klok mee vanaf de 12; de grote wijzer staat voorbij het streepje van 45."
+        }
+      ],
+      "correctReply": "Klopt, de klok op de foto geeft 20:47 aan. Deze tijd zegt nog niet wie er op dat moment in de winkel was.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Kijk in de app Foto's, bij de foto in de winkel van de avond van 20 januari.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de foto van de winkel en zoom in op de bovenkant van het beeld.",
+          "appId": "photos",
+          "itemId": "p01"
+        },
+        {
+          "level": 3,
+          "text": "De kleine wijzer staat bij de 9 en de grote wijzer bij de 10. Lees de tijd af aan die twee wijzers.",
+          "appId": "photos",
+          "itemId": "p01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Je hebt de tijd op de winkelklok. In Gabes notities staat een aparte partij accu's in het magazijn.",
+      "prompt": "Onder welke code staat de nieuwe partij accu's in het magazijn genoteerd?",
+      "accepted": [
+        "LP-26",
+        "LP26",
+        "lp 26",
+        "partij LP-26",
+        "partij LP26",
+        "lot LP-26",
+        "lot LP26"
+      ],
+      "nearMisses": [
+        {
+          "answer": "LP-19",
+          "reply": "Dat is de oude partij accu's. Zoek de nieuwe partij."
+        }
+      ],
+      "correctReply": "Klopt, de nieuwe partij accu's heeft code LP-26. Deze code zegt nog niet hoeveel accu's er nog over zijn.",
+      "unlocks": {
+        "apps": [
+          "calendar"
+        ],
+        "items": [
+          {
+            "id": "photos.p03",
+            "label": "Foto van het bezorgvoertuig voor de accu's"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lees de notities over het tellen van de accu's.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "Open de notitie over de accutelling van 20 januari.",
+          "appId": "notes",
+          "itemId": "n2"
+        },
+        {
+          "level": 3,
+          "text": "De code begint met LP en staat op de regel van de nieuwe partij accu's.",
+          "appId": "notes",
+          "itemId": "n2"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "mediaOnly": true,
+      "context": "De agenda toont een acculevering aan Marnie op de ochtend van 21 januari. De foto van het bezorgvoertuig is net verschenen in de app Foto's.",
+      "prompt": "Wat is het kenteken van het voertuig op die foto?",
+      "accepted": [
+        "6HTV 482",
+        "6HTV482",
+        "6htv-482",
+        "kenteken 6HTV 482",
+        "nummerplaat 6HTV 482",
+        "plate 6HTV 482",
+        "license plate 6HTV 482"
+      ],
+      "nearMisses": [
+        {
+          "answer": "482",
+          "reply": "Je mist het begin van het kenteken. Lees het hele kenteken."
+        },
+        {
+          "answer": "6HTV 428",
+          "reply": "De laatste twee cijfers zijn omgedraaid. Lees het kenteken nog eens."
+        }
+      ],
+      "correctReply": "Klopt, het kenteken op de foto is 6HTV 482. Dit kenteken zegt nog niet wie er op de avond van 20 januari in het voertuig reed.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Kijk in de app Foto's, bij de foto van de accuwagen op het terrein.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de foto van het bezorgvoertuig en zoom in op het onderste deel van het voertuig.",
+          "appId": "photos",
+          "itemId": "p03"
+        },
+        {
+          "level": 3,
+          "text": "Het kenteken begint met het cijfer 6, gevolgd door drie letters en drie cijfers.",
+          "appId": "photos",
+          "itemId": "p03"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "Je hebt het kenteken van het bezorgvoertuig. Het afschrift toont twee betalingen die Marnie vóór de leverdatum heeft overgemaakt.",
+      "prompt": "Hoeveel bedragen de twee betalingen van Marnie samen?",
+      "accepted": [
+        "12000",
+        "12.000",
+        "$12,000",
+        "$12.000",
+        "12k",
+        "twaalfduizend",
+        "12000 dollar",
+        "12.000 dollar",
+        "12,000",
+        "$12k",
+        "12 grand",
+        "twelve thousand",
+        "12000 dollars",
+        "12,000 dollars",
+        "12000 usd"
+      ],
+      "nearMisses": [
+        {
+          "answer": "$9,000",
+          "reply": "Dat is de tweede betaling. Tel de aanbetaling erbij op."
+        },
+        {
+          "answer": "$3,000",
+          "reply": "Dat is de aanbetaling. Tel de tweede betaling erbij op."
+        }
+      ],
+      "correctReply": "Klopt, de twee betalingen komen samen op $12,000. Dit bedrag zegt nog niet wie de accu's heeft meegenomen.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Bekijk het bankafschrift en zoek de binnenkomende betalingen van Marnie.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "Marnies tweede betaling staat bij de transactie van 17 januari.",
+          "appId": "bank",
+          "itemId": "t-marnie-2"
+        },
+        {
+          "level": 3,
+          "text": "Reken $3,000 plus $9,000.",
+          "appId": "bank",
+          "itemId": "t-marnie-2"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "Marnies betalingen zijn opgeteld. In Dictafoon staat een voicemail van Brian van de avond van 20 januari.",
+      "prompt": "Hoe laat zegt Brian dat hij bij het hek van de winkel aankwam?",
+      "accepted": [
+        "21:10",
+        "2110",
+        "21.10",
+        "21 10",
+        "9:10",
+        "tien over negen",
+        "negen uur tien",
+        "21 uur 10",
+        "9:10 PM",
+        "9:10pm",
+        "9:10 p.m.",
+        "9 10 pm",
+        "nine ten",
+        "nine ten pm",
+        "ten past nine",
+        "ten past nine pm",
+        "21 hours 10"
+      ],
+      "nearMisses": [
+        {
+          "answer": "21:00",
+          "reply": "Bijna. Luister nog eens naar de zin waarin Brian zegt hoe laat hij bij het hek was."
+        }
+      ],
+      "correctReply": "Klopt, Brian zegt dat hij om 21:10 bij het hek van de winkel aankwam. Deze tijd zegt nog niet wie er in het magazijn was.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Luister naar de voicemails in Dictafoon.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Open de voicemail van Brian van de avond van 20 januari.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "Brian noemt de tijd waarop hij bij het hek aankwam in de tweede zin van de voicemail.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "Je weet hoe laat Brian bij het hek van de winkel aankwam. In de mail van de leverancier staat hoeveel LP-26-accu's er zijn geleverd, en in Gabes notitie staat hoeveel accu's er in het magazijn zijn geteld.",
+      "prompt": "Hoeveel accu's ontbreken er in het magazijn?",
+      "accepted": [
+        "23",
+        "23 accu's",
+        "drieëntwintig",
+        "drieentwintig",
+        "23 accus",
+        "23 batteries",
+        "twenty-three",
+        "twenty three"
+      ],
+      "nearMisses": [
+        {
+          "answer": "97",
+          "reply": "Dat is het getelde aantal. Trek het af van het geleverde aantal."
+        },
+        {
+          "answer": "120",
+          "reply": "Dat is het geleverde aantal. Trek het getelde aantal ervan af."
+        }
+      ],
+      "correctReply": "Klopt, er komen 23 accu's te kort in het magazijn. Dit tekort zegt nog niet wie de accu's heeft meegenomen.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lees de mail van de leverancier en de notitie over de accutelling.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "In de mail van de leverancier staat het aantal geleverde accu's. In de notitie over de accutelling staat het getelde aantal.",
+          "appId": "mail",
+          "itemId": "m1"
+        },
+        {
+          "level": 3,
+          "text": "Reken 120 min 97.",
+          "appId": "mail",
+          "itemId": "m1"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "Het aantal ontbrekende accu's is bekend. De app Bestanden staat open; de toegangscode bestaat uit twee gegevens die al op de telefoon staan.",
+      "prompt": "Welke pas registreert het toegangslogboek om 21:20 bij het betreden van het magazijn?",
+      "accepted": [
+        "ST-03",
+        "ST03",
+        "st 03",
+        "pas ST-03",
+        "badge ST-03"
+      ],
+      "nearMisses": [
+        {
+          "answer": "ST-02",
+          "reply": "Dat is de pas die om 20:15 vertrok. Zoek de binnenkomst om 21:20."
+        },
+        {
+          "answer": "ST-01",
+          "reply": "Die pas heeft geen binnenkomst in de avond. Zoek de binnenkomst om 21:20."
+        }
+      ],
+      "correctReply": "Klopt, het toegangslogboek registreert pas ST-03 die om 21:20 het magazijn binnenging. Deze pascode zegt nog niet van wie de pas is.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p12",
+            "label": "Foto van het bureau in de winkel"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Open de app Bestanden. De toegangscode combineert het huisnummer uit het bericht van Mama met de verjaardag in de Agenda.",
+          "appId": "files"
+        },
+        {
+          "level": 2,
+          "text": "Open in de app Bestanden het toegangslogboek van het magazijn van 20 januari.",
+          "appId": "files",
+          "itemId": "d1"
+        },
+        {
+          "level": 3,
+          "text": "Op de regel van 21:20 staat een pascode die begint met ST-0.",
+          "appId": "files",
+          "itemId": "d1"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "Je hebt de badgecode die om 21:20 de opslagruimte binnenging. De foto van de werkbank in de winkel is net verschenen in de app Foto's.",
+      "prompt": "Naast welk voorwerp ligt de badge ST-03 op die foto?",
+      "accepted": [
+        "helm",
+        "groene helm",
+        "groen-witte helm",
+        "groen met witte helm",
+        "veiligheidshelm",
+        "gestreepte helm",
+        "motorhelm",
+        "fietshelm",
+        "helmet",
+        "a helmet",
+        "green helmet",
+        "green and white helmet",
+        "green-and-white helmet",
+        "safety helmet",
+        "green striped helmet",
+        "green helmet with white stripes",
+        "green and white striped helmet",
+        "striped helmet",
+        "motorcycle helmet",
+        "bike helmet",
+        "hard hat",
+        "green and white hard hat"
+      ],
+      "nearMisses": [
+        {
+          "answer": "notitieboek",
+          "reply": "Het notitieboek ligt verder van de badge. Kijk naar het grote voorwerp direct links van badge ST-03."
+        },
+        {
+          "answer": "waterfles",
+          "reply": "De waterfles staat in de rechterhoek van de foto. Kijk naar het grote voorwerp direct links van badge ST-03."
+        },
+        {
+          "answer": "badge ST-01",
+          "reply": "De andere badge ligt erboven. Kijk naar het grote voorwerp direct links van badge ST-03."
+        }
+      ],
+      "correctReply": "Klopt, badge ST-03 ligt naast een helm. Dit voorwerp zegt nog niet wie hem droeg op de avond van 20 januari.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-brian",
+            "label": "Bericht van Brian"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Kijk in de app Foto's, bij de foto van de werkbank in de winkel.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de foto van de werkbank en zoek badge ST-03.",
+          "appId": "photos",
+          "itemId": "p12"
+        },
+        {
+          "level": 3,
+          "text": "Het voorwerp dat je zoekt is hoofddeksel, direct links van badge ST-03.",
+          "appId": "photos",
+          "itemId": "p12"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "mediaOnly": true,
+      "context": "Je kent het voorwerp naast badge ST-03. Het gesprek met Brian is net verschenen, met een bijgevoegde foto.",
+      "prompt": "Hoe laat geeft de klok aan op de foto die Brian stuurde?",
+      "accepted": [
+        "20:40",
+        "2040",
+        "20.40",
+        "20 40",
+        "8:40",
+        "twintig voor negen",
+        "tien over half negen",
+        "8.40 uur",
+        "8:40 PM",
+        "8:40pm",
+        "8:40 p.m.",
+        "8 40 pm",
+        "eight forty",
+        "twenty to nine",
+        "twenty minutes to nine",
+        "20 hours 40"
+      ],
+      "nearMisses": [
+        {
+          "answer": "20:44",
+          "reply": "Dat is het tijdstip waarop het bericht is verstuurd. Kijk naar de klok op de foto."
+        },
+        {
+          "answer": "20:47",
+          "reply": "Dat is de klok in de winkel. Kijk naar de klok op de foto die Brian stuurde."
+        }
+      ],
+      "correctReply": "Klopt, de klok op Brians foto geeft 20:40 aan. Deze tijd zegt nog niet wie de opslagruimte binnenging.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Video van de opslagpoort"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lees het gesprek met Brian in Berichten.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Open de bijgevoegde foto in het gesprek met Brian.",
+          "appId": "messages",
+          "itemId": "c-brian"
+        },
+        {
+          "level": 3,
+          "text": "De grote wijzer staat precies op de 8 en de kleine wijzer staat bij de 9.",
+          "appId": "messages",
+          "itemId": "c-brian"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "mediaOnly": true,
+      "context": "Je hebt de tijd op de klok van Brians foto. De video van de opslagpoort is net verschenen in de app Foto's.",
+      "prompt": "Wat is de tijdcode wanneer de eerste persoon in de video verschijnt?",
+      "accepted": [
+        "21:31",
+        "2131",
+        "21:31:01",
+        "213101",
+        "21.31",
+        "21 31",
+        "9:31",
+        "21.31 uur",
+        "9:31 PM",
+        "9:31pm",
+        "9:31 p.m.",
+        "21 hours 31",
+        "nine thirty-one",
+        "nine thirty one"
+      ],
+      "nearMisses": [
+        {
+          "answer": "21:30",
+          "reply": "Dat is de minuut waarop de clip begint. Blijf kijken tot er iemand in beeld stapt."
+        },
+        {
+          "answer": "21:20",
+          "reply": "Dat is de tijd in het poortlogboek. Kijk naar de tijdcode op de video."
+        }
+      ],
+      "correctReply": "Klopt, de eerste persoon verschijnt op tijdcode 21:31. Deze tijd zegt nog niet wie die persoon is.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "voiceMemos.r5",
+            "label": "Nieuwe voicemail"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Bekijk de video van de opslagpoort in de app Foto's.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de video van de opslagpoort en kijk de clip tot het einde.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "De persoon verschijnt in de zevende seconde van de clip.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "Je hebt het tijdstip waarop de persoon in de video verschijnt. Er is net een nieuwe voicemail verschenen in Dictafoon.",
+      "prompt": "De nieuwe voicemail noemt een ontmoetingsplek voor een overdracht van accu's. Waar is dat?",
+      "accepted": [
+        "nachtmarkt",
+        "op de nachtmarkt",
+        "eastside nachtmarkt",
+        "avondmarkt",
+        "night market",
+        "the night market",
+        "at the night market",
+        "eastside night market"
+      ],
+      "nearMisses": [
+        {
+          "answer": "opslagruimte winkel",
+          "reply": "De opslagruimte van de winkel is een andere plek. Luister nog eens naar de regel over de overdracht in de voicemail."
+        }
+      ],
+      "correctReply": "Klopt, de voicemail noemt de nachtmarkt als plek voor de overdracht van de accu's. Deze plek zegt nog niet van wie badge ST-03 is.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p15",
+            "label": "Foto van het personeelsbord"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Luister naar de nieuwe voicemail in Dictafoon.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Open de voicemail van Derek.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        },
+        {
+          "level": 3,
+          "text": "De plek van de overdracht wordt genoemd in de derde regel van de voicemail.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "context": "Je hebt de plek van de accu-overdracht. De foto van het personeelsbord is net verschenen in de app Foto's.",
+      "prompt": "Welke naam staat op het personeelsbord naast badge ST-03?",
+      "accepted": [
+        "Travis",
+        "Travis Lowell",
+        "Lowell",
+        "meneer Lowell",
+        "dhr. Lowell",
+        "travis l",
+        "Mr. Lowell",
+        "Mr. Travis",
+        "Mr. Travis Lowell"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Gabe Thornton",
+          "reply": "Dat is de regel van badge ST-01. Zoek de regel van badge ST-03."
+        },
+        {
+          "answer": "Laura Thornton",
+          "reply": "Dat is de regel van badge ST-02. Zoek de regel van badge ST-03."
+        }
+      ],
+      "correctReply": "Klopt, op het personeelsbord staat badge ST-03 naast de naam Travis Lowell. Deze naam sluit de keten van feiten op de telefoon.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Kijk in de app Foto's, bij de foto van het personeelsbord.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de foto van het personeelsbord en zoek de regel van badge ST-03.",
+          "appId": "photos",
+          "itemId": "p15"
+        },
+        {
+          "level": 3,
+          "text": "De regel van badge ST-03 staat in de derde rij van het bord.",
+          "appId": "photos",
+          "itemId": "p15"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Niet juist. Bekijk de feiten op de telefoon nog eens.",
+    "Dat klopt niet. Lees het onderdeel dat je net hebt geopend nog eens.",
+    "Niet juist. Het feit dat je nodig hebt staat nog op de telefoon.",
+    "Dat klopt niet. Controleer de tijden en nummers op de telefoon nog eens."
+  ],
+  "finalePrompt": "De telefoon heeft genoeg feiten prijsgegeven. Wie heeft op basis van die feiten de accu's van de winkel meegenomen?",
+  "phone": {
+    "ownerName": "Gabe Thornton",
+    "clock": "08:15",
+    "today": "2026-01-25",
+    "wallpaperColor": "#3B4A5C",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#4A6B8A",
+        "symbol": "bicycle",
+        "caption": "Het fietsje van kleine Tess",
+        "imageFile": "p04.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 1,
+        "markedDays": [
+          12,
+          20,
+          21,
+          25
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Berichten",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "Geen berichten",
+        "placeholderCaption": "Berichten van Gabe",
+        "badgeCount": 2
+      },
+      {
+        "id": "photos",
+        "name": "Foto's",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "Geen foto's",
+        "placeholderCaption": "Foto's op de telefoon",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notities",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "Geen notities",
+        "placeholderCaption": "Notities van Gabe",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Dictafoon",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "Geen opnames",
+        "placeholderCaption": "Opnames en voicemail",
+        "badgeCount": 0
+      },
+      {
+        "id": "bank",
+        "name": "Bank",
+        "symbol": "building.columns.fill",
+        "color": "#007AFF",
+        "unlockedAtStart": false,
+        "emptyMessage": "Geen transacties",
+        "placeholderCaption": "Afschrift van Gabe",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "Mail",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "Geen mail",
+        "placeholderCaption": "Mail van Gabe",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "Agenda",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": false,
+        "emptyMessage": "Geen afspraken",
+        "placeholderCaption": "Agenda van Gabe",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "Bestanden",
+        "symbol": "folder.fill",
+        "color": "#8E8E93",
+        "unlockedAtStart": false,
+        "emptyMessage": "Geen bestanden",
+        "placeholderCaption": "Met toegangscode beveiligde bestanden",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-mom",
+      "name": "Mama",
+      "color": "#C97B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-01-14T07:12",
+          "text": "Gabe, ik zit op Larkspur Street nummer 18. Kom eens bij me eten als je tijd hebt."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-14T07:20",
+          "text": "Ja, mam. Ik kom dit weekend langs. Ik heb het fietsbelletje van Tess in de winkel opgehangen."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-20T18:02",
+          "text": "Ik heb nog 10 pillen. Denk eraan dat je er meer voor me koopt."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-20T18:09",
+          "text": "Ja, ik koop ze morgen. Neem wel elke dag je 2 pillen, mam."
+        }
+      ]
+    },
+    {
+      "id": "c-laura",
+      "name": "Vrouw Laura",
+      "color": "#5A7BC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-01-19T20:14",
+          "text": "Morgen sta ik de hele dag op de markt. Ik kom vanavond laat thuis."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-19T20:20",
+          "text": "Oké. Ik blijf tot de avond in de winkel. Je eten staat in de koelkast."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-20T19:31",
+          "text": "Ik ben thuis. Heb je gegeten?"
+        },
+        {
+          "from": "me",
+          "time": "2026-01-20T19:40",
+          "text": "Ik heb gegeten. Ik tel de accu's in de opslagruimte nog even na en dan kom ik naar huis."
+        }
+      ]
+    },
+    {
+      "id": "c-carl",
+      "name": "Carl Dixon",
+      "color": "#C95A7B",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-01-19T18:40",
+          "text": "Gabe, de accu die je voor me hebt vervangen is heel zwak. De fiets valt halverwege de weg stil."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-19T18:52",
+          "text": "Breng de fiets naar de winkel, dan kijk ik er nog eens naar."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-19T18:55",
+          "text": "Ik waarschuw je nu: als dit niet wordt opgelost, doe ik aangifte bij de politie."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-19T19:03",
+          "text": "Breng de fiets gewoon langs. Ik controleer hem waar je bij staat."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-20T19:50",
+          "text": "Ik was net in de winkel en je was nog niet klaar met controleren. Ik kom morgen weer langs."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-20T19:57",
+          "text": "Kom morgen langs, dan controleer ik hem grondig voor je."
+        }
+      ]
+    },
+    {
+      "id": "c-travis",
+      "name": "Travis Lowell",
+      "color": "#7BC95A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-01-17T09:15",
+          "text": "Ik regel het voertuig voor deze acculevering. Maak je geen zorgen."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-17T09:22",
+          "text": "Oké. Lever de accu's op de ochtend van 21 januari om 6:30 af bij Marnie."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-20T19:00",
+          "text": "Morgen 6:30, levering aan Marnie, ik regel het voertuig. Ga jij maar vroeg rusten."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-20T19:06",
+          "text": "Oké. Denk eraan de accukrat te controleren voordat je vertrekt."
+        }
+      ]
+    },
+    {
+      "id": "c-marnie",
+      "name": "Marnie Sutter",
+      "color": "#B45AC9",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-01-13T09:02",
+          "text": "Ik heb de aanbetaling overgemaakt. De bestelling is 30 nieuwe accu's."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-13T09:10",
+          "text": "Ontvangen. De prijs is $600 per stuk, $18,000 in totaal."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-17T14:20",
+          "text": "Ik heb nog wat overgemaakt. De rest betaal ik bij levering."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-20T20:05",
+          "text": "Morgenochtend om 6.30 uur neem ik de accu's in ontvangst bij de supermarkt. Graag op tijd leveren."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-20T20:12",
+          "text": "Oké, de wagen is om 6.30 uur bij je."
+        }
+      ]
+    },
+    {
+      "id": "c-group",
+      "name": "Thornton's E-Bike Repair",
+      "color": "#5AC9B4",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-01-15T08:00",
+          "text": "Travis: De nieuwe accu's zijn binnen, Gabe. Ik heb ze in het magazijn opgestapeld."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-15T08:05",
+          "text": "Oké. Tel ze nog even voor me na."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-16T16:30",
+          "text": "Brian: Ik ben vanmiddag klaar met het bezorgen van de accu's bij de particuliere klanten."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-19T17:45",
+          "text": "Travis: Het bezorgschema voor de accu's is deze week vrij vol. Hou vol, allemaal."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-19T17:50",
+          "text": "Oké. Als iemand moe is, zeg het op tijd."
+        }
+      ]
+    },
+    {
+      "id": "c-brian",
+      "name": "Brian Keane",
+      "color": "#C9A65A",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-01-17T15:40",
+          "text": "Gabe, ik ben klaar met het inladen van de accu's in de wagen."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-17T15:47",
+          "text": "Oké. Rij rustig."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-20T20:44",
+          "text": "Ik zag Carl vanavond bij de busremise. Hier is een foto die ik nam.",
+          "imageFile": "chat01.jpg"
+        }
+      ],
+      "availableAfterQuestion": 8
+    }
+  ],
+  "photos": [
+    {
+      "id": "p15",
+      "fileName": "IMG_5201.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2026-01-10T09:00",
+      "location": "Werkplaatsbalie",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Bord in de werkplaats",
+      "description": "Op het personeelsbord van de werkplaats staan drie regels: Gabe Thornton ST-01, Laura Thornton ST-02, Travis Lowell ST-03.",
+      "availableAfterQuestion": 11
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_5210.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2026-01-12T08:25",
+      "location": "Werkplaatsbalie",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Leveringspapieren accu's",
+      "description": "Op de leveringsbon van de accu's staat: datum 12 januari 2026, geleverd door Walt Brennan, ontvangen door Gabe Thornton, goederen volledig ontvangen."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_5230.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2026-01-14T19:15",
+      "location": "Huis van Gabe",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Avondeten",
+      "description": "Een familiemaaltijd met vijf gerechten op ronde borden."
+    },
+    {
+      "id": "p18",
+      "fileName": "IMG_5222.HEIC",
+      "imageFile": "p18.jpg",
+      "takenAt": "2026-01-14T08:30",
+      "location": "Werkplaatsbalie",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Reparatielogboek",
+      "description": "In het reparatielogboek staat: fietsen worden aangenomen vanaf 7.00 uur, teruggegeven vóór 18.00 uur, fietsen die op een accu wachten gaan naar zone B, en bij aanname wordt het framenummer genoteerd."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_5241.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2026-01-15T06:50",
+      "location": "Markt",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Ochtendmarkt",
+      "description": "De ochtendmarkt met overkapte kramen en fietsen die te koop staan."
+    },
+    {
+      "id": "p17",
+      "fileName": "IMG_5255.HEIC",
+      "imageFile": "p17.jpg",
+      "takenAt": "2026-01-15T17:45",
+      "location": "Steiger aan de rivier",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Steiger aan de rivier 's middags",
+      "description": "Houten boten op de rivier in de middag, een rustige steiger aan de rivieroever."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_5263.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2026-01-16T09:12",
+      "location": "Magazijn werkplaats",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Accukratten in het magazijn",
+      "description": "Zes opgestapelde kratten met e-bikeaccu's, elk bedrukt met 48V."
+    },
+    {
+      "id": "p16",
+      "fileName": "IMG_5270.HEIC",
+      "imageFile": "p16.jpg",
+      "takenAt": "2026-01-16T12:10",
+      "location": "Binnenplaats werkplaats",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Kat op de binnenplaats",
+      "description": "Een kat die naast een accu ligt op de binnenplaats van de werkplaats."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_5288.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2026-01-17T17:30",
+      "location": "Binnenplaats werkplaats",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Voertuig op de binnenplaats",
+      "description": "Een scooter op de binnenplaats van de werkplaats, met een groen-wit gestreepte helm op het zadel."
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_5280.HEIC",
+      "imageFile": "p11.jpg",
+      "takenAt": "2026-01-17T15:40",
+      "location": "Voor de werkplaats",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Regen op straat",
+      "description": "Regen op de straat voor de werkplaats, met een geparkeerde e-bike vlakbij."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_5295.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2026-01-18T07:05",
+      "location": "Huis van Gabe",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Fietsje van kleine Tess",
+      "description": "Het fietsje van kleine Tess met een klein geel belletje aan het stuur."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_5302.HEIC",
+      "imageFile": "p13.jpg",
+      "takenAt": "2026-01-18T11:30",
+      "location": "Magazijn werkplaats",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Accu in het magazijn",
+      "description": "Een close-up van een 48V-e-bikeaccu in het magazijn."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_5310.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2026-01-19T07:20",
+      "location": "Voor de werkplaats",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Voorgevel van de werkplaats",
+      "description": "De voorkant van de e-bikereparatiewerkplaats met het uithangbord en een e-bike ervoor."
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_5318.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2026-01-19T13:05",
+      "location": "Werkplaatsbalie",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Display accumeter",
+      "description": "De spanningsmeter van de accu geeft 48,2V aan."
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_5325.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2026-01-19T16:45",
+      "location": "Magazijn werkplaats",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Magazijnstelling",
+      "description": "Een stelling in het magazijn met accu's op drie planken."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_5333.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2026-01-20T16:40",
+      "location": "Binnenplaats werkplaats",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Accuwagen op de binnenplaats",
+      "description": "Een kleine vrachtwagen vol accu's op de binnenplaats van de werkplaats, kenteken 6HTV 482.",
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_5340.HEIC",
+      "imageFile": "p12.jpg",
+      "takenAt": "2026-01-20T18:20",
+      "location": "Werkplaatsbalie",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Werkplaatsbalie",
+      "description": "Op de werkplaatsbalie liggen drie personeelspasjes ST-01, ST-02, ST-03, een notitieboekje, een waterfles en een groen-wit gestreepte helm direct links van pasje ST-03.",
+      "availableAfterQuestion": 7
+    },
+    {
+      "id": "p01",
+      "fileName": "IMG_5347.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-01-20T20:52",
+      "location": "In de werkplaats",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "De werkplaats 's avonds",
+      "description": "De werkplaats 's avonds met accu's op de planken, de wandklok op 20:47 en een klein fietsbelletje aan de muur."
+    }
+  ],
+  "videos": [
+    {
+      "id": "v02",
+      "fileName": "VID_2020.MOV",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2026-01-17T15:00",
+      "durationSec": 8,
+      "location": "Binnenplaats werkplaats",
+      "caption": "Camera binnenplaats",
+      "description": "De camera op de binnenplaats legt overdag vast hoe iemand accu's in een kleine vrachtwagen laadt, tijdstempel 17-01-2026 15:00."
+    },
+    {
+      "id": "v01",
+      "fileName": "VID_2031.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2026-01-20T21:30",
+      "durationSec": 8,
+      "location": "Magazijnpoort",
+      "caption": "Camera magazijnpoort",
+      "description": "Nachtbeelden van de camera bij de magazijnpoort. Het eerste beeld toont alleen de magazijnpoort en de accu's. Op tijdstempel 21:31:01 stapt iemand met een groen-wit gestreepte helm naar buiten met een accu in zijn handen.",
+      "availableAfterQuestion": 9
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Niet vergeten",
+      "modifiedAt": "2026-01-10T08:00",
+      "body": "Toegangscode Bestanden-app: huisnummer van mama, dan de verjaardag van Tess.\nFietsen aannemen vanaf 7.00 uur.\nHet fietsbelletje van Tess hangt aan de muur van de werkplaats."
+    },
+    {
+      "id": "n2",
+      "title": "Accutelling 20 januari",
+      "modifiedAt": "2026-01-20T21:05",
+      "body": "Nieuwe accuvoorraad: partij LP-26, 97 stuks geteld.\nOude accuvoorraad: partij LP-19, 45 stuks geteld.\nKlaar met tellen om 21:05."
+    },
+    {
+      "id": "n3",
+      "title": "Oude accu's",
+      "modifiedAt": "2026-01-16T09:30",
+      "body": "Oude accu's die op omruil wachten: 45 stuks, 9 lb per stuk.\n405 lb in totaal.\nOpgestapeld in het magazijn, bij de deur."
+    },
+    {
+      "id": "n4",
+      "title": "Bestellingen",
+      "modifiedAt": "2026-01-19T10:00",
+      "body": "Marnie: 30 accu's, levering ochtend van 21 januari.\nParticuliere klant: 8 accu's, levering 23 januari.\nSupermarkt: prijs gevraagd voor 10 stuks, nog niet definitief."
+    },
+    {
+      "id": "n5",
+      "title": "Medicijnen van mama",
+      "modifiedAt": "2026-01-11T09:00",
+      "body": "Op 11 januari een doos met 30 pillen gekocht.\nMama neemt 2 pillen per dag.\nOp 25 januari zijn ze op."
+    },
+    {
+      "id": "n6",
+      "title": "Voorbereiding accubezorging",
+      "modifiedAt": "2026-01-20T17:00",
+      "body": "De bedrijfswagen wordt gebruikt om accu's bij Marnie te bezorgen.\nControleer de accukrat voor vertrek.\nLeg schuimrubber op de bodem van de krat.\nNeem reservespanbanden mee."
+    },
+    {
+      "id": "n7",
+      "title": "Werkrooster",
+      "modifiedAt": "2026-01-13T08:00",
+      "body": "Travis: fietsen repareren en de accubezorgwagen regelen.\nBrian: accu's bezorgen per rit.\nLaura: verkoop en de boekhouding."
+    },
+    {
+      "id": "n8",
+      "title": "Huishoudelijke klusjes",
+      "modifiedAt": "2026-01-15T20:00",
+      "body": "Tess heeft zaterdagmiddag tekenles.\nMeer rijst kopen voor mama.\nHet fietsbelletje van Tess blijft aan de muur van de werkplaats."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Walt Brennan",
+      "address": "walt@voltlinesupply.example",
+      "to": "Gabe Thornton",
+      "subject": "Leveringsbon accupartij LP-26",
+      "time": "2026-01-12T08:40",
+      "unread": false,
+      "body": "Beste Gabe,\nVanochtend heb ik 120 accu's uit partij LP-26 geleverd.\nTotaal $51,000. Je had al een aanbetaling van $15,000 overgemaakt.\nHet restbedrag heb ik volledig ontvangen.\nWalt. Tel. (555) 017-1542.",
+      "attachments": [
+        {
+          "name": "accu-leveringsbon.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "from": "Marnie Sutter",
+      "address": "marnie@sutterscorner.example",
+      "to": "Gabe Thornton",
+      "subject": "Orderbevestiging 30 accu's",
+      "time": "2026-01-13T10:15",
+      "unread": false,
+      "body": "Gabe,\nHierbij bevestig ik de bestelling van 30 accu's à $600 per stuk.\nTotaal $18,000. Ik betaal in twee termijnen.\nMarnie.",
+      "attachments": []
+    },
+    {
+      "id": "m3",
+      "from": "Calder Federal",
+      "address": "notices@calderfederal.example",
+      "to": "Gabe Thornton",
+      "subject": "Mededeling spaarrente",
+      "time": "2026-01-15T09:00",
+      "unread": false,
+      "body": "Geachte klant,\nCalder Federal maakt de rente bekend voor deposito's met een looptijd van 6 maanden.\nMeer informatie is verkrijgbaar aan de balie.",
+      "attachments": []
+    },
+    {
+      "id": "m4",
+      "from": "Ron Beckett",
+      "address": "ron@eastsideproperties.example",
+      "to": "Gabe Thornton",
+      "subject": "Huur bedrijfspand Q1",
+      "time": "2026-01-14T08:00",
+      "unread": false,
+      "body": "Beste Gabe,\nDe huur van het bedrijfspand voor Q1 bedraagt $6,000.\nWil je die deze week aan mij overmaken?\nRon.",
+      "attachments": []
+    },
+    {
+      "id": "m5",
+      "from": "Walt Brennan",
+      "address": "walt@voltlinesupply.example",
+      "to": "Gabe Thornton",
+      "subject": "Prijslijst accu's winter",
+      "time": "2026-01-19T07:30",
+      "unread": false,
+      "body": "Beste Gabe,\nHierbij de prijslijst voor de accu's van deze winter.\nDe prijs van de nieuwe partij blijft tot het einde van de maand gelijk.\nWalt.",
+      "attachments": []
+    },
+    {
+      "id": "m6",
+      "from": "Greenfield Grocery",
+      "address": "info@greenfieldgrocery.example",
+      "to": "Gabe Thornton",
+      "subject": "Prijsaanvraag accu's winter",
+      "time": "2026-01-20T10:00",
+      "unread": true,
+      "body": "Hallo fietsenwerkplaats,\nDe supermarkt wil graag een prijs voor 10 accu's voor de winter.\nKunnen jullie ons een offerte sturen?\nEigenaar supermarkt.",
+      "attachments": []
+    }
+  ],
+  "bank": {
+    "bankName": "Calder Federal",
+    "accountName": "Gabe Thornton",
+    "accountNumber": "7154",
+    "balance": 21220,
+    "transactions": [
+      {
+        "id": "t-spare",
+        "direction": "out",
+        "counterparty": "Accuhandelaar",
+        "memo": "AANKOOP RESERVEACCU",
+        "amount": 5500,
+        "date": "2026-01-20",
+        "status": "declined"
+      },
+      {
+        "id": "t-fuel",
+        "direction": "out",
+        "counterparty": "Ridgeway Tankstation",
+        "memo": "BRANDSTOF ACCUBEZORGWAGEN",
+        "amount": 60,
+        "date": "2026-01-20",
+        "status": "completed"
+      },
+      {
+        "id": "t-water",
+        "direction": "out",
+        "counterparty": "Kestrel City Water",
+        "memo": "WATERREKENING",
+        "amount": 85,
+        "date": "2026-01-19",
+        "status": "completed"
+      },
+      {
+        "id": "t-retail-2",
+        "direction": "in",
+        "counterparty": "Inloopklant",
+        "memo": "FIETSREPARATIE PARTICULIER",
+        "amount": 325,
+        "date": "2026-01-19",
+        "status": "completed"
+      },
+      {
+        "id": "t-parts",
+        "direction": "out",
+        "counterparty": "Eastside Parts Supply",
+        "memo": "AANKOOP ONDERDELEN",
+        "amount": 3800,
+        "date": "2026-01-17",
+        "status": "completed"
+      },
+      {
+        "id": "t-marnie-2",
+        "direction": "in",
+        "counterparty": "Marnie Sutter",
+        "memo": "AANVULLENDE OVERBOEKING 30 ACCU'S",
+        "amount": 9000,
+        "date": "2026-01-17",
+        "status": "completed"
+      },
+      {
+        "id": "t-retail-1",
+        "direction": "in",
+        "counterparty": "Inloopklant",
+        "memo": "ACCUVERKOOP PARTICULIER",
+        "amount": 2400,
+        "date": "2026-01-16",
+        "status": "completed"
+      },
+      {
+        "id": "t-rent",
+        "direction": "out",
+        "counterparty": "Ron Beckett",
+        "memo": "HUUR BEDRIJFSPAND Q1",
+        "amount": 6000,
+        "date": "2026-01-15",
+        "status": "completed"
+      },
+      {
+        "id": "t-vehicle",
+        "direction": "out",
+        "counterparty": "Brian Keane",
+        "memo": "KOSTEN ACCUBEZORGWAGEN",
+        "amount": 280,
+        "date": "2026-01-15",
+        "status": "completed"
+      },
+      {
+        "id": "t-salary",
+        "direction": "out",
+        "counterparty": "Travis Lowell",
+        "memo": "SALARIS DECEMBER",
+        "amount": 2850,
+        "date": "2026-01-14",
+        "status": "completed"
+      },
+      {
+        "id": "t-battery-2",
+        "direction": "out",
+        "counterparty": "Walt Brennan",
+        "memo": "SLOTBETALING ACCU'S LP26",
+        "amount": 36000,
+        "date": "2026-01-13",
+        "status": "completed"
+      },
+      {
+        "id": "t-marnie-1",
+        "direction": "in",
+        "counterparty": "Marnie Sutter",
+        "memo": "AANBETALING 30 ACCU'S",
+        "amount": 3000,
+        "date": "2026-01-13",
+        "status": "completed"
+      },
+      {
+        "id": "t-battery-dep",
+        "direction": "out",
+        "counterparty": "Walt Brennan",
+        "memo": "AANBETALING ACCU LP26",
+        "amount": 15000,
+        "date": "2026-01-11",
+        "status": "completed"
+      },
+      {
+        "id": "t-medicine",
+        "direction": "out",
+        "counterparty": "Larkin Apotheek",
+        "memo": "MEDICIJNEN VOOR MAMA",
+        "amount": 42,
+        "date": "2026-01-11",
+        "status": "completed"
+      },
+      {
+        "id": "t-electric",
+        "direction": "out",
+        "counterparty": "Kestrel City Power",
+        "memo": "ELEKTRICITEITSREKENING DECEMBER",
+        "amount": 215,
+        "date": "2026-01-10",
+        "status": "completed"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Medicijnen kopen voor Mama",
+      "start": "2026-01-11T09:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2026-01-11T09:30",
+      "location": "Larkin Apotheek",
+      "note": "Doosje met 30 pillen"
+    },
+    {
+      "id": "e2",
+      "title": "Nieuwe accu's ontvangen",
+      "start": "2026-01-12T08:20",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2026-01-12T09:00",
+      "location": "Fietsenwinkel",
+      "note": "Geleverd door Walt Brennan"
+    },
+    {
+      "id": "e3",
+      "title": "Salarissen personeel betalen",
+      "start": "2026-01-14T10:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2026-01-14T10:30",
+      "location": "Bureau in de winkel"
+    },
+    {
+      "id": "e4",
+      "title": "Onderdelen ontvangen",
+      "start": "2026-01-17T09:12",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2026-01-17T10:00",
+      "location": "Opslagruimte van de winkel"
+    },
+    {
+      "id": "e5",
+      "title": "Accu's leveren aan Marnie, partij 1",
+      "start": "2026-01-17T15:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2026-01-17T16:00",
+      "location": "Marnies kruidenierszaak"
+    },
+    {
+      "id": "e6",
+      "title": "Onderdelen halen op de markt",
+      "start": "2026-01-19T06:30",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2026-01-19T08:00",
+      "location": "Eastside Markt"
+    },
+    {
+      "id": "e7",
+      "title": "Videogesprek met Marnie",
+      "start": "2026-01-20T20:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2026-01-20T20:15",
+      "location": "In de winkel",
+      "note": "Levertijd accu's vastleggen"
+    },
+    {
+      "id": "e8",
+      "title": "Accu's leveren aan Marnie",
+      "start": "2026-01-21T06:30",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2026-01-21T07:30",
+      "location": "Marnies kruidenierszaak",
+      "note": "30 accu's"
+    },
+    {
+      "id": "e9",
+      "title": "Medicijnen van Mama zijn op",
+      "start": "2026-01-25",
+      "allDay": true,
+      "color": "#4A6B8A",
+      "location": "Huis van Mama",
+      "note": "Doosje met 30 pillen is tot vandaag genoeg"
+    },
+    {
+      "id": "e10",
+      "title": "E-bikebeurs",
+      "start": "2026-01-28T08:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2026-01-28T11:00",
+      "location": "Beurscentrum"
+    },
+    {
+      "id": "e11",
+      "title": "Tess naar school brengen",
+      "start": "2026-01-20T07:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2026-01-20T07:15",
+      "location": "School van Tess"
+    },
+    {
+      "id": "e12",
+      "title": "Verjaardag van kleine Tess",
+      "start": "2026-09-09",
+      "allDay": true,
+      "color": "#4A6B8A",
+      "location": "Huis van Gabe",
+      "note": "Tess wordt 9"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r6",
+      "kind": "voicemail",
+      "recordedAt": "2026-01-17T07:40",
+      "durationSec": 16,
+      "audioFile": "r6.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Mama",
+          "text": "Gabe, met Mama."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Mama",
+          "text": "Mijn medicijnen zijn bijna op."
+        },
+        {
+          "t": 4.0,
+          "speaker": "Mama",
+          "text": "Denk eraan nieuwe voor me te kopen."
+        },
+        {
+          "t": 5.7,
+          "speaker": "Mama",
+          "text": "Tess' fiets rijdt nu weer goed."
+        },
+        {
+          "t": 7.7,
+          "speaker": "Mama",
+          "text": "Ik heb de fiets bij het raam gezet."
+        },
+        {
+          "t": 9.5,
+          "speaker": "Mama",
+          "text": "Kom dit weekend bij me eten."
+        },
+        {
+          "t": 11.5,
+          "speaker": "Mama",
+          "text": "Ik maak kippensoep met noedels."
+        },
+        {
+          "t": 12.9,
+          "speaker": "Mama",
+          "text": "Vergeet niet de kleine Tess mee te nemen."
+        }
+      ],
+      "caller": "Mama"
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "recordedAt": "2026-01-17T16:05",
+      "durationSec": 23,
+      "audioFile": "r4.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Marnie Sutter",
+          "text": "Gabe, met Marnie."
+        },
+        {
+          "t": 3.2,
+          "speaker": "Marnie Sutter",
+          "text": "Ik bevestig de bestelling van dertig accu's."
+        },
+        {
+          "t": 6.4,
+          "speaker": "Marnie Sutter",
+          "text": "Ik heb nog meer geld overgemaakt."
+        },
+        {
+          "t": 9.1,
+          "speaker": "Marnie Sutter",
+          "text": "De rest betaal ik als de accu's geleverd zijn."
+        },
+        {
+          "t": 12.1,
+          "speaker": "Marnie Sutter",
+          "text": "Mijn winkel gaat om zes uur 's ochtends open."
+        },
+        {
+          "t": 14.8,
+          "speaker": "Marnie Sutter",
+          "text": "Lever de accu's alsjeblieft vroeg."
+        },
+        {
+          "t": 17.2,
+          "speaker": "Marnie Sutter",
+          "text": "Mijn klanten vragen veel naar winteraccu's."
+        },
+        {
+          "t": 20.0,
+          "speaker": "Marnie Sutter",
+          "text": "Heel erg bedankt."
+        }
+      ],
+      "caller": "Marnie Sutter"
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "recordedAt": "2026-01-19T20:15",
+      "durationSec": 16,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Carl Dixon",
+          "text": "Gabe, met Carl."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Carl Dixon",
+          "text": "De accu die je voor me hebt vervangen is heel zwak."
+        },
+        {
+          "t": 3.9,
+          "speaker": "Carl Dixon",
+          "text": "De fiets valt halverwege de weg stil."
+        },
+        {
+          "t": 5.6,
+          "speaker": "Carl Dixon",
+          "text": "Morgen breng ik de fiets naar de winkel."
+        },
+        {
+          "t": 7.1,
+          "speaker": "Carl Dixon",
+          "text": "Je controleert hem waar ik bij ben."
+        },
+        {
+          "t": 8.6,
+          "speaker": "Carl Dixon",
+          "text": "Als het niet gemaakt wordt, geef ik je aan bij de politie."
+        },
+        {
+          "t": 10.3,
+          "speaker": "Carl Dixon",
+          "text": "Ik zeg het je maar vast."
+        },
+        {
+          "t": 11.8,
+          "speaker": "Carl Dixon",
+          "text": "Bel me terug."
+        },
+        {
+          "t": 13.3,
+          "speaker": "Carl Dixon",
+          "text": "Ik wacht op je antwoord."
+        }
+      ],
+      "caller": "Carl Dixon"
+    },
+    {
+      "id": "r1",
+      "kind": "memo",
+      "recordedAt": "2026-01-20T20:30",
+      "durationSec": 22,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.3,
+          "speaker": "Gabe Thornton",
+          "text": "Om zeven uur 's avonds klaar met het nakijken van de fietsen die op een accu wachten."
+        },
+        {
+          "t": 3.8,
+          "speaker": "Gabe Thornton",
+          "text": "Het fietsbelletje van Tess hangt aan de muur in de winkel."
+        },
+        {
+          "t": 6.9,
+          "speaker": "Gabe Thornton",
+          "text": "Morgen om half zeven de accu's bij Marnie afleveren."
+        },
+        {
+          "t": 10.0,
+          "speaker": "Gabe Thornton",
+          "text": "De accukrat is bekleed met schuim."
+        },
+        {
+          "t": 12.4,
+          "speaker": "Gabe Thornton",
+          "text": "Fietsen die op een accu wachten gaan naar zone B."
+        },
+        {
+          "t": 15.2,
+          "speaker": "Gabe Thornton",
+          "text": "Morgen nieuwe medicijnen voor Mama kopen."
+        },
+        {
+          "t": 18.0,
+          "speaker": "Gabe Thornton",
+          "text": "Denk eraan het hek van de opslagruimte op slot te doen voor je weggaat."
+        }
+      ],
+      "title": "Winkeltaken, avond van 20 januari"
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "recordedAt": "2026-01-20T21:11",
+      "durationSec": 16,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Brian Keane",
+          "text": "Gabe, met Brian."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Brian Keane",
+          "text": "Ik was om tien over negen 's avonds bij het hek van de winkel."
+        },
+        {
+          "t": 4.2,
+          "speaker": "Brian Keane",
+          "text": "Het hek zat van buitenaf op slot en niemand nam op toen ik belde."
+        },
+        {
+          "t": 6.2,
+          "speaker": "Brian Keane",
+          "text": "Ik ga er eerst vandoor; morgen kom ik vroeg langs."
+        },
+        {
+          "t": 7.9,
+          "speaker": "Brian Keane",
+          "text": "Ik heb het voertuig een tijdje buiten het hek laten staan."
+        },
+        {
+          "t": 9.5,
+          "speaker": "Brian Keane",
+          "text": "De opslagruimte was pikdonker, niemand te zien."
+        },
+        {
+          "t": 11.5,
+          "speaker": "Brian Keane",
+          "text": "Ik kom morgen om vijf uur langs de winkel."
+        },
+        {
+          "t": 13.0,
+          "speaker": "Brian Keane",
+          "text": "Als je dit hoort, bel me alsjeblieft terug."
+        }
+      ],
+      "caller": "Brian Keane"
+    },
+    {
+      "id": "r5",
+      "kind": "voicemail",
+      "recordedAt": "2026-01-22T09:30",
+      "durationSec": 15,
+      "audioFile": "r5.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Derek",
+          "text": "Gabe, met Derek."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Derek",
+          "text": "Travis heeft me wat nieuwe accu's aangeboden."
+        },
+        {
+          "t": 3.9,
+          "speaker": "Derek",
+          "text": "Travis wil morgenavond leveren op de avondmarkt."
+        },
+        {
+          "t": 5.8,
+          "speaker": "Derek",
+          "text": "Ik bel even om het na te checken."
+        },
+        {
+          "t": 7.4,
+          "speaker": "Derek",
+          "text": "Ik koop accu's in om in de winter te verkopen."
+        },
+        {
+          "t": 8.9,
+          "speaker": "Derek",
+          "text": "Travis is goedkoper dan de winkel."
+        },
+        {
+          "t": 10.8,
+          "speaker": "Derek",
+          "text": "Het leek me vreemd, dus ik bel om het jou te vragen."
+        },
+        {
+          "t": 12.5,
+          "speaker": "Derek",
+          "text": "Bel me alsjeblieft terug."
+        }
+      ],
+      "caller": "Derek",
+      "availableAfterQuestion": 10
+    }
+  ],
+  "files": {
+    "passcode": "1809",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "Toegangslog hek opslagruimte 20 jan.pdf",
+        "type": "pdf",
+        "date": "2026-01-20",
+        "size": "84 KB",
+        "textBody": "TOEGANGSLOG HEK OPSLAGRUIMTE — 20 januari 2026\n20:15  ST-02  uit\n21:20  ST-03  in\n22:05  ST-03  uit",
+        "description": "Log van de in- en uitgangstijden van personeelspasjes op 20 januari."
+      },
+      {
+        "id": "d2",
+        "name": "Ontvangstbewijs accu's 12 jan.pdf",
+        "type": "pdf",
+        "date": "2026-01-12",
+        "size": "96 KB",
+        "textBody": "ONTVANGSTBEWIJS ACCULEVERING\nLeverdatum: 12 januari 2026\nAccupartij: LP-26\nAantal: 120\nTotaal: $51,000\nGeleverd door: Walt Brennan\nOntvangen door: Gabe Thornton",
+        "description": "Ontvangstbewijs van de acculevering van 12 januari."
+      },
+      {
+        "id": "d3",
+        "name": "Huurcontract bedrijfspand.pdf",
+        "type": "pdf",
+        "date": "2025-12-20",
+        "size": "120 KB",
+        "textBody": "HUURCONTRACT BEDRIJFSPAND\nVerhuurder: Ron Beckett\nHuurder: Gabe Thornton\nHuur: $6,000 per kwartaal\nLooptijd: 12 maanden",
+        "description": "Het huurcontract van het winkelpand."
+      },
+      {
+        "id": "d4",
+        "name": "Prijslijst winteraccu's.txt",
+        "type": "text",
+        "date": "2026-01-19",
+        "size": "12 KB",
+        "textBody": "PRIJSLIJST WINTERACCU'S\nNieuwe 48V-accu: $600 per stuk\nInruil oude 48V-accu: $225 per stuk\nPrijzen ongewijzigd tot eind januari.",
+        "description": "De prijslijst voor winteraccu's van de winkel."
+      },
+      {
+        "id": "d5",
+        "name": "Garantieboek.txt",
+        "type": "text",
+        "date": "2026-01-18",
+        "size": "9 KB",
+        "textBody": "GARANTIEBOEK\nNieuwe accu's hebben 12 maanden garantie.\nNoteer het framenummer bij ontvangst van een garantiefiets.\nFietsen die op garantieservice wachten gaan naar zone B.",
+        "description": "Het garantieboek van de winkel."
+      }
+    ]
+  },
+  "suspects": [
+    {
+      "id": "travis",
+      "name": "Travis Lowell",
+      "role": "Assistent-monteur in de winkel",
+      "color": "#7BC95A",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "carl",
+      "name": "Carl Dixon",
+      "role": "Klagende klant",
+      "color": "#C95A7B",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "marnie",
+      "name": "Marnie Sutter",
+      "role": "Accukoper",
+      "color": "#B45AC9",
+      "symbol": "bag.fill"
+    },
+    {
+      "id": "brian",
+      "name": "Brian Keane",
+      "role": "Bezorger van de accu's",
+      "color": "#C9A65A",
+      "symbol": "car.fill"
+    }
+  ],
+  "culpritId": "travis",
+  "ending": {
+    "truth": [
+      "Op 12 januari ontving de winkel 120 accu's uit partij LP-26, vastgelegd in het ontvangstbewijs in de app Bestanden en in de e-mail van de leverancier. In de weken daarna verving Travis de nieuwe accu's door verzwakte oude exemplaren en verkocht hij de nieuwe zwart.",
+      "Op de avond van 20 januari maakte Gabe een foto in de winkel toen de wandklok 20:47 aangaf, en noteerde hij dat er 97 nieuwe accu's in de opslagruimte lagen, 23 minder dan de 120 geleverde. Gabe vertrok naar het magazijn van de leverancier om het aantal accu's na te lopen en vergat zijn telefoon in de bureaula in de winkel.",
+      "In de nacht van 20 januari registreert de toegangslog dat pasje ST-03 om 21:20 de opslagruimte binnenging en om 22:05 weer vertrok. De camera bij het hek van de opslagruimte filmde om 21:31 iemand met een groen-wit gestreepte helm die een accu naar buiten droeg, en op de foto van het bureau in de winkel ligt pasje ST-03 naast die helm.",
+      "Carl vertrok op de avond van 20 januari vroeg uit de winkel; de foto die Brian stuurde toont de klok van het busstation op 20:40. Marnie had de volledige aanbetaling van $12,000 voldaan en had op de avond van 20 januari om 20:00 een videogesprek met Gabe, terwijl Brian om 21:10 bij het hek van de winkel aankwam en het van buitenaf op slot aantrof.",
+      "Op het personeelsbord staat pasje ST-03 naast de naam Travis Lowell, en uit Dereks voicemail blijkt dat Travis zwart accu's aanbood en een levering op de avondmarkt regelde. Gabe kwam op de ochtend van 25 januari veilig thuis.",
+      "Bedankt dat je deze telefoon helemaal hebt doorgenomen. Het fietsbelletje van kleine Tess hangt nog steeds aan de muur in de winkel, en vanochtend poetste Gabe het belletje weer even op voordat hij opendeed."
+    ],
+    "wrongVerdictNote": "Verkeerde persoon. Vergelijk de toegangslog van het hek van de opslagruimte nog eens met het personeelsbord, en vergelijk de tijd op de klok in de foto die Brian stuurde met de tijd waarop het pasje naar binnen ging."
+  }
+}

@@ -1,0 +1,1190 @@
+{
+  "id": "haunted-homestay",
+  "title": "Het spookpension",
+  "language": "nl",
+  "voices": {
+    "Dale": {
+      "gender": "male"
+    },
+    "Jonah": {
+      "gender": "male"
+    },
+    "Maeve": {
+      "gender": "female"
+    },
+    "Walt": {
+      "gender": "male"
+    },
+    "Walt, de beheerder": {
+      "gender": "male"
+    }
+  },
+  "narrator": {
+    "name": "Jonah Reeves",
+    "role": "Trekkinggids, neef van Maeve",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "lockscreen",
+      "time": "08:00",
+      "date": "Woensdag 11 november",
+      "wallpaperColor": "#1F2E2A",
+      "notifications": [
+        {
+          "app": "Berichten",
+          "title": "Cloudrest-gasten",
+          "body": "Kelsey: 400k views, iedereen wil de geest zien!",
+          "time": "07:58"
+        },
+        {
+          "app": "Telefoon",
+          "title": "Gemiste oproep: Jonah",
+          "body": "7 gemiste oproepen",
+          "time": "07:45"
+        },
+        {
+          "app": "Berichten",
+          "title": "Neef Dale",
+          "body": "Maeve, bel me. Verkoop het voordat het erger wordt.",
+          "time": "07:30"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Drie nachten achter elkaar, op precies hetzelfde uur, zong er een geest buiten Cloudrest Guesthouse in Marrow Ridge. En op het raam van de tweede verdieping: handafdrukken die oplichtten in het donker."
+    },
+    {
+      "type": "text",
+      "text": "Ik ben Jonah Reeves. Ik ben trekkinggids van beroep en loop al vijftien jaar 's nachts door deze bergen. Ik heb nog nooit een geest gezien."
+    },
+    {
+      "type": "calls",
+      "contact": "Tante Maeve",
+      "attempts": 7,
+      "answered": true,
+      "answeredBy": "Walt, de beheerder",
+      "thoughts": [
+        "07:45 uur, 11 november. Tante Maeve stond om drie uur 's nachts bij mij voor de deur, doorweekt, zonder telefoon.",
+        "Ze wil niet terug. Niet voor de gasten, voor niets.",
+        "Zeven keer gebeld. Haar telefoon ging over in de keuken tot iemand opnam."
+      ],
+      "audioFile": "intro_call.m4a",
+      "lines": [
+        {
+          "t": 0.4,
+          "speaker": "Walt",
+          "text": "Hallo? Deze telefoon gaat al sinds zonsopgang over op de keukentafel."
+        },
+        {
+          "t": 4.8,
+          "speaker": "Jonah",
+          "text": "Walt, met Jonah. Ben jij dat?"
+        },
+        {
+          "t": 7.6,
+          "speaker": "Walt",
+          "text": "Ja. Maeve is om twee uur op haar sloffen naar buiten gerend. Haar thee staat nog warm in de kop."
+        },
+        {
+          "t": 13.0,
+          "speaker": "Walt",
+          "text": "Ik heb het zingen ook gehoord, Jonah. Het was mijn stem. Mijn eigen stem, en ik zong niet."
+        },
+        {
+          "t": 19.0,
+          "speaker": "Jonah",
+          "text": "Blijf waar je bent. Ik kom naar boven om de telefoon op te halen."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Dit klopt niet. Een projectontwikkelaar heeft aangeboden de grond van Tante Maeve te kopen voor een derde van wat hij waard is. Ze weigerde. Toen dook de geest op. Grappige timing."
+    },
+    {
+      "type": "text",
+      "text": "Ik heb haar telefoon om 08:00 uur opgehaald. Zelf ga ik er niet aan zitten: ik ben familie, en ik ben bevooroordeeld. Jij leest hem. Elk bericht, elke foto, elke minuut."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Geesten met een dienstregeling? Moeilijk te geloven.",
+          "replies": [
+            "Precies. Een geest met een schema is een mens met een plan. Vind dat plan."
+          ]
+        },
+        {
+          "text": "En als het echt een geest is?",
+          "replies": [
+            "Dan heeft hij vingerafdrukken, een geluidsopname en een kassabon achtergelaten. Geesten bestellen niet online. Lees verder."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Op de telefoon van Tante Maeve staan de groepschat met gasten, haar notities, mail, foto's en spraakmemo's. De rest gaat vanzelf open."
+    },
+    {
+      "type": "text",
+      "text": "Eerste opdracht: open Berichten en zoek uit hoe laat het zingen precies begint."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "context": "De telefoon opent op Berichten. De groepschat met gasten staat vol klachten over de nachten in Cloudrest Guesthouse.",
+      "prompt": "Hoe laat begint volgens de klachten van de gasten elke nacht het zingen?",
+      "accepted": [
+        "02:00",
+        "2:00",
+        "2 uur",
+        "2 uur 's nachts",
+        "twee uur",
+        "0200",
+        "200",
+        "twee uur 's nachts",
+        "2am",
+        "2 am",
+        "2:00 am",
+        "2 o'clock",
+        "two o'clock",
+        "2 a.m.",
+        "2:00 a.m.",
+        "two am",
+        "2 AM sharp",
+        "2 in the morning"
+      ],
+      "nearMisses": [
+        {
+          "answer": "02:21",
+          "reply": "Toen plaatste Kelsey haar klacht. Lees wat de gasten zeggen over wanneer het zingen begint."
+        },
+        {
+          "answer": "middernacht",
+          "reply": "Later dan dat. De gasten keken allemaal op hun horloge."
+        }
+      ],
+      "correctReply": "Klopt: 02:00 uur, elke nacht, op de minuut. Geesten houden zich meestal niet aan een dienstregeling.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Kijk in de app Berichten, de groepschat met gasten.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Open de groep 'Cloudrest-gasten' en lees de klachten.",
+          "appId": "messages",
+          "itemId": "c-guests"
+        },
+        {
+          "level": 3,
+          "text": "Twee gasten zeggen dat het zingen op exact hetzelfde tijdstip begint. Het staat als kloktijd in de berichten van Dennis en Kelsey.",
+          "appId": "messages",
+          "itemId": "c-guests"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Maeves notities zijn open. In een ervan staat wie welke sleutel heeft. Geesten hebben geen sleutels nodig, maar de zolder is op slot.",
+      "prompt": "Wie heeft de enige sleutel van het zolderluik?",
+      "accepted": [
+        "Dale",
+        "Dale Whitlock",
+        "Whitlock",
+        "D. Whitlock",
+        "meneer Whitlock",
+        "neef Dale",
+        "Whitlock Dale",
+        "Mr. Whitlock",
+        "Mr Whitlock",
+        "Mr. Dale",
+        "cousin Dale"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Maeve",
+          "reply": "Maeve heeft de sleutels van de voordeur en de keuken. Lees de regel over de zolder."
+        },
+        {
+          "answer": "Walt",
+          "reply": "Walt heeft de sleutel van het hek. Lees de regel over de zolder."
+        }
+      ],
+      "correctReply": "Klopt: Dale, de neef die 'het dak heeft gerepareerd'. Niemand anders kan die zolder openen.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Open de app Notities.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "Open de notitie met de titel 'Huissleutels'.",
+          "appId": "notes",
+          "itemId": "n1"
+        },
+        {
+          "level": 3,
+          "text": "De regel over het zolderluik eindigt met een naam en 'sinds hij het dak heeft gerepareerd'.",
+          "appId": "notes",
+          "itemId": "n1"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "context": "Dictafoon is open. Maeve nam Walt op terwijl hij zong voor de website van het pension, een paar weken voordat het spoken begon.",
+      "prompt": "Hoe heet het lied in Walts opname?",
+      "accepted": [
+        "Misty Hollow",
+        "Down in the Misty Hollow",
+        "Down in Misty Hollow",
+        "lied Misty Hollow",
+        "het lied Misty Hollow",
+        "Misty Hollow Lullaby",
+        "Misty Hollow song",
+        "song Misty Hollow",
+        "The song Misty Hollow"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Cloudrest",
+          "reply": "Cloudrest is de naam van het pension. Luister naar de titel die Walt aankondigt."
+        },
+        {
+          "answer": "Volksliedje",
+          "reply": "Walt noemt de titel zelf aan het begin. Luister nog eens."
+        }
+      ],
+      "correctReply": "Klopt: 'Misty Hollow'. Het is hetzelfde lied dat de gasten steeds om 02:00 uur horen.",
+      "unlocks": {
+        "apps": [
+          "photos"
+        ],
+        "items": [
+          {
+            "id": "photos.p06",
+            "label": "Foto van de oplichtende handafdrukken"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Kijk in Dictafoon.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Speel 'Walts lied voor de website' af en lees de eerste regels van de transcriptie.",
+          "appId": "voiceMemos",
+          "itemId": "r1"
+        },
+        {
+          "level": 3,
+          "text": "Direct nadat Maeve 'als je zover bent' zegt, noemt Walt de titel van het lied.",
+          "appId": "voiceMemos",
+          "itemId": "r1"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "mediaOnly": true,
+      "context": "Er staat een nieuwe foto in de galerij: de handafdrukken die gasten op het raam van de tweede verdieping zagen.",
+      "prompt": "Welke kleur hebben de oplichtende afdrukken op de foto?",
+      "accepted": [
+        "groen",
+        "lichtgroen",
+        "felgroen",
+        "neongroen",
+        "limoengroen",
+        "oplichtend groen",
+        "groene gloed",
+        "green",
+        "light green",
+        "bright green",
+        "neon green",
+        "lime green",
+        "glowing green",
+        "green glow"
+      ],
+      "nearMisses": [
+        {
+          "answer": "wit",
+          "reply": "Kijk naar de tint. Het is geen wit."
+        },
+        {
+          "answer": "blauw",
+          "reply": "Dichter bij de kleur van de dennen op de bergkam."
+        }
+      ],
+      "correctReply": "Klopt: groen. Spookhanden die oplichten als speelgoed? Verdacht.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Open Foto's, de nieuwe foto.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de foto van 9 november, 02:26 uur (het raam met de handafdrukken).",
+          "appId": "photos",
+          "itemId": "p06"
+        },
+        {
+          "level": 3,
+          "text": "De afdrukken lichten op in de kleur van vers blad.",
+          "appId": "photos",
+          "itemId": "p06"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "Maeves mail is open. Tussen de spam zit een orderbevestiging van een webwinkel, gericht aan 'D. Whitlock'.",
+      "prompt": "Welke soort verf zat er naast een speaker en een powerbank in de bestelling van 2 november?",
+      "accepted": [
+        "glow-in-the-dark verf",
+        "glow in the dark verf",
+        "lichtgevende verf",
+        "fluorescerende verf",
+        "fosforescerende verf",
+        "glowverf",
+        "glow-in-the-dark",
+        "groene lichtgevende verf",
+        "glow paint",
+        "glow in the dark paint",
+        "glow-in-the-dark paint",
+        "glowing paint",
+        "luminous paint",
+        "phosphorescent paint",
+        "fluorescent paint",
+        "glow in dark paint",
+        "green glow paint",
+        "glow paint 2 jars"
+      ],
+      "nearMisses": [
+        {
+          "answer": "groene verf",
+          "reply": "Groen is de kleur van de gloed. Wat voor soort verf is het?"
+        },
+        {
+          "answer": "witte verf",
+          "reply": "Lees de artikelnamen in de bestelling nog eens."
+        }
+      ],
+      "correctReply": "Klopt: glow-in-the-dark verf. Twee potten, besteld door Dale zes dagen voor het eerste 'spoken'.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Kelseys nachtvideo"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Mail openen.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Open 'Bestelling #TN-58213 bevestigd'.",
+          "appId": "mail",
+          "itemId": "m-order"
+        },
+        {
+          "level": 3,
+          "text": "Bekijk de lijst met artikelen: een speaker, een powerbank en twee potten speciale verf.",
+          "appId": "mail",
+          "itemId": "m-order"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "mediaOnly": true,
+      "context": "Kelseys nachtvideo staat nu in de galerij. Die is in de tweede nacht gefilmd vanaf het gastenbalkon.",
+      "prompt": "Welke tijd geeft de tijdstempel in beeld aan als het zingen begint?",
+      "accepted": [
+        "02:00",
+        "2:00",
+        "02:00:14",
+        "2:00:14",
+        "2 uur",
+        "0200",
+        "020014",
+        "2 uur 's nachts",
+        "2am",
+        "2 am",
+        "2:00 am",
+        "2 a.m.",
+        "2:00 a.m."
+      ],
+      "nearMisses": [
+        {
+          "answer": "02:21",
+          "reply": "Toen stuurde Kelsey haar bericht. Kijk naar de tijd in beeld wanneer de stem begint."
+        },
+        {
+          "answer": "01:59",
+          "reply": "Blijf kijken. Het zingen is nog niet begonnen."
+        }
+      ],
+      "correctReply": "Klopt: 02:00:14 in beeld. De geest is tot op de seconde stipt.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "mail.m-hotel",
+            "label": "Mail van Grant: hotelboeking"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Open de video in de galerij.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Speel Kelseys nachtvideo (v01) af en let op de tijdstempel in de hoek.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "Het lied begint om 02:00:14. Uur en minuut zijn genoeg.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "Er is een nieuwe mail van Grant binnengekomen. Hij is de tussenpersoon van de projectontwikkelaar, en ieders favoriete verdachte.",
+      "prompt": "In welke stad verbleef Grant in de nachten van 8 tot en met 11 november?",
+      "accepted": [
+        "Dunmere",
+        "stad Dunmere",
+        "in Dunmere",
+        "Dunmere stad",
+        "Dunmere city",
+        "Dunmere (city)",
+        "the city of Dunmere"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Marrow Ridge",
+          "reply": "Daar ligt het pension. Zijn hotel was ergens anders."
+        },
+        {
+          "answer": "Kestrel City",
+          "reply": "Lees de reserveringsbevestiging die bij zijn mail zit."
+        }
+      ],
+      "correctReply": "Juist: Dunmere, een uur rijden de heuvel af. Grants alibi klopt.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p10",
+            "label": "Foto door de kier in het dak van de zolder"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Mail openen.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Open Grants mail met de doorgestuurde hotelreservering.",
+          "appId": "mail",
+          "itemId": "m-hotel"
+        },
+        {
+          "level": 3,
+          "text": "Op de reservering staat Dunmere Riverside Hotel, 8 november tot 11 november.",
+          "appId": "mail",
+          "itemId": "m-hotel"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "Maeve nam op 10 november nog één foto, door een kier tussen de dakpannen boven de afgesloten zolder.",
+      "prompt": "Welk merk staat er op de speaker die op zolder verstopt is?",
+      "accepted": [
+        "ECHO",
+        "ECHO mini",
+        "Echo speaker",
+        "ECHO mini speaker",
+        "Echo luidspreker",
+        "ECHO mini luidspreker",
+        "the ECHO mini"
+      ],
+      "nearMisses": [
+        {
+          "answer": "JBL",
+          "reply": "Lees het logo dat op de behuizing van de speaker staat."
+        },
+        {
+          "answer": "Sony",
+          "reply": "Lees het logo dat op de behuizing van de speaker staat. Het komt overeen met de webshopbestelling."
+        }
+      ],
+      "correctReply": "Juist: ECHO mini, dezelfde speaker als in Dales bestelling. De geest zingt uit een gadget van $39.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Open Foto's.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de laatste foto, genomen op 10 november om 14:20.",
+          "appId": "photos",
+          "itemId": "p10"
+        },
+        {
+          "level": 3,
+          "text": "De speaker ligt op de balk, omwikkeld met zwarte tape. Het logo op de voorkant toont het merk en 'mini'.",
+          "appId": "photos",
+          "itemId": "p10"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Niet juist. Bekijk de feiten op de telefoon nog eens.",
+    "Klopt niet. Lees het item dat je net hebt geopend nog eens.",
+    "Niet juist. Het feit dat je nodig hebt staat nog op de telefoon.",
+    "Klopt niet. Controleer de tijden en namen op de telefoon nog eens."
+  ],
+  "finalePrompt": "Dat zijn alle feiten op de telefoon van Tante Maeve. Afgaand op die feiten: wie heeft het spookgedoe in scène gezet?",
+  "phone": {
+    "ownerName": "Maeve Hollis",
+    "clock": "08:00",
+    "today": "2026-11-11",
+    "wallpaperColor": "#2E4A3F",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#7BA66B",
+        "symbol": "house.fill",
+        "caption": "Cloudrest Guesthouse",
+        "imageFile": "p01.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 11,
+        "markedDays": [
+          2,
+          9,
+          10,
+          11
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Berichten",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "Nog geen berichten",
+        "placeholderCaption": "Maeves berichten",
+        "badgeCount": 2
+      },
+      {
+        "id": "photos",
+        "name": "Foto's",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "Nog geen foto's",
+        "placeholderCaption": "Foto's op de telefoon",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notities",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nog geen notities",
+        "placeholderCaption": "Maeves notities",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Dictafoon",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nog geen opnames",
+        "placeholderCaption": "Opnames en voicemails",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "Mail",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nog geen mail",
+        "placeholderCaption": "Maeves mail",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-guests",
+      "name": "Cloudrest-gasten",
+      "color": "#34C759",
+      "unread": true,
+      "messages": [
+        {
+          "from": "me",
+          "time": "2026-11-08T16:05",
+          "text": "Welkom in Cloudrest Guesthouse, allemaal! Stoofpot om 19:00. De nachtrust begint om 22:00."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-09T02:21",
+          "text": "Kelsey: Is er nog iemand wakker?? Iemand staat buiten te ZINGEN. Het begon precies om 2:00."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-09T02:24",
+          "text": "Dennis (Kamer 2): Hier ook. Een oude stem, klokslag 2:00. Ik keek op mijn horloge."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-09T08:10",
+          "text": "Tess (Kamer 3): Er staan handafdrukken op mijn raam. Tweede verdieping. Aan de buitenkant. Ze gaven licht."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-10T02:03",
+          "text": "Kelsey: Het is terug. Weer 2:00. Tweede nacht. Ik ga dit filmen."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-10T06:30",
+          "text": "Dennis (Kamer 2): Wij checken uit. Graag de laatste nacht terugbetalen."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-10T06:41",
+          "text": "Natuurlijk. Het spijt me zo. Ik begrijp niet wat hier gebeurt."
+        }
+      ]
+    },
+    {
+      "id": "c-dale",
+      "name": "Neef Dale",
+      "color": "#C97B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-10-12T19:02",
+          "text": "Maeve, de projectontwikkelaar heeft me weer gebeld. Heb je al over het bod nagedacht?"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-12T19:10",
+          "text": "Mijn antwoord blijft hetzelfde, Dale. Cloudrest is niet te koop."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-14T19:55",
+          "text": "Ik heb Walt opgenomen terwijl hij zong, voor de website. Ik stuur je het bestand nu."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-14T19:58",
+          "text": "Perfect, dank je! De gasten gaan het geweldig vinden."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-20T11:30",
+          "text": "Het dak is gerepareerd. Ik hou de zoldersleutel, ik heb de reparatie toch gedaan. Ga daar niet naar boven, de balken zijn rot."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-09T08:30",
+          "text": "Dale, de gasten vertrekken. Stemmen, handafdrukken. Wat is er aan de hand?"
+        },
+        {
+          "from": "them",
+          "time": "2026-11-09T08:41",
+          "text": "Oud huis, oude geesten. Misschien is het een teken om te verkopen, Maeve."
+        }
+      ]
+    },
+    {
+      "id": "c-walt",
+      "name": "Walt",
+      "color": "#A68B5B",
+      "unread": false,
+      "messages": [
+        {
+          "from": "me",
+          "time": "2026-11-09T02:30",
+          "text": "Walt, ben jij dat die op het erf staat te zingen?"
+        },
+        {
+          "from": "them",
+          "time": "2026-11-09T02:31",
+          "text": "Nee, Maeve. Ik zit in mijn huisje met mijn thee. Jij zit tegenover me. Ik hoor het ook. Het klinkt als ik, hè? Vreemd."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-10T06:00",
+          "text": "Ik heb vanochtend het hele erf afgezocht. Geen voetafdrukken. Alleen de kou."
+        }
+      ]
+    },
+    {
+      "id": "c-kelsey",
+      "name": "Kelsey Lane (gast)",
+      "color": "#FF9500",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-11-09T09:15",
+          "text": "Maeve, mag ik mijn nachtvideo posten? Misschien levert het je zelfs meer gasten op, lol."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-09T09:20",
+          "text": "Liever niet. Dan denken mensen dat er een vloek op het huis rust."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-10T07:10",
+          "text": "Sorry! Hij staat er al op. 400k views. Iedereen wil de geest zien."
+        }
+      ]
+    },
+    {
+      "id": "c-jonah",
+      "name": "Jonah",
+      "color": "#5CC8D7",
+      "unread": true,
+      "messages": [
+        {
+          "from": "me",
+          "time": "2026-11-10T21:30",
+          "text": "Jonah, ik kan dit niet veel langer aan. Morgen ga ik naar de stad."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-10T21:40",
+          "text": "Kom naar mij. Ik maak soep. En Tante Maeve, geesten gebruiken geen bluetooth."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-11T02:14",
+          "text": "Het zingt weer. Ik vertrek NU. Ik loop de heuvel af."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-11T06:40",
+          "text": "Tante Maeve kwam om 3:00 bij mij aan, doorweekt, zonder haar telefoon. Ik haal hem op bij het pension."
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "p01",
+      "fileName": "IMG_6001.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-10-30T09:10",
+      "location": "Cloudrest Guesthouse",
+      "color": "#7BA66B",
+      "symbol": "house.fill",
+      "caption": "Cloudrest Guesthouse bij daglicht",
+      "description": "Het houten gebouw van Cloudrest Guesthouse op de helling van Marrow Ridge om 9:10, ochtendmist in het dal. Twee verdiepingen, een verlicht bord met 'CLOUDREST GUESTHOUSE'."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_6002.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2026-11-07T15:30",
+      "location": "Kamer 3",
+      "color": "#C9A56B",
+      "symbol": "photo.fill",
+      "caption": "Gastenkamer, Kamer 3",
+      "description": "Kamer 3 klaargemaakt voor nieuwe gasten: een tweepersoonsbed met wit beddengoed, een raam met uitzicht op de boomgaardterrassen."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_6020.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2026-11-10T11:20",
+      "location": "Overloop tweede verdieping",
+      "color": "#8E8E93",
+      "symbol": "lock.fill",
+      "caption": "Zolderluik",
+      "description": "Een houten zolderluik in het plafond van de overloop op de tweede verdieping, afgesloten met een koperen hangslot."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_6012.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2026-11-09T02:12",
+      "location": "Huisje van de beheerder",
+      "color": "#A68B5B",
+      "symbol": "person.fill",
+      "caption": "Walt in zijn huisje om 2:12",
+      "description": "De oude Walt Pruitt glimlacht met een houten pijp in zijn huisje, een mok thee voor zich. Maeve nam de foto op 9 november om 2:12, terwijl het zingen nog over het erf klonk."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_5990.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2026-10-25T14:00",
+      "location": "Receptie pension",
+      "color": "#4A7BA6",
+      "symbol": "briefcase.fill",
+      "caption": "Visitekaartje van de projectontwikkelaar",
+      "description": "Een visitekaartje: HIGHLAND HORIZON LAND, Grant Calloway, Acquisitions Manager, Dunmere."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_6013.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2026-11-09T02:26",
+      "location": "Raam tweede verdieping, Kamer 3",
+      "color": "#3FB36A",
+      "symbol": "camera.fill",
+      "caption": "Handafdrukken op het raam",
+      "description": "Acht handafdrukken lichten 's nachts felgroen op aan de buitenkant van het raam van Kamer 3. Genomen op 9 november om 2:26.",
+      "availableAfterQuestion": 3
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_5950.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2026-10-18T16:45",
+      "location": "Boomgaardterrassen",
+      "color": "#D4A94F",
+      "symbol": "mountain.2.fill",
+      "caption": "Boomgaardterrassen tijdens de oogst",
+      "description": "Terrasvormige appelboomgaarden in het late middaglicht, mist die opstijgt uit het dal beneden."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_5985.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2026-10-20T10:15",
+      "location": "Dak, Cloudrest Guesthouse",
+      "color": "#B5651D",
+      "symbol": "hammer.fill",
+      "caption": "Dale repareert het dak",
+      "description": "Dale Whitlock op een ladder, bezig dakpannen te vervangen boven de tweede verdieping. De tijdstempel in de hoek geeft 2026-10-20 aan."
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_6021.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2026-11-10T06:50",
+      "location": "Receptiebalie",
+      "color": "#C9A56B",
+      "symbol": "list.bullet.rectangle.fill",
+      "caption": "Notities over vertrokken gasten",
+      "description": "Maeves handgeschreven uitchecknotities: Kamer 2 Dennis vertrokken 10 november, reden 'zingen 's nachts'. Kamer 3 Tess vertrokken 10 november, reden 'handafdrukken'. Kamer 1 Kelsey blijft, 'aan het filmen'."
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_6022.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2026-11-10T14:20",
+      "location": "Kier in het dak boven de zolder",
+      "color": "#2E2E2E",
+      "symbol": "bolt.fill",
+      "caption": "Speaker op de zolderbalk",
+      "description": "Door een kier tussen de dakpannen: een kleine zwarte speaker, omwikkeld met zwarte tape, op een houten zolderbalk. Het logo op de voorkant toont ECHO mini.",
+      "availableAfterQuestion": 7
+    }
+  ],
+  "videos": [
+    {
+      "id": "v01",
+      "fileName": "VID_6015.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2026-11-10T02:00",
+      "durationSec": 10,
+      "location": "Gastenbalkon, tweede verdieping",
+      "caption": "Kelseys nachtvideo",
+      "description": "De nachtvideo van Kelsey Lane vanaf het balkon. Mist, een donker erf, een groene gloed op een raam. De tijdstempel loopt van 02:00:09 tot 02:00:19. Om 02:00:14 begint een man te zingen.",
+      "availableAfterQuestion": 5
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Huissleutels",
+      "modifiedAt": "2026-10-20T11:45",
+      "body": "Voordeur – Maeve\nKeuken en voorraadkamer – Maeve, Walt\nHek – Walt\nZolderluik (hangslot) – Dale, sinds hij het dak heeft gerepareerd\nGeen reservesleutels."
+    },
+    {
+      "id": "n2",
+      "title": "Boodschappenlijst",
+      "modifiedAt": "2026-11-06T08:00",
+      "body": "Bloem, 20 lb\nKoffiebonen\nPropaantank\nSchone lakens voor Kamer 3"
+    },
+    {
+      "id": "n3",
+      "title": "Bod",
+      "modifiedAt": "2026-10-28T21:00",
+      "body": "Bod van Grant: $210,000 voor de grond en het huis. De grond is zo'n $650,000 waard.\nDale blijft maar aandringen. Pa heeft dit huis gebouwd. IK VERKOOP NIET."
+    },
+    {
+      "id": "n4",
+      "title": "Huisregels voor rust",
+      "modifiedAt": "2026-09-02T09:00",
+      "body": "Stilte van 22:00 tot 07:00 uur.\nOntbijt om 07:30 uur.\nLaarzen uit bij de deur."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m-order",
+      "from": "TechNest Shop",
+      "address": "orders@technest.example",
+      "to": "Cloudrest Guesthouse (Maeve Hollis)",
+      "subject": "Bestelling #TN-58213 bevestigd",
+      "time": "2026-11-02T21:40",
+      "unread": false,
+      "body": "Bedankt voor je bestelling!\nOntvanger: D. Whitlock, p/a Cloudrest Guesthouse, Marrow Ridge\nArtikelen:\n1 x ECHO mini Bluetooth-speaker (zwart), $39\n1 x Powerbank 20.000 mAh, $22\n2 x Glow-in-the-dark verf, groen, 250 ml, $18 per stuk\nTotaal: $97\nLevering: 5 november 2026\nDeze bevestiging is verzonden naar het winkelaccount dat op naam van het pension staat.",
+      "attachments": [
+        {
+          "name": "factuur-TN-58213.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m-offer",
+      "from": "Grant Calloway",
+      "address": "grant@highlandhorizon.example",
+      "to": "Maeve Hollis",
+      "subject": "Definitief bod op de grond van Cloudrest",
+      "time": "2026-10-28T09:00",
+      "unread": false,
+      "body": "Geachte mevrouw Hollis,\nHighland Horizon Land biedt $210,000 voor de grond en het huis. Het bod is geldig tot eind november.\nUw mede-eigenaar, de heer Dale Whitlock, staat zeer achter dit plan.\nMet vriendelijke groet,\nGrant Calloway",
+      "attachments": []
+    },
+    {
+      "id": "m-hotel",
+      "from": "Grant Calloway",
+      "address": "grant@highlandhorizon.example",
+      "to": "Maeve Hollis",
+      "subject": "Fwd: Boeking – Ik ben deze week niet in Marrow Ridge",
+      "time": "2026-11-06T17:30",
+      "unread": false,
+      "availableAfterQuestion": 6,
+      "body": "Mevrouw Hollis,\nIk kan niet vóór het eind van de maand langskomen. Ik zit de hele week op een congres in Dunmere. Boeking in de bijlage.\n\n--- Doorgestuurd ---\nDunmere Riverside Hotel, Dunmere\nGast: Grant Calloway\nInchecken 8 november 2026, uitchecken 11 november 2026 (3 nachten)\nBevestiging LC-77412",
+      "attachments": [
+        {
+          "name": "boeking-LC-77412.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m-review",
+      "from": "StayHub",
+      "address": "reviews@stayhub.example",
+      "to": "Cloudrest Guesthouse",
+      "subject": "Nieuwe recensie met 1 ster",
+      "time": "2026-11-10T08:00",
+      "unread": false,
+      "body": "Een gast heeft een recensie met 1 ster achtergelaten: 'Prachtig uitzicht, maar om 2 uur 's nachts zingt er een geest. Nooit meer.'\nReageer op de recensie in je hostdashboard.",
+      "attachments": []
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r1",
+      "kind": "memo",
+      "title": "Walts lied voor de website",
+      "recordedAt": "2026-10-14T19:40",
+      "durationSec": 26,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.5,
+          "speaker": "Maeve",
+          "text": "Opname voor de website, Walt. Begin maar wanneer je klaar bent."
+        },
+        {
+          "t": 3.5,
+          "speaker": "Walt",
+          "text": "Hallo, gasten van Cloudrest. Ik ben Walt Pruitt."
+        },
+        {
+          "t": 7.0,
+          "speaker": "Walt",
+          "text": "Ik zing een oud lied uit de bergen voor jullie. Het heet 'Misty Hollow'."
+        },
+        {
+          "t": 12.5,
+          "speaker": "Walt",
+          "text": "[Walt zingt] Misty hollow... mist op de heuvels, misty hollow..."
+        },
+        {
+          "t": 21.0,
+          "speaker": "Maeve",
+          "text": "Prachtig, Walt. Dank je."
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "kind": "memo",
+      "title": "Maeve: ik kan niet slapen",
+      "recordedAt": "2026-11-10T03:12",
+      "durationSec": 22,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Maeve",
+          "text": "Derde nacht. Het klinkt precies als Walt."
+        },
+        {
+          "t": 5.0,
+          "speaker": "Maeve",
+          "text": "Maar Walt zat vannacht naast me in zijn huisje. Er kwam geen woord uit zijn mond."
+        },
+        {
+          "t": 10.5,
+          "speaker": "Maeve",
+          "text": "Ik geloof niet in geesten. Maar iemand wil me uit dit huis hebben."
+        },
+        {
+          "t": 16.0,
+          "speaker": "Maeve",
+          "text": "De zolder is op slot. Morgen kijk ik naar het dak."
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "title": "Voicemail: Dale",
+      "caller": "Neef Dale",
+      "recordedAt": "2026-11-10T21:15",
+      "durationSec": 14,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.5,
+          "speaker": "Dale",
+          "text": "Maeve, met Dale. Drie nachten, en de gasten zijn weg."
+        },
+        {
+          "t": 5.0,
+          "speaker": "Dale",
+          "text": "Verkoop het, Maeve. Grants bod blijft niet eeuwig liggen."
+        },
+        {
+          "t": 8.8,
+          "speaker": "Dale",
+          "text": "Denk aan je gezondheid. Het huis is je nachtrust niet waard."
+        }
+      ]
+    }
+  ],
+  "suspects": [
+    {
+      "id": "grant",
+      "name": "Grant Calloway",
+      "role": "Agent van de projectontwikkelaar",
+      "color": "#4A7BA6",
+      "symbol": "briefcase.fill",
+      "imageFile": "s-grant.jpg"
+    },
+    {
+      "id": "walt",
+      "name": "Walt Pruitt",
+      "role": "Oude beheerder",
+      "color": "#A68B5B",
+      "symbol": "mountain.2.fill",
+      "imageFile": "s-walt.jpg"
+    },
+    {
+      "id": "dale",
+      "name": "Dale Whitlock",
+      "role": "Maeves neef en mede-eigenaar",
+      "color": "#B5651D",
+      "symbol": "hammer.fill",
+      "imageFile": "s-dale.jpg"
+    },
+    {
+      "id": "kelsey",
+      "name": "Kelsey Lane",
+      "role": "Reisblogger, gast",
+      "color": "#FF9500",
+      "symbol": "camera.fill",
+      "imageFile": "s-kelsey.jpg"
+    }
+  ],
+  "culpritId": "dale",
+  "ending": {
+    "truth": [
+      "De geest zong elke nacht om 02:00 uur, en Kelseys video toont 02:00:14 in beeld. Dat is geen schema van een geest: het is een timer op een speaker.",
+      "Dale heeft de enige zoldersleutel, en Maeves foto van de kier in het dak toont de speaker op de balk. Het is een ECHO mini, hetzelfde model als in de bestelling van 2 november op naam van D. Whitlock, op 5 november bij het pension bezorgd.",
+      "In dezelfde bestelling zaten twee potten glow-in-the-dark verf. De groen oplichtende handafdrukken op het raam van Kamer 3 waren met de hand geschilderd, niet door een geest.",
+      "Walts stem was echt, maar om 02:12 uur zat hij met Maeve in zijn huisje, zonder te zingen. De opname kwam van de websitesessie van 14 oktober die Maeve zelf naar Dale had gestuurd.",
+      "Grant had alle motieven, maar zat van 8 tot 11 november in Dunmere in het Riverside Hotel. Kelsey filmde alleen wat haar werd voorgeschoteld. De projectontwikkelaar had Dale in het geheim $48,000 commissie beloofd als Maeve zou verkopen.",
+      "Dale bekende op het politiebureau. Maeve keert terug naar Cloudrest, Walt zingt 'Misty Hollow' overdag op het erf, en de gasten komen terug voor een spookhuis zonder geest."
+    ],
+    "wrongVerdictNote": "Verkeerde persoon. Vergelijk wie de zoldersleutel heeft in Maeves notitie over de huissleutels met de naam op de winkelbestelling van 2 november, en bekijk het logo op de speaker op de zolderfoto."
+  }
+}

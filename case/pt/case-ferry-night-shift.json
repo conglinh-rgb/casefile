@@ -1,0 +1,2313 @@
+{
+  "id": "ferry-night-shift",
+  "title": "O Turno da Noite da Balsa",
+  "language": "pt",
+  "voices": {
+    "Dennis Cole": {
+      "gender": "male"
+    },
+    "Mãe": {
+      "gender": "female"
+    },
+    "Sra. Dunn": {
+      "gender": "female"
+    },
+    "Nora Brandt": {
+      "gender": "female"
+    },
+    "Owen": {
+      "gender": "male"
+    },
+    "Tessa Marlow": {
+      "gender": "female"
+    },
+    "Voz de mulher desconhecida": {
+      "gender": "female"
+    },
+    "Victor Shaw": {
+      "gender": "male"
+    },
+    "Wes Dalton": {
+      "gender": "male"
+    }
+  },
+  "narrator": {
+    "name": "Owen Hale",
+    "role": "Investigador de seguros",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "calls",
+      "contact": "Nora Brandt – Bilheteria do embarcadouro da balsa de Hollins Crossing",
+      "attempts": 4,
+      "answered": true,
+      "answeredBy": "Voz de mulher desconhecida",
+      "thoughts": [
+        "6h40 da manhã, 15 de março. O embarcadouro de Hollins Crossing relata uma travessia da balsa fora do horário na noite passada.",
+        "A bilheteira daquele turno da noite era Nora Brandt. Tocou até cair.",
+        "O embarcadouro diz que, quando o turno da manhã chegou às 5h50, a sala de plantão estava vazia.",
+        "7h52. Quarta tentativa."
+      ],
+      "audioFile": "intro_call.m4a",
+      "lines": [
+        {
+          "t": 0.4,
+          "speaker": "Sra. Dunn",
+          "text": "Alô? Este telefone ficou tocando no armário da sala de plantão esse tempo todo."
+        },
+        {
+          "t": 5.0,
+          "speaker": "Owen",
+          "text": "Aqui é o Owen, da seguradora de cargas. A Nora está?"
+        },
+        {
+          "t": 8.3,
+          "speaker": "Sra. Dunn",
+          "text": "Não. Sou Rhoda Dunn, gerente do embarcadouro de Hollins Crossing."
+        },
+        {
+          "t": 11.9,
+          "speaker": "Sra. Dunn",
+          "text": "Quando o turno da manhã chegou, a sala de plantão estava vazia. A marmita da Nora continuava intacta na mesa."
+        },
+        {
+          "t": 17.7,
+          "speaker": "Sra. Dunn",
+          "text": "A Nora guardava este telefone no armário dela. Se a seguradora vier buscá-lo, vou preparar um termo de entrega."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Na manhã de 15 de março, o telefone que tocava naquele armário era o segundo celular da Nora. Às 8h30 do mesmo dia, a Sra. Dunn o entregou a mim com um termo assinado."
+    },
+    {
+      "type": "text",
+      "text": "Sou Owen Hale, investigador de seguros de cargas. Nora Brandt vendia bilhetes no turno da noite no embarcadouro da balsa de Hollins Crossing e está desaparecida desde a noite de 14 de março."
+    },
+    {
+      "type": "text",
+      "text": "A conclusão inicial do embarcadouro: Nora deixou um caminhão atravessar na balsa fora do horário, à meia-noite, e depois foi embora."
+    },
+    {
+      "type": "text",
+      "text": "Um detalhe não se encaixa: os canhotos de bilhetes na mesa de plantão estavam secos e bem alinhados, mas choveu durante todo o turno naquela noite."
+    },
+    {
+      "type": "text",
+      "text": "Avisei a polícia. O processo exige que uma segunda pessoa leia o telefone de forma independente, então eu mesmo não vou abri-lo."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Com que atenção preciso ler?",
+          "replies": [
+            "Até cada hora e minuto e cada prova no telefone. Se eu estiver errado, diga: o processo precisa da verdade, não de consolo."
+          ]
+        },
+        {
+          "text": "Certo. Mas vou dizer na lata tudo o que eu ver.",
+          "replies": [
+            "Exatamente o que preciso. Cada hora e minuto, cada prova; o processo precisa da verdade, não de consolo."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "O calendário do telefone tem uma única tarefa para hoje: 16h00, buscar a Ivy na aula de arte."
+    },
+    {
+      "type": "text",
+      "text": "A primeira tarefa é pequena: abra o app Fotos e veja a foto da tabela de horários da balsa tirada na noite de 14 de março."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "O telefone está aberto no app Fotos. A foto da tabela de horários da balsa da noite de 14 de março é a primeira a ser vista.",
+      "prompt": "Que horário a tabela indica para a última travessia?",
+      "accepted": [
+        "22:30",
+        "22h30",
+        "2230",
+        "10:30 PM",
+        "10h30 da noite",
+        "dez e meia da noite",
+        "dez e meia",
+        "22.30",
+        "10.30 PM",
+        "1030",
+        "1030 PM",
+        "1030PM",
+        "10:30",
+        "10:30PM",
+        "22:30 sharp",
+        "half past ten",
+        "half past ten pm",
+        "ten thirty",
+        "ten thirty pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "18:00",
+          "reply": "Essa é a travessia da tarde. Leia a linha da última travessia."
+        },
+        {
+          "answer": "6 da tarde",
+          "reply": "Essa é a travessia da tarde. Leia a linha da última travessia."
+        },
+        {
+          "answer": "18:00",
+          "reply": "Essa é a travessia da tarde. Leia a linha da última travessia."
+        },
+        {
+          "answer": "12:00",
+          "reply": "Essa é a travessia do meio-dia. Leia a linha da última travessia."
+        },
+        {
+          "answer": "meio-dia",
+          "reply": "Essa é a travessia do meio-dia. Leia a linha da última travessia."
+        },
+        {
+          "answer": "12:00",
+          "reply": "Essa é a travessia do meio-dia. Leia a linha da última travessia."
+        }
+      ],
+      "correctReply": "Correto, a tabela indica a última travessia às 22h30. Esse horário não diz quem fez alguma travessia depois disso.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Veja o app Fotos, a foto da tabela de horários da balsa.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abra a foto da tabela de horários da balsa e leia a última linha.",
+          "appId": "photos",
+          "itemId": "p01"
+        },
+        {
+          "level": 3,
+          "text": "A linha da última travessia está na quarta fileira da tabela.",
+          "appId": "photos",
+          "itemId": "p01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "O horário da última travessia programada é conhecido. A nota da Nora menciona a balsa de plantão noturno de 14 de março.",
+      "prompt": "Sob que código está listada a balsa de plantão noturno de 14 de março?",
+      "accepted": [
+        "F-07",
+        "F07",
+        "f 07",
+        "f7",
+        "F-7",
+        "código F-07",
+        "balsa F-07",
+        "balsa F07",
+        "code F-07",
+        "ferry F-07",
+        "ferry F07"
+      ],
+      "nearMisses": [
+        {
+          "answer": "F-03",
+          "reply": "Essa é a balsa reserva. Encontre a balsa de plantão noturno de 14 de março."
+        }
+      ],
+      "correctReply": "Correto, a balsa de plantão noturno de 14 de março é a de código F-07. Esse código não diz quem pilotou a balsa à meia-noite.",
+      "unlocks": {
+        "apps": [
+          "calendar"
+        ],
+        "items": [
+          {
+            "id": "photos.p03",
+            "label": "Foto do caminhão no pátio de espera"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Leia as notas sobre o turno de plantão.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "Abra a nota do turno da noite de 14 de março.",
+          "appId": "notes",
+          "itemId": "n2"
+        },
+        {
+          "level": 3,
+          "text": "O código da balsa começa com a letra F e está na primeira linha da nota.",
+          "appId": "notes",
+          "itemId": "n2"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "mediaOnly": true,
+      "context": "O calendário mostra a viagem de carga da Tessa na manhã de 14 de março. A foto do caminhão no pátio de espera acabou de aparecer no app Fotos.",
+      "prompt": "Qual é a placa do caminhão nessa foto?",
+      "accepted": [
+        "6HTP 271",
+        "6HTP271",
+        "6htp-271",
+        "placa 6HTP 271",
+        "placa 6HTP271",
+        "plate 6HTP 271",
+        "license plate 6HTP 271",
+        "license plate 6HTP271",
+        "plate 6HTP271"
+      ],
+      "nearMisses": [
+        {
+          "answer": "271",
+          "reply": "Está faltando a primeira parte da placa. Leia a placa inteira."
+        },
+        {
+          "answer": "6HTP 217",
+          "reply": "Os dois últimos dígitos estão trocados. Leia a placa de novo."
+        },
+        {
+          "answer": "6HTP217",
+          "reply": "Os dois últimos dígitos estão trocados. Leia a placa de novo."
+        }
+      ],
+      "correctReply": "Correto, a placa na foto é 6HTP 271. Essa placa não diz quando o caminhão atravessou na balsa.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Veja o app Fotos, a foto do caminhão no pátio de espera.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abra a foto do caminhão e amplie a caçamba.",
+          "appId": "photos",
+          "itemId": "p03"
+        },
+        {
+          "level": 3,
+          "text": "A placa começa com 6H, depois mais duas letras e três dígitos.",
+          "appId": "photos",
+          "itemId": "p03"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "A placa do caminhão é conhecida. O extrato mostra dois pagamentos da Tessa por taxas de carga.",
+      "prompt": "Quanto somam os dois pagamentos da Tessa?",
+      "accepted": [
+        "2200",
+        "2.200",
+        "$2.200",
+        "$2,200",
+        "$2200",
+        "2200 dólares",
+        "2.200 dólares",
+        "dois mil e duzentos",
+        "2,200",
+        "2.2k",
+        "2.2 k",
+        "twenty-two hundred",
+        "twenty two hundred",
+        "two thousand two hundred",
+        "2200 dollars",
+        "2,200 dollars",
+        "2,200 bucks"
+      ],
+      "nearMisses": [
+        {
+          "answer": "1360",
+          "reply": "Esse é o segundo pagamento. Some a primeira parcela."
+        },
+        {
+          "answer": "1,360",
+          "reply": "Esse é o segundo pagamento. Some a primeira parcela."
+        },
+        {
+          "answer": "$1,360",
+          "reply": "Esse é o segundo pagamento. Some a primeira parcela."
+        },
+        {
+          "answer": "840",
+          "reply": "Essa é a primeira parcela. Some o segundo pagamento."
+        },
+        {
+          "answer": "$840",
+          "reply": "Essa é a primeira parcela. Some o segundo pagamento."
+        }
+      ],
+      "correctReply": "Correto, os dois pagamentos somam $2.200. Esse valor não diz quem transportou a carga extra.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Veja o extrato do Banco e encontre o dinheiro recebido da Tessa.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "O segundo pagamento da Tessa está na transação de 13 de março.",
+          "appId": "bank",
+          "itemId": "t-tessa-2"
+        },
+        {
+          "level": 3,
+          "text": "Some $840 e $1.360.",
+          "appId": "bank",
+          "itemId": "t-tessa-2"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "Os pagamentos da Tessa foram somados. O Gravador de Voz tem o recado de voz do Wes da noite de 14 de março.",
+      "prompt": "A que horas o Wes diz que o sino da balsa tocou?",
+      "accepted": [
+        "00:40",
+        "0:40",
+        "00h40",
+        "0h40",
+        "0040",
+        "12:40 AM",
+        "meia-noite e quarenta",
+        "vinte para a uma",
+        "vinte para uma",
+        "12:40",
+        "0.40",
+        "00.40",
+        "12.40 AM",
+        "1240",
+        "1240 AM",
+        "1240AM",
+        "12:40 at night",
+        "12:40AM",
+        "forty minutes past midnight",
+        "forty past midnight",
+        "twelve forty",
+        "twelve forty am",
+        "twelve forty in the morning",
+        "twenty to one",
+        "twenty to one am"
+      ],
+      "nearMisses": [
+        {
+          "answer": "00:47",
+          "reply": "Esse é o horário em que o recado foi gravado. Ouça a frase em que o Wes diz a hora do sino."
+        },
+        {
+          "answer": "12:47",
+          "reply": "Esse é o horário em que o recado foi gravado. Ouça a frase em que o Wes diz a hora do sino."
+        },
+        {
+          "answer": "00:47",
+          "reply": "Esse é o horário em que o recado foi gravado. Ouça a frase em que o Wes diz a hora do sino."
+        },
+        {
+          "answer": "0h47",
+          "reply": "Esse é o horário em que o recado foi gravado. Ouça a frase em que o Wes diz a hora do sino."
+        }
+      ],
+      "correctReply": "Correto, o Wes diz que o sino da balsa tocou às 00h40. Esse horário não diz quem operava a balsa.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Ouça os recados de voz no Gravador de Voz.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Abra o recado de voz do Wes da noite de 14 de março.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "O Wes diz a hora do sino na segunda frase do recado.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "O horário do sino da balsa é conhecido. A declaração de carga informa o número de caixotes que Tessa declarou, e a nota de Nora informa o número de caixotes contados no pátio de espera.",
+      "prompt": "Quantos caixotes excedentes há no pátio de espera?",
+      "accepted": [
+        "42",
+        "42 caixotes",
+        "quarenta e dois",
+        "quarenta e dois caixotes",
+        "42 caixas",
+        "quarenta e duas caixas",
+        "42 crates",
+        "forty-two",
+        "forty two",
+        "forty-two crates",
+        "forty two crates"
+      ],
+      "nearMisses": [
+        {
+          "answer": "126",
+          "reply": "Esse é o número contado. Subtraia dele o número declarado."
+        },
+        {
+          "answer": "84",
+          "reply": "Esse é o número declarado. Subtraia-o do número contado."
+        }
+      ],
+      "correctReply": "Correto, há 42 caixotes excedentes no pátio de espera. Esse excedente não diz quem transportou esses caixotes.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Leia a declaração de carga e a nota da contagem de caixotes.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "A declaração de carga informa a quantidade declarada de caixotes. A nota da contagem informa o número contado.",
+          "appId": "mail",
+          "itemId": "m1"
+        },
+        {
+          "level": 3,
+          "text": "Calcule 126 menos 84.",
+          "appId": "mail",
+          "itemId": "m1"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "A quantidade de caixotes excedentes é conhecida. O app Arquivos está aberto; a senha é formada por duas informações que já estão no celular.",
+      "prompt": "Qual código de vigia o registro de combustível lista às 12:40 AM?",
+      "accepted": [
+        "W-3",
+        "W3",
+        "w 3",
+        "vigia W-3",
+        "código W-3",
+        "código de vigia W-3",
+        "vigia W3",
+        "watch W-3",
+        "code W-3",
+        "watch code W-3",
+        "watch W3"
+      ],
+      "nearMisses": [
+        {
+          "answer": "W-1",
+          "reply": "Esse é o código de vigia que saiu às 9:50 PM. Procure a linha das 12:40 AM."
+        },
+        {
+          "answer": "W-2",
+          "reply": "Esse é o código de vigia que voltou às 10:05 PM. Procure a linha das 12:40 AM."
+        }
+      ],
+      "correctReply": "Correto, o registro de combustível lista o código de vigia W-3 às 12:40 AM. Esse código não diz de quem é o vigia.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p12",
+            "label": "Foto da mesa de plantão"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Abra o app Arquivos. A senha combina o número da casa na mensagem da Mãe e o dia do aniversário de Ivy no Calendário.",
+          "appId": "files"
+        },
+        {
+          "level": 2,
+          "text": "Abra o registro de combustível noturno de 14 de março no app Arquivos.",
+          "appId": "files",
+          "itemId": "d1"
+        },
+        {
+          "level": 3,
+          "text": "A linha das 12:40 AM lista um código de vigia que começa com W-.",
+          "appId": "files",
+          "itemId": "d1"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "O código de vigia das 12:40 AM é conhecido. A foto da mesa de plantão acabou de aparecer no app Fotos.",
+      "prompt": "Ao lado de que objeto está a etiqueta W-3 nessa foto?",
+      "accepted": [
+        "capa de chuva",
+        "capa",
+        "capa de chuva amarela",
+        "capa de chuva amarela com listras brancas",
+        "capa de chuva com listras brancas",
+        "casaco de chuva",
+        "casaco de chuva amarelo",
+        "jaqueta de chuva",
+        "jaqueta de chuva amarela",
+        "impermeável amarelo",
+        "raincoat",
+        "rain coat",
+        "yellow raincoat",
+        "yellow raincoat with white stripes",
+        "raincoat with white stripes",
+        "rain jacket",
+        "yellow rain jacket",
+        "rain jacket with white stripes",
+        "yellow rain jacket with white stripes",
+        "slicker",
+        "yellow slicker"
+      ],
+      "nearMisses": [
+        {
+          "answer": "registro de plantão",
+          "reply": "O registro de plantão está abaixo da etiqueta. Olhe o objeto grande bem ao lado da etiqueta W-3, à esquerda dela."
+        },
+        {
+          "answer": "lanterna",
+          "reply": "A lanterna está no canto esquerdo da foto. Olhe o objeto grande bem ao lado da etiqueta W-3, à esquerda dela."
+        },
+        {
+          "answer": "garrafa de água",
+          "reply": "A garrafa de água está no canto direito da foto. Olhe o objeto grande bem ao lado da etiqueta W-3, à esquerda dela."
+        },
+        {
+          "answer": "etiqueta W-1",
+          "reply": "A outra etiqueta está acima. Olhe o objeto grande bem ao lado da etiqueta W-3, à esquerda dela."
+        }
+      ],
+      "correctReply": "Correto, a etiqueta W-3 está ao lado de uma capa de chuva. Esse objeto não diz quem a vestiu à meia-noite.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-marcus",
+            "label": "Mensagem do Motorista Marcus"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Confira o app Fotos, a foto da mesa de plantão.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abra a foto da mesa de plantão e encontre a etiqueta W-3.",
+          "appId": "photos",
+          "itemId": "p12"
+        },
+        {
+          "level": 3,
+          "text": "O objeto que você procura é algo que se veste na chuva, bem ao lado esquerdo da etiqueta W-3.",
+          "appId": "photos",
+          "itemId": "p12"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "mediaOnly": true,
+      "context": "O objeto ao lado da etiqueta W-3 é conhecido. A conversa do Motorista Marcus acabou de aparecer, com uma foto anexada.",
+      "prompt": "Que horas o relógio na foto enviada pelo Motorista Marcus mostra?",
+      "accepted": [
+        "0.55",
+        "00.55",
+        "0055",
+        "00:55",
+        "00h55",
+        "0:55",
+        "0h55",
+        "12.55 AM",
+        "1255",
+        "1255 AM",
+        "12:55",
+        "12:55 AM",
+        "12h55",
+        "cinco para a uma",
+        "cinco para uma",
+        "meia-noite e cinquenta e cinco",
+        "zero hora e cinquenta e cinco",
+        "1255AM",
+        "12:55AM",
+        "five minutes to one",
+        "five to one",
+        "five to one am",
+        "twelve fifty five",
+        "twelve fifty five am",
+        "twelve fifty-five",
+        "twelve fifty-five am"
+      ],
+      "nearMisses": [
+        {
+          "answer": "1:02 AM",
+          "reply": "Esse é o horário em que a mensagem foi enviada. Olhe o relógio na foto."
+        },
+        {
+          "answer": "1:02",
+          "reply": "Esse é o horário em que a mensagem foi enviada. Olhe o relógio na foto."
+        },
+        {
+          "answer": "01:02",
+          "reply": "Esse é o horário em que a mensagem foi enviada. Olhe o relógio na foto."
+        },
+        {
+          "answer": "12:40 AM",
+          "reply": "Esse é o horário do sino da balsa. Olhe o relógio na foto enviada pelo Motorista Marcus."
+        },
+        {
+          "answer": "12:40",
+          "reply": "Esse é o horário do sino da balsa. Olhe o relógio na foto enviada pelo Motorista Marcus."
+        },
+        {
+          "answer": "00:40",
+          "reply": "Esse é o horário do sino da balsa. Olhe o relógio na foto enviada pelo Motorista Marcus."
+        }
+      ],
+      "correctReply": "Correto, o relógio na foto enviada pelo Motorista Marcus mostra 12:55 AM. Esse horário não diz quem pilotou a balsa.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Vídeo da ponte da balsa"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Leia a conversa do Motorista Marcus em Mensagens.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Abra a foto anexada na conversa do Motorista Marcus.",
+          "appId": "messages",
+          "itemId": "c-marcus"
+        },
+        {
+          "level": 3,
+          "text": "O ponteiro dos minutos aponta exatamente para o 11, e o ponteiro das horas está perto do 1.",
+          "appId": "messages",
+          "itemId": "c-marcus"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "mediaOnly": true,
+      "context": "O horário do relógio na foto enviada pelo Motorista Marcus é conhecido. O vídeo da ponte da balsa acabou de aparecer no app Fotos.",
+      "prompt": "Que horário o carimbo de data e hora mostra quando o primeiro caminhão aparece no vídeo?",
+      "accepted": [
+        "0.41",
+        "00.41",
+        "0041",
+        "00:41",
+        "00:41:01",
+        "00h41",
+        "0:41",
+        "0h41",
+        "12.41 AM",
+        "1241",
+        "1241 AM",
+        "12:41",
+        "12:41 AM",
+        "12:41:01 AM",
+        "12h41",
+        "meia-noite e quarenta e um",
+        "zero hora e quarenta e um",
+        "1241AM",
+        "12:41AM",
+        "twelve forty one",
+        "twelve forty one am",
+        "twelve forty-one",
+        "twelve forty-one am"
+      ],
+      "nearMisses": [
+        {
+          "answer": "12:40 AM",
+          "reply": "Esse é o minuto em que a gravação começou. Continue assistindo até o caminhão entrar no quadro."
+        },
+        {
+          "answer": "12:40",
+          "reply": "Esse é o minuto em que a gravação começou. Continue assistindo até o caminhão entrar no quadro."
+        },
+        {
+          "answer": "00:40",
+          "reply": "Esse é o minuto em que a gravação começou. Continue assistindo até o caminhão entrar no quadro."
+        },
+        {
+          "answer": "12:40:55 AM",
+          "reply": "Esse é o minuto em que a gravação começou. Continue assistindo até o caminhão entrar no quadro."
+        },
+        {
+          "answer": "12:55 AM",
+          "reply": "Esse é o horário do relógio da rodoviária. Olhe o carimbo de data e hora do vídeo."
+        },
+        {
+          "answer": "12:55",
+          "reply": "Esse é o horário do relógio da rodoviária. Olhe o carimbo de data e hora do vídeo."
+        },
+        {
+          "answer": "00:55",
+          "reply": "Esse é o horário do relógio da rodoviária. Olhe o carimbo de data e hora do vídeo."
+        }
+      ],
+      "correctReply": "Correto, o primeiro caminhão aparece no carimbo de 12:41 AM. Esse horário não diz quem deixou o caminhão entrar na balsa.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "voiceMemos.r5",
+            "label": "Novo correio de voz"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Assista ao vídeo da ponte da balsa no app Fotos.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abra o vídeo da ponte da balsa e assista até o fim da gravação.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "O caminhão aparece no sétimo segundo da gravação.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "O horário em que o caminhão aparece no vídeo é conhecido. Um novo correio de voz acabou de aparecer no Gravador de Voz.",
+      "prompt": "O novo correio de voz menciona um local de encontro para a entrega. Qual é?",
+      "accepted": [
+        "banco de areia",
+        "o banco de areia",
+        "no banco de areia",
+        "banco de areia do rio",
+        "o banco de areia do rio",
+        "barra de areia",
+        "a barra de areia",
+        "praia fluvial",
+        "croa",
+        "sandbank",
+        "the sandbank",
+        "at the sandbank",
+        "riverside sandbank",
+        "the riverside sandbank",
+        "sandbar",
+        "the sandbar",
+        "at the sandbar",
+        "sand bar",
+        "riverside sandbar"
+      ],
+      "nearMisses": [
+        {
+          "answer": "embarcadouro da balsa",
+          "reply": "O embarcadouro da balsa é outro lugar. Ouça de novo a frase sobre o encontro para a entrega no correio de voz."
+        }
+      ],
+      "correctReply": "Correto, o correio de voz menciona o banco de areia como local de encontro para a entrega. Esse lugar não diz de quem é o W-3.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p15",
+            "label": "Foto da escala de turnos"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Ouça o novo correio de voz no Gravador de Voz.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Abra o correio de voz de Dennis.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        },
+        {
+          "level": 3,
+          "text": "O local de encontro para a entrega é dito na terceira frase do correio de voz.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "context": "O local de encontro para a entrega é conhecido. A foto da escala de turnos acabou de aparecer no app Fotos.",
+      "prompt": "Qual nome está ao lado do código W-3 na escala?",
+      "accepted": [
+        "Gordon",
+        "Gordon Hayes",
+        "Capitão Gordon Hayes",
+        "Capitão Gordon",
+        "Capitão Hayes",
+        "Sr. Gordon",
+        "Sr. Hayes",
+        "Hayes",
+        "Sr. Gordon Hayes",
+        "Captain Gordon Hayes",
+        "Captain Gordon",
+        "Captain Hayes",
+        "Mr. Gordon",
+        "Mr. Hayes",
+        "Mr. Gordon Hayes"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Frank Tully",
+          "reply": "Essa é a linha do W-1. Encontre a linha do W-3."
+        },
+        {
+          "answer": "Frank",
+          "reply": "Essa é a linha do W-1. Encontre a linha do W-3."
+        },
+        {
+          "answer": "Wes Dalton",
+          "reply": "Essa é a linha do W-2. Encontre a linha do W-3."
+        },
+        {
+          "answer": "Wes",
+          "reply": "Essa é a linha do W-2. Encontre a linha do W-3."
+        }
+      ],
+      "correctReply": "Correto, a escala lista o código W-3 ao lado de Gordon Hayes. Esse nome fecha a cadeia de fatos no celular.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Confira o app Fotos, a foto da escala de turnos.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abra a foto da escala de turnos e encontre a linha do W-3.",
+          "appId": "photos",
+          "itemId": "p15"
+        },
+        {
+          "level": 3,
+          "text": "A linha do W-3 está na terceira fileira da tabela.",
+          "appId": "photos",
+          "itemId": "p15"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Não é isso. Olhe os fatos no celular de novo.",
+    "Não confere. Tente reler o item que você acabou de abrir.",
+    "Não é isso. O fato de que você precisa ainda está no celular.",
+    "Não confere. Verifique de novo os horários e números no celular."
+  ],
+  "finalePrompt": "Esses são todos os fatos no celular. Com base neles, quem fez a viagem de carga noturna?",
+  "phone": {
+    "ownerName": "Nora Brandt",
+    "clock": "07:30",
+    "today": "2026-03-21",
+    "wallpaperColor": "#2E4A66",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#4A7BA6",
+        "symbol": "ferry.fill",
+        "caption": "Embarcadouro da balsa de Hollins Crossing",
+        "imageFile": "p02.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 3,
+        "markedDays": [
+          13,
+          14,
+          15,
+          21
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Mensagens",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "Nenhuma mensagem ainda",
+        "placeholderCaption": "Mensagens da Nora",
+        "badgeCount": 2
+      },
+      {
+        "id": "photos",
+        "name": "Fotos",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "Nenhuma foto ainda",
+        "placeholderCaption": "Fotos no celular",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notas",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nenhuma nota ainda",
+        "placeholderCaption": "Notas da Nora",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Gravador de Voz",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nenhuma gravação ainda",
+        "placeholderCaption": "Gravações e mensagens de voz",
+        "badgeCount": 0
+      },
+      {
+        "id": "bank",
+        "name": "Banco",
+        "symbol": "building.columns.fill",
+        "color": "#007AFF",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nenhuma transação ainda",
+        "placeholderCaption": "Extrato da Nora",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "E-mail",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nenhum e-mail ainda",
+        "placeholderCaption": "E-mails da Nora",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "Calendário",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nenhum evento ainda",
+        "placeholderCaption": "Calendário da Nora",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "Arquivos",
+        "symbol": "folder.fill",
+        "color": "#8E8E93",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nenhum arquivo ainda",
+        "placeholderCaption": "Arquivos protegidos por senha",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-mom",
+      "name": "Mãe",
+      "color": "#C97B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-10T07:12",
+          "text": "Nora, a mamãe mora na Rua Millrace, 18. Passe aqui para uma refeição quando tiver tempo."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-10T07:20",
+          "text": "Tá bom, mãe. Vou passar aí neste fim de semana. Eu me viro com as refeições do turno da noite."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-14T17:02",
+          "text": "Lembre-se de comer durante o plantão hoje à noite, querida."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-14T17:09",
+          "text": "Sim, trouxe minha marmita, mãe."
+        }
+      ]
+    },
+    {
+      "id": "c-gordon",
+      "name": "Gordon Hayes",
+      "color": "#7BC95A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-13T09:15",
+          "text": "O horário da balsa desta semana continua o mesmo. Nora, não se preocupe."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T09:22",
+          "text": "Certo. Na manhã de 14 de março tem a viagem de carga da Tessa."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-14T19:00",
+          "text": "Está chovendo hoje à noite. Nora, verifique a rampa da balsa antes da última viagem."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-14T19:06",
+          "text": "Certo. Já terminei de verificar."
+        }
+      ]
+    },
+    {
+      "id": "c-victor",
+      "name": "Victor Shaw",
+      "color": "#C95A7B",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-14T22:10",
+          "text": "Por que a tarifa da moto está com esse preço? Eu faço essa viagem o tempo todo."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-14T22:14",
+          "text": "A tarifa está no quadro de preços no balcão. Por favor, dê uma olhada."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-14T22:16",
+          "text": "Não vou aceitar esse preço."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-14T22:20",
+          "text": "Cobro exatamente o preço afixado. Pegue a última viagem, por favor, senhor."
+        }
+      ]
+    },
+    {
+      "id": "c-tessa",
+      "name": "Tessa Marlow",
+      "color": "#B45AC9",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-13T09:02",
+          "text": "Enviei a declaração de carga, senhora. Meu caminhão está esperando no pátio."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T09:10",
+          "text": "Recebido. Na manhã de 14 de março o caminhão atravessa na primeira balsa."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T16:40",
+          "text": "Paguei a taxa de carga, senhora."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T16:47",
+          "text": "Certo. Coloque seu caminhão no armazém cedo para mim."
+        }
+      ]
+    },
+    {
+      "id": "c-frank",
+      "name": "Frank Tully",
+      "color": "#5A7BC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-13T20:14",
+          "text": "O motor da balsa está funcionando bem. Amanhã à noite você fica de plantão no motor."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T20:20",
+          "text": "Certo. Se acontecer alguma coisa, me chame na sala de plantão."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-14T23:20",
+          "text": "Vou até a oficina do outro lado do rio consertar o gerador. O Wes fica no embarcadouro."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-14T23:26",
+          "text": "Certo. Já anotei no diário de plantão."
+        }
+      ]
+    },
+    {
+      "id": "c-landing",
+      "name": "Embarcadouro da balsa de Hollins Crossing",
+      "color": "#5AC9B4",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-12T08:00",
+          "text": "Wes: A rampa da balsa fica escorregadia na chuva. Todo mundo devagar."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-12T08:05",
+          "text": "Certo. Vou lembrar os passageiros de atravessar a rampa devagar."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T16:30",
+          "text": "Rhoda: Na manhã de 14 de março tem a viagem de carga da Tessa."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-14T17:45",
+          "text": "Gordon: Está chovendo no turno de hoje à noite. Todo mundo se esforce."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-14T17:50",
+          "text": "Certo. Começo meu turno às 18h."
+        }
+      ]
+    },
+    {
+      "id": "c-rhoda",
+      "name": "Sra. Dunn",
+      "color": "#C9A65A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-11T10:00",
+          "text": "Nora, esta semana você está no turno de sábado à noite."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-11T10:06",
+          "text": "Sim, senhora. Posso trocar de turno com o Wes?"
+        },
+        {
+          "from": "them",
+          "time": "2026-03-11T10:12",
+          "text": "O Wes está de reserva com você. Você fica com o turno principal."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-11T10:18",
+          "text": "Certo. Vou preparar minha marmita."
+        }
+      ]
+    },
+    {
+      "id": "c-marcus",
+      "name": "Motorista Marcus",
+      "color": "#8A6BC9",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-13T15:40",
+          "text": "Sra. Brandt, o ônibus está lotado de passageiros hoje à noite."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T15:47",
+          "text": "Certo. Dirija com cuidado."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-15T01:02",
+          "text": "Vi o Victor na rodoviária hoje à noite. Tirei uma foto e mandei aqui.",
+          "imageFile": "chat01.jpg"
+        }
+      ],
+      "availableAfterQuestion": 8
+    }
+  ],
+  "photos": [
+    {
+      "id": "p15",
+      "fileName": "IMG_5201.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2026-03-08T09:00",
+      "location": "Sala de plantão",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Quadro pendurado na sala de plantão",
+      "description": "A escala de turnos do embarcadouro tem quatro linhas: Nora Brandt W-4, Frank Tully W-1, Gordon Hayes W-3, Wes Dalton W-2.",
+      "availableAfterQuestion": 11
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_5210.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2026-03-09T19:15",
+      "location": "Casa da Nora",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Jantar",
+      "description": "Um jantar em família com cinco pratinhos em uma travessa redonda."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_5220.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2026-03-10T06:50",
+      "location": "Embarcadouro",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Rio de manhã",
+      "description": "O rio pela manhã, com uma balsa ao longe e a luz do início do dia."
+    },
+    {
+      "id": "p18",
+      "fileName": "IMG_5230.HEIC",
+      "imageFile": "p18.jpg",
+      "takenAt": "2026-03-10T08:30",
+      "location": "Sala de plantão",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Diário de plantão",
+      "description": "O diário de plantão lista o turno da noite às 18h, a passagem de turno às 6h, a inspeção da rampa da balsa e o registro após cada viagem."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_5241.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2026-03-11T09:12",
+      "location": "Balcão de bilhetes",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Rolos de bilhetes no balcão",
+      "description": "Três rolos de bilhetes e um carimbo de bilhetes no balcão de bilhetes."
+    },
+    {
+      "id": "p17",
+      "fileName": "IMG_5255.HEIC",
+      "imageFile": "p17.jpg",
+      "takenAt": "2026-03-11T17:45",
+      "location": "Embarcadouro",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Balsa da tarde",
+      "description": "A balsa sai do embarcadouro à tarde, no rio."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_5263.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2026-03-12T17:30",
+      "location": "Sala de plantão",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Itens pendurados na sala de plantão",
+      "description": "Uma capa de chuva amarela com listras brancas pendurada em um gancho na sala de plantão."
+    },
+    {
+      "id": "p16",
+      "fileName": "IMG_5270.HEIC",
+      "imageFile": "p16.jpg",
+      "takenAt": "2026-03-12T12:10",
+      "location": "Embarcadouro",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Gato no embarcadouro",
+      "description": "Um gato deitado no embarcadouro."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_5280.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2026-03-13T07:20",
+      "location": "Embarcadouro",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Balsa atracando",
+      "description": "A balsa atracando à luz do dia no rio."
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_5288.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2026-03-13T08:25",
+      "location": "Balcão de bilhetes",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Papéis no balcão de bilhetes",
+      "description": "A declaração de carga lista a data da declaração 13 de março de 2026, proprietária da carga Tessa Marlow, produtos agrícolas, todos os documentos recebidos."
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_5295.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2026-03-13T13:05",
+      "location": "Sala de máquinas",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Monitor na sala de máquinas",
+      "description": "A tela do medidor do motor da balsa mostra o número 418."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_5302.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2026-03-14T16:40",
+      "location": "Pátio de espera",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Caminhão no pátio de espera",
+      "description": "Um caminhão carregando caixotes no pátio de espera, placa 6HTP 271.",
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_5310.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2026-03-14T18:10",
+      "location": "Sala de plantão",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Mesa de plantão no início do turno",
+      "description": "Uma marmita na mesa de plantão no início do turno da noite."
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_5318.HEIC",
+      "imageFile": "p12.jpg",
+      "takenAt": "2026-03-14T19:20",
+      "location": "Sala de plantão",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Mesa de plantão",
+      "description": "A mesa de plantão tem três crachás de vigia W-1, W-2, W-3, um diário de plantão, uma lanterna, uma garrafa de água e uma capa de chuva amarela com listras brancas logo à esquerda do crachá W-3.",
+      "availableAfterQuestion": 7
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_5325.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2026-03-14T20:30",
+      "location": "Oficina do outro lado do rio",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Oficina de reparos",
+      "description": "Um gerador na oficina de reparos do outro lado do rio."
+    },
+    {
+      "id": "p01",
+      "fileName": "IMG_5333.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-03-14T21:35",
+      "location": "Sala de plantão",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Horário da balsa",
+      "description": "O horário lista a primeira viagem às 5h30, a viagem do meio-dia às 12h, a viagem da tarde às 18h e a última viagem às 22h30."
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_5340.HEIC",
+      "imageFile": "p11.jpg",
+      "takenAt": "2026-03-14T23:40",
+      "location": "Rampa da balsa",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Chuva na rampa da balsa",
+      "description": "Chuva caindo na rampa da balsa à noite."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_5347.HEIC",
+      "imageFile": "p13.jpg",
+      "takenAt": "2026-03-15T05:55",
+      "location": "Sala de plantão",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Mesa de plantão de manhã",
+      "description": "Canhotos de bilhetes secos e bem alinhados na mesa de plantão, com o nome Victor Shaw."
+    }
+  ],
+  "videos": [
+    {
+      "id": "v02",
+      "fileName": "VID_2010.MOV",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2026-03-13T15:00",
+      "durationSec": 8,
+      "location": "Embarcadouro",
+      "caption": "Câmera do embarcadouro",
+      "description": "A câmera do embarcadouro durante o dia registra a balsa atracando, horário 13 de março de 2026, 15h00."
+    },
+    {
+      "id": "v01",
+      "fileName": "VID_2021.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2026-03-15T00:40",
+      "durationSec": 8,
+      "location": "Rampa da balsa",
+      "caption": "Câmera da rampa da balsa",
+      "description": "Câmera noturna na rampa da balsa. O primeiro quadro mostra apenas a rampa e a balsa. No horário 00:41:01, um caminhão carregando caixotes embarca na balsa, e uma pessoa de capa de chuva amarela com listras brancas está ao lado do caminhão.",
+      "availableAfterQuestion": 9
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Coisas para lembrar",
+      "modifiedAt": "2026-03-08T08:00",
+      "body": "Senha do app Arquivos: número da casa da mãe, depois o dia do aniversário da Ivy.\nComeçar o turno da noite às 18h.\nMarmita vai na mesa de plantão."
+    },
+    {
+      "id": "n2",
+      "title": "Turno 14 de março",
+      "modifiedAt": "2026-03-14T18:05",
+      "body": "Balsa de plantão noturno 14 de março: F-07.\nBalsa reserva: F-03.\nComeçar o turno às 18h."
+    },
+    {
+      "id": "n3",
+      "title": "Contagem de caixotes 14 de março",
+      "modifiedAt": "2026-03-14T23:08",
+      "body": "Pátio de espera contou 126 caixotes.\nContagem concluída às 23h08.\nChuva durante todo o turno."
+    },
+    {
+      "id": "n4",
+      "title": "Dinheiro dos bilhetes do turno da noite",
+      "modifiedAt": "2026-03-12T21:00",
+      "body": "Bilhete de moto: $4 cada.\nO turno da noite vendeu 30 bilhetes de moto.\nTotal $120."
+    },
+    {
+      "id": "n5",
+      "title": "Dinheiro da refeição do turno",
+      "modifiedAt": "2026-03-10T12:00",
+      "body": "Dinheiro da refeição do turno: 6 pessoas, $7 cada.\nTotal $42.\nDividir igualmente depois do turno."
+    },
+    {
+      "id": "n6",
+      "title": "Tarefas para dias de chuva",
+      "modifiedAt": "2026-03-11T18:00",
+      "body": "Verificar a rampa da balsa antes da última viagem.\nAvisar os passageiros para andarem devagar na rampa.\nSecar a mesa de plantão depois do turno."
+    },
+    {
+      "id": "n7",
+      "title": "Escala de trabalho",
+      "modifiedAt": "2026-03-09T08:00",
+      "body": "Nora: vendas de bilhetes do turno da noite.\nWes: ajudar no embarcadouro e na rampa.\nFrank: plantão do motor da balsa.\nGordon: pilotar a balsa conforme o horário."
+    },
+    {
+      "id": "n8",
+      "title": "Tarefas domésticas",
+      "modifiedAt": "2026-03-10T20:00",
+      "body": "Ivy tem aula de artes no sábado à tarde.\nComprar mais mantimentos para a Mãe.\nLavar a lancheira depois do turno da noite."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Tessa Marlow",
+      "address": "tessa@marlowfarms.example",
+      "to": "Nora Brandt",
+      "subject": "Declaração de carga, 84 caixas",
+      "time": "2026-03-13T09:00",
+      "unread": false,
+      "body": "Nora,\nEstou declarando 84 caixas de produtos agrícolas para a viagem da manhã de 14 de março.\nMeu caminhão está esperando no pátio de espera.\nVou pagar a taxa de carga em duas parcelas.\nTessa. Telefone (555) 013-2714.",
+      "attachments": [
+        {
+          "name": "cargo-declaration.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "from": "Riverbend Savings",
+      "address": "notices@riverbendsavings.example",
+      "to": "Nora Brandt",
+      "subject": "Aviso da taxa de juros da poupança",
+      "time": "2026-03-11T09:00",
+      "unread": false,
+      "body": "Prezado cliente,\nO Riverbend Savings anuncia a taxa de juros da poupança a prazo de 6 meses.\nDetalhes no balcão de atendimento.",
+      "attachments": []
+    },
+    {
+      "id": "m3",
+      "from": "Sra. Dunn",
+      "address": "rdunn@hollinslanding.example",
+      "to": "Nora Brandt",
+      "subject": "Escala de plantão desta semana",
+      "time": "2026-03-11T10:30",
+      "unread": false,
+      "body": "Nora,\nNesta semana você está no turno da noite de sábado.\nWes está de reserva com você na rampa.\nRhoda.",
+      "attachments": []
+    },
+    {
+      "id": "m4",
+      "from": "Harlan Fuel Supply",
+      "address": "billing@harlanfuel.example",
+      "to": "Nora Brandt",
+      "subject": "Fatura de combustível de março",
+      "time": "2026-03-12T08:00",
+      "unread": false,
+      "body": "Prezado embarcadouro,\nA fatura de combustível de março está anexada.\nPor favor, pague dentro da semana.\nHarlan Fuel Supply.",
+      "attachments": []
+    },
+    {
+      "id": "m5",
+      "from": "Oficina de Reparos Eastbank",
+      "address": "service@eastbankworks.example",
+      "to": "Nora Brandt",
+      "subject": "Comprovante de reparo do gerador",
+      "time": "2026-03-15T02:30",
+      "unread": false,
+      "body": "Prezado embarcadouro,\nO mecânico Frank Tully consertou o gerador na oficina das 23:50 de 14 de março até 1:10 de 15 de março.\nO gerador voltou a funcionar normalmente.\nOficina Eastbank.",
+      "attachments": []
+    },
+    {
+      "id": "m6",
+      "from": "Armazém de Hollins Crossing",
+      "address": "dispatch@hollinswarehouse.example",
+      "to": "Nora Brandt",
+      "subject": "Caminhão entrou no armazém",
+      "time": "2026-03-14T23:15",
+      "unread": true,
+      "body": "Olá, Nora,\nO caminhão da dona da carga Tessa Marlow entrou no armazém às 23:15.\nA carga foi totalmente descarregada no armazém.\nArmazém de Hollins Crossing.",
+      "attachments": []
+    }
+  ],
+  "bank": {
+    "bankName": "Riverbend Savings",
+    "accountName": "Nora Brandt",
+    "accountNumber": "7315",
+    "balance": 8928,
+    "transactions": [
+      {
+        "id": "t-tickets-4",
+        "direction": "in",
+        "counterparty": "Vendas de bilhetes do turno da manhã",
+        "memo": "VENDAS DE BILHETES DO TURNO DA MANHÃ",
+        "amount": 196,
+        "date": "2026-03-15",
+        "status": "completed"
+      },
+      {
+        "id": "t-rope",
+        "direction": "out",
+        "counterparty": "Fornecedor de cordas de amarração",
+        "memo": "COMPRA DE CORDAS DE AMARRAÇÃO",
+        "amount": 1400,
+        "date": "2026-03-14",
+        "status": "declined"
+      },
+      {
+        "id": "t-gas",
+        "direction": "out",
+        "counterparty": "Posto de Gasolina Harlan",
+        "memo": "COMBUSTÍVEL DO VEÍCULO DO EMBARCADOURO",
+        "amount": 90,
+        "date": "2026-03-14",
+        "status": "completed"
+      },
+      {
+        "id": "t-water",
+        "direction": "out",
+        "counterparty": "Abastecimento de Água de Hollins Crossing",
+        "memo": "CONTA DE ÁGUA DO EMBARCADOURO",
+        "amount": 108,
+        "date": "2026-03-14",
+        "status": "completed"
+      },
+      {
+        "id": "t-tickets-3",
+        "direction": "in",
+        "counterparty": "Vendas de bilhetes do turno da noite",
+        "memo": "VENDAS DE BILHETES DO TURNO DA NOITE",
+        "amount": 144,
+        "date": "2026-03-14",
+        "status": "completed"
+      },
+      {
+        "id": "t-dock-fee",
+        "direction": "out",
+        "counterparty": "Escritório de administração do embarcadouro",
+        "memo": "TAXA DE ATRACAÇÃO DO EMBARCADOURO MARÇO",
+        "amount": 900,
+        "date": "2026-03-13",
+        "status": "completed"
+      },
+      {
+        "id": "t-tessa-2",
+        "direction": "in",
+        "counterparty": "Tessa Marlow",
+        "memo": "TAXA DE CARGA PARCELA DOIS",
+        "amount": 1360,
+        "date": "2026-03-13",
+        "status": "completed"
+      },
+      {
+        "id": "t-tessa-1",
+        "direction": "in",
+        "counterparty": "Tessa Marlow",
+        "memo": "TAXA DE CARGA PARCELA UM",
+        "amount": 840,
+        "date": "2026-03-13",
+        "status": "completed"
+      },
+      {
+        "id": "t-repair",
+        "direction": "out",
+        "counterparty": "Oficina de Reparos Eastbank",
+        "memo": "REPARO DO GERADOR",
+        "amount": 640,
+        "date": "2026-03-10",
+        "status": "completed"
+      },
+      {
+        "id": "t-tickets-2",
+        "direction": "in",
+        "counterparty": "Vendas de bilhetes do turno diurno",
+        "memo": "VENDAS DE BILHETES DO TURNO DIURNO",
+        "amount": 490,
+        "date": "2026-03-09",
+        "status": "completed"
+      },
+      {
+        "id": "t-fuel",
+        "direction": "out",
+        "counterparty": "Harlan Fuel Supply",
+        "memo": "COMBUSTÍVEL DA BALSA",
+        "amount": 1960,
+        "date": "2026-03-07",
+        "status": "completed"
+      },
+      {
+        "id": "t-tickets-1",
+        "direction": "in",
+        "counterparty": "Vendas de bilhetes do turno da noite",
+        "memo": "VENDAS DE BILHETES DO TURNO DA NOITE",
+        "amount": 120,
+        "date": "2026-03-06",
+        "status": "completed"
+      },
+      {
+        "id": "t-crew-pay",
+        "direction": "out",
+        "counterparty": "Equipe do turno da noite",
+        "memo": "PAGAMENTO DO TURNO DA NOITE",
+        "amount": 2200,
+        "date": "2026-03-05",
+        "status": "completed"
+      },
+      {
+        "id": "t-groceries",
+        "direction": "out",
+        "counterparty": "Mercearia Hartley's",
+        "memo": "MANTIMENTOS PARA A MÃE",
+        "amount": 76,
+        "date": "2026-03-03",
+        "status": "completed"
+      },
+      {
+        "id": "t-electric",
+        "direction": "out",
+        "counterparty": "Eletricidade de Hollins Crossing",
+        "memo": "CONTA DE LUZ FEVEREIRO",
+        "amount": 248,
+        "date": "2026-03-02",
+        "status": "completed"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Reunião do embarcadouro, início da semana",
+      "start": "2026-03-09T08:00",
+      "allDay": false,
+      "color": "#4A7BA6",
+      "end": "2026-03-09T09:00",
+      "location": "Sala de plantão"
+    },
+    {
+      "id": "e2",
+      "title": "Manutenção da balsa",
+      "start": "2026-03-10T13:00",
+      "allDay": false,
+      "color": "#4A7BA6",
+      "end": "2026-03-10T15:00",
+      "location": "Embarcadouro da balsa",
+      "note": "Verificação do motor"
+    },
+    {
+      "id": "e3",
+      "title": "Pegar declaração de carga",
+      "start": "2026-03-13T09:00",
+      "allDay": false,
+      "color": "#4A7BA6",
+      "end": "2026-03-13T09:30",
+      "location": "Balcão de bilhetes",
+      "note": "Carga da Tessa"
+    },
+    {
+      "id": "e4",
+      "title": "Viagem de carga da manhã",
+      "start": "2026-03-14T05:30",
+      "allDay": false,
+      "color": "#4A7BA6",
+      "end": "2026-03-14T06:30",
+      "location": "Embarcadouro da balsa",
+      "note": "Caminhão da Tessa"
+    },
+    {
+      "id": "e5",
+      "title": "Início do turno da noite",
+      "start": "2026-03-14T18:00",
+      "allDay": false,
+      "color": "#4A7BA6",
+      "end": "2026-03-14T18:15",
+      "location": "Sala de plantão"
+    },
+    {
+      "id": "e6",
+      "title": "Passagem do turno da manhã",
+      "start": "2026-03-15T06:00",
+      "allDay": false,
+      "color": "#4A7BA6",
+      "end": "2026-03-15T06:30",
+      "location": "Sala de plantão"
+    },
+    {
+      "id": "e7",
+      "title": "Ida ao mercado para a Mãe",
+      "start": "2026-03-16T07:00",
+      "allDay": false,
+      "color": "#4A7BA6",
+      "end": "2026-03-16T08:00",
+      "location": "Mercado de Hollins Crossing"
+    },
+    {
+      "id": "e8",
+      "title": "Inspeção da rampa da balsa",
+      "start": "2026-03-17T16:00",
+      "allDay": false,
+      "color": "#4A7BA6",
+      "end": "2026-03-17T17:00",
+      "location": "Rampa da balsa"
+    },
+    {
+      "id": "e9",
+      "title": "Reunião de segurança do embarcadouro",
+      "start": "2026-03-19T08:00",
+      "allDay": false,
+      "color": "#4A7BA6",
+      "end": "2026-03-19T09:30",
+      "location": "Sala de plantão"
+    },
+    {
+      "id": "e10",
+      "title": "Aniversário da Ivy",
+      "start": "2026-06-09",
+      "allDay": true,
+      "color": "#4A7BA6",
+      "location": "Casa da Nora",
+      "note": "Ivy faz 9 anos"
+    },
+    {
+      "id": "e11",
+      "title": "Pagar dinheiro da refeição do turno",
+      "start": "2026-03-15T12:00",
+      "allDay": false,
+      "color": "#4A7BA6",
+      "end": "2026-03-15T12:30",
+      "location": "Sala de plantão"
+    },
+    {
+      "id": "e12",
+      "title": "Buscar a Ivy na aula de artes",
+      "start": "2026-03-21T16:00",
+      "allDay": false,
+      "color": "#4A7BA6",
+      "end": "2026-03-21T16:30",
+      "location": "Centro de Artes Comunitário"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r6",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-12T07:40",
+      "durationSec": 16,
+      "audioFile": "r6.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Mãe",
+          "text": "Nora, é a Mãe."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Mãe",
+          "text": "Lembre de comer durante o plantão da noite, querida."
+        },
+        {
+          "t": 4.1,
+          "speaker": "Mãe",
+          "text": "Deixei um pouco de sopa em casa para você."
+        },
+        {
+          "t": 6.0,
+          "speaker": "Mãe",
+          "text": "Venha neste fim de semana almoçar comigo."
+        },
+        {
+          "t": 8.0,
+          "speaker": "Mãe",
+          "text": "Estou fazendo carne assada."
+        },
+        {
+          "t": 9.5,
+          "speaker": "Mãe",
+          "text": "Lembre de trazer a pequena Ivy."
+        },
+        {
+          "t": 11.4,
+          "speaker": "Mãe",
+          "text": "Se chover, vá devagar."
+        },
+        {
+          "t": 13.1,
+          "speaker": "Mãe",
+          "text": "Vou esperar por você neste fim de semana."
+        }
+      ],
+      "caller": "Mãe"
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-13T17:05",
+      "durationSec": 16,
+      "audioFile": "r4.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Tessa Marlow",
+          "text": "Sra. Brandt, é a Tessa."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Tessa Marlow",
+          "text": "Confirmo que a carga está totalmente declarada."
+        },
+        {
+          "t": 3.9,
+          "speaker": "Tessa Marlow",
+          "text": "Paguei a taxa de carga, senhora."
+        },
+        {
+          "t": 5.5,
+          "speaker": "Tessa Marlow",
+          "text": "Meu caminhão está esperando no pátio de espera."
+        },
+        {
+          "t": 7.4,
+          "speaker": "Tessa Marlow",
+          "text": "Amanhã de manhã o caminhão atravessa na primeira balsa."
+        },
+        {
+          "t": 9.1,
+          "speaker": "Tessa Marlow",
+          "text": "Minha carga é de produtos agrícolas."
+        },
+        {
+          "t": 10.6,
+          "speaker": "Tessa Marlow",
+          "text": "Por favor, confira os papéis para mim."
+        },
+        {
+          "t": 12.0,
+          "speaker": "Tessa Marlow",
+          "text": "Muito obrigada."
+        },
+        {
+          "t": 13.5,
+          "speaker": "Tessa Marlow",
+          "text": "Passo no embarcadouro amanhã cedo."
+        }
+      ],
+      "caller": "Tessa Marlow"
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-14T22:25",
+      "durationSec": 16,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Victor Shaw",
+          "text": "Sra. Brandt, é o Victor."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Victor Shaw",
+          "text": "A tarifa da moto está alta demais."
+        },
+        {
+          "t": 3.7,
+          "speaker": "Victor Shaw",
+          "text": "Faço essa viagem o tempo todo."
+        },
+        {
+          "t": 5.2,
+          "speaker": "Victor Shaw",
+          "text": "Por favor, reveja a tarifa para mim."
+        },
+        {
+          "t": 6.6,
+          "speaker": "Victor Shaw",
+          "text": "Estou pegando a última viagem agora."
+        },
+        {
+          "t": 8.0,
+          "speaker": "Victor Shaw",
+          "text": "Ainda preciso ir à rodoviária."
+        },
+        {
+          "t": 9.5,
+          "speaker": "Victor Shaw",
+          "text": "Me ligue de volta."
+        },
+        {
+          "t": 10.8,
+          "speaker": "Victor Shaw",
+          "text": "Vou esperar no balcão de bilhetes."
+        },
+        {
+          "t": 12.2,
+          "speaker": "Victor Shaw",
+          "text": "Está caindo o mundo, senhora."
+        },
+        {
+          "t": 13.5,
+          "speaker": "Victor Shaw",
+          "text": "Estou indo para casa, senhora."
+        }
+      ],
+      "caller": "Victor Shaw"
+    },
+    {
+      "id": "r1",
+      "kind": "memo",
+      "recordedAt": "2026-03-15T00:20",
+      "durationSec": 19,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.3,
+          "speaker": "Nora Brandt",
+          "text": "Terminei de contar as caixas no pátio de espera."
+        },
+        {
+          "t": 2.9,
+          "speaker": "Nora Brandt",
+          "text": "Chuva durante todo o turno da noite."
+        },
+        {
+          "t": 5.2,
+          "speaker": "Nora Brandt",
+          "text": "A rampa está escorregadia, passageiros andando devagar."
+        },
+        {
+          "t": 8.4,
+          "speaker": "Nora Brandt",
+          "text": "A lancheira ainda está na mesa de plantão."
+        },
+        {
+          "t": 10.6,
+          "speaker": "Nora Brandt",
+          "text": "O segundo telefone está no armário."
+        },
+        {
+          "t": 13.1,
+          "speaker": "Nora Brandt",
+          "text": "Amanhã de manhã a passagem de turno é às seis."
+        },
+        {
+          "t": 16.0,
+          "speaker": "Nora Brandt",
+          "text": "Lembre de registrar após cada viagem."
+        }
+      ],
+      "title": "Tarefas do plantão, noite de 14 de março"
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-15T00:47",
+      "durationSec": 15,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Wes Dalton",
+          "text": "Sra. Brandt, é o Wes."
+        },
+        {
+          "t": 2.3,
+          "speaker": "Wes Dalton",
+          "text": "O sino da balsa tocou às doze e quarenta."
+        },
+        {
+          "t": 4.2,
+          "speaker": "Wes Dalton",
+          "text": "Estou no início da rampa da balsa."
+        },
+        {
+          "t": 5.8,
+          "speaker": "Wes Dalton",
+          "text": "Está caindo o mundo, senhora."
+        },
+        {
+          "t": 7.4,
+          "speaker": "Wes Dalton",
+          "text": "Liguei para você, mas você não atendeu."
+        },
+        {
+          "t": 9.1,
+          "speaker": "Wes Dalton",
+          "text": "Estou voltando para a sala de plantão."
+        },
+        {
+          "t": 10.4,
+          "speaker": "Wes Dalton",
+          "text": "Amanhã de manhã vou passar o turno."
+        },
+        {
+          "t": 12.1,
+          "speaker": "Wes Dalton",
+          "text": "Se ouvir isto, me ligue de volta."
+        }
+      ],
+      "caller": "Wes Dalton"
+    },
+    {
+      "id": "r5",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-16T09:15",
+      "durationSec": 15,
+      "audioFile": "r5.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Dennis Cole",
+          "text": "Sra. Brandt, é o Dennis."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Dennis Cole",
+          "text": "O Sr. Hayes me ofereceu algumas caixas de mercadorias."
+        },
+        {
+          "t": 4.0,
+          "speaker": "Dennis Cole",
+          "text": "O Sr. Hayes combinou de entregar no banco de areia amanhã à noite."
+        },
+        {
+          "t": 5.9,
+          "speaker": "Dennis Cole",
+          "text": "Estou ligando para confirmar."
+        },
+        {
+          "t": 7.5,
+          "speaker": "Dennis Cole",
+          "text": "Compro mercadorias para revender."
+        },
+        {
+          "t": 9.1,
+          "speaker": "Dennis Cole",
+          "text": "O preço do Sr. Hayes é mais barato que o do embarcadouro."
+        },
+        {
+          "t": 10.9,
+          "speaker": "Dennis Cole",
+          "text": "Achei estranho, então liguei para perguntar à senhora."
+        },
+        {
+          "t": 12.7,
+          "speaker": "Dennis Cole",
+          "text": "Me ligue de volta, senhora."
+        }
+      ],
+      "caller": "Dennis Cole",
+      "availableAfterQuestion": 10
+    }
+  ],
+  "files": {
+    "passcode": "1809",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "Registro de combustível 14 mar.pdf",
+        "type": "pdf",
+        "date": "2026-03-14",
+        "size": "82 KB",
+        "textBody": "REGISTRO DE COMBUSTÍVEL — NOITE DE 14 de março de 2026\n21:50  W-1  saída\n22:05  W-2  entrada\n00:40  W-3  motor ligado\n02:10  W-3  motor desligado",
+        "description": "Registro dos códigos de vigia e dos horários de funcionamento do motor na noite de 14 de março."
+      },
+      {
+        "id": "d2",
+        "name": "Declaração de carga 13 mar.pdf",
+        "type": "pdf",
+        "date": "2026-03-13",
+        "size": "94 KB",
+        "textBody": "DECLARAÇÃO DE CARGA\nData da declaração: 13 de março de 2026\nDona da carga: Tessa Marlow\nCaixas: 84\nCarga: produtos agrícolas\nDestinatária dos papéis: Nora Brandt",
+        "description": "Declaração de carga da dona da carga, Tessa."
+      },
+      {
+        "id": "d3",
+        "name": "Registro de canhotos de bilhetes 14 mar.txt",
+        "type": "text",
+        "date": "2026-03-14",
+        "size": "11 KB",
+        "textBody": "REGISTRO DE CANHOTOS DE BILHETES — 14 de março de 2026\nTK-8810  vendido\nTK-8811  vendido\nTK-8812  vendido\nTK-8813  não vendido",
+        "description": "Registro dos números dos canhotos de bilhetes de 14 de março."
+      },
+      {
+        "id": "d4",
+        "name": "Inventário de caixas 15 mar.txt",
+        "type": "text",
+        "date": "2026-03-15",
+        "size": "10 KB",
+        "textBody": "INVENTÁRIO DE CAIXAS — MANHÃ DE 15 de março de 2026\nCaixas vazias devolvidas ao pátio: 42 caixas\nCaixas danificadas: 6 caixas\nInventário registrado.",
+        "description": "Comprovante de inventário de caixotes, manhã de 15 de março."
+      },
+      {
+        "id": "d5",
+        "name": "Regras do embarcadouro.pdf",
+        "type": "pdf",
+        "date": "2026-01-05",
+        "size": "110 KB",
+        "textBody": "REGRAS DO EMBARCADOURO\nA balsa opera somente de acordo com o horário publicado.\nA carga transportada pela balsa deve ter uma declaração de carga.\nOs turnos de serviço devem fazer o registro após cada viagem.",
+        "description": "Regras de operação do embarcadouro."
+      }
+    ]
+  },
+  "suspects": [
+    {
+      "id": "gordon",
+      "name": "Gordon Hayes",
+      "role": "Capitão",
+      "color": "#7BC95A",
+      "symbol": "ferry.fill"
+    },
+    {
+      "id": "victor",
+      "name": "Victor Shaw",
+      "role": "Passageiro",
+      "color": "#C95A7B",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "frank",
+      "name": "Frank Tully",
+      "role": "Mecânico da balsa",
+      "color": "#5A7BC9",
+      "symbol": "wrench.fill"
+    },
+    {
+      "id": "tessa",
+      "name": "Tessa Marlow",
+      "role": "Dono de produtos agrícolas",
+      "color": "#B45AC9",
+      "symbol": "bag.fill"
+    }
+  ],
+  "culpritId": "gordon",
+  "ending": {
+    "truth": [
+      "Em 13 de março, Tessa declarou 84 caixotes e pagou a taxa de carga integral de $2,200, registrada na declaração de carga e no extrato. O horário indica a última viagem às 22h30, mas o sino da balsa tocou às 00h40.",
+      "Na noite de 14 de março, Nora contou 126 caixotes no pátio de espera, 42 a mais do que os 84 declarados. O registro de combustível mostra o código de turno W-3 ligando o motor às 00h40 e desligando às 02h10.",
+      "A câmera da rampa da balsa registra o caminhão embarcando às 00h41, com uma pessoa de capa de chuva amarela com listras brancas ao lado dele. A foto da mesa de serviço mostra a etiqueta W-3 ao lado dessa capa de chuva.",
+      "Victor discutiu por causa de um bilhete às 22h10, mas a foto do motorista Marcus mostra o relógio da rodoviária marcando 00h55. Frank estava consertando o gerador na oficina da outra margem das 23h50 à 01h10, e o caminhão declarado de Tessa entrou no armazém às 23h15.",
+      "A escala lista o código W-3 ao lado de Gordon Hayes, e o correio de voz de Dennis mostra que Gordon se ofereceu para transportar carga fora do manifesto, combinando a entrega no banco de areia. Nora chegou em casa em segurança na manhã de 21 de março.",
+      "Obrigado por ler este celular inteiro. A marmita na mesa de serviço: esta manhã, Nora a levou para casa para lavar."
+    ],
+    "wrongVerdictNote": "Pessoa errada. Compare novamente o registro de combustível com a escala de turnos e compare a hora no relógio da foto do motorista Marcus com a hora em que o caminhão embarcou na balsa no vídeo."
+  }
+}

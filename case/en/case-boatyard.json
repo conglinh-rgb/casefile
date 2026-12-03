@@ -1,0 +1,2063 @@
+{
+  "id": "boatyard",
+  "title": "The Boatyard",
+  "language": "en",
+  "voices": {
+    "Ben Archer": {"gender": "male"},
+    "Cole Brennan": {"gender": "male"},
+    "Ian Maddox": {"gender": "male"},
+    "Mom": {"gender": "female"},
+    "Phil Garrity": {"gender": "male"},
+    "Walter Pruitt": {"gender": "male"}
+  },
+  "narrator": {
+    "name": "Hannah Pruitt",
+    "role": "Daughter of Walter Pruitt",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "title",
+      "text": "Saltmarsh Boatyard, 6 a.m., March 15",
+      "subtitle": "The launch was scheduled with the customer. The yard owner never showed up."
+    },
+    {
+      "type": "text",
+      "text": "Grandpa's wooden ruler is still on the table. Whenever Dad leaves the yard he puts it in the drawer, never once forgetting."
+    },
+    {
+      "type": "text",
+      "text": "I'm Hannah Pruitt, daughter of Walter Pruitt. On the night of March 14 Dad didn't come home."
+    },
+    {
+      "type": "text",
+      "text": "At 7:15 a.m. on March 15, I found Dad's phone in the yard office."
+    },
+    {
+      "type": "text",
+      "text": "People say Dad ran off because the boat was late. But Dad had scheduled the launch for the customer at 6 a.m. that day."
+    },
+    {
+      "type": "text",
+      "text": "I reported it to the sheriff's office. They took a note, but haven't read through this phone."
+    },
+    {
+      "type": "text",
+      "text": "I'm at the hospital with Mom, so I can only see one answer at a time. I need someone outside the family to read the phone."
+    },
+    {
+      "type": "text",
+      "text": "I need the truth, not comfort. If I'm wrong, say I'm wrong."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Where do I start?",
+          "replies": [
+            "With a photo Dad took on the evening of March 14."
+          ]
+        },
+        {
+          "text": "Understood.",
+          "replies": [
+            "Then start with a photo Dad took on the evening of March 14."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "The first task is small: open the Photos app and look at the boat bow photo Dad took on the evening of March 14."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "The phone is open on the Photos app. The bow photo from the evening of March 14 is the newest photo on the phone.",
+      "prompt": "What number is painted on the boat's bow in that photo?",
+      "accepted": [
+        "27",
+        "number 27",
+        "no. 27",
+        "27 on the bow",
+        "twenty-seven",
+        "twenty seven",
+        "the number 27"
+      ],
+      "nearMisses": [
+        {
+          "answer": "21",
+          "reply": "Close. Zoom in on the middle of the bow."
+        },
+        {
+          "answer": "72",
+          "reply": "Two digits are swapped. Read the painted number again."
+        }
+      ],
+      "correctReply": "Correct, the number painted on the bow is 27. This number doesn't yet say who was in the yard at that time.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Check the Photos app, the bow photo from the evening of March 14.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the bow photo and zoom in on the middle of the frame.",
+          "appId": "photos",
+          "itemId": "p01"
+        },
+        {
+          "level": 3,
+          "text": "The painted number has two digits, and the first digit is 2.",
+          "appId": "photos",
+          "itemId": "p01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "You have the number painted on the bow. Dad's note mentions a separate batch of timber in the outer yard.",
+      "prompt": "What code is the timber batch in the outer yard marked with?",
+      "accepted": [
+        "LB-12",
+        "LB12",
+        "lb 12",
+        "code LB-12",
+        "batch LB-12",
+        "batch LB12",
+        "LB 12"
+      ],
+      "nearMisses": [
+        {
+          "answer": "LB-05",
+          "reply": "That's the batch in the inner yard. Find the batch in the outer yard."
+        }
+      ],
+      "correctReply": "Correct, the outer yard batch is coded LB-12. This code doesn't yet say how many boards remain.",
+      "unlocks": {
+        "apps": [
+          "calendar"
+        ],
+        "items": [
+          {
+            "id": "photos.p03",
+            "label": "Photo of timber truck"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Read the notes about counting timber.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "Open the timber count note from March 14.",
+          "appId": "notes",
+          "itemId": "n2"
+        },
+        {
+          "level": 3,
+          "text": "The code starts with GH and is on the outer yard line.",
+          "appId": "notes",
+          "itemId": "n2"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "mediaOnly": true,
+      "context": "The calendar shows a launch on the morning of March 15. The timber truck photo has just appeared in the Photos app.",
+      "prompt": "What is the license plate on the truck in that photo?",
+      "accepted": [
+        "3PTV 745",
+        "3PTV745",
+        "3ptv-745",
+        "3 PTV 745",
+        "plate 3PTV 745",
+        "license plate 3PTV 745",
+        "plate number 3PTV 745"
+      ],
+      "nearMisses": [
+        {
+          "answer": "745",
+          "reply": "The start of the plate is missing. Read the whole plate."
+        },
+        {
+          "answer": "3PTV 754",
+          "reply": "The last two digits are swapped. Read the plate again."
+        }
+      ],
+      "correctReply": "Correct, the plate in the photo is 3PTV 745. This plate doesn't yet say who drove the truck on the evening of March 14.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Check the Photos app, the timber truck photo in the yard.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the timber truck photo and zoom in on the lower part of the truck.",
+          "appId": "photos",
+          "itemId": "p03"
+        },
+        {
+          "level": 3,
+          "text": "The plate starts with a 3 and the letters PTV, followed by three digits.",
+          "appId": "photos",
+          "itemId": "p03"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "You have the timber truck's plate. The bank statement shows two transfers from Ian before launch day.",
+      "prompt": "What do Ian's two transfers add up to?",
+      "accepted": [
+        "16000",
+        "16,000",
+        "$16,000",
+        "16k",
+        "$16k",
+        "16 grand",
+        "sixteen thousand",
+        "sixteen thousand dollars",
+        "16000 dollars",
+        "16,000 dollars",
+        "16000 usd",
+        "16000 bucks"
+      ],
+      "nearMisses": [
+        {
+          "answer": "9,000",
+          "reply": "That's the second transfer. Add the deposit."
+        },
+        {
+          "answer": "7,000",
+          "reply": "That's the deposit. Add the second transfer."
+        }
+      ],
+      "correctReply": "Correct, the two transfers add up to $16,000. This amount doesn't yet say who took the timber.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Check the bank statement and look for incoming transfers from Ian.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "Ian's second transfer is on March 10.",
+          "appId": "bank",
+          "itemId": "t-ian-2"
+        },
+        {
+          "level": 3,
+          "text": "Add $7,000 and $9,000.",
+          "appId": "bank",
+          "itemId": "t-ian-2"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "You've added up Ian's transfers. In Voice Memos there's a voicemail from Ben on the evening of March 14.",
+      "prompt": "At what time does Ben say he locked the side gate?",
+      "accepted": [
+        "21:50",
+        "2150",
+        "21.50",
+        "9:50 pm",
+        "9:50 p.m.",
+        "9:50pm",
+        "950pm",
+        "950 pm",
+        "nine fifty",
+        "nine fifty pm",
+        "nine fifty p.m.",
+        "ten to ten",
+        "ten minutes to ten",
+        "21h50"
+      ],
+      "nearMisses": [
+        {
+          "answer": "21:52",
+          "reply": "That's the time the voicemail was recorded. Listen for the time Ben states in the voicemail."
+        },
+        {
+          "answer": "21:40",
+          "reply": "Close. Listen again to where Ben says the time he locked the gate."
+        }
+      ],
+      "correctReply": "Correct, Ben says he locked the side gate at 21:50. This time doesn't yet say who was in the timber yard.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Listen to the voicemails in Voice Memos.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Open Ben's voicemail from the evening of March 14.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "The gate-locking time is said in the second sentence of the voicemail.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "You have the time the side gate was locked. The supplier's email gives the number of LB-12 boards delivered, and Dad's note gives the number counted in the outer yard.",
+      "prompt": "How many boards are missing from the outer yard?",
+      "accepted": [
+        "15",
+        "15 boards",
+        "fifteen",
+        "fifteen boards"
+      ],
+      "nearMisses": [
+        {
+          "answer": "71",
+          "reply": "That's the counted number. Subtract it from the delivered number."
+        },
+        {
+          "answer": "86",
+          "reply": "That's the delivered number. Subtract the counted number from it."
+        }
+      ],
+      "correctReply": "Correct, 15 boards are missing from the outer yard. This shortage doesn't yet say who took the timber.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Read the supplier's email and the timber count note.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "The supplier's email gives the number of boards delivered. The timber count note gives the number counted.",
+          "appId": "mail",
+          "itemId": "m1"
+        },
+        {
+          "level": 3,
+          "text": "Subtract 71 from 86.",
+          "appId": "mail",
+          "itemId": "m1"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "You know how many boards are missing. The Files app is open; the password is built from two pieces already on the phone.",
+      "prompt": "Which cart does the timber yard log show going out to the yard at 23:05?",
+      "accepted": [
+        "TC-03",
+        "TC03",
+        "tc 03",
+        "cart TC-03",
+        "trolley TC-03",
+        "TC 03"
+      ],
+      "nearMisses": [
+        {
+          "answer": "TC-01",
+          "reply": "That's the cart that came in at 21:55. Find the line that went out at 23:05."
+        },
+        {
+          "answer": "TC-02",
+          "reply": "The log doesn't list that cart on the evening of March 14. Find the line that went out at 23:05."
+        }
+      ],
+      "correctReply": "Correct, the timber yard log shows cart TC-03 going out to the yard at 23:05. This cart code doesn't yet say whose cart it is.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p12",
+            "label": "Photo of the tool table"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Open the Files app. The password is built from the house number in Mom's messages and the birth date in the Calendar.",
+          "appId": "files"
+        },
+        {
+          "level": 2,
+          "text": "Open the March 14 timber yard log in the Files app.",
+          "appId": "files",
+          "itemId": "d1"
+        },
+        {
+          "level": 3,
+          "text": "The 23:05 line shows a cart code beginning with TC-0.",
+          "appId": "files",
+          "itemId": "d1"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "You have the cart code that went out at 23:05. The tool table photo has just appeared in the Photos app.",
+      "prompt": "What object is the TC-03 tag next to in that photo?",
+      "accepted": [
+        "cap",
+        "baseball cap",
+        "a baseball cap",
+        "the cap",
+        "hat",
+        "hat with anchor",
+        "cap with anchor",
+        "cap with an anchor",
+        "baseball cap with anchor",
+        "blue hat",
+        "blue cap",
+        "blue baseball cap",
+        "anchor hat",
+        "anchor cap",
+        "blue anchor hat",
+        "blue anchor cap",
+        "blue baseball cap with anchor"
+      ],
+      "nearMisses": [
+        {
+          "answer": "notebook",
+          "reply": "The notebook is farther from the tag. Look at the large object right next to the TC-03 tag on the left."
+        },
+        {
+          "answer": "water bottle",
+          "reply": "The water bottle is in the right corner of the photo. Look at the large object right next to the TC-03 tag on the left."
+        },
+        {
+          "answer": "ruler",
+          "reply": "The ruler is at the bottom of the photo. Look at the large object right next to the TC-03 tag on the left."
+        },
+        {
+          "answer": "tag TC-01",
+          "reply": "The other tag is above. Look at the large object right next to the TC-03 tag on the left."
+        }
+      ],
+      "correctReply": "Correct, the TC-03 tag is next to a baseball cap. This object doesn't yet say who wore it on the evening of March 14.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-driver",
+            "label": "Ferryman's messages"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Check the Photos app, the tool table photo.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the tool table photo and find the TC-03 tag.",
+          "appId": "photos",
+          "itemId": "p12"
+        },
+        {
+          "level": 3,
+          "text": "The object you need is headwear, right to the left of the TC-03 tag.",
+          "appId": "photos",
+          "itemId": "p12"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "mediaOnly": true,
+      "context": "You know the object next to the TC-03 tag. The ferryman's conversation has appeared, with an attached photo.",
+      "prompt": "What time does the clock in the photo sent by the ferryman show?",
+      "accepted": [
+        "21:20",
+        "2120",
+        "21.20",
+        "9:20",
+        "9:20 pm",
+        "9:20 p.m.",
+        "9:20pm",
+        "920pm",
+        "twenty past nine",
+        "nine twenty",
+        "nine twenty pm",
+        "21h20"
+      ],
+      "nearMisses": [
+        {
+          "answer": "21:24",
+          "reply": "That's the time the message was sent. Look at the clock in the photo."
+        },
+        {
+          "answer": "21:36",
+          "reply": "That's the time the bow photo was taken. Look at the clock in the photo the ferryman sent."
+        }
+      ],
+      "correctReply": "Correct, the clock in the ferryman's photo shows 21:20. This time doesn't yet say who was in the timber yard.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Timber yard video"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Read the ferryman's conversation in Messages.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Open the attached photo in the ferryman's conversation.",
+          "appId": "messages",
+          "itemId": "c-driver"
+        },
+        {
+          "level": 3,
+          "text": "The minute hand points exactly at 4, and the hour hand is near 9.",
+          "appId": "messages",
+          "itemId": "c-driver"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "mediaOnly": true,
+      "context": "You have the time on the clock in the ferryman's photo. The timber yard video has appeared in the Photos app.",
+      "prompt": "What is the timestamp when the first person appears in the video?",
+      "accepted": [
+        "23:12",
+        "2312",
+        "23.12",
+        "23:12:01",
+        "11:12 pm",
+        "11:12 p.m.",
+        "11:12pm",
+        "1112pm",
+        "twelve past eleven",
+        "eleven twelve",
+        "eleven twelve pm",
+        "23h12"
+      ],
+      "nearMisses": [
+        {
+          "answer": "23:11",
+          "reply": "That's the minute the recording starts. Keep watching until someone steps into the frame."
+        },
+        {
+          "answer": "23:05",
+          "reply": "That's the time in the timber yard log. Look at the timestamp on the video."
+        }
+      ],
+      "correctReply": "Correct, the first person appears at timestamp 23:12. This time doesn't yet say who that person is.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "voiceMemos.r5",
+            "label": "New voicemail"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Watch the timber yard video in the Photos app.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the timber yard video and watch to the end of the recording.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "The person appears at the seventh second of the recording.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "You have the time the person appears in the video. A new voicemail has appeared in Voice Memos.",
+      "prompt": "The new voicemail mentions a meeting place for the timber delivery. Where is it?",
+      "accepted": [
+        "ferry landing",
+        "the ferry landing",
+        "at the ferry landing",
+        "Saltmarsh ferry landing",
+        "the Saltmarsh ferry landing",
+        "ferry",
+        "the ferry"
+      ],
+      "nearMisses": [
+        {
+          "answer": "timber yard",
+          "reply": "The timber yard is a different place. Listen again to where the delivery is arranged in the voicemail."
+        }
+      ],
+      "correctReply": "Correct, the voicemail names the ferry landing as the delivery meeting place. This place doesn't yet say whose cart TC-03 is.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p15",
+            "label": "Photo of cart assignment board"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Listen to the new voicemail in Voice Memos.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Open Phil's voicemail.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        },
+        {
+          "level": 3,
+          "text": "The delivery meeting place is stated in the third sentence of the voicemail.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "context": "You have the delivery meeting place. The cart assignment board photo has appeared in the Photos app.",
+      "prompt": "Whose name is next to cart TC-03 on the cart assignment board?",
+      "accepted": [
+        "Cole",
+        "Cole Brennan",
+        "Brennan",
+        "Mr. Cole",
+        "Mr. Brennan",
+        "Mr. Cole Brennan",
+        "young Cole"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Ben Archer",
+          "reply": "That's the TC-01 cart line. Find the TC-03 cart line."
+        },
+        {
+          "answer": "Nora Whitfield",
+          "reply": "That's the TC-02 cart line. Find the TC-03 cart line."
+        }
+      ],
+      "correctReply": "Correct, the cart assignment board lists cart TC-03 next to Cole Brennan. This name closes the chain of facts on the phone.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Check the Photos app, the cart assignment board photo.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the cart assignment board photo and find the TC-03 cart line.",
+          "appId": "photos",
+          "itemId": "p15"
+        },
+        {
+          "level": 3,
+          "text": "The TC-03 cart line is in the third row of the board.",
+          "appId": "photos",
+          "itemId": "p15"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Not right. Review the facts on the phone.",
+    "Not a match. Try rereading the item you just opened.",
+    "Not right. The fact you need is still on the phone.",
+    "Not a match. Recheck the times and numbers on the phone."
+  ],
+  "finalePrompt": "The phone now has enough facts. Based on those facts, who took the yard's timber?",
+  "phone": {
+    "ownerName": "Walter Pruitt",
+    "clock": "08:15",
+    "today": "2026-03-20",
+    "wallpaperColor": "#4B5C6B",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#8A6D4B",
+        "symbol": "hammer.fill",
+        "caption": "Dad's ruler",
+        "imageFile": "p04.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 3,
+        "markedDays": [
+          8,
+          14,
+          15,
+          29
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Messages",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "No messages yet",
+        "placeholderCaption": "Walt's messages",
+        "badgeCount": 2
+      },
+      {
+        "id": "photos",
+        "name": "Photos",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "No photos yet",
+        "placeholderCaption": "Photos on the phone",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notes",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "No notes yet",
+        "placeholderCaption": "Walt's notes",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Voice Memos",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "No recordings yet",
+        "placeholderCaption": "Voice memos and voicemails",
+        "badgeCount": 0
+      },
+      {
+        "id": "bank",
+        "name": "Bank",
+        "symbol": "building.columns.fill",
+        "color": "#007AFF",
+        "unlockedAtStart": false,
+        "emptyMessage": "No transactions yet",
+        "placeholderCaption": "Walt's statement",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "Mail",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "No mail yet",
+        "placeholderCaption": "Walt's mail",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "Calendar",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": false,
+        "emptyMessage": "No events yet",
+        "placeholderCaption": "Walt's calendar",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "Files",
+        "symbol": "folder.fill",
+        "color": "#8E8E93",
+        "unlockedAtStart": false,
+        "emptyMessage": "No files yet",
+        "placeholderCaption": "Files with a password",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-mom",
+      "name": "Mom",
+      "color": "#C97B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-09T07:12",
+          "text": "Walt, our house is number 18 Anchor Lane. Come home for dinner tonight."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-09T07:20",
+          "text": "Okay. I'll be at the yard until the afternoon. My father's ruler is put away."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-14T18:02",
+          "text": "You only have 15 of your pills left. Remember to buy more."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-14T18:09",
+          "text": "Okay, I'll buy them tomorrow. Take 1 pill every day."
+        }
+      ]
+    },
+    {
+      "id": "c-hannah",
+      "name": "Hannah",
+      "color": "#5A7BC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-13T20:14",
+          "text": "Dad, tomorrow I'll come by the yard to help paint the boat."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T20:20",
+          "text": "Okay. The launch is early on March 15."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-14T19:31",
+          "text": "Dad, have you eaten? Mom made chowder."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-14T19:40",
+          "text": "I've eaten. I'll recount the timber in the outer yard and then head home."
+        }
+      ]
+    },
+    {
+      "id": "c-ian",
+      "name": "Ian Maddox",
+      "color": "#C95A7B",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-06T09:02",
+          "text": "Mr. Pruitt, I've transferred the deposit. Please deliver the boat on the morning of March 15."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-06T09:10",
+          "text": "Okay. The boat price is $36,000, and you'll pay in two installments."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-10T14:20",
+          "text": "I transferred more, Mr. Pruitt. I'll pay the rest at the launch."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-14T20:05",
+          "text": "Tonight I'll stop by the yard to look at the boat for a bit."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-14T20:12",
+          "text": "Okay, come before 21:00."
+        }
+      ]
+    },
+    {
+      "id": "c-cole",
+      "name": "Cole Brennan",
+      "color": "#7BC95A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-11T09:15",
+          "text": "Mr. Pruitt, I've finished stacking the timber in the outer yard."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-11T09:22",
+          "text": "Okay. Recheck the timber pile near the gate."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-14T19:00",
+          "text": "Tomorrow's launch is early, I'll take care of the carts. Mr. Pruitt, rest early."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-14T19:06",
+          "text": "Okay. Remember to lock the timber yard before you go home."
+        }
+      ]
+    },
+    {
+      "id": "c-ben",
+      "name": "Ben Archer",
+      "color": "#B45AC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-12T08:30",
+          "text": "Walt, I've finished planing the inner yard boards."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-12T08:36",
+          "text": "Okay. This afternoon we'll assemble the frame."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-14T21:30",
+          "text": "Walt, I'm about to head home. I'll lock the side gate and call you."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-14T21:35",
+          "text": "Okay. Let me know once you've locked it."
+        }
+      ]
+    },
+    {
+      "id": "c-gus",
+      "name": "Gus Harlan",
+      "color": "#5AC9B4",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-08T08:20",
+          "text": "Walt, the timber has all been delivered. I'll email you the receipt."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-08T08:27",
+          "text": "Okay. I received the full order."
+        }
+      ]
+    },
+    {
+      "id": "c-crew",
+      "name": "Saltmarsh Boatyard",
+      "color": "#C9A65A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-11T08:00",
+          "text": "Ben: The inner yard timber is stacked, Walt."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-11T08:05",
+          "text": "Okay. Everyone recheck the timber pile near the gate."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-12T16:30",
+          "text": "Cole: This afternoon I finished painting the port side."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T17:45",
+          "text": "Nora: The launch schedule is a bit packed this week."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T17:50",
+          "text": "Okay. If anyone is tired, tell me early."
+        }
+      ]
+    },
+    {
+      "id": "c-driver",
+      "name": "Joe the ferryman",
+      "color": "#8E8E93",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-11T15:40",
+          "text": "Mr. Pruitt, this afternoon's ferry trip was full of passengers."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-11T15:47",
+          "text": "Okay. Take it slow out there."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-14T21:24",
+          "text": "I saw Ian at the ferry landing tonight. I'm sending the photo here.",
+          "imageFile": "chat01.jpg"
+        }
+      ],
+      "availableAfterQuestion": 8
+    }
+  ],
+  "photos": [
+    {
+      "id": "p15",
+      "fileName": "IMG_5201.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2026-03-04T09:00",
+      "location": "Yard office",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Board hanging in the office",
+      "description": "The cart assignment board has four lines: Walter Pruitt TC-05, Ben Archer TC-01, Cole Brennan TC-03, Nora Whitfield TC-02.",
+      "availableAfterQuestion": 11
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_5210.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2026-03-08T08:25",
+      "location": "Yard office",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Timber delivery papers",
+      "description": "The timber delivery receipt is dated March 8, 2026, deliverer Gus Harlan, receiver Walter Pruitt, order received in full."
+    },
+    {
+      "id": "p18",
+      "fileName": "IMG_5222.HEIC",
+      "imageFile": "p18.jpg",
+      "takenAt": "2026-03-09T08:30",
+      "location": "Yard office",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Yard work log",
+      "description": "The yard work log lists 6:30 in the morning, 16:00 in the afternoon, inner yard checked first, outer yard checked after."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_5230.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2026-03-09T19:15",
+      "location": "The Pruitt house",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Dinner meal",
+      "description": "A family meal with five dishes on round plates."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_5241.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2026-03-10T06:50",
+      "location": "Cove landing",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Cove landing in the morning",
+      "description": "Three wooden boats in the cove in the morning."
+    },
+    {
+      "id": "p17",
+      "fileName": "IMG_5255.HEIC",
+      "imageFile": "p17.jpg",
+      "takenAt": "2026-03-10T17:45",
+      "location": "Ferry landing",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Ferry landing in the afternoon",
+      "description": "Wooden boats in the cove in the afternoon, a quiet ferry landing."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_5263.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2026-03-11T09:12",
+      "location": "Timber yard",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Pile of boards in the yard",
+      "description": "Twelve wooden boards stacked in two piles in the timber yard."
+    },
+    {
+      "id": "p16",
+      "fileName": "IMG_5270.HEIC",
+      "imageFile": "p16.jpg",
+      "takenAt": "2026-03-11T12:10",
+      "location": "Yard courtyard",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Dog in the yard",
+      "description": "A dog lies next to a pile of boards in the yard."
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_5280.HEIC",
+      "imageFile": "p11.jpg",
+      "takenAt": "2026-03-12T15:40",
+      "location": "Workshop",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Rain on the workshop roof",
+      "description": "Rain falling on the workshop roof, roof beams and raindrops."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_5288.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2026-03-12T17:30",
+      "location": "Workbench",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Workbench in the workshop",
+      "description": "Workbench in the workshop, a blue baseball cap with a white anchor hanging next to a pile of boards."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_5295.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2026-03-13T07:05",
+      "location": "Workbench",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Ruler on the table",
+      "description": "An old wooden ruler lies on the workbench next to a cup."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_5302.HEIC",
+      "imageFile": "p13.jpg",
+      "takenAt": "2026-03-13T11:30",
+      "location": "Workshop",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Wood grain in the workshop",
+      "description": "Close-up of wood grain on a board."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_5310.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2026-03-14T07:20",
+      "location": "Workshop",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Boat in the workshop",
+      "description": "A wooden hull in the workshop, piles of boards stacked in front."
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_5318.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2026-03-14T13:05",
+      "location": "Workshop",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Screen in the workshop",
+      "description": "The wood moisture meter screen reads 12.5 percent."
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_5333.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2026-03-14T16:45",
+      "location": "Timber yard",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Timber yard rack",
+      "description": "A timber yard rack with boards stacked in three tiers."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_5325.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2026-03-14T16:20",
+      "location": "Yard courtyard",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Timber truck in the yard",
+      "description": "A small truck carrying timber boards in the yard, plate 3PTV 745.",
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_5340.HEIC",
+      "imageFile": "p12.jpg",
+      "takenAt": "2026-03-14T18:10",
+      "location": "Tool table",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Tool table",
+      "description": "The tool table has three cart tags TC-01, TC-03, TC-02, a notebook, a water bottle, a ruler, and a blue baseball cap with a white anchor right to the left of the TC-03 tag.",
+      "availableAfterQuestion": 7
+    },
+    {
+      "id": "p01",
+      "fileName": "IMG_5347.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-03-14T21:36",
+      "location": "Workshop",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Bow in the evening",
+      "description": "A wooden bow in the evening, the white number painted on the bow is 27."
+    }
+  ],
+  "videos": [
+    {
+      "id": "v02",
+      "fileName": "VID_2020.MOV",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2026-03-11T15:00",
+      "durationSec": 8,
+      "location": "Yard courtyard",
+      "caption": "Yard camera",
+      "description": "The yard camera in daylight records a person loading boards onto a small truck, timestamp 03/11/2026 15:00."
+    },
+    {
+      "id": "v01",
+      "fileName": "VID_2031.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2026-03-14T23:11",
+      "durationSec": 8,
+      "location": "Timber yard",
+      "caption": "Timber yard camera",
+      "description": "Timber yard camera at night. The first frame shows only the yard gate and a pile of boards. At timestamp 23:12:01, a person in a blue baseball cap with a white anchor steps out, carrying a wooden board.",
+      "availableAfterQuestion": 9
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Things to remember",
+      "modifiedAt": "2026-03-03T08:00",
+      "body": "App password for Files: Mom's house number, then grandson Theo's birth date.\nPut Dad's ruler in the drawer.\nCheck the timber yard at 6:30."
+    },
+    {
+      "id": "n2",
+      "title": "Timber count March 14",
+      "modifiedAt": "2026-03-14T21:44",
+      "body": "Outer yard: batch LB-12 counted 71 boards.\nInner yard: batch LB-05 counted 54 boards.\nCount finished at 21:44."
+    },
+    {
+      "id": "n3",
+      "title": "Boat paint",
+      "modifiedAt": "2026-03-11T09:30",
+      "body": "Paint this round: 12 liters.\nEach boat uses 3 liters.\nEnough paint for 4 boats."
+    },
+    {
+      "id": "n4",
+      "title": "Boat orders",
+      "modifiedAt": "2026-03-13T10:00",
+      "body": "Ian: launch on the morning of March 15.\nWalk-in customer: repair boat side, deliver March 18.\nTourist pier: asking price for a new boat, not settled."
+    },
+    {
+      "id": "n5",
+      "title": "Mom's medicine",
+      "modifiedAt": "2026-03-02T09:00",
+      "body": "Bought a box of 28 pills on March 2.\nMom takes 1 pill every day.\nThey run out on March 29."
+    },
+    {
+      "id": "n6",
+      "title": "Launch preparation",
+      "modifiedAt": "2026-03-14T17:00",
+      "body": "The yard's truck carries timber to the yard.\nCheck the tow rope before the launch.\nBring spare chocks."
+    },
+    {
+      "id": "n7",
+      "title": "Work schedule",
+      "modifiedAt": "2026-03-06T08:00",
+      "body": "Ben: plane boards in the inner yard.\nCole: stack timber in the outer yard.\nNora: paint the boat side."
+    },
+    {
+      "id": "n8",
+      "title": "Chores at home",
+      "modifiedAt": "2026-03-07T20:00",
+      "body": "Theo has drawing class on Saturday afternoon.\nBuy more groceries for the house.\nDad's ruler is in the drawer."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Gus Harlan",
+      "address": "gus@harlantimber.example",
+      "to": "Walter Pruitt",
+      "subject": "LB-12 timber delivery receipt",
+      "time": "2026-03-08T08:40",
+      "unread": false,
+      "body": "Walt,\nThis morning I delivered 86 boards of batch LB-12.\nTotal $20,640. You already transferred a deposit of $8,000.\nI have received the rest in full.\nGus. Phone (555) 017-3145.",
+      "attachments": [
+        {
+          "name": "timber-receipt.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "from": "Ian Maddox",
+      "address": "ian@maddoxcharters.example",
+      "to": "Walter Pruitt",
+      "subject": "Boat building confirmation",
+      "time": "2026-03-06T10:15",
+      "unread": false,
+      "body": "Mr. Pruitt,\nI confirm building one wooden boat, price $36,000.\nI'll pay in two installments, with the rest paid at the launch.\nIan.",
+      "attachments": []
+    },
+    {
+      "id": "m3",
+      "from": "Cove Federal Bank",
+      "address": "notices@covefederal.example",
+      "to": "Walter Pruitt",
+      "subject": "Savings interest rate notice",
+      "time": "2026-03-07T09:00",
+      "unread": false,
+      "body": "Dear customer,\nCove Federal Bank announces the interest rate for 6-month savings terms.\nDetails are available at the counter.",
+      "attachments": []
+    },
+    {
+      "id": "m4",
+      "from": "Ned Pruitt",
+      "address": "ned@saltmarshyards.example",
+      "to": "Walter Pruitt",
+      "subject": "March timber yard rent",
+      "time": "2026-03-09T08:00",
+      "unread": false,
+      "body": "Walt,\nThe March timber yard rent is $1,400.\nPlease transfer it to me this week.\nNed.",
+      "attachments": []
+    },
+    {
+      "id": "m5",
+      "from": "Gus Harlan",
+      "address": "gus@harlantimber.example",
+      "to": "Walter Pruitt",
+      "subject": "March timber price list",
+      "time": "2026-03-12T07:30",
+      "unread": false,
+      "body": "Walt,\nI'm sending the March timber price list.\nPrices for premium timber stay the same until the end of the month.\nGus.",
+      "attachments": []
+    },
+    {
+      "id": "m6",
+      "from": "Saltmarsh Tour Pier",
+      "address": "boats@saltmarshpier.example",
+      "to": "Walter Pruitt",
+      "subject": "Asking price for a new boat",
+      "time": "2026-03-14T10:00",
+      "unread": true,
+      "body": "Hello boatyard,\nThe tourist pier is asking the price of a wooden passenger boat.\nPlease send us a quote.\nTourist pier office.",
+      "attachments": []
+    }
+  ],
+  "bank": {
+    "bankName": "Cove Federal Bank",
+    "accountName": "Walter Pruitt",
+    "accountNumber": "7314",
+    "balance": 15630,
+    "transactions": [
+      {
+        "id": "t-declined",
+        "direction": "out",
+        "counterparty": "Timber dealer",
+        "memo": "BUY EXTRA TIMBER",
+        "amount": 3000,
+        "date": "2026-03-14",
+        "status": "declined"
+      },
+      {
+        "id": "t-walkin-3",
+        "direction": "in",
+        "counterparty": "Walk-in customer",
+        "memo": "BOAT REPAIR",
+        "amount": 520,
+        "date": "2026-03-13",
+        "status": "completed"
+      },
+      {
+        "id": "t-fuel",
+        "direction": "out",
+        "counterparty": "Harbor Gas Station",
+        "memo": "TRUCK FUEL",
+        "amount": 140,
+        "date": "2026-03-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-engine",
+        "direction": "out",
+        "counterparty": "Boat Engine Store",
+        "memo": "BOAT ENGINE PURCHASE",
+        "amount": 16000,
+        "date": "2026-03-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-walkin-2",
+        "direction": "in",
+        "counterparty": "Walk-in customer",
+        "memo": "BOAT REPAIR",
+        "amount": 640,
+        "date": "2026-03-11",
+        "status": "completed"
+      },
+      {
+        "id": "t-yardrent",
+        "direction": "out",
+        "counterparty": "Ned Pruitt",
+        "memo": "MARCH TIMBER YARD RENT",
+        "amount": 1400,
+        "date": "2026-03-10",
+        "status": "completed"
+      },
+      {
+        "id": "t-ian-2",
+        "direction": "in",
+        "counterparty": "Ian Maddox",
+        "memo": "EXTRA BOAT BUILDING TRANSFER",
+        "amount": 9000,
+        "date": "2026-03-10",
+        "status": "completed"
+      },
+      {
+        "id": "t-paint",
+        "direction": "out",
+        "counterparty": "Marlow Marine Paint",
+        "memo": "BOAT PAINT",
+        "amount": 1360,
+        "date": "2026-03-09",
+        "status": "completed"
+      },
+      {
+        "id": "t-walkin-1",
+        "direction": "in",
+        "counterparty": "Walk-in customer",
+        "memo": "BOAT REPAIR",
+        "amount": 900,
+        "date": "2026-03-08",
+        "status": "completed"
+      },
+      {
+        "id": "t-salary",
+        "direction": "out",
+        "counterparty": "Ben Archer",
+        "memo": "FEBRUARY SALARY",
+        "amount": 2400,
+        "date": "2026-03-07",
+        "status": "completed"
+      },
+      {
+        "id": "t-timber-2",
+        "direction": "out",
+        "counterparty": "Gus Harlan",
+        "memo": "LB12 TIMBER FINAL PAYMENT",
+        "amount": 12640,
+        "date": "2026-03-07",
+        "status": "completed"
+      },
+      {
+        "id": "t-ian-1",
+        "direction": "in",
+        "counterparty": "Ian Maddox",
+        "memo": "BOAT BUILDING DEPOSIT",
+        "amount": 7000,
+        "date": "2026-03-06",
+        "status": "completed"
+      },
+      {
+        "id": "t-timber-deposit",
+        "direction": "out",
+        "counterparty": "Gus Harlan",
+        "memo": "LB12 TIMBER DEPOSIT",
+        "amount": 8000,
+        "date": "2026-03-05",
+        "status": "completed"
+      },
+      {
+        "id": "t-electric",
+        "direction": "out",
+        "counterparty": "Saltmarsh Electric Company",
+        "memo": "FEBRUARY ELECTRICITY BILL",
+        "amount": 420,
+        "date": "2026-03-03",
+        "status": "completed"
+      },
+      {
+        "id": "t-medicine",
+        "direction": "out",
+        "counterparty": "Cove Pharmacy",
+        "memo": "MEDICINE FOR MOM",
+        "amount": 70,
+        "date": "2026-03-02",
+        "status": "completed"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Bought medicine for Mom",
+      "start": "2026-03-02T09:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2026-03-02T09:30",
+      "location": "Cove Pharmacy",
+      "note": "Box of 28 pills"
+    },
+    {
+      "id": "e2",
+      "title": "Received timber",
+      "start": "2026-03-08T08:10",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2026-03-08T09:00",
+      "location": "Timber yard",
+      "note": "Delivered by Gus Harlan"
+    },
+    {
+      "id": "e3",
+      "title": "Paid workers' wages",
+      "start": "2026-03-07T10:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2026-03-07T10:30",
+      "location": "Yard office"
+    },
+    {
+      "id": "e4",
+      "title": "Received paint",
+      "start": "2026-03-09T09:12",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2026-03-09T10:00",
+      "location": "Workshop",
+      "note": "12 liters"
+    },
+    {
+      "id": "e5",
+      "title": "Loaded timber onto truck",
+      "start": "2026-03-11T15:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2026-03-11T16:00",
+      "location": "Yard courtyard"
+    },
+    {
+      "id": "e6",
+      "title": "Went to the harbor market",
+      "start": "2026-03-10T06:30",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2026-03-10T08:00",
+      "location": "Cove landing"
+    },
+    {
+      "id": "e7",
+      "title": "Phone call with Gus Harlan",
+      "start": "2026-03-14T20:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2026-03-14T20:15",
+      "location": "Workshop",
+      "note": "Settle timber price"
+    },
+    {
+      "id": "e8",
+      "title": "Launch boat for Ian",
+      "start": "2026-03-15T06:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2026-03-15T07:30",
+      "location": "Ferry landing",
+      "note": "Ian's boat"
+    },
+    {
+      "id": "e9",
+      "title": "Mom's medicine runs out",
+      "start": "2026-03-29",
+      "allDay": true,
+      "color": "#8A6D4B",
+      "location": "The Pruitt house",
+      "note": "Box of 28 pills lasts until today"
+    },
+    {
+      "id": "e10",
+      "title": "Harbor trades fair",
+      "start": "2026-03-22T08:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2026-03-22T11:00",
+      "location": "Cove landing"
+    },
+    {
+      "id": "e11",
+      "title": "Check the timber yard",
+      "start": "2026-03-14T07:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2026-03-14T07:15",
+      "location": "Timber yard"
+    },
+    {
+      "id": "e12",
+      "title": "Grandson Theo's birthday",
+      "start": "2026-04-09",
+      "allDay": true,
+      "color": "#8A6D4B",
+      "location": "The Pruitt house",
+      "note": "Theo turns 8"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r6",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-09T07:40",
+      "durationSec": 15,
+      "audioFile": "r6.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Mom",
+          "text": "Walt, it's me."
+        },
+        {
+          "t": 2.0,
+          "speaker": "Mom",
+          "text": "My pills are almost gone."
+        },
+        {
+          "t": 3.7,
+          "speaker": "Mom",
+          "text": "Remember to buy more for me."
+        },
+        {
+          "t": 5.3,
+          "speaker": "Mom",
+          "text": "Tonight's chowder has fresh fish."
+        },
+        {
+          "t": 7.2,
+          "speaker": "Mom",
+          "text": "Come home early for dinner, okay?"
+        },
+        {
+          "t": 8.8,
+          "speaker": "Mom",
+          "text": "I put your father's ruler in the drawer."
+        },
+        {
+          "t": 10.9,
+          "speaker": "Mom",
+          "text": "Tomorrow our Hannah will come by the house."
+        },
+        {
+          "t": 12.4,
+          "speaker": "Mom",
+          "text": "Remember to bring a warm jacket."
+        }
+      ],
+      "caller": "Mom"
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-10T16:05",
+      "durationSec": 24,
+      "audioFile": "r4.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Ian Maddox",
+          "text": "Mr. Pruitt, it's Ian."
+        },
+        {
+          "t": 3.0,
+          "speaker": "Ian Maddox",
+          "text": "I confirm the boat launches on the morning of the fifteenth."
+        },
+        {
+          "t": 6.3,
+          "speaker": "Ian Maddox",
+          "text": "I transferred more money, Mr. Pruitt."
+        },
+        {
+          "t": 8.9,
+          "speaker": "Ian Maddox",
+          "text": "I'll pay the rest at the launch."
+        },
+        {
+          "t": 11.7,
+          "speaker": "Ian Maddox",
+          "text": "My pier opens at six in the morning."
+        },
+        {
+          "t": 15.1,
+          "speaker": "Ian Maddox",
+          "text": "Please deliver the boat early for me."
+        },
+        {
+          "t": 17.7,
+          "speaker": "Ian Maddox",
+          "text": "My customers ask about new boats a lot."
+        },
+        {
+          "t": 20.5,
+          "speaker": "Ian Maddox",
+          "text": "Thank you so much, Mr. Pruitt."
+        }
+      ],
+      "caller": "Ian Maddox"
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-13T20:15",
+      "durationSec": 15,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Cole Brennan",
+          "text": "Mr. Pruitt, it's Cole."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Cole Brennan",
+          "text": "I'd like to ask for a $400 advance on my salary."
+        },
+        {
+          "t": 4.0,
+          "speaker": "Cole Brennan",
+          "text": "I really need it urgently, Mr. Pruitt."
+        },
+        {
+          "t": 5.4,
+          "speaker": "Cole Brennan",
+          "text": "I've asked several times and haven't gotten it."
+        },
+        {
+          "t": 7.4,
+          "speaker": "Cole Brennan",
+          "text": "Please look at it for me this time."
+        },
+        {
+          "t": 8.8,
+          "speaker": "Cole Brennan",
+          "text": "Tomorrow I'll go to work early as usual."
+        },
+        {
+          "t": 10.6,
+          "speaker": "Cole Brennan",
+          "text": "I've finished stacking the outer yard, Mr. Pruitt."
+        },
+        {
+          "t": 12.2,
+          "speaker": "Cole Brennan",
+          "text": "Please call me back, Mr. Pruitt."
+        }
+      ],
+      "caller": "Cole Brennan"
+    },
+    {
+      "id": "r1",
+      "kind": "memo",
+      "recordedAt": "2026-03-14T21:30",
+      "durationSec": 15,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.3,
+          "speaker": "Walter Pruitt",
+          "text": "Outer yard check finished at seven p.m."
+        },
+        {
+          "t": 2.3,
+          "speaker": "Walter Pruitt",
+          "text": "Dad's ruler is kept separately on the workbench."
+        },
+        {
+          "t": 4.4,
+          "speaker": "Walter Pruitt",
+          "text": "Launch the boat for Ian at six tomorrow."
+        },
+        {
+          "t": 6.6,
+          "speaker": "Walter Pruitt",
+          "text": "The tow rope has been checked."
+        },
+        {
+          "t": 8.3,
+          "speaker": "Walter Pruitt",
+          "text": "Check the inner yard tomorrow morning."
+        },
+        {
+          "t": 10.0,
+          "speaker": "Walter Pruitt",
+          "text": "Buy more medicine for Mom tomorrow."
+        },
+        {
+          "t": 12.2,
+          "speaker": "Walter Pruitt",
+          "text": "Remember to lock the timber yard gate before going home."
+        }
+      ],
+      "title": "Yard tasks on the evening of March 14"
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-14T21:52",
+      "durationSec": 16,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Ben Archer",
+          "text": "Walt, it's Ben."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Ben Archer",
+          "text": "I locked the side gate at nine fifty p.m."
+        },
+        {
+          "t": 4.4,
+          "speaker": "Ben Archer",
+          "text": "I called but you didn't pick up."
+        },
+        {
+          "t": 6.1,
+          "speaker": "Ben Archer",
+          "text": "I'm heading home first, I'll come by early tomorrow."
+        },
+        {
+          "t": 7.8,
+          "speaker": "Ben Archer",
+          "text": "I left the cart in the yard."
+        },
+        {
+          "t": 9.4,
+          "speaker": "Ben Archer",
+          "text": "The workshop is pitch dark, I don't see anyone."
+        },
+        {
+          "t": 11.3,
+          "speaker": "Ben Archer",
+          "text": "Tomorrow I'll come to the yard at five."
+        },
+        {
+          "t": 13.0,
+          "speaker": "Ben Archer",
+          "text": "If you hear this, call me back."
+        }
+      ],
+      "caller": "Ben Archer"
+    },
+    {
+      "id": "r5",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-17T09:30",
+      "durationSec": 15,
+      "audioFile": "r5.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Phil Garrity",
+          "text": "Mr. Pruitt, it's Phil."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Phil Garrity",
+          "text": "Cole offered me a few boards of premium timber."
+        },
+        {
+          "t": 3.8,
+          "speaker": "Phil Garrity",
+          "text": "Cole arranged to deliver at the ferry landing tomorrow night."
+        },
+        {
+          "t": 5.9,
+          "speaker": "Phil Garrity",
+          "text": "I'm calling to double-check."
+        },
+        {
+          "t": 7.3,
+          "speaker": "Phil Garrity",
+          "text": "I'm buying timber to repair a boat."
+        },
+        {
+          "t": 9.0,
+          "speaker": "Phil Garrity",
+          "text": "Cole's price is cheaper than the yard's price."
+        },
+        {
+          "t": 11.0,
+          "speaker": "Phil Garrity",
+          "text": "It seemed strange to me, so I'm calling to ask you."
+        },
+        {
+          "t": 12.9,
+          "speaker": "Phil Garrity",
+          "text": "Please call me back, Mr. Pruitt."
+        }
+      ],
+      "caller": "Phil Garrity",
+      "availableAfterQuestion": 10
+    }
+  ],
+  "files": {
+    "passcode": "1809",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "Timber yard log March 14.pdf",
+        "type": "pdf",
+        "date": "2026-03-14",
+        "size": "84 KB",
+        "textBody": "TIMBER YARD LOG — MARCH 14, 2026\n21:55  TC-01  in\n23:05  TC-03  out\n23:40  TC-03  in",
+        "description": "A log of the carts' in and out times on March 14."
+      },
+      {
+        "id": "d2",
+        "name": "Timber receipt March 8.pdf",
+        "type": "pdf",
+        "date": "2026-03-08",
+        "size": "96 KB",
+        "textBody": "TIMBER DELIVERY RECEIPT\nDelivery date: March 8, 2026\nTimber batch: LB-12\nNumber of boards: 86\nTotal: $20,640\nDeliverer: Gus Harlan\nReceiver: Walter Pruitt",
+        "description": "Timber delivery receipt from March 8."
+      },
+      {
+        "id": "d3",
+        "name": "Boat building contract.pdf",
+        "type": "pdf",
+        "date": "2026-03-06",
+        "size": "120 KB",
+        "textBody": "BOAT BUILDING CONTRACT\nBuilder: Walter Pruitt\nOrderer: Ian Maddox\nBoat price: $36,000\nLaunch date: March 15, 2026",
+        "description": "Boat building contract for Ian."
+      },
+      {
+        "id": "d4",
+        "name": "Timber price list.txt",
+        "type": "text",
+        "date": "2026-03-12",
+        "size": "12 KB",
+        "textBody": "MARCH TIMBER PRICE LIST\nPremium timber: $240 per board\nRegular timber: $90 per board\nPrices unchanged until the end of March.",
+        "description": "The yard's March timber price list."
+      },
+      {
+        "id": "d5",
+        "name": "Board measurement log.txt",
+        "type": "text",
+        "date": "2026-03-10",
+        "size": "9 KB",
+        "textBody": "BOARD MEASUREMENT LOG\nLong boards: 4 meters\nShort boards: 2 meters\nRemeasure before assembling the frame.",
+        "description": "The yard's log of board sizes."
+      }
+    ]
+  },
+  "suspects": [
+    {
+      "id": "cole",
+      "name": "Cole Brennan",
+      "role": "Apprentice",
+      "color": "#7BC95A",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "ian",
+      "name": "Ian Maddox",
+      "role": "Boat customer",
+      "color": "#C95A7B",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "ben",
+      "name": "Ben Archer",
+      "role": "Master carpenter",
+      "color": "#B45AC9",
+      "symbol": "hammer.fill"
+    },
+    {
+      "id": "gus",
+      "name": "Gus Harlan",
+      "role": "Timber supplier",
+      "color": "#C9A65A",
+      "symbol": "bag.fill"
+    }
+  ],
+  "culpritId": "cole",
+  "ending": {
+    "truth": [
+      "On March 8, the yard received 86 boards of batch LB-12, recorded in the receipt in the Files app and in the supplier's email. Over the following days, Cole sold premium timber on the side, off the books, and mixed regular timber into the piles.",
+      "On the evening of March 14, my father photographed the bow and noted a count of 71 boards in the outer yard, 15 short of the 86 delivered. Dad went to his brother's house across the cove and left his phone in the yard office.",
+      "On the night of March 14, the timber yard log shows cart TC-03 going out to the yard at 23:05 and coming in at 23:40. The timber yard camera shows a person in a blue baseball cap with a white anchor carrying a board out at timestamp 23:12, and the tool table photo shows the TC-03 tag next to that cap.",
+      "Ian left the yard early; the photo from the ferryman shows the ferry landing clock at 21:20. Ian transferred the full $16,000 in advance payments, Ben locked the side gate at 21:50, and the timber yard log shows cart TC-01 coming in at 21:55.",
+      "The cart assignment board lists cart TC-03 next to Cole Brennan, and Phil's voicemail shows Cole offered premium timber off the books, arranging delivery at the ferry landing. Dad returned home safely on the morning of March 20.",
+      "Thank you for reading this entire phone. Grandpa's wooden ruler — this morning Dad put it back in the drawer."
+    ],
+    "wrongVerdictNote": "Wrong person. Compare the timber yard log with the cart assignment board, and compare the time on the clock in the ferryman's photo with the time the cart went out to the yard."
+  }
+}

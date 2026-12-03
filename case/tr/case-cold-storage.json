@@ -1,0 +1,2086 @@
+{
+  "id": "cold-storage",
+  "title": "Sezon Sonunda Soğuk Hava Deposu",
+  "language": "tr",
+  "voices": {
+    "Ben Ortiz": {
+      "gender": "male"
+    },
+    "Daniel Hale": {
+      "gender": "male"
+    },
+    "Frank Moretti": {
+      "gender": "male"
+    },
+    "Holly Nakamura": {
+      "gender": "female"
+    },
+    "Megan": {
+      "gender": "female"
+    },
+    "Annem": {
+      "gender": "female"
+    }
+  },
+  "narrator": {
+    "name": "Claire Whitmore",
+    "role": "Sigorta araştırmacısı",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "title",
+      "text": "On altı ay sonra",
+      "subtitle": "B Odası karides partisi dosyası yeniden açılıyor"
+    },
+    {
+      "type": "document",
+      "title": "Hasar değerlendirme bulguları",
+      "kind": "report",
+      "imageFile": "intro_findings.jpg",
+      "body": "CALDER MUTUAL SİGORTA – KARGO DEĞERLENDİRME BİRİMİ\nHASAR DEĞERLENDİRME BULGULARI\nTarih: 6 Haziran 2025\n\nSigortalı: Northpoint Seafood Company.\nMal: B soğuk odasında depolanan, 13 Kasım 2024'te sevk edilen dondurulmuş karides partisi.\n\nOlay: 15 Kasım 2024'te alıcı partiyi teslim almayı reddetti. 12 Kasım 2024 akşam vardiyasına ait sıcaklık kaydı, saat 23:00'te -18,2 °C göstermektedir.\n\nGörevli kişi: 12 Kasım 2024 akşam vardiyasında tek başına görev yapan depo sorumlusu Bay Hale.\n\nBulgular: 12 Kasım 2024 akşam vardiyasında görevli kişi depolama sıcaklığını koruyamadığı için depo ısınmıştır. Kusur görevli kişiye aittir.\n\nDosyaya eklenen belgeler: akşam vardiyası sıcaklık kaydı; alıcının ret yazısı; Bay Hale'in telefon yedeği (2 Aralık 2024'te el konuldu, içeriği çıkarılmadı). Dosya kapatılırken telefon ilgili tarafa iade edildi.",
+      "stamp": "DOSYA KAPANDI"
+    },
+    {
+      "type": "text",
+      "text": "Bu bulgu Bay Hale'e işini kaybettirdi. Ben Claire Whitmore, Calder Mutual Insurance'ta araştırmacıyım ve bu sabah dosyayı yeniden açmakla görevlendirildim."
+    },
+    {
+      "type": "text",
+      "text": "Bulgularda açıkça yazıyor: Bay Hale'in telefon yedeği hiç incelenmemiş. Ben sadece göz gezdirdim ve o akşamki sıcaklık ekranı fotoğrafı şimdiden kayıtla uyuşmuyor."
+    },
+    {
+      "type": "text",
+      "text": "Polis yeni kanıt olmadan bu davayı yeniden açmaz. Bana teselli değil, gerçek lazım."
+    },
+    {
+      "type": "text",
+      "text": "Ben depo ofisindeki kâğıt dosyaları karşılaştırıyorum. Lütfen telefondaki verileri çıkar, her seferinde tek soru."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Hangi sırayla çıkarayım?",
+          "replies": [
+            "12 Kasım 2024 akşam vardiyasının zaman çizelgesine göre. Bir soru, bir bilgi, telefonda göründüğü haliyle okunacak."
+          ]
+        },
+        {
+          "text": "Tamam, her seferinde tek soru sor.",
+          "replies": [
+            "12 Kasım 2024 akşam vardiyasının zaman çizelgesine göre soracağım. Bir soru, bir bilgi, telefonda göründüğü haliyle okunacak."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Bay Hale'in botlarının burnu yırtıktı, kablo bağıyla yamanmıştı. O akşam bütün vardiya boyunca aynı botları giydi."
+    },
+    {
+      "type": "text",
+      "text": "İlk görev küçük: Fotoğraflar uygulamasını aç ve 12 Kasım 2024 akşamı çekilen sıcaklık ekranı fotoğrafına bak."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "Telefonda Fotoğraflar uygulaması açık. 12 Kasım 2024 akşamına ait sıcaklık ekranı fotoğrafı telefondaki en son fotoğraf.",
+      "prompt": "O fotoğraftaki sıcaklık ekranı ne gösteriyor?",
+      "accepted": [
+        "-22,5",
+        "-22.5",
+        "-22,5°C",
+        "-22,5 C",
+        "-22,5 derece",
+        "-22,5 santigrat derece",
+        "eksi 22,5",
+        "eksi 22,5 derece",
+        "sıfırın 22,5 altı",
+        "eksi yirmi iki buçuk",
+        "-22.5°C",
+        "-22.5 C",
+        "-22.5 degrees",
+        "-22.5 degrees C",
+        "-22.5 celsius",
+        "-22.5 degrees celsius",
+        "minus 22.5",
+        "minus 22.5 degrees",
+        "22.5 below zero",
+        "22.5 degrees below zero",
+        "minus 22 point 5",
+        "minus twenty-two point five"
+      ],
+      "nearMisses": [
+        {
+          "answer": "-18.2",
+          "reply": "Bu sayı fotoğraftaki ekranda yok. Ekranın ortasındaki büyük sayıya bak."
+        },
+        {
+          "answer": "-22.4",
+          "reply": "Yaklaştın. Ekrandaki ondalık basamağı yeniden oku."
+        }
+      ],
+      "correctReply": "Doğru, fotoğraftaki ekran -22,5 derece gösteriyor. Bu sayı depo kayıtlarını kimin değiştirdiğini söylemiyor.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Fotoğraflar uygulamasına, 12 Kasım 2024 akşamına ait sıcaklık ekranı fotoğrafına bak.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Sıcaklık ekranı fotoğrafını aç ve karenin ortasını yakınlaştır.",
+          "appId": "photos",
+          "itemId": "p01"
+        },
+        {
+          "level": 3,
+          "text": "Ekranın ortasındaki büyük sayının ondalık basamağı 5.",
+          "appId": "photos",
+          "itemId": "p01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Ekrandaki sıcaklığı öğrendik. Bay Hale'in notunda B Odası'ndaki bir partiden söz ediliyor.",
+      "prompt": "B Odası'ndaki parti hangi kodla etiketlenmiş?",
+      "accepted": [
+        "TS-2409",
+        "TS2409",
+        "ts 2409",
+        "kod TS-2409",
+        "parti TS-2409",
+        "code TS-2409",
+        "lot TS-2409"
+      ],
+      "nearMisses": [
+        {
+          "answer": "TS-2403",
+          "reply": "O, A Odası'ndaki parti. B Odası'ndaki partiyi bul."
+        }
+      ],
+      "correctReply": "Doğru, B Odası'ndaki parti TS-2409 ile etiketli. Bu kod geriye kaç koli kaldığını söylemiyor.",
+      "unlocks": {
+        "apps": [
+          "calendar"
+        ],
+        "items": [
+          {
+            "id": "photos.p03",
+            "label": "Palet etiketi fotoğrafı"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Koli sayımıyla ilgili notları oku.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "12 Kasım tarihli koli sayım notunu aç.",
+          "appId": "notes",
+          "itemId": "n2"
+        },
+        {
+          "level": 3,
+          "text": "Kod TS ile başlıyor ve B Odası satırında.",
+          "appId": "notes",
+          "itemId": "n2"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "mediaOnly": true,
+      "context": "Takvimde partinin 13 Kasım'da alıcıya sevk edildiği görünüyor. Fotoğraflar uygulamasında yeni bir palet etiketi fotoğrafı belirdi.",
+      "prompt": "Fotoğraftaki ön palet etiketinde hangi parti kodu basılı?",
+      "accepted": [
+        "TS-2311",
+        "TS2311",
+        "ts 2311",
+        "kod TS-2311",
+        "parti TS-2311",
+        "code TS-2311",
+        "lot TS-2311"
+      ],
+      "nearMisses": [
+        {
+          "answer": "TS-2409",
+          "reply": "O, arkadaki paletin etiketi. Öndeki paletin etiketini oku."
+        }
+      ],
+      "correctReply": "Doğru, ön palet etiketinde TS-2311 basılı. Bu kod etiketi kimin yapıştırdığını söylemiyor.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Fotoğraflar uygulamasında depodaki iki paletin fotoğrafına bak.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Palet etiketi fotoğrafını aç ve ön paleti yakınlaştır.",
+          "appId": "photos",
+          "itemId": "p03"
+        },
+        {
+          "level": 3,
+          "text": "Ön etiketteki kod TS-23 ile başlıyor.",
+          "appId": "photos",
+          "itemId": "p03"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "Ön palet etiketindeki parti kodunu öğrendik. Banka hesap özetinde Bay Hale'in Kasım maaşı ve gece vardiyası ödeneği görünüyor.",
+      "prompt": "Kasım maaşı ile gece vardiyası ödeneği toplam kaç ediyor?",
+      "accepted": [
+        "3800",
+        "3.800",
+        "$3,800",
+        "$3800",
+        "$3.800",
+        "3,8k",
+        "3800 dolar",
+        "3800 usd",
+        "üç bin sekiz yüz",
+        "3,800",
+        "3.8k",
+        "3800 dollars",
+        "thirty-eight hundred",
+        "three thousand eight hundred"
+      ],
+      "nearMisses": [
+        {
+          "answer": "3200",
+          "reply": "Bu maaş. Gece vardiyası ödeneğini de ekle."
+        },
+        {
+          "answer": "600",
+          "reply": "Bu gece vardiyası ödeneği. Maaşı da ekle."
+        }
+      ],
+      "correctReply": "Doğru, maaş ve ödenek toplam 3.800 $ ediyor. Bu tutar etiketi kimin yeniden yapıştırdığını söylemiyor.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Banka hesap özetine bak ve şirketten gelen yatırmaları ara.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "Gece vardiyası ödeneği 6 Kasım tarihli işlemde.",
+          "appId": "bank",
+          "itemId": "t-allowance"
+        },
+        {
+          "level": 3,
+          "text": "3.200 $ ile 600 $'ı topla.",
+          "appId": "bank",
+          "itemId": "t-allowance"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "Maaş ve ödenek toplandı. Sesli Notlar'da Bay Moretti'nin 12 Kasım akşamından bir sesli mesajı var.",
+      "prompt": "Bay Moretti depo kapısı alarmının saat kaçta çaldığını söylüyor?",
+      "accepted": [
+        "21:40",
+        "2140",
+        "21.40",
+        "9:40",
+        "9:40 pm",
+        "akşam 9:40",
+        "dokuz kırk",
+        "akşam dokuz kırk",
+        "ona yirmi var",
+        "akşam ona yirmi var",
+        "940 pm",
+        "940",
+        "9:40pm",
+        "9.40 pm",
+        "nine forty",
+        "nine forty pm",
+        "nine forty in the evening",
+        "9:40 in the evening",
+        "twenty to ten",
+        "twenty to ten pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "21:46",
+          "reply": "Bu, sesli mesajın kaydedildiği saat. Bay Moretti'nin alarmın çaldığını söylediği saati dinle."
+        }
+      ],
+      "correctReply": "Doğru, Bay Moretti depo kapısı alarmının 21:40'ta çaldığını söylüyor. Bu saat depoda kimin olduğunu söylemiyor.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Sesli Notlar'daki sesli mesajları dinle.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Bay Moretti'nin 12 Kasım akşamı bıraktığı sesli mesajı aç.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "Alarmın çaldığı saat, sesli mesajın ikinci cümlesinde söyleniyor.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "Depo kapısı alarmının çaldığı saati öğrendik. Tedarikçinin e-postasında teslim edilen TS-2409 partisi koli sayısı, Bay Hale'in notunda ise B Odası'nda sayılan koli sayısı var.",
+      "prompt": "B Odası'ndan kaç koli eksik?",
+      "accepted": [
+        "54",
+        "54 koli",
+        "elli dört",
+        "elli dört koli",
+        "54 cartons",
+        "fifty-four",
+        "fifty-four cartons"
+      ],
+      "nearMisses": [
+        {
+          "answer": "1186",
+          "reply": "Bu sayılan miktar. Bunu teslim edilen miktardan çıkar."
+        },
+        {
+          "answer": "1240",
+          "reply": "Bu teslim edilen miktar. Sayılan miktarı bundan çıkar."
+        }
+      ],
+      "correctReply": "Doğru, B Odası'nda 54 koli eksik var. Bu açık kolileri kimin aldığını söylemiyor.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Tedarikçinin e-postasını ve koli sayım notunu oku.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Tedarikçinin e-postasında teslim edilen koli sayısı var. Koli sayım notunda sayılan miktar yazıyor.",
+          "appId": "mail",
+          "itemId": "m1"
+        },
+        {
+          "level": 3,
+          "text": "1240'tan 1186'yı çıkar.",
+          "appId": "mail",
+          "itemId": "m1"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "Eksik koli sayısını öğrendik. Dosyalar uygulaması açık ve parolası, telefonda zaten bulunan iki parçadan oluşuyor.",
+      "prompt": "Sıcaklık kaydında hangi cihaz kodu yazıyor?",
+      "accepted": [
+        "NL-07",
+        "NL07",
+        "nl 07",
+        "cihaz NL-07",
+        "device NL-07"
+      ],
+      "nearMisses": [
+        {
+          "answer": "NL-09",
+          "reply": "Bu yedek cihaz. Kayıttaki ölçümleri yapan cihazı bul."
+        }
+      ],
+      "correctReply": "Doğru, sıcaklık kaydında cihaz kodu NL-07 yazıyor. Bu kod cihazın kime ait olduğunu söylemiyor.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p12",
+            "label": "Muayene masası fotoğrafı"
+          },
+          {
+            "id": "mail.m4",
+            "label": "Eğitim katılım listesi e-postası"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Dosyalar uygulamasını aç. Parola, Bay Hale'in eşinin mesajındaki kapı numarası ile Takvim'deki anma gününden oluşuyor.",
+          "appId": "files"
+        },
+        {
+          "level": 2,
+          "text": "Dosyalar uygulamasında B Odası sıcaklık kaydını aç.",
+          "appId": "files",
+          "itemId": "d1"
+        },
+        {
+          "level": 3,
+          "text": "Cihaz kodu kaydın ilk satırında, NL-0 ile başlıyor.",
+          "appId": "files",
+          "itemId": "d1"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "Sıcaklığı kaydeden cihazın kodunu buldun. Muayene masası fotoğrafı Fotoğraflar uygulamasında yeni belirdi.",
+      "prompt": "Fotoğrafta etiket yazıcısının hemen sağındaki nesne nedir?",
+      "accepted": [
+        "kaşe",
+        "bir kaşe",
+        "kırmızı kaşe",
+        "mühür",
+        "damga",
+        "muayene kaşesi",
+        "muayene mührü",
+        "lastik damga",
+        "a stamp",
+        "stamp",
+        "a red stamp",
+        "red stamp",
+        "an inspection stamp"
+      ],
+      "nearMisses": [
+        {
+          "answer": "etiket rulosu",
+          "reply": "Etiket rulosu daha sağda. Etiket yazıcısının hemen sağındaki nesneye bak."
+        },
+        {
+          "answer": "defter",
+          "reply": "Defter fotoğrafın altında. Etiket yazıcısının hemen sağındaki nesneye bak."
+        },
+        {
+          "answer": "kalem",
+          "reply": "Kalem fotoğrafın altında. Etiket yazıcısının hemen sağındaki nesneye bak."
+        }
+      ],
+      "correctReply": "Doğru, etiket yazıcısının hemen sağındaki nesne bir kaşe. Bu nesne onu kimin kullandığını söylemiyor.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-kyle",
+            "label": "Sevk görevlisinin mesajları"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Fotoğraflar uygulamasına, muayene masası fotoğrafına bak.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Muayene masası fotoğrafını aç ve etiket yazıcısını bul.",
+          "appId": "photos",
+          "itemId": "p12"
+        },
+        {
+          "level": 3,
+          "text": "Aradığın nesnenin ahşap bir sapı var ve etiket yazıcısının hemen yanında duruyor.",
+          "appId": "photos",
+          "itemId": "p12"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "mediaOnly": true,
+      "context": "Etiket yazıcısının yanındaki nesneyi buldun. Sevk görevlisinin konuşması belirdi, ekinde bir fotoğraf var.",
+      "prompt": "Sevk görevlisinin gönderdiği fotoğraftaki saat kaçı gösteriyor?",
+      "accepted": [
+        "22:45",
+        "2245",
+        "10:45",
+        "1045",
+        "22.45",
+        "10.45",
+        "akşam 10:45",
+        "gece 10:45",
+        "onu çeyrek geçe değil on bire çeyrek var",
+        "11'e çeyrek var",
+        "on bire çeyrek var",
+        "10:45 pm",
+        "1045 pm",
+        "10:45pm",
+        "10.45 pm",
+        "quarter to eleven",
+        "a quarter to eleven",
+        "quarter to eleven pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "22:47",
+          "reply": "Bu mesajın gönderildiği saat. Fotoğraftaki saate bak."
+        },
+        {
+          "answer": "21:40",
+          "reply": "Bu depo kapısı alarmının saati. Sevk görevlisinin gönderdiği fotoğraftaki saate bak."
+        }
+      ],
+      "correctReply": "Doğru, sevk görevlisinin fotoğrafındaki saat 22:45'i gösteriyor. Bu saat depoda kimin olduğunu söylemiyor.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Depo kamerası videosu"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Mesajlar'daki sevk görevlisinin konuşmasını oku.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Sevk görevlisinin konuşmasındaki ekli fotoğrafı aç.",
+          "appId": "messages",
+          "itemId": "c-kyle"
+        },
+        {
+          "level": 3,
+          "text": "Yelkovan tam 9'u gösteriyor, akrep 11'e yakın.",
+          "appId": "messages",
+          "itemId": "c-kyle"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "mediaOnly": true,
+      "context": "Sevk görevlisinin fotoğrafındaki saati buldun. Depo kamerası videosu Fotoğraflar uygulamasında yeni belirdi.",
+      "prompt": "Videoda ilk kişi hangi zaman damgasında görünüyor?",
+      "accepted": [
+        "22:51",
+        "2251",
+        "10:51",
+        "1051",
+        "22:51:02",
+        "10:51:02",
+        "22.51",
+        "10.51",
+        "akşam 10:51",
+        "gece 10:51",
+        "on bir'e dokuz var",
+        "10:51 pm",
+        "1051 pm",
+        "10:51pm",
+        "10:51:02 pm",
+        "ten fifty-one",
+        "ten fifty one pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "22:50",
+          "reply": "Kaydın başladığı dakika bu. Kareye biri girene kadar izlemeye devam et."
+        },
+        {
+          "answer": "22:45",
+          "reply": "Bu gişe istasyonundaki saatin zamanı. Videodaki zaman damgasına bak."
+        }
+      ],
+      "correctReply": "Doğru, ilk kişi 22:51 zaman damgasında görünüyor. Bu saat o kişinin kim olduğunu söylemiyor.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "voiceMemos.r5",
+            "label": "Yeni sesli mesaj"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Fotoğraflar uygulamasındaki depo kamerası videosuna bak.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Depo kamerası videosunu aç ve klibin sonuna kadar izle.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "Kişi klibin beşinci saniyesinde görünüyor.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "Kişinin videoda göründüğü saati buldun. Sesli Notlar'da yeni bir sesli mesaj belirdi.",
+      "prompt": "Yeni sesli mesajda bir teslimat için buluşma yeri geçiyor. Neresi?",
+      "accepted": [
+        "balık hali",
+        "balık pazarı",
+        "9. iskele balık hali",
+        "9. iskele balık pazarı",
+        "iskele 9",
+        "9. iskele",
+        "dokuzuncu iskele",
+        "Pier 9",
+        "fish market",
+        "the fish market",
+        "at the fish market",
+        "pier 9 fish market",
+        "the pier 9 fish market",
+        "pier nine",
+        "pier nine fish market"
+      ],
+      "nearMisses": [
+        {
+          "answer": "soğuk hava deposu",
+          "reply": "Soğuk hava deposu başka bir yer. Sesli mesajdaki teslimat buluşma yerini tekrar dinle."
+        }
+      ],
+      "correctReply": "Doğru, sesli mesajda teslimat buluşma yeri olarak 9. iskele balık hali geçiyor. Bu yer NL-07 cihazının kime ait olduğunu söylemiyor.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p15",
+            "label": "Görev panosu fotoğrafı"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Sesli Notlar'daki yeni sesli mesajı dinle.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Ben Ortiz'in sesli mesajını aç.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        },
+        {
+          "level": 3,
+          "text": "Teslimat buluşma yeri sesli mesajın üçüncü cümlesinde söyleniyor.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "context": "Teslimat buluşma yerini buldun. Görev panosu fotoğrafı Fotoğraflar uygulamasında yeni belirdi.",
+      "prompt": "Görev panosunda NL-07 cihazı kimin adının yanında yazıyor?",
+      "accepted": [
+        "Gwen",
+        "Gwen Mercer",
+        "Mercer",
+        "Bayan Mercer",
+        "Bayan Gwen Mercer",
+        "Ms Mercer",
+        "Ms. Mercer",
+        "Miss Mercer"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Holly Nakamura",
+          "reply": "Bu NL-05 cihazının satırı. NL-07 cihazının satırını bul."
+        },
+        {
+          "answer": "Daniel Hale",
+          "reply": "Bu NL-03 cihazının satırı. NL-07 cihazının satırını bul."
+        }
+      ],
+      "correctReply": "Doğru, görev panosunda NL-07 cihazı Gwen adının yanında yazıyor. Bu isim telefondaki olgular zincirini tamamlıyor.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Fotoğraflar uygulamasına, cihaz görev panosu fotoğrafına bak.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Görev panosu fotoğrafını aç ve NL-07 cihazının satırını bul.",
+          "appId": "photos",
+          "itemId": "p15"
+        },
+        {
+          "level": 3,
+          "text": "NL-07 cihazının satırı panonun üçüncü sırasında.",
+          "appId": "photos",
+          "itemId": "p15"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Doğru değil. Telefondaki olguları gözden geçir.",
+    "Uyuşmuyor. Az önce açtığın öğeyi yeniden okumayı dene.",
+    "Doğru değil. İhtiyacın olan bilgi hâlâ telefonda.",
+    "Uyuşmuyor. Telefondaki saatleri ve sayıları bir daha kontrol et."
+  ],
+  "finalePrompt": "Telefonda yeterince olgu var. Bu olgulara göre partiyi yeniden etiketleyen kim?",
+  "phone": {
+    "ownerName": "Daniel Hale",
+    "clock": "09:05",
+    "today": "2026-03-16",
+    "wallpaperColor": "#2E4A63",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#4A6B8A",
+        "symbol": "snowflake",
+        "caption": "B soğuk odası",
+        "imageFile": "p02.jpg"
+      },
+      "calendar": {
+        "year": 2024,
+        "month": 11,
+        "markedDays": [
+          9,
+          12,
+          13
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Mesajlar",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "Henüz mesaj yok",
+        "placeholderCaption": "Daniel'in mesajları",
+        "badgeCount": 2
+      },
+      {
+        "id": "photos",
+        "name": "Fotoğraflar",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "Henüz fotoğraf yok",
+        "placeholderCaption": "Telefondaki fotoğraflar",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notlar",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "Henüz not yok",
+        "placeholderCaption": "Daniel'in notları",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Sesli Notlar",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "Henüz kayıt yok",
+        "placeholderCaption": "Kayıtlar ve sesli mesajlar",
+        "badgeCount": 0
+      },
+      {
+        "id": "bank",
+        "name": "Banka",
+        "symbol": "building.columns.fill",
+        "color": "#007AFF",
+        "unlockedAtStart": false,
+        "emptyMessage": "Henüz işlem yok",
+        "placeholderCaption": "Daniel'in hesap özeti",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "Mail",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "Henüz e-posta yok",
+        "placeholderCaption": "Daniel'in e-postası",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "Takvim",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": false,
+        "emptyMessage": "Henüz etkinlik yok",
+        "placeholderCaption": "Daniel'in takvimi",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "Dosyalar",
+        "symbol": "folder.fill",
+        "color": "#8E8E93",
+        "unlockedAtStart": false,
+        "emptyMessage": "Henüz dosya yok",
+        "placeholderCaption": "Parolayla korunan dosyalar",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-megan",
+      "name": "Megan (eşi)",
+      "color": "#C97B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2024-11-06T07:12",
+          "text": "Hayatım, annemin evi Wharf Lane 45 numarada. Bu hafta sonu ona uğrayalım."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-06T07:20",
+          "text": "Olur. Bu hafta boyunca akşam vardiyasındayım."
+        },
+        {
+          "from": "them",
+          "time": "2024-11-12T18:02",
+          "text": "Babamın ilacından 10 hap kaldı. Daha almayı unutma."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-12T18:09",
+          "text": "Evet, yarın alırım. Babam günde 2 hap alıyor."
+        }
+      ]
+    },
+    {
+      "id": "c-mom",
+      "name": "Annem",
+      "color": "#A65AC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2024-11-09T08:00",
+          "text": "Daniel, bugün dedenin anma günü. Eve erken gelebilir misin?"
+        },
+        {
+          "from": "me",
+          "time": "2024-11-09T08:10",
+          "text": "Vardiyamdan önce evde olurum anne, merak etme."
+        }
+      ]
+    },
+    {
+      "id": "c-gwen",
+      "name": "Gwen Mercer",
+      "color": "#5AC98A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2024-11-11T09:15",
+          "text": "Daniel, yarın B odasının sıcaklığını akşam 9:00'da kontrol edeceğim."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-11T09:22",
+          "text": "Tamam. Sıcaklık kaydını masanın üstüne bırakırım."
+        },
+        {
+          "from": "them",
+          "time": "2024-11-12T19:00",
+          "text": "Bu akşam biraz daha erken kontrol edeceğim. Sen her zamanki gibi çalışmaya devam et."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-12T19:06",
+          "text": "Tamam. İşin bitince lütfen kayda sen yaz."
+        }
+      ]
+    },
+    {
+      "id": "c-curtis",
+      "name": "Curtis",
+      "color": "#C95A5A",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2024-11-11T20:14",
+          "text": "Daniel, yarın akşam seferine çıkıyorum. Paletleri benim için erkenden diz lütfen."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-11T20:20",
+          "text": "Erken dizersem depo kapısı uzun süre açık kalıyor. Sen anlaştığımız gibi zamanında gel yeter."
+        },
+        {
+          "from": "them",
+          "time": "2024-11-11T20:25",
+          "text": "Uzun yol sürüyorum, biraz geç kalsam liman kapısında takılırım."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-11T20:31",
+          "text": "Bir kısmını önceden dizerim. Gerisini sen gelince dizerim."
+        }
+      ]
+    },
+    {
+      "id": "c-frank",
+      "name": "Frank Moretti",
+      "color": "#5A7BC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2024-11-12T17:40",
+          "text": "Daniel, bu akşam eğitime gidiyorum. Akşam vardiyasında yalnız olacaksın."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-12T17:47",
+          "text": "Evet efendim. Sıcaklığı eksiksiz kaydedeceğim."
+        },
+        {
+          "from": "them",
+          "time": "2024-11-13T07:15",
+          "text": "Bu sabah bir müşteri partiyle ilgili sorun bildirdi. Kayıtları olduğu gibi tut."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-13T07:22",
+          "text": "Tamam. Depodaki her şeye dokunmadan bırakacağım."
+        }
+      ]
+    },
+    {
+      "id": "c-holly",
+      "name": "Holly Nakamura",
+      "color": "#C9B45A",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2024-11-12T16:30",
+          "text": "Daniel, B odasındaki parti için evrak işlerini bitirdim."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-12T16:38",
+          "text": "Tamam. Parti kodunu benim için bir daha kontrol et lütfen."
+        },
+        {
+          "from": "them",
+          "time": "2024-11-12T16:44",
+          "text": "Kontrol ettim. Parti kodu fişle uyuşuyor."
+        }
+      ]
+    },
+    {
+      "id": "c-group",
+      "name": "Northpoint Soğuk Hava Deposu",
+      "color": "#5AC9B4",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2024-11-12T17:35",
+          "text": "Frank: Holly saat 5:30'da (17:30) eve gitti. Daniel bu akşam akşam vardiyasında."
+        },
+        {
+          "from": "them",
+          "time": "2024-11-12T20:05",
+          "text": "Curtis: Depo avlusunda paletleri istifliyorum."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-12T20:12",
+          "text": "Tamam. İşin bitince depo kapısını benim için kapatır mısın?"
+        },
+        {
+          "from": "them",
+          "time": "2024-11-12T20:40",
+          "text": "Curtis: İstifi bitirdim, akşam seferine çıkıyorum."
+        }
+      ]
+    },
+    {
+      "id": "c-kyle",
+      "name": "Kyle (sevk görevlisi)",
+      "color": "#8A5AC9",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2024-11-11T15:40",
+          "text": "Daniel, Curtis'in kamyonu yarın akşam seferini yapacak."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-11T15:47",
+          "text": "Tamam. Curtis'e anlaştığımız gibi zamanında gelmesini söylerim."
+        },
+        {
+          "from": "them",
+          "time": "2024-11-12T22:47",
+          "text": "Curtis'in kamyonu gişeden geçti, fotoğrafını çekip buraya gönderdim. Gişe depodan 40 dakikalık yol.",
+          "imageFile": "chat01.jpg"
+        }
+      ],
+      "availableAfterQuestion": 8
+    }
+  ],
+  "photos": [
+    {
+      "id": "p15",
+      "fileName": "IMG_5101.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2024-11-04T09:00",
+      "location": "Depo ofisi",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Ofiste asılı pano",
+      "description": "Cihaz atama panosunda dört satır var: Daniel Hale NL-03, Holly Nakamura NL-05, Gwen Mercer NL-07, Frank Moretti NL-09.",
+      "availableAfterQuestion": 11
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_5110.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2024-11-08T08:25",
+      "location": "Depo ofisi",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Teslimat evrakları",
+      "description": "Teslimat fişinin tarihi 8 Kasım 2024; teslim eden Gus Ferrell, teslim alan Daniel Hale, mallar eksiksiz teslim alınmış."
+    },
+    {
+      "id": "p17",
+      "fileName": "IMG_5118.HEIC",
+      "imageFile": "p17.jpg",
+      "takenAt": "2024-11-09T06:40",
+      "location": "Liman",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Sabah limanı",
+      "description": "Şafakta rıhtım boyunca bağlanmış balıkçı tekneleri, sakin bir liman."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_5125.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2024-11-09T19:10",
+      "location": "Daniel'in evi",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Akşam yemeği",
+      "description": "Ahşap bir masada aile yemeği: fırında tavuk, patates püresi, taze fasulye, salata ve bir sepet ekmek."
+    },
+    {
+      "id": "p18",
+      "fileName": "IMG_5132.HEIC",
+      "imageFile": "p18.jpg",
+      "takenAt": "2024-11-10T08:00",
+      "location": "Depo ofisi",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Nöbet defteri",
+      "description": "Nöbet defterinde akşam vardiyasının 18:00 ile 06:00 arası olduğu, depo kapısının her saat başı kontrol edildiği, sıcaklığın deftere kaydedildiği ve vardiya devrinin 06:00'da yapıldığı yazıyor."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_5140.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2024-11-10T10:15",
+      "location": "Soğuk hava deposu",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Depodaki koliler",
+      "description": "Soğuk hava deposunda sıralar halinde istiflenmiş beyaz koliler."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_5148.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2024-11-10T17:20",
+      "location": "Depo avlusu",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Depo avlusunda botlar",
+      "description": "Beyaz bir kablo bağıyla yamanmış, yırtık yeşil iş botları."
+    },
+    {
+      "id": "p16",
+      "fileName": "IMG_5155.HEIC",
+      "imageFile": "p16.jpg",
+      "takenAt": "2024-11-11T12:00",
+      "location": "Depo avlusu",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Depo avlusundaki kedi",
+      "description": "Depo avlusunda kolilerin yanında uzanan bir kedi."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_5163.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2024-11-11T14:30",
+      "location": "Depo avlusu",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Depo avlusundaki forklift",
+      "description": "Depo avlusunda bir koliyi kaldıran turuncu bir forklift."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_5170.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2024-11-11T16:00",
+      "location": "B soğuk odası",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Soğuk depodaki paletler",
+      "description": "B soğuk odasında üst üste istiflenmiş üç koli paleti."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_5177.HEIC",
+      "imageFile": "p13.jpg",
+      "takenAt": "2024-11-11T18:20",
+      "location": "Soğuk hava deposu",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Soğuk depodaki karides",
+      "description": "Pembe-turuncu donmuş karideslerin yakın çekimi."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_5184.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2024-11-12T09:10",
+      "location": "B soğuk odası",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Depodaki evaporatör",
+      "description": "Alt tarafında kırağı oluşmuş depo evaporatörü."
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_5191.HEIC",
+      "imageFile": "p11.jpg",
+      "takenAt": "2024-11-12T13:30",
+      "location": "B soğuk odası",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Soğuk hava deposu kapısı",
+      "description": "Sıkıca kapatılmış açık gri bir soğuk hava deposu kapısı."
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_5198.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2024-11-12T15:45",
+      "location": "Soğuk hava deposu",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Transpalet",
+      "description": "Bir koli paletini kaldıran kırmızı manuel transpalet."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_5205.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2024-11-12T17:50",
+      "location": "B soğuk odası",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Depodaki palet",
+      "description": "Soğuk depoda iki koli paleti. Öndeki palet etiketinde TS-2311, arkadaki palet etiketinde TS-2409 yazıyor.",
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_5212.HEIC",
+      "imageFile": "p12.jpg",
+      "takenAt": "2024-11-12T18:20",
+      "location": "Kontrol masası",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Çalışma masası",
+      "description": "Kontrol masasında bir etiket yazıcısı, etiket yazıcısının hemen sağında ahşap saplı bir el damgası, bir etiket rulosu, bir defter ve bir kalem var.",
+      "availableAfterQuestion": 7
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_5219.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2024-11-12T20:30",
+      "location": "Depo avlusu",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Akşam soğuk hava deposu",
+      "description": "Soğuk depo yükleme rampasında akşam: kırmızı bir transpalet ve istiflenmiş koliler, arkada yanan depo ışıkları."
+    },
+    {
+      "id": "p01",
+      "fileName": "IMG_5226.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2024-11-12T22:47",
+      "location": "B soğuk odası",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Soğuk depodaki ekran",
+      "description": "B soğuk odasının sıcaklık ekranı -22,5 °C gösteriyor, altında bir sıra koli var."
+    }
+  ],
+  "videos": [
+    {
+      "id": "v02",
+      "fileName": "VID_2010.MOV",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2024-11-11T15:00",
+      "durationSec": 8,
+      "location": "Depo avlusu",
+      "caption": "Depo avlusu kamerası",
+      "description": "Gündüz depo avlusu kamerası, bir kişinin kamyona koli yüklediğini kaydediyor; zaman damgası 11 Kasım 2024, 15:00."
+    },
+    {
+      "id": "v01",
+      "fileName": "VID_2022.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2024-11-12T22:50",
+      "durationSec": 8,
+      "location": "B soğuk odası",
+      "caption": "Soğuk depo kamerası",
+      "description": "Gece soğuk depo kamerası. İlk karede yalnızca depo kapısı ve koli paletleri görünüyor. Zaman damgası 22:51:02'de beyaz bir bere takmış, yatay çizgili sarı gömlekli bir kişi elinde bir rulo etiketle dışarı çıkıyor.",
+      "availableAfterQuestion": 9
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Hatırlanacaklar",
+      "modifiedAt": "2024-11-03T08:00",
+      "body": "Dosyalar uygulaması şifresi: Annemin ev numarası, ardından dedemin anma günü.\nDepo kapısını her saat kontrol et.\nVardiya devrinde sıcaklığı deftere kaydet."
+    },
+    {
+      "id": "n2",
+      "title": "12 Kasım koli sayımı",
+      "modifiedAt": "2024-11-12T21:58",
+      "body": "B odası: TS-2409 partisi 1186 koli sayıldı.\nA odası: TS-2403 partisi 940 koli sayıldı.\nSayım 21:58'de bitti."
+    },
+    {
+      "id": "n3",
+      "title": "Buz çözme programı",
+      "modifiedAt": "2024-11-05T09:00",
+      "body": "Evaporatör her akşam 21:40'ta buz çözer.\nBuz çözme sırasında depo kapısı alarmı çalar.\nBuz çözmeden sonra nöbet defterine yaz."
+    },
+    {
+      "id": "n4",
+      "title": "Botlar",
+      "modifiedAt": "2024-11-10T17:30",
+      "body": "Botların burnu yırtıldı.\nKablo bağıyla yamadım, bu sezon sonuna kadar idare eder.\nMaaş alınca yeni bot al."
+    },
+    {
+      "id": "n5",
+      "title": "Babamın ilacı",
+      "modifiedAt": "2024-11-03T09:00",
+      "body": "3 Kasım'da 28 haplık bir kutu aldım.\nBabam günde 2 hap alıyor, 4 Kasım'dan başlayarak.\n17 Kasım'a kadar yeter."
+    },
+    {
+      "id": "n6",
+      "title": "Sevkiyat hazırlığı",
+      "modifiedAt": "2024-11-12T17:00",
+      "body": "B odası partisini sevk etmek için şirketin frigorifik kamyonu kullanılıyor.\nYüklemeden önce koli mühürlerini kontrol et.\nYedek bağ getir."
+    },
+    {
+      "id": "n7",
+      "title": "Çalışma programı",
+      "modifiedAt": "2024-11-06T08:00",
+      "body": "Daniel: B odasında akşam vardiyası.\nCurtis: Frigorifik kamyonu sefer usulü kullanacak.\nHolly: Sevkiyat evraklarını hazırlayacak."
+    },
+    {
+      "id": "n8",
+      "title": "Yapılacaklar",
+      "modifiedAt": "2024-11-07T20:00",
+      "body": "Çocuğun özel dersi cumartesi öğleden sonra.\nAnnem için daha fazla market alışverişi yap.\nEvin önündeki veranda çatısını tamir et."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Gus Ferrell",
+      "address": "gus@ferrellseafood.example",
+      "to": "Daniel Hale",
+      "subject": "TS-2409 partisi teslimat fişi",
+      "time": "2024-11-08T08:40",
+      "unread": false,
+      "body": "Sayın Daniel,\nBu sabah TS-2409 partisinden 1240 koli teslim ettim.\nToplam $62,000, şirket ödemeyi yaptı.\nGus Ferrell. Telefon (555) 013-8421.",
+      "attachments": [
+        {
+          "name": "receipt.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "from": "Alıcı",
+      "address": "purchasing@harborfoods.example",
+      "to": "Daniel Hale",
+      "subject": "Parti ret bildirimi",
+      "time": "2024-11-15T09:00",
+      "unread": false,
+      "body": "Sayın şirket yetkilisi,\n13 Kasım'da teslim edilen parti reddedildi.\nSıcaklık kaydında 12 Kasım saat 23:00'te -18,2 derece görünüyor.\nLütfen depolama sürecinizi yeniden inceleyin.",
+      "attachments": []
+    },
+    {
+      "id": "m3",
+      "from": "Calder Federal",
+      "address": "notices@calderfederal.example",
+      "to": "Daniel Hale",
+      "subject": "Mevduat faiz oranı bildirimi",
+      "time": "2024-11-07T09:00",
+      "unread": false,
+      "body": "Sayın müşterimiz,\nCalder Federal, 6 aylık vade için mevduat faiz oranını duyurur.\nAyrıntılar işlem gişesinde.",
+      "attachments": []
+    },
+    {
+      "id": "m4",
+      "from": "Mesleki Eğitim Merkezi",
+      "address": "training@harborvocational.example",
+      "to": "Daniel Hale",
+      "subject": "12 Kasım eğitim katılımcı listesi",
+      "time": "2024-11-13T08:00",
+      "unread": true,
+      "body": "Sayın şirket yetkilisi,\n12 Kasım tarihli soğuk hava deposu güvenliği eğitim sınıfının katılımcı listesinde Frank Moretti yer almaktadır.\nSınıf, merkezde 18:00 ile 22:00 saatleri arasında yapıldı.\nMesleki Eğitim Merkezi.",
+      "attachments": [],
+      "availableAfterQuestion": 7
+    },
+    {
+      "id": "m5",
+      "from": "Northpoint Seafood Company",
+      "address": "hr@northpoint.example",
+      "to": "Daniel Hale",
+      "subject": "Parti soruşturması bildirimi",
+      "time": "2024-11-18T08:00",
+      "unread": false,
+      "body": "Sayın soğuk hava deposu personeli,\nŞirket, 13 Kasım'da reddedilen partiyi soruşturmaktadır.\nPersonelin kayıtları ve ilgili belgeleri olduğu gibi muhafaza etmesi gerekmektedir.",
+      "attachments": []
+    },
+    {
+      "id": "m6",
+      "from": "Calder Power & Light",
+      "address": "billing@calderpower.example",
+      "to": "Daniel Hale",
+      "subject": "Kasım elektrik faturası bildirimi",
+      "time": "2024-11-10T09:00",
+      "unread": false,
+      "body": "Sayın müşterimiz,\nHanenizin Kasım elektrik faturası $145'tir.\nLütfen 20 Kasım'dan önce ödeyiniz.",
+      "attachments": []
+    }
+  ],
+  "bank": {
+    "bankName": "Calder Federal",
+    "accountName": "Daniel Hale",
+    "accountNumber": "7315",
+    "balance": 9640,
+    "transactions": [
+      {
+        "id": "t-paperwork",
+        "direction": "out",
+        "counterparty": "Evrak ücreti",
+        "memo": "EVRAK ÜCRETİ",
+        "amount": 150,
+        "date": "2024-12-02",
+        "status": "completed"
+      },
+      {
+        "id": "t-fishsale",
+        "direction": "in",
+        "counterparty": "Perakende müşteri",
+        "memo": "FÜME BALIK SATIŞI",
+        "amount": 250,
+        "date": "2024-11-20",
+        "status": "completed"
+      },
+      {
+        "id": "t-meds2",
+        "direction": "out",
+        "counterparty": "Fairview Eczanesi",
+        "memo": "BABAM İÇİN İLAÇ",
+        "amount": 120,
+        "date": "2024-11-18",
+        "status": "completed"
+      },
+      {
+        "id": "t-reimburse",
+        "direction": "in",
+        "counterparty": "Northpoint Seafood Company",
+        "memo": "MASRAF İADESİ",
+        "amount": 400,
+        "date": "2024-11-15",
+        "status": "completed"
+      },
+      {
+        "id": "t-declined",
+        "direction": "out",
+        "counterparty": "Nakit çekim",
+        "memo": "NAKİT ÇEKİM",
+        "amount": 6500,
+        "date": "2024-11-13",
+        "status": "declined"
+      },
+      {
+        "id": "t-meal",
+        "direction": "out",
+        "counterparty": "Gece vardiyası kantini",
+        "memo": "GECE VARDİYASI YEMEĞİ",
+        "amount": 30,
+        "date": "2024-11-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-water",
+        "direction": "out",
+        "counterparty": "Calder Water Works",
+        "memo": "SU FATURASI",
+        "amount": 48,
+        "date": "2024-11-11",
+        "status": "completed"
+      },
+      {
+        "id": "t-repair",
+        "direction": "out",
+        "counterparty": "Tamirci",
+        "memo": "ARABA TAMİRİ",
+        "amount": 280,
+        "date": "2024-11-10",
+        "status": "completed"
+      },
+      {
+        "id": "t-megan",
+        "direction": "in",
+        "counterparty": "Megan Hale",
+        "memo": "MEGAN'DAN HAVALE",
+        "amount": 650,
+        "date": "2024-11-09",
+        "status": "completed"
+      },
+      {
+        "id": "t-gas",
+        "direction": "out",
+        "counterparty": "Dockside Gas",
+        "memo": "BENZİN",
+        "amount": 55,
+        "date": "2024-11-08",
+        "status": "completed"
+      },
+      {
+        "id": "t-tuition",
+        "direction": "out",
+        "counterparty": "Çocuğun okulu",
+        "memo": "OKUL ÜCRETİ",
+        "amount": 3800,
+        "date": "2024-11-07",
+        "status": "completed"
+      },
+      {
+        "id": "t-allowance",
+        "direction": "in",
+        "counterparty": "Northpoint Seafood Company",
+        "memo": "GECE VARDİYASI ÖDENEĞİ",
+        "amount": 600,
+        "date": "2024-11-06",
+        "status": "completed"
+      },
+      {
+        "id": "t-salary",
+        "direction": "in",
+        "counterparty": "Northpoint Seafood Company",
+        "memo": "EKİM MAAŞI",
+        "amount": 3200,
+        "date": "2024-11-05",
+        "status": "completed"
+      },
+      {
+        "id": "t-meds",
+        "direction": "out",
+        "counterparty": "Fairview Eczanesi",
+        "memo": "BABAM İÇİN İLAÇ",
+        "amount": 120,
+        "date": "2024-11-03",
+        "status": "completed"
+      },
+      {
+        "id": "t-electric",
+        "direction": "out",
+        "counterparty": "Calder Power & Light",
+        "memo": "EKİM AYI ELEKTRİK FATURASI",
+        "amount": 145,
+        "date": "2024-11-02",
+        "status": "completed"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Babam için ilaç al",
+      "start": "2024-11-03T09:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-11-03T09:30",
+      "location": "Fairview Eczanesi",
+      "note": "28 haplık kutu"
+    },
+    {
+      "id": "e2",
+      "title": "Maaş yattı",
+      "start": "2024-11-05T10:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-11-05T10:30",
+      "location": "Şirket"
+    },
+    {
+      "id": "e3",
+      "title": "Gus Ferrell'den mal teslim alındı",
+      "start": "2024-11-08T08:10",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-11-08T09:00",
+      "location": "Soğuk hava deposu"
+    },
+    {
+      "id": "e4",
+      "title": "Dedemin anma günü",
+      "start": "2024-11-09",
+      "allDay": true,
+      "color": "#4A6B8A",
+      "location": "Annemin evi"
+    },
+    {
+      "id": "e5",
+      "title": "Sevkiyat partisi 1",
+      "start": "2024-11-11T15:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-11-11T16:00",
+      "location": "Depo avlusu"
+    },
+    {
+      "id": "e6",
+      "title": "Akşam vardiyası B Odası",
+      "start": "2024-11-12T18:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-11-13T06:00",
+      "location": "Soğuk oda B",
+      "note": "Nöbette tek başına"
+    },
+    {
+      "id": "e7",
+      "title": "TS-2409 partisini alıcıya sevk et",
+      "start": "2024-11-13T06:30",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-11-13T07:30",
+      "location": "Depo avlusu"
+    },
+    {
+      "id": "e8",
+      "title": "Parti kontrol toplantısı",
+      "start": "2024-11-14T09:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-11-14T10:00",
+      "location": "Depo ofisi"
+    },
+    {
+      "id": "e9",
+      "title": "Babamın ilacı bitiyor",
+      "start": "2024-11-17",
+      "allDay": true,
+      "color": "#4A6B8A",
+      "location": "Babamın evi",
+      "note": "28 haplık kutu bugüne kadar yeter"
+    },
+    {
+      "id": "e10",
+      "title": "Müşteri parti hakkında arıyor",
+      "start": "2024-11-20T09:30",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-11-20T10:00",
+      "location": "Depo ofisi"
+    },
+    {
+      "id": "e11",
+      "title": "Telefonu soruşturma için teslim et",
+      "start": "2024-12-02T09:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-12-02T10:00",
+      "location": "Depo ofisi"
+    },
+    {
+      "id": "e12",
+      "title": "Telefon iade edildi",
+      "start": "2025-06-15T09:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2025-06-15T10:00",
+      "location": "Depo ofisi",
+      "note": "Dosya kapandı"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r6",
+      "kind": "voicemail",
+      "recordedAt": "2024-11-09T07:40",
+      "durationSec": 16,
+      "audioFile": "r6.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Annem",
+          "text": "Daniel, ben annen."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Annem",
+          "text": "Bugün dedenin anma günü."
+        },
+        {
+          "t": 3.8,
+          "speaker": "Annem",
+          "text": "Eve erken gel de benimle akşam yemeği ye."
+        },
+        {
+          "t": 5.7,
+          "speaker": "Annem",
+          "text": "Balık çorbası yapıyorum."
+        },
+        {
+          "t": 7.4,
+          "speaker": "Annem",
+          "text": "Baban ilaçlarını düzenli içiyor."
+        },
+        {
+          "t": 9.3,
+          "speaker": "Annem",
+          "text": "Çocuğu da getirmeyi unutma."
+        },
+        {
+          "t": 11.0,
+          "speaker": "Annem",
+          "text": "Hava soğuk, bir kat daha giyin."
+        },
+        {
+          "t": 13.0,
+          "speaker": "Annem",
+          "text": "Annen seni evde bekliyor."
+        }
+      ],
+      "caller": "Annem"
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "recordedAt": "2024-11-10T16:05",
+      "durationSec": 22,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Megan",
+          "text": "Daniel, ben Megan."
+        },
+        {
+          "t": 3.2,
+          "speaker": "Megan",
+          "text": "Annem için market alışverişi yaptım."
+        },
+        {
+          "t": 5.8,
+          "speaker": "Megan",
+          "text": "Çocuğun cumartesi öğleden sonra özel dersi var."
+        },
+        {
+          "t": 8.2,
+          "speaker": "Megan",
+          "text": "Akşam vardiyanda yemek yemeyi unutma."
+        },
+        {
+          "t": 11.2,
+          "speaker": "Megan",
+          "text": "Yemeği buzdolabında bıraktım."
+        },
+        {
+          "t": 13.4,
+          "speaker": "Megan",
+          "text": "Babamın ilacı bitmek üzere."
+        },
+        {
+          "t": 16.2,
+          "speaker": "Megan",
+          "text": "Babam için biraz daha almayı unutma."
+        },
+        {
+          "t": 18.8,
+          "speaker": "Megan",
+          "text": "Yarın sabah eve gelmeni bekleyeceğim."
+        }
+      ],
+      "caller": "Megan"
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "recordedAt": "2024-11-12T17:10",
+      "durationSec": 15,
+      "audioFile": "r4.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Holly Nakamura",
+          "text": "Daniel, ben Holly."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Holly Nakamura",
+          "text": "B Odası partisinin evraklarını bitirdim."
+        },
+        {
+          "t": 4.0,
+          "speaker": "Holly Nakamura",
+          "text": "Parti kodunu iki kez kontrol ettim."
+        },
+        {
+          "t": 5.7,
+          "speaker": "Holly Nakamura",
+          "text": "Parti kodu makbuzla uyuşuyor."
+        },
+        {
+          "t": 7.2,
+          "speaker": "Holly Nakamura",
+          "text": "Beş buçukta çıktım."
+        },
+        {
+          "t": 8.7,
+          "speaker": "Holly Nakamura",
+          "text": "Evrakları çalışma masasında bıraktım."
+        },
+        {
+          "t": 10.4,
+          "speaker": "Holly Nakamura",
+          "text": "Yarın aslını şirkete teslim edeceğim."
+        },
+        {
+          "t": 12.2,
+          "speaker": "Holly Nakamura",
+          "text": "Bir şeye ihtiyacın olursa ara beni."
+        }
+      ],
+      "caller": "Holly Nakamura"
+    },
+    {
+      "id": "r1",
+      "kind": "memo",
+      "recordedAt": "2024-11-12T21:15",
+      "durationSec": 15,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.3,
+          "speaker": "Daniel Hale",
+          "text": "Akşam dokuzda depo kapısının kontrolünü bitir."
+        },
+        {
+          "t": 2.3,
+          "speaker": "Daniel Hale",
+          "text": "Akşam onda B Odası kolilerini say."
+        },
+        {
+          "t": 4.3,
+          "speaker": "Daniel Hale",
+          "text": "Evaporatör dokuz kırkta buz çözer."
+        },
+        {
+          "t": 6.2,
+          "speaker": "Daniel Hale",
+          "text": "Buz çözme sırasında depo kapısı alarmı çalar."
+        },
+        {
+          "t": 8.0,
+          "speaker": "Daniel Hale",
+          "text": "Vardiya devri yarın sabah altıda."
+        },
+        {
+          "t": 10.0,
+          "speaker": "Daniel Hale",
+          "text": "Frigorifik kamyon sabah altı buçukta yola çıkıyor."
+        },
+        {
+          "t": 11.9,
+          "speaker": "Daniel Hale",
+          "text": "Ayrılmadan önce sıcaklığı deftere kaydet."
+        }
+      ],
+      "title": "Nöbet görevleri, 12 Kasım akşamı"
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "recordedAt": "2024-11-12T21:46",
+      "durationSec": 16,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Frank Moretti",
+          "text": "Daniel, ben Frank."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Frank Moretti",
+          "text": "Depo kapısı alarmı akşam dokuz kırkta çaldı."
+        },
+        {
+          "t": 4.5,
+          "speaker": "Frank Moretti",
+          "text": "Alarm, evaporatör buz çözdüğü için çalıyor."
+        },
+        {
+          "t": 6.4,
+          "speaker": "Frank Moretti",
+          "text": "Lütfen benim için nöbet defterine yaz."
+        },
+        {
+          "t": 8.3,
+          "speaker": "Frank Moretti",
+          "text": "Eğitim sınıfındayım."
+        },
+        {
+          "t": 9.9,
+          "speaker": "Frank Moretti",
+          "text": "Yarın sabah ofise döneceğim."
+        },
+        {
+          "t": 11.6,
+          "speaker": "Frank Moretti",
+          "text": "Kayıtları olduğu gibi tut, Daniel."
+        },
+        {
+          "t": 13.2,
+          "speaker": "Frank Moretti",
+          "text": "Acil bir şey olursa ara beni."
+        }
+      ],
+      "caller": "Frank Moretti"
+    },
+    {
+      "id": "r5",
+      "kind": "voicemail",
+      "recordedAt": "2024-11-20T09:30",
+      "durationSec": 25,
+      "audioFile": "r5.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Ben Ortiz",
+          "text": "Daniel, ben Ben."
+        },
+        {
+          "t": 3.0,
+          "speaker": "Ben Ortiz",
+          "text": "Gwen bana birkaç koli karides teklif etti."
+        },
+        {
+          "t": 5.9,
+          "speaker": "Ben Ortiz",
+          "text": "Gwen, yarın akşam 9. İskele'deki balık pazarında teslimat ayarladı."
+        },
+        {
+          "t": 9.7,
+          "speaker": "Ben Ortiz",
+          "text": "Emin olmak için tekrar arayacağım."
+        },
+        {
+          "t": 11.8,
+          "speaker": "Ben Ortiz",
+          "text": "Sezon sonunda yeniden satmak için karides alıyorum."
+        },
+        {
+          "t": 14.8,
+          "speaker": "Ben Ortiz",
+          "text": "Gwen'in verdiği fiyat şirketinkinden daha ucuz."
+        },
+        {
+          "t": 18.6,
+          "speaker": "Ben Ortiz",
+          "text": "Tuhaf geldi, o yüzden sana sormak için arıyorum."
+        },
+        {
+          "t": 21.3,
+          "speaker": "Ben Ortiz",
+          "text": "Lütfen beni geri ara."
+        }
+      ],
+      "caller": "Ben Ortiz",
+      "availableAfterQuestion": 10
+    }
+  ],
+  "files": {
+    "passcode": "4509",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "B Odası sıcaklık kaydı.pdf",
+        "type": "pdf",
+        "date": "2024-11-12",
+        "size": "92 KB",
+        "textBody": "B ODASI SICAKLIK KAYDI — 12 Kasım 2024\nKayıt cihazı: NL-07\nYedek cihaz: NL-09\n21:30  -22,4 derece\n22:00  -22,6 derece\n22:30  -22,4 derece\n23:00  -18,2 derece\n23:30  -22,6 derece\n00:00  -22,4 derece",
+        "description": "12 Kasım tarihli B Odası sıcaklık kaydı."
+      },
+      {
+        "id": "d2",
+        "name": "Parti makbuzu 11-08.pdf",
+        "type": "pdf",
+        "date": "2024-11-08",
+        "size": "88 KB",
+        "textBody": "TESLİMAT MAKBUZU\nTeslimat tarihi: 8 Kasım 2024\nParti: TS-2409\nKoli: 1240\nTeslim eden: Gus Ferrell\nTeslim alan: Daniel Hale",
+        "description": "8 Kasım tarihli teslimat makbuzu."
+      },
+      {
+        "id": "d3",
+        "name": "Akşam vardiyası sıcaklık fişi.pdf",
+        "type": "pdf",
+        "date": "2024-11-12",
+        "size": "76 KB",
+        "textBody": "AKŞAM VARDİYASI SICAKLIK KONTROL FİŞİ\nTarih: 12 Kasım 2024\nCihaz: NL-07\n23:00'te kaydedilen sıcaklık: -18,2 derece\nİmza: akşam vardiyası",
+        "description": "12 Kasım tarihli akşam vardiyası sıcaklık kontrol fişi."
+      },
+      {
+        "id": "d4",
+        "name": "Soğuk hava deposu kuralları.txt",
+        "type": "text",
+        "date": "2024-10-01",
+        "size": "14 KB",
+        "textBody": "SOĞUK HAVA DEPOSU KURALLARI\nEvaporatör her akşam 21:40'ta buz çözer.\nBuz çözme sırasında depo kapısı alarmı çalar.\nNöbetçi personel sıcaklığı her 30 dakikada bir kaydeder.",
+        "description": "Soğuk hava deposu işletme kuralları."
+      },
+      {
+        "id": "d5",
+        "name": "Deniz ürünleri fiyat listesi.txt",
+        "type": "text",
+        "date": "2024-11-01",
+        "size": "11 KB",
+        "textBody": "DENİZ ÜRÜNLERİ FİYAT LİSTESİ\nDondurulmuş karides birinci sınıf: libresi $9.50\nDondurulmuş karides ikinci sınıf: libresi $7\nFiyatlar Kasım sonuna kadar değişmeyecek.",
+        "description": "Şirketin deniz ürünleri fiyat listesi."
+      }
+    ]
+  },
+  "suspects": [
+    {
+      "id": "gwen",
+      "name": "Gwen Mercer",
+      "role": "Kalite kontrol görevlisi",
+      "color": "#5AC98A",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "curtis",
+      "name": "Curtis Doyle",
+      "role": "Frigorifik kamyon şoförü",
+      "color": "#C95A5A",
+      "symbol": "car.fill"
+    },
+    {
+      "id": "frank",
+      "name": "Frank Moretti",
+      "role": "Depo ustabaşı",
+      "color": "#5A7BC9",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "holly",
+      "name": "Holly Nakamura",
+      "role": "Evrak memuru",
+      "color": "#C9B45A",
+      "symbol": "doc.fill"
+    }
+  ],
+  "culpritId": "gwen",
+  "ending": {
+    "truth": [
+      "8 Kasım 2024'te depo, TS-2409 partisinden 1240 koli teslim aldı; bu, Dosyalar uygulamasındaki makbuzda ve tedarikçinin e-postasında kayıtlıdır. Günler sonra Gwen, gerçek kolileri kayıt dışı satabilmek için TS-2409 etiketini eski TS-2311 partisinin kolilerine yapıştırdı.",
+      "12 Kasım akşamı Bay Hale, B Odası'nda 1186 koli saydı; teslim edilen 1240 koliden 54 eksikti. 22:47'deki sıcaklık ekranı fotoğrafı -22,5 derece gösteriyor, sıcaklık kaydında ise 23:00'te -18,2 derece yazıyor.",
+      "12 Kasım gecesi depo kamerası, beyaz şapkalı ve sarı yatay çizgili tişörtlü bir kişinin 22:51 zaman damgasında bir etiket rulosunu dışarı taşıdığını kaydetti. Kontrol masası fotoğrafı, kontrol masasındaki etiket yazıcısını ve mührü gösteriyor.",
+      "Curtis, 22:45'te gişeden geçti; burası depoya 40 dakikalık yol. Eğitim merkezinin listesine göre Bay Moretti 12 Kasım akşamı eğitim sınıfındaydı, depo grubu mesajına göre de Holly 17:30'da ayrıldı.",
+      "Görev dağılım panosunda NL-07 cihazı Gwen'in adının yanında yazıyor ve Ben Ortiz'in sesli mesajı, Gwen'in kayıt dışı karides teklif ettiğini ve 9. İskele balık pazarında teslimat ayarladığını gösteriyor. Eski dosya bu yeni bilgilerle yeniden açılıyor.",
+      "Bu telefonun tamamını okuduğunuz için teşekkürler. Bay Hale'in kablo bağlı botları hâlâ depo avlusunun köşesinde duruyor."
+    ],
+    "wrongVerdictNote": "Doğru kişi değil. Sıcaklık kaydını cihaz görev dağılım panosuyla karşılaştırın; ayrıca gişe saatindeki zamanı kişinin videoda göründüğü zamanla karşılaştırın."
+  }
+}

@@ -1,0 +1,2129 @@
+{
+  "id": "night-gas-station",
+  "title": "O Posto de Gasolina Noturno",
+  "language": "pt",
+  "voices": {
+    "Jason Pratt": {
+      "gender": "male"
+    },
+    "Marcus Doyle": {
+      "gender": "male"
+    },
+    "Mãe": {
+      "gender": "female"
+    },
+    "Sr. Grant": {
+      "gender": "male"
+    },
+    "Owen Hartley": {
+      "gender": "male"
+    },
+    "Irmã Claire": {
+      "gender": "female"
+    }
+  },
+  "narrator": {
+    "name": "Dot Whitaker",
+    "role": "Vendedora de chá gelado em frente ao posto",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "text",
+      "text": "Este celular estava embaixo de uma cadeira de plástico na minha barraca de chá. Só o encontrei às 6h10 do dia 13 de março."
+    },
+    {
+      "type": "text",
+      "text": "O dono é o frentista da noite do posto do outro lado da estrada. Ele não voltou desde aquela manhã."
+    },
+    {
+      "type": "text",
+      "text": "Ontem à noite o celular não parava de vibrar. Alguém deixou uma mensagem."
+    },
+    {
+      "type": "voicemail",
+      "from": "Irmã Claire",
+      "receivedAt": "2026-03-14T20:40",
+      "audioFile": "intro_voicemail.m4a",
+      "transcript": [
+        {
+          "t": 1.0,
+          "speaker": "Irmã Claire",
+          "text": "Owen, é a sua irmã Claire."
+        },
+        {
+          "t": 3.2,
+          "speaker": "Irmã Claire",
+          "text": "Não consigo falar com você desde ontem de manhã."
+        },
+        {
+          "t": 6.3,
+          "speaker": "Irmã Claire",
+          "text": "A mamãe não para de perguntar por você."
+        },
+        {
+          "t": 8.2,
+          "speaker": "Irmã Claire",
+          "text": "Se você ouvir isto, me ligue de volta, nem que seja só uma vez."
+        },
+        {
+          "t": 11.6,
+          "speaker": "Irmã Claire",
+          "text": "Vou ficar esperando."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Eu vendo chá gelado em frente ao posto Milepost 9. Meu nome é Dot Whitaker."
+    },
+    {
+      "type": "text",
+      "text": "No posto, todo mundo diz que o Owen pegou o dinheiro do combustível e fugiu. Mesmo assim, o carro do Owen ainda está estacionado atrás do posto."
+    },
+    {
+      "type": "text",
+      "text": "Avisei o gabinete do xerife do condado. Eles anotaram, mas ninguém abriu o celular para ler."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Por que não entregar o celular ao posto?",
+          "replies": [
+            "No posto estão dizendo que o Owen levou o dinheiro. Quero que alguém de fora leia o celular primeiro."
+          ]
+        },
+        {
+          "text": "O que devo ler primeiro?",
+          "replies": [
+            "Calma. Quero que alguém de fora leia o celular primeiro, depois a gente decide."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Minha vista é ruim, não consigo ler letras miúdas. Vou perguntar uma coisa de cada vez, e você só responde exatamente o que o celular mostra."
+    },
+    {
+      "type": "text",
+      "text": "Preciso da verdade, não de consolo. Se eu estiver errada, diga que estou errada."
+    },
+    {
+      "type": "text",
+      "text": "A jarra de chá gelado que o Owen encheu para os clientes da noite ainda está na mesa da barraca. Não tive coragem de jogar fora."
+    },
+    {
+      "type": "image",
+      "color": "#2E4A6B",
+      "symbol": "cup.and.saucer.fill",
+      "caption": "A jarra de chá na mesa da barraca",
+      "imageFile": "p04.jpg"
+    },
+    {
+      "type": "text",
+      "text": "A primeira tarefa é pequena: abra o app Fotos e veja a foto da bomba tirada no início do turno da noite."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "O celular está aberto no app Fotos. A foto da bomba do início do turno da noite é a primeira a conferir.",
+      "prompt": "Quanto marca o medidor total nessa foto, em litros?",
+      "accepted": [
+        "48.210,6",
+        "48210,6",
+        "48210.6",
+        "48 210,6",
+        "482106",
+        "48.210,6 litros",
+        "48210,6 litros",
+        "48210,6 l",
+        "48.210,6 l",
+        "48,210.6",
+        "48 210.6",
+        "48,210.6 liters",
+        "48210.6 liters",
+        "48210.6 l",
+        "48,210.6 l"
+      ],
+      "nearMisses": [
+        {
+          "answer": "1.50",
+          "reply": "Esse é o preço por litro. Olhe o número na caixa do medidor total."
+        },
+        {
+          "answer": "0.00",
+          "reply": "Esse é o número de um único abastecimento. Olhe o número na caixa do medidor total."
+        }
+      ],
+      "correctReply": "Correto, o medidor total marca 48.210,6 litros. Esse número ainda não diz quanto combustível realmente saiu do tanque.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Veja o app Fotos, a foto da bomba do início do turno.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abra a foto da bomba e dê zoom na caixa de números no alto.",
+          "appId": "photos",
+          "itemId": "p01"
+        },
+        {
+          "level": 3,
+          "text": "O número que você precisa está na caixa com a legenda medidor total.",
+          "appId": "photos",
+          "itemId": "p01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Você tem a leitura do medidor total no início do turno. A nota do Owen menciona o tanque da bomba 2.",
+      "prompt": "Qual código está escrito para o tanque de armazenamento da bomba 2?",
+      "accepted": [
+        "T2-07",
+        "T207",
+        "t2 07",
+        "código T2-07",
+        "tanque T2-07",
+        "code T2-07",
+        "tank T2-07"
+      ],
+      "nearMisses": [
+        {
+          "answer": "T1-03",
+          "reply": "Esse é o tanque de outra bomba. Procure o tanque da bomba 2."
+        }
+      ],
+      "correctReply": "Correto, o tanque da bomba 2 tem o código T2-07. Esse código ainda não diz o nível de combustível no tanque.",
+      "unlocks": {
+        "apps": [
+          "calendar"
+        ],
+        "items": [
+          {
+            "id": "photos.p03",
+            "label": "Foto da bomba no fim do turno"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Leia as notas sobre as medições do tanque.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "Abra a nota de medição do tanque de 12 de março.",
+          "appId": "notes",
+          "itemId": "n2"
+        },
+        {
+          "level": 3,
+          "text": "O código começa com B2 e está na primeira linha do turno.",
+          "appId": "notes",
+          "itemId": "n2"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "mediaOnly": true,
+      "context": "Você tem o código do tanque da bomba 2. A foto da bomba do fim do turno acabou de aparecer no app Fotos.",
+      "prompt": "Quantos litros o medidor total aumentou durante o turno?",
+      "accepted": [
+        "402",
+        "402 litros",
+        "402,0",
+        "402,00",
+        "402,0 litros",
+        "402,00 litros",
+        "402 l",
+        "quatrocentos e dois",
+        "quatrocentos e dois litros",
+        "402 liters",
+        "402.0",
+        "402.00",
+        "402.0 liters",
+        "402.00 liters",
+        "four hundred two",
+        "four hundred two liters",
+        "four hundred and two liters",
+        "four hundred and two"
+      ],
+      "nearMisses": [
+        {
+          "answer": "48,612.6",
+          "reply": "Essa é a leitura do fim do turno. Subtraia a leitura do início do turno da leitura do fim do turno."
+        },
+        {
+          "answer": "48,210.6",
+          "reply": "Essa é a leitura do início do turno. Subtraia a leitura do início do turno da leitura do fim do turno."
+        }
+      ],
+      "correctReply": "Correto, o medidor total subiu 402 litros. Esse aumento ainda não diz quanto combustível realmente saiu do tanque.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Veja o app Fotos, a foto da bomba no fim do turno.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abra a foto da bomba do fim do turno e compare com a foto do início do turno.",
+          "appId": "photos",
+          "itemId": "p03"
+        },
+        {
+          "level": 3,
+          "text": "Subtraia a leitura do início do turno da leitura do fim do turno.",
+          "appId": "photos",
+          "itemId": "p03"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "Você tem os litros que o medidor total aumentou. O extrato bancário mostra duas transferências da Claire antes do turno da noite.",
+      "prompt": "Quanto somam as duas transferências da Claire?",
+      "accepted": [
+        "1200",
+        "1.200",
+        "$1.200",
+        "$1,200",
+        "1,2 mil",
+        "1200 dólares",
+        "1.200 dólares",
+        "mil e duzentos",
+        "mil e duzentos dólares",
+        "1200 usd",
+        "1,200",
+        "1.2k",
+        "1200 dollars",
+        "1,200 dollars",
+        "twelve hundred",
+        "twelve hundred dollars",
+        "one thousand two hundred",
+        "1200 bucks"
+      ],
+      "nearMisses": [
+        {
+          "answer": "700",
+          "reply": "Essa é a primeira transferência. Some a segunda."
+        },
+        {
+          "answer": "500",
+          "reply": "Essa é a segunda transferência. Some a primeira."
+        }
+      ],
+      "correctReply": "Correto, as duas transferências somam $1.200. Esse valor ainda não diz quem adulterou o medidor da bomba.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Veja o extrato bancário e procure as transferências recebidas da Claire.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "A segunda transferência foi em 10 de março.",
+          "appId": "bank",
+          "itemId": "t-claire-2"
+        },
+        {
+          "level": 3,
+          "text": "Some $700 e $500.",
+          "appId": "bank",
+          "itemId": "t-claire-2"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "Você somou as transferências da Claire. No Gravador de Voz há um recado do Marcus durante o turno da noite.",
+      "prompt": "Quantos litros o Marcus diz que a bomba mostra?",
+      "accepted": [
+        "20,80",
+        "20,8",
+        "20,80 litros",
+        "20,8 litros",
+        "20,80 l",
+        "vinte vírgula oito zero",
+        "vinte vírgula oito",
+        "vinte vírgula oito zero litros",
+        "vinte vírgula oito litros",
+        "vinte e oitenta",
+        "20.80",
+        "20.8",
+        "20.80 liters",
+        "20.8 liters",
+        "20.80 l",
+        "twenty point eight zero",
+        "twenty point eight",
+        "twenty point eight zero liters",
+        "twenty point eight liters",
+        "twenty point eight oh",
+        "twenty and eight tenths"
+      ],
+      "nearMisses": [
+        {
+          "answer": "20 litros",
+          "reply": "Quase. Ouça de novo onde o Marcus fala os litros da bomba."
+        }
+      ],
+      "correctReply": "Correto, o Marcus diz que a bomba mostra 20,80 litros. Esse número ainda não diz quem adulterou o medidor da bomba.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Ouça os recados no Gravador de Voz.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Abra o recado do Marcus do turno da noite.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "O Marcus fala os litros na segunda frase do recado.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "Você tem os litros que o Marcus mencionou. O e-mail do fornecedor confirma que nenhum combustível extra foi entregue naquela noite, e a nota de medição do tanque tem as leituras de início e fim.",
+      "prompt": "Quantos litros de combustível realmente saíram do tanque durante o turno?",
+      "accepted": [
+        "386",
+        "386 litros",
+        "386 l",
+        "trezentos e oitenta e seis",
+        "trezentos e oitenta e seis litros",
+        "386 liters",
+        "three hundred eighty-six",
+        "three hundred eighty six",
+        "three hundred and eighty six",
+        "three hundred eighty-six liters",
+        "three hundred and eighty-six liters"
+      ],
+      "nearMisses": [
+        {
+          "answer": "3,248",
+          "reply": "Esse é o nível do tanque no início do turno. Subtraia o nível final do nível inicial."
+        },
+        {
+          "answer": "2,862",
+          "reply": "Esse é o nível do tanque no fim do turno. Subtraia o nível final do nível inicial."
+        }
+      ],
+      "correctReply": "Correto, o combustível que realmente saiu do tanque foi 386 litros. Esse número ainda não diz quem adulterou o medidor da bomba.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Leia o e-mail do fornecedor e a nota de medição do tanque.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "O e-mail do fornecedor confirma que nenhum combustível extra foi entregue. A nota de medição do tanque registra duas leituras.",
+          "appId": "mail",
+          "itemId": "m1"
+        },
+        {
+          "level": 3,
+          "text": "Subtraia 2.862 de 3.248.",
+          "appId": "mail",
+          "itemId": "m1"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "Você sabe quanto combustível realmente saiu do tanque. O app Arquivos está aberto; a senha é formada por duas informações que já estão no celular.",
+      "prompt": "Qual código de funcionário o registro de manutenção mostra abrindo o gabinete da bomba 2 às 01:35?",
+      "accepted": [
+        "MG-02",
+        "MG02",
+        "mg 02",
+        "código MG-02",
+        "código de funcionário MG-02",
+        "code MG-02",
+        "staff code MG-02"
+      ],
+      "nearMisses": [
+        {
+          "answer": "ST-11",
+          "reply": "Esse é o código da linha de inspeção do início do turno. Procure a linha das 01:35."
+        },
+        {
+          "answer": "ST-14",
+          "reply": "Esse é o código da linha da passagem de turno. Procure a linha das 01:35."
+        }
+      ],
+      "correctReply": "Correto, o registro de manutenção mostra o código MG-02 às 01:35. Esse código ainda não diz de quem ele é.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p12",
+            "label": "Foto do gabinete da bomba 2"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Abra o app Arquivos. A senha é formada pelo número da casa nas mensagens da Mãe e pela data de nascimento no Calendário.",
+          "appId": "files"
+        },
+        {
+          "level": 2,
+          "text": "Abra o registro de manutenção da bomba no app Arquivos.",
+          "appId": "files",
+          "itemId": "d1"
+        },
+        {
+          "level": 3,
+          "text": "A linha das 01:35 mostra um código que começa com MG-0.",
+          "appId": "files",
+          "itemId": "d1"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "Você tem o código do funcionário às 01:35. A foto do armário da bomba 2 acabou de aparecer no app Fotos.",
+      "prompt": "Qual é o código no lacre de segurança dessa foto?",
+      "accepted": [
+        "S-918",
+        "S918",
+        "s 918",
+        "código S-918",
+        "lacre S-918",
+        "código do lacre S-918",
+        "code S-918",
+        "seal S-918",
+        "seal code S-918"
+      ],
+      "nearMisses": [
+        {
+          "answer": "S-731",
+          "reply": "Esse é o lacre da foto anterior. Olhe o lacre da foto do armário que acabou de aparecer."
+        },
+        {
+          "answer": "cartão-chave",
+          "reply": "O cartão-chave fica ao lado do lacre. Leia o código impresso no lacre de segurança."
+        }
+      ],
+      "correctReply": "Correto, o lacre de segurança mostra o código S-918. Esse código ainda não diz para quem o lacre foi emitido.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-dispatch",
+            "label": "Mensagens da central"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Confira o app Fotos, a foto do armário da bomba 2.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abra a foto do armário da bomba 2 e dê zoom no meio da imagem.",
+          "appId": "photos",
+          "itemId": "p12"
+        },
+        {
+          "level": 3,
+          "text": "O código está impresso no lacre oval no meio da foto.",
+          "appId": "photos",
+          "itemId": "p12"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "mediaOnly": true,
+      "context": "Você tem o código do lacre de segurança. A conversa com a central apareceu, com uma foto anexada.",
+      "prompt": "Que horas o relógio da foto enviada pela central mostra?",
+      "accepted": [
+        "01:10",
+        "1:10",
+        "110",
+        "0110",
+        "1.10",
+        "1:10 am",
+        "01:10 am",
+        "1:10am",
+        "uma e dez",
+        "1h10",
+        "01h10",
+        "ten past one",
+        "ten after one",
+        "10 past 1"
+      ],
+      "nearMisses": [
+        {
+          "answer": "01:14",
+          "reply": "Essa é a hora em que a mensagem foi enviada. Olhe o relógio da foto."
+        },
+        {
+          "answer": "00:47",
+          "reply": "Essa é a hora em que o Marcus abasteceu. Olhe o relógio da foto que a central enviou."
+        }
+      ],
+      "correctReply": "Correto, o relógio da foto da central mostra 01:10. Esse horário ainda não diz quem abriu o armário da bomba.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Vídeo da bomba 2"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Leia a conversa com a central em Mensagens.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Abra a foto anexada na conversa com a central.",
+          "appId": "messages",
+          "itemId": "c-dispatch"
+        },
+        {
+          "level": 3,
+          "text": "O ponteiro dos minutos aponta exatamente para o 2, e o das horas está logo depois do 1.",
+          "appId": "messages",
+          "itemId": "c-dispatch"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "mediaOnly": true,
+      "context": "Você tem a hora do relógio da foto da central. O vídeo da bomba 2 apareceu no app Fotos.",
+      "prompt": "Qual é o horário marcado no vídeo quando a primeira pessoa aparece?",
+      "accepted": [
+        "01:37",
+        "1:37",
+        "137",
+        "0137",
+        "1:37 am",
+        "01:37 am",
+        "1:37am",
+        "01:37:01",
+        "1:37:01",
+        "1h37",
+        "01h37",
+        "uma e trinta e sete",
+        "twenty-three to two",
+        "1:37 a.m."
+      ],
+      "nearMisses": [
+        {
+          "answer": "01:36",
+          "reply": "Esse é o minuto em que a gravação começa. Continue assistindo até alguém entrar no quadro."
+        },
+        {
+          "answer": "01:35",
+          "reply": "Esse é o horário do registro de manutenção. Olhe o horário marcado no vídeo."
+        }
+      ],
+      "correctReply": "Correto, a primeira pessoa aparece no horário 01:37. Esse horário ainda não diz quem é a pessoa.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "voiceMemos.r5",
+            "label": "Novo correio de voz"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Assista ao vídeo da bomba 2 no app Fotos.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abra o vídeo da bomba 2 e assista até o fim da gravação.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "A pessoa aparece no sétimo segundo da gravação.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "Você tem o horário em que a pessoa aparece no vídeo. Um novo correio de voz apareceu no Gravador de Voz.",
+      "prompt": "Segundo o técnico, para qual setor o novo lacre de segurança foi emitido?",
+      "accepted": [
+        "escritório da gerência",
+        "o escritório da gerência",
+        "gerência",
+        "escritório do gerente",
+        "setor de gerência",
+        "departamento de gerência",
+        "administração",
+        "management office",
+        "the management office",
+        "management",
+        "manager's office",
+        "managers office",
+        "the manager's office",
+        "management department",
+        "the management department"
+      ],
+      "nearMisses": [
+        {
+          "answer": "balcão de plantão",
+          "reply": "O balcão de plantão é outro lugar. Ouça de novo onde o técnico diz que o lacre foi emitido."
+        }
+      ],
+      "correctReply": "Correto, o técnico diz que o novo lacre foi emitido para o escritório da gerência. Esse local ainda não diz de quem é o código MG-02.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p15",
+            "label": "Foto do quadro de atribuições"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Ouça o novo correio de voz no Gravador de Voz.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Abra o correio de voz do técnico.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        },
+        {
+          "level": 3,
+          "text": "O local onde o lacre foi emitido está na terceira frase do correio de voz.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "context": "Você sabe onde o novo lacre foi emitido. A foto do quadro de atribuições apareceu no app Fotos.",
+      "prompt": "De quem é o nome ao lado do código MG-02 no quadro de atribuições?",
+      "accepted": [
+        "Victor",
+        "Victor Hale",
+        "Hale",
+        "Sr. Victor",
+        "Sr. Hale",
+        "Sr. Victor Hale",
+        "Senhor Hale",
+        "Senhor Victor Hale",
+        "Mr. Victor",
+        "Mr. Hale",
+        "Mr. Victor Hale",
+        "Mister Hale",
+        "Mister Victor Hale"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Jason Pratt",
+          "reply": "Essa é a linha ST-11. Procure a linha MG-02."
+        },
+        {
+          "answer": "Tanya Brooks",
+          "reply": "Essa é a linha AC-03. Procure a linha MG-02."
+        }
+      ],
+      "correctReply": "Correto, o quadro de atribuições lista MG-02 ao lado de Victor Hale. Esse nome fecha a cadeia de fatos no celular.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Confira o app Fotos, a foto do quadro de atribuições.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Abra a foto do quadro de atribuições e encontre a linha MG-02.",
+          "appId": "photos",
+          "itemId": "p15"
+        },
+        {
+          "level": 3,
+          "text": "A linha MG-02 está na terceira fileira do quadro.",
+          "appId": "photos",
+          "itemId": "p15"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Não é isso. Reveja os fatos no celular.",
+    "Não confere. Tente reler o item que você acabou de abrir.",
+    "Não é isso. O fato de que você precisa ainda está no celular.",
+    "Não confere. Verifique de novo os horários e números no celular."
+  ],
+  "finalePrompt": "O celular agora tem fatos suficientes. Com base neles, quem adulterou o medidor da bomba?",
+  "phone": {
+    "ownerName": "Owen Hartley",
+    "clock": "07:20",
+    "today": "2026-03-15",
+    "wallpaperColor": "#22354F",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#2E4A6B",
+        "symbol": "fuelpump.fill",
+        "caption": "Jarra de chá gelado",
+        "imageFile": "p04.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 3,
+        "markedDays": [
+          12,
+          13,
+          16
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Mensagens",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "Nenhuma mensagem ainda",
+        "placeholderCaption": "Mensagens do Owen",
+        "badgeCount": 2
+      },
+      {
+        "id": "photos",
+        "name": "Fotos",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "Nenhuma foto ainda",
+        "placeholderCaption": "Fotos no celular",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notas",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nenhuma nota ainda",
+        "placeholderCaption": "Notas do Owen",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Gravador de Voz",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nenhuma gravação ainda",
+        "placeholderCaption": "Gravações de voz e correios de voz",
+        "badgeCount": 0
+      },
+      {
+        "id": "bank",
+        "name": "Banco",
+        "symbol": "building.columns.fill",
+        "color": "#007AFF",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nenhuma transação ainda",
+        "placeholderCaption": "Extrato do Owen",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "E-mail",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nenhum e-mail ainda",
+        "placeholderCaption": "E-mails do Owen",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "Calendário",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nenhum evento ainda",
+        "placeholderCaption": "Calendário do Owen",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "Arquivos",
+        "symbol": "folder.fill",
+        "color": "#8E8E93",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nenhum arquivo ainda",
+        "placeholderCaption": "Arquivos com senha",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-mom",
+      "name": "Mãe",
+      "color": "#C97B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-06T07:10",
+          "text": "Owen, a mãe mora na Alder Lane, 42. Passe lá para uma refeição quando estiver livre."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-06T07:18",
+          "text": "Sim, mãe. Passo aí neste fim de semana. Eu trabalho à noite, então durmo de dia."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-11T18:02",
+          "text": "Só restam 4 comprimidos da sua mãe. Lembre de comprar mais."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-11T18:09",
+          "text": "Certo, compro amanhã. Tome 2 comprimidos por dia, mãe."
+        }
+      ]
+    },
+    {
+      "id": "c-claire",
+      "name": "Irmã Claire",
+      "color": "#5A7BC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-09T20:14",
+          "text": "Owen, como andam as coisas no posto?"
+        },
+        {
+          "from": "me",
+          "time": "2026-03-09T20:21",
+          "text": "Estou registrando os números de vários turnos. Não se preocupe."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-10T08:20",
+          "text": "Enviei a primeira transferência."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-10T15:45",
+          "text": "Enviei a segunda transferência. Vá cuidar da verificação."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-10T15:52",
+          "text": "Obrigado, irmã. Quando estiver feito eu ligo para você."
+        }
+      ]
+    },
+    {
+      "id": "c-marcus",
+      "name": "Marcus Doyle",
+      "color": "#C95A7B",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-11T23:20",
+          "text": "Owen, meu caminhão vai passar pelo posto à meia-noite. Placa 4TVD 827."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-11T23:27",
+          "text": "Claro, pare na bomba 2. Estou aqui a noite toda."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T00:52",
+          "text": "Os litros na bomba parecem estranhos. Confira para mim, por favor."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T00:58",
+          "text": "Anotei. Pode seguir viagem, eu confiro depois."
+        }
+      ]
+    },
+    {
+      "id": "c-victor",
+      "name": "Victor Hale",
+      "color": "#7BC95A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-10T09:15",
+          "text": "Owen, lembre de registrar todos os valores da passagem de turno no turno da noite."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-10T09:22",
+          "text": "Sim, anoto no livro de plantão a cada turno."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-12T19:00",
+          "text": "Muitos clientes de longa distância esta noite. Fique de olho no caixa."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-12T19:06",
+          "text": "Sim, conto o dinheiro na passagem de turno."
+        }
+      ]
+    },
+    {
+      "id": "c-tanya",
+      "name": "Tanya Brooks",
+      "color": "#B45AC9",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-11T10:05",
+          "text": "Owen, amanhã de manhã vou enviar o relatório de caixa do turno da noite."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-11T10:12",
+          "text": "Certo, envie depois das 6h, por favor."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-12T17:40",
+          "text": "Hoje à noite estou num treinamento. Envio o relatório amanhã de manhã."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-12T17:47",
+          "text": "Certo, deixo os valores no balcão de plantão."
+        }
+      ]
+    },
+    {
+      "id": "c-group",
+      "name": "Turno do posto de gasolina",
+      "color": "#5AC9B4",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-08T08:00",
+          "text": "Jason: O caminhão-tanque terminou de entregar o combustível, Owen."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-08T08:05",
+          "text": "Sim. Já anotei no livro de plantão."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-09T16:30",
+          "text": "Tanya: Os preços do combustível continuam os mesmos esta semana."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-11T17:45",
+          "text": "Victor: Pessoal, preencham o registro de manutenção por completo."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-11T17:50",
+          "text": "Sim, preencho toda vez que verifico uma bomba."
+        }
+      ]
+    },
+    {
+      "id": "c-dispatch",
+      "name": "Central de despacho de transporte",
+      "color": "#C9A65A",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-12T20:10",
+          "text": "Owen, o caminhão do Marcus está na rota da noite. Avise se acontecer alguma coisa."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-12T20:17",
+          "text": "Sim, o caminhão do Marcus passa por aqui à meia-noite."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T01:14",
+          "text": "O caminhão do Marcus acabou de passar pela área de descanso. Estou enviando a foto do recibo aqui.",
+          "imageFile": "chat01.jpg"
+        }
+      ],
+      "availableAfterQuestion": 8
+    }
+  ],
+  "photos": [
+    {
+      "id": "p15",
+      "fileName": "IMG_5110.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2026-03-09T08:30",
+      "location": "Escritório do posto",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Quadro pendurado no escritório",
+      "description": "O quadro de escalas tem quatro linhas: Owen Hartley ST-14, Jason Pratt ST-11, Victor Hale MG-02, Tanya Brooks AC-03. À direita do quadro há uma silhueta com colete refletivo, com uma etiqueta retangular no bolso esquerdo, segurando um cartão de acesso azul quadrado.",
+      "availableAfterQuestion": 11
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_5101.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2026-03-08T09:20",
+      "location": "Pátio do posto de gasolina",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Caminhão-tanque no pátio do posto",
+      "description": "Um caminhão-tanque está descarregando combustível no tanque de armazenamento no pátio do posto."
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_5122.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2026-03-10T09:10",
+      "location": "Posto de gasolina",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Placa de preços do posto",
+      "description": "A placa de preço do combustível comum marca $1.50 por litro."
+    },
+    {
+      "id": "p16",
+      "fileName": "IMG_5130.HEIC",
+      "imageFile": "p16.jpg",
+      "takenAt": "2026-03-10T12:15",
+      "location": "Barraca de chá gelado",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Gato na barraca de chá",
+      "description": "Um gato está deitado ao lado de uma cadeira na barraca de chá gelado."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_5170.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2026-03-11T21:30",
+      "location": "Bomba 2",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Armário da bomba",
+      "description": "Armário da bomba 2 com o lacre de segurança antigo, de código S-731."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_5141.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2026-03-11T15:20",
+      "location": "Posto de gasolina",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Caminhão na bomba",
+      "description": "Um caminhão abastecendo na bomba à luz do dia."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_5155.HEIC",
+      "imageFile": "p13.jpg",
+      "takenAt": "2026-03-11T16:40",
+      "location": "Bomba 2",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Bico de abastecimento",
+      "description": "Close do bico de abastecimento."
+    },
+    {
+      "id": "p18",
+      "fileName": "IMG_5163.HEIC",
+      "imageFile": "p18.jpg",
+      "takenAt": "2026-03-11T20:15",
+      "location": "Balcão de plantão",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Registro do turno de plantão",
+      "description": "O registro de plantão mostra o turno da tarde das 14:00 às 22:00 e o turno da noite das 22:00 às 6:00, com a passagem de turno no balcão de plantão."
+    },
+    {
+      "id": "p17",
+      "fileName": "IMG_5180.HEIC",
+      "imageFile": "p17.jpg",
+      "takenAt": "2026-03-12T05:40",
+      "location": "Rodovia",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Rodovia ao amanhecer",
+      "description": "Rodovia ao amanhecer com um caminhão ao longe."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_5188.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2026-03-12T21:50",
+      "location": "Posto de gasolina",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Posto de gasolina no fim da tarde",
+      "description": "Posto de gasolina no fim da tarde com duas bombas sob a cobertura."
+    },
+    {
+      "id": "p01",
+      "fileName": "IMG_5195.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-03-12T22:00",
+      "location": "Bomba 2",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Bomba no início do turno",
+      "description": "Visor da bomba 2 no início do turno: o medidor total marca 48.210,6 litros, o abastecimento marca 0,00 litros, preço $1.50 por litro."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_5202.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2026-03-12T22:20",
+      "location": "Bomba 2",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Recipiente de medição sob o bico",
+      "description": "O recipiente de medição está cheio até a marca de 5 litros sob o bico, e a bomba mostra 5,20 litros no abastecimento."
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_5210.HEIC",
+      "imageFile": "p11.jpg",
+      "takenAt": "2026-03-12T23:05",
+      "location": "Posto de gasolina",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Chuva na cobertura",
+      "description": "Chove sobre a cobertura do posto de gasolina à noite."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_5218.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2026-03-12T23:15",
+      "location": "Barraca de chá gelado",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "A jarra de chá na mesa da barraca",
+      "description": "Uma jarra cheia de chá gelado na mesa da barraca de chá."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_5225.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2026-03-12T23:40",
+      "location": "Balcão de plantão",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Marmita no balcão de plantão",
+      "description": "Uma marmita no balcão de plantão do turno da noite."
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_5233.HEIC",
+      "imageFile": "p12.jpg",
+      "takenAt": "2026-03-13T02:10",
+      "location": "Bomba 2",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Armário da bomba após a meia-noite",
+      "description": "Armário da bomba 2 após a meia-noite: o novo lacre de segurança tem o código S-918, ao lado do lacre há um cartão de acesso azul quadrado e, abaixo, um par de luvas limpas cuidadosamente dispostas.",
+      "availableAfterQuestion": 7
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_5240.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2026-03-13T05:58",
+      "location": "Bomba 2",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Bomba no fim do turno",
+      "description": "Visor da bomba 2 no fim do turno: o medidor total marca 48.612,6 litros, o abastecimento marca 0,00 litros, preço $1.50 por litro.",
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_5247.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2026-03-13T06:00",
+      "location": "Balcão de plantão",
+      "color": "#2E4A6B",
+      "symbol": "fuelpump.fill",
+      "caption": "Balcão de plantão no fim do turno",
+      "description": "Balcão de plantão no fim do turno com uma folha de relatório e um copo de água."
+    }
+  ],
+  "videos": [
+    {
+      "id": "v02",
+      "fileName": "VID_2010.MOV",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2026-03-11T15:20",
+      "durationSec": 8,
+      "location": "Pátio do posto de gasolina",
+      "caption": "Câmera do pátio do posto",
+      "description": "A câmera do pátio do posto, à luz do dia, registra um caminhão abastecendo na bomba, data e hora 11/03/2026 15:20."
+    },
+    {
+      "id": "v01",
+      "fileName": "VID_2021.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2026-03-13T01:36",
+      "durationSec": 8,
+      "location": "Bomba 2",
+      "caption": "Câmera da bomba 2",
+      "description": "Câmera da bomba 2 à noite. O primeiro quadro mostra apenas a bomba e o armário. Às 01:37:01, uma pessoa de colete refletivo, com uma etiqueta retangular no bolso esquerdo, segurando um cartão de acesso azul quadrado, se aproxima e abre o armário.",
+      "availableAfterQuestion": 9
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Coisas para lembrar",
+      "modifiedAt": "2026-03-04T08:00",
+      "body": "Senha do app Arquivos: número da casa da Mãe, depois a data de nascimento da Mãe.\nMedir o tanque na passagem de turno.\nEncher a jarra de chá gelado às 23:00."
+    },
+    {
+      "id": "n2",
+      "title": "Medição do tanque 12 de março",
+      "modifiedAt": "2026-03-13T06:05",
+      "body": "Tanque T2-07 no início do turno: 3.248 litros.\nTanque T2-07 no fim do turno: 2.862 litros.\nTanque T1-03 no início do turno: 2.410 litros.\nMedição concluída às 6:05."
+    },
+    {
+      "id": "n3",
+      "title": "Recipiente de medição",
+      "modifiedAt": "2026-03-09T10:30",
+      "body": "Recipiente de medição de 5 litros comprado em 9 de março.\nTestar o recipiente no início do turno.\nAnotar a leitura da bomba após cada teste."
+    },
+    {
+      "id": "n4",
+      "title": "Escala semanal de plantão",
+      "modifiedAt": "2026-03-09T09:00",
+      "body": "Jason: turno da tarde até as 22:00.\nOwen: turno da noite a partir das 22:00.\nTanya: enviar o relatório depois das 6h."
+    },
+    {
+      "id": "n5",
+      "title": "Remédio da Mãe",
+      "modifiedAt": "2026-03-04T09:00",
+      "body": "Comprei uma caixa com 20 comprimidos em 4 de março.\nA Mãe toma 2 comprimidos por dia.\nAcabam em 13 de março."
+    },
+    {
+      "id": "n6",
+      "title": "Tarefas do balcão de plantão",
+      "modifiedAt": "2026-03-12T21:30",
+      "body": "Contar o dinheiro na passagem de turno.\nRegistrar no livro de manutenção ao verificar uma bomba.\nTrancar o armário da bomba antes de sair do balcão."
+    },
+    {
+      "id": "n7",
+      "title": "Códigos dos funcionários",
+      "modifiedAt": "2026-03-05T08:00",
+      "body": "ST-11: Jason Pratt, turno da tarde.\nST-14: Owen Hartley, turno da noite.\nAC-03: Tanya Brooks, contadora."
+    },
+    {
+      "id": "n8",
+      "title": "Tarefas em casa",
+      "modifiedAt": "2026-03-07T20:00",
+      "body": "Visitar a Mãe no fim de semana.\nComprar mais arroz para a Mãe.\nTrocar a lâmpada da varanda."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Fornecedor de combustível",
+      "address": "orders@ridgelinefuel.example",
+      "to": "Owen Hartley",
+      "subject": "Cronograma de entrega de combustível desta semana",
+      "time": "2026-03-12T16:00",
+      "unread": false,
+      "body": "Olá, posto,\nA entrega do caminhão-tanque de combustível em 8 de março foi concluída.\nNenhum combustível adicional foi entregue na noite de 12 de março.\nA próxima entrega será na manhã de 14 de março.\nDespacho de entregas. Telefone (555) 014-8193.",
+      "attachments": []
+    },
+    {
+      "id": "m2",
+      "from": "Tanya Brooks",
+      "address": "tanya@milepostfuel.example",
+      "to": "Owen Hartley",
+      "subject": "Relatório de caixa do turno da noite",
+      "time": "2026-03-13T06:20",
+      "unread": true,
+      "body": "Owen,\nO relatório de caixa do turno da noite foi enviado.\nO total em dinheiro por bomba é $603.\nTanya.",
+      "attachments": []
+    },
+    {
+      "id": "m3",
+      "from": "Centro de treinamento",
+      "address": "training@fenwicksafety.example",
+      "to": "Owen Hartley",
+      "subject": "Confirmação de presença no treinamento",
+      "time": "2026-03-13T07:05",
+      "unread": true,
+      "body": "Prezado posto,\nA trainee Tanya Brooks participou do treinamento na noite de 12 de março, das 19:00 às 22:30.\nO centro confirma isso para os registros do posto.",
+      "attachments": []
+    },
+    {
+      "id": "m4",
+      "from": "Fenwick County Bank",
+      "address": "notices@fenwickcounty.example",
+      "to": "Owen Hartley",
+      "subject": "Aviso de taxa de juros da poupança",
+      "time": "2026-03-09T09:00",
+      "unread": false,
+      "body": "Prezado cliente,\nO Fenwick County Bank anuncia a taxa de juros para prazos de poupança de 6 meses.\nOs detalhes estão disponíveis no balcão.",
+      "attachments": []
+    },
+    {
+      "id": "m5",
+      "from": "Empresa operadora do posto",
+      "address": "operations@milepostfuel.example",
+      "to": "Owen Hartley",
+      "subject": "Escala de turnos desta semana",
+      "time": "2026-03-09T08:00",
+      "unread": false,
+      "body": "Olá, equipe de plantão,\nO turno da tarde termina às 22:00.\nO turno da noite começa às 22:00.\nPassagem de turno no balcão de plantão.",
+      "attachments": []
+    },
+    {
+      "id": "m6",
+      "from": "Departamento de Pesos e Medidas",
+      "address": "intake@fenwickwm.example",
+      "to": "Owen Hartley",
+      "subject": "Agendamento de verificação da bomba",
+      "time": "2026-03-12T10:00",
+      "unread": true,
+      "body": "Olá, Owen,\nO escritório recebeu o pedido de verificação da bomba.\nPor favor, mantenha a bomba em sua condição atual até a sessão de verificação.\nDepartamento de recepção.",
+      "attachments": []
+    }
+  ],
+  "bank": {
+    "bankName": "Fenwick County Bank",
+    "accountName": "Owen Hartley",
+    "accountNumber": "7319",
+    "balance": 4209,
+    "transactions": [
+      {
+        "id": "t-tea",
+        "direction": "out",
+        "counterparty": "Barraca de chá gelado",
+        "memo": "CHÁ GELADO NOTURNO",
+        "amount": 4,
+        "date": "2026-03-13",
+        "status": "completed"
+      },
+      {
+        "id": "t-repair",
+        "direction": "out",
+        "counterparty": "Oficina mecânica",
+        "memo": "CONSERTO DO CARRO",
+        "amount": 850,
+        "date": "2026-03-12",
+        "status": "declined"
+      },
+      {
+        "id": "t-water",
+        "direction": "out",
+        "counterparty": "Abastecimento de água",
+        "memo": "CONTA DE ÁGUA DO QUARTO",
+        "amount": 35,
+        "date": "2026-03-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-groceries",
+        "direction": "out",
+        "counterparty": "Hartwell Grocery",
+        "memo": "ARROZ PARA A MÃE",
+        "amount": 85,
+        "date": "2026-03-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-oil",
+        "direction": "out",
+        "counterparty": "Oficina mecânica",
+        "memo": "TROCA DE ÓLEO DO CARRO",
+        "amount": 60,
+        "date": "2026-03-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-phone",
+        "direction": "out",
+        "counterparty": "Operadora de celular",
+        "memo": "RECARGA DE CELULAR",
+        "amount": 25,
+        "date": "2026-03-11",
+        "status": "completed"
+      },
+      {
+        "id": "t-meal",
+        "direction": "out",
+        "counterparty": "Eddie's Diner",
+        "memo": "REFEIÇÃO NOTURNA",
+        "amount": 12,
+        "date": "2026-03-11",
+        "status": "completed"
+      },
+      {
+        "id": "t-fee",
+        "direction": "out",
+        "counterparty": "Departamento de Pesos e Medidas",
+        "memo": "TAXA DE VERIFICAÇÃO",
+        "amount": 150,
+        "date": "2026-03-11",
+        "status": "completed"
+      },
+      {
+        "id": "t-claire-2",
+        "direction": "in",
+        "counterparty": "Claire Hartley",
+        "memo": "APOIO À VERIFICAÇÃO",
+        "amount": 500,
+        "date": "2026-03-10",
+        "status": "completed"
+      },
+      {
+        "id": "t-claire-1",
+        "direction": "in",
+        "counterparty": "Claire Hartley",
+        "memo": "APOIO À VERIFICAÇÃO",
+        "amount": 700,
+        "date": "2026-03-10",
+        "status": "completed"
+      },
+      {
+        "id": "t-can",
+        "direction": "out",
+        "counterparty": "Harlow Hardware & Supply",
+        "memo": "RECIPIENTE DE MEDIÇÃO 5 L",
+        "amount": 30,
+        "date": "2026-03-09",
+        "status": "completed"
+      },
+      {
+        "id": "t-rent",
+        "direction": "out",
+        "counterparty": "Senhorio",
+        "memo": "ALUGUEL DO QUARTO DE MARÇO",
+        "amount": 1100,
+        "date": "2026-03-06",
+        "status": "completed"
+      },
+      {
+        "id": "t-salary",
+        "direction": "in",
+        "counterparty": "Empresa operadora do posto",
+        "memo": "SALÁRIO DE FEVEREIRO",
+        "amount": 3100,
+        "date": "2026-03-05",
+        "status": "completed"
+      },
+      {
+        "id": "t-medicine",
+        "direction": "out",
+        "counterparty": "Farmácia Greenleaf",
+        "memo": "REMÉDIO PARA A MÃE",
+        "amount": 90,
+        "date": "2026-03-04",
+        "status": "completed"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Comprar o remédio da Mãe",
+      "start": "2026-03-04T09:00",
+      "allDay": false,
+      "color": "#2E4A6B",
+      "end": "2026-03-04T09:30",
+      "location": "Farmácia Greenleaf",
+      "note": "Caixa com 20 comprimidos"
+    },
+    {
+      "id": "e2",
+      "title": "Recebimento de combustível do caminhão-tanque",
+      "start": "2026-03-08T09:20",
+      "allDay": false,
+      "color": "#2E4A6B",
+      "end": "2026-03-08T10:10",
+      "location": "Pátio do posto de gasolina"
+    },
+    {
+      "id": "e3",
+      "title": "Comprei o recipiente de medição",
+      "start": "2026-03-09T10:05",
+      "allDay": false,
+      "color": "#2E4A6B",
+      "end": "2026-03-09T10:40",
+      "location": "Loja de suprimentos"
+    },
+    {
+      "id": "e4",
+      "title": "Paguei a taxa de verificação",
+      "start": "2026-03-11T09:00",
+      "allDay": false,
+      "color": "#2E4A6B",
+      "end": "2026-03-11T09:30",
+      "location": "Departamento de Pesos e Medidas"
+    },
+    {
+      "id": "e5",
+      "title": "Passagem de turno com o Jason",
+      "start": "2026-03-12T21:45",
+      "allDay": false,
+      "color": "#2E4A6B",
+      "end": "2026-03-12T22:00",
+      "location": "Balcão de plantão"
+    },
+    {
+      "id": "e6",
+      "title": "Turno da noite na bomba 2",
+      "start": "2026-03-12T22:00",
+      "allDay": false,
+      "color": "#2E4A6B",
+      "end": "2026-03-13T06:00",
+      "location": "Posto de Gasolina Milepost 9"
+    },
+    {
+      "id": "e7",
+      "title": "Medição do tanque no fim do turno",
+      "start": "2026-03-13T06:05",
+      "allDay": false,
+      "color": "#2E4A6B",
+      "end": "2026-03-13T06:15",
+      "location": "Tanque T2-07"
+    },
+    {
+      "id": "e8",
+      "title": "O remédio da Mãe acaba",
+      "start": "2026-03-13",
+      "allDay": true,
+      "color": "#2E4A6B",
+      "location": "Casa da Mãe",
+      "note": "A caixa com 20 comprimidos dura até hoje"
+    },
+    {
+      "id": "e9",
+      "title": "Visitar a Mãe",
+      "start": "2026-03-14T16:00",
+      "allDay": false,
+      "color": "#2E4A6B",
+      "end": "2026-03-14T18:00",
+      "location": "Casa da Mãe"
+    },
+    {
+      "id": "e10",
+      "title": "Verificação da bomba",
+      "start": "2026-03-16T09:00",
+      "allDay": false,
+      "color": "#2E4A6B",
+      "end": "2026-03-16T11:00",
+      "location": "Posto de Gasolina do Marco 9"
+    },
+    {
+      "id": "e11",
+      "title": "Encher a jarra de chá gelado",
+      "start": "2026-03-12T23:00",
+      "allDay": false,
+      "color": "#2E4A6B",
+      "end": "2026-03-12T23:10",
+      "location": "Barraca de chá gelado"
+    },
+    {
+      "id": "e12",
+      "title": "Aniversário da Mãe",
+      "start": "2026-06-18",
+      "allDay": true,
+      "color": "#2E4A6B",
+      "location": "Casa da Mãe",
+      "note": "A Mãe faz 68 anos"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r6",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-11T07:30",
+      "durationSec": 15,
+      "audioFile": "r6.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Mãe",
+          "text": "Owen, é a mamãe."
+        },
+        {
+          "t": 2.0,
+          "speaker": "Mãe",
+          "text": "Lembre de fazer refeições completas no seu turno da noite."
+        },
+        {
+          "t": 4.2,
+          "speaker": "Mãe",
+          "text": "Os remédios da sua mãe estão quase acabando."
+        },
+        {
+          "t": 6.0,
+          "speaker": "Mãe",
+          "text": "Venha comer comigo neste fim de semana."
+        },
+        {
+          "t": 8.0,
+          "speaker": "Mãe",
+          "text": "Vou fazer sopa de galinha."
+        },
+        {
+          "t": 9.7,
+          "speaker": "Mãe",
+          "text": "Dirija devagar nas estradas à noite."
+        },
+        {
+          "t": 11.4,
+          "speaker": "Mãe",
+          "text": "A mamãe está te esperando neste fim de semana."
+        },
+        {
+          "t": 12.9,
+          "speaker": "Mãe",
+          "text": "Lembre de ligar para a mamãe, tá?"
+        }
+      ],
+      "caller": "Mãe"
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-10T16:00",
+      "durationSec": 20,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Irmã Claire",
+          "text": "Owen, é a sua irmã Claire."
+        },
+        {
+          "t": 3.2,
+          "speaker": "Irmã Claire",
+          "text": "Mandei os mil e duzentos dólares inteiros."
+        },
+        {
+          "t": 5.4,
+          "speaker": "Irmã Claire",
+          "text": "Vá cuidar da verificação."
+        },
+        {
+          "t": 7.7,
+          "speaker": "Irmã Claire",
+          "text": "Se acontecer qualquer coisa, me ligue na hora."
+        },
+        {
+          "t": 10.1,
+          "speaker": "Irmã Claire",
+          "text": "Não fique acordado a noite toda várias noites seguidas."
+        },
+        {
+          "t": 12.6,
+          "speaker": "Irmã Claire",
+          "text": "Vou visitar a mamãe neste fim de semana."
+        },
+        {
+          "t": 14.6,
+          "speaker": "Irmã Claire",
+          "text": "Faça questão de comer refeições completas."
+        },
+        {
+          "t": 16.9,
+          "speaker": "Irmã Claire",
+          "text": "Vou esperar notícias suas."
+        }
+      ],
+      "caller": "Irmã Claire"
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-12T21:20",
+      "durationSec": 17,
+      "audioFile": "r4.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Jason Pratt",
+          "text": "Owen, é o Jason."
+        },
+        {
+          "t": 1.9,
+          "speaker": "Jason Pratt",
+          "text": "O turno da tarde está quase acabando."
+        },
+        {
+          "t": 3.3,
+          "speaker": "Jason Pratt",
+          "text": "Vou passar o turno às dez da noite."
+        },
+        {
+          "t": 4.9,
+          "speaker": "Jason Pratt",
+          "text": "Vou deixar o livro de registro do plantão no balcão."
+        },
+        {
+          "t": 6.4,
+          "speaker": "Jason Pratt",
+          "text": "Muitos clientes de longa distância hoje à noite."
+        },
+        {
+          "t": 8.0,
+          "speaker": "Jason Pratt",
+          "text": "Vou para casa depois da passagem de turno."
+        },
+        {
+          "t": 9.5,
+          "speaker": "Jason Pratt",
+          "text": "Amanhã estarei no turno da tarde, como sempre."
+        },
+        {
+          "t": 11.1,
+          "speaker": "Jason Pratt",
+          "text": "Me ligue se surgir qualquer coisa."
+        },
+        {
+          "t": 12.5,
+          "speaker": "Jason Pratt",
+          "text": "Deixei a chave do balcão na gaveta."
+        },
+        {
+          "t": 14.1,
+          "speaker": "Jason Pratt",
+          "text": "Lembre de fazer uma refeição tardia no seu turno da noite."
+        }
+      ],
+      "caller": "Jason Pratt"
+    },
+    {
+      "id": "r1",
+      "kind": "memo",
+      "recordedAt": "2026-03-12T22:30",
+      "durationSec": 21,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.3,
+          "speaker": "Owen Hartley",
+          "text": "A medição do tanque terminou às dez da noite."
+        },
+        {
+          "t": 3.0,
+          "speaker": "Owen Hartley",
+          "text": "Teste a medida aferidora antes do horário de pico."
+        },
+        {
+          "t": 5.7,
+          "speaker": "Owen Hartley",
+          "text": "Anote a leitura total do medidor no registro."
+        },
+        {
+          "t": 8.6,
+          "speaker": "Owen Hartley",
+          "text": "No fim do turno, meça o tanque mais uma vez."
+        },
+        {
+          "t": 11.7,
+          "speaker": "Owen Hartley",
+          "text": "Deixe o relatório de passagem de turno no balcão."
+        },
+        {
+          "t": 14.5,
+          "speaker": "Owen Hartley",
+          "text": "Encha a jarra de chá gelado às onze."
+        },
+        {
+          "t": 17.7,
+          "speaker": "Owen Hartley",
+          "text": "Tranque o armário da bomba antes de sair do balcão."
+        }
+      ],
+      "title": "Medição do tanque na noite de 12 de março"
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-13T00:47",
+      "durationSec": 15,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Marcus Doyle",
+          "text": "Owen, é o Marcus."
+        },
+        {
+          "t": 2.0,
+          "speaker": "Marcus Doyle",
+          "text": "A bomba marca vinte vírgula oitenta litros."
+        },
+        {
+          "t": 3.9,
+          "speaker": "Marcus Doyle",
+          "text": "Esse número me parece muito estranho."
+        },
+        {
+          "t": 5.5,
+          "speaker": "Marcus Doyle",
+          "text": "Meu caminhão está na rota noturna."
+        },
+        {
+          "t": 7.2,
+          "speaker": "Marcus Doyle",
+          "text": "Preciso continuar dirigindo para cumprir meu horário."
+        },
+        {
+          "t": 8.8,
+          "speaker": "Marcus Doyle",
+          "text": "Por favor, confira a bomba para mim."
+        },
+        {
+          "t": 10.6,
+          "speaker": "Marcus Doyle",
+          "text": "Vou passar no posto amanhã para perguntar mais."
+        },
+        {
+          "t": 12.2,
+          "speaker": "Marcus Doyle",
+          "text": "Me ligue de volta, tá?"
+        }
+      ],
+      "caller": "Marcus Doyle"
+    },
+    {
+      "id": "r5",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-14T09:15",
+      "durationSec": 17,
+      "audioFile": "r5.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Sr. Grant",
+          "text": "Owen, é o Grant, da área de equipamentos."
+        },
+        {
+          "t": 2.3,
+          "speaker": "Sr. Grant",
+          "text": "Conferi o registro de emissão de lacres."
+        },
+        {
+          "t": 4.1,
+          "speaker": "Sr. Grant",
+          "text": "O novo lacre de segurança foi emitido para a sala da gerência."
+        },
+        {
+          "t": 6.2,
+          "speaker": "Sr. Grant",
+          "text": "O lacre antigo ainda consta nos registros de inspeção."
+        },
+        {
+          "t": 8.2,
+          "speaker": "Sr. Grant",
+          "text": "A medida de cinco litros é a referência padrão."
+        },
+        {
+          "t": 10.1,
+          "speaker": "Sr. Grant",
+          "text": "Se a bomba marcar mais que a medida, ela precisa de verificação."
+        },
+        {
+          "t": 12.3,
+          "speaker": "Sr. Grant",
+          "text": "Por favor, mantenha a bomba na condição atual."
+        },
+        {
+          "t": 14.2,
+          "speaker": "Sr. Grant",
+          "text": "Me ligue de volta se surgir qualquer coisa."
+        }
+      ],
+      "caller": "Sr. Grant",
+      "availableAfterQuestion": 10
+    }
+  ],
+  "files": {
+    "passcode": "4218",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "Registro de manutenção da bomba.pdf",
+        "type": "pdf",
+        "date": "2026-03-13",
+        "size": "88 KB",
+        "textBody": "REGISTRO DE MANUTENÇÃO DA BOMBA — NOITE DE 12 DE MARÇO DE 2026\n21:50  ST-11  inspecionou a bomba 2\n22:00  ST-14  passagem de turno\n01:35  MG-02  abriu o armário da bomba 2\n01:52  MG-02  fechou o armário da bomba 2",
+        "description": "Um registro dos horários de inspeção e das aberturas do armário da bomba durante o turno da noite."
+      },
+      {
+        "id": "d2",
+        "name": "Relatório de passagem de turno.pdf",
+        "type": "pdf",
+        "date": "2026-03-13",
+        "size": "92 KB",
+        "textBody": "RELATÓRIO DE PASSAGEM DO TURNO DA NOITE\nImpresso: 01:12 de 13 de março de 2026\nCaixa conforme a bomba: $603\nCaixa contado: $579\nDiferença: $24\nAssinatura do frentista da noite: ............",
+        "description": "Relatório de passagem do turno da noite com a linha de assinatura ainda em branco."
+      },
+      {
+        "id": "d3",
+        "name": "Certificado de inspeção da bomba 2.pdf",
+        "type": "pdf",
+        "date": "2026-02-20",
+        "size": "104 KB",
+        "textBody": "CERTIFICADO DE INSPEÇÃO DA BOMBA 2\nData da inspeção: 20 de fevereiro de 2026\nLacre de segurança: S-731\nResultado: aprovada no momento da inspeção",
+        "description": "Certificado de inspeção da bomba 2 do mês passado."
+      },
+      {
+        "id": "d4",
+        "name": "Tabela de conversão do tanque.txt",
+        "type": "text",
+        "date": "2026-02-28",
+        "size": "9 KB",
+        "textBody": "TABELA DE CONVERSÃO DO TANQUE\nTanque T2-07: um centímetro de nível de combustível equivale a 38,6 litros\nTanque T1-03: um centímetro de nível de combustível equivale a 31,2 litros",
+        "description": "Tabela de conversão do nível do tanque em litros."
+      },
+      {
+        "id": "d5",
+        "name": "Regras do turno da noite.txt",
+        "type": "text",
+        "date": "2026-02-28",
+        "size": "8 KB",
+        "textBody": "REGRAS DO TURNO DA NOITE\nA abertura de um armário de bomba deve ser registrada no registro de manutenção.\nMeça o tanque na passagem de turno.\nO caixa é contado no balcão de plantão.",
+        "description": "As regras do turno da noite do posto."
+      }
+    ]
+  },
+  "suspects": [
+    {
+      "id": "victor",
+      "name": "Victor Hale",
+      "role": "Gerente do posto",
+      "color": "#7BC95A",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "marcus",
+      "name": "Marcus Doyle",
+      "role": "Motorista de longa distância",
+      "color": "#C95A7B",
+      "symbol": "car.fill"
+    },
+    {
+      "id": "jason",
+      "name": "Jason Pratt",
+      "role": "Funcionário do turno da tarde",
+      "color": "#C9A65A",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "tanya",
+      "name": "Tanya Brooks",
+      "role": "Contador do posto",
+      "color": "#B45AC9",
+      "symbol": "doc.text.fill"
+    }
+  ],
+  "culpritId": "victor",
+  "ending": {
+    "truth": [
+      "No início do turno da noite de 12 de março, o medidor total da bomba 2 marcava 48.210,6 litros e o tanque T2-07 continha 3.248 litros. No fim do turno, o medidor total marcava 48.612,6 litros, um aumento de 402 litros, enquanto o tanque só caiu para 2.862 litros, ou seja, 386 litros realmente saíram do tanque, e nenhum caminhão-tanque entregou combustível extra naquela noite.",
+      "Owen testou a medida aferidora de 5 litros e a bomba marcou 5,20 litros; Marcus também deixou uma mensagem de voz dizendo que a bomba marcou 20,80 litros. As duas medições correspondem à discrepância de 16 litros ao longo do turno, e o valor correspondente em dinheiro é $24.",
+      "O relatório de falta de caixa foi impresso à 01:12, antes do fim do turno da noite, e a linha de assinatura do frentista da noite está em branco. O registro de manutenção mostra MG-02 abrindo o armário da bomba 2 às 01:35, a câmera mostra uma pessoa de colete com um emblema no bolso esquerdo aparecendo às 01:37, e o lacre de segurança foi trocado de S-731 para S-918.",
+      "O caminhão de Marcus foi registrado na parada de descanso às 01:10, Jason passou o turno às 22:00, e Tanya fez o treinamento na noite de 12 de março e enviou seu relatório às 06:20. O técnico disse que o novo lacre foi emitido para a sala da gerência, e o quadro de escalas lista MG-02 ao lado de Victor Hale.",
+      "Victor adulterou o medidor da bomba para ficar com a diferença em dinheiro e forjou o relatório de falta de caixa para culpar Owen. Owen entrou em contato com a família na manhã de 15 de março e está aguardando a sessão de verificação da bomba.",
+      "Obrigado por ler este celular inteiro. A jarra de chá gelado na barraca — nesta manhã Owen a encheu de novo para os clientes da noite."
+    ],
+    "wrongVerdictNote": "Pessoa errada. Compare o registro de manutenção com o quadro de escalas, e compare a hora do relógio na foto da central de despacho com o horário em que o armário foi aberto."
+  }
+}

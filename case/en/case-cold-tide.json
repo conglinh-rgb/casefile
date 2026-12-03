@@ -1,0 +1,2111 @@
+{
+  "id": "cold-tide",
+  "title": "Cold Tide",
+  "language": "en",
+  "voices": {
+    "Dean": {"gender": "male"},
+    "Ed": {"gender": "male"},
+    "Fisherman Pete Garrity": {"gender": "male"},
+    "Garrity": {"gender": "male"},
+    "Nora": {"gender": "female"},
+    "Rita": {"gender": "female"},
+    "Tolliver": {"gender": "male"},
+    "Unknown man": {"gender": "male"},
+    "Unknown woman": {"gender": "female"},
+    "Whitlock": {"gender": "male"},
+    "Young man": {"gender": "male"}
+  },
+  "narrator": {
+    "name": "Dana Whitlock",
+    "role": "Major, Port Calder Police",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "title",
+      "text": "Cold Tide",
+      "subtitle": "Harrow Point, Port Calder · October 24, 2026"
+    },
+    {
+      "type": "calls",
+      "contact": "Nora Hart – journalist (dialed by Major Whitlock)",
+      "attempts": 5,
+      "answered": true,
+      "answeredBy": "Fisherman Pete Garrity",
+      "thoughts": [
+        "5:41 AM. Nora's number. Voicemail, voicemail, voicemail.",
+        "She has not filed, not called her editor, not come home since Thursday.",
+        "5:52 AM. Fourth try. Nothing.",
+        "6:01 AM. Fifth. Someone picks up."
+      ],
+      "audioFile": "intro_call.m4a",
+      "lines": [
+        {
+          "t": 0.6,
+          "speaker": "Garrity",
+          "text": "Hello? Who's this? I found a phone on Harrow Point beach, it keeps buzzing."
+        },
+        {
+          "t": 5.2,
+          "speaker": "Whitlock",
+          "text": "This is Major Whitlock, Port Calder police. Where exactly are you?"
+        },
+        {
+          "t": 9.0,
+          "speaker": "Garrity",
+          "text": "By the old pier, on the sand. It was in a yellow dry bag, tide just brought it in."
+        },
+        {
+          "t": 14.0,
+          "speaker": "Whitlock",
+          "text": "Is the bag sealed?"
+        },
+        {
+          "t": 16.2,
+          "speaker": "Garrity",
+          "text": "Sealed tight. The screen says Nora Hart, a lot of missed calls."
+        },
+        {
+          "t": 21.0,
+          "speaker": "Whitlock",
+          "text": "Don't touch it again. Stay where you are. I'm coming."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "I'm Major Dana Whitlock. In August 2016 I was a rookie who wrote the report on Elise Crane, seventeen, swept off Harrow Point beach in a storm."
+    },
+    {
+      "type": "text",
+      "text": "I closed it as drowning. I was wrong, and Nora Hart knew it. Ten years later she reopened the case, found something in the water, and vanished on Thursday night."
+    },
+    {
+      "type": "news",
+      "channel": "Port Calder TV",
+      "headline": "Journalist missing after reopening 2016 drowning",
+      "videoFile": "intro_news.mp4",
+      "posterFile": "intro_news_poster.jpg",
+      "durationSec": 18,
+      "lines": [
+        {
+          "t": 0.5,
+          "speaker": "Anchor",
+          "text": "Port Calder TV, Saturday morning."
+        },
+        {
+          "t": 3.0,
+          "speaker": "Anchor",
+          "text": "Journalist Nora Hart has not been seen since Thursday night, October 22."
+        },
+        {
+          "t": 8.0,
+          "speaker": "Anchor",
+          "text": "Her editor reported her missing yesterday. Her car was found at the Harrow Point pier."
+        },
+        {
+          "t": 13.0,
+          "speaker": "Anchor",
+          "text": "This morning a fisherman recovered her phone from the shore. Police ask anyone with information to come forward."
+        }
+      ]
+    },
+    {
+      "type": "lockscreen",
+      "time": "06:05",
+      "date": "Saturday, October 24",
+      "wallpaperColor": "#14283A",
+      "notifications": [
+        {
+          "app": "Messages",
+          "title": "D.",
+          "body": "Nora, please answer. I'm so sorry. 🐢",
+          "time": "05:58"
+        },
+        {
+          "app": "Messages",
+          "title": "Ed Mercer",
+          "body": "Where ARE you? Call me the second you see this.",
+          "time": "05:31"
+        },
+        {
+          "app": "Calendar",
+          "title": "Today",
+          "body": "7:00 AM, Station, Major Whitlock",
+          "time": "06:00"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Seawater came out of the bag when I opened it. The phone still works. Nora protected it better than she protected herself."
+    },
+    {
+      "type": "text",
+      "text": "The station can't open her files without a warrant, and a warrant takes days. A woman has maybe hours. So the phone is read by someone who isn't me, as a second pair of eyes."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Where do I even start?",
+          "replies": [
+            "Nora was thorough. Start with the last pictures she took, then follow her trail. She leaves clues for herself, if you read them like a reporter."
+          ]
+        },
+        {
+          "text": "Do you think she's still alive?",
+          "replies": [
+            "I don't know. A phone floated in; nobody floated in with it. That's the only hope I've got. Read."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Her Photos app has a picture of something small and silver from October 20. First task: look at it. Tell me exactly what it says."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "The phone is open on Photos. Among Nora's last pictures is a close-up of a small silver object, taken October 20.",
+      "prompt": "What is engraved on the bracelet?",
+      "accepted": [
+        "E ♥ 08.14",
+        "E 08.14",
+        "E 08/14",
+        "E 0814",
+        "E 08 14",
+        "E heart 08.14",
+        "E love 08.14",
+        "08.14",
+        "08/14",
+        "0814",
+        "E♥08.14",
+        "E ♥ 08 14",
+        "E heart 8.14",
+        "E 8.14"
+      ],
+      "nearMisses": [
+        {
+          "answer": "E 08.17",
+          "reply": "Look at the date again, slowly."
+        },
+        {
+          "answer": "N 08.14",
+          "reply": "Check the letter before the heart."
+        }
+      ],
+      "correctReply": "Correct: \"E ♥ 08.14\". A letter and a date. Someone's initial, someone's birthday. Nora wrote about it in her notes.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Photos, the October 20 pictures.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "A close-up of a silver bracelet in an open palm.",
+          "appId": "photos",
+          "itemId": "p01"
+        },
+        {
+          "level": 3,
+          "text": "The text is engraved on the inner curve; one letter, a heart, and a date.",
+          "appId": "photos",
+          "itemId": "p01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Nora left a note about the Files app. It is locked with a four-digit code.",
+      "prompt": "Nora's note says the folder opens with the day she was born and the day she vanished. What is the four-digit passcode?",
+      "accepted": [
+        "0814",
+        "08 14",
+        "08/14",
+        "08.14",
+        "08-14",
+        "814"
+      ],
+      "nearMisses": [
+        {
+          "answer": "0816",
+          "reply": "Wrong. The day a body search began is not the day she vanished."
+        },
+        {
+          "answer": "1408",
+          "reply": "Month first, then day."
+        }
+      ],
+      "correctReply": "Correct: 0814. The Files app is open; the 2016 archive Nora scanned is inside.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Notes.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "Open Nora's note about the folder code and think about the bracelet.",
+          "appId": "notes",
+          "itemId": "n1"
+        },
+        {
+          "level": 3,
+          "text": "The bracelet date is month, day. Write it as four digits.",
+          "appId": "notes",
+          "itemId": "n1"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "context": "The Files app holds Nora's scans of the 2016 case. She was reading the police report closely.",
+      "prompt": "According to the 2016 police report, in which direction did the divers search for the body?",
+      "accepted": [
+        "north",
+        "to the north",
+        "northward",
+        "northwards",
+        "N",
+        "north of the beach",
+        "going north",
+        "north along the shore",
+        "northbound",
+        "due north"
+      ],
+      "nearMisses": [
+        {
+          "answer": "south",
+          "reply": "The report says the opposite. Read the search section again."
+        }
+      ],
+      "correctReply": "Correct: north. The 2016 search ran north on the assumption that the current carried her that way. Nora circled that line.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p06",
+            "label": "Tide table, August 14, 2016"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Files, the earliest documents.",
+          "appId": "files"
+        },
+        {
+          "level": 2,
+          "text": "Open the police report and find the search section.",
+          "appId": "files",
+          "itemId": "d1"
+        },
+        {
+          "level": 3,
+          "text": "One short line names the direction the divers swept.",
+          "appId": "files",
+          "itemId": "d1"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "mediaOnly": true,
+      "context": "A new photo appeared: a scanned tide table page for the night in question.",
+      "prompt": "Looking at the tide table for August 14, 2016, at what time is high tide?",
+      "accepted": [
+        "11:40 PM",
+        "11:40pm",
+        "11:40 pm",
+        "11:40 p.m.",
+        "23:40",
+        "2340",
+        "23.40",
+        "11.40 pm",
+        "1140pm",
+        "11:40 at night",
+        "eleven forty pm",
+        "eleven forty",
+        "twenty to midnight"
+      ],
+      "nearMisses": [
+        {
+          "answer": "9:15 AM",
+          "reply": "That is the low-tide row. Read the high-tide row."
+        },
+        {
+          "answer": "09:15",
+          "reply": "That is the low-tide row. Read the high-tide row."
+        }
+      ],
+      "correctReply": "Correct: 11:40 PM. High water at 11:40 PM, so the ebb starts just before midnight, and at Harrow Point the ebb runs south. Nobody searched south.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Photos, the 2016 items.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "A scanned almanac page for August 14, 2016.",
+          "appId": "photos",
+          "itemId": "p06"
+        },
+        {
+          "level": 3,
+          "text": "Read the highest tide row. It's the late-night one.",
+          "appId": "photos",
+          "itemId": "p06"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "Voice Memos are open. Nora interviewed Ray Tolliver, the old diver who found the bracelet.",
+      "prompt": "According to Ray Tolliver's memo, where did he find the bracelet?",
+      "accepted": [
+        "Gannet Reef",
+        "Gannet",
+        "Gannet Rocks",
+        "near Gannet Reef",
+        "off Gannet Reef",
+        "at Gannet Reef",
+        "the Gannet Reef",
+        "Gannet Reef north",
+        "Gannet reef"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Harrow Point",
+          "reply": "That's where it was handed in. He names a reef."
+        }
+      ],
+      "correctReply": "Correct: Gannet Reef. That's what he told her. Nora did not believe him.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Voice Memos.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "The memo from October 19, the diver.",
+          "appId": "voiceMemos",
+          "itemId": "r1"
+        },
+        {
+          "level": 3,
+          "text": "He names a reef, early in the recording.",
+          "appId": "voiceMemos",
+          "itemId": "r1"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "Mail is open. Nora dived the real spot herself and exported her dive computer log.",
+      "prompt": "Adding up the legs of her dive log, how many miles south of the pier is the wreck?",
+      "accepted": [
+        "3.9",
+        "3.9 miles",
+        "3.9 mi",
+        "3.9mi",
+        "3.9 miles south",
+        "about 3.9",
+        "about 4",
+        "4",
+        "4 miles",
+        "4 mi",
+        "approximately 4 miles",
+        "three point nine"
+      ],
+      "nearMisses": [
+        {
+          "answer": "1.8",
+          "reply": "That's only the first leg."
+        },
+        {
+          "answer": "2.1",
+          "reply": "That's only the second leg."
+        }
+      ],
+      "correctReply": "Correct: 3.9 miles south. Tolliver's reef is north; the wreck is south. He lied about the spot.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p08",
+            "label": "Wreck bow, underwater"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Mail, something from the dive equipment.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Open the dive log export of October 20.",
+          "appId": "mail",
+          "itemId": "m-dive"
+        },
+        {
+          "level": 3,
+          "text": "Two legs, both heading south. Add them.",
+          "appId": "mail",
+          "itemId": "m-dive"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "mediaOnly": true,
+      "context": "The wreck photo is open. Nora swam up to the bow.",
+      "prompt": "Under the flaking blue paint on the wreck's bow, what boat name can be read?",
+      "accepted": [
+        "Morning Star 09",
+        "Morning Star 9",
+        "Morning Star No. 09",
+        "Morning Star No. 9",
+        "Morning Star #9",
+        "Morning Star 09 boat",
+        "MS 09",
+        "Morning Star nine"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Morning Star",
+          "reply": "There's a number after the name."
+        },
+        {
+          "answer": "Morning Star 90",
+          "reply": "Check the digits."
+        }
+      ],
+      "correctReply": "Correct: Morning Star 09, painted over in blue. Someone wanted this boat unrecognizable.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Photos, the underwater picture.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "The wreck bow, paint peeling.",
+          "appId": "photos",
+          "itemId": "p08"
+        },
+        {
+          "level": 3,
+          "text": "The name is in white capitals beneath the blue; zoom the picture.",
+          "appId": "photos",
+          "itemId": "p08"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "context": "The name is known. Nora pulled the harbor registry for 2016 in the Files app.",
+      "prompt": "Who owned Morning Star 09 in 2016?",
+      "accepted": [
+        "Walter Crane",
+        "Walter",
+        "Crane",
+        "Mr. Crane",
+        "Mr Crane",
+        "Mr. Walter Crane",
+        "Walter Crane Sr",
+        "Walt Crane"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Jack Doyle",
+          "reply": "He captained it. The registry names the owner."
+        }
+      ],
+      "correctReply": "Correct: Walter Crane, Elise's uncle, now the resort owner. His own boat, lost with Jack aboard.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Files.",
+          "appId": "files"
+        },
+        {
+          "level": 2,
+          "text": "Open the boat registry extract.",
+          "appId": "files",
+          "itemId": "d2"
+        },
+        {
+          "level": 3,
+          "text": "Find the line headed Owner.",
+          "appId": "files",
+          "itemId": "d2"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "context": "Bank is open. Nora paid Ray Tolliver for the dive in two installments.",
+      "prompt": "How much did Nora pay Ray Tolliver for the dive in total?",
+      "accepted": [
+        "3000",
+        "3,000",
+        "$3,000",
+        "3k",
+        "3 thousand",
+        "three thousand",
+        "3000 dollars",
+        "3,000 dollars",
+        "3 grand",
+        "$3000"
+      ],
+      "nearMisses": [
+        {
+          "answer": "1,800",
+          "reply": "That's only the second payment."
+        },
+        {
+          "answer": "1,200",
+          "reply": "That's only the deposit."
+        }
+      ],
+      "correctReply": "Correct: $3,000. She paid a man to take her to a place he lied about. Let's see why she needed him.",
+      "unlocks": {
+        "apps": [
+          "calendar"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Bank.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "Search the memo lines for the diver's name.",
+          "appId": "bank",
+          "itemId": "t-ray1"
+        },
+        {
+          "level": 3,
+          "text": "Two transfers to Ray Tolliver in October. Add them.",
+          "appId": "bank",
+          "itemId": "t-ray1"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "context": "Calendar is open. Nora was lining up money across ten years.",
+      "prompt": "How much did Walter's resort pay for its land in November 2016?",
+      "accepted": [
+        "4.2 million",
+        "4,200,000",
+        "4200000",
+        "$4,200,000",
+        "$4.2 million",
+        "4.2m",
+        "4.2 mil",
+        "4.2mm",
+        "four point two million",
+        "four million two hundred thousand"
+      ],
+      "nearMisses": [
+        {
+          "answer": "2.8 million",
+          "reply": "That's only the first installment."
+        },
+        {
+          "answer": "1.4 million",
+          "reply": "That's only the second installment."
+        }
+      ],
+      "correctReply": "Correct: $4.2 million. The same figure as the cargo Jack carried. The land was bought with the money from the drowning.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "mail.m-ads",
+            "label": "Leaked invoice"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Files, a deed.",
+          "appId": "files"
+        },
+        {
+          "level": 2,
+          "text": "The land deed lists the purchase in two payments. Her calendar adds a check.",
+          "appId": "files",
+          "itemId": "d3"
+        },
+        {
+          "level": 3,
+          "text": "Add the two installments; her calendar says the cargo value matches.",
+          "appId": "files",
+          "itemId": "d3"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "A leaked mail arrived from inside Walter's company.",
+      "prompt": "How much did Crane Holdings pay Ed's newspaper on October 15?",
+      "accepted": [
+        "1.5 million",
+        "1,500,000",
+        "1500000",
+        "$1,500,000",
+        "$1.5 million",
+        "1.5m",
+        "1.5 mil",
+        "one point five million",
+        "one and a half million",
+        "1500k"
+      ],
+      "nearMisses": [
+        {
+          "answer": "900,000",
+          "reply": "That's one line of the invoice. Read the total."
+        },
+        {
+          "answer": "150,000",
+          "reply": "Check the zeros."
+        }
+      ],
+      "correctReply": "Correct: $1.5 million in advertising, a week before Nora's series was killed. Pressure, not murder.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-d",
+            "label": "New thread: D."
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Mail.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Open the leaked invoice from October 17.",
+          "appId": "mail",
+          "itemId": "m-ads"
+        },
+        {
+          "level": 3,
+          "text": "The total line, bottom of the invoice, paid on the 15th.",
+          "appId": "mail",
+          "itemId": "m-ads"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "context": "A thread from the source Nora called \"D.\" is open. She never gave a name, only an initial.",
+      "prompt": "In which town does source D. say she is living?",
+      "accepted": [
+        "Glenmoor",
+        "in Glenmoor",
+        "Glenmoor town",
+        "the town of Glenmoor",
+        "glenmoor"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Kestrel City",
+          "reply": "D. mentions a river town, not Kestrel City."
+        }
+      ],
+      "correctReply": "Correct: Glenmoor. A river town, and Nora flew there on October 3.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Messages.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "The thread headed D., late at night.",
+          "appId": "messages",
+          "itemId": "c-d"
+        },
+        {
+          "level": 3,
+          "text": "D. names her town twice; the calendar entry agrees.",
+          "appId": "messages",
+          "itemId": "c-d"
+        }
+      ]
+    },
+    {
+      "id": "q13",
+      "context": "One thing links D.'s messages to the 2016 archive: how every one of them ends.",
+      "prompt": "Which emoji ends every entry of Elise's 2016 diary and every message from D.?",
+      "accepted": [
+        "turtle",
+        "sea turtle",
+        "a turtle",
+        "the turtle",
+        "green turtle",
+        "turtle emoji",
+        "sea turtle emoji",
+        "tortoise",
+        "🐢 turtle",
+        "🐢"
+      ],
+      "nearMisses": [
+        {
+          "answer": "dolphin",
+          "reply": "Not a mammal. It has a shell."
+        }
+      ],
+      "correctReply": "Correct: the turtle. The same sign-off on a seventeen-year-old's diary and a stranger's texts ten years apart.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "voiceMemos.r6",
+            "label": "Last memo, October 22 11:02 PM"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Files and Messages.",
+          "appId": "files"
+        },
+        {
+          "level": 2,
+          "text": "Compare the diary's last lines with D.'s messages.",
+          "appId": "files",
+          "itemId": "d4"
+        },
+        {
+          "level": 3,
+          "text": "One small sea animal, in a shell, ends all of them.",
+          "appId": "files",
+          "itemId": "d4"
+        }
+      ]
+    },
+    {
+      "id": "q14",
+      "context": "The last memo Nora recorded is open. Engines hum behind it.",
+      "prompt": "In the last memo, whose voice says \"throw the phone\"?",
+      "accepted": [
+        "Walter Crane",
+        "Walter",
+        "Crane",
+        "Mr. Crane",
+        "Mr Crane",
+        "Mr. Walter Crane",
+        "Walt Crane",
+        "Walter Crane Sr"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Dean",
+          "reply": "Dean is the one being ordered. Who gives the order?"
+        },
+        {
+          "answer": "Ed",
+          "reply": "Ed was at the printers. Who is Nora begging?"
+        }
+      ],
+      "correctReply": "Correct: Walter. Nora says his name; the man answers; then he orders the phone into the sea.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v02",
+            "label": "Harbor camera, October 22 11:15 PM"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Voice Memos.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "The memo dated October 22, 11:02 PM.",
+          "appId": "voiceMemos",
+          "itemId": "r6"
+        },
+        {
+          "level": 3,
+          "text": "Nora addresses him by name, then he gives the order.",
+          "appId": "voiceMemos",
+          "itemId": "r6"
+        }
+      ]
+    },
+    {
+      "id": "q15",
+      "mediaOnly": true,
+      "context": "The harbor camera clip is open. It shows the pier at 11:15 PM on Thursday.",
+      "prompt": "In the harbor clip, what is the name of the yacht leaving at 11:15 PM?",
+      "accepted": [
+        "Elise",
+        "the Elise",
+        "yacht Elise",
+        "MY Elise",
+        "Elise yacht",
+        "The Elise yacht",
+        "M/Y Elise"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Morning Star 09",
+          "reply": "That boat has been on the seabed since 2016."
+        },
+        {
+          "answer": "Claire",
+          "reply": "Wrong name."
+        }
+      ],
+      "correctReply": "Correct: Elise. Walter named his yacht after the niece he told the world was dead.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Videos.",
+          "appId": "videos"
+        },
+        {
+          "level": 2,
+          "text": "The clip dated October 22, harbor camera.",
+          "appId": "videos",
+          "itemId": "v02"
+        },
+        {
+          "level": 3,
+          "text": "Read the stern as the yacht passes at 11:15 PM.",
+          "appId": "videos",
+          "itemId": "v02"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Not right. The fact you need is still on the phone.",
+    "Doesn't match. Re-read the item you just opened.",
+    "Not that. Check the figures and names again.",
+    "Doesn't match. Slow down; Nora recorded it precisely."
+  ],
+  "finalePrompt": "That's every fact on Nora's phone. Going by those facts, who is responsible for what happened in 2016 and on Thursday night?",
+  "phone": {
+    "ownerName": "Nora Hart",
+    "clock": "06:05",
+    "today": "2026-10-24",
+    "wallpaperColor": "#14283A",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#4A7BA6",
+        "symbol": "ferry.fill",
+        "caption": "Harrow Point pier",
+        "imageFile": "p03.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 10,
+        "markedDays": [
+          3,
+          14,
+          19,
+          20,
+          22,
+          24
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Messages",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "No messages yet",
+        "placeholderCaption": "Nora's messages",
+        "badgeCount": 3
+      },
+      {
+        "id": "photos",
+        "name": "Photos",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "No photos yet",
+        "placeholderCaption": "Photos on the phone",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notes",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "No notes yet",
+        "placeholderCaption": "Nora's notes",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Voice Memos",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "No recordings yet",
+        "placeholderCaption": "Recordings and voicemails",
+        "badgeCount": 0
+      },
+      {
+        "id": "bank",
+        "name": "Bank",
+        "symbol": "building.columns.fill",
+        "color": "#007AFF",
+        "unlockedAtStart": false,
+        "emptyMessage": "No transactions yet",
+        "placeholderCaption": "Nora's statement",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "Mail",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "No mail yet",
+        "placeholderCaption": "Nora's mail",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "Calendar",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": false,
+        "emptyMessage": "No events yet",
+        "placeholderCaption": "Nora's calendar",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "Files",
+        "symbol": "folder.fill",
+        "color": "#8E8E93",
+        "unlockedAtStart": false,
+        "emptyMessage": "No files yet",
+        "placeholderCaption": "Passcode-protected files",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-dana",
+      "name": "Major Whitlock",
+      "color": "#4A7BA6",
+      "unread": false,
+      "messages": [
+        {
+          "from": "me",
+          "time": "2026-10-18T09:12",
+          "text": "Major, it's Nora from the paper. I'm looking at the Elise file. You wrote the report."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-18T09:40",
+          "text": "I did. I was twenty-three and I believed the storm. What have you got?"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-20T21:30",
+          "text": "Something on the water. I can't say it by text. Can we talk Friday?"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-20T21:45",
+          "text": "Friday I'm in court. Saturday 7:00 AM at the station. Bring everything."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-20T21:46",
+          "text": "Saturday 7:00 AM. Done."
+        }
+      ]
+    },
+    {
+      "id": "c-ed",
+      "name": "Ed Mercer",
+      "color": "#C97B5A",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-10-16T08:05",
+          "text": "Nora, I'm pulling the series. Not my call. Come see me."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-16T08:11",
+          "text": "Who made the call, Ed? The advertisers?"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-16T08:15",
+          "text": "Don't ask me that. Drop it for a month."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-22T21:40",
+          "text": "Walter's son has set up an interview tonight at the Harrow Point pier. I'm going."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-22T21:52",
+          "text": "Don't go alone. I mean it. Take someone."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-22T23:10",
+          "text": "At the printing plant in Eastgate, locking the Friday edition. Text me when you're out."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-22T23:41",
+          "text": "Nora? Call me."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-24T05:31",
+          "text": "Where ARE you? Call me the second you see this."
+        }
+      ]
+    },
+    {
+      "id": "c-rita",
+      "name": "Mrs. Doyle",
+      "color": "#8A6BB5",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-10-12T19:20",
+          "text": "STOP DIGGING UP MY HUSBAND. LET HIM REST. HE IS NOT YOUR STORY."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-12T19:30",
+          "text": "Mrs. Doyle, I'd like to talk. I don't think your husband's death was an accident."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-12T19:44",
+          "text": "I will not talk to you."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-21T10:15",
+          "text": "I came to your house this morning. You weren't there. I left a note by his photo."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-22T22:48",
+          "text": "This is Katie, Mom's daughter, using her phone. Mom is in recovery at Calder General after her operation. Surgery ended at 10:30 PM, I'm with her all night. Please stop writing to her."
+        }
+      ]
+    },
+    {
+      "id": "c-ray",
+      "name": "Ray Tolliver",
+      "color": "#5A9EC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "me",
+          "time": "2026-10-15T10:00",
+          "text": "Mr. Tolliver, I sent the first $1,200. When can we dive?"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-15T10:20",
+          "text": "Got it. Tuesday, if the weather holds. Bring your own gear."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-20T19:05",
+          "text": "The second payment arrived. Thank you. Keep my spot quiet, yes?"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-22T23:30",
+          "text": "Maggie has my boat keys again and I'm on her bench. Call me tomorrow, I'll make it right."
+        }
+      ]
+    },
+    {
+      "id": "c-dean",
+      "name": "Dean Crane",
+      "color": "#C9A45A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "me",
+          "time": "2026-10-19T11:00",
+          "text": "Dean, I'd like ten minutes with your father about 2016."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-19T12:30",
+          "text": "He doesn't do interviews. I'll ask."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-22T20:21",
+          "text": "Got your voicemail. I'll be at the pier at 10:30 PM."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-22T20:26",
+          "text": "Good. Alone, remember."
+        }
+      ]
+    },
+    {
+      "id": "c-me",
+      "name": "Mom",
+      "color": "#E58AA0",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-10-21T19:00",
+          "text": "Eat something, Nora. You work too hard."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-21T19:10",
+          "text": "I will, Mom. Almost done, I promise."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-23T07:00",
+          "text": "Nora? Call your mother."
+        }
+      ]
+    },
+    {
+      "id": "c-d",
+      "name": "D.",
+      "phone": "(555) 014-0147",
+      "color": "#4FA88B",
+      "unread": true,
+      "availableAfterQuestion": 11,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-10-03T22:10",
+          "text": "It was good to see you today. I still can't believe I talked for two hours. 🐢"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-05T07:30",
+          "text": "Glenmoor is quiet in the mornings. The river smells like my new life. Please keep the name out of everything. 🐢"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-08T18:00",
+          "text": "I promise. You decide when, or if, you go on record."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-19T06:40",
+          "text": "The market this morning. Before I sell flowers I always look at the boats. 🐢",
+          "imageFile": "p17.jpg"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-20T22:00",
+          "text": "I found the bracelet. It's real. Tell me when you're ready."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-20T22:05",
+          "text": "I never thought I'd see it again. I was on the beach that night. I saw the boat go down. I was seventeen. 🐢"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-22T21:55",
+          "text": "Tonight I'm meeting Walter's side at the pier. If I'm not in touch by morning, the folder goes to Major Whitlock."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-22T21:58",
+          "text": "Please don't. Not alone. 🐢"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-22T23:48",
+          "text": "Nora? Where are you? I'm scared. 🐢"
+        },
+        {
+          "from": "them",
+          "time": "2026-10-24T05:58",
+          "text": "Nora, please answer. I'm so sorry. 🐢"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "p01",
+      "fileName": "IMG_6601.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-10-20T18:30",
+      "location": "Harrow Point",
+      "color": "#8FA3B0",
+      "symbol": "camera.fill",
+      "caption": "Bracelet from the wreck",
+      "description": "A corroded silver bracelet in an open palm. The inner curve is engraved with \"E ♥ 08.14\"."
+    },
+    {
+      "id": "p02",
+      "fileName": "SCAN_0001.JPG",
+      "imageFile": "p02.jpg",
+      "takenAt": "2016-05-20T08:00",
+      "location": "Case file scan",
+      "color": "#B89A6A",
+      "symbol": "person.fill",
+      "caption": "Elise Crane, school photo",
+      "description": "School photo of a girl of 17 with a ponytail and a navy uniform, scanned from the 2016 case file. Label: Elise Crane, grade 11."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_6598.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2026-10-19T07:10",
+      "location": "Harrow Point pier",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Harrow Point pier",
+      "description": "The old Harrow Point pier at dawn, fishing boats moored, a yellow jet ski at the far end."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_6590.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2026-10-17T23:30",
+      "location": "Home",
+      "color": "#6A5A4A",
+      "symbol": "note.text",
+      "caption": "Case boxes",
+      "description": "Nora at her desk, tired, surrounded by cardboard boxes labeled Elise 2016, a corkboard behind her."
+    },
+    {
+      "id": "p05",
+      "fileName": "SCAN_0002.JPG",
+      "imageFile": "p05.jpg",
+      "takenAt": "2016-08-15T09:00",
+      "location": "Case file scan",
+      "color": "#5A7A8A",
+      "symbol": "ferry.fill",
+      "caption": "Search boats 2016",
+      "description": "2016 police photo: four boats and divers searching the water just north of Harrow Point beach, heavy swell."
+    },
+    {
+      "id": "p06",
+      "fileName": "SCAN_0003.JPG",
+      "imageFile": "p06.jpg",
+      "takenAt": "2016-08-14T12:00",
+      "location": "Almanac scan",
+      "color": "#E6D9B5",
+      "symbol": "calendar",
+      "caption": "Tide table, August 14, 2016",
+      "description": "Almanac page for August 14, 2016: high tide 11:40 PM, low tide 9:15 AM. A pencil circle marks 11:40 PM.",
+      "availableAfterQuestion": 3
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_6615.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2026-10-20T20:00",
+      "location": "Harrow Point",
+      "color": "#C9D7DC",
+      "symbol": "map.fill",
+      "caption": "Sea map with pin",
+      "description": "A hand-marked sea map. A red circle labeled Gannet Reef (Tolliver's claim) lies north of Harrow Point pier; a pin labeled WRECK lies south of the pier."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_6612.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2026-10-20T14:50",
+      "location": "Underwater",
+      "color": "#1F5560",
+      "symbol": "water.waves",
+      "caption": "Wreck bow, underwater",
+      "description": "Underwater shot of a wreck's bow. Beneath flaking blue paint, white capital letters read MORNING STAR 09.",
+      "availableAfterQuestion": 6
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_6601b.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2026-10-19T16:20",
+      "location": "Tolliver's boat",
+      "color": "#5A9EC9",
+      "symbol": "fish.fill",
+      "caption": "Ray Tolliver on his boat",
+      "description": "An old man with a bottle on a small wooden boat, grinning at the camera, diving gear at his feet."
+    },
+    {
+      "id": "p10",
+      "fileName": "SCAN_0004.JPG",
+      "imageFile": "p10.jpg",
+      "takenAt": "2017-03-05T10:00",
+      "location": "Resort opening",
+      "color": "#C9A45A",
+      "symbol": "building.2.fill",
+      "caption": "Walter opens his resort, 2017",
+      "description": "Press photo: Walter Crane cutting a red ribbon in front of a new resort sign reading HARROW POINT RESORT, the date March 5, 2017 in the corner."
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_6620.HEIC",
+      "imageFile": "p11.jpg",
+      "takenAt": "2026-10-21T10:05",
+      "location": "Rita's house",
+      "color": "#8A6BB5",
+      "symbol": "heart.fill",
+      "caption": "Jack's memorial",
+      "description": "A memorial shelf with a framed photo of a man in a fisherman's cap, a lit candle, and a note in Nora's handwriting propped against the frame."
+    },
+    {
+      "id": "p12",
+      "fileName": "SCAN_0005.JPG",
+      "imageFile": "p12.jpg",
+      "takenAt": "2016-08-16T06:00",
+      "location": "Newspaper archive",
+      "color": "#999999",
+      "symbol": "doc.text.fill",
+      "caption": "Front page, August 16, 2016",
+      "description": "Front page of the Calder Post: \"Hurricane takes fisherman's daughter\". Sub-heading: \"Uncle: We have lost her\". Photo of Walter at the beach."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_6610.HEIC",
+      "imageFile": "p13.jpg",
+      "takenAt": "2026-10-20T11:00",
+      "location": "Nora's apartment",
+      "color": "#E5C335",
+      "symbol": "bag.fill",
+      "caption": "My dry bag",
+      "description": "A bright yellow dry bag on a table next to a phone, initials NH written on it in black marker."
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_6622.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2026-10-22T18:00",
+      "location": "Nora's apartment",
+      "color": "#E6D9B5",
+      "symbol": "pencil.line",
+      "caption": "Notebook page",
+      "description": "Handwritten notebook page: Elise b. August 14, 1999. Vanished August 14, 2016. Tide Oct 22: high 10:55 PM, ebb from 11:00 PM. D. = no calls, no name. Pier 10:30 PM."
+    },
+    {
+      "id": "p15",
+      "fileName": "IMG_6626.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2026-10-22T22:51",
+      "location": "Harrow Point pier",
+      "color": "#D9534F",
+      "symbol": "bolt.fill",
+      "caption": "Jet ski at the pier",
+      "description": "Night photo of a jet ski with the resort logo moored at the pier end, a man in a red helmet sitting on it. Camera timestamp 10:51 PM."
+    },
+    {
+      "id": "p16",
+      "fileName": "SCAN_0006.JPG",
+      "imageFile": "p16.jpg",
+      "takenAt": "2016-08-14T17:00",
+      "location": "Case file scan",
+      "color": "#C0392B",
+      "symbol": "cloud.heavyrain.fill",
+      "caption": "Storm warning flag",
+      "description": "A red storm warning flag snapping in the wind on a pole at Harrow Point, gray sky; the date August 14, 2016 written below the print."
+    },
+    {
+      "id": "p17",
+      "fileName": "IMG_6633.HEIC",
+      "imageFile": "p17.jpg",
+      "takenAt": "2026-10-19T06:40",
+      "location": "Glenmoor (received)",
+      "color": "#E8A64A",
+      "symbol": "fish.fill",
+      "caption": "Flower boats (from D.)",
+      "description": "Photo received from D.: boats crowded with flowers and produce on a brown river at dawn, a hand-painted sign reading RIVERBANK FLOWER MARKET.",
+      "availableAfterQuestion": 11
+    },
+    {
+      "id": "p18",
+      "fileName": "IMG_6640.HEIC",
+      "imageFile": "p18.jpg",
+      "takenAt": "2026-10-18T15:00",
+      "location": "Resort",
+      "color": "#2E8B7A",
+      "symbol": "house.fill",
+      "caption": "Resort aerial",
+      "description": "Aerial photo of a large beachfront resort with a long private pier and a white yacht moored at its end."
+    }
+  ],
+  "videos": [
+    {
+      "id": "v01",
+      "fileName": "SCAN_VID_01.MOV",
+      "recordedAt": "2016-08-15T19:00",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "durationSec": 16,
+      "location": "Harrow Point beach",
+      "caption": "TV news, August 15, 2016",
+      "description": "Archive clip of the local news on August 15, 2016: a reporter on the beach in wind, divers heading out. Caption on screen: SEARCH NORTH OF HARROW POINT."
+    },
+    {
+      "id": "v02",
+      "fileName": "CCTV_PIER_2210.MOV",
+      "recordedAt": "2026-10-22T23:15",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "durationSec": 12,
+      "location": "Harrow Point harbor",
+      "caption": "Harbor camera, October 22",
+      "description": "Night harbor camera, timestamp October 22, 2026 11:15 PM: a white yacht pulls away from the resort pier. The name ELISE is painted on its stern.",
+      "availableAfterQuestion": 14
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "The folder",
+      "modifiedAt": "2026-10-20T19:00",
+      "body": "Files app code: the folder opens with the day she was born, the day she vanished. Month, day, four digits. Don't write it anywhere else."
+    },
+    {
+      "id": "n2",
+      "title": "Walter",
+      "modifiedAt": "2026-10-19T12:00",
+      "body": "Walter Crane. Elise's uncle, resort owner. Story in 2016: sea took her. But the bracelet came out of a wreck 4 miles south, not from the north search. Ask who owned the boat."
+    },
+    {
+      "id": "n3",
+      "title": "D.",
+      "modifiedAt": "2026-10-20T23:40",
+      "body": "D.: no calls, texts only. Won't give a name. Says the name Elise is gone. If anything happens, the folder goes to Major Whitlock. Keep the turtle in my head, not on paper."
+    },
+    {
+      "id": "n4",
+      "title": "Who's against me",
+      "modifiedAt": "2026-10-21T22:00",
+      "body": "Rita: the letters are in block capitals, postmarked Dockside. She thinks I want to dishonor her husband. She doesn't know he was murdered. Frightened, not dangerous.\nEd: killed the series after the ad deal. A coward, not a killer.\nTolliver: lying about the spot. Probably the illegal dive site."
+    },
+    {
+      "id": "n5",
+      "title": "Dive day",
+      "modifiedAt": "2026-10-20T07:00",
+      "body": "Bring the dry bag. Fuel at the dock. Pay Tolliver the rest after. Wreck should be south of the pier, past the buoy."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m-dive",
+      "from": "DiveLog Export",
+      "address": "export@divelog.example",
+      "to": "Nora Hart",
+      "subject": "Dive log October 20, Harrow Point",
+      "time": "2026-10-20T16:40",
+      "body": "Dive 1, October 20, 2026.\nLeg 1: pier to buoy B-3, 1.8 mi S.\nLeg 2: buoy B-3 to wreck, 2.1 mi S.\nGannet Reef: not visited.\nMax depth 46 ft. Time on bottom 28 min.",
+      "attachments": [
+        {
+          "name": "divelog.csv",
+          "type": "csv"
+        }
+      ]
+    },
+    {
+      "id": "m-ads",
+      "from": "Accounts (anonymous)",
+      "address": "ledger@cranehold.example",
+      "to": "Nora Hart",
+      "subject": "Invoice LH-1015",
+      "time": "2026-10-17T21:00",
+      "availableAfterQuestion": 10,
+      "unread": true,
+      "body": "Invoice LH-1015, Crane Holdings to Calder Post Media.\nResort and Residences campaign: $900,000.\nExtension package: $600,000.\nTotal: $1,500,000.\nPaid: October 15, 2026.\nI shouldn't be sending this.",
+      "attachments": [
+        {
+          "name": "invoice-LH-1015.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m-gala",
+      "from": "Lantern Gala press office",
+      "address": "press@resort.example",
+      "to": "Nora Hart",
+      "subject": "Lantern Gala, October 22, program",
+      "time": "2026-10-14T10:00",
+      "body": "Dear Ms. Hart,\nProgram for the Lantern Gala, Thursday October 22:\n7:00 PM reception\n8:30 PM dinner\n9:45 PM toast by Mr. Crane\n10:00 PM close.\nWe hope you'll attend."
+    },
+    {
+      "id": "m-dana",
+      "from": "Nora Hart",
+      "address": "nora@calderpost.example",
+      "to": "Major Whitlock",
+      "subject": "Draft, not sent: 2016",
+      "time": "2026-10-21T23:00",
+      "body": "Major,\nThe search went north. The tide on that night ran south after 11:40 PM. The bracelet and the boat are south. I'll bring you the folder on Saturday.\nNora"
+    },
+    {
+      "id": "m-ed",
+      "from": "Ed Mercer",
+      "address": "ed@calderpost.example",
+      "to": "Nora Hart",
+      "subject": "The series",
+      "time": "2026-10-16T08:00",
+      "body": "Nora,\nThe series is on hold. Not forever. Please don't take it personally.\nEd"
+    }
+  ],
+  "bank": {
+    "bankName": "Calder Federal",
+    "accountName": "Nora Hart",
+    "accountNumber": "4402",
+    "balance": 12840,
+    "transactions": [
+      {
+        "id": "t-sal",
+        "direction": "in",
+        "counterparty": "Calder Post Media",
+        "memo": "SALARY SEPTEMBER",
+        "amount": 4500,
+        "date": "2026-09-30",
+        "status": "completed"
+      },
+      {
+        "id": "t-flight",
+        "direction": "out",
+        "counterparty": "Calder Air",
+        "memo": "FLIGHT PORT CALDER-GLENMOOR 10/03",
+        "amount": 380,
+        "date": "2026-10-01",
+        "status": "completed"
+      },
+      {
+        "id": "t-ray1",
+        "direction": "out",
+        "counterparty": "Ray Tolliver",
+        "memo": "DEPOSIT DIVE",
+        "amount": 1200,
+        "date": "2026-10-15",
+        "status": "completed"
+      },
+      {
+        "id": "t-gift",
+        "direction": "out",
+        "counterparty": "Dockside Post Office",
+        "memo": "POSTAGE",
+        "amount": 12,
+        "date": "2026-10-16",
+        "status": "completed"
+      },
+      {
+        "id": "t-fuel",
+        "direction": "out",
+        "counterparty": "Harrow Point dock",
+        "memo": "BOAT FUEL",
+        "amount": 210,
+        "date": "2026-10-20",
+        "status": "completed"
+      },
+      {
+        "id": "t-ray2",
+        "direction": "out",
+        "counterparty": "Ray Tolliver",
+        "memo": "BALANCE DIVE",
+        "amount": 1800,
+        "date": "2026-10-20",
+        "status": "completed"
+      },
+      {
+        "id": "t-equip",
+        "direction": "out",
+        "counterparty": "Port Calder Dive Shop",
+        "memo": "DRY BAG AND TANK HIRE",
+        "amount": 320,
+        "date": "2026-10-18",
+        "status": "completed"
+      },
+      {
+        "id": "t-food",
+        "direction": "out",
+        "counterparty": "Maggie's Diner",
+        "memo": "DINNER",
+        "amount": 45,
+        "date": "2026-10-21",
+        "status": "completed"
+      },
+      {
+        "id": "t-dec",
+        "direction": "out",
+        "counterparty": "Starlight Hotel",
+        "memo": "ROOM 3 NIGHTS",
+        "amount": 690,
+        "date": "2026-10-22",
+        "status": "declined"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Glenmoor, meet D.",
+      "start": "2026-10-03T14:00",
+      "end": "2026-10-03T16:00",
+      "location": "Mill Street wharf, Glenmoor",
+      "color": "#4FA88B",
+      "note": "She wants a public place. Wearing a green scarf."
+    },
+    {
+      "id": "e2",
+      "title": "Interview Ray Tolliver",
+      "start": "2026-10-19T16:00",
+      "end": "2026-10-19T17:00",
+      "location": "Harrow Point pier",
+      "color": "#5A9EC9"
+    },
+    {
+      "id": "e3",
+      "title": "Dive",
+      "start": "2026-10-20T09:00",
+      "end": "2026-10-20T15:00",
+      "location": "South of Harrow Point",
+      "color": "#1F5560"
+    },
+    {
+      "id": "e4",
+      "title": "Cross-check numbers",
+      "start": "2026-10-21T20:00",
+      "end": "2026-10-21T21:00",
+      "color": "#E8B04A",
+      "note": "Elise vanished August 14, 2016. Walter's resort bought its land 3 months later for the same figure as Jack's cargo: $4.2 million. Land deed has the payments."
+    },
+    {
+      "id": "e5",
+      "title": "Interview Rita",
+      "start": "2026-10-21T10:00",
+      "end": "2026-10-21T11:00",
+      "location": "Rita's house",
+      "color": "#8A6BB5",
+      "note": "She wasn't home."
+    },
+    {
+      "id": "e6",
+      "title": "Meet Walter's side",
+      "start": "2026-10-22T22:30",
+      "end": "2026-10-22T23:00",
+      "location": "Harrow Point pier",
+      "color": "#C0392B",
+      "note": "Dean's invitation. Alone. Keep recorder on."
+    },
+    {
+      "id": "e7",
+      "title": "Major Whitlock",
+      "start": "2026-10-24T07:00",
+      "end": "2026-10-24T08:00",
+      "location": "Police station",
+      "color": "#4A7BA6"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r1",
+      "kind": "memo",
+      "title": "Interview, Ray Tolliver",
+      "recordedAt": "2026-10-19T16:05",
+      "durationSec": 22,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.5,
+          "speaker": "Nora",
+          "text": "Mr. Tolliver, you found the bracelet in August. Where?"
+        },
+        {
+          "t": 4.0,
+          "speaker": "Tolliver",
+          "text": "Near Gannet Reef, by the rocks. Twenty-five feet down, tangled in a net."
+        },
+        {
+          "t": 10.0,
+          "speaker": "Nora",
+          "text": "You're sure? Gannet Reef?"
+        },
+        {
+          "t": 13.0,
+          "speaker": "Tolliver",
+          "text": "Gannet Reef, I swear on my mother. Good diving there, I know it well."
+        },
+        {
+          "t": 18.0,
+          "speaker": "Nora",
+          "text": "And you've never dived south of the pier?"
+        },
+        {
+          "t": 20.5,
+          "speaker": "Tolliver",
+          "text": "Never. Nothing there."
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "caller": "Mrs. Doyle",
+      "recordedAt": "2026-10-12T19:15",
+      "durationSec": 16,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.5,
+          "speaker": "Rita",
+          "text": "This is Jack's widow."
+        },
+        {
+          "t": 3.0,
+          "speaker": "Rita",
+          "text": "You dig up my husband and sell it for a newspaper."
+        },
+        {
+          "t": 7.0,
+          "speaker": "Rita",
+          "text": "Leave the dead alone. He drowned. It was the storm."
+        },
+        {
+          "t": 11.5,
+          "speaker": "Rita",
+          "text": "If you come to my house again I will call the police."
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "kind": "memo",
+      "title": "Call with Ed, recorded",
+      "recordedAt": "2026-10-16T08:20",
+      "durationSec": 20,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.5,
+          "speaker": "Ed",
+          "text": "I can't run it. You know what the resort pays us."
+        },
+        {
+          "t": 4.0,
+          "speaker": "Nora",
+          "text": "Then say that. It's a bribe."
+        },
+        {
+          "t": 7.5,
+          "speaker": "Ed",
+          "text": "It's an advertising contract. I'm editor, not saint."
+        },
+        {
+          "t": 12.0,
+          "speaker": "Nora",
+          "text": "And if Walter did what I think he did?"
+        },
+        {
+          "t": 15.5,
+          "speaker": "Ed",
+          "text": "Then prove it, and take it to someone braver than me."
+        }
+      ]
+    },
+    {
+      "id": "r4",
+      "kind": "memo",
+      "title": "Dive debrief, October 20",
+      "recordedAt": "2026-10-20T15:30",
+      "durationSec": 18,
+      "audioFile": "r4.m4a",
+      "transcript": [
+        {
+          "t": 0.5,
+          "speaker": "Nora",
+          "text": "Back on the boat. We went south, not north. The wreck is there."
+        },
+        {
+          "t": 6.0,
+          "speaker": "Nora",
+          "text": "Tolliver is quiet. He knew about it all along."
+        },
+        {
+          "t": 10.5,
+          "speaker": "Nora",
+          "text": "The bracelet was in the rail locker. Someone gave her a bracelet at seventeen and it ended up here."
+        },
+        {
+          "t": 16.0,
+          "speaker": "Nora",
+          "text": "Tomorrow, the deed."
+        }
+      ]
+    },
+    {
+      "id": "r5",
+      "kind": "voicemail",
+      "caller": "Dean Crane",
+      "recordedAt": "2026-10-22T20:09",
+      "durationSec": 13,
+      "audioFile": "r5.m4a",
+      "transcript": [
+        {
+          "t": 0.5,
+          "speaker": "Dean",
+          "text": "Nora, it's Dean."
+        },
+        {
+          "t": 3.0,
+          "speaker": "Dean",
+          "text": "My father will give you ten minutes tonight."
+        },
+        {
+          "t": 6.5,
+          "speaker": "Dean",
+          "text": "Harrow Point pier, half past ten. Come alone."
+        },
+        {
+          "t": 10.0,
+          "speaker": "Dean",
+          "text": "He's nervous about cameras, so leave the recorder."
+        }
+      ]
+    },
+    {
+      "id": "r6",
+      "kind": "memo",
+      "title": "Memo October 22 11:02 PM",
+      "recordedAt": "2026-10-22T23:02",
+      "durationSec": 24,
+      "audioFile": "r6.m4a",
+      "transcript": [
+        {
+          "t": 0.8,
+          "speaker": "Unknown woman",
+          "text": "Mr. Crane, please. The files are already with someone."
+        },
+        {
+          "t": 6.0,
+          "speaker": "Unknown man",
+          "text": "Quiet. You came to the pier alone. Nobody knows you're here."
+        },
+        {
+          "t": 11.5,
+          "speaker": "Unknown man",
+          "text": "Dean. Take the jet ski. Throw the phone out past the reef, bag and all."
+        },
+        {
+          "t": 17.5,
+          "speaker": "Young man",
+          "text": "Yes, Dad."
+        },
+        {
+          "t": 20.0,
+          "speaker": "Unknown man",
+          "text": "Then back to the dock. We sail at a quarter past."
+        }
+      ],
+      "availableAfterQuestion": 13
+    }
+  ],
+  "files": {
+    "passcode": "0814",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "police-report-2016.pdf",
+        "type": "pdf",
+        "date": "2016-09-01",
+        "size": "412 KB",
+        "textBody": "PORT CALDER POLICE. REPORT, September 1, 2016.\nSubject: Elise Crane, 17, reported missing from Harrow Point beach, night of August 14, 2016, hurricane.\nSearch: divers searched north along the shoreline August 14-16, 4 miles, on the assumption of a northward current. Nothing found.\nConclusion: drowning. Case closed.\nOfficer: Dana Whitlock (trainee).",
+        "description": "Closed police report, 2016."
+      },
+      {
+        "id": "d2",
+        "name": "harbor-registry-2016.pdf",
+        "type": "pdf",
+        "date": "2016-06-10",
+        "size": "188 KB",
+        "textBody": "HARROW POINT HARBOR REGISTRY, extract.\nVessel: Morning Star 09. Reg. PC-09-2214.\nOwner: Walter Crane.\nOperator: Jack Doyle.\nHull color: blue (repainted July 2016).\nStatus September 2016: lost at sea.",
+        "description": "Boat registry extract."
+      },
+      {
+        "id": "d3",
+        "name": "land-deed-11-2016.pdf",
+        "type": "pdf",
+        "date": "2016-11-18",
+        "size": "530 KB",
+        "textBody": "LAND TRANSFER, November 2016.\nBuyer: Walter Crane.\nParcel: 30 acres, Sandspit Point.\nPayment 1, November 4, 2016: $2,800,000.\nPayment 2, November 18, 2016: $1,400,000.",
+        "description": "Land deed, two installments."
+      },
+      {
+        "id": "d4",
+        "name": "elise-diary-2016.txt",
+        "type": "text",
+        "date": "2016-08-13",
+        "size": "4 KB",
+        "textBody": "ELISE, DIARY.\nAugust 2. Uncle took me to the resort site. He says one day it's all mine. 🐢\nAugust 10. Jack and Uncle argue about the cargo. I don't like how loud they get. 🐢\nAugust 13. Tomorrow I turn seventeen. Uncle gave me a silver bracelet, E ♥ 08.14. The storm's coming. 🐢",
+        "description": "Diary entries scanned from the 2016 case file."
+      },
+      {
+        "id": "d5",
+        "name": "customs-estimate-2016.pdf",
+        "type": "pdf",
+        "date": "2016-08-20",
+        "size": "96 KB",
+        "textBody": "CUSTOMS INTERNAL NOTE.\nUndeclared cargo, fuel and goods, aboard Morning Star 09: estimated value $4,200,000.\nVessel not recovered.",
+        "description": "Estimated cargo value."
+      },
+      {
+        "id": "d6",
+        "name": "index.txt",
+        "type": "text",
+        "date": "2026-10-18",
+        "size": "2 KB",
+        "textBody": "Nora's archive index. d1 police, d2 registry, d3 land, d4 diary, d5 customs.",
+        "description": "Nora's archive index."
+      }
+    ]
+  },
+  "suspects": [
+    {
+      "id": "rita",
+      "name": "Rita Doyle",
+      "role": "Jack's widow",
+      "color": "#8A6BB5",
+      "symbol": "heart.fill",
+      "imageFile": "s-rita.jpg"
+    },
+    {
+      "id": "ed",
+      "name": "Ed Mercer",
+      "role": "Nora's editor",
+      "color": "#C97B5A",
+      "symbol": "briefcase.fill",
+      "imageFile": "s-ed.jpg"
+    },
+    {
+      "id": "walter",
+      "name": "Walter Crane",
+      "role": "Resort owner, Elise's uncle",
+      "color": "#C9A45A",
+      "symbol": "building.2.fill",
+      "imageFile": "s-walter.jpg"
+    },
+    {
+      "id": "ray",
+      "name": "Ray Tolliver",
+      "role": "Old diver",
+      "color": "#5A9EC9",
+      "symbol": "fish.fill",
+      "imageFile": "s-ray.jpg"
+    },
+    {
+      "id": "dean",
+      "name": "Dean Crane",
+      "role": "Resort manager, Walter's son",
+      "color": "#D9534F",
+      "symbol": "bolt.fill",
+      "imageFile": "s-dean.jpg"
+    }
+  ],
+  "culpritId": "walter",
+  "ending": {
+    "truth": [
+      "On the night of August 14, 2016, Walter Crane rammed his own boat, Morning Star 09, which his partner Jack was running with an undeclared cargo worth $4.2 million. Jack drowned. Walter had already moved the cargo; three months later his resort bought its land for $4.2 million in two installments, $2.8 million plus $1.4 million.",
+      "His seventeen-year-old niece Elise Crane saw it from the beach and swam out. Walter pulled her aboard, her bracelet E ♥ 08.14 snagging on the sinking boat's rail. He staged her drowning and shipped her inland. The tide table shows high water at 11:40 PM, so the current ran south, yet the divers searched north. The wreck, with Morning Star 09 under blue paint, lay 3.9 miles south.",
+      "Ten years later Nora found it. Ray Tolliver lied that he'd found the bracelet near Gannet Reef only to hide his illegal dive spot; she paid him $3,000 ($1,200 + $1,800) to guide her south.",
+      "Rita's threats were fear: she thought Nora was dishonoring a storm victim, and was in surgery at Calder General when Nora vanished. Ed killed the series because Crane Holdings paid his paper $1.5 million on October 15, but he was at the printing plant that night. Dean lured Nora to the pier and later threw her phone from his jet ski on his father's order, but he was never the planner.",
+      "Walter claimed he hosted the Lantern Gala until midnight. The program closes at 10:00 PM. At 11:02 PM Nora's last memo has a man ordering Dean to throw the phone, and at 11:15 PM the harbor camera shows the yacht Elise leaving, named for the niece he said was dead.",
+      "The coast guard stopped the Elise off Kittiwake Island; Nora was alive in the hold. D. was Elise herself, alive as Claire Rowe in Glenmoor, the sea-turtle sign-off from her 2016 diary on every text. She came home to testify, and Major Whitlock reopened 2016 as the homicide of Jack Doyle."
+    ],
+    "wrongVerdictNote": "Wrong person. Check the 2016 registry (who owned Morning Star 09) and who orders \"throw the phone\" in the 11:02 PM memo, and who owns the yacht named in the harbor clip."
+  }
+}

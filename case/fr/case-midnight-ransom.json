@@ -1,0 +1,1816 @@
+{
+  "id": "midnight-ransom",
+  "title": "Rançon de minuit",
+  "language": "fr",
+  "voices": {
+    "Appelant": {
+      "gender": "male",
+      "pitch": 0.7,
+      "rate": 0.9
+    },
+    "Cne Whitlock": {
+      "gender": "male"
+    },
+    "Claire": {
+      "gender": "female"
+    },
+    "Daniel": {
+      "gender": "male"
+    },
+    "Frank": {
+      "gender": "male"
+    },
+    "Frank (chauffeur)": {
+      "gender": "male"
+    },
+    "Mme Hartley": {
+      "gender": "female"
+    },
+    "Nina": {
+      "gender": "female"
+    },
+    "Numéro inconnu": {
+      "gender": "male",
+      "pitch": 0.7,
+      "rate": 0.9
+    }
+  },
+  "narrator": {
+    "name": "Dana Whitlock",
+    "role": "Négociatrice de la police, capitaine",
+    "avatarSymbol": "shield.lefthalf.filled"
+  },
+  "intro": [
+    {
+      "type": "news",
+      "channel": "Kestrel TV - Flash du matin",
+      "headline": "Un garçon de 10 ans enlevé devant son école ; son père disparaît lors de la remise de rançon",
+      "videoFile": "intro_news.mp4",
+      "posterFile": "intro_news_poster.jpg",
+      "durationSec": 25,
+      "lines": [
+        {
+          "t": 0.5,
+          "speaker": "Présentateur",
+          "text": "Bonjour. La police de Kestrel City recherche un garçon de dix ans enlevé devant son école hier après-midi."
+        },
+        {
+          "t": 7.0,
+          "speaker": "Présentateur",
+          "text": "Owen Hartley a été vu pour la dernière fois devant le portail de l'école primaire Larchwood."
+        },
+        {
+          "t": 12.5,
+          "speaker": "Présentateur",
+          "text": "Son père, l'exportateur de produits de la mer Daniel Hartley, s'est rendu seul à la remise de rançon peu avant minuit."
+        },
+        {
+          "t": 19.0,
+          "speaker": "Présentateur",
+          "text": "Sa voiture a été retrouvée sur le pont de Harrow à 0 h 41. Aucune trace de M. Hartley."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "20 septembre, 5 h 40. Il fait encore nuit sur Kestrel City. Ce flash passe en boucle toutes les demi-heures depuis minuit."
+    },
+    {
+      "type": "calls",
+      "contact": "Daniel - portable",
+      "attempts": 5,
+      "answered": true,
+      "answeredBy": "Cne Whitlock",
+      "audioFile": "intro_call.m4a",
+      "thoughts": [
+        "5 h 12. Sa mère appelle le numéro de son fils pour la cinquième fois.",
+        "Le téléphone est dans un sachet à scellés de la police.",
+        "5 h 38. Quelqu'un décroche enfin."
+      ],
+      "lines": [
+        {
+          "t": 0.4,
+          "speaker": "Mme Hartley",
+          "text": "Daniel ? Daniel, c'est toi ?"
+        },
+        {
+          "t": 3.5,
+          "speaker": "Cne Whitlock",
+          "text": "Madame Hartley, ici la capitaine Whitlock, de la police de Kestrel City. J'ai le téléphone de Daniel."
+        },
+        {
+          "t": 9.0,
+          "speaker": "Mme Hartley",
+          "text": "Où est mon fils ? Où est mon petit-fils ?"
+        },
+        {
+          "t": 12.5,
+          "speaker": "Cne Whitlock",
+          "text": "Nous ne savons pas encore. Sa voiture était sur le pont de Harrow à 0 h 41. Le téléphone était à l'intérieur."
+        },
+        {
+          "t": 19.0,
+          "speaker": "Cne Whitlock",
+          "text": "Le ravisseur rappellera ce téléphone aujourd'hui à 18 h. D'ici là, restez chez vous, s'il vous plaît."
+        },
+        {
+          "t": 25.5,
+          "speaker": "Mme Hartley",
+          "text": "Retrouvez-les. Je vous en supplie."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Je suis la capitaine Dana Whitlock, négociatrice de la police. Daniel Hartley, exportateur de produits de la mer, nous a désobéi et s'est rendu seul à la remise."
+    },
+    {
+      "type": "image",
+      "color": "#1F2A44",
+      "symbol": "moon.stars.fill",
+      "caption": "Pont de Harrow, 0 h 41. Sa voiture, portières déverrouillées. Le téléphone sur le tableau de bord.",
+      "imageFile": "p05.jpg"
+    },
+    {
+      "type": "lockscreen",
+      "time": "5:40 AM",
+      "date": "Dimanche 20 septembre",
+      "wallpaperColor": "#1F2A44",
+      "notifications": [
+        {
+          "app": "Messages",
+          "title": "Maman",
+          "body": "Daniel, réponds, je t'en prie. Je t'en prie.",
+          "time": "5:12 AM"
+        },
+        {
+          "app": "Calendrier",
+          "title": "Le ravisseur appelle ce téléphone",
+          "body": "Aujourd'hui, 18 h",
+          "time": "6:00 PM"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Son fils Owen, dix ans, a été enlevé devant l'école hier à 16 h 30. Daniel a viré une partie de la rançon et apporté le reste en liquide. Le sac a disparu. L'homme aussi."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Combien de temps avons-nous ?",
+          "replies": [
+            "Douze heures et vingt minutes. Le ravisseur a dit qu'il appellerait ce téléphone à 18 h. Quand il sonnera, il me faudra un nom pour faire pression."
+          ]
+        },
+        {
+          "text": "Pourquoi le téléphone suffirait-il ?",
+          "replies": [
+            "Parce que Daniel écrivait, photographiait et enregistrait tout ce qui lui semblait important. Il ignorait simplement ce qui comptait le plus."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Quatre personnes gravitent autour de cette famille : le chauffeur, l'ex-femme, un concurrent, la nounou. Je dois savoir lequel ment. Chaque heure compte."
+    },
+    {
+      "type": "text",
+      "text": "Première tâche : ouvrez Photos. L'avis de l'école, pris hier matin. Combien de temps Owen est-il vraiment resté seul ?"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "Le téléphone est ouvert sur Photos. Hier après-midi, l'école d'Owen a affiché un avis sur le portail. Avant toute chose : combien de temps est-il vraiment resté seul ?",
+      "prompt": "À quelle heure l'école d'Owen a-t-elle réellement fini le 19 septembre ?",
+      "accepted": [
+        "16:30",
+        "16h30",
+        "16 h 30",
+        "1630",
+        "4h30",
+        "16h30 pile",
+        "seize heures trente",
+        "4 h 30",
+        "4:30 pm",
+        "4:30pm",
+        "430pm",
+        "430 pm",
+        "4.30 pm",
+        "16.30",
+        "half past four",
+        "16:30 sharp",
+        "4:30",
+        "4:30 sharp"
+      ],
+      "nearMisses": [
+        {
+          "answer": "17 h 30",
+          "reply": "C'est l'heure que quelqu'un a donnée à la nounou. Lisez ce que dit l'avis de l'école lui-même."
+        },
+        {
+          "answer": "15 h 30",
+          "reply": "Trop tôt. Lisez la ligne sur la sortie des classes dans l'avis."
+        }
+      ],
+      "correctReply": "Exact. La cloche a sonné à 16 h 30. Celui qui a dit 17 h 30 a livré le garçon à la rue pendant une heure.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-nina",
+            "label": "Conversation avec Nina, la nounou"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Regardez dans l'appli Photos, la photo de l'avis de l'école.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Ouvrez la photo de l'avis de l'école prise le 19 septembre.",
+          "appId": "photos",
+          "itemId": "p02"
+        },
+        {
+          "level": 3,
+          "text": "L'heure de sortie figure sur la ligne en gras de l'avis, sous la date.",
+          "appId": "photos",
+          "itemId": "p02"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Nina pensait être à l'heure. Sa conversation avec Daniel montre pourquoi elle est arrivée si tard.",
+      "prompt": "Qui a dit à Nina que l'école finirait à 17 h 30 ?",
+      "accepted": [
+        "Frank",
+        "Frank Dorsey",
+        "Dorsey",
+        "M. Dorsey",
+        "chauffeur",
+        "Frank le chauffeur",
+        "chauffeur de Daniel",
+        "chauffeur de la famille",
+        "Mr. Dorsey",
+        "Mr Dorsey",
+        "Mr. Frank",
+        "the driver",
+        "Frank the driver",
+        "driver Frank",
+        "Daniel's driver",
+        "Hartley's driver",
+        "the family driver",
+        "family driver"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Daniel",
+          "reply": "Daniel est la victime ici, et il a cru ce qu'on lui disait. Qui a transmis le message ?"
+        },
+        {
+          "answer": "Claire",
+          "reply": "Claire n'était pas en contact avec la nounou. Lisez les propres mots de Nina."
+        }
+      ],
+      "correctReply": "Exact. Frank, le chauffeur de la famille, a donné une fausse heure à Nina. Retenez qu'il connaissait les habitudes.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lisez la conversation avec Nina.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Ouvrez la conversation avec Nina et lisez ses messages à partir de 17 h 34.",
+          "appId": "messages",
+          "itemId": "c-nina"
+        },
+        {
+          "level": 3,
+          "text": "Dans son message de 17 h 41, Nina écrit : « Frank m'a dit 17 h 30. »",
+          "appId": "messages",
+          "itemId": "c-nina"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "mediaOnly": true,
+      "context": "Le Dictaphone est ouvert. Le premier enregistrement est l'appel du ravisseur à 18 h 02, le 19 septembre.",
+      "prompt": "Quel montant total de rançon l'appelant a-t-il exigé ?",
+      "accepted": [
+        "80000",
+        "80 000",
+        "80 000 $",
+        "$80,000",
+        "80k",
+        "80 000 dollars",
+        "quatre-vingt mille",
+        "quatre-vingt mille dollars",
+        "80,000",
+        "$80k",
+        "80 thousand",
+        "eighty thousand",
+        "80 grand",
+        "80000 dollars",
+        "80,000 dollars",
+        "eighty thousand dollars",
+        "80 thousand dollars"
+      ],
+      "nearMisses": [
+        {
+          "answer": "48,000",
+          "reply": "Ce n'est que la partie qu'il devait virer d'abord. Écoutez le prix total."
+        },
+        {
+          "answer": "32,000",
+          "reply": "C'est la partie en liquide. L'appelant a d'abord annoncé un total plus élevé."
+        }
+      ],
+      "correctReply": "Exact. Quatre-vingt mille dollars pour un garçon de dix ans.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Écoutez l'appel de rançon dans le Dictaphone.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Ouvrez l'appel de 18 h 02 provenant du numéro inconnu.",
+          "appId": "voiceMemos",
+          "itemId": "r1"
+        },
+        {
+          "level": 3,
+          "text": "Écoutez vers 0:10 dans la transcription. L'appelant annonce le prix en milliers.",
+          "appId": "voiceMemos",
+          "itemId": "r1"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "L'appelant a dit qu'une partie irait sur un portefeuille électronique et le reste en liquide. L'appli Banque montre ce que Daniel a déjà envoyé.",
+      "prompt": "Combien d'argent liquide restait-il à Daniel à apporter à la remise ?",
+      "accepted": [
+        "32000",
+        "32 000",
+        "32 000 $",
+        "$32,000",
+        "32k",
+        "32 000 dollars",
+        "trente-deux mille",
+        "trente-deux mille dollars",
+        "32,000",
+        "$32k",
+        "32 thousand",
+        "thirty-two thousand",
+        "thirty two thousand",
+        "32 grand",
+        "32000 dollars",
+        "32,000 dollars",
+        "thirty-two thousand dollars"
+      ],
+      "nearMisses": [
+        {
+          "answer": "48,000",
+          "reply": "C'est ce que Daniel a déjà viré. Combien reste-t-il sur le total ?"
+        },
+        {
+          "answer": "80,000",
+          "reply": "C'est la rançon totale. Soustrayez ce qui a déjà été viré."
+        }
+      ],
+      "correctReply": "Exact. 80 000 $ moins le virement de 48 000 $, il reste 32 000 $ dans un sac noir.",
+      "unlocks": {
+        "apps": [
+          "calendar"
+        ],
+        "items": [
+          {
+            "id": "photos.p08",
+            "label": "Photo d'un cours de poterie"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Cherchez le gros virement d'hier soir dans l'appli Banque.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "Ouvrez le virement du 19 septembre vers le portefeuille électronique.",
+          "appId": "bank",
+          "itemId": "t-wallet"
+        },
+        {
+          "level": 3,
+          "text": "Prenez le total annoncé dans l'appel, 80 000 $, et soustrayez le montant du virement.",
+          "appId": "bank",
+          "itemId": "t-wallet"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "Retour à l'appel de 18 h 02. La voix du ravisseur est déformée, mais pas le décor sonore.",
+      "prompt": "Quel bruit entend-on derrière le ravisseur à 0:21 ?",
+      "accepted": [
+        "corne de brume",
+        "sirène de bateau",
+        "corne de bateau",
+        "sirène de navire",
+        "corne",
+        "klaxon de bateau",
+        "sirène de cargo",
+        "corne de navire",
+        "ship horn",
+        "horn",
+        "a ship horn",
+        "ship's horn",
+        "boat horn",
+        "a horn",
+        "the ship horn",
+        "foghorn",
+        "a boat horn",
+        "ferry horn",
+        "cargo ship horn",
+        "ship horn sound"
+      ],
+      "nearMisses": [
+        {
+          "answer": "moteur",
+          "reply": "Réécoutez. Ça vient de la mer, pas de la route."
+        },
+        {
+          "answer": "sirène de police",
+          "reply": "Pas une sirène de police. Pensez à quelque chose qu'on entend dans un port."
+        }
+      ],
+      "correctReply": "Exact. Une sirène de bateau : l'appelant était près d'un port. Gardez-le en tête, avec sa curieuse expression.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Réécoutez l'appel de rançon.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Ouvrez l'appel de 18 h 02 et lisez la ligne à 0:21.",
+          "appId": "voiceMemos",
+          "itemId": "r1"
+        },
+        {
+          "level": 3,
+          "text": "À 0:21, la transcription indique qu'une sirène de bateau retentit.",
+          "appId": "voiceMemos",
+          "itemId": "r1"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "Claire a envoyé des textos furieux et se bat contre Daniel pour la garde. Fait-elle pour autant une ravisseuse ? Le calendrier contient un événement partagé ce jour-là.",
+      "prompt": "Où était Claire à 16 h 30 le 19 septembre ?",
+      "accepted": [
+        "Fernvale",
+        "cours de poterie",
+        "poterie",
+        "à Fernvale",
+        "atelier de poterie",
+        "Fernvale Pottery",
+        "cours de poterie à Fernvale",
+        "atelier de poterie de Fernvale",
+        "pottery class",
+        "pottery",
+        "in Fernvale",
+        "pottery studio",
+        "a pottery class in Fernvale",
+        "at a pottery class",
+        "pottery class in Fernvale",
+        "Fernvale pottery studio",
+        "pottery class at Fernvale",
+        "at Fernvale Pottery"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Kestrel City",
+          "reply": "Elle habite à Kestrel City, mais le calendrier la place ailleurs à 16 h 30."
+        },
+        {
+          "answer": "chez elle",
+          "reply": "L'événement partagé mentionne un autre lieu."
+        }
+      ],
+      "correctReply": "Exact. Fernvale, les mains dans l'argile, à 32 km de là et filmée à 16 h 20. Claire est hors de cause pour le portail de l'école.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Vidéo de dashcam devant le portail de l'école"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Ouvrez le Calendrier et regardez le 19 septembre.",
+          "appId": "calendar"
+        },
+        {
+          "level": 2,
+          "text": "Ouvrez l'événement partagé « Cours de poterie » du 19 septembre, puis la photo du cours.",
+          "appId": "calendar",
+          "itemId": "e1"
+        },
+        {
+          "level": 3,
+          "text": "L'événement et la photo du cours (prise à 16 h 20) mentionnent tous deux Fernvale.",
+          "appId": "calendar",
+          "itemId": "e1"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "Le mail de menace de Russell fait peur. Mais quand a-t-il été écrit ?",
+      "prompt": "À quelle date le mail de menace de Russell a-t-il été envoyé ?",
+      "accepted": [
+        "3 juin",
+        "03/06",
+        "3/6",
+        "03/06/2026",
+        "3 juin 2026",
+        "2026-06-03",
+        "3/06",
+        "03.06",
+        "June 3",
+        "3 June",
+        "6/3",
+        "06/03",
+        "June 3rd",
+        "3rd June",
+        "06/03/2026",
+        "6/3/2026",
+        "June 3, 2026",
+        "3 June 2026",
+        "06-03",
+        "06.03",
+        "June 3rd 2026"
+      ],
+      "nearMisses": [
+        {
+          "answer": "19 septembre",
+          "reply": "C'est le jour de l'enlèvement d'Owen. Vérifiez la date du mail lui-même."
+        },
+        {
+          "answer": "9/19",
+          "reply": "C'est le jour de l'enlèvement d'Owen. Vérifiez la date du mail lui-même."
+        }
+      ],
+      "correctReply": "Exact. Écrit le 3 juin, il y a plus de trois mois. Et ce jour-là, Russell était à Port Calder.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "mail.m-garage",
+            "label": "Facture du garage"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Ouvrez l'application Mail.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Ouvrez le mail de Russell Voss.",
+          "appId": "mail",
+          "itemId": "m-russell"
+        },
+        {
+          "level": 3,
+          "text": "Regardez la date et l'heure affichées en haut de ce mail.",
+          "appId": "mail",
+          "itemId": "m-russell"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "Passons à la vidéo de la dashcam devant l'école. Une voiture s'arrête le long du trottoir à 16 h 34.",
+      "prompt": "Quelle plaque d'immatriculation apparaît dans la vidéo de la dashcam à 16 h 34 ?",
+      "accepted": [
+        "6KTR 428",
+        "6KTR428",
+        "6KTR-428",
+        "plaque 6KTR 428",
+        "plate 6KTR 428",
+        "6KTR 428 plate"
+      ],
+      "nearMisses": [
+        {
+          "answer": "6KTR 482",
+          "reply": "Presque, mais les deux derniers chiffres sont inversés. Relisez la plaque."
+        },
+        {
+          "answer": "6KTR 248",
+          "reply": "Presque, mais les deux premiers chiffres sont inversés."
+        }
+      ],
+      "correctReply": "Exact. Une berline grise, immatriculée 6KTR 428, a emmené le garçon.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p11",
+            "label": "Photo d'une berline grise"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Regardez la vidéo dans Photos/Vidéos.",
+          "appId": "videos"
+        },
+        {
+          "level": 2,
+          "text": "Ouvrez la vidéo de la dashcam devant l'école, horodatée 16 h 34.",
+          "appId": "videos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "Mettez sur pause à 16:34:10 : la plaque est sur le pare-chocs arrière de la berline grise.",
+          "appId": "videos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "context": "La plaque est connue. La facture du garage indique le propriétaire.",
+      "prompt": "À qui appartient la voiture 6KTR 428 d'après la facture du garage ?",
+      "accepted": [
+        "Frank",
+        "Frank Dorsey",
+        "Dorsey",
+        "M. Dorsey",
+        "le chauffeur",
+        "Frank le chauffeur",
+        "chauffeur de Daniel",
+        "chauffeur de la famille",
+        "Mr. Dorsey",
+        "Mr Dorsey",
+        "Mr. Frank",
+        "the driver",
+        "Frank the driver",
+        "driver Frank",
+        "Daniel's driver",
+        "Hartley's driver",
+        "the family driver",
+        "family driver"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Daniel",
+          "reply": "Les voitures de Daniel sont la Mercedes noire et la camionnette de l'entreprise. Lisez la ligne « propriétaire » sur la facture."
+        },
+        {
+          "answer": "Claire",
+          "reply": "Claire n'a aucun lien avec cette voiture. Lisez la ligne « propriétaire »."
+        }
+      ],
+      "correctReply": "Exact. La voiture appartient à Frank Dorsey, l'homme qui a dit 17 h 30 à Nina.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "voiceMemos.r4",
+            "label": "Message vocal du 19 septembre, 20 h 41"
+          },
+          {
+            "id": "notes.n3",
+            "label": "Note sur la paie"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Ouvrez le mail du garage dans Mail.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Ouvrez la facture du garage concernant le véhicule 6KTR 428.",
+          "appId": "mail",
+          "itemId": "m-garage"
+        },
+        {
+          "level": 3,
+          "text": "Le propriétaire enregistré est indiqué à côté du numéro de plaque.",
+          "appId": "mail",
+          "itemId": "m-garage"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "context": "Un message vocal de Frank lui-même est arrivé le 19 septembre à 20 h 41, un appel que Daniel n'a jamais pris. Frank semble se parler à lui-même.",
+      "prompt": "Comment Frank appelle-t-il le point de rendez-vous dans son message vocal ?",
+      "accepted": [
+        "l'allée habituelle",
+        "allée habituelle",
+        "à l'allée habituelle",
+        "l'allée d'habitude",
+        "allée d'habitude",
+        "the usual lane",
+        "usual lane",
+        "at the usual lane",
+        "the usual lane meeting point",
+        "usual lane meeting point"
+      ],
+      "nearMisses": [
+        {
+          "answer": "le pont",
+          "reply": "Le pont, c'est là où la rançon a été déposée, pas l'endroit qu'il marmonne."
+        }
+      ],
+      "correctReply": "Exact. « L'allée habituelle », c'est la même expression que le ravisseur à la voix déformée a laissé échapper à 0:24 dans l'appel de rançon.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p14",
+            "label": "Vieille photo du port de Gannet Point"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Ouvrez Dictaphone.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Écoutez le message vocal de 20 h 41 du 19 septembre.",
+          "appId": "voiceMemos",
+          "itemId": "r4"
+        },
+        {
+          "level": 3,
+          "text": "Frank dit où Wade attend à 23 h 50 : l'allée habituelle.",
+          "appId": "voiceMemos",
+          "itemId": "r4"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "Frank parle d'un entrepôt près d'un port. Une vieille photo du port de pêche de Gannet Point est maintenant accessible.",
+      "prompt": "Quel numéro est peint sur l'entrepôt de la photo ?",
+      "accepted": [
+        "K7",
+        "K 7",
+        "K-7",
+        "entrepôt K7",
+        "entrepôt K-7",
+        "entrepôt K 7",
+        "numéro K7",
+        "warehouse K7",
+        "k7 warehouse",
+        "warehouse K-7",
+        "warehouse K 7",
+        "number K7"
+      ],
+      "nearMisses": [
+        {
+          "answer": "K1",
+          "reply": "Regardez bien le numéro peint, pas le bâtiment d'à côté."
+        }
+      ],
+      "correctReply": "Exact. Entrepôt K7, port de pêche de Gannet Point. Frank pose juste devant, avec un homme en chapeau de paille.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v02",
+            "label": "Vidéo de surveillance de l'entrée du port, 0 h 23"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Ouvrez Photos.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Ouvrez la photo prise au port de pêche de Gannet Point en avril.",
+          "appId": "photos",
+          "itemId": "p14"
+        },
+        {
+          "level": 3,
+          "text": "Les grandes lettres blanches sont peintes sur le rideau métallique derrière Frank.",
+          "appId": "photos",
+          "itemId": "p14"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "mediaOnly": true,
+      "context": "Dernière pièce : la vidéo de la caméra de l'entrée du port. Comparez-la avec l'heure du dépôt dans le calendrier de Daniel.",
+      "prompt": "Combien de minutes après le dépôt (0 h 05) la camionnette arrive-t-elle au port ?",
+      "accepted": [
+        "18",
+        "18 minutes",
+        "18 min",
+        "dix-huit",
+        "dix-huit minutes",
+        "00:18",
+        "0:18",
+        "18 minutes plus tard",
+        "eighteen",
+        "eighteen minutes",
+        "18 mins",
+        "18 minutes later"
+      ],
+      "nearMisses": [
+        {
+          "answer": "23",
+          "reply": "23, ce sont les minutes affichées. Combien de temps après 0 h 05 ?"
+        },
+        {
+          "answer": "28",
+          "reply": "Recomptez : de 0 h 05 à 0 h 23."
+        }
+      ],
+      "correctReply": "Exact. 18 minutes entre le pont et l'entrepôt K7. Daniel était déjà dans la camionnette.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Regardez la vidéo de l'entrée du port, puis consultez le Calendrier.",
+          "appId": "videos"
+        },
+        {
+          "level": 2,
+          "text": "L'incrustation de la vidéo indique 0 h 23 ; l'événement « Dépôt » du calendrier commence à 0 h 05.",
+          "appId": "videos",
+          "itemId": "v02"
+        },
+        {
+          "level": 3,
+          "text": "0 h 23 moins 0 h 05 font 18 minutes.",
+          "appId": "videos",
+          "itemId": "v02"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Non. Relisez ce qu'il y a sur le téléphone.",
+    "Ça ne colle pas. Le temps presse, revérifiez l'élément.",
+    "Non. L'info dont vous avez besoin est toujours sur le téléphone.",
+    "Ça ne colle pas. Revérifiez les heures et les chiffres."
+  ],
+  "finalePrompt": "Vous avez tous les faits du téléphone. D'après eux, qui a organisé l'enlèvement ?",
+  "phone": {
+    "ownerName": "Daniel Hartley",
+    "clock": "5:40 AM",
+    "today": "2026-09-20",
+    "wallpaperColor": "#1F2A44",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#4A9BD6",
+        "symbol": "heart.fill",
+        "caption": "Owen et son cerf-volant",
+        "imageFile": "p01.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 9,
+        "markedDays": [
+          19,
+          20,
+          24
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Messages",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "Aucun message pour l'instant",
+        "placeholderCaption": "Messages de Daniel",
+        "badgeCount": 6
+      },
+      {
+        "id": "photos",
+        "name": "Photos",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "Aucune photo pour l'instant",
+        "placeholderCaption": "Photos du téléphone",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notes",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": true,
+        "emptyMessage": "Aucune note pour l'instant",
+        "placeholderCaption": "Notes de Daniel",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Dictaphone",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aucun enregistrement pour l'instant",
+        "placeholderCaption": "Enregistrements et messages vocaux",
+        "badgeCount": 0
+      },
+      {
+        "id": "bank",
+        "name": "Banque",
+        "symbol": "building.columns.fill",
+        "color": "#007AFF",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aucune transaction pour l'instant",
+        "placeholderCaption": "Relevé de Daniel",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "Mail",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aucun mail pour l'instant",
+        "placeholderCaption": "Mails de Daniel",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "Calendrier",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aucun événement pour l'instant",
+        "placeholderCaption": "Calendrier de Daniel",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-nina",
+      "name": "Nina (nounou)",
+      "color": "#7BC95A",
+      "unread": false,
+      "availableAfterQuestion": 1,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-09-19T15:55",
+          "text": "M. Hartley, Frank vient de me dire que l'école finit à 17 h 30 aujourd'hui à cause d'une réunion des profs. Je partirai à 17 h 10."
+        },
+        {
+          "from": "me",
+          "time": "2026-09-19T15:58",
+          "text": "OK, merci Nina."
+        },
+        {
+          "from": "them",
+          "time": "2026-09-19T17:34",
+          "text": "M. Hartley !! Owen n'est pas là ! Je suis arrivée au portail à 17 h 31, il n'y a personne ! Le gardien dit que tout le monde est parti à 16 h 30 !"
+        },
+        {
+          "from": "me",
+          "time": "2026-09-19T17:35",
+          "text": "QUOI ? Restez là. Je vous appelle."
+        },
+        {
+          "from": "them",
+          "time": "2026-09-19T17:41",
+          "text": "Je vous jure. Frank m'a dit 17 h 30. Il m'a envoyé un SMS lui-même à 15 h 42. Je suis vraiment désolée."
+        },
+        {
+          "from": "them",
+          "time": "2026-09-19T20:15",
+          "text": "Des nouvelles ? Je n'arrête pas de pleurer. Dites-moi qu'il va bien, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "id": "c-frank",
+      "name": "Frank (chauffeur)",
+      "color": "#5A7BC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-09-12T09:10",
+          "text": "Patron, je peux vous demander une autre avance ? Ma belle-mère est malade."
+        },
+        {
+          "from": "me",
+          "time": "2026-09-12T09:25",
+          "text": "Encore ? OK, 1 200 $. C'est la dernière fois, Frank."
+        },
+        {
+          "from": "them",
+          "time": "2026-09-19T16:12",
+          "text": "Patron, je suis au garage avec ma voiture perso, les plaquettes de frein. De retour à 17 h pour la tournée du soir."
+        },
+        {
+          "from": "me",
+          "time": "2026-09-19T16:14",
+          "text": "OK."
+        },
+        {
+          "from": "them",
+          "time": "2026-09-19T22:48",
+          "text": "Patron, laissez-moi vous conduire ce soir. S'il vous plaît. N'y allez pas seul."
+        },
+        {
+          "from": "me",
+          "time": "2026-09-19T22:52",
+          "text": "Non. Ils ont dit seul. Reste chez toi, Frank."
+        },
+        {
+          "from": "them",
+          "time": "2026-09-19T22:53",
+          "text": "Oui patron. Je serai à la maison avec ma femme, à prier."
+        }
+      ]
+    },
+    {
+      "id": "c-claire",
+      "name": "Claire",
+      "color": "#C95A7B",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-09-10T20:02",
+          "text": "L'audience est le 24. Je veux Owen tous les week-ends, sinon mon avocat va t'enterrer."
+        },
+        {
+          "from": "me",
+          "time": "2026-09-10T20:30",
+          "text": "On verra au tribunal."
+        },
+        {
+          "from": "them",
+          "time": "2026-09-17T21:15",
+          "text": "Tu es un père horrible. Il m'a dit que tu avais oublié son spectacle."
+        },
+        {
+          "from": "me",
+          "time": "2026-09-19T14:05",
+          "text": "Owen est avec moi aujourd'hui. Nina va le chercher. N'appelle pas l'école."
+        },
+        {
+          "from": "them",
+          "time": "2026-09-19T14:07",
+          "text": "Très bien. Je suis en déplacement jusqu'au soir. N'appelle pas."
+        },
+        {
+          "from": "them",
+          "time": "2026-09-19T18:20",
+          "text": "OÙ EST-IL ?? L'école m'a appelée ! Qu'est-ce que tu as fait ?? S'il lui arrive quoi que ce soit, ce sera ta faute !!"
+        }
+      ]
+    },
+    {
+      "id": "c-joyce",
+      "name": "Joyce Mercer (Assoc. des produits de la mer)",
+      "color": "#B45AC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-09-19T16:44",
+          "text": "Ton ami Russell est au salon de Port Calder, toujours avec cette cravate affreuse. Il boude au pavillon Tidewater depuis ce matin.",
+          "imageFile": "p07.jpg"
+        },
+        {
+          "from": "me",
+          "time": "2026-09-19T16:50",
+          "text": "Ha. Dis-lui bonjour de ma part."
+        }
+      ]
+    },
+    {
+      "id": "c-unknown",
+      "name": "Inconnu (555) 010-0455",
+      "color": "#8E8E93",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-09-19T19:14",
+          "text": "Portefeuille (555) 010-0455. Première partie avant 22 h 00. L'argent liquide ensuite. Pas de police."
+        },
+        {
+          "from": "me",
+          "time": "2026-09-19T22:10",
+          "text": "Envoyé. Je vous en prie, laissez-moi parler à mon fils."
+        },
+        {
+          "from": "them",
+          "time": "2026-09-19T22:11",
+          "text": "Reçu. Attendez mon appel."
+        }
+      ]
+    },
+    {
+      "id": "c-mom",
+      "name": "Maman",
+      "color": "#C97B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-09-19T21:30",
+          "text": "Daniel, Owen a appelé ? Je n'arrive pas à dormir."
+        },
+        {
+          "from": "me",
+          "time": "2026-09-19T21:34",
+          "text": "Pas encore, maman. Je m'en occupe. N'en parle à personne."
+        },
+        {
+          "from": "them",
+          "time": "2026-09-19T23:50",
+          "text": "Sois prudent, mon fils."
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "p01",
+      "fileName": "IMG_4102.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-09-06T16:20",
+      "location": "Cape Wren, Kestrel City",
+      "color": "#4A9BD6",
+      "symbol": "heart.fill",
+      "caption": "Owen et son cerf-volant",
+      "description": "Owen, dix ans, casquette rouge, tout sourire, tient un cerf-volant bleu sur la plage."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_4388.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2026-09-19T07:05",
+      "location": "École primaire de Larchwood",
+      "color": "#E8B04A",
+      "symbol": "graduationcap.fill",
+      "caption": "Avis de l'école",
+      "description": "Panneau d'affichage au portail de l'école : « JOURNÉE DE RATTRAPAGE, samedi 19 septembre. Cours de 7 h 30 à 11 h 30 et de 13 h 30 à 16 h 30. Sortie pour TOUTES les classes : 16 h 30. »"
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_3961.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2026-08-30T08:10",
+      "location": "Maison de Daniel",
+      "color": "#5A7BC9",
+      "symbol": "car.fill",
+      "caption": "Daniel et Frank près de la voiture",
+      "description": "Daniel et son chauffeur Frank Dorsey posent à côté de la Mercedes noire. Frank porte des lunettes de soleil et une casquette bleu marine."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_4401.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2026-09-19T22:45",
+      "location": "Bureau de Daniel",
+      "color": "#2E2E2E",
+      "symbol": "bag.fill",
+      "caption": "Le sac noir",
+      "description": "Un sac de sport noir ouvert sur un bureau : des liasses de billets de 100 $. Note de Daniel : 32 000 $."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_4406.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2026-09-19T23:52",
+      "location": "Harrow Bridge",
+      "color": "#1F2A44",
+      "symbol": "moon.stars.fill",
+      "caption": "Harrow Bridge de nuit",
+      "description": "Harrow Bridge de nuit, le troisième lampadaire depuis l'extrémité sud éclairé en orange, les phares de la voiture au premier plan."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_2210.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2024-02-10T11:00",
+      "location": "Kestrel City",
+      "color": "#C97B5A",
+      "symbol": "figure.2.and.child.holdinghands",
+      "caption": "Vieille photo de famille",
+      "description": "Claire, Daniel et Owen, sept ans, à une table de Noël, tous souriants."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_4392.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2026-09-19T16:41",
+      "location": "Port Calder",
+      "color": "#C95A7B",
+      "symbol": "briefcase.fill",
+      "caption": "Russell au salon",
+      "description": "Russell en costume gris au pavillon Tidewater du salon des produits de la mer de Port Calder. Une banderole indique « Seafood Expo, Port Calder, 09/19 » et une horloge affiche 16 h 41."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_4377.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2026-09-19T16:20",
+      "location": "Fernvale",
+      "color": "#C9915A",
+      "symbol": "camera.fill",
+      "caption": "Cours de poterie",
+      "description": "Claire devant un tour de potier lors d'un cours de poterie à Fernvale, l'instructeur à ses côtés. Un panneau mural indique « Fernvale Pottery » et l'horloge de la salle affiche 16 h 20.",
+      "availableAfterQuestion": 4
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_4395.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2026-09-19T17:31",
+      "location": "École primaire de Larchwood",
+      "color": "#7BC95A",
+      "symbol": "person.fill",
+      "caption": "Nina arrive en retard",
+      "description": "Selfie de Nina au portail de l'école, la cour vide derrière elle, la panique sur le visage. L'horloge de son téléphone affiche 17 h 31."
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_4301.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2026-09-11T18:30",
+      "location": "Voiture de société",
+      "color": "#B45AC9",
+      "symbol": "banknote.fill",
+      "caption": "Jetons de casino sur la banquette",
+      "description": "Des jetons du casino Golden Anchor éparpillés sur la banquette arrière de la Mercedes noire. Légende de Daniel : « Trouvés dans ma voiture. À qui ? »"
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_3955.HEIC",
+      "imageFile": "p11.jpg",
+      "takenAt": "2026-08-30T08:12",
+      "location": "Portail de Daniel",
+      "color": "#8E8E93",
+      "symbol": "car.side.fill",
+      "caption": "Berline grise",
+      "description": "Une Honda City grise au pare-chocs cabossé devant le portail de Daniel. La plaque indique 6KTR 428.",
+      "availableAfterQuestion": 8
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_4090.HEIC",
+      "imageFile": "p12.jpg",
+      "takenAt": "2026-09-05T17:00",
+      "location": "Parc",
+      "color": "#4A9B5A",
+      "symbol": "leaf.fill",
+      "caption": "Cerf-volant dans un arbre",
+      "description": "Un cerf-volant bleu coincé en haut d'un arbre, Owen lève les yeux en riant."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_4101.HEIC",
+      "imageFile": "p13.jpg",
+      "takenAt": "2026-09-06T17:45",
+      "location": "Phare de Cape Wren",
+      "color": "#4A7BA6",
+      "symbol": "location.fill",
+      "caption": "Phare",
+      "description": "Le phare de Cape Wren au coucher du soleil, Owen sur les épaules de Daniel. Son voyage d'anniversaire."
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_3720.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2026-04-12T10:30",
+      "location": "Port de pêche de Gannet Point",
+      "color": "#6B7B8E",
+      "symbol": "truck.box.fill",
+      "caption": "Entrepôt du port",
+      "description": "Port de pêche de Gannet Point. Derrière le chauffeur Frank et un homme en chapeau de paille, la porte roulante d'un entrepôt porte l'inscription « K7 » peinte en grandes lettres blanches.",
+      "availableAfterQuestion": 10
+    },
+    {
+      "id": "p15",
+      "fileName": "IMG_4404.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2026-09-19T23:41",
+      "location": "Voiture de Daniel",
+      "color": "#3A3A3A",
+      "symbol": "note.text",
+      "caption": "Mot sur le tableau de bord",
+      "description": "Un mot manuscrit sur le tableau de bord : « LE TÉLÉPHONE RESTE ICI. À PIED. 0 H 05. PAS DE POLICE. ON APPELLE À 18 H 00. »"
+    }
+  ],
+  "videos": [
+    {
+      "id": "v01",
+      "fileName": "VID_4391.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2026-09-19T16:34",
+      "durationSec": 10,
+      "location": "Portail de l'école primaire de Larchwood",
+      "caption": "Dashcam, portail de l'école",
+      "description": "Extrait muet de la dashcam d'un parent garé en face du portail de l'école, transmis par l'école à 20 h 05. Un garçon en casquette rouge attend seul sur le trottoir. À 16 h 34 min 08 s, une berline grise s'arrête ; le conducteur, lunettes de soleil et casquette bleu marine, se penche dehors et le garçon monte. À 16 h 34 min 10 s, la plaque du pare-chocs arrière indique 6KTR 428.",
+      "availableAfterQuestion": 6,
+      "color": "#1F2630",
+      "symbol": "video.fill"
+    },
+    {
+      "id": "v02",
+      "fileName": "VID_4410.MOV",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2026-09-20T00:23",
+      "durationSec": 10,
+      "location": "Port de pêche de Gannet Point, Portail 2",
+      "caption": "Caméra du portail du port",
+      "description": "Extrait enregistré automatiquement sur détection de mouvement par l'appli de caméra du port, pour l'entrepôt frigorifique de Daniel. Incrustation : « PORT GATE 2 09/20/2026 12:23:11 AM ». Une camionnette blanche franchit le portail ; un homme en chapeau de paille ouvre une porte roulante marquée K7 et lui fait signe d'entrer.",
+      "availableAfterQuestion": 11,
+      "color": "#1F2630",
+      "symbol": "video.fill"
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Plan de remise",
+      "modifiedAt": "2026-09-19T22:31",
+      "body": "Virer la première partie sur le portefeuille avant 22 h 00. Fait à 22 h 10.\nL'argent liquide dans le sac noir.\n0 h 05, Harrow Bridge, troisième lampadaire depuis l'extrémité sud.\nSeul. Le téléphone reste dans la voiture.\nNe rien dire au capitaine Whitlock."
+    },
+    {
+      "id": "n2",
+      "title": "La semaine d'Owen",
+      "modifiedAt": "2026-09-02T08:00",
+      "body": "Lun-sam : Nina récupère Owen à la sonnerie de sortie.\nLe jeudi : Frank les conduit (il fait les trajets d'école depuis six ans, il sait tout).\nDevoirs : 19 h 00.\nCoucher : 21 h 00."
+    },
+    {
+      "id": "n3",
+      "title": "Paie",
+      "modifiedAt": "2026-09-13T10:00",
+      "body": "Nora (paie) : Frank a demandé sa troisième avance ce mois-ci, 2 800 $ jusqu'ici.\nRumeur de M. Sullivan : Frank doit environ 19 200 $ au casino.\nLui en parler après la signature du contrat.",
+      "availableAfterQuestion": 9
+    }
+  ],
+  "mail": [
+    {
+      "id": "m-russell",
+      "from": "Russell Voss",
+      "address": "russell@vossmarine.example",
+      "to": "daniel@hartleyseafood.example",
+      "subject": "Dernier avertissement",
+      "time": "2026-06-03T22:14",
+      "body": "Daniel,\nSigne le contrat d'entreposage frigorifique, ou je ferai en sorte que tu perdes tout.\nTu as jusqu'à vendredi.\nRussell"
+    },
+    {
+      "id": "m-court",
+      "from": "Tribunal des affaires familiales du comté de Kestrel",
+      "address": "court@kestrelcounty.example",
+      "to": "daniel@hartleyseafood.example",
+      "subject": "Convocation à l'audience de garde",
+      "time": "2026-09-01T09:00",
+      "body": "Monsieur Daniel Hartley,\nL'audience relative à la garde du mineur Owen Hartley est fixée au 24 septembre 2026, à 8 h 30.\nVeuillez vous présenter accompagné de votre avocat."
+    },
+    {
+      "id": "m-garage",
+      "from": "Hollis Auto Service",
+      "address": "hollisauto@kestrel.example",
+      "to": "daniel@hartleyseafood.example",
+      "subject": "Facture n° 2291",
+      "time": "2026-09-19T20:05",
+      "body": "Monsieur Hartley,\nÀ la demande de votre chauffeur, voici la facture de l'entretien du véhicule 6KTR 428 (plaquettes de frein, vidange). Propriétaire : Frank Dorsey.\nVéhicule récupéré le 19 septembre à 16 h 05.\nTotal : 340 $.",
+      "availableAfterQuestion": 7
+    }
+  ],
+  "bank": {
+    "bankName": "Harborline Bank",
+    "accountName": "Daniel Hartley",
+    "accountNumber": "4421",
+    "balance": 126000,
+    "transactions": [
+      {
+        "id": "t-wallet",
+        "direction": "out",
+        "counterparty": "Portefeuille électronique (555) 010-0455",
+        "memo": "VIREMENT 22 H 10",
+        "amount": 48000,
+        "date": "2026-09-19",
+        "status": "completed"
+      },
+      {
+        "id": "t-export",
+        "direction": "in",
+        "counterparty": "Ocean Foods Pacific",
+        "memo": "PAIEMENT EXPORT SEPT",
+        "amount": 96000,
+        "date": "2026-09-15",
+        "status": "completed"
+      },
+      {
+        "id": "t-adv2",
+        "direction": "out",
+        "counterparty": "Frank Dorsey",
+        "memo": "AVANCE SUR SALAIRE N° 2",
+        "amount": 1200,
+        "date": "2026-09-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-adv1",
+        "direction": "out",
+        "counterparty": "Frank Dorsey",
+        "memo": "AVANCE SUR SALAIRE N° 1",
+        "amount": 1600,
+        "date": "2026-09-05",
+        "status": "completed"
+      },
+      {
+        "id": "t-support",
+        "direction": "out",
+        "counterparty": "Claire Bennett",
+        "memo": "PENSION ALIMENTAIRE",
+        "amount": 1000,
+        "date": "2026-09-01",
+        "status": "completed"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Cours de poterie (partagé par Claire)",
+      "start": "2026-09-19T15:30",
+      "end": "2026-09-19T17:30",
+      "location": "Fernvale",
+      "note": "Partagé avec Daniel. Le cours de Claire est réservé et payé.",
+      "color": "#C95A7B"
+    },
+    {
+      "id": "e2",
+      "title": "Sortie d'école d'Owen",
+      "start": "2026-09-19T16:30",
+      "end": "2026-09-19T17:00",
+      "location": "École primaire de Larchwood",
+      "color": "#E8B04A"
+    },
+    {
+      "id": "e3",
+      "title": "Date limite du virement",
+      "start": "2026-09-19T22:00",
+      "end": "2026-09-19T22:30",
+      "note": "Première partie sur le portefeuille.",
+      "color": "#FF3B30"
+    },
+    {
+      "id": "e4",
+      "title": "Remise",
+      "start": "2026-09-20T00:05",
+      "end": "2026-09-20T00:30",
+      "location": "Harrow Bridge",
+      "note": "Troisième lampadaire. Sac, 32 000 $ en liquide. Seul.",
+      "color": "#FF3B30"
+    },
+    {
+      "id": "e5",
+      "title": "Le ravisseur appelle ce téléphone",
+      "start": "2026-09-20T18:00",
+      "end": "2026-09-20T18:30",
+      "note": "Négociateur sur place.",
+      "color": "#FF3B30"
+    },
+    {
+      "id": "e6",
+      "title": "Audience de garde",
+      "start": "2026-09-24T08:30",
+      "end": "2026-09-24T10:00",
+      "location": "Tribunal des affaires familiales du comté de Kestrel",
+      "color": "#4A7BA6"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r1",
+      "kind": "voicemail",
+      "title": "Appel de rançon",
+      "caller": "Numéro inconnu",
+      "recordedAt": "2026-09-19T18:02",
+      "durationSec": 33,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.5,
+          "speaker": "Appelant",
+          "text": "Monsieur Hartley. Ne parlez pas. Écoutez."
+        },
+        {
+          "t": 3.0,
+          "speaker": "Appelant",
+          "text": "Nous avons Owen. Il est en sécurité, pour l'instant."
+        },
+        {
+          "t": 6.0,
+          "speaker": "Appelant",
+          "text": "Pas de police. Si je sens la police, vous ne le reverrez jamais."
+        },
+        {
+          "t": 10.0,
+          "speaker": "Appelant",
+          "text": "Quatre-vingt mille dollars. C'est le prix."
+        },
+        {
+          "t": 13.5,
+          "speaker": "Daniel",
+          "text": "Je vous en prie. Laissez-moi entendre mon fils."
+        },
+        {
+          "t": 15.5,
+          "speaker": "Appelant",
+          "text": "Plus tard. Une partie va sur un portefeuille ce soir. Le reste en liquide."
+        },
+        {
+          "t": 19.0,
+          "speaker": "Appelant",
+          "text": "Ce soir, je vous dirai l'heure et le lieu."
+        },
+        {
+          "t": 21.0,
+          "text": "[La corne d'un navire retentit, longue et grave, en arrière-plan.]"
+        },
+        {
+          "t": 24.0,
+          "speaker": "Appelant",
+          "text": "Quand je rappellerai, vous prendrez la route habituelle jusqu'au lieu. Seul."
+        },
+        {
+          "t": 28.0,
+          "speaker": "Appelant",
+          "text": "La route que je vous indique. Seul. Ne m'obligez pas à le répéter."
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "title": "Nina",
+      "caller": "Nina (nounou)",
+      "recordedAt": "2026-09-19T17:38",
+      "durationSec": 21,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.5,
+          "speaker": "Nina",
+          "text": "Monsieur Hartley, c'est Nina."
+        },
+        {
+          "t": 3.0,
+          "speaker": "Nina",
+          "text": "Owen n'est pas là. Il n'y a personne au portail."
+        },
+        {
+          "t": 6.5,
+          "speaker": "Nina",
+          "text": "Frank m'a dit que l'école finissait à 17 h 30. Je suis venue dès que c'était l'heure."
+        },
+        {
+          "t": 12.0,
+          "speaker": "Nina",
+          "text": "Je suis vraiment désolée. Décrochez, s'il vous plaît. S'il vous plaît."
+        },
+        {
+          "t": 17.0,
+          "speaker": "Nina",
+          "text": "Je reste au portail jusqu'à ce que vous arriviez."
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "title": "Claire",
+      "caller": "Claire",
+      "recordedAt": "2026-09-19T18:31",
+      "durationSec": 22,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.5,
+          "speaker": "Claire",
+          "text": "Daniel, c'est Claire."
+        },
+        {
+          "t": 2.5,
+          "speaker": "Claire",
+          "text": "L'école m'a appelée. Tu as laissé notre fils tout seul devant le portail de l'école ?"
+        },
+        {
+          "t": 8.0,
+          "speaker": "Claire",
+          "text": "Je suis en voiture. J'arrive dans quarante minutes."
+        },
+        {
+          "t": 12.5,
+          "speaker": "Claire",
+          "text": "Décroche ton téléphone ! S'il lui arrive quoi que ce soit, je ne te le pardonnerai jamais."
+        },
+        {
+          "t": 18.5,
+          "speaker": "Claire",
+          "text": "Jamais."
+        }
+      ]
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "title": "Appel manqué de Frank",
+      "caller": "Frank (chauffeur)",
+      "recordedAt": "2026-09-19T20:41",
+      "durationSec": 27,
+      "audioFile": "r4.m4a",
+      "availableAfterQuestion": 9,
+      "transcript": [
+        {
+          "t": 1.0,
+          "speaker": "Frank",
+          "text": "OK. OK. Calme-toi, Frank."
+        },
+        {
+          "t": 4.5,
+          "speaker": "Frank",
+          "text": "Ce soir. Wade attend à l'allée habituelle à 23 h 50. L'allée habituelle, comme toujours."
+        },
+        {
+          "t": 10.5,
+          "speaker": "Frank",
+          "text": "Les clés de l'entrepôt. N'oublie pas les clés. Et le masque."
+        },
+        {
+          "t": 15.0,
+          "speaker": "Frank",
+          "text": "Dix-neuf mille deux cents dollars. C'est ce que je dois. Ce soir, c'est fini."
+        },
+        {
+          "t": 21.0,
+          "speaker": "Frank",
+          "text": "[Une portière claque.] Merde. Est-ce que ce téléphone est encore... "
+        },
+        {
+          "t": 24.5,
+          "text": "[Le message vocal s'arrête.]"
+        }
+      ]
+    },
+    {
+      "id": "r5",
+      "kind": "voicemail",
+      "title": "Deuxième appel de rançon",
+      "caller": "Numéro inconnu",
+      "recordedAt": "2026-09-19T23:10",
+      "durationSec": 24,
+      "audioFile": "r5.m4a",
+      "transcript": [
+        {
+          "t": 0.5,
+          "speaker": "Appelant",
+          "text": "Monsieur Hartley. L'argent est arrivé. Bien."
+        },
+        {
+          "t": 4.0,
+          "speaker": "Appelant",
+          "text": "Maintenant, le sac. Minuit cinq. Harrow Bridge, troisième lampadaire en partant de l'extrémité sud."
+        },
+        {
+          "t": 11.0,
+          "speaker": "Appelant",
+          "text": "Laissez votre téléphone sur le tableau de bord. Marchez. Seul."
+        },
+        {
+          "t": 15.0,
+          "speaker": "Appelant",
+          "text": "En cas de problème, j'appellerai ce téléphone demain à dix-huit heures. Gardez-le chargé."
+        },
+        {
+          "t": 21.0,
+          "speaker": "Appelant",
+          "text": "Un seul uniforme et c'est le gamin qui paie."
+        }
+      ]
+    }
+  ],
+  "suspects": [
+    {
+      "id": "claire",
+      "name": "Claire Bennett",
+      "role": "Ex-femme de Daniel",
+      "color": "#C95A7B",
+      "symbol": "person.fill",
+      "imageFile": "s-claire.jpg"
+    },
+    {
+      "id": "russell",
+      "name": "Russell Voss",
+      "role": "Concurrent",
+      "color": "#B45AC9",
+      "symbol": "briefcase.fill",
+      "imageFile": "s-russell.jpg"
+    },
+    {
+      "id": "frank",
+      "name": "Frank Dorsey",
+      "role": "Chauffeur de la famille",
+      "color": "#5A7BC9",
+      "symbol": "car.fill",
+      "imageFile": "s-frank.jpg"
+    },
+    {
+      "id": "nina",
+      "name": "Nina Castillo",
+      "role": "Nounou",
+      "color": "#7BC95A",
+      "symbol": "figure.2.and.child.holdinghands",
+      "imageFile": "s-nina.jpg"
+    }
+  ],
+  "culpritId": "frank",
+  "ending": {
+    "truth": [
+      "Le samedi 19 septembre, l'avis de l'école indique une sortie à 16 h 30. À 15 h 42, Frank a écrit à Nina que l'école finissait à 17 h 30 : Owen s'est donc retrouvé seul au portail. Nina y est arrivée à 17 h 31, avec une heure de retard, et n'a jamais été complice.",
+      "Frank a dit à Daniel qu'il était au garage jusqu'à 17 h. La facture indique qu'il a récupéré sa Honda grise à 16 h 05. À 16 h 34, la vidéo de la dashcam montre la 6KTR 428 s'arrêter au portail, un conducteur avec lunettes de soleil et casquette bleu marine, et Owen qui monte. Un garçon fait confiance à un chauffeur qu'il connaît depuis six ans.",
+      "La rançon s'élevait à 80 000 $ : 48 000 $ par portefeuille électronique et 32 000 $ en liquide. La voix de l'appelant était déguisée, mais une corne de navire retentit à 0:21 et il dit « l'allée habituelle ». Le message vocal déclenché par erreur par Frank emploie la même expression et avoue une dette de 19 200 $. Des jetons de casino sur le siège de la voiture et deux avances sur salaire le confirment.",
+      "La bataille pour la garde menée par Claire est réelle, mais elle était à un cours de poterie à Fernvale à 16 h 20. Le mail de menace de Russell date du 3 juin, et il était au salon de Port Calder à 16 h 41. Aucun des deux ne pouvait être au portail.",
+      "Lors de la remise, à 0 h 05, Daniel a vu le visage de Frank sous le masque. La camionnette qui les transportait a atteint le port de pêche de Gannet Point à 0 h 23, 18 minutes plus tard, et est entrée dans l'entrepôt K7, loué par le beau-frère de Frank, Wade Pruitt. La photo d'avril montre Frank posant devant cette même porte.",
+      "À 6 h 30, la police a pris d'assaut le K7. Owen et Daniel ont été retrouvés vivants. Frank a été arrêté chez lui, Wade au port. L'appel de 18 h n'a jamais eu besoin d'être décroché."
+    ],
+    "wrongVerdictNote": "Mauvaise personne. Comparez la plaque de la vidéo de la dashcam avec le propriétaire indiqué sur la facture du garage, et l'expression « l'allée habituelle » de l'appel de rançon avec le message vocal de Frank."
+  }
+}

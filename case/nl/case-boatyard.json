@@ -1,0 +1,2123 @@
+{
+  "id": "boatyard",
+  "title": "De Scheepswerf",
+  "language": "nl",
+  "voices": {
+    "Ben Archer": {
+      "gender": "male"
+    },
+    "Cole Brennan": {
+      "gender": "male"
+    },
+    "Ian Maddox": {
+      "gender": "male"
+    },
+    "Mama": {
+      "gender": "female"
+    },
+    "Phil Garrity": {
+      "gender": "male"
+    },
+    "Walter Pruitt": {
+      "gender": "male"
+    }
+  },
+  "narrator": {
+    "name": "Hannah Pruitt",
+    "role": "Dochter van Walter Pruitt",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "title",
+      "text": "Saltmarsh Boatyard, 6.00 uur, 15 maart",
+      "subtitle": "De tewaterlating was met de klant afgesproken. De eigenaar van de werf kwam nooit opdagen."
+    },
+    {
+      "type": "text",
+      "text": "Opa's houten liniaal ligt nog op tafel. Als papa de werf verlaat, legt hij hem altijd in de la. Dat is hij nog nooit vergeten."
+    },
+    {
+      "type": "text",
+      "text": "Ik ben Hannah Pruitt, dochter van Walter Pruitt. In de nacht van 14 maart kwam papa niet thuis."
+    },
+    {
+      "type": "text",
+      "text": "Om 7.15 uur op 15 maart vond ik papa's telefoon in het werfkantoor."
+    },
+    {
+      "type": "text",
+      "text": "Mensen zeggen dat papa ervandoor is gegaan omdat de boot niet op tijd af was. Maar papa had de tewaterlating voor de klant die dag om 6.00 uur gepland."
+    },
+    {
+      "type": "text",
+      "text": "Ik heb het gemeld bij de sheriff. Ze hebben het genoteerd, maar deze telefoon hebben ze niet doorgenomen."
+    },
+    {
+      "type": "text",
+      "text": "Ik zit met mama in het ziekenhuis, dus ik kan maar één antwoord tegelijk bekijken. Ik heb iemand van buiten de familie nodig om de telefoon door te nemen."
+    },
+    {
+      "type": "text",
+      "text": "Ik wil de waarheid, geen troost. Als ik het mis heb, zeg dat dan."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Waar begin ik?",
+          "replies": [
+            "Met een foto die papa op de avond van 14 maart heeft gemaakt."
+          ]
+        },
+        {
+          "text": "Begrepen.",
+          "replies": [
+            "Begin dan met een foto die papa op de avond van 14 maart heeft gemaakt."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "De eerste opdracht is klein: open de app Foto's en bekijk de foto van de boeg die papa op de avond van 14 maart heeft gemaakt."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "De telefoon staat open op de app Foto's. De foto van de boeg van de avond van 14 maart is de nieuwste foto op de telefoon.",
+      "prompt": "Welk nummer staat er op de boeg van de boot geschilderd op die foto?",
+      "accepted": [
+        "27",
+        "nummer 27",
+        "nr. 27",
+        "27 op de boeg",
+        "zevenentwintig",
+        "zeven en twintig",
+        "het nummer 27",
+        "number 27",
+        "no. 27",
+        "27 on the bow",
+        "twenty-seven",
+        "twenty seven",
+        "the number 27"
+      ],
+      "nearMisses": [
+        {
+          "answer": "21",
+          "reply": "Bijna. Zoom in op het midden van de boeg."
+        },
+        {
+          "answer": "72",
+          "reply": "Er zijn twee cijfers omgedraaid. Lees het geschilderde nummer nog eens."
+        }
+      ],
+      "correctReply": "Klopt, het nummer op de boeg is 27. Dit nummer zegt nog niet wie er op dat moment op de werf was.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Kijk in de app Foto's, bij de foto van de boeg van de avond van 14 maart.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de foto van de boeg en zoom in op het midden van het beeld.",
+          "appId": "photos",
+          "itemId": "p01"
+        },
+        {
+          "level": 3,
+          "text": "Het geschilderde nummer heeft twee cijfers, en het eerste cijfer is een 2.",
+          "appId": "photos",
+          "itemId": "p01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Je hebt het nummer op de boeg. Papa's notitie noemt een aparte partij hout op het buitenterrein.",
+      "prompt": "Met welke code is de partij hout op het buitenterrein gemarkeerd?",
+      "accepted": [
+        "LB-12",
+        "LB12",
+        "lb 12",
+        "code LB-12",
+        "partij LB-12",
+        "partij LB12",
+        "batch LB-12",
+        "batch LB12"
+      ],
+      "nearMisses": [
+        {
+          "answer": "LB-05",
+          "reply": "Dat is de partij op het binnenterrein. Zoek de partij op het buitenterrein."
+        }
+      ],
+      "correctReply": "Klopt, de partij op het buitenterrein heeft code LB-12. Deze code zegt nog niet hoeveel planken er over zijn.",
+      "unlocks": {
+        "apps": [
+          "calendar"
+        ],
+        "items": [
+          {
+            "id": "photos.p03",
+            "label": "Foto van houtvrachtwagen"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lees de notities over het tellen van het hout.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "Open de notitie over de houttelling van 14 maart.",
+          "appId": "notes",
+          "itemId": "n2"
+        },
+        {
+          "level": 3,
+          "text": "De code begint met LB en staat op de regel van het buitenterrein.",
+          "appId": "notes",
+          "itemId": "n2"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "mediaOnly": true,
+      "context": "De agenda toont een tewaterlating op de ochtend van 15 maart. De foto van de houtvrachtwagen is net verschenen in de app Foto's.",
+      "prompt": "Wat is het kenteken van de vrachtwagen op die foto?",
+      "accepted": [
+        "3PTV 745",
+        "3PTV745",
+        "3ptv-745",
+        "3 PTV 745",
+        "kenteken 3PTV 745",
+        "nummerbord 3PTV 745",
+        "kentekennummer 3PTV 745",
+        "plate 3PTV 745",
+        "license plate 3PTV 745",
+        "plate number 3PTV 745"
+      ],
+      "nearMisses": [
+        {
+          "answer": "745",
+          "reply": "Het begin van het kenteken ontbreekt. Lees het hele kenteken."
+        },
+        {
+          "answer": "3PTV 754",
+          "reply": "De laatste twee cijfers zijn omgedraaid. Lees het kenteken nog eens."
+        }
+      ],
+      "correctReply": "Klopt, het kenteken op de foto is 3PTV 745. Dit kenteken zegt nog niet wie er op de avond van 14 maart in de vrachtwagen reed.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Kijk in de app Foto's, bij de foto van de houtvrachtwagen op de werf.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de foto van de houtvrachtwagen en zoom in op de onderkant van de vrachtwagen.",
+          "appId": "photos",
+          "itemId": "p03"
+        },
+        {
+          "level": 3,
+          "text": "Het kenteken begint met een 3 en de letters PTV, gevolgd door drie cijfers.",
+          "appId": "photos",
+          "itemId": "p03"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "Je hebt het kenteken van de houtvrachtwagen. Het bankafschrift toont twee overboekingen van Ian vóór de dag van de tewaterlating.",
+      "prompt": "Hoeveel bedragen de twee overboekingen van Ian samen?",
+      "accepted": [
+        "16000",
+        "16.000",
+        "$16.000",
+        "$16,000",
+        "16k",
+        "zestienduizend",
+        "zestienduizend dollar",
+        "16000 dollar",
+        "16,000",
+        "$16k",
+        "16 grand",
+        "sixteen thousand",
+        "sixteen thousand dollars",
+        "16000 dollars",
+        "16,000 dollars",
+        "16000 usd",
+        "16000 bucks"
+      ],
+      "nearMisses": [
+        {
+          "answer": "9,000",
+          "reply": "Dat is de tweede overboeking. Tel de aanbetaling erbij op."
+        },
+        {
+          "answer": "7,000",
+          "reply": "Dat is de aanbetaling. Tel de tweede overboeking erbij op."
+        }
+      ],
+      "correctReply": "Klopt, de twee overboekingen bedragen samen $16.000. Dit bedrag zegt nog niet wie het hout heeft meegenomen.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Bekijk het bankafschrift en zoek naar inkomende overboekingen van Ian.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "Ians tweede overboeking is van 10 maart.",
+          "appId": "bank",
+          "itemId": "t-ian-2"
+        },
+        {
+          "level": 3,
+          "text": "Tel $7.000 en $9.000 bij elkaar op.",
+          "appId": "bank",
+          "itemId": "t-ian-2"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "Je hebt Ians overboekingen opgeteld. In Dictafoon staat een voicemail van Ben van de avond van 14 maart.",
+      "prompt": "Hoe laat zegt Ben dat hij het zijhek op slot heeft gedaan?",
+      "accepted": [
+        "21:50",
+        "2150",
+        "21.50",
+        "21u50",
+        "21h50",
+        "tien voor tien",
+        "negen uur vijftig",
+        "21.50 uur",
+        "9:50 pm",
+        "9:50 p.m.",
+        "9:50pm",
+        "950pm",
+        "950 pm",
+        "nine fifty",
+        "nine fifty pm",
+        "nine fifty p.m.",
+        "ten to ten",
+        "ten minutes to ten"
+      ],
+      "nearMisses": [
+        {
+          "answer": "21:52",
+          "reply": "Dat is het tijdstip waarop de voicemail is opgenomen. Luister naar de tijd die Ben in de voicemail noemt."
+        },
+        {
+          "answer": "21:40",
+          "reply": "Bijna. Luister nog eens naar het stuk waarin Ben zegt hoe laat hij het hek op slot deed."
+        }
+      ],
+      "correctReply": "Klopt, Ben zegt dat hij het zijhek om 21.50 uur op slot heeft gedaan. Dit tijdstip zegt nog niet wie er op het houtterrein was.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Luister naar de voicemails in Dictafoon.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Open de voicemail van Ben van de avond van 14 maart.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "Het tijdstip waarop het hek op slot ging, wordt in de tweede zin van de voicemail genoemd.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "Je hebt het tijdstip waarop het zijhek op slot ging. De mail van de leverancier vermeldt het aantal geleverde LB-12-planken, en papa's notitie het aantal getelde planken op het buitenterrein.",
+      "prompt": "Hoeveel planken ontbreken er op het buitenterrein?",
+      "accepted": [
+        "15",
+        "15 planken",
+        "vijftien",
+        "vijftien planken",
+        "15 boards",
+        "fifteen",
+        "fifteen boards"
+      ],
+      "nearMisses": [
+        {
+          "answer": "71",
+          "reply": "Dat is het getelde aantal. Trek het af van het geleverde aantal."
+        },
+        {
+          "answer": "86",
+          "reply": "Dat is het geleverde aantal. Trek het getelde aantal ervan af."
+        }
+      ],
+      "correctReply": "Klopt, er ontbreken 15 planken op het buitenterrein. Dit tekort zegt nog niet wie het hout heeft meegenomen.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lees de mail van de leverancier en de notitie over de houttelling.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "De mail van de leverancier vermeldt het aantal geleverde planken. De notitie over de houttelling vermeldt het getelde aantal.",
+          "appId": "mail",
+          "itemId": "m1"
+        },
+        {
+          "level": 3,
+          "text": "Trek 71 af van 86.",
+          "appId": "mail",
+          "itemId": "m1"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "Je weet hoeveel planken er ontbreken. De app Bestanden staat open; het wachtwoord bestaat uit twee gegevens die al op de telefoon staan.",
+      "prompt": "Welke kar gaat volgens het logboek van het houtterrein om 23.05 uur naar buiten de werf op?",
+      "accepted": [
+        "TC-03",
+        "TC03",
+        "tc 03",
+        "kar TC-03",
+        "karretje TC-03",
+        "cart TC-03",
+        "trolley TC-03"
+      ],
+      "nearMisses": [
+        {
+          "answer": "TC-01",
+          "reply": "Dat is de kar die om 21.55 uur binnenkwam. Zoek de regel van 23.05 uur, naar buiten."
+        },
+        {
+          "answer": "TC-02",
+          "reply": "Die kar staat op de avond van 14 maart niet in het logboek. Zoek de regel van 23.05 uur, naar buiten."
+        }
+      ],
+      "correctReply": "Klopt, volgens het logboek van het houtterrein ging kar TC-03 om 23.05 uur naar buiten de werf op. Deze karcode zegt nog niet van wie de kar is.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p12",
+            "label": "Foto van de gereedschapstafel"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Open de app Bestanden. Het wachtwoord bestaat uit het huisnummer in de berichten van Mama en de geboortedatum in de Agenda.",
+          "appId": "files"
+        },
+        {
+          "level": 2,
+          "text": "Open het logboek van het houtterrein van 14 maart in de app Bestanden.",
+          "appId": "files",
+          "itemId": "d1"
+        },
+        {
+          "level": 3,
+          "text": "Op de regel van 23.05 uur staat een karcode die begint met TC-0.",
+          "appId": "files",
+          "itemId": "d1"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "Je hebt de code van de kar die om 23.05 uur naar buiten ging. De foto van de gereedschapstafel is net verschenen in de app Foto's.",
+      "prompt": "Naast welk voorwerp ligt het label TC-03 op die foto?",
+      "accepted": [
+        "pet",
+        "honkbalpet",
+        "baseballpet",
+        "pet met anker",
+        "blauwe pet",
+        "blauwe pet met anker",
+        "ankerpet",
+        "cap",
+        "baseball cap",
+        "a baseball cap",
+        "the cap",
+        "hat",
+        "hat with anchor",
+        "cap with anchor",
+        "cap with an anchor",
+        "baseball cap with anchor",
+        "blue hat",
+        "blue cap",
+        "blue baseball cap",
+        "anchor hat",
+        "anchor cap",
+        "blue anchor hat",
+        "blue anchor cap",
+        "blue baseball cap with anchor"
+      ],
+      "nearMisses": [
+        {
+          "answer": "notitieboekje",
+          "reply": "Het notitieboekje ligt verder van het label af. Kijk naar het grote voorwerp direct links naast het label TC-03."
+        },
+        {
+          "answer": "waterfles",
+          "reply": "De waterfles staat in de rechterhoek van de foto. Kijk naar het grote voorwerp direct links naast het label TC-03."
+        },
+        {
+          "answer": "liniaal",
+          "reply": "De liniaal ligt onderaan de foto. Kijk naar het grote voorwerp direct links naast het label TC-03."
+        },
+        {
+          "answer": "label TC-01",
+          "reply": "Het andere label zit erboven. Kijk naar het grote voorwerp direct links naast het label TC-03."
+        }
+      ],
+      "correctReply": "Klopt, het label TC-03 ligt naast een honkbalpet. Dit voorwerp zegt nog niet wie hem op de avond van 14 maart droeg.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-driver",
+            "label": "Berichten van de veerman"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Kijk in de app Foto's, bij de foto van de gereedschapstafel.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de foto van de gereedschapstafel en zoek het label TC-03.",
+          "appId": "photos",
+          "itemId": "p12"
+        },
+        {
+          "level": 3,
+          "text": "Het voorwerp dat je zoekt is hoofddeksel, direct links naast het label TC-03.",
+          "appId": "photos",
+          "itemId": "p12"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "mediaOnly": true,
+      "context": "Je weet welk voorwerp naast het TC-03-label ligt. Het gesprek met de veerman is verschenen, met een bijgevoegde foto.",
+      "prompt": "Welke tijd geeft de klok aan op de foto die de veerman stuurde?",
+      "accepted": [
+        "21:20",
+        "2120",
+        "21.20",
+        "9:20",
+        "21u20",
+        "twintig over negen",
+        "negen uur twintig",
+        "21h20",
+        "9:20 pm",
+        "9:20 p.m.",
+        "9:20pm",
+        "920pm",
+        "twenty past nine",
+        "nine twenty",
+        "nine twenty pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "21:24",
+          "reply": "Dat is het tijdstip waarop het bericht is verstuurd. Kijk naar de klok op de foto."
+        },
+        {
+          "answer": "21:36",
+          "reply": "Dat is het tijdstip waarop de foto van de boeg is genomen. Kijk naar de klok op de foto die de veerman stuurde."
+        }
+      ],
+      "correctReply": "Klopt, de klok op de foto van de veerman geeft 21:20 aan. Dit tijdstip zegt nog niet wie er op de houtopslag was.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Video van de houtopslag"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lees het gesprek met de veerman in Berichten.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Open de bijgevoegde foto in het gesprek met de veerman.",
+          "appId": "messages",
+          "itemId": "c-driver"
+        },
+        {
+          "level": 3,
+          "text": "De grote wijzer staat precies op de 4 en de kleine wijzer staat bij de 9.",
+          "appId": "messages",
+          "itemId": "c-driver"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "mediaOnly": true,
+      "context": "Je hebt de tijd op de klok in de foto van de veerman. De video van de houtopslag is verschenen in de app Foto's.",
+      "prompt": "Wat is de tijdcode wanneer de eerste persoon in de video verschijnt?",
+      "accepted": [
+        "23:12",
+        "2312",
+        "23.12",
+        "23:12:01",
+        "11:12",
+        "23u12",
+        "twaalf over elf",
+        "23h12",
+        "11:12 pm",
+        "11:12 p.m.",
+        "11:12pm",
+        "1112pm",
+        "twelve past eleven",
+        "eleven twelve",
+        "eleven twelve pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "23:11",
+          "reply": "Dat is de minuut waarop de opname begint. Blijf kijken tot er iemand in beeld stapt."
+        },
+        {
+          "answer": "23:05",
+          "reply": "Dat is de tijd in het logboek van de houtopslag. Kijk naar de tijdcode op de video."
+        }
+      ],
+      "correctReply": "Klopt, de eerste persoon verschijnt op tijdcode 23:12. Dit tijdstip zegt nog niet wie die persoon is.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "voiceMemos.r5",
+            "label": "Nieuw voicemailbericht"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Bekijk de video van de houtopslag in de app Foto's.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de video van de houtopslag en kijk tot het einde van de opname.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "De persoon verschijnt in de zevende seconde van de opname.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "Je weet wanneer de persoon in de video verschijnt. Er is een nieuw voicemailbericht verschenen in Dictafoon.",
+      "prompt": "In het nieuwe voicemailbericht wordt een ontmoetingsplek voor de houtlevering genoemd. Waar is die?",
+      "accepted": [
+        "veersteiger",
+        "bij de veersteiger",
+        "Saltmarsh veersteiger",
+        "aanlegsteiger van de veerboot",
+        "veerpont",
+        "veer",
+        "aanlegplaats veerboot",
+        "veerboot",
+        "ferry landing",
+        "the ferry landing",
+        "at the ferry landing",
+        "Saltmarsh ferry landing",
+        "the Saltmarsh ferry landing",
+        "ferry",
+        "the ferry"
+      ],
+      "nearMisses": [
+        {
+          "answer": "houtopslag",
+          "reply": "De houtopslag is een andere plek. Luister nog eens waar de levering wordt afgesproken in het voicemailbericht."
+        }
+      ],
+      "correctReply": "Klopt, het voicemailbericht noemt de veersteiger als ontmoetingsplek voor de levering. Deze plek zegt nog niet van wie kar TC-03 is.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p15",
+            "label": "Foto van het karrenrooster"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Luister naar het nieuwe voicemailbericht in Dictafoon.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Open het voicemailbericht van Phil.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        },
+        {
+          "level": 3,
+          "text": "De ontmoetingsplek voor de levering wordt in de derde zin van het voicemailbericht genoemd.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "context": "Je hebt de ontmoetingsplek voor de levering. De foto van het karrenrooster is verschenen in de app Foto's.",
+      "prompt": "Welke naam staat naast kar TC-03 op het karrenrooster?",
+      "accepted": [
+        "Cole",
+        "Cole Brennan",
+        "Brennan",
+        "meneer Brennan",
+        "meneer Cole",
+        "dhr. Brennan",
+        "jonge Cole",
+        "Mr. Cole",
+        "Mr. Brennan",
+        "Mr. Cole Brennan",
+        "young Cole"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Ben Archer",
+          "reply": "Dat is de regel van kar TC-01. Zoek de regel van kar TC-03."
+        },
+        {
+          "answer": "Nora Whitfield",
+          "reply": "Dat is de regel van kar TC-02. Zoek de regel van kar TC-03."
+        }
+      ],
+      "correctReply": "Klopt, op het karrenrooster staat kar TC-03 naast Cole Brennan. Met deze naam is de reeks feiten op de telefoon rond.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Kijk in de app Foto's, bij de foto van het karrenrooster.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de foto van het karrenrooster en zoek de regel van kar TC-03.",
+          "appId": "photos",
+          "itemId": "p15"
+        },
+        {
+          "level": 3,
+          "text": "De regel van kar TC-03 staat in de derde rij van het rooster.",
+          "appId": "photos",
+          "itemId": "p15"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Niet juist. Bekijk de feiten op de telefoon nog eens.",
+    "Komt niet overeen. Lees het item dat je net hebt geopend nog eens.",
+    "Niet juist. Het feit dat je nodig hebt staat nog op de telefoon.",
+    "Komt niet overeen. Controleer de tijden en nummers op de telefoon nog eens."
+  ],
+  "finalePrompt": "De telefoon bevat nu genoeg feiten. Wie heeft op basis van die feiten het hout van de werf meegenomen?",
+  "phone": {
+    "ownerName": "Walter Pruitt",
+    "clock": "08:15",
+    "today": "2026-03-20",
+    "wallpaperColor": "#4B5C6B",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#8A6D4B",
+        "symbol": "hammer.fill",
+        "caption": "Papa's duimstok",
+        "imageFile": "p04.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 3,
+        "markedDays": [
+          8,
+          14,
+          15,
+          29
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Berichten",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "Nog geen berichten",
+        "placeholderCaption": "Walts berichten",
+        "badgeCount": 2
+      },
+      {
+        "id": "photos",
+        "name": "Foto's",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "Nog geen foto's",
+        "placeholderCaption": "Foto's op de telefoon",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notities",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nog geen notities",
+        "placeholderCaption": "Walts notities",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Dictafoon",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nog geen opnames",
+        "placeholderCaption": "Spraakmemo's en voicemailberichten",
+        "badgeCount": 0
+      },
+      {
+        "id": "bank",
+        "name": "Bank",
+        "symbol": "building.columns.fill",
+        "color": "#007AFF",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nog geen transacties",
+        "placeholderCaption": "Walts rekeningafschrift",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "Mail",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nog geen mail",
+        "placeholderCaption": "Walts mail",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "Agenda",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nog geen afspraken",
+        "placeholderCaption": "Walts agenda",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "Bestanden",
+        "symbol": "folder.fill",
+        "color": "#8E8E93",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nog geen bestanden",
+        "placeholderCaption": "Bestanden met een wachtwoord",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-mom",
+      "name": "Mama",
+      "color": "#C97B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-09T07:12",
+          "text": "Walt, ons huis is Anchor Lane nummer 18. Kom vanavond thuis eten."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-09T07:20",
+          "text": "Oké. Ik ben tot de middag op de werf. De duimstok van mijn vader ligt opgeborgen."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-14T18:02",
+          "text": "Je hebt nog maar 15 pillen over. Denk eraan om nieuwe te kopen."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-14T18:09",
+          "text": "Oké, ik koop ze morgen. Neem elke dag 1 pil."
+        }
+      ]
+    },
+    {
+      "id": "c-hannah",
+      "name": "Hannah",
+      "color": "#5A7BC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-13T20:14",
+          "text": "Pap, morgen kom ik langs de werf om te helpen de boot te schilderen."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T20:20",
+          "text": "Oké. De tewaterlating is vroeg op 15 maart."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-14T19:31",
+          "text": "Pap, heb je al gegeten? Mama heeft chowder gemaakt."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-14T19:40",
+          "text": "Ik heb gegeten. Ik tel het hout op het buitenterrein nog even na en dan kom ik naar huis."
+        }
+      ]
+    },
+    {
+      "id": "c-ian",
+      "name": "Ian Maddox",
+      "color": "#C95A7B",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-06T09:02",
+          "text": "Meneer Pruitt, ik heb de aanbetaling overgemaakt. Lever de boot alstublieft op de ochtend van 15 maart."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-06T09:10",
+          "text": "Oké. De boot kost $36,000 en u betaalt in twee termijnen."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-10T14:20",
+          "text": "Ik heb meer overgemaakt, meneer Pruitt. De rest betaal ik bij de tewaterlating."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-14T20:05",
+          "text": "Vanavond kom ik even langs de werf om naar de boot te kijken."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-14T20:12",
+          "text": "Oké, kom vóór 21:00."
+        }
+      ]
+    },
+    {
+      "id": "c-cole",
+      "name": "Cole Brennan",
+      "color": "#7BC95A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-11T09:15",
+          "text": "Meneer Pruitt, ik ben klaar met het opstapelen van het hout op het buitenterrein."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-11T09:22",
+          "text": "Oké. Controleer de houtstapel bij het hek nog eens."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-14T19:00",
+          "text": "De tewaterlating morgen is vroeg, ik regel de karren. Meneer Pruitt, ga maar vroeg rusten."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-14T19:06",
+          "text": "Oké. Vergeet niet de houtopslag af te sluiten voor je naar huis gaat."
+        }
+      ]
+    },
+    {
+      "id": "c-ben",
+      "name": "Ben Archer",
+      "color": "#B45AC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-12T08:30",
+          "text": "Walt, ik ben klaar met het schaven van de planken op het binnenterrein."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-12T08:36",
+          "text": "Oké. Vanmiddag zetten we het spant in elkaar."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-14T21:30",
+          "text": "Walt, ik ga zo naar huis. Ik sluit het zijhek af en bel je."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-14T21:35",
+          "text": "Oké. Laat het me weten zodra het op slot is."
+        }
+      ]
+    },
+    {
+      "id": "c-gus",
+      "name": "Gus Harlan",
+      "color": "#5AC9B4",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-08T08:20",
+          "text": "Walt, al het hout is geleverd. Ik mail je de ontvangstbon."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-08T08:27",
+          "text": "Oké. Ik heb de volledige bestelling ontvangen."
+        }
+      ]
+    },
+    {
+      "id": "c-crew",
+      "name": "Saltmarsh Boatyard",
+      "color": "#C9A65A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-11T08:00",
+          "text": "Ben: Het hout op het binnenterrein is opgestapeld, Walt."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-11T08:05",
+          "text": "Oké. Iedereen de houtstapel bij het hek nog eens controleren."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-12T16:30",
+          "text": "Cole: Vanmiddag heb ik bakboord afgeschilderd."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T17:45",
+          "text": "Nora: Het schema voor de tewaterlatingen is deze week wat krap."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T17:50",
+          "text": "Oké. Als iemand moe is, zeg het me op tijd."
+        }
+      ]
+    },
+    {
+      "id": "c-driver",
+      "name": "Joe de veerman",
+      "color": "#8E8E93",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-11T15:40",
+          "text": "Meneer Pruitt, de veerboot zat vanmiddag vol passagiers."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-11T15:47",
+          "text": "Oké. Doe het rustig aan daarbuiten."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-14T21:24",
+          "text": "Ik zag Ian vanavond bij de veersteiger. Ik stuur de foto hier.",
+          "imageFile": "chat01.jpg"
+        }
+      ],
+      "availableAfterQuestion": 8
+    }
+  ],
+  "photos": [
+    {
+      "id": "p15",
+      "fileName": "IMG_5201.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2026-03-04T09:00",
+      "location": "Werfkantoor",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Bord in het kantoor",
+      "description": "Het karrenrooster heeft vier regels: Walter Pruitt TC-05, Ben Archer TC-01, Cole Brennan TC-03, Nora Whitfield TC-02.",
+      "availableAfterQuestion": 11
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_5210.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2026-03-08T08:25",
+      "location": "Werfkantoor",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Papieren van de houtlevering",
+      "description": "De ontvangstbon van de houtlevering is gedateerd 8 maart 2026, leverancier Gus Harlan, ontvanger Walter Pruitt, bestelling volledig ontvangen."
+    },
+    {
+      "id": "p18",
+      "fileName": "IMG_5222.HEIC",
+      "imageFile": "p18.jpg",
+      "takenAt": "2026-03-09T08:30",
+      "location": "Werfkantoor",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Werklogboek van de werf",
+      "description": "In het werklogboek van de werf staat: 6:30 's ochtends, 16:00 's middags, eerst binnenterrein gecontroleerd, daarna buitenterrein."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_5230.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2026-03-09T19:15",
+      "location": "Het huis van de Pruitts",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Avondeten",
+      "description": "Een familiemaaltijd met vijf gerechten op ronde borden."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_5241.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2026-03-10T06:50",
+      "location": "Aanlegplaats in de baai",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Aanlegplaats in de baai 's ochtends",
+      "description": "Drie houten boten in de baai in de ochtend."
+    },
+    {
+      "id": "p17",
+      "fileName": "IMG_5255.HEIC",
+      "imageFile": "p17.jpg",
+      "takenAt": "2026-03-10T17:45",
+      "location": "Veersteiger",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Veersteiger in de middag",
+      "description": "Houten boten in de baai in de middag, een rustige veersteiger."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_5263.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2026-03-11T09:12",
+      "location": "Houtopslag",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Stapel planken op de werf",
+      "description": "Twaalf houten planken in twee stapels op de houtopslag."
+    },
+    {
+      "id": "p16",
+      "fileName": "IMG_5270.HEIC",
+      "imageFile": "p16.jpg",
+      "takenAt": "2026-03-11T12:10",
+      "location": "Werfterrein",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Hond op de werf",
+      "description": "Een hond ligt naast een stapel planken op de werf."
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_5280.HEIC",
+      "imageFile": "p11.jpg",
+      "takenAt": "2026-03-12T15:40",
+      "location": "Werkplaats",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Regen op het dak van de werkplaats",
+      "description": "Regen valt op het dak van de werkplaats, dakbalken en regendruppels."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_5288.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2026-03-12T17:30",
+      "location": "Werkbank",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Werkbank in de werkplaats",
+      "description": "Werkbank in de werkplaats, een blauwe honkbalpet met een wit anker hangt naast een stapel planken."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_5295.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2026-03-13T07:05",
+      "location": "Werkbank",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Liniaal op tafel",
+      "description": "Een oude houten liniaal ligt op de werkbank naast een beker."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_5302.HEIC",
+      "imageFile": "p13.jpg",
+      "takenAt": "2026-03-13T11:30",
+      "location": "Werkplaats",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Houtnerf in de werkplaats",
+      "description": "Close-up van de houtnerf op een plank."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_5310.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2026-03-14T07:20",
+      "location": "Werkplaats",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Boot in de werkplaats",
+      "description": "Een houten romp in de werkplaats, met stapels planken ervoor."
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_5318.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2026-03-14T13:05",
+      "location": "Werkplaats",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Scherm in de werkplaats",
+      "description": "Het scherm van de houtvochtmeter geeft 12,5 procent aan."
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_5333.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2026-03-14T16:45",
+      "location": "Houtopslag",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Rek op de houtopslag",
+      "description": "Een rek op de houtopslag met planken in drie lagen gestapeld."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_5325.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2026-03-14T16:20",
+      "location": "Werfterrein",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Houtwagen op de werf",
+      "description": "Een kleine vrachtwagen met houten planken op de werf, kenteken 3PTV 745.",
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_5340.HEIC",
+      "imageFile": "p12.jpg",
+      "takenAt": "2026-03-14T18:10",
+      "location": "Gereedschapstafel",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Gereedschapstafel",
+      "description": "Op de gereedschapstafel liggen drie karlabels TC-01, TC-03, TC-02, een notitieboekje, een waterfles, een liniaal en een blauwe honkbalpet met een wit anker direct links van het label TC-03.",
+      "availableAfterQuestion": 7
+    },
+    {
+      "id": "p01",
+      "fileName": "IMG_5347.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-03-14T21:36",
+      "location": "Werkplaats",
+      "color": "#8A6D4B",
+      "symbol": "hammer.fill",
+      "caption": "Boeg in de avond",
+      "description": "Een houten boeg in de avond, het witte nummer op de boeg is 27."
+    }
+  ],
+  "videos": [
+    {
+      "id": "v02",
+      "fileName": "VID_2020.MOV",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2026-03-11T15:00",
+      "durationSec": 8,
+      "location": "Werfterrein",
+      "caption": "Camera werfterrein",
+      "description": "De camera op het werfterrein filmt overdag iemand die planken in een kleine vrachtwagen laadt, tijdstempel 03/11/2026 15:00."
+    },
+    {
+      "id": "v01",
+      "fileName": "VID_2031.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2026-03-14T23:11",
+      "durationSec": 8,
+      "location": "Houtopslag",
+      "caption": "Camera houtopslag",
+      "description": "Camera van de houtopslag 's nachts. Het eerste beeld toont alleen het hek van de werf en een stapel planken. Op tijdstempel 23:12:01 stapt iemand met een blauwe honkbalpet met een wit anker naar buiten, met een houten plank in de hand.",
+      "availableAfterQuestion": 9
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Niet vergeten",
+      "modifiedAt": "2026-03-03T08:00",
+      "body": "App-wachtwoord voor Bestanden: huisnummer van Mama, dan de geboortedatum van kleinzoon Theo.\nPa's liniaal in de la leggen.\nOm 6:30 de houtopslag controleren."
+    },
+    {
+      "id": "n2",
+      "title": "Houttelling 14 maart",
+      "modifiedAt": "2026-03-14T21:44",
+      "body": "Buitenterrein: partij LB-12 geteld, 71 planken.\nBinnenterrein: partij LB-05 geteld, 54 planken.\nTelling klaar om 21:44."
+    },
+    {
+      "id": "n3",
+      "title": "Bootverf",
+      "modifiedAt": "2026-03-11T09:30",
+      "body": "Verf deze ronde: 12 liter.\nElke boot gebruikt 3 liter.\nGenoeg verf voor 4 boten."
+    },
+    {
+      "id": "n4",
+      "title": "Bootbestellingen",
+      "modifiedAt": "2026-03-13T10:00",
+      "body": "Ian: te water laten op de ochtend van 15 maart.\nKlant zonder afspraak: zijkant boot repareren, levering 18 maart.\nToeristensteiger: vraagt prijs voor nieuwe boot, nog niet rond."
+    },
+    {
+      "id": "n5",
+      "title": "Mama's medicijnen",
+      "modifiedAt": "2026-03-02T09:00",
+      "body": "Doosje van 28 pillen gekocht op 2 maart.\nMama neemt elke dag 1 pil.\nOp 29 maart zijn ze op."
+    },
+    {
+      "id": "n6",
+      "title": "Voorbereiding tewaterlating",
+      "modifiedAt": "2026-03-14T17:00",
+      "body": "De vrachtwagen van de werf brengt hout naar de werf.\nSleeptouw controleren voor de tewaterlating.\nReserveblokken meenemen."
+    },
+    {
+      "id": "n7",
+      "title": "Werkrooster",
+      "modifiedAt": "2026-03-06T08:00",
+      "body": "Ben: planken schaven op het binnenterrein.\nCole: hout stapelen op het buitenterrein.\nNora: zijkant van de boot verven."
+    },
+    {
+      "id": "n8",
+      "title": "Klusjes thuis",
+      "modifiedAt": "2026-03-07T20:00",
+      "body": "Theo heeft zaterdagmiddag tekenles.\nMeer boodschappen halen voor thuis.\nPa's liniaal ligt in de la."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Gus Harlan",
+      "address": "gus@harlantimber.example",
+      "to": "Walter Pruitt",
+      "subject": "Ontvangstbewijs houtlevering LB-12",
+      "time": "2026-03-08T08:40",
+      "unread": false,
+      "body": "Walt,\nVanochtend heb ik 86 planken van partij LB-12 geleverd.\nTotaal $20,640. Je had al een aanbetaling van $8,000 overgemaakt.\nHet restbedrag heb ik volledig ontvangen.\nGus. Telefoon (555) 017-3145.",
+      "attachments": [
+        {
+          "name": "ontvangstbewijs-hout.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "from": "Ian Maddox",
+      "address": "ian@maddoxcharters.example",
+      "to": "Walter Pruitt",
+      "subject": "Bevestiging bouw boot",
+      "time": "2026-03-06T10:15",
+      "unread": false,
+      "body": "Meneer Pruitt,\nHierbij bevestig ik de bouw van één houten boot, prijs $36,000.\nIk betaal in twee termijnen; het restant betaal ik bij de tewaterlating.\nIan.",
+      "attachments": []
+    },
+    {
+      "id": "m3",
+      "from": "Cove Federal Bank",
+      "address": "notices@covefederal.example",
+      "to": "Walter Pruitt",
+      "subject": "Mededeling spaarrente",
+      "time": "2026-03-07T09:00",
+      "unread": false,
+      "body": "Geachte klant,\nCove Federal Bank maakt de rente bekend voor spaartermijnen van 6 maanden.\nMeer informatie is verkrijgbaar aan de balie.",
+      "attachments": []
+    },
+    {
+      "id": "m4",
+      "from": "Ned Pruitt",
+      "address": "ned@saltmarshyards.example",
+      "to": "Walter Pruitt",
+      "subject": "Huur houtopslag maart",
+      "time": "2026-03-09T08:00",
+      "unread": false,
+      "body": "Walt,\nDe huur van de houtopslag voor maart is $1,400.\nMaak het deze week aan mij over.\nNed.",
+      "attachments": []
+    },
+    {
+      "id": "m5",
+      "from": "Gus Harlan",
+      "address": "gus@harlantimber.example",
+      "to": "Walter Pruitt",
+      "subject": "Houtprijslijst maart",
+      "time": "2026-03-12T07:30",
+      "unread": false,
+      "body": "Walt,\nHierbij de houtprijslijst voor maart.\nDe prijzen voor eersteklas hout blijven gelijk tot het eind van de maand.\nGus.",
+      "attachments": []
+    },
+    {
+      "id": "m6",
+      "from": "Saltmarsh Tour Pier",
+      "address": "boats@saltmarshpier.example",
+      "to": "Walter Pruitt",
+      "subject": "Prijsaanvraag nieuwe boot",
+      "time": "2026-03-14T10:00",
+      "unread": true,
+      "body": "Beste werf,\nDe toeristensteiger informeert naar de prijs van een houten passagiersboot.\nGraag ontvangen we een offerte.\nKantoor toeristensteiger.",
+      "attachments": []
+    }
+  ],
+  "bank": {
+    "bankName": "Cove Federal Bank",
+    "accountName": "Walter Pruitt",
+    "accountNumber": "7314",
+    "balance": 15630,
+    "transactions": [
+      {
+        "id": "t-declined",
+        "direction": "out",
+        "counterparty": "Houthandelaar",
+        "memo": "EXTRA HOUT KOPEN",
+        "amount": 3000,
+        "date": "2026-03-14",
+        "status": "declined"
+      },
+      {
+        "id": "t-walkin-3",
+        "direction": "in",
+        "counterparty": "Klant zonder afspraak",
+        "memo": "BOOTREPARATIE",
+        "amount": 520,
+        "date": "2026-03-13",
+        "status": "completed"
+      },
+      {
+        "id": "t-fuel",
+        "direction": "out",
+        "counterparty": "Harbor Tankstation",
+        "memo": "BRANDSTOF VRACHTWAGEN",
+        "amount": 140,
+        "date": "2026-03-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-engine",
+        "direction": "out",
+        "counterparty": "Boat Engine Store",
+        "memo": "AANKOOP BOOTMOTOR",
+        "amount": 16000,
+        "date": "2026-03-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-walkin-2",
+        "direction": "in",
+        "counterparty": "Klant zonder afspraak",
+        "memo": "BOOTREPARATIE",
+        "amount": 640,
+        "date": "2026-03-11",
+        "status": "completed"
+      },
+      {
+        "id": "t-yardrent",
+        "direction": "out",
+        "counterparty": "Ned Pruitt",
+        "memo": "HUUR HOUTOPSLAG MAART",
+        "amount": 1400,
+        "date": "2026-03-10",
+        "status": "completed"
+      },
+      {
+        "id": "t-ian-2",
+        "direction": "in",
+        "counterparty": "Ian Maddox",
+        "memo": "EXTRA OVERBOEKING BOUW BOOT",
+        "amount": 9000,
+        "date": "2026-03-10",
+        "status": "completed"
+      },
+      {
+        "id": "t-paint",
+        "direction": "out",
+        "counterparty": "Marlow Marine Paint",
+        "memo": "BOOTVERF",
+        "amount": 1360,
+        "date": "2026-03-09",
+        "status": "completed"
+      },
+      {
+        "id": "t-walkin-1",
+        "direction": "in",
+        "counterparty": "Klant zonder afspraak",
+        "memo": "BOOTREPARATIE",
+        "amount": 900,
+        "date": "2026-03-08",
+        "status": "completed"
+      },
+      {
+        "id": "t-salary",
+        "direction": "out",
+        "counterparty": "Ben Archer",
+        "memo": "SALARIS FEBRUARI",
+        "amount": 2400,
+        "date": "2026-03-07",
+        "status": "completed"
+      },
+      {
+        "id": "t-timber-2",
+        "direction": "out",
+        "counterparty": "Gus Harlan",
+        "memo": "LB12 HOUT RESTBETALING",
+        "amount": 12640,
+        "date": "2026-03-07",
+        "status": "completed"
+      },
+      {
+        "id": "t-ian-1",
+        "direction": "in",
+        "counterparty": "Ian Maddox",
+        "memo": "AANBETALING BOUW BOOT",
+        "amount": 7000,
+        "date": "2026-03-06",
+        "status": "completed"
+      },
+      {
+        "id": "t-timber-deposit",
+        "direction": "out",
+        "counterparty": "Gus Harlan",
+        "memo": "LB12 HOUT AANBETALING",
+        "amount": 8000,
+        "date": "2026-03-05",
+        "status": "completed"
+      },
+      {
+        "id": "t-electric",
+        "direction": "out",
+        "counterparty": "Saltmarsh Electric Company",
+        "memo": "ELEKTRICITEITSREKENING FEBRUARI",
+        "amount": 420,
+        "date": "2026-03-03",
+        "status": "completed"
+      },
+      {
+        "id": "t-medicine",
+        "direction": "out",
+        "counterparty": "Cove Apotheek",
+        "memo": "MEDICIJNEN VOOR MAMA",
+        "amount": 70,
+        "date": "2026-03-02",
+        "status": "completed"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Medicijnen voor Mama gekocht",
+      "start": "2026-03-02T09:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2026-03-02T09:30",
+      "location": "Cove Apotheek",
+      "note": "Doosje van 28 pillen"
+    },
+    {
+      "id": "e2",
+      "title": "Hout ontvangen",
+      "start": "2026-03-08T08:10",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2026-03-08T09:00",
+      "location": "Houtopslag",
+      "note": "Geleverd door Gus Harlan"
+    },
+    {
+      "id": "e3",
+      "title": "Lonen arbeiders betaald",
+      "start": "2026-03-07T10:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2026-03-07T10:30",
+      "location": "Werfkantoor"
+    },
+    {
+      "id": "e4",
+      "title": "Verf ontvangen",
+      "start": "2026-03-09T09:12",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2026-03-09T10:00",
+      "location": "Werkplaats",
+      "note": "12 liter"
+    },
+    {
+      "id": "e5",
+      "title": "Hout in vrachtwagen geladen",
+      "start": "2026-03-11T15:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2026-03-11T16:00",
+      "location": "Werfterrein"
+    },
+    {
+      "id": "e6",
+      "title": "Naar de havenmarkt geweest",
+      "start": "2026-03-10T06:30",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2026-03-10T08:00",
+      "location": "Aanlegplaats in de baai"
+    },
+    {
+      "id": "e7",
+      "title": "Telefoongesprek met Gus Harlan",
+      "start": "2026-03-14T20:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2026-03-14T20:15",
+      "location": "Werkplaats",
+      "note": "Houtprijs afspreken"
+    },
+    {
+      "id": "e8",
+      "title": "Boot van Ian te water laten",
+      "start": "2026-03-15T06:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2026-03-15T07:30",
+      "location": "Veersteiger",
+      "note": "Boot van Ian"
+    },
+    {
+      "id": "e9",
+      "title": "Mama's medicijnen op",
+      "start": "2026-03-29",
+      "allDay": true,
+      "color": "#8A6D4B",
+      "location": "Het huis van de Pruitts",
+      "note": "Doosje van 28 pillen is tot vandaag genoeg"
+    },
+    {
+      "id": "e10",
+      "title": "Havenvakbeurs",
+      "start": "2026-03-22T08:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2026-03-22T11:00",
+      "location": "Aanlegplaats in de baai"
+    },
+    {
+      "id": "e11",
+      "title": "Houtopslag controleren",
+      "start": "2026-03-14T07:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2026-03-14T07:15",
+      "location": "Houtopslag"
+    },
+    {
+      "id": "e12",
+      "title": "Verjaardag kleinzoon Theo",
+      "start": "2026-04-09",
+      "allDay": true,
+      "color": "#8A6D4B",
+      "location": "Het huis van de Pruitts",
+      "note": "Theo wordt 8"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r6",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-09T07:40",
+      "durationSec": 15,
+      "audioFile": "r6.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Mama",
+          "text": "Walt, ik ben het."
+        },
+        {
+          "t": 2.0,
+          "speaker": "Mama",
+          "text": "Mijn pillen zijn bijna op."
+        },
+        {
+          "t": 3.7,
+          "speaker": "Mama",
+          "text": "Denk eraan nieuwe voor me te kopen."
+        },
+        {
+          "t": 5.3,
+          "speaker": "Mama",
+          "text": "In de chowder van vanavond zit verse vis."
+        },
+        {
+          "t": 7.2,
+          "speaker": "Mama",
+          "text": "Kom op tijd thuis eten, goed?"
+        },
+        {
+          "t": 8.8,
+          "speaker": "Mama",
+          "text": "Ik heb de duimstok van je vader in de la gelegd."
+        },
+        {
+          "t": 10.9,
+          "speaker": "Mama",
+          "text": "Morgen komt onze Hannah langs bij het huis."
+        },
+        {
+          "t": 12.4,
+          "speaker": "Mama",
+          "text": "Vergeet niet een warme jas mee te nemen."
+        }
+      ],
+      "caller": "Mama"
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-10T16:05",
+      "durationSec": 24,
+      "audioFile": "r4.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Ian Maddox",
+          "text": "Meneer Pruitt, met Ian."
+        },
+        {
+          "t": 3.0,
+          "speaker": "Ian Maddox",
+          "text": "Ik bevestig dat de boot op de ochtend van de vijftiende te water gaat."
+        },
+        {
+          "t": 6.3,
+          "speaker": "Ian Maddox",
+          "text": "Ik heb meer geld overgemaakt, meneer Pruitt."
+        },
+        {
+          "t": 8.9,
+          "speaker": "Ian Maddox",
+          "text": "De rest betaal ik bij de tewaterlating."
+        },
+        {
+          "t": 11.7,
+          "speaker": "Ian Maddox",
+          "text": "Mijn pier gaat om zes uur 's ochtends open."
+        },
+        {
+          "t": 15.1,
+          "speaker": "Ian Maddox",
+          "text": "Lever de boot alstublieft vroeg voor me af."
+        },
+        {
+          "t": 17.7,
+          "speaker": "Ian Maddox",
+          "text": "Mijn klanten vragen vaak naar nieuwe boten."
+        },
+        {
+          "t": 20.5,
+          "speaker": "Ian Maddox",
+          "text": "Heel erg bedankt, meneer Pruitt."
+        }
+      ],
+      "caller": "Ian Maddox"
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-13T20:15",
+      "durationSec": 15,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Cole Brennan",
+          "text": "Meneer Pruitt, met Cole."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Cole Brennan",
+          "text": "Ik wil graag een voorschot van $400 op mijn loon vragen."
+        },
+        {
+          "t": 4.0,
+          "speaker": "Cole Brennan",
+          "text": "Ik heb het echt dringend nodig, meneer Pruitt."
+        },
+        {
+          "t": 5.4,
+          "speaker": "Cole Brennan",
+          "text": "Ik heb het al een paar keer gevraagd en het nog steeds niet gekregen."
+        },
+        {
+          "t": 7.4,
+          "speaker": "Cole Brennan",
+          "text": "Kijkt u er deze keer alstublieft naar."
+        },
+        {
+          "t": 8.8,
+          "speaker": "Cole Brennan",
+          "text": "Morgen ga ik zoals gewoonlijk vroeg aan het werk."
+        },
+        {
+          "t": 10.6,
+          "speaker": "Cole Brennan",
+          "text": "Ik ben klaar met stapelen op het buitenterrein, meneer Pruitt."
+        },
+        {
+          "t": 12.2,
+          "speaker": "Cole Brennan",
+          "text": "Belt u me alstublieft terug, meneer Pruitt."
+        }
+      ],
+      "caller": "Cole Brennan"
+    },
+    {
+      "id": "r1",
+      "kind": "memo",
+      "recordedAt": "2026-03-14T21:30",
+      "durationSec": 15,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.3,
+          "speaker": "Walter Pruitt",
+          "text": "Controle buitenterrein klaar om zeven uur 's avonds."
+        },
+        {
+          "t": 2.3,
+          "speaker": "Walter Pruitt",
+          "text": "Papa's duimstok ligt apart op de werkbank."
+        },
+        {
+          "t": 4.4,
+          "speaker": "Walter Pruitt",
+          "text": "Morgen om zes uur de boot voor Ian te water laten."
+        },
+        {
+          "t": 6.6,
+          "speaker": "Walter Pruitt",
+          "text": "De sleeptros is gecontroleerd."
+        },
+        {
+          "t": 8.3,
+          "speaker": "Walter Pruitt",
+          "text": "Morgenochtend het binnenterrein controleren."
+        },
+        {
+          "t": 10.0,
+          "speaker": "Walter Pruitt",
+          "text": "Morgen meer medicijnen voor Mama kopen."
+        },
+        {
+          "t": 12.2,
+          "speaker": "Walter Pruitt",
+          "text": "Niet vergeten het hek van het houtterrein op slot te doen voor je naar huis gaat."
+        }
+      ],
+      "title": "Taken op de werf, avond van 14 maart"
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-14T21:52",
+      "durationSec": 16,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Ben Archer",
+          "text": "Walt, met Ben."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Ben Archer",
+          "text": "Ik heb het zijhek om tien voor tien 's avonds op slot gedaan."
+        },
+        {
+          "t": 4.4,
+          "speaker": "Ben Archer",
+          "text": "Ik heb gebeld, maar je nam niet op."
+        },
+        {
+          "t": 6.1,
+          "speaker": "Ben Archer",
+          "text": "Ik ga eerst naar huis, ik kom morgen vroeg langs."
+        },
+        {
+          "t": 7.8,
+          "speaker": "Ben Archer",
+          "text": "Ik heb de kar op de werf laten staan."
+        },
+        {
+          "t": 9.4,
+          "speaker": "Ben Archer",
+          "text": "Het is aardedonker in de werkplaats, ik zie niemand."
+        },
+        {
+          "t": 11.3,
+          "speaker": "Ben Archer",
+          "text": "Morgen kom ik om vijf uur naar de werf."
+        },
+        {
+          "t": 13.0,
+          "speaker": "Ben Archer",
+          "text": "Als je dit hoort, bel me terug."
+        }
+      ],
+      "caller": "Ben Archer"
+    },
+    {
+      "id": "r5",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-17T09:30",
+      "durationSec": 15,
+      "audioFile": "r5.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Phil Garrity",
+          "text": "Meneer Pruitt, met Phil."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Phil Garrity",
+          "text": "Cole heeft me een paar planken premium hout aangeboden."
+        },
+        {
+          "t": 3.8,
+          "speaker": "Phil Garrity",
+          "text": "Cole heeft afgesproken morgenavond te leveren bij de veersteiger."
+        },
+        {
+          "t": 5.9,
+          "speaker": "Phil Garrity",
+          "text": "Ik bel even om het na te checken."
+        },
+        {
+          "t": 7.3,
+          "speaker": "Phil Garrity",
+          "text": "Ik koop hout om een boot te repareren."
+        },
+        {
+          "t": 9.0,
+          "speaker": "Phil Garrity",
+          "text": "Coles prijs is goedkoper dan die van de werf."
+        },
+        {
+          "t": 11.0,
+          "speaker": "Phil Garrity",
+          "text": "Het leek me vreemd, dus ik bel om het u te vragen."
+        },
+        {
+          "t": 12.9,
+          "speaker": "Phil Garrity",
+          "text": "Belt u me alstublieft terug, meneer Pruitt."
+        }
+      ],
+      "caller": "Phil Garrity",
+      "availableAfterQuestion": 10
+    }
+  ],
+  "files": {
+    "passcode": "1809",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "Logboek houtterrein 14 maart.pdf",
+        "type": "pdf",
+        "date": "2026-03-14",
+        "size": "84 KB",
+        "textBody": "LOGBOEK HOUTTERREIN — 14 MAART 2026\n21:55  TC-01  in\n23:05  TC-03  uit\n23:40  TC-03  in",
+        "description": "Een logboek van de in- en uitgaande tijden van de karren op 14 maart."
+      },
+      {
+        "id": "d2",
+        "name": "Houtbon 8 maart.pdf",
+        "type": "pdf",
+        "date": "2026-03-08",
+        "size": "96 KB",
+        "textBody": "LEVERINGSBON HOUT\nLeverdatum: 8 maart 2026\nHoutpartij: LB-12\nAantal planken: 86\nTotaal: $20,640\nLeverancier: Gus Harlan\nOntvanger: Walter Pruitt",
+        "description": "Leveringsbon voor hout van 8 maart."
+      },
+      {
+        "id": "d3",
+        "name": "Bouwcontract boot.pdf",
+        "type": "pdf",
+        "date": "2026-03-06",
+        "size": "120 KB",
+        "textBody": "BOUWCONTRACT BOOT\nBouwer: Walter Pruitt\nOpdrachtgever: Ian Maddox\nPrijs boot: $36,000\nDatum tewaterlating: 15 maart 2026",
+        "description": "Bouwcontract voor de boot van Ian."
+      },
+      {
+        "id": "d4",
+        "name": "Houtprijslijst.txt",
+        "type": "text",
+        "date": "2026-03-12",
+        "size": "12 KB",
+        "textBody": "HOUTPRIJSLIJST MAART\nPremium hout: $240 per plank\nGewoon hout: $90 per plank\nPrijzen ongewijzigd tot eind maart.",
+        "description": "De houtprijslijst van de werf voor maart."
+      },
+      {
+        "id": "d5",
+        "name": "Logboek plankmaten.txt",
+        "type": "text",
+        "date": "2026-03-10",
+        "size": "9 KB",
+        "textBody": "LOGBOEK PLANKMATEN\nLange planken: 4 meter\nKorte planken: 2 meter\nOpnieuw meten voor het monteren van het spant.",
+        "description": "Het logboek van de werf met plankmaten."
+      }
+    ]
+  },
+  "suspects": [
+    {
+      "id": "cole",
+      "name": "Cole Brennan",
+      "role": "Leerling",
+      "color": "#7BC95A",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "ian",
+      "name": "Ian Maddox",
+      "role": "Bootklant",
+      "color": "#C95A7B",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "ben",
+      "name": "Ben Archer",
+      "role": "Meestertimmerman",
+      "color": "#B45AC9",
+      "symbol": "hammer.fill"
+    },
+    {
+      "id": "gus",
+      "name": "Gus Harlan",
+      "role": "Houtleverancier",
+      "color": "#C9A65A",
+      "symbol": "bag.fill"
+    }
+  ],
+  "culpritId": "cole",
+  "ending": {
+    "truth": [
+      "Op 8 maart ontving de werf 86 planken van partij LB-12, vastgelegd in de bon in de app Bestanden en in de e-mail van de leverancier. In de dagen daarna verkocht Cole stiekem premium hout buiten de boeken om en mengde hij gewoon hout door de stapels.",
+      "Op de avond van 14 maart fotografeerde mijn vader de boeg en noteerde hij 71 planken op het buitenterrein, 15 minder dan de 86 die geleverd waren. Papa ging naar het huis van zijn broer aan de overkant van de baai en liet zijn telefoon achter in het kantoor van de werf.",
+      "In de nacht van 14 maart toont het logboek van het houtterrein dat kar TC-03 om 23:05 het terrein op ging en om 23:40 terugkwam. De camera van het houtterrein toont iemand met een blauwe baseballpet met een wit anker die op tijdstempel 23:12 een plank naar buiten draagt, en de foto van de gereedschapstafel toont het label TC-03 naast die pet.",
+      "Ian vertrok vroeg van de werf; de foto van de veerman toont de klok bij de veersteiger op 21:20. Ian maakte de volledige $16,000 aan voorschotten over, Ben deed om 21:50 het zijhek op slot en het logboek van het houtterrein toont dat kar TC-01 om 21:55 binnenkwam.",
+      "Op het karrenrooster staat kar TC-03 naast Cole Brennan, en uit Phils voicemail blijkt dat Cole buiten de boeken om premium hout aanbood en een levering bij de veersteiger regelde. Papa kwam op de ochtend van 20 maart veilig thuis.",
+      "Bedankt dat je deze hele telefoon hebt doorgelezen. Opa's houten duimstok — vanochtend heeft Papa hem terug in de la gelegd."
+    ],
+    "wrongVerdictNote": "Verkeerde persoon. Vergelijk het logboek van het houtterrein met het karrenrooster, en vergelijk de tijd op de klok in de foto van de veerman met het tijdstip waarop de kar het terrein op ging."
+  }
+}

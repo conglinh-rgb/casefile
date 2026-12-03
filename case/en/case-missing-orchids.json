@@ -1,0 +1,2102 @@
+{
+  "id": "missing-orchids",
+  "title": "The Missing Orchids",
+  "language": "en",
+  "voices": {
+    "Marcus Doyle": {"gender": "male"},
+    "Maya Linden": {"gender": "female"},
+    "Mom": {"gender": "female"},
+    "Nora": {"gender": "female"},
+    "Owen": {"gender": "male"},
+    "Tessa Brooks": {"gender": "female"}
+  },
+  "narrator": {
+    "name": "Dan Hartley",
+    "role": "Nora's husband",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "voicemail",
+      "from": "Nora",
+      "receivedAt": "2026-01-12T21:59",
+      "audioFile": "intro_voicemail.m4a",
+      "transcript": [
+        {
+          "t": 0.9,
+          "speaker": "Nora",
+          "text": "Honey, it's me. I'm at the greenhouse."
+        },
+        {
+          "t": 4.3,
+          "speaker": "Nora",
+          "text": "I recounted section A. The number of pots doesn't match the ledger."
+        },
+        {
+          "t": 8.7,
+          "speaker": "Nora",
+          "text": "I can't talk about this over the phone."
+        },
+        {
+          "t": 11.8,
+          "speaker": "Nora",
+          "text": "Don't wait up for me for dinner tonight."
+        },
+        {
+          "t": 14.4,
+          "speaker": "Nora",
+          "text": "Tomorrow at seven, could you go water Mom's orchid for me?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Nora left me that message at 9:59 PM on January 12. My phone was charging in the kitchen, so I didn't hear it in time."
+    },
+    {
+      "type": "text",
+      "text": "I'm Dan, Nora's husband. Nora runs a small orchid garden in Fernvale, and she hasn't come home in the six days since that night."
+    },
+    {
+      "type": "text",
+      "text": "When I called back, it rang with no answer. On the morning of January 13 I went to the garden and found Nora's phone in the office drawer."
+    },
+    {
+      "type": "text",
+      "text": "People say Nora ran off because of the garden's debts. But that night she still had an orchid delivery for a customer at 6:30 the next morning."
+    },
+    {
+      "type": "text",
+      "text": "I reported it to the police. They took note, but nobody has read through this whole phone. My eyes are poor; I can't read the small print on it."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "\"Doesn't match the ledger\" — what does that mean?",
+          "replies": [
+            "I don't know either. So we have to start with the last thing Nora did at the garden that night."
+          ]
+        },
+        {
+          "text": "So where do we start?",
+          "replies": [
+            "With the last thing Nora did at the garden that night. I don't know any more than that."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Every morning I go water Mom's orchid, at exactly seven, just like Nora asked."
+    },
+    {
+      "type": "text",
+      "text": "I need the truth, not comfort. If I'm wrong, just say I'm wrong."
+    },
+    {
+      "type": "text",
+      "text": "The first step is a small one: open the Photos app and look at the greenhouse photo taken on the evening of January 12."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "The phone is open to the Photos app. The greenhouse photo taken on the evening of January 12 is the newest photo on the phone.",
+      "prompt": "What time does the wall clock in that photo show?",
+      "accepted": [
+        "21:47",
+        "2147",
+        "21.47",
+        "21 47",
+        "9:47",
+        "9:47 pm",
+        "9:47 PM",
+        "947 pm",
+        "947pm",
+        "9.47 pm",
+        "9:47 p.m.",
+        "9:47 in the evening",
+        "21:47 hours",
+        "nine forty-seven",
+        "nine forty seven",
+        "twenty-one forty-seven",
+        "thirteen minutes to ten"
+      ],
+      "nearMisses": [
+        {
+          "answer": "21:52",
+          "reply": "That's the time the phone logged for the photo. Look at the clock hands in the frame."
+        },
+        {
+          "answer": "21:45",
+          "reply": "Close. The minute hand is a little past the 45 mark."
+        }
+      ],
+      "correctReply": "Correct, the clock in the photo shows 21:47. This time doesn't yet say who was at the garden then.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Look in the Photos app, the greenhouse photo from the evening of January 12.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the greenhouse photo and zoom in on the upper part of the frame.",
+          "appId": "photos",
+          "itemId": "p01"
+        },
+        {
+          "level": 3,
+          "text": "The hour hand is just before 10, the minute hand is just past 9. Read the time from those two hands.",
+          "appId": "photos",
+          "itemId": "p01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "You now have the time on the greenhouse clock. Nora's note mentions a separate batch of orchids in section A.",
+      "prompt": "What code is the section A batch labeled with?",
+      "accepted": [
+        "PH-07",
+        "PH07",
+        "ph 07",
+        "PH 07",
+        "batch PH-07",
+        "lot PH-07"
+      ],
+      "nearMisses": [
+        {
+          "answer": "PH-03",
+          "reply": "That's the section B batch. Find the section A batch."
+        }
+      ],
+      "correctReply": "Correct, the section A batch is labeled PH-07. This code doesn't yet say how many pots remain.",
+      "unlocks": {
+        "apps": [
+          "calendar"
+        ],
+        "items": [
+          {
+            "id": "photos.p03",
+            "label": "Delivery truck photo"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Read the notes about counting pots.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "Open the pot count note from January 12.",
+          "appId": "notes",
+          "itemId": "n2"
+        },
+        {
+          "level": 3,
+          "text": "The code starts with PH and is on the section A line.",
+          "appId": "notes",
+          "itemId": "n2"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "mediaOnly": true,
+      "context": "The calendar lists a delivery to Maya on the morning of January 13. The delivery truck photo has just appeared in the Photos app.",
+      "prompt": "What is the license plate on the truck in that photo?",
+      "accepted": [
+        "7KXR 214",
+        "7KXR214",
+        "7kxr-214",
+        "plate 7KXR 214",
+        "license plate 7KXR 214",
+        "license plate 7KXR214"
+      ],
+      "nearMisses": [
+        {
+          "answer": "214",
+          "reply": "You're missing the first part of the plate. Read the whole plate."
+        },
+        {
+          "answer": "7KXR 241",
+          "reply": "The last two digits are swapped. Read the plate again."
+        }
+      ],
+      "correctReply": "Correct, the plate in the photo is 7KXR 214. This plate doesn't yet say who drove the truck on the evening of January 12.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Look in the Photos app, the photo of the truck carrying plants in the yard.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the delivery truck photo and zoom in on the lower part of the truck body.",
+          "appId": "photos",
+          "itemId": "p03"
+        },
+        {
+          "level": 3,
+          "text": "The plate starts with 7K and ends with three digits.",
+          "appId": "photos",
+          "itemId": "p03"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "You have the delivery truck's plate. The statement shows two transfers from Maya before the delivery date.",
+      "prompt": "What do Maya's two transfers add up to?",
+      "accepted": [
+        "1700",
+        "1,700",
+        "$1,700",
+        "$1700",
+        "1700 dollars",
+        "1.7k",
+        "1.7 k",
+        "17 hundred",
+        "seventeen hundred",
+        "one thousand seven hundred",
+        "one thousand seven hundred dollars"
+      ],
+      "nearMisses": [
+        {
+          "answer": "1200",
+          "reply": "That's the second transfer. Add the deposit too."
+        },
+        {
+          "answer": "500",
+          "reply": "That's the deposit. Add the second transfer too."
+        },
+        {
+          "answer": "twelve hundred",
+          "reply": "That's the second transfer. Add the deposit too."
+        },
+        {
+          "answer": "five hundred",
+          "reply": "That's the deposit. Add the second transfer too."
+        }
+      ],
+      "correctReply": "Correct, the two transfers add up to $1,700. This amount doesn't yet say who took the orchids.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Look at the bank statement and find the incoming payments from Maya.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "Maya's second transfer is in the January 10 transaction.",
+          "appId": "bank",
+          "itemId": "t-maya-2"
+        },
+        {
+          "level": 3,
+          "text": "Add $500 and $1,200.",
+          "appId": "bank",
+          "itemId": "t-maya-2"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "You've added up Maya's transfers. Voice Memos has Marcus's voicemail from the evening of January 12.",
+      "prompt": "What time does Marcus say he reached the warehouse gate?",
+      "accepted": [
+        "22:05",
+        "2205",
+        "22.05",
+        "10:05 pm",
+        "10:05 PM",
+        "1005pm",
+        "10.05 pm",
+        "10:05 p.m.",
+        "22:05 hours",
+        "ten oh five",
+        "ten oh five pm",
+        "ten five pm",
+        "five past ten",
+        "five past ten at night",
+        "five minutes past ten"
+      ],
+      "nearMisses": [
+        {
+          "answer": "22:00",
+          "reply": "Close. Listen again to the sentence where Marcus gives the time he arrived at the gate."
+        }
+      ],
+      "correctReply": "Correct, Marcus says he reached the warehouse gate at 22:05. This time doesn't yet say who was inside the warehouse.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Listen to the voicemails in Voice Memos.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Open Marcus's voicemail from the evening of January 12.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "Marcus gives the time he arrived at the gate in the second sentence of the voicemail.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "You have the time Marcus reached the warehouse gate. The supplier's email says how many pots of batch PH-07 were delivered, and Nora's note says how many were counted in section A.",
+      "prompt": "How many pots are missing from section A?",
+      "accepted": [
+        "39",
+        "39 pots",
+        "thirty-nine",
+        "thirty nine",
+        "thirty-nine pots",
+        "thirty nine pots"
+      ],
+      "nearMisses": [
+        {
+          "answer": "141",
+          "reply": "That's the number counted. Subtract it from the number delivered."
+        },
+        {
+          "answer": "180",
+          "reply": "That's the number delivered. Subtract the number counted from it."
+        }
+      ],
+      "correctReply": "Correct, section A is missing 39 pots. This shortage doesn't yet say who took the pots.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Read the supplier's email and the pot count note.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "The supplier's email gives the number of pots delivered. The pot count note gives the number counted.",
+          "appId": "mail",
+          "itemId": "m1"
+        },
+        {
+          "level": 3,
+          "text": "Subtract 141 from 180.",
+          "appId": "mail",
+          "itemId": "m1"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "You know how many pots are missing. The Files app is open; the passcode is built from two pieces already on the phone.",
+      "prompt": "Which card does the gate log record entering the warehouse at 22:20?",
+      "accepted": [
+        "ST-04",
+        "ST04",
+        "st 04",
+        "card ST-04",
+        "staff card ST-04"
+      ],
+      "nearMisses": [
+        {
+          "answer": "ST-02",
+          "reply": "That's the card that left at 21:15. Find the entry line at 22:20."
+        },
+        {
+          "answer": "ST-05",
+          "reply": "That's the card that left at 21:10. Find the entry line at 22:20."
+        }
+      ],
+      "correctReply": "Correct, the gate log records card ST-04 entering the warehouse at 22:20. This card code doesn't yet say whose card it is.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p12",
+            "label": "Office desk photo"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Open the Files app. The passcode is built from the house number in Mom's message and the birthday in the Calendar.",
+          "appId": "files"
+        },
+        {
+          "level": 2,
+          "text": "Open the warehouse gate log for January 12 in the Files app.",
+          "appId": "files",
+          "itemId": "d1"
+        },
+        {
+          "level": 3,
+          "text": "The 22:20 line gives a card code starting with ST-0.",
+          "appId": "files",
+          "itemId": "d1"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "You have the card code for the 22:20 warehouse entry. The office desk photo has just appeared in the Photos app.",
+      "prompt": "What is card ST-04 lying next to in that photo?",
+      "accepted": [
+        "helmet",
+        "red helmet",
+        "red and white helmet",
+        "red helmet with white stripes",
+        "red striped helmet",
+        "red-and-white helmet",
+        "safety helmet",
+        "hard hat",
+        "red hard hat",
+        "motorcycle helmet",
+        "red motorcycle helmet",
+        "red and white motorcycle helmet"
+      ],
+      "nearMisses": [
+        {
+          "answer": "notebook",
+          "reply": "The notebook is farther from the card. Look at the large object right to the left of card ST-04."
+        },
+        {
+          "answer": "water bottle",
+          "reply": "The water bottle is in the right corner of the photo. Look at the large object right to the left of card ST-04."
+        },
+        {
+          "answer": "card ST-02",
+          "reply": "The other cards are above. Look at the large object right to the left of card ST-04."
+        },
+        {
+          "answer": "bottle",
+          "reply": "The water bottle is in the right corner of the photo. Look at the large object right to the left of card ST-04."
+        }
+      ],
+      "correctReply": "Correct, card ST-04 is lying next to a helmet. This object doesn't yet say who wore it on the evening of January 12.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-marcus",
+            "label": "Marcus's messages"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Look in the Photos app, the office desk photo.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the office desk photo and find card ST-04.",
+          "appId": "photos",
+          "itemId": "p12"
+        },
+        {
+          "level": 3,
+          "text": "The object you're looking for is headgear, right to the left of card ST-04.",
+          "appId": "photos",
+          "itemId": "p12"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "mediaOnly": true,
+      "context": "You know the object next to card ST-04. Marcus's conversation has just appeared, with an attached photo.",
+      "prompt": "What time does the clock in the photo Marcus sent show?",
+      "accepted": [
+        "21:40",
+        "2140",
+        "21.40",
+        "9:40",
+        "9:40 pm",
+        "9:40 PM",
+        "940pm",
+        "9.40 pm",
+        "9:40 p.m.",
+        "21:40 hours",
+        "nine forty",
+        "twenty to ten",
+        "twenty minutes to ten"
+      ],
+      "nearMisses": [
+        {
+          "answer": "21:44",
+          "reply": "That's the time the message was sent. Look at the clock in the photo."
+        },
+        {
+          "answer": "21:47",
+          "reply": "That's the greenhouse clock. Look at the clock in the photo Marcus sent."
+        }
+      ],
+      "correctReply": "Correct, the clock in the photo Marcus sent shows 21:40. This time doesn't yet say who entered the warehouse.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Warehouse gate video"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Read Marcus's conversation in Messages.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Open the attached photo in Marcus's conversation.",
+          "appId": "messages",
+          "itemId": "c-marcus"
+        },
+        {
+          "level": 3,
+          "text": "The minute hand points exactly at 8, the hour hand is near 10.",
+          "appId": "messages",
+          "itemId": "c-marcus"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "mediaOnly": true,
+      "context": "You have the time on the clock in Marcus's photo. The warehouse gate video has just appeared in the Photos app.",
+      "prompt": "What is the timestamp when the first person appears in the video?",
+      "accepted": [
+        "22:31",
+        "2231",
+        "22.31",
+        "22:31:01",
+        "10:31 pm",
+        "10:31 PM",
+        "1031pm",
+        "10.31 pm",
+        "10:31:01 pm",
+        "22:31 hours",
+        "ten thirty-one",
+        "ten thirty one",
+        "ten thirty-one pm",
+        "twenty-two thirty-one"
+      ],
+      "nearMisses": [
+        {
+          "answer": "22:30",
+          "reply": "That's the minute the recording starts. Keep watching until someone steps into the frame."
+        },
+        {
+          "answer": "22:20",
+          "reply": "That's the time in the gate log. Look at the timestamp on the video."
+        }
+      ],
+      "correctReply": "Correct, the first person appears at timestamp 22:31. This time doesn't yet say who that person is.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "voiceMemos.r5",
+            "label": "New voicemail"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Watch the warehouse gate video in the Photos app.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the warehouse gate video and watch to the end of the recording.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "The person appears at the seventh second of the recording.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "You have the time the person appeared in the video. A new voicemail has just appeared in Voice Memos.",
+      "prompt": "The new voicemail mentions a place to hand over orchids. Where is it?",
+      "accepted": [
+        "bus station",
+        "the bus station",
+        "at the bus station",
+        "coach station",
+        "bus terminal",
+        "the bus terminal"
+      ],
+      "nearMisses": [
+        {
+          "answer": "garden warehouse",
+          "reply": "The garden warehouse is a different place. Listen again to the line about the handover in the voicemail."
+        },
+        {
+          "answer": "warehouse",
+          "reply": "The garden warehouse is a different place. Listen again to the line about the handover in the voicemail."
+        }
+      ],
+      "correctReply": "Correct, the voicemail mentions the handover place for the orchids is the bus station. This place doesn't yet say whose card ST-04 is.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p15",
+            "label": "Staff board photo"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Listen to the new voicemail in Voice Memos.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Open Owen's voicemail.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        },
+        {
+          "level": 3,
+          "text": "The handover place is mentioned in the third sentence of the voicemail.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "context": "You have the orchid handover place. The staff board photo has just appeared in the Photos app.",
+      "prompt": "On the staff board, whose name is next to card ST-04?",
+      "accepted": [
+        "Greg",
+        "Greg Mallory",
+        "Mallory",
+        "Mr. Greg",
+        "Mr Greg",
+        "Mr. Mallory",
+        "Mr Mallory"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Marcus Doyle",
+          "reply": "That's the ST-02 line. Find the ST-04 line."
+        },
+        {
+          "answer": "Tessa Brooks",
+          "reply": "That's the ST-05 line. Find the ST-04 line."
+        }
+      ],
+      "correctReply": "Correct, the staff board lists card ST-04 next to the name Greg Mallory. This name closes the chain of evidence on the phone.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Look in the Photos app, the staff board photo.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the staff board photo and find the ST-04 line.",
+          "appId": "photos",
+          "itemId": "p15"
+        },
+        {
+          "level": 3,
+          "text": "The ST-04 line is in the third row of the board.",
+          "appId": "photos",
+          "itemId": "p15"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Not right. Look at the evidence on the phone again.",
+    "Doesn't match. Try rereading the item you just opened.",
+    "Not right. The detail you need is still on the phone.",
+    "Doesn't match. Check the times and numbers on the phone again."
+  ],
+  "finalePrompt": "You now have all the evidence on the phone. Based on it, who took the orchids from the garden?",
+  "phone": {
+    "ownerName": "Nora Hartley",
+    "clock": "08:15",
+    "today": "2026-01-18",
+    "wallpaperColor": "#3E5C4B",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#7BA05B",
+        "symbol": "leaf.fill",
+        "caption": "Mom's orchid",
+        "imageFile": "p04.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 1,
+        "markedDays": [
+          5,
+          12,
+          13,
+          17
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Messages",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "No messages yet",
+        "placeholderCaption": "Nora's messages",
+        "badgeCount": 2
+      },
+      {
+        "id": "photos",
+        "name": "Photos",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "No photos yet",
+        "placeholderCaption": "Photos on the phone",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notes",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "No notes yet",
+        "placeholderCaption": "Nora's notes",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Voice Memos",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "No recordings yet",
+        "placeholderCaption": "Recordings and voicemail",
+        "badgeCount": 0
+      },
+      {
+        "id": "bank",
+        "name": "Bank",
+        "symbol": "building.columns.fill",
+        "color": "#007AFF",
+        "unlockedAtStart": false,
+        "emptyMessage": "No transactions yet",
+        "placeholderCaption": "Nora's statement",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "Mail",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "No mail yet",
+        "placeholderCaption": "Nora's mail",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "Calendar",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": false,
+        "emptyMessage": "No events yet",
+        "placeholderCaption": "Nora's calendar",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "Files",
+        "symbol": "folder.fill",
+        "color": "#8E8E93",
+        "unlockedAtStart": false,
+        "emptyMessage": "No files yet",
+        "placeholderCaption": "Passcode-protected files",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-mom",
+      "name": "Mom",
+      "color": "#C97B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-01-06T07:12",
+          "text": "Nora, I'm at 27 Magnolia Street. Come by for a meal when you're free."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-06T07:20",
+          "text": "Yes, Mom. I'll visit this weekend. I've already watered your orchid."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-12T18:02",
+          "text": "I only have 10 pills of my medicine left. Remember to buy more for me."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-12T18:09",
+          "text": "Yes, I'll buy it tomorrow. Take 2 pills a day, Mom."
+        }
+      ]
+    },
+    {
+      "id": "c-dan",
+      "name": "Dan",
+      "color": "#5A7BC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-01-11T20:14",
+          "text": "Tomorrow I'm fixing the wiring at a client's house. I'll be home late tonight."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-11T20:20",
+          "text": "Okay. I'll be at the garden until evening. Dinner's in the fridge."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-12T19:31",
+          "text": "I'm home. Have you eaten?"
+        },
+        {
+          "from": "me",
+          "time": "2026-01-12T19:40",
+          "text": "I ate. I'm recounting the pots in section A, then heading home."
+        }
+      ]
+    },
+    {
+      "id": "c-tessa",
+      "name": "Tessa Brooks",
+      "color": "#C95A7B",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-01-11T19:40",
+          "text": "Ms. Hartley, could I get a $500 advance on my salary?"
+        },
+        {
+          "from": "me",
+          "time": "2026-01-11T19:52",
+          "text": "The garden is short on seedling money this month. Let me check the ledger."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-11T19:55",
+          "text": "I've asked a few times already. I really need it urgently."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-11T20:03",
+          "text": "I'll answer tomorrow. Please don't send so many messages in a row."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-12T20:50",
+          "text": "Ms. Hartley, my mother was admitted to the hospital. I'm leaving early tonight."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-12T20:57",
+          "text": "Okay, go ahead. I'll water section A myself."
+        }
+      ]
+    },
+    {
+      "id": "c-greg",
+      "name": "Greg Mallory",
+      "color": "#7BC95A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-01-10T09:15",
+          "text": "I'll handle the delivery truck this time. Don't worry."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-10T09:22",
+          "text": "Okay. Delivering to Maya on the morning of January 13 at 6:30 AM."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-12T19:00",
+          "text": "Tomorrow 6:30 AM delivery to Maya, I'll take care of the truck. Get some rest early."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-12T19:06",
+          "text": "Okay. Remember to check the plant crates before you leave."
+        }
+      ]
+    },
+    {
+      "id": "c-maya",
+      "name": "Maya Linden",
+      "color": "#B45AC9",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-01-05T09:02",
+          "text": "I've transferred the deposit. The order is 40 pots of the new batch."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-05T09:10",
+          "text": "Received. $45 per pot, $1,800 total."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-10T14:20",
+          "text": "I've transferred more. I'll pay the rest on delivery."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-12T20:05",
+          "text": "Tomorrow at 6:30 AM I'll receive the plants at my shop. Please deliver on time."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-12T20:12",
+          "text": "Okay, the truck will be at your shop at 6:30 AM."
+        }
+      ]
+    },
+    {
+      "id": "c-group",
+      "name": "Fernvale Orchid Garden",
+      "color": "#5AC9B4",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-01-08T08:00",
+          "text": "Tessa: The fertilizer arrived, Ms. Hartley. I stacked it in the warehouse."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-08T08:05",
+          "text": "Okay. 15 bags — please count them again for me."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-09T16:30",
+          "text": "Marcus: I finished delivering plants to the retail customer this afternoon."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-11T17:45",
+          "text": "Greg: The delivery schedule is a bit packed this week. Everyone hang in there."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-11T17:50",
+          "text": "Okay. If anyone's tired, tell me early."
+        }
+      ]
+    },
+    {
+      "id": "c-marcus",
+      "name": "Marcus Doyle",
+      "color": "#C9A65A",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-01-10T15:40",
+          "text": "Ms. Hartley, I've finished loading the plants onto the truck."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-10T15:47",
+          "text": "Okay. Drive slowly."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-12T21:44",
+          "text": "I saw Tessa at the hospital gate tonight. I took a photo, sending it here.",
+          "imageFile": "chat01.jpg"
+        }
+      ],
+      "availableAfterQuestion": 8
+    }
+  ],
+  "photos": [
+    {
+      "id": "p15",
+      "fileName": "IMG_4401.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2026-01-04T09:00",
+      "location": "Garden office",
+      "color": "#7BA05B",
+      "symbol": "leaf.fill",
+      "caption": "Board hanging in the office",
+      "description": "The garden's staff board has four lines: Nora Hartley ST-07, Marcus Doyle ST-02, Greg Mallory ST-04, Tessa Brooks ST-05.",
+      "availableAfterQuestion": 11
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_4410.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2026-01-05T08:25",
+      "location": "Garden office",
+      "color": "#7BA05B",
+      "symbol": "leaf.fill",
+      "caption": "Seedling delivery papers",
+      "description": "Seedling delivery receipt dated January 5, 2026, delivered by Uncle Ray, received by Nora Hartley, goods received in full."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_4430.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2026-01-06T19:15",
+      "location": "Nora's house",
+      "color": "#7BA05B",
+      "symbol": "leaf.fill",
+      "caption": "Dinner",
+      "description": "A family dinner with five dishes on round plates: roast chicken, green beans, mashed potatoes, a salad and bread rolls."
+    },
+    {
+      "id": "p18",
+      "fileName": "IMG_4422.HEIC",
+      "imageFile": "p18.jpg",
+      "takenAt": "2026-01-06T08:30",
+      "location": "Garden office",
+      "color": "#7BA05B",
+      "symbol": "leaf.fill",
+      "caption": "Watering log",
+      "description": "The watering log says morning 6:30 AM, afternoon 4:00 PM, section A watered first, section B after."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_4441.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2026-01-07T06:50",
+      "location": "Flower market",
+      "color": "#7BA05B",
+      "symbol": "leaf.fill",
+      "caption": "Flower market in the morning",
+      "description": "A morning flower market with tarp-covered stalls and orchid pots on display."
+    },
+    {
+      "id": "p17",
+      "fileName": "IMG_4455.HEIC",
+      "imageFile": "p17.jpg",
+      "takenAt": "2026-01-07T17:45",
+      "location": "River landing",
+      "color": "#7BA05B",
+      "symbol": "leaf.fill",
+      "caption": "River landing in the afternoon",
+      "description": "A wooden boat on the river in the afternoon, a quiet river landing."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_4463.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2026-01-08T09:12",
+      "location": "Garden warehouse",
+      "color": "#7BA05B",
+      "symbol": "leaf.fill",
+      "caption": "Fertilizer bags in the warehouse",
+      "description": "Six stacked fertilizer bags, each printed with \"20 kg\"."
+    },
+    {
+      "id": "p16",
+      "fileName": "IMG_4470.HEIC",
+      "imageFile": "p16.jpg",
+      "takenAt": "2026-01-08T12:10",
+      "location": "Garden yard",
+      "color": "#7BA05B",
+      "symbol": "leaf.fill",
+      "caption": "Cat in the garden yard",
+      "description": "A cat lying next to an orchid pot in the garden yard."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_4488.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2026-01-09T17:30",
+      "location": "Garden yard",
+      "color": "#7BA05B",
+      "symbol": "leaf.fill",
+      "caption": "Motorcycle in the garden yard",
+      "description": "A motorcycle in the garden yard, with a red helmet with white stripes on the seat."
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_4480.HEIC",
+      "imageFile": "p11.jpg",
+      "takenAt": "2026-01-09T15:40",
+      "location": "Greenhouse",
+      "color": "#7BA05B",
+      "symbol": "leaf.fill",
+      "caption": "Rain on the greenhouse roof",
+      "description": "Rain falling on the greenhouse roof, the roof bars and raindrops."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_4495.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2026-01-10T07:05",
+      "location": "Mom's house",
+      "color": "#7BA05B",
+      "symbol": "leaf.fill",
+      "caption": "Orchid by the window",
+      "description": "A purple orchid pot on the windowsill."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_4502.HEIC",
+      "imageFile": "p13.jpg",
+      "takenAt": "2026-01-10T11:30",
+      "location": "Greenhouse",
+      "color": "#7BA05B",
+      "symbol": "leaf.fill",
+      "caption": "Orchid flowers in the greenhouse",
+      "description": "Close-up of purple orchid flowers in the greenhouse."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_4510.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2026-01-11T07:20",
+      "location": "Greenhouse",
+      "color": "#7BA05B",
+      "symbol": "leaf.fill",
+      "caption": "Orchid rows in the greenhouse",
+      "description": "Rows of purple orchid pots lined up in the greenhouse."
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_4518.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2026-01-11T13:05",
+      "location": "Greenhouse",
+      "color": "#7BA05B",
+      "symbol": "leaf.fill",
+      "caption": "Greenhouse display",
+      "description": "The greenhouse thermometer display reads 24.5 °C."
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_4525.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2026-01-11T16:45",
+      "location": "Garden warehouse",
+      "color": "#7BA05B",
+      "symbol": "leaf.fill",
+      "caption": "Warehouse shelves",
+      "description": "Warehouse shelves with orchid pots stacked in three tiers."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_4533.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2026-01-12T16:40",
+      "location": "Garden yard",
+      "color": "#7BA05B",
+      "symbol": "leaf.fill",
+      "caption": "Plant truck in the yard",
+      "description": "A small truck loaded with orchid pots in the garden yard, license plate 7KXR 214.",
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_4540.HEIC",
+      "imageFile": "p12.jpg",
+      "takenAt": "2026-01-12T18:20",
+      "location": "Garden office",
+      "color": "#7BA05B",
+      "symbol": "leaf.fill",
+      "caption": "Office desk",
+      "description": "An office desk with three staff cards ST-02, ST-04, ST-05, a notebook, a water bottle, and a red helmet with white stripes right to the left of card ST-04.",
+      "availableAfterQuestion": 7
+    },
+    {
+      "id": "p01",
+      "fileName": "IMG_4547.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-01-12T21:52",
+      "location": "Greenhouse",
+      "color": "#7BA05B",
+      "symbol": "leaf.fill",
+      "caption": "Greenhouse at night",
+      "description": "The greenhouse at night with rows of orchid pots and a wall clock showing 9:47 PM."
+    }
+  ],
+  "videos": [
+    {
+      "id": "v02",
+      "fileName": "VID_1020.MOV",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2026-01-10T15:00",
+      "durationSec": 8,
+      "location": "Garden yard",
+      "caption": "Garden yard camera",
+      "description": "Daytime garden yard camera recording a person loading orchid pots onto a small truck, timestamp 2026-01-10 15:00:00."
+    },
+    {
+      "id": "v01",
+      "fileName": "VID_1031.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2026-01-12T22:30",
+      "durationSec": 8,
+      "location": "Warehouse gate",
+      "caption": "Warehouse gate camera",
+      "description": "Warehouse gate camera at night. The first frame shows only the warehouse gate and orchid pots. At timestamp 22:31:01, a person in a red helmet with white stripes walks out carrying an orchid pot tied with yellow ribbon.",
+      "availableAfterQuestion": 9
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Things to remember",
+      "modifiedAt": "2026-01-03T08:00",
+      "body": "Files app passcode: Mom's house number, then Lily's birthday.\nWater section A at 6:30 AM.\nWater Mom's orchid at 7 in the morning."
+    },
+    {
+      "id": "n2",
+      "title": "Pot count January 12",
+      "modifiedAt": "2026-01-12T21:58",
+      "body": "Section A: batch PH-07 counted 141 pots.\nSection B: batch PH-03 counted 96 pots.\nFinished counting at 9:58 PM."
+    },
+    {
+      "id": "n3",
+      "title": "Fertilizer",
+      "modifiedAt": "2026-01-08T09:30",
+      "body": "This round of fertilizer: 15 bags, 20 kg each.\nTotal 300 kg.\nStored in the warehouse, near the door."
+    },
+    {
+      "id": "n4",
+      "title": "Valentine's orders",
+      "modifiedAt": "2026-01-11T10:00",
+      "body": "Maya: 40 pots, deliver morning of January 13.\nRetail customer: 12 pots, deliver January 15.\nHotel: asking price for 20 pots, not confirmed."
+    },
+    {
+      "id": "n5",
+      "title": "Mom's medicine",
+      "modifiedAt": "2026-01-03T09:00",
+      "body": "Bought a box of 30 pills on January 3.\nMom takes 2 pills a day.\nThey run out on January 17."
+    },
+    {
+      "id": "n6",
+      "title": "Delivery prep",
+      "modifiedAt": "2026-01-12T17:00",
+      "body": "Garden truck used to deliver to Maya.\nCheck the plant crates before leaving.\nLine the bottom of the pots with paper.\nBring spare ties."
+    },
+    {
+      "id": "n7",
+      "title": "Work schedule",
+      "modifiedAt": "2026-01-06T08:00",
+      "body": "Tessa: tend section A orchids, morning and afternoon.\nMarcus: deliver plants per trip.\nGreg: handle the truck and delivery schedule."
+    },
+    {
+      "id": "n8",
+      "title": "Chores",
+      "modifiedAt": "2026-01-07T20:00",
+      "body": "Lily has drawing class Saturday afternoon.\nBuy more tea for Mom.\nKeep Mom's orchid near the window."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Uncle Ray",
+      "address": "ray@kellerseedlings.example",
+      "to": "Nora Hartley",
+      "subject": "Seedling delivery receipt, batch PH-07",
+      "time": "2026-01-05T08:40",
+      "unread": false,
+      "body": "Dear Nora,\nThis morning I delivered 180 pots of batch PH-07.\nTotal $5,400. You already transferred a $2,000 deposit.\nI have received the full remaining balance.\nUncle Ray. Phone (555) 013-8421.",
+      "attachments": [
+        {
+          "name": "receipt.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "from": "Maya Linden",
+      "address": "maya@lindenblooms.example",
+      "to": "Nora Hartley",
+      "subject": "Order confirmation: 40 pots",
+      "time": "2026-01-05T10:15",
+      "unread": false,
+      "body": "Ms. Hartley,\nI confirm the order of 40 pots at $45 per pot.\nTotal $1,800. I'll pay in two installments.\nMaya.",
+      "attachments": []
+    },
+    {
+      "id": "m3",
+      "from": "Fernvale Savings Bank",
+      "address": "notices@fernvalesavings.example",
+      "to": "Nora Hartley",
+      "subject": "Savings interest rate notice",
+      "time": "2026-01-07T09:00",
+      "unread": false,
+      "body": "Dear customer,\nFernvale Savings Bank announces the interest rate for 6-month savings terms.\nDetails at the service counter.",
+      "attachments": []
+    },
+    {
+      "id": "m4",
+      "from": "Walt Pruitt",
+      "address": "walt@pruittstorage.example",
+      "to": "Nora Hartley",
+      "subject": "January warehouse rent",
+      "time": "2026-01-09T08:00",
+      "unread": false,
+      "body": "Dear Nora,\nThe January warehouse rent is $1,500.\nPlease transfer it to me this week.\nUncle Walt.",
+      "attachments": []
+    },
+    {
+      "id": "m5",
+      "from": "Uncle Ray",
+      "address": "ray@kellerseedlings.example",
+      "to": "Nora Hartley",
+      "subject": "Valentine's seedling price list",
+      "time": "2026-01-11T07:30",
+      "unread": false,
+      "body": "Dear Nora,\nI'm sending the Valentine's seedling price list.\nPrices for the new batch stay the same until the end of the month.\nUncle Ray.",
+      "attachments": []
+    },
+    {
+      "id": "m6",
+      "from": "Willowbrook Hotel",
+      "address": "reservations@willowbrookhotel.example",
+      "to": "Nora Hartley",
+      "subject": "Price inquiry: Valentine's decorative orchids",
+      "time": "2026-01-12T10:00",
+      "unread": true,
+      "body": "Hello orchid garden,\nThe hotel is asking the price of 20 decorative orchid pots for Valentine's Day.\nPlease send us a quote.\nHotel front desk.",
+      "attachments": []
+    }
+  ],
+  "bank": {
+    "bankName": "Fernvale Savings Bank",
+    "accountName": "Nora Hartley",
+    "accountNumber": "4821",
+    "balance": 1204,
+    "transactions": [
+      {
+        "id": "t-pots",
+        "direction": "out",
+        "counterparty": "Plant Pot Dealer",
+        "memo": "BUY PLANT POTS",
+        "amount": 1900,
+        "date": "2026-01-12",
+        "status": "declined"
+      },
+      {
+        "id": "t-fuel",
+        "direction": "out",
+        "counterparty": "Maple Gas Station",
+        "memo": "FUEL FOR DELIVERY TRUCK",
+        "amount": 65,
+        "date": "2026-01-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-water",
+        "direction": "out",
+        "counterparty": "Fernvale Water Supply",
+        "memo": "IRRIGATION WATER BILL",
+        "amount": 64,
+        "date": "2026-01-11",
+        "status": "completed"
+      },
+      {
+        "id": "t-retail-2",
+        "direction": "in",
+        "counterparty": "Retail customer",
+        "memo": "RETAIL ORCHID SALE",
+        "amount": 275,
+        "date": "2026-01-11",
+        "status": "completed"
+      },
+      {
+        "id": "t-rent",
+        "direction": "out",
+        "counterparty": "Walt Pruitt",
+        "memo": "JANUARY WAREHOUSE RENT",
+        "amount": 1500,
+        "date": "2026-01-10",
+        "status": "completed"
+      },
+      {
+        "id": "t-maya-2",
+        "direction": "in",
+        "counterparty": "Maya Linden",
+        "memo": "ADDITIONAL TRANSFER 40 ORCHID POTS",
+        "amount": 1200,
+        "date": "2026-01-10",
+        "status": "completed"
+      },
+      {
+        "id": "t-retail-1",
+        "direction": "in",
+        "counterparty": "Retail customer",
+        "memo": "RETAIL ORCHID SALE",
+        "amount": 360,
+        "date": "2026-01-09",
+        "status": "completed"
+      },
+      {
+        "id": "t-fertilizer",
+        "direction": "out",
+        "counterparty": "Greenfield Fertilizer Dealer",
+        "memo": "FERTILIZER 15 BAGS",
+        "amount": 1350,
+        "date": "2026-01-08",
+        "status": "completed"
+      },
+      {
+        "id": "t-truck",
+        "direction": "out",
+        "counterparty": "Marcus Doyle",
+        "memo": "DELIVERY TRUCK PAY",
+        "amount": 240,
+        "date": "2026-01-07",
+        "status": "completed"
+      },
+      {
+        "id": "t-salary",
+        "direction": "out",
+        "counterparty": "Tessa Brooks",
+        "memo": "DECEMBER SALARY",
+        "amount": 2100,
+        "date": "2026-01-06",
+        "status": "completed"
+      },
+      {
+        "id": "t-seedlings-2",
+        "direction": "out",
+        "counterparty": "Uncle Ray",
+        "memo": "PH07 SEEDLING FINAL PAYMENT",
+        "amount": 3400,
+        "date": "2026-01-06",
+        "status": "completed"
+      },
+      {
+        "id": "t-maya-1",
+        "direction": "in",
+        "counterparty": "Maya Linden",
+        "memo": "DEPOSIT 40 ORCHID POTS",
+        "amount": 500,
+        "date": "2026-01-05",
+        "status": "completed"
+      },
+      {
+        "id": "t-seedlings-deposit",
+        "direction": "out",
+        "counterparty": "Uncle Ray",
+        "memo": "PH07 SEEDLING DEPOSIT",
+        "amount": 2000,
+        "date": "2026-01-04",
+        "status": "completed"
+      },
+      {
+        "id": "t-medicine",
+        "direction": "out",
+        "counterparty": "Harlow Pharmacy",
+        "memo": "MOM'S MEDICINE",
+        "amount": 42,
+        "date": "2026-01-03",
+        "status": "completed"
+      },
+      {
+        "id": "t-electric",
+        "direction": "out",
+        "counterparty": "Fernvale Electric",
+        "memo": "DECEMBER ELECTRICITY BILL",
+        "amount": 185,
+        "date": "2026-01-02",
+        "status": "completed"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Buy Mom's medicine",
+      "start": "2026-01-03T09:00",
+      "allDay": false,
+      "color": "#7BA05B",
+      "end": "2026-01-03T09:30",
+      "location": "Harlow Pharmacy",
+      "note": "Box of 30 pills"
+    },
+    {
+      "id": "e2",
+      "title": "Receive orchid seedlings",
+      "start": "2026-01-05T08:10",
+      "allDay": false,
+      "color": "#7BA05B",
+      "end": "2026-01-05T09:00",
+      "location": "Orchid garden",
+      "note": "Uncle Ray delivers"
+    },
+    {
+      "id": "e3",
+      "title": "Pay staff salaries",
+      "start": "2026-01-06T10:00",
+      "allDay": false,
+      "color": "#7BA05B",
+      "end": "2026-01-06T10:30",
+      "location": "Garden office"
+    },
+    {
+      "id": "e4",
+      "title": "Receive fertilizer",
+      "start": "2026-01-08T09:12",
+      "allDay": false,
+      "color": "#7BA05B",
+      "end": "2026-01-08T10:00",
+      "location": "Garden warehouse",
+      "note": "15 bags"
+    },
+    {
+      "id": "e5",
+      "title": "Deliver plants to Maya, round 1",
+      "start": "2026-01-10T15:00",
+      "allDay": false,
+      "color": "#7BA05B",
+      "end": "2026-01-10T16:00",
+      "location": "Maya's shop"
+    },
+    {
+      "id": "e6",
+      "title": "Go to the flower market",
+      "start": "2026-01-11T06:30",
+      "allDay": false,
+      "color": "#7BA05B",
+      "end": "2026-01-11T08:00",
+      "location": "Fernvale flower market"
+    },
+    {
+      "id": "e7",
+      "title": "Video call with Maya",
+      "start": "2026-01-12T21:00",
+      "allDay": false,
+      "color": "#7BA05B",
+      "end": "2026-01-12T21:20",
+      "location": "Greenhouse",
+      "note": "Confirm delivery time"
+    },
+    {
+      "id": "e8",
+      "title": "Deliver plants to Maya",
+      "start": "2026-01-13T06:30",
+      "allDay": false,
+      "color": "#7BA05B",
+      "end": "2026-01-13T07:30",
+      "location": "Maya's shop",
+      "note": "40 pots"
+    },
+    {
+      "id": "e9",
+      "title": "Mom's medicine runs out",
+      "start": "2026-01-17",
+      "allDay": true,
+      "color": "#7BA05B",
+      "location": "Mom's house",
+      "note": "Box of 30 pills lasts until today"
+    },
+    {
+      "id": "e10",
+      "title": "Flower fair",
+      "start": "2026-01-20T08:00",
+      "allDay": false,
+      "color": "#7BA05B",
+      "end": "2026-01-20T11:00",
+      "location": "Fernvale flower market"
+    },
+    {
+      "id": "e11",
+      "title": "Water Mom's orchid",
+      "start": "2026-01-12T07:00",
+      "allDay": false,
+      "color": "#7BA05B",
+      "end": "2026-01-12T07:15",
+      "location": "Mom's house"
+    },
+    {
+      "id": "e12",
+      "title": "Lily's birthday",
+      "start": "2026-05-14",
+      "allDay": true,
+      "color": "#7BA05B",
+      "location": "Nora's house",
+      "note": "Lily turns 10"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r6",
+      "kind": "voicemail",
+      "recordedAt": "2026-01-09T07:40",
+      "durationSec": 16,
+      "audioFile": "r6.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Mom",
+          "text": "Nora, it's Mom."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Mom",
+          "text": "My medicine is almost gone."
+        },
+        {
+          "t": 3.9,
+          "speaker": "Mom",
+          "text": "Remember to buy more for me."
+        },
+        {
+          "t": 5.7,
+          "speaker": "Mom",
+          "text": "The orchid you gave me has bloomed."
+        },
+        {
+          "t": 8.0,
+          "speaker": "Mom",
+          "text": "I keep the orchid near the window."
+        },
+        {
+          "t": 9.9,
+          "speaker": "Mom",
+          "text": "Come by for a meal with me this weekend."
+        },
+        {
+          "t": 11.9,
+          "speaker": "Mom",
+          "text": "I'm making chicken and dumpling soup."
+        },
+        {
+          "t": 13.7,
+          "speaker": "Mom",
+          "text": "Remember to bring little Lily along."
+        }
+      ],
+      "caller": "Mom"
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "recordedAt": "2026-01-10T16:05",
+      "durationSec": 15,
+      "audioFile": "r4.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Maya Linden",
+          "text": "Ms. Hartley, it's Maya."
+        },
+        {
+          "t": 2.3,
+          "speaker": "Maya Linden",
+          "text": "I confirm the order of forty pots."
+        },
+        {
+          "t": 4.0,
+          "speaker": "Maya Linden",
+          "text": "I've transferred more money."
+        },
+        {
+          "t": 5.6,
+          "speaker": "Maya Linden",
+          "text": "I'll pay the rest when the plants are delivered."
+        },
+        {
+          "t": 7.3,
+          "speaker": "Maya Linden",
+          "text": "My shop opens at six in the morning."
+        },
+        {
+          "t": 9.2,
+          "speaker": "Maya Linden",
+          "text": "Please deliver early for me."
+        },
+        {
+          "t": 10.8,
+          "speaker": "Maya Linden",
+          "text": "My customers keep asking about Valentine's orchids."
+        },
+        {
+          "t": 12.6,
+          "speaker": "Maya Linden",
+          "text": "Thank you so much."
+        }
+      ],
+      "caller": "Maya Linden"
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "recordedAt": "2026-01-11T20:15",
+      "durationSec": 15,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Tessa Brooks",
+          "text": "Ms. Hartley, it's Tessa."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Tessa Brooks",
+          "text": "I'm asking for a five hundred dollar advance on my salary."
+        },
+        {
+          "t": 3.9,
+          "speaker": "Tessa Brooks",
+          "text": "I really need it urgently."
+        },
+        {
+          "t": 5.3,
+          "speaker": "Tessa Brooks",
+          "text": "I've asked a few times and haven't gotten it."
+        },
+        {
+          "t": 6.8,
+          "speaker": "Tessa Brooks",
+          "text": "Please look at it for me this time."
+        },
+        {
+          "t": 8.2,
+          "speaker": "Tessa Brooks",
+          "text": "I'll come to work early as usual tomorrow."
+        },
+        {
+          "t": 9.7,
+          "speaker": "Tessa Brooks",
+          "text": "I've finished watering section A."
+        },
+        {
+          "t": 11.4,
+          "speaker": "Tessa Brooks",
+          "text": "Please call me back."
+        },
+        {
+          "t": 12.8,
+          "speaker": "Tessa Brooks",
+          "text": "Thank you so much."
+        }
+      ],
+      "caller": "Tessa Brooks"
+    },
+    {
+      "id": "r1",
+      "kind": "memo",
+      "recordedAt": "2026-01-12T20:30",
+      "durationSec": 21,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.3,
+          "speaker": "Nora",
+          "text": "Finished watering section A at seven in the evening."
+        },
+        {
+          "t": 3.4,
+          "speaker": "Nora",
+          "text": "Mom's pot is kept separately near the window."
+        },
+        {
+          "t": 6.7,
+          "speaker": "Nora",
+          "text": "Tomorrow at six thirty, deliver plants to Maya."
+        },
+        {
+          "t": 9.6,
+          "speaker": "Nora",
+          "text": "The plant crates are lined with paper."
+        },
+        {
+          "t": 11.9,
+          "speaker": "Nora",
+          "text": "Water section B tomorrow morning."
+        },
+        {
+          "t": 14.3,
+          "speaker": "Nora",
+          "text": "Buy more medicine for Mom tomorrow."
+        },
+        {
+          "t": 17.6,
+          "speaker": "Nora",
+          "text": "Remember to lock the warehouse gate before going home."
+        }
+      ],
+      "title": "Watering tasks, evening of January 12"
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "recordedAt": "2026-01-12T22:06",
+      "durationSec": 16,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Marcus Doyle",
+          "text": "Ms. Hartley, it's Marcus."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Marcus Doyle",
+          "text": "I got to the warehouse gate at ten oh five at night."
+        },
+        {
+          "t": 4.2,
+          "speaker": "Marcus Doyle",
+          "text": "The gate was locked from outside, I called and no one answered."
+        },
+        {
+          "t": 6.2,
+          "speaker": "Marcus Doyle",
+          "text": "I'm heading back first, I'll come by early tomorrow."
+        },
+        {
+          "t": 7.9,
+          "speaker": "Marcus Doyle",
+          "text": "I left my bike outside the gate for a while."
+        },
+        {
+          "t": 9.5,
+          "speaker": "Marcus Doyle",
+          "text": "It's pitch dark inside the warehouse, I couldn't see anyone."
+        },
+        {
+          "t": 11.5,
+          "speaker": "Marcus Doyle",
+          "text": "Tomorrow at five I'll come to the garden."
+        },
+        {
+          "t": 13.2,
+          "speaker": "Marcus Doyle",
+          "text": "If you hear this, call me back."
+        }
+      ],
+      "caller": "Marcus Doyle"
+    },
+    {
+      "id": "r5",
+      "kind": "voicemail",
+      "recordedAt": "2026-01-14T09:30",
+      "durationSec": 15,
+      "audioFile": "r5.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Owen",
+          "text": "Ms. Hartley, it's Owen."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Owen",
+          "text": "Greg offered me some purple orchids."
+        },
+        {
+          "t": 4.0,
+          "speaker": "Owen",
+          "text": "Greg arranged to deliver them at the bus station tomorrow night."
+        },
+        {
+          "t": 6.0,
+          "speaker": "Owen",
+          "text": "I'm calling to ask again to be sure."
+        },
+        {
+          "t": 7.6,
+          "speaker": "Owen",
+          "text": "I buy orchids to sell for Valentine's Day."
+        },
+        {
+          "t": 9.3,
+          "speaker": "Owen",
+          "text": "The price Greg offered is cheaper than the garden's price."
+        },
+        {
+          "t": 11.2,
+          "speaker": "Owen",
+          "text": "It seemed strange so I'm calling to ask you."
+        },
+        {
+          "t": 12.9,
+          "speaker": "Owen",
+          "text": "Please call me back."
+        }
+      ],
+      "caller": "Owen",
+      "availableAfterQuestion": 10
+    }
+  ],
+  "files": {
+    "passcode": "2714",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "Warehouse gate log Jan 12.pdf",
+        "type": "pdf",
+        "date": "2026-01-12",
+        "size": "84 KB",
+        "textBody": "WAREHOUSE GATE LOG — January 12, 2026\n20:40  ST-05  in\n21:10  ST-05  out\n21:15  ST-02  out\n22:20  ST-04  in\n23:05  ST-04  out",
+        "description": "Log of in/out times for staff cards on January 12."
+      },
+      {
+        "id": "d2",
+        "name": "Seedling receipt Jan 5.pdf",
+        "type": "pdf",
+        "date": "2026-01-05",
+        "size": "96 KB",
+        "textBody": "SEEDLING DELIVERY RECEIPT\nDelivery date: January 5, 2026\nSeedling batch: PH-07\nNumber of pots: 180\nTotal: $5,400\nDelivered by: Uncle Ray\nReceived by: Nora Hartley",
+        "description": "Orchid seedling delivery receipt dated January 5."
+      },
+      {
+        "id": "d3",
+        "name": "Warehouse lease.pdf",
+        "type": "pdf",
+        "date": "2025-12-20",
+        "size": "120 KB",
+        "textBody": "WAREHOUSE LEASE\nLessor: Walt Pruitt\nLessee: Nora Hartley\nRent: $1,500 per month\nTerm: 12 months",
+        "description": "The garden's warehouse lease."
+      },
+      {
+        "id": "d4",
+        "name": "Valentine's orchid price list.txt",
+        "type": "text",
+        "date": "2026-01-11",
+        "size": "12 KB",
+        "textBody": "VALENTINE'S ORCHID PRICE LIST\nPurple moth orchid: $45 per pot\nWhite orchid: $38 per pot\nPrices stay the same until the end of January.",
+        "description": "The garden's Valentine's orchid price list."
+      },
+      {
+        "id": "d5",
+        "name": "Section A watering log.txt",
+        "type": "text",
+        "date": "2026-01-10",
+        "size": "9 KB",
+        "textBody": "SECTION A WATERING LOG\nMorning: 6:30 AM\nAfternoon: 4:00 PM\nOn rainy days skip the afternoon.",
+        "description": "Log of section A watering times."
+      }
+    ]
+  },
+  "suspects": [
+    {
+      "id": "greg",
+      "name": "Greg Mallory",
+      "role": "Business partner",
+      "color": "#7BC95A",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "tessa",
+      "name": "Tessa Brooks",
+      "role": "Orchid caretaker",
+      "color": "#C95A7B",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "marcus",
+      "name": "Marcus Doyle",
+      "role": "Delivery driver",
+      "color": "#C9A65A",
+      "symbol": "car.fill"
+    },
+    {
+      "id": "maya",
+      "name": "Maya Linden",
+      "role": "Wholesale buyer",
+      "color": "#B45AC9",
+      "symbol": "bag.fill"
+    }
+  ],
+  "culpritId": "greg",
+  "ending": {
+    "truth": [
+      "On January 5, the garden received 180 pots of batch PH-07, recorded in the receipt in the Files app and in the supplier's email. In the weeks after that, Greg swapped real orchids for ordinary pots to sell on the side, off the books.",
+      "On the evening of January 12, Nora photographed the greenhouse when the wall clock read 9:47 PM and noted a count of 141 pots in section A — 39 short of the 180 pots delivered. Nora left the garden for her sister's house and left her phone behind in the office.",
+      "On the night of January 12, the gate log records card ST-04 entering the warehouse at 10:20 PM and leaving at 11:05 PM. The warehouse gate camera recorded a person in a red helmet with white stripes carrying an orchid out at timestamp 22:31, and the office desk photo shows card ST-04 lying next to that helmet.",
+      "Tessa left the garden early because her mother was hospitalized; the photo Marcus sent shows the hospital gate clock at 9:40 PM. Maya had already paid $1,700 toward her $1,800 order and video-called Nora at 9:00 PM on January 12, while Marcus reached the warehouse gate at 10:05 PM and found the gate locked from outside.",
+      "The staff board lists card ST-04 next to Greg Mallory's name, and Owen's voicemail shows Greg offering orchids off the books, arranging delivery at the bus station. Nora returned home safely on the morning of January 18.",
+      "Thank you for reading through this whole phone. Nora's mom's orchid — this morning Nora watered it again at 7."
+    ],
+    "wrongVerdictNote": "Wrong person. Compare the warehouse gate log with the staff board, and compare the clock time in the photo Marcus sent with the card's warehouse entry time."
+  }
+}

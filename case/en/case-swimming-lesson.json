@@ -1,0 +1,2016 @@
+{
+  "id": "swimming-lesson",
+  "title": "The Swimming Lesson",
+  "language": "en",
+  "voices": {
+    "Cashier Joan": {"gender": "female"},
+    "Claire Dawson": {"gender": "female"},
+    "Derek Holt": {"gender": "male"},
+    "Marcus Reed": {"gender": "male"},
+    "Mrs. Tate": {"gender": "female"},
+    "Tessa Lang": {"gender": "female"}
+  },
+  "narrator": {
+    "name": "Hannah Brooks",
+    "role": "Parent in the swim class",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "news",
+      "channel": "Willow Creek News Flash",
+      "headline": "Child slips at Willow Creek pool, parents demand teacher's suspension",
+      "videoFile": "intro_news.mp4",
+      "posterFile": "intro_news_poster.jpg",
+      "durationSec": 17,
+      "lines": [
+        {
+          "t": 1.0,
+          "text": "On the morning of June 13, a young student slipped on the steps of the Willow Creek swimming pool."
+        },
+        {
+          "t": 6.6,
+          "text": "Many parents blamed the teacher in charge of the class."
+        },
+        {
+          "t": 9.7,
+          "text": "The pool management said the attendance book complied with the rules."
+        },
+        {
+          "t": 13.3,
+          "text": "The teacher has stopped teaching and has not spoken out."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "That report was published on the evening of June 16. I've watched it again and again, and I still see one thing that doesn't add up."
+    },
+    {
+      "type": "text",
+      "text": "Please don't ask my name right now. I'm holding the old phone the teacher used to photograph her class."
+    },
+    {
+      "type": "text",
+      "text": "Mrs. Tate the cleaner took the phone from the teacher's locker and gave it to me on the afternoon of June 18."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Why did Mrs. Tate give the phone to you?",
+          "replies": [
+            "My child is in the teacher's class. Mrs. Tate knows I don't go along with the crowd."
+          ]
+        },
+        {
+          "text": "Go on.",
+          "replies": [
+            "My child is in the teacher's class, so Mrs. Tate trusted me with the phone."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "I'm Hannah Brooks, a parent in the teacher's swim class."
+    },
+    {
+      "type": "text",
+      "text": "The report says the attendance book complied with the rules. But at the start of every session, the teacher always photographed the class, and with this very phone."
+    },
+    {
+      "type": "text",
+      "text": "I reported it to the Willow Creek police. They took note, but no one has read this phone."
+    },
+    {
+      "type": "text",
+      "text": "My eyesight is very poor, I can't read the small text on the phone. I need someone from outside the pool to read it for me, answering each question I ask."
+    },
+    {
+      "type": "text",
+      "text": "I need the truth, not comfort. If I'm wrong, say so."
+    },
+    {
+      "type": "text",
+      "text": "The red float, the teacher told the kids to leave it on the bottom step. Yesterday I walked past the pool and it was still there."
+    },
+    {
+      "type": "text",
+      "text": "The first task is a small one: open the Photos app and look at the photo of the class schedule board at the pool."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "The phone is open on the Photos app. The photo of the class schedule board at the pool is the clearest photo on the phone.",
+      "prompt": "What time does the schedule board say the Saturday morning class starts?",
+      "accepted": [
+        "7:30",
+        "7:30 am",
+        "7:30am",
+        "07:30",
+        "0730",
+        "7.30",
+        "half past seven",
+        "seven thirty"
+      ],
+      "nearMisses": [
+        {
+          "answer": "5:00 PM",
+          "reply": "That's the weekday class time. Find the Saturday line."
+        },
+        {
+          "answer": "17:00",
+          "reply": "That's the weekday class time. Find the Saturday line."
+        },
+        {
+          "answer": "7:35",
+          "reply": "Close. Read the minutes on the board again."
+        }
+      ],
+      "correctReply": "Correct, the schedule board says the Saturday morning class starts at 7:30. This time doesn't say how many students the class had.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Check the Photos app, the photo of the class schedule board.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the schedule board photo and find the Saturday line.",
+          "appId": "photos",
+          "itemId": "p01"
+        },
+        {
+          "level": 3,
+          "text": "The Saturday line is highlighted with a different background from the other lines.",
+          "appId": "photos",
+          "itemId": "p01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Got the Saturday morning class start time. Claire's note mentions the pool's class size rule.",
+      "prompt": "What does the rule say is the maximum number of students per class?",
+      "accepted": [
+        "12",
+        "12 students",
+        "twelve",
+        "twelve students",
+        "12 kids"
+      ],
+      "nearMisses": [
+        {
+          "answer": "17",
+          "reply": "That's the number of students at a different session. Find the number in the rule."
+        },
+        {
+          "answer": "18",
+          "reply": "That's the number of students in a class photo. Find the number in the rule."
+        }
+      ],
+      "correctReply": "Correct, the rule says each class has at most 12 students. This number doesn't say how many students there were on June 13.",
+      "unlocks": {
+        "apps": [
+          "calendar"
+        ],
+        "items": [
+          {
+            "id": "photos.p03",
+            "label": "Swim class photo"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Read the notes about the pool's rules.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "Open the class size rule note.",
+          "appId": "notes",
+          "itemId": "n2"
+        },
+        {
+          "level": 3,
+          "text": "The number is on the first line of the rule note.",
+          "appId": "notes",
+          "itemId": "n2"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "mediaOnly": true,
+      "context": "Got the maximum number for a class. The photo of the swim class on the morning of June 13 has just appeared in the Photos app.",
+      "prompt": "How many students in that class photo are wearing swim caps?",
+      "accepted": [
+        "18",
+        "18 students",
+        "eighteen",
+        "eighteen students"
+      ],
+      "nearMisses": [
+        {
+          "answer": "12",
+          "reply": "That's the maximum number under the rule. Count the students in the photo."
+        },
+        {
+          "answer": "17",
+          "reply": "Count again, row by row in the photo."
+        }
+      ],
+      "correctReply": "Correct, 18 students in the class photo are wearing swim caps. This number doesn't say who sold the extra tickets.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Check the Photos app, the photo of the swim class on the morning of June 13.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the swim class photo and count the students row by row.",
+          "appId": "photos",
+          "itemId": "p03"
+        },
+        {
+          "level": 3,
+          "text": "The photo has three rows of students. Count all three rows.",
+          "appId": "photos",
+          "itemId": "p03"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "Counted the students in the class photo. The class size rule was in the previous question.",
+      "prompt": "How many students are over the limit set by the rule?",
+      "accepted": [
+        "6",
+        "6 students",
+        "six",
+        "six students",
+        "6 kids"
+      ],
+      "nearMisses": [
+        {
+          "answer": "18",
+          "reply": "That's the number of students in the photo. Subtract the maximum from it."
+        },
+        {
+          "answer": "12",
+          "reply": "That's the maximum number. Subtract it from the number in the photo."
+        }
+      ],
+      "correctReply": "Correct, the number of students over the limit is 6. This excess doesn't say who took the money from the extra students.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Compare the number of students in the class photo with the rule note.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "The class photo shows 18 students. The rule note gives the maximum.",
+          "appId": "photos",
+          "itemId": "p03"
+        },
+        {
+          "level": 3,
+          "text": "Subtract 12 from 18.",
+          "appId": "photos",
+          "itemId": "p03"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "Got the number of extra students. The bank statement shows tuition from parent Derek Holt.",
+      "prompt": "How much tuition did Derek Holt transfer to Claire?",
+      "accepted": [
+        "240",
+        "$240",
+        "240 dollars",
+        "two hundred forty",
+        "two hundred and forty",
+        "two hundred forty dollars"
+      ],
+      "nearMisses": [
+        {
+          "answer": "200",
+          "reply": "That's the afternoon class tuition. Read the transfer of June 1 again."
+        }
+      ],
+      "correctReply": "Correct, Derek Holt transferred tuition of $240. This amount doesn't say who altered the attendance book.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Check the bank statement and look for deposits from Derek Holt.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "The tuition payment is in the transaction of June 1.",
+          "appId": "bank",
+          "itemId": "t-derek"
+        },
+        {
+          "level": 3,
+          "text": "The deposit on June 1 starts with the number 2.",
+          "appId": "bank",
+          "itemId": "t-derek"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "Got Derek Holt's tuition payment. The pool company's email replies to Claire's complaint about last week's class.",
+      "prompt": "How many students does the company's email say the June 6 class had?",
+      "accepted": [
+        "17",
+        "17 students",
+        "seventeen",
+        "seventeen students",
+        "17 kids"
+      ],
+      "nearMisses": [
+        {
+          "answer": "18",
+          "reply": "That's the number of students on June 13. Find the number in the email about June 6."
+        },
+        {
+          "answer": "12",
+          "reply": "That's the maximum number under the rule. Find the number in the email."
+        }
+      ],
+      "correctReply": "Correct, the company's email says the June 6 class had 17 students. This number doesn't say who altered the attendance book.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Read the pool company's email in Mail.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Open the email replying to Claire's complaint.",
+          "appId": "mail",
+          "itemId": "m2"
+        },
+        {
+          "level": 3,
+          "text": "The number is in the sentence about the June 6 class.",
+          "appId": "mail",
+          "itemId": "m2"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "Got it: the June 6 class was also overcrowded. The Files app is open, and its passcode is made of two pieces already on the phone.",
+      "prompt": "What number is the last ticket in the June 13 morning ticket book?",
+      "accepted": [
+        "T-118",
+        "T118",
+        "t 118",
+        "ticket T-118",
+        "ticket 118",
+        "118"
+      ],
+      "nearMisses": [
+        {
+          "answer": "T-101",
+          "reply": "That's the first ticket of the morning. Find the last ticket."
+        },
+        {
+          "answer": "T-112",
+          "reply": "That's the twelfth ticket. The ticket book continues."
+        }
+      ],
+      "correctReply": "Correct, the ticket book's last ticket is number T-118. This ticket number doesn't say whose ticket book it is.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p12",
+            "label": "Office desk photo"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Open the Files app. The passcode is made from the locker number in the group message and the birthday in the Calendar.",
+          "appId": "files"
+        },
+        {
+          "level": 2,
+          "text": "Open the June 13 morning ticket book in the Files app.",
+          "appId": "files",
+          "itemId": "d1"
+        },
+        {
+          "level": 3,
+          "text": "The last line of the ticket book shows a ticket number starting with T-1.",
+          "appId": "files",
+          "itemId": "d1"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "Got the last ticket number of the morning. The office desk photo has just appeared in the Photos app.",
+      "prompt": "In the photo, the ticket book sits next to a cap with white stripes. What color is that cap?",
+      "accepted": [
+        "yellow",
+        "yellow cap",
+        "yellow hard hat",
+        "yellow hat",
+        "the color yellow",
+        "yellow cap with white stripes"
+      ],
+      "nearMisses": [
+        {
+          "answer": "red",
+          "reply": "Red is the color of the float at the pool. Look at the cap next to the ticket book."
+        },
+        {
+          "answer": "white",
+          "reply": "The stripes on the cap are white. The question asks about the color of the whole cap."
+        }
+      ],
+      "correctReply": "Correct, the cap next to the ticket book is yellow. This cap color doesn't say who wore it on the morning of June 13.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-tate",
+            "label": "Mrs. Tate's messages"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Check the Photos app, the office desk photo.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the office desk photo and find the ticket book.",
+          "appId": "photos",
+          "itemId": "p12"
+        },
+        {
+          "level": 3,
+          "text": "The cap you need is immediately to the left of the ticket book.",
+          "appId": "photos",
+          "itemId": "p12"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "mediaOnly": true,
+      "context": "Got the color of the cap next to the ticket book. Mrs. Tate's conversation has appeared, with one attached photo.",
+      "prompt": "What time does the clock in the photo Mrs. Tate sent show?",
+      "accepted": [
+        "7:40",
+        "7:40 am",
+        "7:40am",
+        "07:40",
+        "0740",
+        "7.40",
+        "seven forty",
+        "twenty to eight"
+      ],
+      "nearMisses": [
+        {
+          "answer": "7:44",
+          "reply": "That's the time the message was sent. Look at the clock in the photo."
+        },
+        {
+          "answer": "7:30",
+          "reply": "That's the time the class starts. Look at the clock in the photo Mrs. Tate sent."
+        }
+      ],
+      "correctReply": "Correct, the clock in the photo Mrs. Tate sent shows 7:40. This time doesn't say who entered the office.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Office door video"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Read Mrs. Tate's conversation in Messages.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Open the attached photo in Mrs. Tate's conversation.",
+          "appId": "messages",
+          "itemId": "c-tate"
+        },
+        {
+          "level": 3,
+          "text": "The minute hand points exactly at 8, the hour hand is near 8.",
+          "appId": "messages",
+          "itemId": "c-tate"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "mediaOnly": true,
+      "context": "Got the time on the main gate clock. The office door video has just appeared in the Photos app.",
+      "prompt": "What is the timestamp when the first person appears in the video?",
+      "accepted": [
+        "8:17",
+        "8:17 am",
+        "8:17am",
+        "08:17",
+        "0817",
+        "8.17",
+        "8:17:00",
+        "08:17:00",
+        "eight seventeen"
+      ],
+      "nearMisses": [
+        {
+          "answer": "8:16",
+          "reply": "That's the minute the recording starts. Keep watching until someone steps into the frame."
+        },
+        {
+          "answer": "8:40",
+          "reply": "That's the time on the attendance book posted on the notice board. Look at the timestamp on the video."
+        }
+      ],
+      "correctReply": "Correct, the first person appears at timestamp 8:17. This time doesn't say who that person is.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "voiceMemos.r5",
+            "label": "New voicemail"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Check the office door video in the Photos app.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the office door video and watch to the end of the clip.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "The person appears after the fifth second of the clip.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "Got the time the person appears in the video. A new voicemail has just appeared in Voice Memos.",
+      "prompt": "The new voicemail mentions a place where tickets are sold outside the counter. Where is it?",
+      "accepted": [
+        "side gate",
+        "at the side gate",
+        "pool side gate"
+      ],
+      "nearMisses": [
+        {
+          "answer": "main gate",
+          "reply": "The main gate is where tickets are usually sold. Listen again for the sentence naming where tickets are sold in the voicemail."
+        }
+      ],
+      "correctReply": "Correct, the voicemail mentions the side gate as the place tickets are sold outside the counter. This place doesn't say whose ticket book code it is.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p15",
+            "label": "Staff board photo"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Listen to the new voicemail in Voice Memos.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Open cashier Joan's voicemail.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        },
+        {
+          "level": 3,
+          "text": "The ticket-selling place is said in the third sentence of the voicemail.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "context": "Got the place where tickets are sold outside the counter. The staff board photo has just appeared in the Photos app.",
+      "prompt": "Next to whose name does the staff board list code MG-01?",
+      "accepted": [
+        "Gordon Hale",
+        "Gordon",
+        "Hale",
+        "Mr. Hale",
+        "Mr Hale",
+        "Mr. Gordon Hale"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Marcus Reed",
+          "reply": "That's the line for code LG-03. Find the line for code MG-01."
+        },
+        {
+          "answer": "Claire Dawson",
+          "reply": "That's the line for code CO-02. Find the line for code MG-01."
+        }
+      ],
+      "correctReply": "Correct, the staff board lists code MG-01 next to the name Gordon Hale. This name closes the chain of facts on the phone.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Check the Photos app, the staff board photo.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the staff board photo and find the line for code MG-01.",
+          "appId": "photos",
+          "itemId": "p15"
+        },
+        {
+          "level": 3,
+          "text": "The line for code MG-01 is in the third row of the board.",
+          "appId": "photos",
+          "itemId": "p15"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Not correct. Review the facts on the phone.",
+    "Doesn't match. Try rereading the item you just opened.",
+    "Not correct. The fact you need is still on the phone.",
+    "Doesn't match. Check the times and numbers on the phone again."
+  ],
+  "finalePrompt": "Enough facts are on the phone. According to those facts, who altered the attendance book?",
+  "phone": {
+    "ownerName": "Claire Dawson",
+    "clock": "08:15",
+    "today": "2026-06-20",
+    "wallpaperColor": "#2E6E9E",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#4FA8DC",
+        "symbol": "figure.pool.swim",
+        "caption": "Pool in the morning",
+        "imageFile": "p02.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 6,
+        "markedDays": [
+          6,
+          13,
+          14,
+          15
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Messages",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "No messages yet",
+        "placeholderCaption": "Claire's messages",
+        "badgeCount": 2
+      },
+      {
+        "id": "photos",
+        "name": "Photos",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "No photos yet",
+        "placeholderCaption": "Photos on the phone",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notes",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "No notes yet",
+        "placeholderCaption": "Claire's notes",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Voice Memos",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "No recordings yet",
+        "placeholderCaption": "Recordings and voicemails",
+        "badgeCount": 0
+      },
+      {
+        "id": "bank",
+        "name": "Bank",
+        "symbol": "building.columns.fill",
+        "color": "#007AFF",
+        "unlockedAtStart": false,
+        "emptyMessage": "No transactions yet",
+        "placeholderCaption": "Claire's statement",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "Mail",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "No emails yet",
+        "placeholderCaption": "Claire's email",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "Calendar",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": false,
+        "emptyMessage": "No events yet",
+        "placeholderCaption": "Claire's calendar",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "Files",
+        "symbol": "folder.fill",
+        "color": "#8E8E93",
+        "unlockedAtStart": false,
+        "emptyMessage": "No files yet",
+        "placeholderCaption": "Passcode-protected files",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-derek",
+      "name": "Derek Holt",
+      "color": "#C95A5A",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-06-01T09:10",
+          "text": "Coach Claire, I transferred the tuition for little Finn. Did you receive it?"
+        },
+        {
+          "from": "me",
+          "time": "2026-06-01T09:18",
+          "text": "Yes, I did. Little Finn is in the Saturday morning class."
+        },
+        {
+          "from": "them",
+          "time": "2026-06-13T08:30",
+          "text": "This morning little Finn cried on the steps. I'm so worried, teacher."
+        },
+        {
+          "from": "me",
+          "time": "2026-06-13T08:42",
+          "text": "The child is fine. I'm re-checking the session."
+        }
+      ]
+    },
+    {
+      "id": "c-gordon",
+      "name": "Gordon Hale",
+      "color": "#5A7BC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-06-08T10:00",
+          "text": "The class schedule is a bit heavy this week. Just teach as usual."
+        },
+        {
+          "from": "me",
+          "time": "2026-06-10T19:20",
+          "text": "Mr. Hale, the Saturday morning class is too crowded. There's a limit for each class."
+        },
+        {
+          "from": "them",
+          "time": "2026-06-10T19:35",
+          "text": "Just teach. I'll handle the tickets."
+        },
+        {
+          "from": "me",
+          "time": "2026-06-10T19:41",
+          "text": "I've already sent an email to the company."
+        }
+      ]
+    },
+    {
+      "id": "c-tessa",
+      "name": "Tessa Lang",
+      "color": "#B45AC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-06-11T20:14",
+          "text": "Claire, Saturday morning I'm teaching at the other pool. I can't come help with your class."
+        },
+        {
+          "from": "me",
+          "time": "2026-06-11T20:20",
+          "text": "Okay. You teach over there. I'll manage my class myself."
+        },
+        {
+          "from": "them",
+          "time": "2026-06-14T09:00",
+          "text": "I heard about Saturday morning. Take care of yourself."
+        }
+      ]
+    },
+    {
+      "id": "c-marcus",
+      "name": "Marcus Reed",
+      "color": "#5AC9B4",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-06-12T18:00",
+          "text": "Claire, tomorrow I'm on lifeguard duty in the morning."
+        },
+        {
+          "from": "me",
+          "time": "2026-06-12T18:06",
+          "text": "Okay. Remember to leave the float on the bottom step."
+        },
+        {
+          "from": "them",
+          "time": "2026-06-13T09:20",
+          "text": "I'm done with duty, Claire. I was in the lifeguard chair the whole session this morning."
+        }
+      ]
+    },
+    {
+      "id": "c-parents",
+      "name": "Swim class parents' group",
+      "color": "#C9A65A",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-06-12T20:00",
+          "text": "Hannah: Class is early tomorrow, kids remember to bring swim caps."
+        },
+        {
+          "from": "them",
+          "time": "2026-06-14T20:30",
+          "text": "Laura: Saturday morning the class was too crowded. The teacher can't cope."
+        },
+        {
+          "from": "them",
+          "time": "2026-06-14T20:36",
+          "text": "Doug: I think the teacher was careless. My child cried the whole session."
+        },
+        {
+          "from": "them",
+          "time": "2026-06-14T20:45",
+          "text": "Hannah: Everyone calm down. It's not clear what happened."
+        }
+      ]
+    },
+    {
+      "id": "c-staff",
+      "name": "Pool staff",
+      "color": "#7BC95A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-06-09T08:00",
+          "text": "Joan: The ticket counter opens at 6 AM, everyone."
+        },
+        {
+          "from": "them",
+          "time": "2026-06-11T16:30",
+          "text": "Marcus: Claire's locker is locker number 18, near the changing room door."
+        },
+        {
+          "from": "me",
+          "time": "2026-06-11T16:36",
+          "text": "Yes. I left the old phone in that locker."
+        },
+        {
+          "from": "them",
+          "time": "2026-06-12T17:45",
+          "text": "Tessa: This afternoon I finished tidying the swim cap shelf."
+        }
+      ]
+    },
+    {
+      "id": "c-tate",
+      "name": "Mrs. Tate",
+      "color": "#C97B5A",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-06-10T07:30",
+          "text": "Claire, I've finished sweeping the pool yard."
+        },
+        {
+          "from": "me",
+          "time": "2026-06-10T07:36",
+          "text": "Yes, Mrs. Tate. Take a break and have some water."
+        },
+        {
+          "from": "them",
+          "time": "2026-06-13T07:44",
+          "text": "I took a photo of the main gate this morning. Mr. Holt bought his ticket at the main gate.",
+          "imageFile": "chat01.jpg"
+        }
+      ],
+      "availableAfterQuestion": 8
+    }
+  ],
+  "photos": [
+    {
+      "id": "p15",
+      "fileName": "IMG_5201.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2026-06-04T09:00",
+      "location": "Pool office",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Board hanging in the office",
+      "description": "The pool staff board has four lines: Claire Dawson CO-02, Marcus Reed LG-03, Gordon Hale MG-01, Tessa Lang CO-05.",
+      "availableAfterQuestion": 11
+    },
+    {
+      "id": "p18",
+      "fileName": "IMG_5210.HEIC",
+      "imageFile": "p18.jpg",
+      "takenAt": "2026-06-06T08:30",
+      "location": "Pool office",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Teaching logbook",
+      "description": "The swim teaching notebook lists warm-up on the deck, kickboard floating practice, leg kick practice, mid-session rest."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_5222.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2026-06-06T19:15",
+      "location": "Claire's home",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Dinner",
+      "description": "A family meal with five dishes on round plates."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_5230.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2026-06-07T06:50",
+      "location": "Farmers market",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Farmers market",
+      "description": "A farmers market with canopy-covered stalls and goods on display."
+    },
+    {
+      "id": "p17",
+      "fileName": "IMG_5241.HEIC",
+      "imageFile": "p17.jpg",
+      "takenAt": "2026-06-07T17:45",
+      "location": "Pool yard",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Pool yard in the afternoon",
+      "description": "The pool yard in the afternoon, the water calm."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_5255.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2026-06-08T09:12",
+      "location": "Changing room",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Swim cap shelf",
+      "description": "A shelf holding multicolored swim caps in three tiers."
+    },
+    {
+      "id": "p16",
+      "fileName": "IMG_5263.HEIC",
+      "imageFile": "p16.jpg",
+      "takenAt": "2026-06-08T12:10",
+      "location": "Pool yard",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Cat in the pool yard",
+      "description": "A cat lying next to a float in the pool yard."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_5270.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2026-06-09T16:30",
+      "location": "Pool office",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Pool office",
+      "description": "The pool office, with a yellow cap with white stripes hanging on a hook."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_5280.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2026-06-10T07:05",
+      "location": "Pool",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Pool steps",
+      "description": "The steps down into the pool, with the red float left on the bottom step."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_5288.HEIC",
+      "imageFile": "p13.jpg",
+      "takenAt": "2026-06-10T11:30",
+      "location": "Pool",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Students practicing floating",
+      "description": "Three students in swim caps practicing floating on the water."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_5295.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2026-06-11T07:10",
+      "location": "Pool",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Pool in the morning",
+      "description": "The pool in the morning with swim lanes and blue water."
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_5302.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2026-06-11T13:05",
+      "location": "Pool",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Screen at the pool",
+      "description": "The water temperature screen shows 83°F."
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_5310.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2026-06-11T16:45",
+      "location": "Changing room",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Changing room lockers",
+      "description": "A row of changing room lockers numbered 16 to 24."
+    },
+    {
+      "id": "p01",
+      "fileName": "IMG_5318.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-06-12T17:20",
+      "location": "Pool",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Class schedule board",
+      "description": "The swim class schedule board lists Monday 5:00 PM, Wednesday 5:00 PM, Friday 5:00 PM, Saturday 7:30 AM, Sunday 7:30 AM."
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_5325.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2026-06-13T07:15",
+      "location": "Pool",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Morning attendance book",
+      "description": "The attendance book for the June 13 morning class lists 18 student names: Alex, Ben, Chloe, Dylan, Emma, Harry, Isla, Jack, Lily, Maya, Noah, Nora, Owen, Quinn, Poppy, Theo, Willa, Finn."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_5333.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2026-06-13T07:35",
+      "location": "Pool",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Morning swim class",
+      "description": "The photo of the June 13 morning swim class shows 18 students in swim caps in three rows.",
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_5340.HEIC",
+      "imageFile": "p11.jpg",
+      "takenAt": "2026-06-13T08:40",
+      "location": "Pool notice board",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Attendance book on the notice board",
+      "description": "The attendance book for the June 13 morning class posted on the notice board lists 12 student names: Alex, Ben, Chloe, Dylan, Emma, Harry, Isla, Jack, Lily, Maya, Noah, Nora."
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_5347.HEIC",
+      "imageFile": "p12.jpg",
+      "takenAt": "2026-06-13T08:50",
+      "location": "Pool office",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Office desk",
+      "description": "The office desk has ticket book MG-01, a notebook, a bottle of water, and a yellow cap with white stripes immediately to the left of the ticket book.",
+      "availableAfterQuestion": 7
+    }
+  ],
+  "videos": [
+    {
+      "id": "v02",
+      "fileName": "VID_2010.MOV",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2026-06-13T07:50",
+      "durationSec": 8,
+      "location": "Poolside",
+      "caption": "Poolside camera",
+      "description": "The poolside camera in the morning records the lifeguard sitting in the lifeguard chair, the red float on the bottom step, students practicing swimming, timestamp June 13, 2026 07:50."
+    },
+    {
+      "id": "v01",
+      "fileName": "VID_2021.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2026-06-13T08:16",
+      "durationSec": 8,
+      "location": "Office door",
+      "caption": "Office door camera",
+      "description": "Office door camera. The first frame shows only the office door. At timestamp 08:17:00, a person in a yellow cap with white stripes, holding a ticket book, walks into the office.",
+      "availableAfterQuestion": 9
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Things to remember",
+      "modifiedAt": "2026-06-02T08:00",
+      "body": "Files app passcode: locker number, then little Poppy's birthday.\nRed float stays on the bottom step.\nHand out swim caps before the session."
+    },
+    {
+      "id": "n2",
+      "title": "Class size rule",
+      "modifiedAt": "2026-06-03T08:30",
+      "body": "Pool rule: each class has at most 12 students.\nEach session has its own ticket book.\nThe ticket book records each ticket's serial number."
+    },
+    {
+      "id": "n3",
+      "title": "June 6 class",
+      "modifiedAt": "2026-06-06T09:00",
+      "body": "On the morning of June 6 the class was bigger than usual.\nSent a complaint email to the company.\nWaiting for the company's reply."
+    },
+    {
+      "id": "n4",
+      "title": "Swim class supplies",
+      "modifiedAt": "2026-06-05T10:00",
+      "body": "Swim caps: 24.\nArm floats: 12 pairs.\nSpare goggles: 5."
+    },
+    {
+      "id": "n5",
+      "title": "Mom's medicine",
+      "modifiedAt": "2026-06-01T09:00",
+      "body": "Bought a box of 30 pills on June 1.\nMom takes 2 pills a day.\nThey last until June 15."
+    },
+    {
+      "id": "n6",
+      "title": "Session preparation",
+      "modifiedAt": "2026-06-12T17:00",
+      "body": "Check the floats before the session.\nCount swim caps before handing out.\nPhotograph the class at the start of the session."
+    },
+    {
+      "id": "n7",
+      "title": "Teaching schedule this week",
+      "modifiedAt": "2026-06-08T08:00",
+      "body": "Claire: Saturday morning class.\nMarcus: lifeguard chair duty.\nTessa: teaching at the other pool Saturday morning."
+    },
+    {
+      "id": "n8",
+      "title": "Chores",
+      "modifiedAt": "2026-06-07T20:00",
+      "body": "Buy more groceries for Mom.\nLittle Poppy has drawing class Sunday afternoon.\nWater the plants on the balcony."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Willow Creek Pool Company",
+      "address": "office@willowcreekpool.example",
+      "to": "Claire Dawson",
+      "subject": "Class size rule",
+      "time": "2026-06-03T08:00",
+      "unread": false,
+      "body": "Dear teachers,\nEach swim class has at most 12 students.\nEach session uses one ticket book with its own code.\nWillow Creek Pool Company.",
+      "attachments": [
+        {
+          "name": "class-size-rule.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "from": "Willow Creek Pool Company",
+      "address": "office@willowcreekpool.example",
+      "to": "Claire Dawson",
+      "subject": "Reply to complaint about the June 6 class",
+      "time": "2026-06-09T10:15",
+      "unread": false,
+      "body": "Dear Coach Claire,\nThe company has received your complaint about the June 6 class having 17 students.\nThe company will re-examine the ticket sales.\nWillow Creek Pool Company.",
+      "attachments": []
+    },
+    {
+      "id": "m3",
+      "from": "Hannah Brooks",
+      "address": "hannah@parents.example",
+      "to": "Claire Dawson",
+      "subject": "Thank you, teacher",
+      "time": "2026-06-07T09:00",
+      "unread": false,
+      "body": "Coach Claire,\nLittle Poppy came home bragging that she can float now.\nThank you for teaching her.\nHannah.",
+      "attachments": []
+    },
+    {
+      "id": "m4",
+      "from": "Tessa Lang",
+      "address": "tessa@swimcoach.example",
+      "to": "Claire Dawson",
+      "subject": "My Saturday morning teaching schedule",
+      "time": "2026-06-11T07:30",
+      "unread": false,
+      "body": "Claire,\nSaturday morning June 13 I'm teaching a class at Elmsworth pool.\nI was at Elmsworth pool at 6:45.\nTessa.",
+      "attachments": []
+    },
+    {
+      "id": "m5",
+      "from": "Creekside Federal",
+      "address": "notices@creekside.example",
+      "to": "Claire Dawson",
+      "subject": "Savings interest rate notice",
+      "time": "2026-06-08T09:00",
+      "unread": false,
+      "body": "Dear customer,\nCreekside Federal announces the savings interest rate for the 6-month term.\nDetails at the transaction counter.",
+      "attachments": []
+    },
+    {
+      "id": "m6",
+      "from": "Pool management",
+      "address": "management@willowcreekpool.example",
+      "to": "Claire Dawson",
+      "subject": "Water filtration system maintenance",
+      "time": "2026-06-12T10:00",
+      "unread": true,
+      "body": "Dear staff,\nThe water filtration system will be serviced on the evening of June 14.\nDaytime classes continue as normal.\nPool management.",
+      "attachments": []
+    }
+  ],
+  "bank": {
+    "bankName": "Creekside Federal",
+    "accountName": "Claire Dawson",
+    "accountNumber": "7315",
+    "balance": 4137,
+    "transactions": [
+      {
+        "id": "t-tuition-4",
+        "direction": "in",
+        "counterparty": "Swim class parents",
+        "memo": "MORNING CLASS TUITION",
+        "amount": 180,
+        "date": "2026-06-13",
+        "status": "completed"
+      },
+      {
+        "id": "t-declined",
+        "direction": "out",
+        "counterparty": "Swimwear shop",
+        "memo": "SWIM EQUIPMENT",
+        "amount": 2500,
+        "date": "2026-06-12",
+        "status": "declined"
+      },
+      {
+        "id": "t-groceries",
+        "direction": "out",
+        "counterparty": "Farmers market",
+        "memo": "GROCERIES",
+        "amount": 85,
+        "date": "2026-06-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-water",
+        "direction": "out",
+        "counterparty": "Willow Creek Water Dept",
+        "memo": "WATER BILL",
+        "amount": 42,
+        "date": "2026-06-11",
+        "status": "completed"
+      },
+      {
+        "id": "t-tuition-3",
+        "direction": "in",
+        "counterparty": "Swim class parents",
+        "memo": "MORNING CLASS TUITION",
+        "amount": 120,
+        "date": "2026-06-10",
+        "status": "completed"
+      },
+      {
+        "id": "t-goggles",
+        "direction": "out",
+        "counterparty": "Sports shop",
+        "memo": "SPARE GOGGLES",
+        "amount": 60,
+        "date": "2026-06-09",
+        "status": "completed"
+      },
+      {
+        "id": "t-gas",
+        "direction": "out",
+        "counterparty": "Route 9 Gas & Go",
+        "memo": "GAS",
+        "amount": 45,
+        "date": "2026-06-08",
+        "status": "completed"
+      },
+      {
+        "id": "t-tuition-2",
+        "direction": "in",
+        "counterparty": "Swim class parents",
+        "memo": "AFTERNOON CLASS TUITION",
+        "amount": 275,
+        "date": "2026-06-07",
+        "status": "completed"
+      },
+      {
+        "id": "t-rent",
+        "direction": "out",
+        "counterparty": "Landlord",
+        "memo": "JUNE RENT",
+        "amount": 1350,
+        "date": "2026-06-06",
+        "status": "completed"
+      },
+      {
+        "id": "t-tuition-1",
+        "direction": "in",
+        "counterparty": "Swim class parents",
+        "memo": "MORNING CLASS TUITION",
+        "amount": 360,
+        "date": "2026-06-05",
+        "status": "completed"
+      },
+      {
+        "id": "t-caps",
+        "direction": "out",
+        "counterparty": "Sports shop",
+        "memo": "SWIM CAPS",
+        "amount": 110,
+        "date": "2026-06-04",
+        "status": "completed"
+      },
+      {
+        "id": "t-electric",
+        "direction": "out",
+        "counterparty": "Willow Creek Electric",
+        "memo": "ELECTRIC BILL MAY",
+        "amount": 95,
+        "date": "2026-06-03",
+        "status": "completed"
+      },
+      {
+        "id": "t-salary-5",
+        "direction": "in",
+        "counterparty": "Willow Creek Pool Company",
+        "memo": "MAY SALARY",
+        "amount": 3200,
+        "date": "2026-06-02",
+        "status": "completed"
+      },
+      {
+        "id": "t-pharmacy",
+        "direction": "out",
+        "counterparty": "Greenleaf Pharmacy",
+        "memo": "MOM'S MEDICINE",
+        "amount": 38,
+        "date": "2026-06-01",
+        "status": "completed"
+      },
+      {
+        "id": "t-derek",
+        "direction": "in",
+        "counterparty": "Derek Holt",
+        "memo": "TUITION LITTLE FINN",
+        "amount": 240,
+        "date": "2026-06-01",
+        "status": "completed"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Buy medicine for Mom",
+      "start": "2026-06-01T09:00",
+      "allDay": false,
+      "color": "#4FA8DC",
+      "end": "2026-06-01T09:30",
+      "location": "Greenleaf Pharmacy",
+      "note": "Box of 30 pills"
+    },
+    {
+      "id": "e2",
+      "title": "Received class size rule",
+      "start": "2026-06-03T08:30",
+      "allDay": false,
+      "color": "#4FA8DC",
+      "end": "2026-06-03T09:00",
+      "location": "Pool"
+    },
+    {
+      "id": "e3",
+      "title": "Saturday morning class",
+      "start": "2026-06-06T07:30",
+      "allDay": false,
+      "color": "#4FA8DC",
+      "end": "2026-06-06T08:30",
+      "location": "Pool"
+    },
+    {
+      "id": "e4",
+      "title": "Buy swim caps",
+      "start": "2026-06-04T10:00",
+      "allDay": false,
+      "color": "#4FA8DC",
+      "end": "2026-06-04T10:30",
+      "location": "Sports shop"
+    },
+    {
+      "id": "e5",
+      "title": "Pool staff meeting",
+      "start": "2026-06-08T15:00",
+      "allDay": false,
+      "color": "#4FA8DC",
+      "end": "2026-06-08T16:00",
+      "location": "Pool office"
+    },
+    {
+      "id": "e6",
+      "title": "Wednesday afternoon class",
+      "start": "2026-06-10T17:00",
+      "allDay": false,
+      "color": "#4FA8DC",
+      "end": "2026-06-10T18:00",
+      "location": "Pool"
+    },
+    {
+      "id": "e7",
+      "title": "Saturday morning class",
+      "start": "2026-06-13T07:30",
+      "allDay": false,
+      "color": "#4FA8DC",
+      "end": "2026-06-13T08:30",
+      "location": "Pool",
+      "note": "Photograph the class at the start of the session"
+    },
+    {
+      "id": "e8",
+      "title": "Mom's medicine runs out",
+      "start": "2026-06-15",
+      "allDay": true,
+      "color": "#4FA8DC",
+      "location": "Mom's house",
+      "note": "Box of 30 pills lasts until today"
+    },
+    {
+      "id": "e9",
+      "title": "Filter maintenance",
+      "start": "2026-06-14T20:00",
+      "allDay": false,
+      "color": "#4FA8DC",
+      "end": "2026-06-14T22:00",
+      "location": "Pool"
+    },
+    {
+      "id": "e10",
+      "title": "Sunday morning class",
+      "start": "2026-06-14T07:30",
+      "allDay": false,
+      "color": "#4FA8DC",
+      "end": "2026-06-14T08:30",
+      "location": "Pool"
+    },
+    {
+      "id": "e11",
+      "title": "Visit big sister in Elmsworth",
+      "start": "2026-06-15T06:00",
+      "allDay": false,
+      "color": "#4FA8DC",
+      "end": "2026-06-15T10:00",
+      "location": "Bus station"
+    },
+    {
+      "id": "e12",
+      "title": "Little Poppy's birthday",
+      "start": "2026-08-09",
+      "allDay": true,
+      "color": "#4FA8DC",
+      "location": "Hannah's house",
+      "note": "Poppy turns 8"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r6",
+      "kind": "voicemail",
+      "recordedAt": "2026-06-09T07:40",
+      "durationSec": 15,
+      "audioFile": "r6.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Mrs. Tate",
+          "text": "Claire, it's Mrs. Tate."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Mrs. Tate",
+          "text": "I swept your locker clean."
+        },
+        {
+          "t": 4.1,
+          "speaker": "Mrs. Tate",
+          "text": "Your old phone is in the locker, okay."
+        },
+        {
+          "t": 6.0,
+          "speaker": "Mrs. Tate",
+          "text": "I left a dry towel on the chair."
+        },
+        {
+          "t": 7.6,
+          "speaker": "Mrs. Tate",
+          "text": "The pool yard was very crowded this morning."
+        },
+        {
+          "t": 9.3,
+          "speaker": "Mrs. Tate",
+          "text": "Remember to eat breakfast, dear."
+        },
+        {
+          "t": 10.9,
+          "speaker": "Mrs. Tate",
+          "text": "I just called to remind you."
+        },
+        {
+          "t": 12.5,
+          "speaker": "Mrs. Tate",
+          "text": "I'm going home early one afternoon."
+        }
+      ],
+      "caller": "Mrs. Tate"
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "recordedAt": "2026-06-12T16:05",
+      "durationSec": 17,
+      "audioFile": "r4.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Tessa Lang",
+          "text": "Claire, it's Tessa."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Tessa Lang",
+          "text": "Tomorrow morning I'm teaching at the other pool."
+        },
+        {
+          "t": 3.9,
+          "speaker": "Tessa Lang",
+          "text": "I can't come help with your class, Claire."
+        },
+        {
+          "t": 5.3,
+          "speaker": "Tessa Lang",
+          "text": "The other pool booked me very early."
+        },
+        {
+          "t": 6.7,
+          "speaker": "Tessa Lang",
+          "text": "Take care of yourself, Claire."
+        },
+        {
+          "t": 8.1,
+          "speaker": "Tessa Lang",
+          "text": "Next week I'll help with the class again."
+        },
+        {
+          "t": 9.6,
+          "speaker": "Tessa Lang",
+          "text": "Thank you so much."
+        },
+        {
+          "t": 10.9,
+          "speaker": "Tessa Lang",
+          "text": "Call me back, Claire."
+        },
+        {
+          "t": 12.3,
+          "speaker": "Tessa Lang",
+          "text": "I left a dry towel in the changing room."
+        },
+        {
+          "t": 14.1,
+          "speaker": "Tessa Lang",
+          "text": "Tomorrow I'll stop by the pool to see you."
+        }
+      ],
+      "caller": "Tessa Lang"
+    },
+    {
+      "id": "r1",
+      "kind": "memo",
+      "recordedAt": "2026-06-13T07:20",
+      "durationSec": 20,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.7,
+          "speaker": "Claire Dawson",
+          "text": "Finished photographing the attendance book at seven fifteen."
+        },
+        {
+          "t": 3.7,
+          "speaker": "Claire Dawson",
+          "text": "The red float stays on the bottom step."
+        },
+        {
+          "t": 6.6,
+          "speaker": "Claire Dawson",
+          "text": "Hand out swim caps before the session."
+        },
+        {
+          "t": 9.0,
+          "speaker": "Claire Dawson",
+          "text": "Photograph the class at the start of the session."
+        },
+        {
+          "t": 11.1,
+          "speaker": "Claire Dawson",
+          "text": "Remember to count the students twice."
+        },
+        {
+          "t": 13.5,
+          "speaker": "Claire Dawson",
+          "text": "Buy more medicine for Mom tomorrow."
+        },
+        {
+          "t": 16.5,
+          "speaker": "Claire Dawson",
+          "text": "Lock the locker before going home."
+        }
+      ],
+      "title": "Tasks for the June 13 morning class"
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "recordedAt": "2026-06-13T08:30",
+      "durationSec": 15,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Derek Holt",
+          "text": "Coach Claire, it's Derek Holt."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Derek Holt",
+          "text": "This morning little Finn cried on the steps."
+        },
+        {
+          "t": 4.0,
+          "speaker": "Derek Holt",
+          "text": "I'm so worried, teacher."
+        },
+        {
+          "t": 5.5,
+          "speaker": "Derek Holt",
+          "text": "With a class this crowded, how can you cope?"
+        },
+        {
+          "t": 7.3,
+          "speaker": "Derek Holt",
+          "text": "I paid the tuition in full."
+        },
+        {
+          "t": 8.9,
+          "speaker": "Derek Holt",
+          "text": "Please call me back."
+        },
+        {
+          "t": 10.5,
+          "speaker": "Derek Holt",
+          "text": "I want to hear clearly what happened this morning."
+        },
+        {
+          "t": 12.1,
+          "speaker": "Derek Holt",
+          "text": "Little Finn is home, teacher."
+        }
+      ],
+      "caller": "Derek Holt"
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "recordedAt": "2026-06-13T09:05",
+      "durationSec": 16,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Marcus Reed",
+          "text": "Claire, it's Marcus."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Marcus Reed",
+          "text": "This morning I was in the lifeguard chair the whole session."
+        },
+        {
+          "t": 4.2,
+          "speaker": "Marcus Reed",
+          "text": "I saw the manager in the office a little after eight."
+        },
+        {
+          "t": 6.4,
+          "speaker": "Marcus Reed",
+          "text": "The red float was still on the bottom step."
+        },
+        {
+          "t": 8.2,
+          "speaker": "Marcus Reed",
+          "text": "The child slipped and cried for a while."
+        },
+        {
+          "t": 9.9,
+          "speaker": "Marcus Reed",
+          "text": "I took the child to the deck to rest."
+        },
+        {
+          "t": 11.8,
+          "speaker": "Marcus Reed",
+          "text": "Call me back when you get this."
+        },
+        {
+          "t": 13.5,
+          "speaker": "Marcus Reed",
+          "text": "I'm done with the morning shift."
+        }
+      ],
+      "caller": "Marcus Reed"
+    },
+    {
+      "id": "r5",
+      "kind": "voicemail",
+      "recordedAt": "2026-06-16T09:30",
+      "durationSec": 15,
+      "audioFile": "r5.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Cashier Joan",
+          "text": "Claire, it's Joan."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Cashier Joan",
+          "text": "This is a bit hard to say."
+        },
+        {
+          "t": 3.6,
+          "speaker": "Cashier Joan",
+          "text": "The manager sells tickets at the side gate on Saturday mornings."
+        },
+        {
+          "t": 5.7,
+          "speaker": "Cashier Joan",
+          "text": "Side gate tickets don't go through my counter."
+        },
+        {
+          "t": 7.6,
+          "speaker": "Cashier Joan",
+          "text": "I've seen this for several weeks."
+        },
+        {
+          "t": 9.3,
+          "speaker": "Cashier Joan",
+          "text": "I was afraid of losing my job so I didn't dare say anything."
+        },
+        {
+          "t": 11.1,
+          "speaker": "Cashier Joan",
+          "text": "Call me back when you get this."
+        },
+        {
+          "t": 12.8,
+          "speaker": "Cashier Joan",
+          "text": "Thank you so much."
+        }
+      ],
+      "caller": "Cashier Joan",
+      "availableAfterQuestion": 10
+    }
+  ],
+  "files": {
+    "passcode": "1809",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "Morning ticket book June 13.pdf",
+        "type": "pdf",
+        "date": "2026-06-13",
+        "size": "84 KB",
+        "textBody": "MORNING TICKET BOOK JUNE 13, 2026\nTicket book code: MG-01\nFirst ticket: T-101\nLast ticket: T-118\nTickets sold: 18",
+        "description": "Record of tickets sold on the morning of June 13."
+      },
+      {
+        "id": "d2",
+        "name": "Attendance book June 13.pdf",
+        "type": "pdf",
+        "date": "2026-06-13",
+        "size": "96 KB",
+        "textBody": "MORNING CLASS ATTENDANCE BOOK JUNE 13\n1. Alex\n2. Ben\n3. Chloe\n4. Dylan\n5. Emma\n6. Harry\n7. Isla\n8. Jack\n9. Lily\n10. Maya\n11. Noah\n12. Nora",
+        "description": "Copy of the attendance book saved on the phone."
+      },
+      {
+        "id": "d3",
+        "name": "Pool rules.pdf",
+        "type": "pdf",
+        "date": "2026-06-03",
+        "size": "120 KB",
+        "textBody": "POOL RULES\nEach class has at most 12 students.\nEach session uses one ticket book with its own code.\nTickets are sold at the main gate counter.",
+        "description": "The pool company's rules."
+      },
+      {
+        "id": "d4",
+        "name": "Tuition table.txt",
+        "type": "text",
+        "date": "2026-06-01",
+        "size": "12 KB",
+        "textBody": "TUITION TABLE\nSaturday morning class: $240 per course\nAfternoon class: $200 per course\nTuition is paid by bank transfer or at the ticket counter.",
+        "description": "Tuition table for the swim classes."
+      },
+      {
+        "id": "d5",
+        "name": "Lifeguard duty schedule.txt",
+        "type": "text",
+        "date": "2026-06-10",
+        "size": "9 KB",
+        "textBody": "LIFEGUARD DUTY SCHEDULE\nSaturday morning: Marcus Reed\nSaturday afternoon: rotating duty\nThe lifeguard chair has a spare float.",
+        "description": "The pool's lifeguard duty schedule."
+      }
+    ]
+  },
+  "suspects": [
+    {
+      "id": "gordon",
+      "name": "Gordon Hale",
+      "role": "Pool manager",
+      "color": "#5A7BC9",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "derek",
+      "name": "Derek Holt",
+      "role": "Hot-tempered parent",
+      "color": "#C95A5A",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "marcus",
+      "name": "Marcus Reed",
+      "role": "Lifeguard",
+      "color": "#5AC9B4",
+      "symbol": "lifepreserver.fill"
+    },
+    {
+      "id": "tessa",
+      "name": "Tessa Lang",
+      "role": "Teaching assistant",
+      "color": "#B45AC9",
+      "symbol": "person.fill"
+    }
+  ],
+  "culpritId": "gordon",
+  "ending": {
+    "truth": [
+      "The pool rules say each class has at most 12 students, but the June 13 morning class had 18 students in the class photo and 18 tickets sold in the ticket book. The week before, the June 6 class also had 17 students and Claire had sent a complaint email.",
+      "On the morning of June 13, Claire photographed the original attendance book with 18 names before the session. After a child slipped on the bottom step, the attendance book posted on the notice board shows only 12 names.",
+      "The office door camera recorded a person in a yellow cap with white stripes carrying a ticket book into the office at 8:17. The office desk photo shows ticket book MG-01 next to that cap, and the staff board lists code MG-01 next to the name Gordon Hale.",
+      "Derek Holt paid tuition by bank transfer and was at the main gate at 7:40 according to Mrs. Tate's photo. Marcus was in the lifeguard chair the whole session, the red float stayed on the bottom step, and Tessa was teaching at another pool that morning.",
+      "Cashier Joan left a voicemail saying the manager had been selling tickets at the side gate for weeks. Claire got home safely and sends thanks to the parent who kept the old phone.",
+      "Thank you for reading this entire phone. The red float is still on the bottom step this morning."
+    ],
+    "wrongVerdictNote": "Not the right person. Compare the ticket book against the staff board, and compare the time on the main gate clock with the time the person appears in the video."
+  }
+}

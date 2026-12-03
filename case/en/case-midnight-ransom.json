@@ -1,0 +1,1736 @@
+{
+  "id": "midnight-ransom",
+  "title": "Midnight Ransom",
+  "language": "en",
+  "voices": {
+    "Caller": {"gender": "male", "pitch": 0.7, "rate": 0.9},
+    "Capt. Whitlock": {"gender": "male"},
+    "Claire": {"gender": "female"},
+    "Daniel": {"gender": "male"},
+    "Frank": {"gender": "male"},
+    "Frank (driver)": {"gender": "male"},
+    "Mrs. Hartley": {"gender": "female"},
+    "Nina": {"gender": "female"},
+    "Unknown number": {"gender": "male", "pitch": 0.7, "rate": 0.9}
+  },
+  "narrator": {
+    "name": "Dana Whitlock",
+    "role": "Police negotiator, Captain",
+    "avatarSymbol": "shield.lefthalf.filled"
+  },
+  "intro": [
+    {
+      "type": "news",
+      "channel": "Kestrel TV - Morning Bulletin",
+      "headline": "Boy, 10, abducted outside school; father vanishes at ransom drop",
+      "videoFile": "intro_news.mp4",
+      "posterFile": "intro_news_poster.jpg",
+      "durationSec": 25,
+      "lines": [
+        {
+          "t": 0.5,
+          "speaker": "Anchor",
+          "text": "Good morning. Police in Kestrel City are searching for a ten-year-old boy abducted outside his school yesterday afternoon."
+        },
+        {
+          "t": 7.0,
+          "speaker": "Anchor",
+          "text": "Owen Hartley was last seen at the gate of Larchwood Elementary School."
+        },
+        {
+          "t": 12.5,
+          "speaker": "Anchor",
+          "text": "His father, seafood exporter Daniel Hartley, went to a ransom drop alone shortly before midnight."
+        },
+        {
+          "t": 19.0,
+          "speaker": "Anchor",
+          "text": "His car was found at Harrow Bridge at 12:41 AM. There is no sign of Mr. Hartley."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "September 20, 5:40 AM. Kestrel City is still dark. That bulletin has been running every half hour since midnight."
+    },
+    {
+      "type": "calls",
+      "contact": "Daniel - mobile",
+      "attempts": 5,
+      "answered": true,
+      "answeredBy": "Capt. Whitlock",
+      "audioFile": "intro_call.m4a",
+      "thoughts": [
+        "5:12 AM. His mother calls her son's number for the fifth time.",
+        "The phone is inside a police evidence bag.",
+        "5:38 AM. Someone finally answers."
+      ],
+      "lines": [
+        {
+          "t": 0.4,
+          "speaker": "Mrs. Hartley",
+          "text": "Daniel? Daniel, is that you?"
+        },
+        {
+          "t": 3.5,
+          "speaker": "Capt. Whitlock",
+          "text": "Mrs. Hartley, this is Captain Whitlock of the Kestrel City police. I have Daniel's phone."
+        },
+        {
+          "t": 9.0,
+          "speaker": "Mrs. Hartley",
+          "text": "Where is my son? Where is my grandson?"
+        },
+        {
+          "t": 12.5,
+          "speaker": "Capt. Whitlock",
+          "text": "We don't know yet. His car was at Harrow Bridge at 12:41 AM. The phone was inside."
+        },
+        {
+          "t": 19.0,
+          "speaker": "Capt. Whitlock",
+          "text": "The kidnapper will call this phone again at 6:00 PM today. Until then, please stay at home."
+        },
+        {
+          "t": 25.5,
+          "speaker": "Mrs. Hartley",
+          "text": "Find them. Please."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "I'm Captain Dana Whitlock, police negotiator. Daniel Hartley, a seafood exporter, disobeyed us and went to the drop alone."
+    },
+    {
+      "type": "image",
+      "color": "#1F2A44",
+      "symbol": "moon.stars.fill",
+      "caption": "Harrow Bridge, 12:41 AM. His car, doors unlocked. Phone on the dashboard.",
+      "imageFile": "p05.jpg"
+    },
+    {
+      "type": "lockscreen",
+      "time": "5:40 AM",
+      "date": "Sunday, September 20",
+      "wallpaperColor": "#1F2A44",
+      "notifications": [
+        {
+          "app": "Messages",
+          "title": "Mom",
+          "body": "Daniel, please answer. Please.",
+          "time": "5:12 AM"
+        },
+        {
+          "app": "Calendar",
+          "title": "Kidnapper calls this phone",
+          "body": "6:00 PM today",
+          "time": "6:00 PM"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "His son Owen, ten, was taken outside school at 4:30 PM yesterday. Daniel wired part of the ransom and carried the rest in cash. Bag gone. Man gone."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "How long do we have?",
+          "replies": [
+            "Twelve hours and twenty minutes. The kidnapper said he would call this phone at 6:00 PM. When it rings, I need a name to put pressure on."
+          ]
+        },
+        {
+          "text": "Why is the phone enough?",
+          "replies": [
+            "Because Daniel wrote, photographed and recorded everything he thought mattered. He just did not know which of it mattered most."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Four people are near this family: the driver, the ex-wife, a business rival, the nanny. I need to know which of them is lying. Every hour counts."
+    },
+    {
+      "type": "text",
+      "text": "First task: open Photos. School notice, taken yesterday morning. How long was Owen really alone?"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "The phone is open on Photos. Yesterday afternoon, Owen's school put a notice on the gate. Before anything else: how long was he really alone?",
+      "prompt": "What time did Owen's school actually let out on September 19?",
+      "accepted": [
+        "16:30",
+        "1630",
+        "4:30 pm",
+        "4:30pm",
+        "430pm",
+        "430 pm",
+        "4.30 pm",
+        "16.30",
+        "half past four",
+        "16:30 sharp",
+        "4:30",
+        "4:30 sharp"
+      ],
+      "nearMisses": [
+        {
+          "answer": "5:30 PM",
+          "reply": "That's the time someone told the nanny. Read what the school notice itself says."
+        },
+        {
+          "answer": "3:30 PM",
+          "reply": "Too early. Read the dismissal line on the notice."
+        }
+      ],
+      "correctReply": "Correct. The bell rang at 4:30 PM. Whoever said 5:30 PM handed the boy to the street for an hour.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-nina",
+            "label": "Chat with Nina, the nanny"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Check the Photos app, the photo of the school notice.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the photo of the school notice taken on September 19.",
+          "appId": "photos",
+          "itemId": "p02"
+        },
+        {
+          "level": 3,
+          "text": "The dismissal time is in the bold line of the notice, under the date.",
+          "appId": "photos",
+          "itemId": "p02"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Nina thought she was on time. Her chat with Daniel shows why she turned up so late.",
+      "prompt": "Who told Nina that school would end at 5:30 PM?",
+      "accepted": [
+        "Frank",
+        "Frank Dorsey",
+        "Dorsey",
+        "Mr. Dorsey",
+        "Mr Dorsey",
+        "Mr. Frank",
+        "the driver",
+        "Frank the driver",
+        "driver Frank",
+        "Daniel's driver",
+        "Hartley's driver",
+        "the family driver",
+        "family driver"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Daniel",
+          "reply": "Daniel is the victim here, and he trusted what he was told. Who passed the message on?"
+        },
+        {
+          "answer": "Claire",
+          "reply": "Claire was nowhere near the nanny. Read Nina's own words."
+        }
+      ],
+      "correctReply": "Correct. Frank, the family driver, fed Nina a false time. Remember that he knew the routine.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Read the chat with Nina.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Open the chat with Nina and read her messages from 5:34 PM onward.",
+          "appId": "messages",
+          "itemId": "c-nina"
+        },
+        {
+          "level": 3,
+          "text": "Nina writes: \"Frank told me 5:30 PM.\" in her 5:41 PM message.",
+          "appId": "messages",
+          "itemId": "c-nina"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "mediaOnly": true,
+      "context": "Voice Memos is open. The first recording is the kidnapper's call at 6:02 PM on September 19.",
+      "prompt": "How much ransom did the caller demand in total?",
+      "accepted": [
+        "80000",
+        "80,000",
+        "$80,000",
+        "80k",
+        "$80k",
+        "80 thousand",
+        "eighty thousand",
+        "80 grand",
+        "80000 dollars",
+        "80,000 dollars",
+        "eighty thousand dollars",
+        "80 thousand dollars"
+      ],
+      "nearMisses": [
+        {
+          "answer": "48,000",
+          "reply": "That's only the part he was told to wire first. Listen for the full price."
+        },
+        {
+          "answer": "32,000",
+          "reply": "That's the cash part. The caller named a bigger total first."
+        }
+      ],
+      "correctReply": "Correct. Eighty thousand dollars for one ten-year-old boy.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Play the ransom call in Voice Memos.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Open the 6:02 PM call from the unknown number.",
+          "appId": "voiceMemos",
+          "itemId": "r1"
+        },
+        {
+          "level": 3,
+          "text": "Listen at about 0:10 in the transcript. The caller names the price in thousands.",
+          "appId": "voiceMemos",
+          "itemId": "r1"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "The caller said part would go to a wallet and the rest in cash. The Bank app shows what Daniel already sent.",
+      "prompt": "How much cash was left for Daniel to bring to the drop?",
+      "accepted": [
+        "32000",
+        "32,000",
+        "$32,000",
+        "32k",
+        "$32k",
+        "32 thousand",
+        "thirty-two thousand",
+        "thirty two thousand",
+        "32 grand",
+        "32000 dollars",
+        "32,000 dollars",
+        "thirty-two thousand dollars"
+      ],
+      "nearMisses": [
+        {
+          "answer": "48,000",
+          "reply": "That's what Daniel already transferred. How much remains of the total?"
+        },
+        {
+          "answer": "80,000",
+          "reply": "That's the full ransom. Subtract what was already wired."
+        }
+      ],
+      "correctReply": "Correct. $80,000 minus the $48,000 transfer leaves $32,000 in a black bag.",
+      "unlocks": {
+        "apps": [
+          "calendar"
+        ],
+        "items": [
+          {
+            "id": "photos.p08",
+            "label": "Photo from a pottery class"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Check the Bank app for last night's big transfer.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "Open the transfer made on September 19 to the e-wallet.",
+          "appId": "bank",
+          "itemId": "t-wallet"
+        },
+        {
+          "level": 3,
+          "text": "Take the total from the call, $80,000, and subtract the transfer amount.",
+          "appId": "bank",
+          "itemId": "t-wallet"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "Back to the 6:02 PM call. The kidnapper's voice is disguised, but the room is not.",
+      "prompt": "What sound is heard behind the kidnapper at 0:21?",
+      "accepted": [
+        "ship horn",
+        "horn",
+        "a ship horn",
+        "ship's horn",
+        "boat horn",
+        "a horn",
+        "the ship horn",
+        "foghorn",
+        "a boat horn",
+        "ferry horn",
+        "cargo ship horn",
+        "ship horn sound"
+      ],
+      "nearMisses": [
+        {
+          "answer": "engine",
+          "reply": "Listen again. It comes from the sea, not from a road."
+        },
+        {
+          "answer": "siren",
+          "reply": "Not a police siren. Think of something at a port."
+        }
+      ],
+      "correctReply": "Correct. A ship horn: the caller was near a port. Keep it in mind with his strange phrase.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Replay the ransom call.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Open the 6:02 PM call and read the line at 0:21.",
+          "appId": "voiceMemos",
+          "itemId": "r1"
+        },
+        {
+          "level": 3,
+          "text": "At 0:21 the transcript says a ship horn sounds.",
+          "appId": "voiceMemos",
+          "itemId": "r1"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "Claire sent angry texts and is fighting Daniel for custody. Does that make her a kidnapper? The calendar has a shared event that day.",
+      "prompt": "Where was Claire at 4:30 PM on September 19?",
+      "accepted": [
+        "Fernvale",
+        "pottery class",
+        "pottery",
+        "in Fernvale",
+        "pottery studio",
+        "Fernvale Pottery",
+        "a pottery class in Fernvale",
+        "at a pottery class",
+        "pottery class in Fernvale",
+        "Fernvale pottery studio",
+        "pottery class at Fernvale",
+        "at Fernvale Pottery"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Kestrel City",
+          "reply": "She lives in Kestrel City, but the calendar puts her somewhere else at 4:30 PM."
+        },
+        {
+          "answer": "home",
+          "reply": "The shared event names a different place."
+        }
+      ],
+      "correctReply": "Correct. Fernvale, hands in clay, 20 miles away and on camera at 4:20 PM. Claire is cleared for the school gate.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Dashcam clip at the school gate"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Open the Calendar and look at September 19.",
+          "appId": "calendar"
+        },
+        {
+          "level": 2,
+          "text": "Open the shared 'Pottery class' event on September 19 and then the class photo.",
+          "appId": "calendar",
+          "itemId": "e1"
+        },
+        {
+          "level": 3,
+          "text": "The event and the class photo (taken 4:20 PM) both name Fernvale.",
+          "appId": "calendar",
+          "itemId": "e1"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "Russell's threat email is scary. But when was it written?",
+      "prompt": "On what date was Russell's threat email sent?",
+      "accepted": [
+        "June 3",
+        "3 June",
+        "6/3",
+        "06/03",
+        "June 3rd",
+        "3rd June",
+        "06/03/2026",
+        "6/3/2026",
+        "2026-06-03",
+        "June 3, 2026",
+        "3 June 2026",
+        "06-03",
+        "06.03",
+        "June 3rd 2026"
+      ],
+      "nearMisses": [
+        {
+          "answer": "September 19",
+          "reply": "That's the day Owen was taken. Check the date on the email itself."
+        },
+        {
+          "answer": "9/19",
+          "reply": "That's the day Owen was taken. Check the date on the email itself."
+        }
+      ],
+      "correctReply": "Correct. Written June 3, more than three months old. And Russell was in Port Calder on the day.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "mail.m-garage",
+            "label": "Garage invoice"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Open the Mail app.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Open the email from Russell Voss.",
+          "appId": "mail",
+          "itemId": "m-russell"
+        },
+        {
+          "level": 3,
+          "text": "Look at the date and time shown at the top of that email.",
+          "appId": "mail",
+          "itemId": "m-russell"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "Now the dashcam clip from the school gate. A car stops at the curb at 4:34 PM.",
+      "prompt": "Which license plate appears in the dashcam clip at 4:34 PM?",
+      "accepted": [
+        "6KTR 428",
+        "6KTR428",
+        "6ktr 428",
+        "6KTR-428",
+        "plate 6KTR 428",
+        "6KTR 428 plate"
+      ],
+      "nearMisses": [
+        {
+          "answer": "6KTR 482",
+          "reply": "Close, but the last two digits are swapped. Read the plate again."
+        },
+        {
+          "answer": "6KTR 248",
+          "reply": "Close, but the first two digits are swapped."
+        }
+      ],
+      "correctReply": "Correct. A gray sedan, plate 6KTR 428, took the boy.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p11",
+            "label": "Photo of a gray sedan"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Watch the video clip in Photos/Videos.",
+          "appId": "videos"
+        },
+        {
+          "level": 2,
+          "text": "Open the dashcam clip at the school gate, timestamp 4:34 PM.",
+          "appId": "videos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "Pause at 16:34:10: the plate is on the rear bumper of the gray sedan.",
+          "appId": "videos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "context": "The plate is known. The garage's invoice names the owner.",
+      "prompt": "Whose car is 6KTR 428 according to the garage invoice?",
+      "accepted": [
+        "Frank",
+        "Frank Dorsey",
+        "Dorsey",
+        "Mr. Dorsey",
+        "Mr Dorsey",
+        "Mr. Frank",
+        "the driver",
+        "Frank the driver",
+        "driver Frank",
+        "Daniel's driver",
+        "Hartley's driver",
+        "the family driver",
+        "family driver"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Daniel",
+          "reply": "Daniel's cars are the black Mercedes and the company van. Read the owner line on the invoice."
+        },
+        {
+          "answer": "Claire",
+          "reply": "Claire has no link to this car. Read the owner line."
+        }
+      ],
+      "correctReply": "Correct. The car belongs to Frank Dorsey, the man who told Nina 5:30 PM.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "voiceMemos.r4",
+            "label": "Voicemail of September 19, 8:41 PM"
+          },
+          {
+            "id": "notes.n3",
+            "label": "Note about the payroll"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Open the garage's email in Mail.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Open the garage invoice about vehicle 6KTR 428.",
+          "appId": "mail",
+          "itemId": "m-garage"
+        },
+        {
+          "level": 3,
+          "text": "The owner of record is written next to the plate number.",
+          "appId": "mail",
+          "itemId": "m-garage"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "context": "A voicemail from Frank himself arrived at 8:41 PM on September 19, a call Daniel never took. Frank seems to be talking to himself.",
+      "prompt": "What does Frank call the meeting point in his voicemail?",
+      "accepted": [
+        "the usual lane",
+        "usual lane",
+        "The Usual Lane",
+        "at the usual lane",
+        "the usual lane meeting point",
+        "usual lane meeting point"
+      ],
+      "nearMisses": [
+        {
+          "answer": "the bridge",
+          "reply": "The bridge is where the ransom was dropped, not the place he mutters about."
+        }
+      ],
+      "correctReply": "Correct. 'The usual lane' is the same phrase the disguised kidnapper let slip at 0:24 in the ransom call.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p14",
+            "label": "Old photo from Gannet Point port"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Open Voice Memos.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Play the 8:41 PM voicemail on September 19.",
+          "appId": "voiceMemos",
+          "itemId": "r4"
+        },
+        {
+          "level": 3,
+          "text": "Frank says where Wade waits at 11:50 PM: the usual lane.",
+          "appId": "voiceMemos",
+          "itemId": "r4"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "Frank mentions a warehouse by a port. An old photo from Gannet Point fishing port is now open.",
+      "prompt": "What number is painted on the warehouse in the photo?",
+      "accepted": [
+        "K7",
+        "K 7",
+        "K-7",
+        "warehouse K7",
+        "k7 warehouse",
+        "warehouse K-7",
+        "warehouse K 7",
+        "number K7"
+      ],
+      "nearMisses": [
+        {
+          "answer": "K1",
+          "reply": "Look again at the painted number, not the building next to it."
+        }
+      ],
+      "correctReply": "Correct. Warehouse K7, Gannet Point fishing port. Frank stands right in front of it with a man in a straw hat.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v02",
+            "label": "Port gate CCTV clip, 12:23 AM"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Open Photos.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the photo taken at Gannet Point fishing port in April.",
+          "appId": "photos",
+          "itemId": "p14"
+        },
+        {
+          "level": 3,
+          "text": "The big white letters are painted on the roller door behind Frank.",
+          "appId": "photos",
+          "itemId": "p14"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "mediaOnly": true,
+      "context": "Last piece: the port gate camera clip. Compare it with the drop time in Daniel's calendar.",
+      "prompt": "How many minutes after the drop (12:05 AM) does the van reach the port?",
+      "accepted": [
+        "18",
+        "18 minutes",
+        "18 min",
+        "eighteen",
+        "eighteen minutes",
+        "18 mins",
+        "00:18",
+        "0:18",
+        "18 minutes later"
+      ],
+      "nearMisses": [
+        {
+          "answer": "23",
+          "reply": "23 is the minute on the clock. How long after 12:05 AM is that?"
+        },
+        {
+          "answer": "28",
+          "reply": "Recount: 12:05 AM to 12:23 AM."
+        }
+      ],
+      "correctReply": "Correct. 18 minutes from the bridge to warehouse K7. Daniel was already in the van.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Watch the port gate clip, then check the Calendar.",
+          "appId": "videos"
+        },
+        {
+          "level": 2,
+          "text": "The overlay on the clip reads 12:23 AM; the calendar event 'Drop' starts at 12:05 AM.",
+          "appId": "videos",
+          "itemId": "v02"
+        },
+        {
+          "level": 3,
+          "text": "12:23 AM minus 12:05 AM equals 18 minutes.",
+          "appId": "videos",
+          "itemId": "v02"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Not right. Re-read what's on the phone.",
+    "Doesn't match. The clock is ticking, check the item again.",
+    "Not right. The fact you need is still on the phone.",
+    "Doesn't match. Check the times and numbers again."
+  ],
+  "finalePrompt": "That's every fact on the phone. Going by the facts, who organized the kidnapping?",
+  "phone": {
+    "ownerName": "Daniel Hartley",
+    "clock": "5:40 AM",
+    "today": "2026-09-20",
+    "wallpaperColor": "#1F2A44",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#4A9BD6",
+        "symbol": "heart.fill",
+        "caption": "Owen with his kite",
+        "imageFile": "p01.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 9,
+        "markedDays": [
+          19,
+          20,
+          24
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Messages",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "No messages yet",
+        "placeholderCaption": "Daniel's messages",
+        "badgeCount": 6
+      },
+      {
+        "id": "photos",
+        "name": "Photos",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "No photos yet",
+        "placeholderCaption": "Photos on the phone",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notes",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": true,
+        "emptyMessage": "No notes yet",
+        "placeholderCaption": "Daniel's notes",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Voice Memos",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "No recordings yet",
+        "placeholderCaption": "Recordings and voicemails",
+        "badgeCount": 0
+      },
+      {
+        "id": "bank",
+        "name": "Bank",
+        "symbol": "building.columns.fill",
+        "color": "#007AFF",
+        "unlockedAtStart": false,
+        "emptyMessage": "No transactions yet",
+        "placeholderCaption": "Daniel's statement",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "Mail",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "No mail yet",
+        "placeholderCaption": "Daniel's mail",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "Calendar",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": false,
+        "emptyMessage": "No events yet",
+        "placeholderCaption": "Daniel's calendar",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-nina",
+      "name": "Nina (nanny)",
+      "color": "#7BC95A",
+      "unread": false,
+      "availableAfterQuestion": 1,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-09-19T15:55",
+          "text": "Mr. Hartley, Frank just told me school ends at 5:30 PM today because of a teachers' meeting. I'll leave at 5:10 PM."
+        },
+        {
+          "from": "me",
+          "time": "2026-09-19T15:58",
+          "text": "OK, thank you Nina."
+        },
+        {
+          "from": "them",
+          "time": "2026-09-19T17:34",
+          "text": "Mr. Hartley!! Owen isn't here! I got to the gate at 5:31 PM, it's empty! The guard says everyone left at 4:30 PM!"
+        },
+        {
+          "from": "me",
+          "time": "2026-09-19T17:35",
+          "text": "WHAT? Stay there. I'm calling you."
+        },
+        {
+          "from": "them",
+          "time": "2026-09-19T17:41",
+          "text": "I swear. Frank told me 5:30 PM. He texted me himself at 3:42 PM. I'm so sorry."
+        },
+        {
+          "from": "them",
+          "time": "2026-09-19T20:15",
+          "text": "Any news? I haven't stopped crying. Please tell me he's OK."
+        }
+      ]
+    },
+    {
+      "id": "c-frank",
+      "name": "Frank (driver)",
+      "color": "#5A7BC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-09-12T09:10",
+          "text": "Boss, may I ask for another advance? My mother-in-law is sick."
+        },
+        {
+          "from": "me",
+          "time": "2026-09-12T09:25",
+          "text": "Another? OK, $1,200. Last time, Frank."
+        },
+        {
+          "from": "them",
+          "time": "2026-09-19T16:12",
+          "text": "Boss, I'm at the garage with my own car, brake pads. Back at 5:00 PM for the evening run."
+        },
+        {
+          "from": "me",
+          "time": "2026-09-19T16:14",
+          "text": "OK."
+        },
+        {
+          "from": "them",
+          "time": "2026-09-19T22:48",
+          "text": "Boss, let me drive you tonight. Please. Don't go alone."
+        },
+        {
+          "from": "me",
+          "time": "2026-09-19T22:52",
+          "text": "No. They said alone. Stay home, Frank."
+        },
+        {
+          "from": "them",
+          "time": "2026-09-19T22:53",
+          "text": "Yes boss. I'll be home with my wife, praying."
+        }
+      ]
+    },
+    {
+      "id": "c-claire",
+      "name": "Claire",
+      "color": "#C95A7B",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-09-10T20:02",
+          "text": "The hearing is on the 24th. I want Owen every weekend or my lawyer will bury you."
+        },
+        {
+          "from": "me",
+          "time": "2026-09-10T20:30",
+          "text": "We'll see in court."
+        },
+        {
+          "from": "them",
+          "time": "2026-09-17T21:15",
+          "text": "You are a terrible father. He told me you forgot his recital."
+        },
+        {
+          "from": "me",
+          "time": "2026-09-19T14:05",
+          "text": "Owen is with me today. Nina collects him. Don't call the school."
+        },
+        {
+          "from": "them",
+          "time": "2026-09-19T14:07",
+          "text": "Fine. I'm out of town till evening. Don't call."
+        },
+        {
+          "from": "them",
+          "time": "2026-09-19T18:20",
+          "text": "WHERE IS HE?? The school called me! What did you do?? If anything happens to him it is on you!!"
+        }
+      ]
+    },
+    {
+      "id": "c-joyce",
+      "name": "Joyce Mercer (Seafood Assoc.)",
+      "color": "#B45AC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-09-19T16:44",
+          "text": "Your friend Russell is at the Port Calder expo, still in that awful tie. Sulking at the Tidewater pavilion since morning.",
+          "imageFile": "p07.jpg"
+        },
+        {
+          "from": "me",
+          "time": "2026-09-19T16:50",
+          "text": "Ha. Tell him I said hi."
+        }
+      ]
+    },
+    {
+      "id": "c-unknown",
+      "name": "Unknown (555) 010-0455",
+      "color": "#8E8E93",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-09-19T19:14",
+          "text": "Wallet (555) 010-0455. First part by 10:00 PM. Cash after. No police."
+        },
+        {
+          "from": "me",
+          "time": "2026-09-19T22:10",
+          "text": "Sent. Please, let me talk to my son."
+        },
+        {
+          "from": "them",
+          "time": "2026-09-19T22:11",
+          "text": "Received. Wait for my call."
+        }
+      ]
+    },
+    {
+      "id": "c-mom",
+      "name": "Mom",
+      "color": "#C97B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-09-19T21:30",
+          "text": "Daniel, did Owen call? I can't sleep."
+        },
+        {
+          "from": "me",
+          "time": "2026-09-19T21:34",
+          "text": "Not yet, Mom. I'm handling it. Don't tell anyone."
+        },
+        {
+          "from": "them",
+          "time": "2026-09-19T23:50",
+          "text": "Be careful, my son."
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "p01",
+      "fileName": "IMG_4102.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-09-06T16:20",
+      "location": "Cape Wren, Kestrel City",
+      "color": "#4A9BD6",
+      "symbol": "heart.fill",
+      "caption": "Owen with his kite",
+      "description": "Owen, ten, in a red cap, grinning and holding a blue kite on the beach."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_4388.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2026-09-19T07:05",
+      "location": "Larchwood Elementary School",
+      "color": "#E8B04A",
+      "symbol": "graduationcap.fill",
+      "caption": "School notice",
+      "description": "School gate notice board: 'MAKE-UP DAY, Saturday, September 19. Classes 7:30 AM-11:30 AM and 1:30 PM-4:30 PM. Dismissal for ALL grades: 4:30 PM.'"
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_3961.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2026-08-30T08:10",
+      "location": "Daniel's house",
+      "color": "#5A7BC9",
+      "symbol": "car.fill",
+      "caption": "Daniel and Frank by the car",
+      "description": "Daniel and driver Frank Dorsey stand next to the black Mercedes. Frank wears sunglasses and a navy cap."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_4401.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2026-09-19T22:45",
+      "location": "Daniel's study",
+      "color": "#2E2E2E",
+      "symbol": "bag.fill",
+      "caption": "The black bag",
+      "description": "A black sports bag open on a desk: stacks of $100 bills. Daniel's note: $32,000."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_4406.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2026-09-19T23:52",
+      "location": "Harrow Bridge",
+      "color": "#1F2A44",
+      "symbol": "moon.stars.fill",
+      "caption": "Harrow Bridge at night",
+      "description": "Harrow Bridge at night, third lamp post from the south end lit orange, the car's headlights in the foreground."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_2210.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2024-02-10T11:00",
+      "location": "Kestrel City",
+      "color": "#C97B5A",
+      "symbol": "figure.2.and.child.holdinghands",
+      "caption": "Old family photo",
+      "description": "Claire, Daniel and a seven-year-old Owen at a Christmas table, all smiling."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_4392.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2026-09-19T16:41",
+      "location": "Port Calder",
+      "color": "#C95A7B",
+      "symbol": "briefcase.fill",
+      "caption": "Russell at the expo",
+      "description": "Russell in a gray suit at the Tidewater pavilion at the Port Calder seafood expo. A banner reads 'Seafood Expo, Port Calder, 09/19' and a clock reads 4:41 PM."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_4377.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2026-09-19T16:20",
+      "location": "Fernvale",
+      "color": "#C9915A",
+      "symbol": "camera.fill",
+      "caption": "Pottery class",
+      "description": "Claire at a potter's wheel in a Fernvale pottery class, instructor beside her. A wall sign reads 'Fernvale Pottery' and the class clock reads 4:20 PM.",
+      "availableAfterQuestion": 4
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_4395.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2026-09-19T17:31",
+      "location": "Larchwood Elementary School",
+      "color": "#7BC95A",
+      "symbol": "person.fill",
+      "caption": "Nina's late arrival",
+      "description": "Nina's selfie at the school gate with the empty yard behind her, panic on her face. Her phone clock reads 5:31 PM."
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_4301.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2026-09-11T18:30",
+      "location": "Company car",
+      "color": "#B45AC9",
+      "symbol": "banknote.fill",
+      "caption": "Casino chips on the seat",
+      "description": "Casino chips from the Golden Anchor casino scattered across the rear seat of the black Mercedes. Daniel's caption: 'Found in my car. Whose?'"
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_3955.HEIC",
+      "imageFile": "p11.jpg",
+      "takenAt": "2026-08-30T08:12",
+      "location": "Daniel's gate",
+      "color": "#8E8E93",
+      "symbol": "car.side.fill",
+      "caption": "Gray sedan",
+      "description": "A gray Honda City with a dented bumper outside Daniel's gate. The plate reads 6KTR 428.",
+      "availableAfterQuestion": 8
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_4090.HEIC",
+      "imageFile": "p12.jpg",
+      "takenAt": "2026-09-05T17:00",
+      "location": "Park",
+      "color": "#4A9B5A",
+      "symbol": "leaf.fill",
+      "caption": "Kite in a tree",
+      "description": "A blue kite stuck high in a tree, Owen looking up, laughing."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_4101.HEIC",
+      "imageFile": "p13.jpg",
+      "takenAt": "2026-09-06T17:45",
+      "location": "Cape Wren lighthouse",
+      "color": "#4A7BA6",
+      "symbol": "location.fill",
+      "caption": "Lighthouse",
+      "description": "Cape Wren lighthouse at sunset, Owen on Daniel's shoulders. His birthday trip."
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_3720.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2026-04-12T10:30",
+      "location": "Gannet Point fishing port",
+      "color": "#6B7B8E",
+      "symbol": "truck.box.fill",
+      "caption": "Port warehouse",
+      "description": "Gannet Point fishing port. Behind driver Frank and a man in a straw hat, a warehouse roller door has 'K7' painted in big white letters.",
+      "availableAfterQuestion": 10
+    },
+    {
+      "id": "p15",
+      "fileName": "IMG_4404.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2026-09-19T23:41",
+      "location": "Daniel's car",
+      "color": "#3A3A3A",
+      "symbol": "note.text",
+      "caption": "Note on dashboard",
+      "description": "A handwritten note on the car dashboard: 'PHONE STAYS HERE. WALK. 12:05 AM. NO POLICE. WE CALL IT AT 6:00 PM.'"
+    }
+  ],
+  "videos": [
+    {
+      "id": "v01",
+      "fileName": "VID_4391.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2026-09-19T16:34",
+      "durationSec": 10,
+      "location": "Larchwood Elementary School gate",
+      "caption": "Dashcam, school gate",
+      "description": "Silent dashcam clip from a parent's car opposite the school gate, forwarded by the school at 8:05 PM. A boy in a red cap waits alone on the curb. At 4:34:08 PM a gray sedan stops; the driver, in sunglasses and a navy cap, leans out and the boy climbs in. At 4:34:10 PM the plate on the rear bumper reads 6KTR 428.",
+      "availableAfterQuestion": 6,
+      "color": "#1F2630",
+      "symbol": "video.fill"
+    },
+    {
+      "id": "v02",
+      "fileName": "VID_4410.MOV",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2026-09-20T00:23",
+      "durationSec": 10,
+      "location": "Gannet Point fishing port, Gate 2",
+      "caption": "Port gate camera",
+      "description": "Motion clip auto-saved by the port camera app of Daniel's cold-store bay. Overlay: 'PORT GATE 2 09/20/2026 12:23:11 AM'. A white van drives through the gate; a man in a straw hat opens a roller door marked K7 and waves it in.",
+      "availableAfterQuestion": 11,
+      "color": "#1F2630",
+      "symbol": "video.fill"
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Drop plan",
+      "modifiedAt": "2026-09-19T22:31",
+      "body": "Transfer first part to the wallet by 10:00 PM. Done 10:10 PM.\nCash in the black bag.\n12:05 AM, Harrow Bridge, third lamp post from the south end.\nAlone. Phone stays in the car.\nDon't tell Captain Whitlock."
+    },
+    {
+      "id": "n2",
+      "title": "Owen's week",
+      "modifiedAt": "2026-09-02T08:00",
+      "body": "Mon-Sat: Nina collects Owen at the dismissal bell.\nThursdays: Frank drives them (he has done the school run for six years, he knows everything).\nHomework: 7:00 PM.\nBedtime: 9:00 PM."
+    },
+    {
+      "id": "n3",
+      "title": "Payroll",
+      "modifiedAt": "2026-09-13T10:00",
+      "body": "Nora (payroll): Frank asked for his third advance this month, $2,800 so far.\nRumor from Mr. Sullivan: Frank owes about $19,200 at the casino.\nTalk to him after the contract is signed.",
+      "availableAfterQuestion": 9
+    }
+  ],
+  "mail": [
+    {
+      "id": "m-russell",
+      "from": "Russell Voss",
+      "address": "russell@vossmarine.example",
+      "to": "daniel@hartleyseafood.example",
+      "subject": "Last warning",
+      "time": "2026-06-03T22:14",
+      "body": "Daniel,\nSign the cold-storage contract or I will make sure you lose everything.\nYou have until Friday.\nRussell"
+    },
+    {
+      "id": "m-court",
+      "from": "Kestrel County Family Court",
+      "address": "court@kestrelcounty.example",
+      "to": "daniel@hartleyseafood.example",
+      "subject": "Custody hearing notice",
+      "time": "2026-09-01T09:00",
+      "body": "Dear Mr. Daniel Hartley,\nThe custody hearing regarding minor Owen Hartley is set for September 24, 2026, 8:30 AM.\nPlease attend with your lawyer."
+    },
+    {
+      "id": "m-garage",
+      "from": "Hollis Auto Service",
+      "address": "hollisauto@kestrel.example",
+      "to": "daniel@hartleyseafood.example",
+      "subject": "Invoice #2291",
+      "time": "2026-09-19T20:05",
+      "body": "Dear Mr. Hartley,\nAs requested by your driver, here is the invoice for service on vehicle 6KTR 428 (brake pads, oil). Owner: Frank Dorsey.\nVehicle collected September 19 at 4:05 PM.\nTotal: $340.",
+      "availableAfterQuestion": 7
+    }
+  ],
+  "bank": {
+    "bankName": "Harborline Bank",
+    "accountName": "Daniel Hartley",
+    "accountNumber": "4421",
+    "balance": 126000,
+    "transactions": [
+      {
+        "id": "t-wallet",
+        "direction": "out",
+        "counterparty": "E-wallet (555) 010-0455",
+        "memo": "TRANSFER 10:10 PM",
+        "amount": 48000,
+        "date": "2026-09-19",
+        "status": "completed"
+      },
+      {
+        "id": "t-export",
+        "direction": "in",
+        "counterparty": "Ocean Foods Pacific",
+        "memo": "EXPORT PAYMENT SEPT",
+        "amount": 96000,
+        "date": "2026-09-15",
+        "status": "completed"
+      },
+      {
+        "id": "t-adv2",
+        "direction": "out",
+        "counterparty": "Frank Dorsey",
+        "memo": "SALARY ADVANCE #2",
+        "amount": 1200,
+        "date": "2026-09-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-adv1",
+        "direction": "out",
+        "counterparty": "Frank Dorsey",
+        "memo": "SALARY ADVANCE #1",
+        "amount": 1600,
+        "date": "2026-09-05",
+        "status": "completed"
+      },
+      {
+        "id": "t-support",
+        "direction": "out",
+        "counterparty": "Claire Bennett",
+        "memo": "CHILD SUPPORT",
+        "amount": 1000,
+        "date": "2026-09-01",
+        "status": "completed"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Pottery class (shared by Claire)",
+      "start": "2026-09-19T15:30",
+      "end": "2026-09-19T17:30",
+      "location": "Fernvale",
+      "note": "Shared with Daniel. Claire's class is booked and paid.",
+      "color": "#C95A7B"
+    },
+    {
+      "id": "e2",
+      "title": "Owen school dismissal",
+      "start": "2026-09-19T16:30",
+      "end": "2026-09-19T17:00",
+      "location": "Larchwood Elementary School",
+      "color": "#E8B04A"
+    },
+    {
+      "id": "e3",
+      "title": "Transfer deadline",
+      "start": "2026-09-19T22:00",
+      "end": "2026-09-19T22:30",
+      "note": "First part to the wallet.",
+      "color": "#FF3B30"
+    },
+    {
+      "id": "e4",
+      "title": "Drop",
+      "start": "2026-09-20T00:05",
+      "end": "2026-09-20T00:30",
+      "location": "Harrow Bridge",
+      "note": "Third lamp post. Bag, $32,000 cash. Alone.",
+      "color": "#FF3B30"
+    },
+    {
+      "id": "e5",
+      "title": "Kidnapper calls this phone",
+      "start": "2026-09-20T18:00",
+      "end": "2026-09-20T18:30",
+      "note": "Negotiator on site.",
+      "color": "#FF3B30"
+    },
+    {
+      "id": "e6",
+      "title": "Custody hearing",
+      "start": "2026-09-24T08:30",
+      "end": "2026-09-24T10:00",
+      "location": "Kestrel County Family Court",
+      "color": "#4A7BA6"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r1",
+      "kind": "voicemail",
+      "title": "Ransom call",
+      "caller": "Unknown number",
+      "recordedAt": "2026-09-19T18:02",
+      "durationSec": 33,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.5,
+          "speaker": "Caller",
+          "text": "Mr. Hartley. Don't speak. Listen."
+        },
+        {
+          "t": 3.0,
+          "speaker": "Caller",
+          "text": "We have Owen. He is safe, for now."
+        },
+        {
+          "t": 6.0,
+          "speaker": "Caller",
+          "text": "No police. If I smell police, you will not see him again."
+        },
+        {
+          "t": 10.0,
+          "speaker": "Caller",
+          "text": "Eighty thousand dollars. That is the price."
+        },
+        {
+          "t": 13.5,
+          "speaker": "Daniel",
+          "text": "Please. Let me hear my son."
+        },
+        {
+          "t": 15.5,
+          "speaker": "Caller",
+          "text": "Later. Part of it goes to a wallet tonight. The rest in cash."
+        },
+        {
+          "t": 19.0,
+          "speaker": "Caller",
+          "text": "Tonight I'll tell you the time and the place."
+        },
+        {
+          "t": 21.0,
+          "text": "[A ship horn sounds, long and low, in the background.]"
+        },
+        {
+          "t": 24.0,
+          "speaker": "Caller",
+          "text": "When I call back, you take the usual lane to the place. Alone."
+        },
+        {
+          "t": 28.0,
+          "speaker": "Caller",
+          "text": "The road I tell you. Alone. Don't make me say it twice."
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "title": "Nina",
+      "caller": "Nina (nanny)",
+      "recordedAt": "2026-09-19T17:38",
+      "durationSec": 21,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.5,
+          "speaker": "Nina",
+          "text": "Mr. Hartley, it's Nina."
+        },
+        {
+          "t": 3.0,
+          "speaker": "Nina",
+          "text": "Owen isn't here. The gate is empty."
+        },
+        {
+          "t": 6.5,
+          "speaker": "Nina",
+          "text": "Frank told me school ended at 5:30 PM. I came as soon as it was time."
+        },
+        {
+          "t": 12.0,
+          "speaker": "Nina",
+          "text": "I'm so sorry. Please pick up. Please."
+        },
+        {
+          "t": 17.0,
+          "speaker": "Nina",
+          "text": "I'm staying at the gate until you come."
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "title": "Claire",
+      "caller": "Claire",
+      "recordedAt": "2026-09-19T18:31",
+      "durationSec": 22,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.5,
+          "speaker": "Claire",
+          "text": "Daniel, it's Claire."
+        },
+        {
+          "t": 2.5,
+          "speaker": "Claire",
+          "text": "The school called me. You let our son stand alone at a school gate?"
+        },
+        {
+          "t": 8.0,
+          "speaker": "Claire",
+          "text": "I'm in the car. I'll be there in forty minutes."
+        },
+        {
+          "t": 12.5,
+          "speaker": "Claire",
+          "text": "Pick up your phone! If anything happens to him, I'll never forgive you."
+        },
+        {
+          "t": 18.5,
+          "speaker": "Claire",
+          "text": "Never."
+        }
+      ]
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "title": "Missed call from Frank",
+      "caller": "Frank (driver)",
+      "recordedAt": "2026-09-19T20:41",
+      "durationSec": 27,
+      "audioFile": "r4.m4a",
+      "availableAfterQuestion": 9,
+      "transcript": [
+        {
+          "t": 1.0,
+          "speaker": "Frank",
+          "text": "Okay. Okay. Calm down, Frank."
+        },
+        {
+          "t": 4.5,
+          "speaker": "Frank",
+          "text": "Tonight. Wade waits at the usual lane at 11:50 PM. The usual lane, same as always."
+        },
+        {
+          "t": 10.5,
+          "speaker": "Frank",
+          "text": "Keys for the warehouse. Don't forget the keys. And the mask."
+        },
+        {
+          "t": 15.0,
+          "speaker": "Frank",
+          "text": "Nineteen thousand, two hundred dollars. That's what I owe. Tonight it ends."
+        },
+        {
+          "t": 21.0,
+          "speaker": "Frank",
+          "text": "[A car door slams.] Damn. Is this phone still... "
+        },
+        {
+          "t": 24.5,
+          "text": "[The voicemail ends.]"
+        }
+      ]
+    },
+    {
+      "id": "r5",
+      "kind": "voicemail",
+      "title": "Second ransom call",
+      "caller": "Unknown number",
+      "recordedAt": "2026-09-19T23:10",
+      "durationSec": 24,
+      "audioFile": "r5.m4a",
+      "transcript": [
+        {
+          "t": 0.5,
+          "speaker": "Caller",
+          "text": "Mr. Hartley. The money arrived. Good."
+        },
+        {
+          "t": 4.0,
+          "speaker": "Caller",
+          "text": "Now the bag. Midnight, five past. Harrow Bridge, third lamp post from the south end."
+        },
+        {
+          "t": 11.0,
+          "speaker": "Caller",
+          "text": "Leave your phone on the dashboard. Walk. Alone."
+        },
+        {
+          "t": 15.0,
+          "speaker": "Caller",
+          "text": "If anything goes wrong I'll call that phone at six tomorrow evening. Keep it charged."
+        },
+        {
+          "t": 21.0,
+          "speaker": "Caller",
+          "text": "One uniform and the boy pays."
+        }
+      ]
+    }
+  ],
+  "suspects": [
+    {
+      "id": "claire",
+      "name": "Claire Bennett",
+      "role": "Daniel's ex-wife",
+      "color": "#C95A7B",
+      "symbol": "person.fill",
+      "imageFile": "s-claire.jpg"
+    },
+    {
+      "id": "russell",
+      "name": "Russell Voss",
+      "role": "Business rival",
+      "color": "#B45AC9",
+      "symbol": "briefcase.fill",
+      "imageFile": "s-russell.jpg"
+    },
+    {
+      "id": "frank",
+      "name": "Frank Dorsey",
+      "role": "Family driver",
+      "color": "#5A7BC9",
+      "symbol": "car.fill",
+      "imageFile": "s-frank.jpg"
+    },
+    {
+      "id": "nina",
+      "name": "Nina Castillo",
+      "role": "Nanny",
+      "color": "#7BC95A",
+      "symbol": "figure.2.and.child.holdinghands",
+      "imageFile": "s-nina.jpg"
+    }
+  ],
+  "culpritId": "frank",
+  "ending": {
+    "truth": [
+      "On Saturday, September 19, the school's notice says dismissal at 4:30 PM. At 3:42 PM Frank texted Nina that school ended at 5:30 PM, so Owen stood alone at the gate. Nina reached it at 5:31 PM, an hour late, and was never part of it.",
+      "Frank told Daniel he was at the garage until 5:00 PM. The invoice says he collected his gray Honda at 4:05 PM. At 4:34 PM the dashcam clip shows 6KTR 428 stopping at the gate, a driver in sunglasses and a navy cap, and Owen climbing in. A boy trusts a driver he has known for six years.",
+      "The ransom was $80,000: $48,000 by wallet and $32,000 in cash. The caller was disguised, but a ship horn sounds at 0:21 and he says 'the usual lane'. Frank's pocket-dialled voicemail uses the same phrase and admits a $19,200 debt. Casino chips on the car seat and two salary advances back it up.",
+      "Claire's custody fight is real, but she was at a pottery class in Fernvale at 4:20 PM. Russell's threat mail is dated June 3, and he was at the Port Calder expo at 4:41 PM. Neither could have been at the gate.",
+      "At the drop at 12:05 AM Daniel saw Frank's face under the mask. The van carrying them reached Gannet Point fishing port at 12:23 AM, 18 minutes later, and went into warehouse K7, rented by Frank's brother-in-law Wade Pruitt. The April photo shows Frank standing in front of that very door.",
+      "At 6:30 AM police raided K7. Owen and Daniel were found alive. Frank was arrested at home, Wade at the port. The 6:00 PM call never had to be answered."
+    ],
+    "wrongVerdictNote": "Wrong person. Compare the plate in the dashcam clip with the owner on the garage invoice, and compare the phrase 'the usual lane' in the ransom call with Frank's voicemail."
+  }
+}

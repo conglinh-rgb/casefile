@@ -1,0 +1,1195 @@
+{
+  "id": "haunted-homestay",
+  "title": "Perili Pansiyon",
+  "language": "tr",
+  "voices": {
+    "Dale": {
+      "gender": "male"
+    },
+    "Jonah": {
+      "gender": "male"
+    },
+    "Maeve": {
+      "gender": "female"
+    },
+    "Walt": {
+      "gender": "male"
+    },
+    "Walt, bakıcı": {
+      "gender": "male"
+    }
+  },
+  "narrator": {
+    "name": "Jonah Reeves",
+    "role": "Trekking rehberi, Maeve'in yeğeni",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "lockscreen",
+      "time": "08:00",
+      "date": "11 Kasım Çarşamba",
+      "wallpaperColor": "#1F2E2A",
+      "notifications": [
+        {
+          "app": "Mesajlar",
+          "title": "Cloudrest misafirleri",
+          "body": "Kelsey: 400 bin izlenme, herkes hayaleti istiyor!",
+          "time": "07:58"
+        },
+        {
+          "app": "Telefon",
+          "title": "Cevapsız arama: Jonah",
+          "body": "7 cevapsız arama",
+          "time": "07:45"
+        },
+        {
+          "app": "Mesajlar",
+          "title": "Kuzen Dale",
+          "body": "Maeve, beni ara. İşler daha kötüye gitmeden sat burayı.",
+          "time": "07:30"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Üç gece üst üste, tam aynı saatte, Marrow Ridge'deki Cloudrest Guesthouse'un dışında bir hayalet şarkı söyledi. İkinci kat penceresinde de karanlıkta parlayan el izleri vardı."
+    },
+    {
+      "type": "text",
+      "text": "Ben Jonah Reeves. Geçimimi trekking rehberliğiyle sağlıyorum ve on beş yıldır bu dağlarda geceleri yürüyorum. Hiç hayalet görmedim."
+    },
+    {
+      "type": "calls",
+      "contact": "Maeve Teyze",
+      "attempts": 7,
+      "answered": true,
+      "answeredBy": "Walt, bakıcı",
+      "thoughts": [
+        "Sabah 7:45, 11 Kasım. Maeve Teyze gece üçte, sırılsıklam ve telefonsuz, evime geldi.",
+        "Geri dönmeyecek. Ne misafirler için, ne de başka bir şey için.",
+        "Yedi arama. Telefonu mutfakta çaldı, sonunda biri açtı."
+      ],
+      "audioFile": "intro_call.m4a",
+      "lines": [
+        {
+          "t": 0.4,
+          "speaker": "Walt",
+          "text": "Alo? Bu telefon şafaktan beri mutfak masasında çalıyor."
+        },
+        {
+          "t": 4.8,
+          "speaker": "Jonah",
+          "text": "Walt, ben Jonah. Sen misin?"
+        },
+        {
+          "t": 7.6,
+          "speaker": "Walt",
+          "text": "Evet. Maeve saat ikide terliklerle dışarı koştu. Çayı hâlâ fincanda sıcak duruyor."
+        },
+        {
+          "t": 13.0,
+          "speaker": "Walt",
+          "text": "Ben de şarkıyı duydum Jonah. Benim sesimdi. Kendi sesim, ve ben şarkı söylemiyordum."
+        },
+        {
+          "t": 19.0,
+          "speaker": "Jonah",
+          "text": "Olduğun yerde kal. Telefonu almaya geliyorum."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Şunda bir terslik var. Bir müteahhit, Maeve Teyze'nin arazisini değerinin üçte birine almak istemiş. Teyzem reddetmiş. Sonra hayalet ortaya çıkmış. Tuhaf bir zamanlama."
+    },
+    {
+      "type": "text",
+      "text": "Telefonunu sabah 8:00'de aldım. Ona kendim dokunmayacağım: ben aileden biriyim, tarafsız değilim. Sen oku. Her mesajı, her fotoğrafı, her dakikayı."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Programı olan hayaletler mi? İnanması zor.",
+          "replies": [
+            "Aynen. Programı olan bir hayalet, planı olan bir insandır. O planı bul."
+          ]
+        },
+        {
+          "text": "Ya gerçekten hayaletse?",
+          "replies": [
+            "O zaman parmak izleri, bir ses kaydı ve bir mağaza fişi bırakmış. Hayaletler internetten alışveriş yapmaz. Okumaya devam et."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Maeve Teyze'nin telefonunda misafir grup sohbeti, notları, e-postaları, fotoğrafları ve sesli notları var. Gerisi ilerledikçe açılacak."
+    },
+    {
+      "type": "text",
+      "text": "İlk görev: Mesajlar'ı aç ve şarkının tam olarak ne zaman başladığını bul."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "context": "Telefon Mesajlar'da açılıyor. Misafir grup sohbeti, Cloudrest Guesthouse'taki gecelerle ilgili şikâyetlerle dolu.",
+      "prompt": "Misafirlerin şikâyetlerine göre şarkı her gece saat kaçta başlıyor?",
+      "accepted": [
+        "02:00",
+        "2:00",
+        "2",
+        "saat 2",
+        "gece 2",
+        "gece 02:00",
+        "sabaha karşı 2",
+        "iki",
+        "2am",
+        "2 am",
+        "2:00 am",
+        "0200",
+        "200",
+        "2 o'clock",
+        "two o'clock",
+        "2 a.m.",
+        "2:00 a.m.",
+        "two am",
+        "2 AM sharp",
+        "2 in the morning"
+      ],
+      "nearMisses": [
+        {
+          "answer": "02:21",
+          "reply": "Kelsey şikâyetini o saatte yazmış. Misafirlerin şarkının ne zaman başladığı konusunda yazdıklarını oku."
+        },
+        {
+          "answer": "gece yarısı",
+          "reply": "Ondan daha geç. Misafirlerin hepsi saatlerine bakmış."
+        }
+      ],
+      "correctReply": "Doğru: Her gece, dakikası dakikasına 02:00. Hayaletler genelde program tutmaz.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Mesajlar uygulamasına, misafir grup sohbetine bak.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "'Cloudrest misafirleri' grubunu aç ve şikâyetleri oku.",
+          "appId": "messages",
+          "itemId": "c-guests"
+        },
+        {
+          "level": 3,
+          "text": "İki misafir şarkının tam aynı saatte başladığını söylüyor. Dennis'in ve Kelsey'nin mesajlarında saat olarak yazılmış.",
+          "appId": "messages",
+          "itemId": "c-guests"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Maeve'in notları açık. Birinde hangi anahtarın kimde olduğu yazıyor. Hayaletlerin anahtara ihtiyacı yok ama çatı katı kilitli.",
+      "prompt": "Çatı katı kapağının tek anahtarı kimde?",
+      "accepted": [
+        "Dale",
+        "Dale Whitlock",
+        "Whitlock",
+        "D. Whitlock",
+        "Bay Whitlock",
+        "Kuzen Dale",
+        "Dale Kuzen",
+        "Mr. Whitlock",
+        "Mr Whitlock",
+        "Mr. Dale",
+        "cousin Dale",
+        "Whitlock Dale"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Maeve",
+          "reply": "Maeve'de ön kapı ve mutfak anahtarları var. Çatı katı satırını oku."
+        },
+        {
+          "answer": "Walt",
+          "reply": "Walt'ta bahçe kapısı anahtarı var. Çatı katı satırını oku."
+        }
+      ],
+      "correctReply": "Doğru: Dale, 'çatıyı tamir eden' kuzen. Başka kimse o çatı katını açamaz.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Notlar uygulamasını aç.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "'Ev anahtarları' başlıklı notu aç.",
+          "appId": "notes",
+          "itemId": "n1"
+        },
+        {
+          "level": 3,
+          "text": "Çatı katı kapağı satırı bir isimle ve 'çatıyı tamir ettiğinden beri' ifadesiyle bitiyor.",
+          "appId": "notes",
+          "itemId": "n1"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "context": "Sesli Notlar açık. Maeve, perili olaylar başlamadan birkaç hafta önce pansiyonun web sitesi için Walt'un şarkı söylediği bir kayıt yapmış.",
+      "prompt": "Walt'un kaydında şarkının adı ne?",
+      "accepted": [
+        "Misty Hollow",
+        "Down in the Misty Hollow",
+        "Down in Misty Hollow",
+        "Misty Hollow şarkısı",
+        "Misty Hollow Lullaby",
+        "Misty Hollow song",
+        "song Misty Hollow",
+        "The song Misty Hollow"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Cloudrest",
+          "reply": "Cloudrest pansiyonun adı. Walt'un söylediği şarkı adını dinle."
+        },
+        {
+          "answer": "Halk şarkısı",
+          "reply": "Walt şarkının adını başta kendisi söylüyor. Tekrar dinle."
+        }
+      ],
+      "correctReply": "Doğru: 'Misty Hollow'. Misafirlerin saat 2:00'de duyduğu şarkı tam olarak bu.",
+      "unlocks": {
+        "apps": [
+          "photos"
+        ],
+        "items": [
+          {
+            "id": "photos.p06",
+            "label": "Parlayan el izlerinin fotoğrafı"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Sesli Notlar'a bak.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "'Walt'un web sitesi için şarkısı' kaydını çal ve transkriptin ilk satırlarını oku.",
+          "appId": "voiceMemos",
+          "itemId": "r1"
+        },
+        {
+          "level": 3,
+          "text": "Maeve 'hazır olduğunda' dedikten hemen sonra Walt şarkının adını söylüyor.",
+          "appId": "voiceMemos",
+          "itemId": "r1"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "mediaOnly": true,
+      "context": "Galeride yeni bir fotoğraf belirdi: misafirlerin ikinci kat penceresinde gördüğü el izleri.",
+      "prompt": "El izi fotoğrafında izler hangi renkte parlıyor?",
+      "accepted": [
+        "yeşil",
+        "açık yeşil",
+        "parlak yeşil",
+        "neon yeşil",
+        "fosforlu yeşil",
+        "limon yeşili",
+        "yeşil parıltı",
+        "green",
+        "light green",
+        "bright green",
+        "neon green",
+        "lime green",
+        "glowing green",
+        "green glow"
+      ],
+      "nearMisses": [
+        {
+          "answer": "beyaz",
+          "reply": "Tonuna bak. Beyaz değil."
+        },
+        {
+          "answer": "mavi",
+          "reply": "Tepedeki çamların rengine daha yakın."
+        }
+      ],
+      "correctReply": "Doğru: yeşil. Oyuncak gibi parlayan hayalet elleri mi? Şüpheli.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Fotoğraflar'ı aç, yeni fotoğrafa bak.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "9 Kasım'da saat 02:26'da çekilen fotoğrafı aç (el izli pencere).",
+          "appId": "photos",
+          "itemId": "p06"
+        },
+        {
+          "level": 3,
+          "text": "İzler taze yaprak renginde parlıyor.",
+          "appId": "photos",
+          "itemId": "p06"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "Maeve'in e-postası açık. Gereksiz postaların arasında 'D. Whitlock' adına bir çevrimiçi mağaza sipariş onayı var.",
+      "prompt": "2 Kasım tarihli siparişte bir hoparlör ve bir powerbank dışında ne tür boya vardı?",
+      "accepted": [
+        "karanlıkta parlayan boya",
+        "fosforlu boya",
+        "parlayan boya",
+        "ışıldayan boya",
+        "floresan boya",
+        "glow boya",
+        "yeşil parlayan boya",
+        "karanlıkta parlayan",
+        "glow paint",
+        "glow in the dark paint",
+        "glow-in-the-dark paint",
+        "glowing paint",
+        "luminous paint",
+        "phosphorescent paint",
+        "fluorescent paint",
+        "glow in dark paint",
+        "green glow paint",
+        "glow paint 2 jars",
+        "glow-in-the-dark"
+      ],
+      "nearMisses": [
+        {
+          "answer": "yeşil boya",
+          "reply": "Yeşil, parıltının rengi. Peki bu ne tür bir boya?"
+        },
+        {
+          "answer": "beyaz boya",
+          "reply": "Siparişteki ürün adlarını tekrar oku."
+        }
+      ],
+      "correctReply": "Doğru: karanlıkta parlayan boya. İlk 'perili olaydan' altı gün önce Dale'in sipariş ettiği iki kavanoz.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Kelsey'nin gece videosu"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "E-posta'yı aç.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "'Sipariş #TN-58213 onaylandı' e-postasını aç.",
+          "appId": "mail",
+          "itemId": "m-order"
+        },
+        {
+          "level": 3,
+          "text": "Ürün listesine bak: bir hoparlör, bir powerbank ve özel bir boyadan iki kavanoz.",
+          "appId": "mail",
+          "itemId": "m-order"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "mediaOnly": true,
+      "context": "Kelsey'nin gece videosu artık galeride. İkinci gece misafir balkonundan çekilmiş.",
+      "prompt": "Şarkı başladığında ekrandaki zaman damgası saat kaçı gösteriyor?",
+      "accepted": [
+        "02:00",
+        "2:00",
+        "02:00:14",
+        "2:00:14",
+        "2",
+        "saat 2",
+        "gece 2",
+        "020014",
+        "0200",
+        "2am",
+        "2 am",
+        "2:00 am",
+        "2 a.m.",
+        "2:00 a.m."
+      ],
+      "nearMisses": [
+        {
+          "answer": "02:21",
+          "reply": "Kelsey mesajını o saatte göndermiş. Ses başladığında videodaki zaman damgasına bak."
+        },
+        {
+          "answer": "01:59",
+          "reply": "İzlemeye devam et. Şarkı henüz başlamadı."
+        }
+      ],
+      "correctReply": "Doğru: ekranda 02:00:14. Hayalet saniyesi saniyesine dakik.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "mail.m-hotel",
+            "label": "Grant'ten e-posta: otel rezervasyonu"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Galerideki videoyu aç.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Kelsey'nin gece videosunu (v01) oynat ve köşedeki zaman damgasını izle.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "Şarkı 02:00:14'te başlıyor. Saat ve dakika yeterli.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "Grant'ten yeni bir e-posta geldi. Geliştiricinin temsilcisi ve herkesin gözdesi şüpheli.",
+      "prompt": "Grant, 8-11 Kasım gecelerinde hangi şehirde kaldı?",
+      "accepted": [
+        "Dunmere",
+        "Dunmere şehri",
+        "Dunmere'de",
+        "Dunmere kenti",
+        "Dunmere city",
+        "In Dunmere",
+        "Dunmere (city)",
+        "the city of Dunmere"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Marrow Ridge",
+          "reply": "Pansiyon orada. Onun oteli başka bir yerdeydi."
+        },
+        {
+          "answer": "Kestrel City",
+          "reply": "E-postasına eklenmiş rezervasyon onayını oku."
+        }
+      ],
+      "correctReply": "Doğru: Dunmere, yokuş aşağı bir saatlik yol. Grant'in mazereti sağlam.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p10",
+            "label": "Çatı katındaki çatı boşluğundan çekilen fotoğraf"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "E-postayı aç.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Grant'in, yönlendirilmiş otel rezervasyonunu içeren e-postasını aç.",
+          "appId": "mail",
+          "itemId": "m-hotel"
+        },
+        {
+          "level": 3,
+          "text": "Rezervasyonda Dunmere Riverside Hotel, 8 Kasım - 11 Kasım yazıyor.",
+          "appId": "mail",
+          "itemId": "m-hotel"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "Maeve, 10 Kasım'da kilitli çatı katının üstündeki kiremit boşluğundan bir fotoğraf daha çekti.",
+      "prompt": "Çatı katına gizlenmiş hoparlörün üzerinde hangi marka yazıyor?",
+      "accepted": [
+        "ECHO",
+        "ECHO mini",
+        "echo hoparlör",
+        "ECHO mini hoparlör",
+        "echo speaker",
+        "ECHO mini speaker",
+        "the ECHO mini"
+      ],
+      "nearMisses": [
+        {
+          "answer": "JBL",
+          "reply": "Hoparlörün gövdesindeki logoyu oku."
+        },
+        {
+          "answer": "Sony",
+          "reply": "Hoparlörün gövdesindeki logoyu oku. Mağaza siparişiyle eşleşiyor."
+        }
+      ],
+      "correctReply": "Doğru: ECHO mini, Dale'in siparişindeki hoparlörün aynısı. Hayalet 39 dolarlık bir aletten şarkı söylüyor.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Fotoğraflar'ı aç.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "10 Kasım'da 14:20'de çekilen son fotoğrafı aç.",
+          "appId": "photos",
+          "itemId": "p10"
+        },
+        {
+          "level": 3,
+          "text": "Hoparlör, siyah bantla sarılı halde kirişin üzerinde duruyor. Ön yüzündeki logoda marka ve 'mini' yazıyor.",
+          "appId": "photos",
+          "itemId": "p10"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Yanlış. Telefondaki bilgilere tekrar bak.",
+    "Uymuyor. Az önce açtığın öğeyi yeniden oku.",
+    "Yanlış. İhtiyacın olan bilgi hâlâ telefonda.",
+    "Uymuyor. Telefondaki saatleri ve isimleri tekrar kontrol et."
+  ],
+  "finalePrompt": "Maeve Teyze'nin telefonundaki bütün bilgiler bu kadar. Bu bilgilere göre, hayalet olayını kim sahneledi?",
+  "phone": {
+    "ownerName": "Maeve Hollis",
+    "clock": "08:00",
+    "today": "2026-11-11",
+    "wallpaperColor": "#2E4A3F",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#7BA66B",
+        "symbol": "house.fill",
+        "caption": "Cloudrest Guesthouse",
+        "imageFile": "p01.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 11,
+        "markedDays": [
+          2,
+          9,
+          10,
+          11
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Mesajlar",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "Henüz mesaj yok",
+        "placeholderCaption": "Maeve'in mesajları",
+        "badgeCount": 2
+      },
+      {
+        "id": "photos",
+        "name": "Fotoğraflar",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "Henüz fotoğraf yok",
+        "placeholderCaption": "Telefondaki fotoğraflar",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notlar",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "Henüz not yok",
+        "placeholderCaption": "Maeve'in notları",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Sesli Notlar",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "Henüz kayıt yok",
+        "placeholderCaption": "Kayıtlar ve sesli mesajlar",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "E-posta",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "Henüz e-posta yok",
+        "placeholderCaption": "Maeve'in e-postaları",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-guests",
+      "name": "Cloudrest misafirleri",
+      "color": "#34C759",
+      "unread": true,
+      "messages": [
+        {
+          "from": "me",
+          "time": "2026-11-08T16:05",
+          "text": "Cloudrest Guesthouse'a hoş geldiniz, herkese! Akşam yemeği güveç, saat 19:00. Sessizlik saatleri 22:00'de başlıyor."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-09T02:21",
+          "text": "Kelsey: Başka uyanık olan var mı?? Dışarıda biri ŞARKI söylüyor. Tam 02:00'de başladı."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-09T02:24",
+          "text": "Dennis (Oda 2): Aynen. Yaşlı bir ses, tam 02:00. Saatime baktım."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-09T08:10",
+          "text": "Tess (Oda 3): Pencereme el izleri çıkmış. İkinci kat. Dışarıda. Parlıyorlardı."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-10T02:03",
+          "text": "Kelsey: Yine başladı. Yine 02:00. İkinci gece. Çekim yapıyorum."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-10T06:30",
+          "text": "Dennis (Oda 2): Çıkış yapıyoruz. Lütfen son gecenin ücretini iade edin."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-10T06:41",
+          "text": "Tabii ki. Çok üzgünüm. Burada neler olduğunu anlamıyorum."
+        }
+      ]
+    },
+    {
+      "id": "c-dale",
+      "name": "Kuzen Dale",
+      "color": "#C97B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-10-12T19:02",
+          "text": "Maeve, geliştirici yine aradı beni. Teklifi düşündün mü?"
+        },
+        {
+          "from": "me",
+          "time": "2026-10-12T19:10",
+          "text": "Cevabım aynı, Dale. Cloudrest satılık değil."
+        },
+        {
+          "from": "me",
+          "time": "2026-10-14T19:55",
+          "text": "Web sitesi için Walt'un şarkı söylediği bir kayıt yaptım. Dosyayı şimdi gönderiyorum."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-14T19:58",
+          "text": "Harika, teşekkürler! Misafirler bayılacak."
+        },
+        {
+          "from": "them",
+          "time": "2026-10-20T11:30",
+          "text": "Çatı tamam. Tamiri ben yaptığım için çatı katının anahtarı bende kalacak. Oraya çıkma, kirişler çürümüş."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-09T08:30",
+          "text": "Dale, misafirler gidiyor. Sesler, el izleri. Neler oluyor?"
+        },
+        {
+          "from": "them",
+          "time": "2026-11-09T08:41",
+          "text": "Eski ev, eski ruhlar. Belki satmak için bir işarettir, Maeve."
+        }
+      ]
+    },
+    {
+      "id": "c-walt",
+      "name": "Walt",
+      "color": "#A68B5B",
+      "unread": false,
+      "messages": [
+        {
+          "from": "me",
+          "time": "2026-11-09T02:30",
+          "text": "Walt, avluda şarkı söyleyen sen misin?"
+        },
+        {
+          "from": "them",
+          "time": "2026-11-09T02:31",
+          "text": "Hayır, Maeve. Kulübemde çayımı içiyorum. Sen de karşımda oturuyorsun. Ben de duyuyorum. Sesi bana benziyor, değil mi? Garip."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-10T06:00",
+          "text": "Bu sabah avluyu baştan sona aradım. Ayak izi yok. Sadece soğuk var."
+        }
+      ]
+    },
+    {
+      "id": "c-kelsey",
+      "name": "Kelsey Lane (misafir)",
+      "color": "#FF9500",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-11-09T09:15",
+          "text": "Maeve, gece videomu paylaşabilir miyim? Sana daha fazla misafir bile getirebilir, lol."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-09T09:20",
+          "text": "Lütfen yapma. İnsanlar evin lanetli olduğunu düşünür."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-10T07:10",
+          "text": "Kusura bakma! Zaten yayında. 400 bin izlenme. Herkes hayaleti görmek istiyor."
+        }
+      ]
+    },
+    {
+      "id": "c-jonah",
+      "name": "Jonah",
+      "color": "#5CC8D7",
+      "unread": true,
+      "messages": [
+        {
+          "from": "me",
+          "time": "2026-11-10T21:30",
+          "text": "Jonah, daha fazla dayanamayacağım. Yarın kasabaya gidiyorum."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-10T21:40",
+          "text": "Bana gel. Çorba yaparım. Ve Maeve Teyze, hayaletler Bluetooth kullanmaz."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-11T02:14",
+          "text": "Yine şarkı söylüyor. ŞİMDİ çıkıyorum. Tepeden aşağı yürüyorum."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-11T06:40",
+          "text": "Maeve Teyze sabah 03:00'te sırılsıklam, telefonsuz geldi evime. Telefonu pansiyondan ben alacağım."
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "p01",
+      "fileName": "IMG_6001.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-10-30T09:10",
+      "location": "Cloudrest Guesthouse",
+      "color": "#7BA66B",
+      "symbol": "house.fill",
+      "caption": "Gün ışığında Cloudrest Guesthouse",
+      "description": "Marrow Ridge yamacındaki Cloudrest Guesthouse'un kütük evi, sabah 09:10, vadide sabah sisi. İki katlı, üzerinde 'CLOUDREST GUESTHOUSE' yazan ışıklı bir tabela var."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_6002.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2026-11-07T15:30",
+      "location": "Oda 3",
+      "color": "#C9A56B",
+      "symbol": "photo.fill",
+      "caption": "Misafir odası, Oda 3",
+      "description": "Yeni misafirler için hazırlanmış Oda 3: beyaz çarşaflı bir çift kişilik yatak, meyve bahçesi teraslarına bakan bir pencere."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_6020.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2026-11-10T11:20",
+      "location": "İkinci kat sahanlığı",
+      "color": "#8E8E93",
+      "symbol": "lock.fill",
+      "caption": "Çatı katı kapağı",
+      "description": "İkinci kat sahanlığının tavanında, pirinç bir asma kilitle kapatılmış ahşap bir çatı katı kapağı."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_6012.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2026-11-09T02:12",
+      "location": "Bakıcı kulübesi",
+      "color": "#A68B5B",
+      "symbol": "person.fill",
+      "caption": "Walt kulübesinde, 02:12",
+      "description": "Yaşlı Walt Pruitt kulübesinde ahşap piposuyla gülümsüyor, önünde bir kupa çay var. Maeve bunu 9 Kasım'da 02:12'de, şarkı avluda hâlâ çalarken çekti."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_5990.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2026-10-25T14:00",
+      "location": "Pansiyon resepsiyonu",
+      "color": "#4A7BA6",
+      "symbol": "briefcase.fill",
+      "caption": "Geliştiricinin kartviziti",
+      "description": "Bir kartvizit: HIGHLAND HORIZON LAND, Grant Calloway, Satın Alma Müdürü, Dunmere."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_6013.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2026-11-09T02:26",
+      "location": "İkinci kat penceresi, Oda 3",
+      "color": "#3FB36A",
+      "symbol": "camera.fill",
+      "caption": "Penceredeki el izleri",
+      "description": "Oda 3 penceresinin dış yüzünde gece parlak yeşil parlayan sekiz el izi. 9 Kasım'da 02:26'da çekildi.",
+      "availableAfterQuestion": 3
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_5950.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2026-10-18T16:45",
+      "location": "Meyve bahçesi terasları",
+      "color": "#D4A94F",
+      "symbol": "mountain.2.fill",
+      "caption": "Hasat zamanı meyve bahçesi terasları",
+      "description": "İkindi ışığında basamaklı elma bahçeleri, aşağıdaki vadiden yükselen sis."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_5985.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2026-10-20T10:15",
+      "location": "Çatı, Cloudrest Guesthouse",
+      "color": "#B5651D",
+      "symbol": "hammer.fill",
+      "caption": "Dale çatıyı tamir ediyor",
+      "description": "Dale Whitlock bir merdivende, ikinci katın üstündeki çatı kiremitlerini değiştiriyor. Köşedeki zaman damgasında 2026-10-20 yazıyor."
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_6021.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2026-11-10T06:50",
+      "location": "Resepsiyon masası",
+      "color": "#C9A56B",
+      "symbol": "list.bullet.rectangle.fill",
+      "caption": "Misafir çıkış notları",
+      "description": "Maeve'in elle yazdığı çıkış notları: Oda 2 Dennis 10 Kasım'da ayrıldı, sebep 'geceleri şarkı sesi'. Oda 3 Tess 10 Kasım'da ayrıldı, sebep 'el izleri'. Oda 1 Kelsey kalıyor, 'çekim yapıyor'."
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_6022.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2026-11-10T14:20",
+      "location": "Çatı katının üstündeki çatı boşluğu",
+      "color": "#2E2E2E",
+      "symbol": "bolt.fill",
+      "caption": "Çatı katı kirişindeki hoparlör",
+      "description": "Kiremitlerdeki bir boşluktan: ahşap bir çatı katı kirişinin üzerinde siyah bantla sarılı küçük siyah bir hoparlör. Ön yüzündeki logoda ECHO mini yazıyor.",
+      "availableAfterQuestion": 7
+    }
+  ],
+  "videos": [
+    {
+      "id": "v01",
+      "fileName": "VID_6015.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2026-11-10T02:00",
+      "durationSec": 10,
+      "location": "Misafir balkonu, ikinci kat",
+      "caption": "Kelsey'nin gece videosu",
+      "description": "Kelsey Lane'in balkondan çektiği gece videosu. Sis, karanlık bir avlu, bir pencerede yeşil bir parıltı. Ekrandaki zaman damgası 02:00:09'dan 02:00:19'a ilerliyor. Bir erkeğin şarkısı 02:00:14'te başlıyor.",
+      "availableAfterQuestion": 5
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Ev anahtarları",
+      "modifiedAt": "2026-10-20T11:45",
+      "body": "Ön kapı – Maeve\nMutfak ve kiler – Maeve, Walt\nKapı – Walt\nÇatı katı kapağı (asma kilit) – Dale, çatıyı tamir ettiği için\nYedek anahtar yok."
+    },
+    {
+      "id": "n2",
+      "title": "Alışveriş listesi",
+      "modifiedAt": "2026-11-06T08:00",
+      "body": "Un, 20 lb\nKahve çekirdeği\nPropan tüpü\nOda 3 için temiz çarşaflar"
+    },
+    {
+      "id": "n3",
+      "title": "Teklif",
+      "modifiedAt": "2026-10-28T21:00",
+      "body": "Grant'in teklifi: arazi ve ev için 210.000 $. Arazinin değeri yaklaşık 650.000 $.\nDale ısrar edip duruyor. Bu evi babam yaptı. SATMIYORUM."
+    },
+    {
+      "id": "n4",
+      "title": "Sessizlik kuralları",
+      "modifiedAt": "2026-09-02T09:00",
+      "body": "Sessiz saatler 22:00-07:00.\nKahvaltı 07:30'da.\nBotlar kapıda çıkarılır."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m-order",
+      "from": "TechNest Shop",
+      "address": "orders@technest.example",
+      "to": "Cloudrest Guesthouse (Maeve Hollis)",
+      "subject": "#TN-58213 numaralı sipariş onaylandı",
+      "time": "2026-11-02T21:40",
+      "unread": false,
+      "body": "Siparişiniz için teşekkürler!\nAlıcı: D. Whitlock, c/o Cloudrest Guesthouse, Marrow Ridge\nÜrünler:\n1 x ECHO mini Bluetooth hoparlör (siyah), $39\n1 x Powerbank 20.000 mAh, $22\n2 x Karanlıkta parlayan boya, yeşil, 250 ml, tanesi $18\nToplam: $97\nTeslimat: 5 Kasım 2026\nBu onay, pansiyona kayıtlı mağaza hesabına gönderilmiştir.",
+      "attachments": [
+        {
+          "name": "invoice-TN-58213.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m-offer",
+      "from": "Grant Calloway",
+      "address": "grant@highlandhorizon.example",
+      "to": "Maeve Hollis",
+      "subject": "Cloudrest arazisi için son teklif",
+      "time": "2026-10-28T09:00",
+      "unread": false,
+      "body": "Sayın Bayan Hollis,\nHighland Horizon Land, arazi ve ev için $210,000 teklif etmektedir. Teklif Kasım ayı sonuna kadar geçerlidir.\nOrtak mal sahibiniz Bay Dale Whitlock bu plana çok destek vermiştir.\nSaygılarımla,\nGrant Calloway",
+      "attachments": []
+    },
+    {
+      "id": "m-hotel",
+      "from": "Grant Calloway",
+      "address": "grant@highlandhorizon.example",
+      "to": "Maeve Hollis",
+      "subject": "İlt: Rezervasyon – Bu hafta Marrow Ridge'de olmayacağım",
+      "time": "2026-11-06T17:30",
+      "unread": false,
+      "availableAfterQuestion": 6,
+      "body": "Bayan Hollis,\nAy sonundan önce gelemem. Bütün hafta Dunmere'de bir konferanstayım. Rezervasyon ekte.\n\n--- İletilen ---\nDunmere Riverside Hotel, Dunmere\nMisafir: Grant Calloway\nGiriş 8 Kasım 2026, çıkış 11 Kasım 2026 (3 gece)\nOnay numarası LC-77412",
+      "attachments": [
+        {
+          "name": "booking-LC-77412.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m-review",
+      "from": "StayHub",
+      "address": "reviews@stayhub.example",
+      "to": "Cloudrest Guesthouse",
+      "subject": "Yeni 1 yıldızlı yorum",
+      "time": "2026-11-10T08:00",
+      "unread": false,
+      "body": "Bir misafir 1 yıldızlı yorum bıraktı: 'Manzara güzel ama gece 2'de bir hayalet şarkı söylüyor. Bir daha asla.'\nYoruma ev sahibi panelinizden yanıt verebilirsiniz.",
+      "attachments": []
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r1",
+      "kind": "memo",
+      "title": "Walt'ın web sitesi için şarkısı",
+      "recordedAt": "2026-10-14T19:40",
+      "durationSec": 26,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.5,
+          "speaker": "Maeve",
+          "text": "Web sitesi için kayıt, Walt. Hazır olduğunda başlayabilirsin."
+        },
+        {
+          "t": 3.5,
+          "speaker": "Walt",
+          "text": "Merhaba, Cloudrest misafirleri. Ben Walt Pruitt."
+        },
+        {
+          "t": 7.0,
+          "speaker": "Walt",
+          "text": "Size dağlardan eski bir şarkı söyleyeceğim. Adı 'Misty Hollow'."
+        },
+        {
+          "t": 12.5,
+          "speaker": "Walt",
+          "text": "[Walt şarkı söylüyor] Misty hollow... tepelerde sis, misty hollow..."
+        },
+        {
+          "t": 21.0,
+          "speaker": "Maeve",
+          "text": "Harika, Walt. Teşekkürler."
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "kind": "memo",
+      "title": "Maeve: Uyuyamıyorum",
+      "recordedAt": "2026-11-10T03:12",
+      "durationSec": 22,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Maeve",
+          "text": "Üçüncü gece. Sesi tıpkı Walt'a benziyor."
+        },
+        {
+          "t": 5.0,
+          "speaker": "Maeve",
+          "text": "Ama Walt dün gece kulübesinde yanımda oturdu. Ağzından tek kelime çıkmadı."
+        },
+        {
+          "t": 10.5,
+          "speaker": "Maeve",
+          "text": "Hayaletlere inanmam. Ama biri beni bu evden çıkarmak istiyor."
+        },
+        {
+          "t": 16.0,
+          "speaker": "Maeve",
+          "text": "Çatı katı kilitli. Yarın çatıya bakacağım."
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "title": "Sesli mesaj: Dale",
+      "caller": "Kuzen Dale",
+      "recordedAt": "2026-11-10T21:15",
+      "durationSec": 14,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.5,
+          "speaker": "Dale",
+          "text": "Maeve, ben Dale. Üç gece oldu, misafirler gitti."
+        },
+        {
+          "t": 5.0,
+          "speaker": "Dale",
+          "text": "Sat artık Maeve. Grant'in teklifi uzun sürmez."
+        },
+        {
+          "t": 8.8,
+          "speaker": "Dale",
+          "text": "Sağlığını düşün. Ev, uykuna değmez."
+        }
+      ]
+    }
+  ],
+  "suspects": [
+    {
+      "id": "grant",
+      "name": "Grant Calloway",
+      "role": "Müteahhidin temsilcisi",
+      "color": "#4A7BA6",
+      "symbol": "briefcase.fill",
+      "imageFile": "s-grant.jpg"
+    },
+    {
+      "id": "walt",
+      "name": "Walt Pruitt",
+      "role": "Yaşlı bakıcı",
+      "color": "#A68B5B",
+      "symbol": "mountain.2.fill",
+      "imageFile": "s-walt.jpg"
+    },
+    {
+      "id": "dale",
+      "name": "Dale Whitlock",
+      "role": "Maeve'in kuzeni ve ortak mal sahibi",
+      "color": "#B5651D",
+      "symbol": "hammer.fill",
+      "imageFile": "s-dale.jpg"
+    },
+    {
+      "id": "kelsey",
+      "name": "Kelsey Lane",
+      "role": "Seyahat blog yazarı, misafir",
+      "color": "#FF9500",
+      "symbol": "camera.fill",
+      "imageFile": "s-kelsey.jpg"
+    }
+  ],
+  "culpritId": "dale",
+  "ending": {
+    "truth": [
+      "Hayalet her gece saat 2:00'de şarkı söylüyordu ve Kelsey'nin videosunda ekranda 02:00:14 yazıyor. Bu bir ruhun programı değil: hoparlördeki bir zamanlayıcı.",
+      "Çatı katının tek anahtarı Dale'de ve Maeve'in çatı boşluğu fotoğrafında hoparlör kirişin üzerinde duruyor. Bu bir ECHO mini; D. Whitlock adına verilen 2 Kasım siparişindeki modelin aynısı ve 5 Kasım'da pansiyona teslim edilmiş.",
+      "Aynı siparişte iki kavanoz karanlıkta parlayan boya da vardı. 3 numaralı oda penceresindeki parlayan yeşil el izlerini bir hayalet değil, biri elle boyadı.",
+      "Walt'ın sesi gerçekti ama saat 2:12'de şarkı söylemiyordu; kulübesinde Maeve'le birlikteydi. Kayıt, Maeve'in Dale'e kendi eliyle gönderdiği 14 Ekim tarihli web sitesi kaydından geliyordu.",
+      "Grant'in her türlü sebebi vardı ama 8-11 Kasım arasında Dunmere'deki Riverside Hotel'deydi. Kelsey yalnızca kendisine verileni filme aldı. Müteahhit, Maeve satarsa Dale'e gizlice $48,000 komisyon sözü vermişti.",
+      "Dale polis karakolunda itiraf etti. Maeve Cloudrest'e geri dönüyor, Walt avluda gün ışığında 'Misty Hollow'u söylüyor ve misafirler hayaletsiz bir hayalet evi görmeye geri geliyor."
+    ],
+    "wrongVerdictNote": "Yanlış kişi. Maeve'in Ev anahtarları notunda çatı katı anahtarının kimde olduğunu 2 Kasım tarihli mağaza siparişindeki isimle karşılaştır ve çatı katı fotoğrafındaki hoparlörün logosuna bak."
+  }
+}

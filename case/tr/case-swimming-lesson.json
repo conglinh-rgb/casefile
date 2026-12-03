@@ -1,0 +1,2063 @@
+{
+  "id": "swimming-lesson",
+  "title": "Yüzme Dersi",
+  "language": "tr",
+  "voices": {
+    "Kasiyer Joan": {
+      "gender": "female"
+    },
+    "Claire Dawson": {
+      "gender": "female"
+    },
+    "Derek Holt": {
+      "gender": "male"
+    },
+    "Marcus Reed": {
+      "gender": "male"
+    },
+    "Bayan Tate": {
+      "gender": "female"
+    },
+    "Tessa Lang": {
+      "gender": "female"
+    }
+  },
+  "narrator": {
+    "name": "Hannah Brooks",
+    "role": "Yüzme kursundaki bir veli",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "news",
+      "channel": "Willow Creek Son Dakika",
+      "headline": "Willow Creek havuzunda çocuk kaydı, veliler öğretmenin uzaklaştırılmasını istiyor",
+      "videoFile": "intro_news.mp4",
+      "posterFile": "intro_news_poster.jpg",
+      "durationSec": 17,
+      "lines": [
+        {
+          "t": 1.0,
+          "text": "13 Haziran sabahı, genç bir öğrenci Willow Creek yüzme havuzunun basamaklarında kaydı."
+        },
+        {
+          "t": 6.6,
+          "text": "Birçok veli, sınıftan sorumlu öğretmeni suçladı."
+        },
+        {
+          "t": 9.7,
+          "text": "Havuz yönetimi, yoklama defterinin kurallara uygun olduğunu söyledi."
+        },
+        {
+          "t": 13.3,
+          "text": "Öğretmen dersleri bıraktı ve hiçbir açıklama yapmadı."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Bu haber 16 Haziran akşamı yayınlandı. Defalarca izledim ve hâlâ mantığa uymayan bir şey görüyorum."
+    },
+    {
+      "type": "text",
+      "text": "Lütfen şu anda adımı sormayın. Elimde, öğretmenin sınıfının fotoğraflarını çekmek için kullandığı eski telefon var."
+    },
+    {
+      "type": "text",
+      "text": "Temizlikçi Bayan Tate telefonu öğretmenin dolabından aldı ve 18 Haziran öğleden sonra bana verdi."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Bayan Tate telefonu neden size verdi?",
+          "replies": [
+            "Çocuğum öğretmenin sınıfında. Bayan Tate, kalabalığa uymadığımı bilir."
+          ]
+        },
+        {
+          "text": "Devam edin.",
+          "replies": [
+            "Çocuğum öğretmenin sınıfında, bu yüzden Bayan Tate telefonu bana emanet etti."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Ben Hannah Brooks, öğretmenin yüzme kursundaki velilerden biriyim."
+    },
+    {
+      "type": "text",
+      "text": "Habere göre yoklama defteri kurallara uygunmuş. Ama öğretmen her dersin başında sınıfın fotoğrafını çekerdi, hem de tam olarak bu telefonla."
+    },
+    {
+      "type": "text",
+      "text": "Willow Creek polisine bildirdim. Not aldılar ama bu telefonu kimse okumadı."
+    },
+    {
+      "type": "text",
+      "text": "Görüşüm çok zayıf, telefondaki küçük yazıları okuyamıyorum. Havuzun dışından birinin, sorduğum her soruyu yanıtlayarak bunları benim için okumasına ihtiyacım var."
+    },
+    {
+      "type": "text",
+      "text": "Gerçeğe ihtiyacım var, teselliye değil. Yanılıyorsam söyleyin."
+    },
+    {
+      "type": "text",
+      "text": "Kırmızı şamandıra... Öğretmen çocuklara onu alt basamakta bırakmalarını söylemişti. Dün havuzun yanından geçtim, hâlâ oradaydı."
+    },
+    {
+      "type": "text",
+      "text": "İlk görev küçük: Fotoğraflar uygulamasını açın ve havuzdaki ders programı panosunun fotoğrafına bakın."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "Telefonda Fotoğraflar uygulaması açık. Havuzdaki ders programı panosunun fotoğrafı telefondaki en net fotoğraf.",
+      "prompt": "Program panosuna göre Cumartesi sabahı dersi saat kaçta başlıyor?",
+      "accepted": [
+        "7:30",
+        "07:30",
+        "0730",
+        "7.30",
+        "7:30 am",
+        "7:30am",
+        "yedi buçuk",
+        "sabah 7:30",
+        "half past seven",
+        "seven thirty"
+      ],
+      "nearMisses": [
+        {
+          "answer": "17:00",
+          "reply": "Bu hafta içi ders saati. Cumartesi satırını bulun."
+        },
+        {
+          "answer": "17:00",
+          "reply": "Bu hafta içi ders saati. Cumartesi satırını bulun."
+        },
+        {
+          "answer": "7:35",
+          "reply": "Yaklaştınız. Panodaki dakikaları tekrar okuyun."
+        }
+      ],
+      "correctReply": "Doğru, program panosuna göre Cumartesi sabahı dersi 7:30'da başlıyor. Bu saat, sınıfta kaç öğrenci olduğunu söylemiyor.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Fotoğraflar uygulamasına, ders programı panosunun fotoğrafına bakın.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Program panosu fotoğrafını açın ve Cumartesi satırını bulun.",
+          "appId": "photos",
+          "itemId": "p01"
+        },
+        {
+          "level": 3,
+          "text": "Cumartesi satırı, diğer satırlardan farklı bir arka planla vurgulanmış.",
+          "appId": "photos",
+          "itemId": "p01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Cumartesi sabahı ders başlangıç saatini bulduk. Claire'in notunda havuzun sınıf mevcudu kuralından söz ediliyor.",
+      "prompt": "Kurala göre bir sınıftaki azami öğrenci sayısı nedir?",
+      "accepted": [
+        "12",
+        "12 öğrenci",
+        "on iki",
+        "on iki öğrenci",
+        "12 çocuk",
+        "12 students",
+        "twelve",
+        "twelve students",
+        "12 kids"
+      ],
+      "nearMisses": [
+        {
+          "answer": "17",
+          "reply": "Bu başka bir seanstaki öğrenci sayısı. Kuraldaki sayıyı bulun."
+        },
+        {
+          "answer": "18",
+          "reply": "Bu, sınıf fotoğrafındaki öğrenci sayısı. Kuraldaki sayıyı bulun."
+        }
+      ],
+      "correctReply": "Doğru, kurala göre her sınıfta en fazla 12 öğrenci olabilir. Bu sayı, 13 Haziran'da kaç öğrenci olduğunu söylemiyor.",
+      "unlocks": {
+        "apps": [
+          "calendar"
+        ],
+        "items": [
+          {
+            "id": "photos.p03",
+            "label": "Yüzme kursu fotoğrafı"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Havuzun kurallarıyla ilgili notları okuyun.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "Sınıf mevcudu kuralı notunu açın.",
+          "appId": "notes",
+          "itemId": "n2"
+        },
+        {
+          "level": 3,
+          "text": "Sayı, kural notunun ilk satırında.",
+          "appId": "notes",
+          "itemId": "n2"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "mediaOnly": true,
+      "context": "Bir sınıf için azami sayıyı bulduk. 13 Haziran sabahındaki yüzme kursu fotoğrafı Fotoğraflar uygulamasında yeni belirdi.",
+      "prompt": "Bu sınıf fotoğrafında kaç öğrenci bone takıyor?",
+      "accepted": [
+        "18",
+        "18 öğrenci",
+        "on sekiz",
+        "on sekiz öğrenci",
+        "18 students",
+        "eighteen",
+        "eighteen students"
+      ],
+      "nearMisses": [
+        {
+          "answer": "12",
+          "reply": "Bu, kurala göre azami sayı. Fotoğraftaki öğrencileri sayın."
+        },
+        {
+          "answer": "17",
+          "reply": "Fotoğrafta sıra sıra tekrar sayın."
+        }
+      ],
+      "correctReply": "Doğru, sınıf fotoğrafında 18 öğrenci bone takıyor. Bu sayı, fazla biletleri kimin sattığını söylemiyor.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Fotoğraflar uygulamasına, 13 Haziran sabahındaki yüzme kursu fotoğrafına bakın.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Yüzme kursu fotoğrafını açın ve öğrencileri sıra sıra sayın.",
+          "appId": "photos",
+          "itemId": "p03"
+        },
+        {
+          "level": 3,
+          "text": "Fotoğrafta üç sıra öğrenci var. Üç sırayı da sayın.",
+          "appId": "photos",
+          "itemId": "p03"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "Sınıf fotoğrafındaki öğrencileri saydık. Sınıf mevcudu kuralı önceki soruda vardı.",
+      "prompt": "Kuralın koyduğu sınırın kaç öğrenci üzerinde?",
+      "accepted": [
+        "6",
+        "6 öğrenci",
+        "altı",
+        "altı öğrenci",
+        "6 çocuk",
+        "6 students",
+        "six",
+        "six students",
+        "6 kids"
+      ],
+      "nearMisses": [
+        {
+          "answer": "18",
+          "reply": "Bu fotoğraftaki öğrenci sayısı. Ondan azami sayıyı çıkarın."
+        },
+        {
+          "answer": "12",
+          "reply": "Bu azami sayı. Fotoğraftaki sayıdan bunu çıkarın."
+        }
+      ],
+      "correctReply": "Doğru, sınırı aşan öğrenci sayısı 6. Bu fazlalık, fazla öğrencilerden parayı kimin aldığını söylemiyor.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Sınıf fotoğrafındaki öğrenci sayısını kural notuyla karşılaştırın.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Sınıf fotoğrafında 18 öğrenci var. Kural notu azami sayıyı veriyor.",
+          "appId": "photos",
+          "itemId": "p03"
+        },
+        {
+          "level": 3,
+          "text": "18'den 12'yi çıkarın.",
+          "appId": "photos",
+          "itemId": "p03"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "Fazla öğrenci sayısını bulduk. Banka dökümünde veli Derek Holt'tan gelen kurs ücreti görünüyor.",
+      "prompt": "Derek Holt, Claire'e ne kadar kurs ücreti havale etti?",
+      "accepted": [
+        "240",
+        "$240",
+        "240 dolar",
+        "iki yüz kırk",
+        "iki yüz kırk dolar",
+        "240 dollars",
+        "two hundred forty",
+        "two hundred and forty",
+        "two hundred forty dollars"
+      ],
+      "nearMisses": [
+        {
+          "answer": "200",
+          "reply": "Bu öğleden sonra dersinin ücreti. 1 Haziran'daki havaleyi tekrar okuyun."
+        }
+      ],
+      "correctReply": "Doğru, Derek Holt $240 kurs ücreti havale etti. Bu tutar, yoklama defterini kimin değiştirdiğini söylemiyor.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Banka dökümüne bakın ve Derek Holt'tan gelen yatırımları arayın.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "Kurs ücreti ödemesi 1 Haziran işleminde.",
+          "appId": "bank",
+          "itemId": "t-derek"
+        },
+        {
+          "level": 3,
+          "text": "1 Haziran'daki yatırım 2 rakamıyla başlıyor.",
+          "appId": "bank",
+          "itemId": "t-derek"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "Derek Holt'un kurs ücreti ödemesini bulduk. Havuz şirketinin e-postası, Claire'in geçen haftaki derse dair şikâyetine yanıt veriyor.",
+      "prompt": "Şirketin e-postasına göre 6 Haziran dersinde kaç öğrenci vardı?",
+      "accepted": [
+        "17",
+        "17 öğrenci",
+        "on yedi",
+        "on yedi öğrenci",
+        "17 çocuk",
+        "17 students",
+        "seventeen",
+        "seventeen students",
+        "17 kids"
+      ],
+      "nearMisses": [
+        {
+          "answer": "18",
+          "reply": "Bu 13 Haziran'daki öğrenci sayısı. 6 Haziran'la ilgili e-postadaki sayıyı bulun."
+        },
+        {
+          "answer": "12",
+          "reply": "Bu, kurala göre azami sayı. E-postadaki sayıyı bulun."
+        }
+      ],
+      "correctReply": "Doğru, şirketin e-postasına göre 6 Haziran dersinde 17 öğrenci vardı. Bu sayı, yoklama defterini kimin değiştirdiğini söylemiyor.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Mail'deki havuz şirketinin e-postasını okuyun.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Claire'in şikâyetine yanıt veren e-postayı açın.",
+          "appId": "mail",
+          "itemId": "m2"
+        },
+        {
+          "level": 3,
+          "text": "Sayı, 6 Haziran dersiyle ilgili cümlede.",
+          "appId": "mail",
+          "itemId": "m2"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "Anladık: 6 Haziran dersi de kalabalıktı. Dosyalar uygulaması açık ve parolası telefonda zaten bulunan iki parçadan oluşuyor.",
+      "prompt": "13 Haziran sabah bilet defterindeki son bilet kaç numara?",
+      "accepted": [
+        "T-118",
+        "T118",
+        "t 118",
+        "bilet T-118",
+        "bilet 118",
+        "118",
+        "ticket T-118",
+        "ticket 118"
+      ],
+      "nearMisses": [
+        {
+          "answer": "T-101",
+          "reply": "Bu sabahın ilk bileti. Son bileti bulun."
+        },
+        {
+          "answer": "T-112",
+          "reply": "Bu on ikinci bilet. Bilet defteri devam ediyor."
+        }
+      ],
+      "correctReply": "Doğru, bilet defterinin son bileti T-118 numaralı. Bu bilet numarası, defterin kime ait olduğunu söylemiyor.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p12",
+            "label": "Ofis masası fotoğrafı"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Dosyalar uygulamasını açın. Parola, grup mesajındaki dolap numarası ile Takvim'deki doğum gününden oluşuyor.",
+          "appId": "files"
+        },
+        {
+          "level": 2,
+          "text": "Dosyalar uygulamasında 13 Haziran sabah bilet defterini açın.",
+          "appId": "files",
+          "itemId": "d1"
+        },
+        {
+          "level": 3,
+          "text": "Bilet defterinin son satırında T-1 ile başlayan bir bilet numarası var.",
+          "appId": "files",
+          "itemId": "d1"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "Sabahın son bilet numarasına ulaştın. Ofis masası fotoğrafı Fotoğraflar uygulamasında belirdi.",
+      "prompt": "Fotoğrafta bilet defterinin yanında beyaz çizgili bir şapka duruyor. Şapkanın rengi nedir?",
+      "accepted": [
+        "sarı",
+        "sarı şapka",
+        "sarı baret",
+        "sarı kasket",
+        "sarı renk",
+        "beyaz çizgili sarı şapka",
+        "yellow",
+        "yellow cap",
+        "yellow hard hat",
+        "yellow hat",
+        "the color yellow",
+        "yellow cap with white stripes"
+      ],
+      "nearMisses": [
+        {
+          "answer": "kırmızı",
+          "reply": "Kırmızı, havuzdaki şamandıranın rengi. Bilet defterinin yanındaki şapkaya bak."
+        },
+        {
+          "answer": "beyaz",
+          "reply": "Şapkadaki çizgiler beyaz. Soru, şapkanın tamamının rengini soruyor."
+        }
+      ],
+      "correctReply": "Doğru, bilet defterinin yanındaki şapka sarı. Bu şapka rengi, 13 Haziran sabahı onu kimin taktığını göstermiyor.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-tate",
+            "label": "Bayan Tate'in mesajları"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Fotoğraflar uygulamasına, ofis masası fotoğrafına bak.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Ofis masası fotoğrafını aç ve bilet defterini bul.",
+          "appId": "photos",
+          "itemId": "p12"
+        },
+        {
+          "level": 3,
+          "text": "Aradığın şapka, bilet defterinin hemen solunda.",
+          "appId": "photos",
+          "itemId": "p12"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "mediaOnly": true,
+      "context": "Bilet defterinin yanındaki şapkanın rengini buldun. Bayan Tate'in konuşması, ekli bir fotoğrafla birlikte belirdi.",
+      "prompt": "Bayan Tate'in gönderdiği fotoğraftaki saat kaçı gösteriyor?",
+      "accepted": [
+        "7:40",
+        "07:40",
+        "0740",
+        "7.40",
+        "7:40 am",
+        "7:40am",
+        "yediyi kırk geçe",
+        "sekize yirmi var",
+        "seven forty",
+        "twenty to eight"
+      ],
+      "nearMisses": [
+        {
+          "answer": "7:44",
+          "reply": "Bu, mesajın gönderildiği saat. Fotoğraftaki saate bak."
+        },
+        {
+          "answer": "7:30",
+          "reply": "Bu, dersin başlama saati. Bayan Tate'in gönderdiği fotoğraftaki saate bak."
+        }
+      ],
+      "correctReply": "Doğru, Bayan Tate'in gönderdiği fotoğraftaki saat 7:40'ı gösteriyor. Bu saat, ofise kimin girdiğini göstermiyor.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Ofis kapısı videosu"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Mesajlar'da Bayan Tate'in konuşmasını oku.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Bayan Tate'in konuşmasındaki ekli fotoğrafı aç.",
+          "appId": "messages",
+          "itemId": "c-tate"
+        },
+        {
+          "level": 3,
+          "text": "Yelkovan tam 8'i gösteriyor, akrep 8'e yakın.",
+          "appId": "messages",
+          "itemId": "c-tate"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "mediaOnly": true,
+      "context": "Ana kapıdaki saatin zamanını buldun. Ofis kapısı videosu Fotoğraflar uygulamasında belirdi.",
+      "prompt": "Videoda ilk kişi hangi zaman damgasında görünüyor?",
+      "accepted": [
+        "8:17",
+        "08:17",
+        "0817",
+        "8.17",
+        "8:17:00",
+        "08:17:00",
+        "8:17 am",
+        "8:17am",
+        "eight seventeen"
+      ],
+      "nearMisses": [
+        {
+          "answer": "8:16",
+          "reply": "Bu, kaydın başladığı dakika. Biri kadraja girene kadar izlemeye devam et."
+        },
+        {
+          "answer": "8:40",
+          "reply": "Bu, ilan panosuna asılı yoklama defterindeki saat. Videodaki zaman damgasına bak."
+        }
+      ],
+      "correctReply": "Doğru, ilk kişi 8:17 zaman damgasında görünüyor. Bu saat, o kişinin kim olduğunu göstermiyor.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "voiceMemos.r5",
+            "label": "Yeni sesli mesaj"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Fotoğraflar uygulamasında ofis kapısı videosuna bak.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Ofis kapısı videosunu aç ve klibin sonuna kadar izle.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "Kişi, klibin beşinci saniyesinden sonra görünüyor.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "Kişinin videoda göründüğü zamanı buldun. Sesli Notlar'da yeni bir sesli mesaj belirdi.",
+      "prompt": "Yeni sesli mesajda biletlerin kasa dışında satıldığı bir yerden söz ediliyor. Neresi?",
+      "accepted": [
+        "yan kapı",
+        "havuzun yan kapısı",
+        "havuz yan kapısı",
+        "side gate",
+        "at the side gate",
+        "pool side gate"
+      ],
+      "nearMisses": [
+        {
+          "answer": "ana kapı",
+          "reply": "Biletler genellikle ana kapıda satılır. Sesli mesajda biletlerin nerede satıldığını söyleyen cümleyi tekrar dinle."
+        }
+      ],
+      "correctReply": "Doğru, sesli mesajda biletlerin kasa dışında satıldığı yer olarak yan kapı geçiyor. Bu yer, bilet defteri kodunun kime ait olduğunu göstermiyor.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p15",
+            "label": "Personel panosu fotoğrafı"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Sesli Notlar'daki yeni sesli mesajı dinle.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Kasiyer Joan'ın sesli mesajını aç.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        },
+        {
+          "level": 3,
+          "text": "Bilet satılan yer, sesli mesajın üçüncü cümlesinde söyleniyor.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "context": "Biletlerin kasa dışında satıldığı yeri buldun. Personel panosu fotoğrafı Fotoğraflar uygulamasında belirdi.",
+      "prompt": "Personel panosunda MG-01 kodu kimin adının yanında yazıyor?",
+      "accepted": [
+        "Gordon Hale",
+        "Gordon",
+        "Hale",
+        "Bay Hale",
+        "Bay Gordon Hale",
+        "Mr. Hale",
+        "Mr Hale",
+        "Mr. Gordon Hale"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Marcus Reed",
+          "reply": "Orası LG-03 kodunun satırı. MG-01 kodunun satırını bul."
+        },
+        {
+          "answer": "Claire Dawson",
+          "reply": "Orası CO-02 kodunun satırı. MG-01 kodunun satırını bul."
+        }
+      ],
+      "correctReply": "Doğru, personel panosunda MG-01 kodu Gordon Hale adının yanında yazıyor. Bu isim, telefondaki olgular zincirini tamamlıyor.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Fotoğraflar uygulamasına, personel panosu fotoğrafına bak.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Personel panosu fotoğrafını aç ve MG-01 kodunun satırını bul.",
+          "appId": "photos",
+          "itemId": "p15"
+        },
+        {
+          "level": 3,
+          "text": "MG-01 kodunun satırı panonun üçüncü sırasında.",
+          "appId": "photos",
+          "itemId": "p15"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Doğru değil. Telefondaki olguları gözden geçir.",
+    "Uyuşmuyor. Az önce açtığın öğeyi yeniden okumayı dene.",
+    "Doğru değil. İhtiyacın olan bilgi hâlâ telefonda.",
+    "Uyuşmuyor. Telefondaki saatlere ve sayılara tekrar bak."
+  ],
+  "finalePrompt": "Telefonda yeterince olgu var. Bu olgulara göre yoklama defterini kim değiştirdi?",
+  "phone": {
+    "ownerName": "Claire Dawson",
+    "clock": "08:15",
+    "today": "2026-06-20",
+    "wallpaperColor": "#2E6E9E",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#4FA8DC",
+        "symbol": "figure.pool.swim",
+        "caption": "Sabahki havuz",
+        "imageFile": "p02.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 6,
+        "markedDays": [
+          6,
+          13,
+          14,
+          15
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Mesajlar",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "Henüz mesaj yok",
+        "placeholderCaption": "Claire'in mesajları",
+        "badgeCount": 2
+      },
+      {
+        "id": "photos",
+        "name": "Fotoğraflar",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "Henüz fotoğraf yok",
+        "placeholderCaption": "Telefondaki fotoğraflar",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notlar",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "Henüz not yok",
+        "placeholderCaption": "Claire'in notları",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Sesli Notlar",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "Henüz kayıt yok",
+        "placeholderCaption": "Kayıtlar ve sesli mesajlar",
+        "badgeCount": 0
+      },
+      {
+        "id": "bank",
+        "name": "Banka",
+        "symbol": "building.columns.fill",
+        "color": "#007AFF",
+        "unlockedAtStart": false,
+        "emptyMessage": "Henüz işlem yok",
+        "placeholderCaption": "Claire'in hesap özeti",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "Mail",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "Henüz e-posta yok",
+        "placeholderCaption": "Claire'in e-postaları",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "Takvim",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": false,
+        "emptyMessage": "Henüz etkinlik yok",
+        "placeholderCaption": "Claire'in takvimi",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "Dosyalar",
+        "symbol": "folder.fill",
+        "color": "#8E8E93",
+        "unlockedAtStart": false,
+        "emptyMessage": "Henüz dosya yok",
+        "placeholderCaption": "Parolayla korunan dosyalar",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-derek",
+      "name": "Derek Holt",
+      "color": "#C95A5A",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-06-01T09:10",
+          "text": "Koç Claire, küçük Finn'in kurs ücretini havale ettim. Size ulaştı mı?"
+        },
+        {
+          "from": "me",
+          "time": "2026-06-01T09:18",
+          "text": "Evet, ulaştı. Küçük Finn cumartesi sabahı sınıfında."
+        },
+        {
+          "from": "them",
+          "time": "2026-06-13T08:30",
+          "text": "Bu sabah küçük Finn merdivenlerde ağladı. Çok endişeliyim hocam."
+        },
+        {
+          "from": "me",
+          "time": "2026-06-13T08:42",
+          "text": "Çocuk iyi. Dersi yeniden gözden geçiriyorum."
+        }
+      ]
+    },
+    {
+      "id": "c-gordon",
+      "name": "Gordon Hale",
+      "color": "#5A7BC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-06-08T10:00",
+          "text": "Bu hafta ders programı biraz yoğun. Sen her zamanki gibi ders ver yeter."
+        },
+        {
+          "from": "me",
+          "time": "2026-06-10T19:20",
+          "text": "Bay Hale, cumartesi sabahı sınıfı çok kalabalık. Her sınıf için bir sınır var."
+        },
+        {
+          "from": "them",
+          "time": "2026-06-10T19:35",
+          "text": "Sen sadece ders ver. Biletleri ben hallederim."
+        },
+        {
+          "from": "me",
+          "time": "2026-06-10T19:41",
+          "text": "Şirkete zaten e-posta gönderdim."
+        }
+      ]
+    },
+    {
+      "id": "c-tessa",
+      "name": "Tessa Lang",
+      "color": "#B45AC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-06-11T20:14",
+          "text": "Claire, cumartesi sabahı öbür havuzda ders veriyorum. Senin sınıfına yardıma gelemem."
+        },
+        {
+          "from": "me",
+          "time": "2026-06-11T20:20",
+          "text": "Tamam. Sen orada ders ver. Kendi sınıfımı ben idare ederim."
+        },
+        {
+          "from": "them",
+          "time": "2026-06-14T09:00",
+          "text": "Cumartesi sabahını duydum. Kendine iyi bak."
+        }
+      ]
+    },
+    {
+      "id": "c-marcus",
+      "name": "Marcus Reed",
+      "color": "#5AC9B4",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-06-12T18:00",
+          "text": "Claire, yarın sabah cankurtaran nöbetindeyim."
+        },
+        {
+          "from": "me",
+          "time": "2026-06-12T18:06",
+          "text": "Tamam. Şamandırayı en alt basamakta bırakmayı unutma."
+        },
+        {
+          "from": "them",
+          "time": "2026-06-13T09:20",
+          "text": "Nöbetim bitti Claire. Bu sabah bütün ders boyunca cankurtaran sandalyesindeydim."
+        }
+      ]
+    },
+    {
+      "id": "c-parents",
+      "name": "Yüzme kursu veli grubu",
+      "color": "#C9A65A",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-06-12T20:00",
+          "text": "Hannah: Yarın ders erken, çocuklar bone getirmeyi unutmasın."
+        },
+        {
+          "from": "them",
+          "time": "2026-06-14T20:30",
+          "text": "Laura: Cumartesi sabahı sınıf çok kalabalıktı. Hoca başa çıkamıyor."
+        },
+        {
+          "from": "them",
+          "time": "2026-06-14T20:36",
+          "text": "Doug: Bence hoca özensizdi. Çocuğum bütün ders boyunca ağladı."
+        },
+        {
+          "from": "them",
+          "time": "2026-06-14T20:45",
+          "text": "Hannah: Herkes sakin olsun. Ne olduğu belli değil."
+        }
+      ]
+    },
+    {
+      "id": "c-staff",
+      "name": "Havuz personeli",
+      "color": "#7BC95A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-06-09T08:00",
+          "text": "Joan: Bilet gişesi sabah 6'da açılıyor, herkese duyurulur."
+        },
+        {
+          "from": "them",
+          "time": "2026-06-11T16:30",
+          "text": "Marcus: Claire'in dolabı 18 numaralı dolap, soyunma odası kapısının yanında."
+        },
+        {
+          "from": "me",
+          "time": "2026-06-11T16:36",
+          "text": "Evet. Eski telefonu o dolapta bıraktım."
+        },
+        {
+          "from": "them",
+          "time": "2026-06-12T17:45",
+          "text": "Tessa: Bu öğleden sonra bone rafını toplamayı bitirdim."
+        }
+      ]
+    },
+    {
+      "id": "c-tate",
+      "name": "Bayan Tate",
+      "color": "#C97B5A",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-06-10T07:30",
+          "text": "Claire, havuz bahçesini süpürmeyi bitirdim."
+        },
+        {
+          "from": "me",
+          "time": "2026-06-10T07:36",
+          "text": "Evet, Bayan Tate. Biraz mola ver, su iç."
+        },
+        {
+          "from": "them",
+          "time": "2026-06-13T07:44",
+          "text": "Bu sabah ana kapının fotoğrafını çektim. Bay Holt biletini ana kapıdan aldı.",
+          "imageFile": "chat01.jpg"
+        }
+      ],
+      "availableAfterQuestion": 8
+    }
+  ],
+  "photos": [
+    {
+      "id": "p15",
+      "fileName": "IMG_5201.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2026-06-04T09:00",
+      "location": "Havuz ofisi",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Ofiste asılı pano",
+      "description": "Havuz personeli panosunda dört satır var: Claire Dawson CO-02, Marcus Reed LG-03, Gordon Hale MG-01, Tessa Lang CO-05.",
+      "availableAfterQuestion": 11
+    },
+    {
+      "id": "p18",
+      "fileName": "IMG_5210.HEIC",
+      "imageFile": "p18.jpg",
+      "takenAt": "2026-06-06T08:30",
+      "location": "Havuz ofisi",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Ders günlüğü",
+      "description": "Yüzme eğitimi defterinde şunlar yazıyor: güvertede ısınma, yüzme tahtasıyla suda süzülme çalışması, bacak çırpma çalışması, seans ortası dinlenme."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_5222.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2026-06-06T19:15",
+      "location": "Claire'in evi",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Akşam yemeği",
+      "description": "Yuvarlak tabaklarda beş yemekten oluşan bir aile sofrası."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_5230.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2026-06-07T06:50",
+      "location": "Çiftçi pazarı",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Çiftçi pazarı",
+      "description": "Tentelerle kaplı tezgahları ve sergilenen ürünleri olan bir çiftçi pazarı."
+    },
+    {
+      "id": "p17",
+      "fileName": "IMG_5241.HEIC",
+      "imageFile": "p17.jpg",
+      "takenAt": "2026-06-07T17:45",
+      "location": "Havuz bahçesi",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Öğleden sonra havuz bahçesi",
+      "description": "Öğleden sonra havuz bahçesi, su durgun."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_5255.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2026-06-08T09:12",
+      "location": "Soyunma odası",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Bone rafı",
+      "description": "Üç katlı bir rafta duran rengârenk bonelar."
+    },
+    {
+      "id": "p16",
+      "fileName": "IMG_5263.HEIC",
+      "imageFile": "p16.jpg",
+      "takenAt": "2026-06-08T12:10",
+      "location": "Havuz bahçesi",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Havuz bahçesindeki kedi",
+      "description": "Havuz bahçesinde bir şamandıranın yanında uzanan bir kedi."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_5270.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2026-06-09T16:30",
+      "location": "Havuz ofisi",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Havuz ofisi",
+      "description": "Havuz ofisi; askıda beyaz çizgili sarı bir bone asılı duruyor."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_5280.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2026-06-10T07:05",
+      "location": "Havuz",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Havuz merdiveni",
+      "description": "Havuza inen basamaklar; kırmızı şamandıra en alt basamakta bırakılmış."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_5288.HEIC",
+      "imageFile": "p13.jpg",
+      "takenAt": "2026-06-10T11:30",
+      "location": "Havuz",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Suda süzülme çalışan öğrenciler",
+      "description": "Bone takmış üç öğrenci suda süzülme çalışıyor."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_5295.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2026-06-11T07:10",
+      "location": "Havuz",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Sabah havuzu",
+      "description": "Yüzme şeritleri ve mavi suyuyla sabah havuzu."
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_5302.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2026-06-11T13:05",
+      "location": "Havuz",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Havuzdaki ekran",
+      "description": "Su sıcaklığı ekranı 83°F gösteriyor."
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_5310.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2026-06-11T16:45",
+      "location": "Soyunma odası",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Soyunma odası dolapları",
+      "description": "16'dan 24'e numaralı bir sıra soyunma odası dolabı."
+    },
+    {
+      "id": "p01",
+      "fileName": "IMG_5318.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-06-12T17:20",
+      "location": "Havuz",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Ders programı panosu",
+      "description": "Yüzme kursu program panosunda şunlar yazıyor: Pazartesi 5:00 PM, Çarşamba 5:00 PM, Cuma 5:00 PM, Cumartesi 7:30 AM, Pazar 7:30 AM."
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_5325.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2026-06-13T07:15",
+      "location": "Havuz",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Sabah yoklama defteri",
+      "description": "13 Haziran sabah dersinin yoklama defterinde 18 öğrenci adı var: Alex, Ben, Chloe, Dylan, Emma, Harry, Isla, Jack, Lily, Maya, Noah, Nora, Owen, Quinn, Poppy, Theo, Willa, Finn."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_5333.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2026-06-13T07:35",
+      "location": "Havuz",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Sabah yüzme dersi",
+      "description": "13 Haziran sabah yüzme dersinin fotoğrafında bone takmış 18 öğrenci üç sıra halinde duruyor.",
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_5340.HEIC",
+      "imageFile": "p11.jpg",
+      "takenAt": "2026-06-13T08:40",
+      "location": "Havuz ilan panosu",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "İlan panosundaki yoklama defteri",
+      "description": "İlan panosuna asılmış 13 Haziran sabah dersinin yoklama defterinde 12 öğrenci adı var: Alex, Ben, Chloe, Dylan, Emma, Harry, Isla, Jack, Lily, Maya, Noah, Nora."
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_5347.HEIC",
+      "imageFile": "p12.jpg",
+      "takenAt": "2026-06-13T08:50",
+      "location": "Havuz ofisi",
+      "color": "#4FA8DC",
+      "symbol": "figure.pool.swim",
+      "caption": "Ofis masası",
+      "description": "Ofis masasında MG-01 bilet defteri, bir not defteri, bir şişe su ve bilet defterinin hemen solunda beyaz çizgili sarı bir bone duruyor.",
+      "availableAfterQuestion": 7
+    }
+  ],
+  "videos": [
+    {
+      "id": "v02",
+      "fileName": "VID_2010.MOV",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2026-06-13T07:50",
+      "durationSec": 8,
+      "location": "Havuz kenarı",
+      "caption": "Havuz kenarı kamerası",
+      "description": "Sabahki havuz kenarı kamerası, cankurtaran sandalyesinde oturan cankurtaranı, en alt basamaktaki kırmızı şamandırayı ve yüzme çalışan öğrencileri kaydediyor; zaman damgası 13 Haziran 2026 07:50."
+    },
+    {
+      "id": "v01",
+      "fileName": "VID_2021.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2026-06-13T08:16",
+      "durationSec": 8,
+      "location": "Ofis kapısı",
+      "caption": "Ofis kapısı kamerası",
+      "description": "Ofis kapısı kamerası. İlk karede yalnızca ofis kapısı görünüyor. 08:17:00 zaman damgasında beyaz çizgili sarı bone takmış, elinde bilet defteri olan biri ofise giriyor.",
+      "availableAfterQuestion": 9
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Unutmayacaklarım",
+      "modifiedAt": "2026-06-02T08:00",
+      "body": "Dosyalar uygulaması parolası: dolap numarası, ardından küçük Poppy'nin doğum günü.\nKırmızı şamandıra en alt basamakta kalacak.\nSeanstan önce bonelari dağıt."
+    },
+    {
+      "id": "n2",
+      "title": "Sınıf mevcudu kuralı",
+      "modifiedAt": "2026-06-03T08:30",
+      "body": "Havuz kuralı: her sınıfta en fazla 12 öğrenci olur.\nHer seansın kendi bilet defteri vardır.\nBilet defteri her biletin seri numarasını kaydeder."
+    },
+    {
+      "id": "n3",
+      "title": "6 Haziran dersi",
+      "modifiedAt": "2026-06-06T09:00",
+      "body": "6 Haziran sabahı sınıf her zamankinden kalabalıktı.\nŞirkete şikâyet maili gönderdim.\nŞirketin cevabını bekliyorum."
+    },
+    {
+      "id": "n4",
+      "title": "Yüzme kursu malzemeleri",
+      "modifiedAt": "2026-06-05T10:00",
+      "body": "Bone: 24.\nKolluk: 12 çift.\nYedek gözlük: 5."
+    },
+    {
+      "id": "n5",
+      "title": "Annemin ilacı",
+      "modifiedAt": "2026-06-01T09:00",
+      "body": "1 Haziran'da 30 haplık bir kutu aldım.\nAnnem günde 2 hap kullanıyor.\n15 Haziran'a kadar yeter."
+    },
+    {
+      "id": "n6",
+      "title": "Seans hazırlığı",
+      "modifiedAt": "2026-06-12T17:00",
+      "body": "Seanstan önce şamandıraları kontrol et.\nDağıtmadan önce bonelari say.\nSeansın başında sınıfın fotoğrafını çek."
+    },
+    {
+      "id": "n7",
+      "title": "Bu haftaki ders programı",
+      "modifiedAt": "2026-06-08T08:00",
+      "body": "Claire: Cumartesi sabah dersi.\nMarcus: cankurtaran sandalyesi nöbeti.\nTessa: Cumartesi sabahı diğer havuzda ders veriyor."
+    },
+    {
+      "id": "n8",
+      "title": "Yapılacak işler",
+      "modifiedAt": "2026-06-07T20:00",
+      "body": "Anneme daha çok market alışverişi yap.\nKüçük Poppy'nin Pazar öğleden sonra resim dersi var.\nBalkondaki çiçekleri sula."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Willow Creek Pool Company",
+      "address": "office@willowcreekpool.example",
+      "to": "Claire Dawson",
+      "subject": "Sınıf mevcudu kuralı",
+      "time": "2026-06-03T08:00",
+      "unread": false,
+      "body": "Sevgili öğretmenler,\nHer yüzme sınıfında en fazla 12 öğrenci bulunur.\nHer seansta kendi koduna sahip tek bir bilet defteri kullanılır.\nWillow Creek Pool Company.",
+      "attachments": [
+        {
+          "name": "class-size-rule.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "from": "Willow Creek Pool Company",
+      "address": "office@willowcreekpool.example",
+      "to": "Claire Dawson",
+      "subject": "6 Haziran dersi şikâyetine cevap",
+      "time": "2026-06-09T10:15",
+      "unread": false,
+      "body": "Sevgili Koç Claire,\nŞirket, 6 Haziran dersinin 17 öğrenciyle yapıldığına dair şikâyetinizi aldı.\nŞirket bilet satışlarını yeniden inceleyecek.\nWillow Creek Pool Company.",
+      "attachments": []
+    },
+    {
+      "id": "m3",
+      "from": "Hannah Brooks",
+      "address": "hannah@parents.example",
+      "to": "Claire Dawson",
+      "subject": "Teşekkürler öğretmenim",
+      "time": "2026-06-07T09:00",
+      "unread": false,
+      "body": "Koç Claire,\nKüçük Poppy eve artık suda süzülebildiğini övünerek geldi.\nOna öğrettiğiniz için teşekkürler.\nHannah.",
+      "attachments": []
+    },
+    {
+      "id": "m4",
+      "from": "Tessa Lang",
+      "address": "tessa@swimcoach.example",
+      "to": "Claire Dawson",
+      "subject": "Cumartesi sabahı ders programım",
+      "time": "2026-06-11T07:30",
+      "unread": false,
+      "body": "Claire,\n13 Haziran Cumartesi sabahı Elmsworth havuzunda ders veriyorum.\nSaat 6:45'te Elmsworth havuzundaydım.\nTessa.",
+      "attachments": []
+    },
+    {
+      "id": "m5",
+      "from": "Creekside Federal",
+      "address": "notices@creekside.example",
+      "to": "Claire Dawson",
+      "subject": "Mevduat faiz oranı duyurusu",
+      "time": "2026-06-08T09:00",
+      "unread": false,
+      "body": "Sayın müşterimiz,\nCreekside Federal, 6 aylık vade için mevduat faiz oranını duyurur.\nAyrıntılar işlem gişesinde.",
+      "attachments": []
+    },
+    {
+      "id": "m6",
+      "from": "Havuz yönetimi",
+      "address": "management@willowcreekpool.example",
+      "to": "Claire Dawson",
+      "subject": "Su arıtma sistemi bakımı",
+      "time": "2026-06-12T10:00",
+      "unread": true,
+      "body": "Sevgili çalışanlar,\nSu arıtma sistemi 14 Haziran akşamı bakıma alınacaktır.\nGündüz dersleri normal şekilde devam edecektir.\nHavuz yönetimi.",
+      "attachments": []
+    }
+  ],
+  "bank": {
+    "bankName": "Creekside Federal",
+    "accountName": "Claire Dawson",
+    "accountNumber": "7315",
+    "balance": 4137,
+    "transactions": [
+      {
+        "id": "t-tuition-4",
+        "direction": "in",
+        "counterparty": "Yüzme kursu velileri",
+        "memo": "SABAH KURSU ÜCRETİ",
+        "amount": 180,
+        "date": "2026-06-13",
+        "status": "completed"
+      },
+      {
+        "id": "t-declined",
+        "direction": "out",
+        "counterparty": "Mayo mağazası",
+        "memo": "YÜZME EKİPMANI",
+        "amount": 2500,
+        "date": "2026-06-12",
+        "status": "declined"
+      },
+      {
+        "id": "t-groceries",
+        "direction": "out",
+        "counterparty": "Çiftçi pazarı",
+        "memo": "MARKET",
+        "amount": 85,
+        "date": "2026-06-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-water",
+        "direction": "out",
+        "counterparty": "Willow Creek Water Dept",
+        "memo": "SU FATURASI",
+        "amount": 42,
+        "date": "2026-06-11",
+        "status": "completed"
+      },
+      {
+        "id": "t-tuition-3",
+        "direction": "in",
+        "counterparty": "Yüzme kursu velileri",
+        "memo": "SABAH KURSU ÜCRETİ",
+        "amount": 120,
+        "date": "2026-06-10",
+        "status": "completed"
+      },
+      {
+        "id": "t-goggles",
+        "direction": "out",
+        "counterparty": "Spor mağazası",
+        "memo": "YEDEK GÖZLÜK",
+        "amount": 60,
+        "date": "2026-06-09",
+        "status": "completed"
+      },
+      {
+        "id": "t-gas",
+        "direction": "out",
+        "counterparty": "Route 9 Gas & Go",
+        "memo": "BENZİN",
+        "amount": 45,
+        "date": "2026-06-08",
+        "status": "completed"
+      },
+      {
+        "id": "t-tuition-2",
+        "direction": "in",
+        "counterparty": "Yüzme kursu velileri",
+        "memo": "ÖĞLEDEN SONRA KURSU ÜCRETİ",
+        "amount": 275,
+        "date": "2026-06-07",
+        "status": "completed"
+      },
+      {
+        "id": "t-rent",
+        "direction": "out",
+        "counterparty": "Ev sahibi",
+        "memo": "HAZİRAN KİRASI",
+        "amount": 1350,
+        "date": "2026-06-06",
+        "status": "completed"
+      },
+      {
+        "id": "t-tuition-1",
+        "direction": "in",
+        "counterparty": "Yüzme kursu velileri",
+        "memo": "SABAH KURSU ÜCRETİ",
+        "amount": 360,
+        "date": "2026-06-05",
+        "status": "completed"
+      },
+      {
+        "id": "t-caps",
+        "direction": "out",
+        "counterparty": "Spor mağazası",
+        "memo": "BONE",
+        "amount": 110,
+        "date": "2026-06-04",
+        "status": "completed"
+      },
+      {
+        "id": "t-electric",
+        "direction": "out",
+        "counterparty": "Willow Creek Electric",
+        "memo": "MAYIS ELEKTRİK FATURASI",
+        "amount": 95,
+        "date": "2026-06-03",
+        "status": "completed"
+      },
+      {
+        "id": "t-salary-5",
+        "direction": "in",
+        "counterparty": "Willow Creek Pool Company",
+        "memo": "MAYIS MAAŞI",
+        "amount": 3200,
+        "date": "2026-06-02",
+        "status": "completed"
+      },
+      {
+        "id": "t-pharmacy",
+        "direction": "out",
+        "counterparty": "Greenleaf Eczanesi",
+        "memo": "ANNEMİN İLACI",
+        "amount": 38,
+        "date": "2026-06-01",
+        "status": "completed"
+      },
+      {
+        "id": "t-derek",
+        "direction": "in",
+        "counterparty": "Derek Holt",
+        "memo": "KÜÇÜK FINN KURS ÜCRETİ",
+        "amount": 240,
+        "date": "2026-06-01",
+        "status": "completed"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Anneme ilaç al",
+      "start": "2026-06-01T09:00",
+      "allDay": false,
+      "color": "#4FA8DC",
+      "end": "2026-06-01T09:30",
+      "location": "Greenleaf Eczanesi",
+      "note": "30 haplık kutu"
+    },
+    {
+      "id": "e2",
+      "title": "Sınıf mevcudu kuralı alındı",
+      "start": "2026-06-03T08:30",
+      "allDay": false,
+      "color": "#4FA8DC",
+      "end": "2026-06-03T09:00",
+      "location": "Havuz"
+    },
+    {
+      "id": "e3",
+      "title": "Cumartesi sabah dersi",
+      "start": "2026-06-06T07:30",
+      "allDay": false,
+      "color": "#4FA8DC",
+      "end": "2026-06-06T08:30",
+      "location": "Havuz"
+    },
+    {
+      "id": "e4",
+      "title": "Bone al",
+      "start": "2026-06-04T10:00",
+      "allDay": false,
+      "color": "#4FA8DC",
+      "end": "2026-06-04T10:30",
+      "location": "Spor mağazası"
+    },
+    {
+      "id": "e5",
+      "title": "Havuz personeli toplantısı",
+      "start": "2026-06-08T15:00",
+      "allDay": false,
+      "color": "#4FA8DC",
+      "end": "2026-06-08T16:00",
+      "location": "Havuz ofisi"
+    },
+    {
+      "id": "e6",
+      "title": "Çarşamba öğleden sonra dersi",
+      "start": "2026-06-10T17:00",
+      "allDay": false,
+      "color": "#4FA8DC",
+      "end": "2026-06-10T18:00",
+      "location": "Havuz"
+    },
+    {
+      "id": "e7",
+      "title": "Cumartesi sabah dersi",
+      "start": "2026-06-13T07:30",
+      "allDay": false,
+      "color": "#4FA8DC",
+      "end": "2026-06-13T08:30",
+      "location": "Havuz",
+      "note": "Seansın başında sınıfın fotoğrafını çek"
+    },
+    {
+      "id": "e8",
+      "title": "Annemin ilacı bitiyor",
+      "start": "2026-06-15",
+      "allDay": true,
+      "color": "#4FA8DC",
+      "location": "Annemin evi",
+      "note": "30 haplık kutu bugüne kadar yeter"
+    },
+    {
+      "id": "e9",
+      "title": "Filtre bakımı",
+      "start": "2026-06-14T20:00",
+      "allDay": false,
+      "color": "#4FA8DC",
+      "end": "2026-06-14T22:00",
+      "location": "Havuz"
+    },
+    {
+      "id": "e10",
+      "title": "Pazar sabahı kursu",
+      "start": "2026-06-14T07:30",
+      "allDay": false,
+      "color": "#4FA8DC",
+      "end": "2026-06-14T08:30",
+      "location": "Havuz"
+    },
+    {
+      "id": "e11",
+      "title": "Elmsworth'teki ablamı ziyaret",
+      "start": "2026-06-15T06:00",
+      "allDay": false,
+      "color": "#4FA8DC",
+      "end": "2026-06-15T10:00",
+      "location": "Otogar"
+    },
+    {
+      "id": "e12",
+      "title": "Küçük Poppy'nin doğum günü",
+      "start": "2026-08-09",
+      "allDay": true,
+      "color": "#4FA8DC",
+      "location": "Hannah'nın evi",
+      "note": "Poppy 8 yaşına giriyor"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r6",
+      "kind": "voicemail",
+      "recordedAt": "2026-06-09T07:40",
+      "durationSec": 15,
+      "audioFile": "r6.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Bayan Tate",
+          "text": "Claire, ben Bayan Tate."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Bayan Tate",
+          "text": "Dolabını süpürüp temizledim."
+        },
+        {
+          "t": 4.1,
+          "speaker": "Bayan Tate",
+          "text": "Eski telefonun dolapta, tamam mı."
+        },
+        {
+          "t": 6.0,
+          "speaker": "Bayan Tate",
+          "text": "Sandalyeye kuru bir havlu bıraktım."
+        },
+        {
+          "t": 7.6,
+          "speaker": "Bayan Tate",
+          "text": "Havuz bahçesi bu sabah çok kalabalıktı."
+        },
+        {
+          "t": 9.3,
+          "speaker": "Bayan Tate",
+          "text": "Kahvaltı etmeyi unutma canım."
+        },
+        {
+          "t": 10.9,
+          "speaker": "Bayan Tate",
+          "text": "Sadece hatırlatmak için aradım."
+        },
+        {
+          "t": 12.5,
+          "speaker": "Bayan Tate",
+          "text": "Bir öğleden sonra erken eve gidiyorum."
+        }
+      ],
+      "caller": "Bayan Tate"
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "recordedAt": "2026-06-12T16:05",
+      "durationSec": 17,
+      "audioFile": "r4.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Tessa Lang",
+          "text": "Claire, ben Tessa."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Tessa Lang",
+          "text": "Yarın sabah diğer havuzda ders veriyorum."
+        },
+        {
+          "t": 3.9,
+          "speaker": "Tessa Lang",
+          "text": "Kursunda sana yardıma gelemem, Claire."
+        },
+        {
+          "t": 5.3,
+          "speaker": "Tessa Lang",
+          "text": "Diğer havuz beni çok erkene yazdı."
+        },
+        {
+          "t": 6.7,
+          "speaker": "Tessa Lang",
+          "text": "Kendine iyi bak, Claire."
+        },
+        {
+          "t": 8.1,
+          "speaker": "Tessa Lang",
+          "text": "Haftaya kursta yine yardım ederim."
+        },
+        {
+          "t": 9.6,
+          "speaker": "Tessa Lang",
+          "text": "Çok teşekkür ederim."
+        },
+        {
+          "t": 10.9,
+          "speaker": "Tessa Lang",
+          "text": "Beni geri ara, Claire."
+        },
+        {
+          "t": 12.3,
+          "speaker": "Tessa Lang",
+          "text": "Soyunma odasına kuru bir havlu bıraktım."
+        },
+        {
+          "t": 14.1,
+          "speaker": "Tessa Lang",
+          "text": "Yarın seni görmek için havuza uğrayacağım."
+        }
+      ],
+      "caller": "Tessa Lang"
+    },
+    {
+      "id": "r1",
+      "kind": "memo",
+      "recordedAt": "2026-06-13T07:20",
+      "durationSec": 20,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.7,
+          "speaker": "Claire Dawson",
+          "text": "Yoklama defterinin fotoğrafını yedi on beşte çekmeyi bitirdim."
+        },
+        {
+          "t": 3.7,
+          "speaker": "Claire Dawson",
+          "text": "Kırmızı şamandıra en alttaki basamakta kalacak."
+        },
+        {
+          "t": 6.6,
+          "speaker": "Claire Dawson",
+          "text": "Seanstan önce bone dağıt."
+        },
+        {
+          "t": 9.0,
+          "speaker": "Claire Dawson",
+          "text": "Seansın başında sınıfın fotoğrafını çek."
+        },
+        {
+          "t": 11.1,
+          "speaker": "Claire Dawson",
+          "text": "Öğrencileri iki kez saymayı unutma."
+        },
+        {
+          "t": 13.5,
+          "speaker": "Claire Dawson",
+          "text": "Yarın annem için daha fazla ilaç al."
+        },
+        {
+          "t": 16.5,
+          "speaker": "Claire Dawson",
+          "text": "Eve gitmeden önce dolabı kilitle."
+        }
+      ],
+      "title": "13 Haziran sabah kursu görevleri"
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "recordedAt": "2026-06-13T08:30",
+      "durationSec": 15,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Derek Holt",
+          "text": "Koç Claire, ben Derek Holt."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Derek Holt",
+          "text": "Bu sabah küçük Finn basamaklarda ağladı."
+        },
+        {
+          "t": 4.0,
+          "speaker": "Derek Holt",
+          "text": "Çok endişeliyim, hocam."
+        },
+        {
+          "t": 5.5,
+          "speaker": "Derek Holt",
+          "text": "Bu kadar kalabalık bir sınıfla nasıl başa çıkıyorsunuz?"
+        },
+        {
+          "t": 7.3,
+          "speaker": "Derek Holt",
+          "text": "Kurs ücretini tam olarak ödedim."
+        },
+        {
+          "t": 8.9,
+          "speaker": "Derek Holt",
+          "text": "Lütfen beni geri arayın."
+        },
+        {
+          "t": 10.5,
+          "speaker": "Derek Holt",
+          "text": "Bu sabah ne olduğunu net bir şekilde duymak istiyorum."
+        },
+        {
+          "t": 12.1,
+          "speaker": "Derek Holt",
+          "text": "Küçük Finn evde, hocam."
+        }
+      ],
+      "caller": "Derek Holt"
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "recordedAt": "2026-06-13T09:05",
+      "durationSec": 16,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Marcus Reed",
+          "text": "Claire, ben Marcus."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Marcus Reed",
+          "text": "Bu sabah bütün seans boyunca cankurtaran sandalyesindeydim."
+        },
+        {
+          "t": 4.2,
+          "speaker": "Marcus Reed",
+          "text": "Müdürü sekizi biraz geçe ofiste gördüm."
+        },
+        {
+          "t": 6.4,
+          "speaker": "Marcus Reed",
+          "text": "Kırmızı şamandıra hâlâ en alttaki basamaktaydı."
+        },
+        {
+          "t": 8.2,
+          "speaker": "Marcus Reed",
+          "text": "Çocuk kayıp düştü ve bir süre ağladı."
+        },
+        {
+          "t": 9.9,
+          "speaker": "Marcus Reed",
+          "text": "Çocuğu dinlenmesi için havuz kenarına götürdüm."
+        },
+        {
+          "t": 11.8,
+          "speaker": "Marcus Reed",
+          "text": "Bunu alınca beni geri ara."
+        },
+        {
+          "t": 13.5,
+          "speaker": "Marcus Reed",
+          "text": "Sabah vardiyam bitti."
+        }
+      ],
+      "caller": "Marcus Reed"
+    },
+    {
+      "id": "r5",
+      "kind": "voicemail",
+      "recordedAt": "2026-06-16T09:30",
+      "durationSec": 15,
+      "audioFile": "r5.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Kasiyer Joan",
+          "text": "Claire, ben Joan."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Kasiyer Joan",
+          "text": "Bunu söylemek biraz zor."
+        },
+        {
+          "t": 3.6,
+          "speaker": "Kasiyer Joan",
+          "text": "Müdür cumartesi sabahları yan kapıda bilet satıyor."
+        },
+        {
+          "t": 5.7,
+          "speaker": "Kasiyer Joan",
+          "text": "Yan kapı biletleri benim kasamdan geçmiyor."
+        },
+        {
+          "t": 7.6,
+          "speaker": "Kasiyer Joan",
+          "text": "Bunu birkaç haftadır görüyorum."
+        },
+        {
+          "t": 9.3,
+          "speaker": "Kasiyer Joan",
+          "text": "İşimi kaybetmekten korktum, bu yüzden bir şey söylemeye cesaret edemedim."
+        },
+        {
+          "t": 11.1,
+          "speaker": "Kasiyer Joan",
+          "text": "Bunu alınca beni geri ara."
+        },
+        {
+          "t": 12.8,
+          "speaker": "Kasiyer Joan",
+          "text": "Çok teşekkür ederim."
+        }
+      ],
+      "caller": "Kasiyer Joan",
+      "availableAfterQuestion": 10
+    }
+  ],
+  "files": {
+    "passcode": "1809",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "Sabah bilet defteri 13 Haziran.pdf",
+        "type": "pdf",
+        "date": "2026-06-13",
+        "size": "84 KB",
+        "textBody": "SABAH BİLET DEFTERİ 13 HAZİRAN 2026\nBilet defteri kodu: MG-01\nİlk bilet: T-101\nSon bilet: T-118\nSatılan bilet: 18",
+        "description": "13 Haziran sabahı satılan biletlerin kaydı."
+      },
+      {
+        "id": "d2",
+        "name": "Yoklama defteri 13 Haziran.pdf",
+        "type": "pdf",
+        "date": "2026-06-13",
+        "size": "96 KB",
+        "textBody": "SABAH KURSU YOKLAMA DEFTERİ 13 HAZİRAN\n1. Alex\n2. Ben\n3. Chloe\n4. Dylan\n5. Emma\n6. Harry\n7. Isla\n8. Jack\n9. Lily\n10. Maya\n11. Noah\n12. Nora",
+        "description": "Telefona kaydedilmiş yoklama defteri kopyası."
+      },
+      {
+        "id": "d3",
+        "name": "Havuz kuralları.pdf",
+        "type": "pdf",
+        "date": "2026-06-03",
+        "size": "120 KB",
+        "textBody": "HAVUZ KURALLARI\nHer kursta en fazla 12 öğrenci bulunur.\nHer seans, kendi koduna sahip tek bir bilet defteri kullanır.\nBiletler ana kapı gişesinde satılır.",
+        "description": "Havuz şirketinin kuralları."
+      },
+      {
+        "id": "d4",
+        "name": "Ücret tablosu.txt",
+        "type": "text",
+        "date": "2026-06-01",
+        "size": "12 KB",
+        "textBody": "ÜCRET TABLOSU\nCumartesi sabah kursu: kurs başına $240\nÖğleden sonra kursu: kurs başına $200\nKurs ücreti banka havalesiyle veya bilet gişesinde ödenir.",
+        "description": "Yüzme kursları için ücret tablosu."
+      },
+      {
+        "id": "d5",
+        "name": "Cankurtaran nöbet çizelgesi.txt",
+        "type": "text",
+        "date": "2026-06-10",
+        "size": "9 KB",
+        "textBody": "CANKURTARAN NÖBET ÇİZELGESİ\nCumartesi sabahı: Marcus Reed\nCumartesi öğleden sonra: dönüşümlü nöbet\nCankurtaran sandalyesinde yedek bir şamandıra var.",
+        "description": "Havuzun cankurtaran nöbet çizelgesi."
+      }
+    ]
+  },
+  "suspects": [
+    {
+      "id": "gordon",
+      "name": "Gordon Hale",
+      "role": "Havuz müdürü",
+      "color": "#5A7BC9",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "derek",
+      "name": "Derek Holt",
+      "role": "Sinirli veli",
+      "color": "#C95A5A",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "marcus",
+      "name": "Marcus Reed",
+      "role": "Cankurtaran",
+      "color": "#5AC9B4",
+      "symbol": "lifepreserver.fill"
+    },
+    {
+      "id": "tessa",
+      "name": "Tessa Lang",
+      "role": "Yardımcı eğitmen",
+      "color": "#B45AC9",
+      "symbol": "person.fill"
+    }
+  ],
+  "culpritId": "gordon",
+  "ending": {
+    "truth": [
+      "Havuz kurallarına göre her kursta en fazla 12 öğrenci bulunur, ancak 13 Haziran sabah kursunda sınıf fotoğrafında 18 öğrenci vardı ve bilet defterinde 18 bilet satılmıştı. Bir hafta önce, 6 Haziran kursunda da 17 öğrenci vardı ve Claire bir şikâyet maili göndermişti.",
+      "13 Haziran sabahı Claire, seanstan önce 18 isim içeren orijinal yoklama defterinin fotoğrafını çekti. Bir çocuk en alttaki basamakta kayıp düştükten sonra, ilan panosuna asılan yoklama defterinde yalnızca 12 isim görünüyor.",
+      "Ofis kapısındaki kamera, sarı üzerine beyaz çizgili bir şapka takan bir kişinin 8:17'de elinde bir bilet defteriyle ofise girdiğini kaydetti. Ofis masası fotoğrafında MG-01 bilet defteri o şapkanın yanında duruyor ve personel panosunda MG-01 kodu Gordon Hale isminin yanında yazıyor.",
+      "Derek Holt kurs ücretini banka havalesiyle ödedi ve Bayan Tate'in fotoğrafına göre 7:40'ta ana kapıdaydı. Marcus bütün seans boyunca cankurtaran sandalyesindeydi, kırmızı şamandıra en alttaki basamakta kaldı ve Tessa o sabah başka bir havuzda ders veriyordu.",
+      "Kasiyer Joan, müdürün haftalardır yan kapıda bilet sattığını söyleyen bir sesli mesaj bıraktı. Claire eve sağ salim ulaştı ve eski telefonu saklayan veliye teşekkürlerini iletiyor.",
+      "Bu telefonun tamamını okuduğun için teşekkürler. Kırmızı şamandıra bu sabah hâlâ en alttaki basamakta."
+    ],
+    "wrongVerdictNote": "Doğru kişi değil. Bilet defterini personel panosuyla karşılaştır; ayrıca ana kapı saatindeki zamanı, kişinin videoda göründüğü zamanla karşılaştır."
+  }
+}

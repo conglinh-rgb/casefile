@@ -1,0 +1,594 @@
+{
+  "id": "grandfathers-watch",
+  "title": "O Relógio do Avô",
+  "language": "pt",
+  "voices": {
+    "Daniel": {
+      "gender": "male"
+    },
+    "Maya": {
+      "gender": "female"
+    },
+    "Tio Len": {
+      "gender": "male"
+    }
+  },
+  "narrator": {
+    "name": "Maya",
+    "role": "Neto(a) do Sr. Whitmore",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "title",
+      "text": "Noite de 14 de novembro",
+      "subtitle": "Comemoração dos 80 anos do Sr. Whitmore"
+    },
+    {
+      "type": "lockscreen",
+      "time": "21:32",
+      "date": "Sábado, 14 de novembro",
+      "wallpaperColor": "#3A2E26",
+      "notifications": [
+        {
+          "app": "calendário",
+          "title": "80 anos do Vovô",
+          "body": "Hoje, 19h00 · Casa",
+          "time": "18:00"
+        },
+        {
+          "app": "mensagens",
+          "title": "Daniel",
+          "body": "Pai, coloquei o bolo na geladeira.",
+          "time": "19:05"
+        },
+        {
+          "app": "Lembretes",
+          "title": "Remédio de pressão",
+          "body": "Depois do jantar, 1 comprimido.",
+          "time": "20:30"
+        },
+        {
+          "app": "mensagens",
+          "title": "Maya",
+          "body": "Vovô, quer que eu chame o Tio Len de volta aqui em casa?",
+          "time": "21:31"
+        }
+      ]
+    },
+    {
+      "type": "calls",
+      "contact": "Tio Len (relojoeiro)",
+      "attempts": 3,
+      "answered": true,
+      "answeredBy": "Tio Len",
+      "thoughts": [
+        "Ele saiu há meia hora, deve estar de bicicleta.",
+        "Será que ele deixou o celular no porta-malas?",
+        "Uma última tentativa."
+      ],
+      "audioFile": "intro_call_len.m4a",
+      "lines": [
+        {
+          "t": 0.0,
+          "speaker": "Tio Len",
+          "text": "Alô, Maya? Estou voltando para casa."
+        },
+        {
+          "t": 4.2,
+          "speaker": "Maya",
+          "text": "Tio, o vovô disse que esse relógio não é o dele."
+        },
+        {
+          "t": 8.2,
+          "speaker": "Tio Len",
+          "text": "Ele já está com a idade avançada, deve estar enganado. Passo aí amanhã para dar uma olhada."
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "channel": "Notícias Elmsworth 6",
+      "headline": "Elmsworth: chuva forte e prolongada deixa muitas ruas muito alagadas durante a noite",
+      "videoFile": "intro_news.mp4",
+      "posterFile": "intro_news_poster.jpg",
+      "durationSec": 10,
+      "lines": [
+        {
+          "t": 0.0,
+          "text": "A chuva forte desde a tarde deixou muitas ruas de Elmsworth muito alagadas."
+        },
+        {
+          "t": 4.5,
+          "text": "Recomenda-se aos moradores que evitem as ruas após as 22h."
+        }
+      ]
+    },
+    {
+      "type": "voicemail",
+      "from": "Daniel",
+      "receivedAt": "2026-11-14T18:12",
+      "audioFile": "intro_voicemail_daniel.m4a",
+      "transcript": [
+        {
+          "t": 0.0,
+          "speaker": "Daniel",
+          "text": "Pai, estou preso no trânsito na Mill Street Bridge."
+        },
+        {
+          "t": 3.8,
+          "speaker": "Daniel",
+          "text": "Chego por volta das sete e meia. Podem deixar todo mundo comer primeiro."
+        }
+      ]
+    },
+    {
+      "type": "document",
+      "title": "Cartão de aniversário",
+      "kind": "letter",
+      "stamp": "80 ANOS",
+      "body": "Os votos mais calorosos pelos seus oitenta anos.\nQue você tenha sempre saúde, lucidez e alegria entre seus filhos e netos.\n\nToda a família lhe oferece este bolo e uma foto de grupo tirada antes de cortá-lo.\n\n— Seus filhos e netos"
+    },
+    {
+      "type": "text",
+      "text": "Olá. Sou a Maya, neta do Sr. Whitmore."
+    },
+    {
+      "type": "text",
+      "text": "Quando cortamos o bolo, o vovô pegou o relógio de bolso e disse: este não é o meu relógio."
+    },
+    {
+      "type": "image",
+      "color": "#3A2E26",
+      "symbol": "clock.fill",
+      "caption": "Um relógio de bolso banhado a ouro sobre uma toalha de renda no meio da mesa do banquete, com a tampa traseira lisa."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Por que ele tem certeza de que foi trocado?",
+          "replies": [
+            "Ele diz que este é mais leve e que a tampa traseira não tem gravação. O dele foi presente de casamento da vovó."
+          ]
+        },
+        {
+          "text": "Quem esteve aqui hoje à noite?",
+          "replies": [
+            "Nossa família, o Tio Daniel, a Tia Hazel, a governanta, e o Tio Len, o relojoeiro, que passou para dar os parabéns."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "O vovô me deu o celular dele. Ele guarda notas, mensagens e fotos tudo neste aparelho."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Deixe-me ver o celular dele.",
+          "replies": [
+            "Aqui está. Vou fazer uma pergunta de cada vez, e você pode vasculhar o celular para mim."
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "context": "O vovô costuma colocar compromissos no celular. Vamos ver onde estava o relógio na semana passada.",
+      "prompt": "Na semana passada, quem ficou com o relógio do vovô?",
+      "accepted": [
+        "Leonard Marsh",
+        "Leonard",
+        "Len",
+        "Tio Len",
+        "Sr. Marsh",
+        "Sr Marsh",
+        "Marsh",
+        "Tio Leonard",
+        "o relojoeiro",
+        "relojoeiro",
+        "Uncle Len",
+        "Mr. Marsh",
+        "Mr Marsh",
+        "Uncle Leonard",
+        "the watchmaker",
+        "watchmaker"
+      ],
+      "nearMisses": [
+        {
+          "answer": "oficina de relógios",
+          "reply": "Certo, uma oficina de relógios. Mas quem ficou com ele?"
+        }
+      ],
+      "correctReply": "Isso mesmo, o Tio Len, o relojoeiro. Ficou com ele cinco dias inteiros para limpar e lubrificar.",
+      "unlocks": {
+        "apps": [
+          "photos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Veja o Calendário do vovô na semana anterior à festa de aniversário.",
+          "appId": "calendar"
+        },
+        {
+          "level": 2,
+          "text": "O evento da manhã de 8 de novembro diz aonde ele levou o relógio.",
+          "appId": "calendar",
+          "itemId": "e1"
+        },
+        {
+          "level": 3,
+          "text": "Em 8 de novembro o vovô levou o relógio ao Tio Len para limpeza e lubrificação, com devolução prometida para 13 de novembro.",
+          "appId": "calendar",
+          "itemId": "e1"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "O vovô diz que fotografou a parte de trás do relógio antes de levá-lo para o conserto.",
+      "prompt": "Que ano está gravado na tampa traseira do relógio verdadeiro?",
+      "accepted": [
+        "1966",
+        "ano 1966",
+        "P 1966",
+        "P1966",
+        "year 1966"
+      ],
+      "nearMisses": [
+        {
+          "answer": "1996",
+          "reply": "Quase. Dê zoom na foto e olhe o número de novo."
+        }
+      ],
+      "correctReply": "1966, o ano em que o vovô e a vovó se casaram. O que está na mesa do banquete tem a tampa traseira lisa.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Abra o app Fotos e procure imagens tiradas antes de 8 de novembro.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "A foto da noite de 7 de novembro mostra a parte de trás do relógio. Use o gesto de pinça com dois dedos para dar zoom.",
+          "appId": "photos",
+          "itemId": "ph2"
+        },
+        {
+          "level": 3,
+          "text": "A tampa traseira tem gravadas a letra P e o ano 1966.",
+          "appId": "photos",
+          "itemId": "ph2"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "context": "Noah acabou de enviar ao vovô uma mensagem com um anúncio de venda. Parece muito familiar.",
+      "prompt": "Onde o relógio verdadeiro está sendo oferecido à venda?",
+      "accepted": [
+        "Old Goldsmith Jewelers",
+        "Old Goldsmith",
+        "Old Goldsmith Jewellers",
+        "Old Goldsmith Jewelry",
+        "loja Old Goldsmith",
+        "a loja Old Goldsmith",
+        "a loja Old Goldsmith Jewelers",
+        "Goldsmith Jewelers",
+        "Old Goldsmith shop",
+        "the Old Goldsmith shop",
+        "the Old Goldsmith Jewelers shop"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Elmsworth",
+          "reply": "Em Elmsworth, sim, mas qual loja?"
+        }
+      ],
+      "correctReply": "A loja Old Goldsmith Jewelers. A nota do vovô menciona essa loja.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Leia a mensagem mais recente no celular.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Noah enviou uma captura de tela do anúncio às 21h05.",
+          "appId": "messages",
+          "itemId": "noah"
+        },
+        {
+          "level": 3,
+          "text": "O anúncio foi publicado pela Old Goldsmith Jewelers, Elmsworth.",
+          "appId": "messages",
+          "itemId": "noah"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Não exatamente. Por favor, olhe o celular de novo para mim.",
+    "Não é isso. Tente abrir outro app.",
+    "Acho que não. Tente conferir as datas."
+  ],
+  "finalePrompt": "Chega. Quem trocou o relógio do vovô?",
+  "phone": {
+    "ownerName": "Sr. Whitmore",
+    "clock": "21:40",
+    "wallpaperColor": "#1F1A17",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "calendar": {
+        "year": 2026,
+        "month": 11,
+        "markedDays": [
+          8,
+          13,
+          14
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Mensagens",
+        "symbol": "message.fill",
+        "color": "#2F7BF6",
+        "unlockedAtStart": true,
+        "emptyMessage": "Nenhuma mensagem",
+        "placeholderCaption": "Mensagens no celular do vovô",
+        "badgeCount": 1
+      },
+      {
+        "id": "calendar",
+        "name": "Calendário",
+        "symbol": "calendar",
+        "color": "#E5484D",
+        "unlockedAtStart": true,
+        "emptyMessage": "Nenhum evento",
+        "placeholderCaption": "Compromissos de novembro",
+        "badgeCount": 0
+      },
+      {
+        "id": "photos",
+        "name": "Fotos",
+        "symbol": "photo.fill",
+        "color": "#F2C94C",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nenhuma foto ainda",
+        "placeholderCaption": "Fotos tiradas pelo vovô",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notas",
+        "symbol": "note.text",
+        "color": "#E8B931",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nenhuma nota",
+        "placeholderCaption": "Caderno do vovô",
+        "badgeCount": 0
+      }
+    ],
+    "today": "2026-11-14"
+  },
+  "messages": [
+    {
+      "id": "noah",
+      "name": "Noah",
+      "color": "#7A5AF8",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-11-14T21:05",
+          "text": "Vovô, vi um anúncio de um relógio de bolso igualzinho ao seu, publicado esta tarde."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-14T21:05",
+          "image": {
+            "color": "#2E3440",
+            "symbol": "rectangle.and.text.magnifyingglass",
+            "caption": "Captura de tela do anúncio: \"Relógio de bolso banhado a ouro, tampa traseira gravada P 1966, preço $1,800. Em consignação na Old Goldsmith Jewelers, Elmsworth.\" Publicado às 16h20 de 14 de novembro."
+          }
+        },
+        {
+          "from": "them",
+          "time": "2026-11-14T21:06",
+          "text": "A tampa traseira tem a mesma gravação que a do seu."
+        }
+      ]
+    },
+    {
+      "id": "len",
+      "name": "Leonard Marsh",
+      "color": "#4A6B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "me",
+          "time": "2026-11-08T08:30",
+          "text": "Len, vou levar o relógio de bolso aí esta manhã para uma limpeza e lubrificação."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-08T08:41",
+          "text": "Pois não, pode trazer, vou cuidar bem dele."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-13T17:05",
+          "text": "O relógio está pronto, senhor. Como a sua festa é amanhã, eu mesmo levo à sua casa."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-13T17:20",
+          "text": "Obrigado. Então fique para a festa amanhã."
+        }
+      ]
+    },
+    {
+      "id": "daniel",
+      "name": "Daniel",
+      "color": "#5B6B7F",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-11-12T19:00",
+          "text": "Pai, reservei tudo. Sábado às 18h30 na nossa casa, o restaurante vai entregar o banquete."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-12T19:12",
+          "text": "Ótimo. Lembre-se de convidar o Len."
+        }
+      ]
+    },
+    {
+      "id": "hazel",
+      "name": "Tia Hazel",
+      "color": "#8A5A44",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-11-14T18:10",
+          "text": "Senhor, o Len trouxe o relógio. Deixei-o na mesa do banquete para o senhor."
+        }
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Levar relógio para limpeza e lubrificação",
+      "start": "2026-11-08T09:00",
+      "end": "2026-11-08T09:30",
+      "allDay": false,
+      "location": "Relojoaria Marsh, 12 Linden Street",
+      "note": "Len prometeu devolver em 13 de novembro.",
+      "color": "#4CC38A"
+    },
+    {
+      "id": "e2",
+      "title": "Len devolve o relógio",
+      "start": "2026-11-13T17:00",
+      "end": "2026-11-13T17:00",
+      "allDay": false,
+      "location": null,
+      "note": "Ele disse que traria à casa amanhã.",
+      "color": "#F5B83D"
+    },
+    {
+      "id": "e3",
+      "title": "Comemoração dos 80 anos",
+      "start": "2026-11-14T18:30",
+      "end": "2026-11-14T22:00",
+      "allDay": false,
+      "location": "Casa",
+      "note": "Colocar na mesa o relógio presente da vovó.",
+      "color": "#E5484D"
+    }
+  ],
+  "photos": [
+    {
+      "id": "ph1",
+      "fileName": "IMG_0198.HEIC",
+      "takenAt": "2026-11-02T07:30",
+      "location": "Elmsworth",
+      "color": "#3A4A3A",
+      "symbol": "leaf.fill",
+      "caption": "Vaso de orquídea na varanda",
+      "description": "Uma orquídea-borboleta branca em um vaso sobre um degrau de tijolos, com a luz do sol da manhã atravessando."
+    },
+    {
+      "id": "ph2",
+      "fileName": "IMG_0213.HEIC",
+      "takenAt": "2026-11-07T20:15",
+      "location": "Elmsworth",
+      "color": "#4A3B28",
+      "symbol": "clock.fill",
+      "caption": "Parte de trás do relógio antes do conserto",
+      "description": "A tampa traseira do relógio de bolso banhado a ouro, gravada com a letra P e o ano 1966, e uma pequena linha com os dizeres \"Paul – Helen\".",
+      "imageFile": "IMG_0213.jpg"
+    },
+    {
+      "id": "ph3",
+      "fileName": "IMG_0230.HEIC",
+      "takenAt": "2026-11-14T19:00",
+      "location": "Casa",
+      "color": "#4A2E2E",
+      "symbol": "birthday.cake.fill",
+      "caption": "Comemoração de aniversário",
+      "description": "A família toda reunida em volta da mesa do banquete, o relógio sobre a toalha de renda diante do vovô; Len está sentado ao lado dele."
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Relógio",
+      "modifiedAt": "2026-11-14T21:30",
+      "body": "O da mesa do banquete é mais leve, a parte de trás é lisa, sem gravação.\nSó o Len já abriu a caixa do relógio.\nA Old Goldsmith Jewelers é um dos lugares habituais do Len; ele costuma deixar antiguidades em consignação lá."
+    }
+  ],
+  "suspects": [
+    {
+      "id": "leonard",
+      "name": "Leonard Marsh",
+      "role": "Relojoeiro",
+      "color": "#2E3A33",
+      "symbol": "wrench.and.screwdriver.fill"
+    },
+    {
+      "id": "daniel",
+      "name": "Daniel Hayes",
+      "role": "Genro, organizou a festa",
+      "color": "#2E3A4A",
+      "symbol": "briefcase.fill"
+    },
+    {
+      "id": "hazel",
+      "name": "Hazel Brooks",
+      "role": "Governanta",
+      "color": "#4A3B2E",
+      "symbol": "house.fill"
+    },
+    {
+      "id": "noah",
+      "name": "Noah Whitmore",
+      "role": "Neto",
+      "color": "#3D2E4A",
+      "symbol": "graduationcap.fill"
+    }
+  ],
+  "culpritId": "leonard",
+  "ending": {
+    "truth": [
+      "Em 8 de novembro, o Sr. Whitmore levou o relógio de bolso de 1966, presente de casamento, à loja de Leonard Marsh para ser limpo e lubrificado.",
+      "Len fez uma cópia idêntica por fora, mas com a tampa traseira lisa, e depois deixou o relógio verdadeiro em consignação na Old Goldsmith Jewelers. Na noite da festa, o próprio Len entregou o falso na casa para que ninguém tivesse tempo de compará-los.",
+      "O anúncio de Noah e a foto que o vovô tirou da tampa traseira na noite de 7 de novembro foram suficientes para reaver o relógio. A Old Goldsmith Jewelers o devolveu já na manhã seguinte."
+    ],
+    "wrongVerdictNote": "Quem realmente trocou o relógio foi Leonard Marsh, o relojoeiro."
+  }
+}

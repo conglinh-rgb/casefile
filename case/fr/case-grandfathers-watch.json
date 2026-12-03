@@ -1,0 +1,592 @@
+{
+  "id": "grandfathers-watch",
+  "title": "La Montre de grand-père",
+  "language": "fr",
+  "voices": {
+    "Daniel": {
+      "gender": "male"
+    },
+    "Maya": {
+      "gender": "female"
+    },
+    "Oncle Len": {
+      "gender": "male"
+    }
+  },
+  "narrator": {
+    "name": "Maya",
+    "role": "Petit-enfant de M. Whitmore",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "title",
+      "text": "Soirée du 14 novembre",
+      "subtitle": "Les 80 ans de M. Whitmore"
+    },
+    {
+      "type": "lockscreen",
+      "time": "21:32",
+      "date": "Samedi 14 novembre",
+      "wallpaperColor": "#3A2E26",
+      "notifications": [
+        {
+          "app": "calendrier",
+          "title": "Les 80 ans de papi",
+          "body": "Aujourd'hui, 19h00 · Maison",
+          "time": "18:00"
+        },
+        {
+          "app": "messages",
+          "title": "Daniel",
+          "body": "Papa, j'ai mis le gâteau au frigo.",
+          "time": "19:05"
+        },
+        {
+          "app": "Rappels",
+          "title": "Médicament pour la tension",
+          "body": "Après le dîner, 1 comprimé.",
+          "time": "20:30"
+        },
+        {
+          "app": "messages",
+          "title": "Maya",
+          "body": "Papi, je rappelle Oncle Len pour qu'il revienne à la maison ?",
+          "time": "21:31"
+        }
+      ]
+    },
+    {
+      "type": "calls",
+      "contact": "Oncle Len (horloger)",
+      "attempts": 3,
+      "answered": true,
+      "answeredBy": "Oncle Len",
+      "thoughts": [
+        "Il est parti il y a une demi-heure, il doit être à vélo.",
+        "Il a peut-être laissé son téléphone dans le coffre ?",
+        "Un dernier essai."
+      ],
+      "audioFile": "intro_call_len.m4a",
+      "lines": [
+        {
+          "t": 0.0,
+          "speaker": "Oncle Len",
+          "text": "Allô, Maya ? Je suis sur le chemin du retour."
+        },
+        {
+          "t": 4.2,
+          "speaker": "Maya",
+          "text": "Oncle Len, papi dit que cette montre n'est pas la sienne."
+        },
+        {
+          "t": 8.2,
+          "speaker": "Oncle Len",
+          "text": "Il prend de l'âge, il doit se tromper. Je passerai jeter un œil demain."
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "channel": "Elmsworth 6 Infos",
+      "headline": "Elmsworth : de fortes pluies prolongées inondent de nombreuses rues pendant la nuit",
+      "videoFile": "intro_news.mp4",
+      "posterFile": "intro_news_poster.jpg",
+      "durationSec": 10,
+      "lines": [
+        {
+          "t": 0.0,
+          "text": "Les fortes pluies tombées depuis cet après-midi ont profondément inondé de nombreuses rues d'Elmsworth."
+        },
+        {
+          "t": 4.5,
+          "text": "Il est conseillé aux habitants de ne pas prendre la route après 22h."
+        }
+      ]
+    },
+    {
+      "type": "voicemail",
+      "from": "Daniel",
+      "receivedAt": "2026-11-14T18:12",
+      "audioFile": "intro_voicemail_daniel.m4a",
+      "transcript": [
+        {
+          "t": 0.0,
+          "speaker": "Daniel",
+          "text": "Papa, je suis coincé dans les bouchons sur le pont de Mill Street."
+        },
+        {
+          "t": 3.8,
+          "speaker": "Daniel",
+          "text": "J'arriverai vers sept heures et demie. Commencez à manger sans moi."
+        }
+      ]
+    },
+    {
+      "type": "document",
+      "title": "Carte d'anniversaire",
+      "kind": "letter",
+      "stamp": "80 ANS",
+      "body": "Nos vœux les plus chaleureux pour tes quatre-vingts ans.\nQue tu restes toujours en bonne santé, l'esprit vif et heureux, entouré de tes enfants et petits-enfants.\n\nToute la famille t'offre ce gâteau et une photo de groupe prise avant de le couper.\n\n— Tes enfants et petits-enfants"
+    },
+    {
+      "type": "text",
+      "text": "Bonjour. Je suis Maya, la petite-fille de M. Whitmore."
+    },
+    {
+      "type": "text",
+      "text": "Quand on a coupé le gâteau, papi a pris la montre à gousset et a dit : ce n'est pas ma montre."
+    },
+    {
+      "type": "image",
+      "color": "#3A2E26",
+      "symbol": "clock.fill",
+      "caption": "Une montre à gousset plaquée or posée sur une nappe en dentelle au milieu de la table du banquet, son couvercle arrière lisse."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Pourquoi est-il sûr qu'elle a été échangée ?",
+          "replies": [
+            "Il dit que celle-ci est plus légère, et que le couvercle arrière n'a pas de gravure. La sienne était le cadeau de mariage de mamie."
+          ]
+        },
+        {
+          "text": "Qui était là ce soir ?",
+          "replies": [
+            "Notre famille, Oncle Daniel, Tante Hazel la gouvernante, et Oncle Len l'horloger, passé souhaiter un bon anniversaire."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Papi m'a donné son téléphone. Il garde ses notes, ses messages et ses photos sur cet appareil."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Montre-moi son téléphone.",
+          "replies": [
+            "Tiens. Je vais te poser une question à la fois, et tu fouilleras le téléphone pour moi."
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "context": "Papi note souvent ses rendez-vous dans son téléphone. Voyons où était la montre la semaine dernière.",
+      "prompt": "La semaine dernière, qui avait la montre de papi ?",
+      "accepted": [
+        "Leonard Marsh",
+        "Leonard",
+        "Len",
+        "Oncle Len",
+        "M. Marsh",
+        "Marsh",
+        "Oncle Leonard",
+        "horloger",
+        "Uncle Len",
+        "Mr. Marsh",
+        "Mr Marsh",
+        "Uncle Leonard",
+        "the watchmaker",
+        "watchmaker"
+      ],
+      "nearMisses": [
+        {
+          "answer": "atelier d'horlogerie",
+          "reply": "Oui, un atelier d'horlogerie. Mais qui l'avait ?"
+        }
+      ],
+      "correctReply": "C'est ça, Oncle Len l'horloger. Il l'a gardée cinq jours entiers pour la nettoyer et la huiler.",
+      "unlocks": {
+        "apps": [
+          "photos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Consulte le Calendrier de papi pour la semaine précédant la fête d'anniversaire.",
+          "appId": "calendar"
+        },
+        {
+          "level": 2,
+          "text": "L'événement du matin du 8 novembre indique où il a porté la montre.",
+          "appId": "calendar",
+          "itemId": "e1"
+        },
+        {
+          "level": 3,
+          "text": "Le 8 novembre, papi a porté la montre chez Oncle Len pour la faire nettoyer et huiler, avec un retour promis le 13 novembre.",
+          "appId": "calendar",
+          "itemId": "e1"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Papi dit avoir photographié le dos de la montre avant de la faire réparer.",
+      "prompt": "Quelle année est gravée sur le couvercle arrière de la vraie montre ?",
+      "accepted": [
+        "1966",
+        "année 1966",
+        "P 1966",
+        "P1966",
+        "year 1966"
+      ],
+      "nearMisses": [
+        {
+          "answer": "1996",
+          "reply": "Presque. Zoome sur la photo et regarde encore le nombre."
+        }
+      ],
+      "correctReply": "1966, l'année du mariage de papi et mamie. Celle sur la table du banquet a un couvercle arrière lisse.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Ouvre l'appli Photos et cherche les clichés pris avant le 8 novembre.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "La photo du soir du 7 novembre montre le dos de la montre. Écarte deux doigts pour zoomer.",
+          "appId": "photos",
+          "itemId": "ph2"
+        },
+        {
+          "level": 3,
+          "text": "Le couvercle arrière est gravé de la lettre P et de l'année 1966.",
+          "appId": "photos",
+          "itemId": "ph2"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "context": "Noah vient d'envoyer à papi un message avec une annonce de vente. Elle a l'air très familière.",
+      "prompt": "Où la vraie montre est-elle mise en vente ?",
+      "accepted": [
+        "Old Goldsmith Jewelers",
+        "Old Goldsmith",
+        "Old Goldsmith Jewellers",
+        "bijouterie Old Goldsmith",
+        "boutique Old Goldsmith",
+        "Goldsmith Jewelers",
+        "chez Old Goldsmith",
+        "Old Goldsmith Jewelry",
+        "Old Goldsmith shop",
+        "the Old Goldsmith shop",
+        "the Old Goldsmith Jewelers shop"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Elmsworth",
+          "reply": "À Elmsworth, oui, mais dans quelle boutique ?"
+        }
+      ],
+      "correctReply": "La bijouterie Old Goldsmith Jewelers. La note de papi mentionne cette boutique.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lis le message le plus récent du téléphone.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Noah a envoyé une capture d'écran de l'annonce à 21h05.",
+          "appId": "messages",
+          "itemId": "noah"
+        },
+        {
+          "level": 3,
+          "text": "L'annonce a été publiée par Old Goldsmith Jewelers, Elmsworth.",
+          "appId": "messages",
+          "itemId": "noah"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Pas tout à fait. Fouille encore le téléphone pour moi.",
+    "Ce n'est pas ça. Essaie d'ouvrir une autre appli.",
+    "Je ne crois pas. Essaie de recouper les dates."
+  ],
+  "finalePrompt": "Ça suffit. Qui a échangé la montre de papi ?",
+  "phone": {
+    "ownerName": "M. Whitmore",
+    "clock": "21:40",
+    "wallpaperColor": "#1F1A17",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "calendar": {
+        "year": 2026,
+        "month": 11,
+        "markedDays": [
+          8,
+          13,
+          14
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Messages",
+        "symbol": "message.fill",
+        "color": "#2F7BF6",
+        "unlockedAtStart": true,
+        "emptyMessage": "Aucun message",
+        "placeholderCaption": "Messages sur le téléphone de papi",
+        "badgeCount": 1
+      },
+      {
+        "id": "calendar",
+        "name": "Calendrier",
+        "symbol": "calendar",
+        "color": "#E5484D",
+        "unlockedAtStart": true,
+        "emptyMessage": "Aucun événement",
+        "placeholderCaption": "Rendez-vous de novembre",
+        "badgeCount": 0
+      },
+      {
+        "id": "photos",
+        "name": "Photos",
+        "symbol": "photo.fill",
+        "color": "#F2C94C",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aucune photo",
+        "placeholderCaption": "Photos prises par papi",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notes",
+        "symbol": "note.text",
+        "color": "#E8B931",
+        "unlockedAtStart": false,
+        "emptyMessage": "Aucune note",
+        "placeholderCaption": "Le carnet de papi",
+        "badgeCount": 0
+      }
+    ],
+    "today": "2026-11-14"
+  },
+  "messages": [
+    {
+      "id": "noah",
+      "name": "Noah",
+      "color": "#7A5AF8",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-11-14T21:05",
+          "text": "Papi, j'ai vu une annonce pour une montre à gousset identique à la tienne, publiée cet après-midi."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-14T21:05",
+          "image": {
+            "color": "#2E3440",
+            "symbol": "rectangle.and.text.magnifyingglass",
+            "caption": "Capture d'écran de l'annonce : « Montre à gousset plaquée or, couvercle arrière gravé P 1966, prix 1 800 $. En dépôt-vente chez Old Goldsmith Jewelers, Elmsworth. » Publiée à 16h20 le 14 novembre."
+          }
+        },
+        {
+          "from": "them",
+          "time": "2026-11-14T21:06",
+          "text": "Le couvercle arrière porte la même gravure que la tienne."
+        }
+      ]
+    },
+    {
+      "id": "len",
+      "name": "Leonard Marsh",
+      "color": "#4A6B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "me",
+          "time": "2026-11-08T08:30",
+          "text": "Len, je t'apporte la montre à gousset ce matin pour un nettoyage et un huilage."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-08T08:41",
+          "text": "Oui monsieur, apportez-la, j'en prendrai grand soin."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-13T17:05",
+          "text": "La montre est prête, monsieur. Comme votre fête est demain, je vous l'apporterai moi-même chez vous."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-13T17:20",
+          "text": "Merci. Alors reste pour la fête demain."
+        }
+      ]
+    },
+    {
+      "id": "daniel",
+      "name": "Daniel",
+      "color": "#5B6B7F",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-11-12T19:00",
+          "text": "Papa, j'ai tout réservé. Samedi 18h30 chez nous, le restaurant livrera le festin."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-12T19:12",
+          "text": "Bien. N'oublie pas d'inviter Len."
+        }
+      ]
+    },
+    {
+      "id": "hazel",
+      "name": "Tante Hazel",
+      "color": "#8A5A44",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-11-14T18:10",
+          "text": "Monsieur, Len a apporté la montre. Je l'ai posée sur la table du banquet pour vous."
+        }
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Porter la montre à nettoyer et huiler",
+      "start": "2026-11-08T09:00",
+      "end": "2026-11-08T09:30",
+      "allDay": false,
+      "location": "Boutique de montres Marsh, 12 Linden Street",
+      "note": "Len a promis de la rendre le 13 novembre.",
+      "color": "#4CC38A"
+    },
+    {
+      "id": "e2",
+      "title": "Len rend la montre",
+      "start": "2026-11-13T17:00",
+      "end": "2026-11-13T17:00",
+      "allDay": false,
+      "location": null,
+      "note": "Il a dit qu'il l'apporterait à la maison demain.",
+      "color": "#F5B83D"
+    },
+    {
+      "id": "e3",
+      "title": "Fête des 80 ans",
+      "start": "2026-11-14T18:30",
+      "end": "2026-11-14T22:00",
+      "allDay": false,
+      "location": "Maison",
+      "note": "Poser sur la table la montre offerte par mamie.",
+      "color": "#E5484D"
+    }
+  ],
+  "photos": [
+    {
+      "id": "ph1",
+      "fileName": "IMG_0198.HEIC",
+      "takenAt": "2026-11-02T07:30",
+      "location": "Elmsworth",
+      "color": "#3A4A3A",
+      "symbol": "leaf.fill",
+      "caption": "Pot d'orchidée sur le perron",
+      "description": "Une orchidée papillon blanche en pot sur une marche en brique, sous la lumière rasante du petit matin."
+    },
+    {
+      "id": "ph2",
+      "fileName": "IMG_0213.HEIC",
+      "takenAt": "2026-11-07T20:15",
+      "location": "Elmsworth",
+      "color": "#4A3B28",
+      "symbol": "clock.fill",
+      "caption": "Dos de la montre avant réparation",
+      "description": "Le couvercle arrière de la montre à gousset plaquée or, gravé de la lettre P et de l'année 1966, avec une petite ligne indiquant « Paul – Helen ».",
+      "imageFile": "IMG_0213.jpg"
+    },
+    {
+      "id": "ph3",
+      "fileName": "IMG_0230.HEIC",
+      "takenAt": "2026-11-14T19:00",
+      "location": "Maison",
+      "color": "#4A2E2E",
+      "symbol": "birthday.cake.fill",
+      "caption": "Fête d'anniversaire",
+      "description": "Toute la famille réunie autour de la table du banquet, la montre sur la nappe en dentelle devant papi ; Len est assis à côté de lui."
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Montre",
+      "modifiedAt": "2026-11-14T21:30",
+      "body": "Celle sur la table du banquet est plus légère, le dos est lisse, sans gravure.\nSeul Len a jamais ouvert le boîtier de la montre.\nOld Goldsmith Jewelers est une adresse habituelle de Len ; il y dépose souvent des antiquités en dépôt-vente."
+    }
+  ],
+  "suspects": [
+    {
+      "id": "leonard",
+      "name": "Leonard Marsh",
+      "role": "Horloger réparateur",
+      "color": "#2E3A33",
+      "symbol": "wrench.and.screwdriver.fill"
+    },
+    {
+      "id": "daniel",
+      "name": "Daniel Hayes",
+      "role": "Gendre, organisateur de la fête",
+      "color": "#2E3A4A",
+      "symbol": "briefcase.fill"
+    },
+    {
+      "id": "hazel",
+      "name": "Hazel Brooks",
+      "role": "Gouvernante",
+      "color": "#4A3B2E",
+      "symbol": "house.fill"
+    },
+    {
+      "id": "noah",
+      "name": "Noah Whitmore",
+      "role": "Petit-fils",
+      "color": "#3D2E4A",
+      "symbol": "graduationcap.fill"
+    }
+  ],
+  "culpritId": "leonard",
+  "ending": {
+    "truth": [
+      "Le 8 novembre, M. Whitmore a apporté la montre de gousset offerte en cadeau de mariage en 1966 à la boutique de Leonard Marsh pour la faire nettoyer et huiler.",
+      "Len a fabriqué une copie identique de l'extérieur, mais avec un couvercle arrière lisse, puis a mis la vraie en dépôt-vente chez Old Goldsmith Jewelers. Le soir de la fête, Len a lui-même livré la fausse à la maison pour que personne n'ait le temps de comparer.",
+      "L'annonce trouvée par Noah et la photo du couvercle arrière prise par Papi le soir du 7 novembre ont suffi pour récupérer la montre. Old Goldsmith Jewelers l'a rendue dès le lendemain matin."
+    ],
+    "wrongVerdictNote": "Le véritable auteur de l'échange est Leonard Marsh, l'horloger réparateur."
+  }
+}

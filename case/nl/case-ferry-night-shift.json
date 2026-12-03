@@ -1,0 +1,2306 @@
+{
+  "id": "ferry-night-shift",
+  "title": "De nachtdienst op de veerpont",
+  "language": "nl",
+  "voices": {
+    "Dennis Cole": {
+      "gender": "male"
+    },
+    "Mama": {
+      "gender": "female"
+    },
+    "Mevr. Dunn": {
+      "gender": "female"
+    },
+    "Nora Brandt": {
+      "gender": "female"
+    },
+    "Owen": {
+      "gender": "male"
+    },
+    "Tessa Marlow": {
+      "gender": "female"
+    },
+    "Onbekende vrouwenstem": {
+      "gender": "female"
+    },
+    "Victor Shaw": {
+      "gender": "male"
+    },
+    "Wes Dalton": {
+      "gender": "male"
+    }
+  },
+  "narrator": {
+    "name": "Owen Hale",
+    "role": "Verzekeringsonderzoeker",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "calls",
+      "contact": "Nora Brandt – kaartjesloket veersteiger Hollins Crossing",
+      "attempts": 4,
+      "answered": true,
+      "answeredBy": "Onbekende vrouwenstem",
+      "thoughts": [
+        "6:40 uur, 15 maart. Veersteiger Hollins Crossing meldt een veertocht buiten de dienstregeling, afgelopen nacht.",
+        "De kaartverkoper van die nachtdienst was Nora Brandt. De telefoon ging over tot hij afbrak.",
+        "Volgens de veersteiger was de dienstruimte leeg toen de ochtendploeg om 5:50 uur aankwam.",
+        "7:52 uur. Vierde poging."
+      ],
+      "audioFile": "intro_call.m4a",
+      "lines": [
+        {
+          "t": 0.4,
+          "speaker": "Mevr. Dunn",
+          "text": "Hallo? Deze telefoon ligt al die tijd te rinkelen in het kluisje in de dienstruimte."
+        },
+        {
+          "t": 5.0,
+          "speaker": "Owen",
+          "text": "U spreekt met Owen, van de vrachtverzekeraar. Is Nora daar?"
+        },
+        {
+          "t": 8.3,
+          "speaker": "Mevr. Dunn",
+          "text": "Nee. Ik ben Rhoda Dunn, beheerder van veersteiger Hollins Crossing."
+        },
+        {
+          "t": 11.9,
+          "speaker": "Mevr. Dunn",
+          "text": "Toen de ochtendploeg binnenkwam, was de dienstruimte leeg. Nora's lunchtrommel stond nog onaangeroerd op het bureau."
+        },
+        {
+          "t": 17.7,
+          "speaker": "Mevr. Dunn",
+          "text": "Nora bewaarde deze telefoon in haar kluisje. Als de verzekeraar hem komt ophalen, stel ik een overdrachtsrapport op."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "De telefoon die op de ochtend van 15 maart in dat kluisje rinkelde, was Nora's tweede telefoon. Om 8:30 uur diezelfde dag overhandigde Mevr. Dunn hem aan mij, met een ondertekend rapport."
+    },
+    {
+      "type": "text",
+      "text": "Ik ben Owen Hale, onderzoeker voor een vrachtverzekeraar. Nora Brandt verkocht kaartjes in de nachtdienst op Veersteiger Hollins Crossing en wordt sinds de nacht van 14 maart vermist."
+    },
+    {
+      "type": "text",
+      "text": "De eerste conclusie van de veersteiger: Nora liet om middernacht buiten de dienstregeling een vrachtwagen overvaren en is daarna vertrokken."
+    },
+    {
+      "type": "text",
+      "text": "Eén detail klopt niet: de kaartstrookjes op het dienstbureau waren droog en netjes op een rij gelegd, terwijl het die hele dienst regende."
+    },
+    {
+      "type": "text",
+      "text": "Ik heb de politie ingelicht. Het dossier vereist dat een tweede persoon de telefoon onafhankelijk doorneemt, dus ik open deze telefoon niet zelf."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Hoe nauwkeurig moet ik hem doorlezen?",
+          "replies": [
+            "Tot op het uur en de minuut, en elk bewijsstuk op de telefoon. Als ik me vergis, zeg het dan: het dossier heeft de waarheid nodig, geen geruststelling."
+          ]
+        },
+        {
+          "text": "Goed. Maar ik zeg je recht voor z'n raap wat ik zie.",
+          "replies": [
+            "Precies wat ik nodig heb. Elk uur en elke minuut, elk bewijsstuk; het dossier heeft de waarheid nodig, geen geruststelling."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "De agenda op de telefoon heeft één taak voor vandaag: 16:00 uur, Ivy ophalen van tekenles."
+    },
+    {
+      "type": "text",
+      "text": "De allereerste taak is klein: open de app Foto's en bekijk de foto van de vaarregeling, genomen op de avond van 14 maart."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "De telefoon staat open op de app Foto's. De foto van de vaarregeling van de avond van 14 maart is de eerste die je moet bekijken.",
+      "prompt": "Hoe laat staat de laatste overtocht op de vaarregeling?",
+      "accepted": [
+        "22:30",
+        "22.30",
+        "2230",
+        "22u30",
+        "10:30",
+        "half elf",
+        "half elf 's avonds",
+        "tien uur dertig",
+        "10.30 PM",
+        "1030",
+        "1030 PM",
+        "1030PM",
+        "10:30 PM",
+        "10:30PM",
+        "22:30 sharp",
+        "22h30",
+        "half past ten",
+        "half past ten pm",
+        "ten thirty",
+        "ten thirty pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "18:00",
+          "reply": "Dat is de middagovertocht. Lees de regel van de laatste overtocht."
+        },
+        {
+          "answer": "18 uur",
+          "reply": "Dat is de middagovertocht. Lees de regel van de laatste overtocht."
+        },
+        {
+          "answer": "18:00",
+          "reply": "Dat is de middagovertocht. Lees de regel van de laatste overtocht."
+        },
+        {
+          "answer": "12:00",
+          "reply": "Dat is de overtocht van twaalf uur 's middags. Lees de regel van de laatste overtocht."
+        },
+        {
+          "answer": "middag",
+          "reply": "Dat is de overtocht van twaalf uur 's middags. Lees de regel van de laatste overtocht."
+        },
+        {
+          "answer": "12:00",
+          "reply": "Dat is de overtocht van twaalf uur 's middags. Lees de regel van de laatste overtocht."
+        }
+      ],
+      "correctReply": "Juist, de laatste overtocht staat op de vaarregeling om 22:30 uur. Dit tijdstip zegt niet wie er daarna nog een overtocht heeft gevaren.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Kijk in de app Foto's, bij de foto van de vaarregeling.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de foto van de vaarregeling en lees de laatste regel.",
+          "appId": "photos",
+          "itemId": "p01"
+        },
+        {
+          "level": 3,
+          "text": "De regel van de laatste overtocht staat in de vierde rij van de tabel.",
+          "appId": "photos",
+          "itemId": "p01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Het tijdstip van de laatste geplande overtocht is bekend. Nora's notitie noemt de veerpont met nachtdienst van 14 maart.",
+      "prompt": "Onder welke code staat de veerpont met nachtdienst van 14 maart vermeld?",
+      "accepted": [
+        "F-07",
+        "F07",
+        "f 07",
+        "f7",
+        "F-7",
+        "code F-07",
+        "veerpont F-07",
+        "pont F-07",
+        "ferry F-07",
+        "ferry F07"
+      ],
+      "nearMisses": [
+        {
+          "answer": "F-03",
+          "reply": "Dat is de reservepont. Zoek de veerpont met nachtdienst van 14 maart."
+        }
+      ],
+      "correctReply": "Juist, de veerpont met nachtdienst op 14 maart heeft code F-07. Deze code zegt niet wie de pont om middernacht bestuurde.",
+      "unlocks": {
+        "apps": [
+          "calendar"
+        ],
+        "items": [
+          {
+            "id": "photos.p03",
+            "label": "Foto van de vrachtwagen op het wachtterrein"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lees de notities over de dienst.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "Open de notitie over de nachtdienst van 14 maart.",
+          "appId": "notes",
+          "itemId": "n2"
+        },
+        {
+          "level": 3,
+          "text": "De code van de veerpont begint met de letter F en staat op de eerste regel van de notitie.",
+          "appId": "notes",
+          "itemId": "n2"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "mediaOnly": true,
+      "context": "De agenda toont Tessa's vrachtrit op de ochtend van 14 maart. De foto van de vrachtwagen op het wachtterrein is net verschenen in de app Foto's.",
+      "prompt": "Wat is het kenteken van de vrachtwagen op die foto?",
+      "accepted": [
+        "6HTP 271",
+        "6HTP271",
+        "6htp-271",
+        "kenteken 6HTP 271",
+        "kenteken 6HTP271",
+        "nummerplaat 6HTP 271",
+        "nummerplaat 6HTP271",
+        "plate 6HTP 271",
+        "license plate 6HTP 271",
+        "license plate 6HTP271",
+        "plate 6HTP271"
+      ],
+      "nearMisses": [
+        {
+          "answer": "271",
+          "reply": "Je mist het eerste deel van het kenteken. Lees het hele kenteken."
+        },
+        {
+          "answer": "6HTP 217",
+          "reply": "De laatste twee cijfers zijn omgedraaid. Lees het kenteken nog eens."
+        },
+        {
+          "answer": "6HTP217",
+          "reply": "De laatste twee cijfers zijn omgedraaid. Lees het kenteken nog eens."
+        }
+      ],
+      "correctReply": "Juist, het kenteken op de foto is 6HTP 271. Dit kenteken zegt niet wanneer de vrachtwagen met de pont is overgevaren.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Kijk in de app Foto's, bij de foto van de vrachtwagen op het wachtterrein.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de foto van de vrachtwagen en zoom in op de laadbak.",
+          "appId": "photos",
+          "itemId": "p03"
+        },
+        {
+          "level": 3,
+          "text": "Het kenteken begint met 6H, dan nog twee letters, dan drie cijfers.",
+          "appId": "photos",
+          "itemId": "p03"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "Het kenteken van de vrachtwagen is bekend. Het afschrift toont twee betalingen van Tessa voor vrachtkosten.",
+      "prompt": "Hoeveel zijn Tessa's twee betalingen samen?",
+      "accepted": [
+        "2200",
+        "2.200",
+        "$2,200",
+        "$2200",
+        "2,2k",
+        "tweeduizend tweehonderd",
+        "tweeëntwintighonderd",
+        "2200 dollar",
+        "2,200",
+        "2.2k",
+        "2.2 k",
+        "twenty-two hundred",
+        "twenty two hundred",
+        "two thousand two hundred",
+        "2200 dollars",
+        "2,200 dollars",
+        "2,200 bucks"
+      ],
+      "nearMisses": [
+        {
+          "answer": "1360",
+          "reply": "Dat is de tweede betaling. Tel de eerste termijn erbij op."
+        },
+        {
+          "answer": "1,360",
+          "reply": "Dat is de tweede betaling. Tel de eerste termijn erbij op."
+        },
+        {
+          "answer": "$1,360",
+          "reply": "Dat is de tweede betaling. Tel de eerste termijn erbij op."
+        },
+        {
+          "answer": "840",
+          "reply": "Dat is de eerste termijn. Tel de tweede betaling erbij op."
+        },
+        {
+          "answer": "$840",
+          "reply": "Dat is de eerste termijn. Tel de tweede betaling erbij op."
+        }
+      ],
+      "correctReply": "Juist, de twee betalingen zijn samen $2,200. Dit bedrag zegt niet wie de extra vracht heeft vervoerd.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Kijk in het bankafschrift en zoek het geld dat van Tessa is ontvangen.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "Tessa's tweede betaling staat bij de transactie van 13 maart.",
+          "appId": "bank",
+          "itemId": "t-tessa-2"
+        },
+        {
+          "level": 3,
+          "text": "Tel $840 en $1,360 bij elkaar op.",
+          "appId": "bank",
+          "itemId": "t-tessa-2"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "Tessa's betalingen zijn opgeteld. In de app Dictafoon staat Wes' voicemail van de nacht van 14 maart.",
+      "prompt": "Hoe laat ging volgens Wes de bel van de veerpont?",
+      "accepted": [
+        "00:40",
+        "0:40",
+        "00.40",
+        "0040",
+        "00u40",
+        "twintig voor een",
+        "twintig voor één 's nachts",
+        "veertig minuten na middernacht",
+        "0.40",
+        "00h40",
+        "0h40",
+        "12.40 AM",
+        "1240",
+        "1240 AM",
+        "1240AM",
+        "12:40",
+        "12:40 AM",
+        "12:40 at night",
+        "12:40AM",
+        "forty minutes past midnight",
+        "forty past midnight",
+        "twelve forty",
+        "twelve forty am",
+        "twelve forty in the morning",
+        "twenty to one",
+        "twenty to one am"
+      ],
+      "nearMisses": [
+        {
+          "answer": "00:47",
+          "reply": "Dat is het tijdstip waarop de voicemail is opgenomen. Luister naar de zin waarin Wes zegt hoe laat de bel ging."
+        },
+        {
+          "answer": "12:47",
+          "reply": "Dat is het tijdstip waarop de voicemail is opgenomen. Luister naar de zin waarin Wes zegt hoe laat de bel ging."
+        },
+        {
+          "answer": "00:47",
+          "reply": "Dat is het tijdstip waarop de voicemail is opgenomen. Luister naar de zin waarin Wes zegt hoe laat de bel ging."
+        },
+        {
+          "answer": "0:47",
+          "reply": "Dat is het tijdstip waarop de voicemail is opgenomen. Luister naar de zin waarin Wes zegt hoe laat de bel ging."
+        }
+      ],
+      "correctReply": "Juist, volgens Wes ging de bel van de veerpont om 00:40 uur. Dit tijdstip zegt niet wie de pont bestuurde.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Luister naar de voicemails in Dictafoon.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Open Wes' voicemail van de nacht van 14 maart.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "Wes noemt het tijdstip van de bel in de tweede zin van de voicemail.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "Het tijdstip van de veerbel is bekend. De vrachtaangifte vermeldt het aantal kratten dat Tessa heeft aangegeven, en Nora's notitie vermeldt het aantal kratten dat op het wachtterrein is geteld.",
+      "prompt": "Hoeveel kratten staan er te veel op het wachtterrein?",
+      "accepted": [
+        "42",
+        "42 kratten",
+        "tweeënveertig",
+        "tweeenveertig",
+        "tweeënveertig kratten",
+        "tweeenveertig kratten",
+        "42 crates",
+        "forty-two",
+        "forty two",
+        "forty-two crates",
+        "forty two crates"
+      ],
+      "nearMisses": [
+        {
+          "answer": "126",
+          "reply": "Dat is het getelde aantal. Trek het aangegeven aantal ervan af."
+        },
+        {
+          "answer": "84",
+          "reply": "Dat is het aangegeven aantal. Trek het af van het getelde aantal."
+        }
+      ],
+      "correctReply": "Juist, er staan 42 kratten te veel op het wachtterrein. Dit overschot zegt niet wie die kratten heeft vervoerd.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lees de vrachtaangifte en de notitie over de krattentelling.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "De vrachtaangifte vermeldt het aangegeven aantal kratten. De notitie over de krattentelling vermeldt het getelde aantal.",
+          "appId": "mail",
+          "itemId": "m1"
+        },
+        {
+          "level": 3,
+          "text": "Reken 126 min 84.",
+          "appId": "mail",
+          "itemId": "m1"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "Het aantal overtollige kratten is bekend. De app Bestanden is open; de toegangscode bestaat uit twee gegevens die al op de telefoon staan.",
+      "prompt": "Welke wachtcode staat om 00:40 in het brandstoflogboek?",
+      "accepted": [
+        "W-3",
+        "W3",
+        "w 3",
+        "wacht W-3",
+        "code W-3",
+        "wachtcode W-3",
+        "wacht W3",
+        "watch W-3",
+        "watch code W-3",
+        "watch W3"
+      ],
+      "nearMisses": [
+        {
+          "answer": "W-1",
+          "reply": "Dat is de wachtcode die om 21:50 vertrok. Zoek de regel van 00:40."
+        },
+        {
+          "answer": "W-2",
+          "reply": "Dat is de wachtcode die om 22:05 binnenkwam. Zoek de regel van 00:40."
+        }
+      ],
+      "correctReply": "Juist, het brandstoflogboek vermeldt wachtcode W-3 om 00:40. Deze wachtcode zegt niet van wie de wacht is.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p12",
+            "label": "Foto van de dienstbalie"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Open de app Bestanden. De toegangscode combineert het huisnummer in het bericht van Mama en de dag van Ivy's verjaardag in de Agenda.",
+          "appId": "files"
+        },
+        {
+          "level": 2,
+          "text": "Open het brandstoflogboek van de nacht van 14 maart in de app Bestanden.",
+          "appId": "files",
+          "itemId": "d1"
+        },
+        {
+          "level": 3,
+          "text": "De regel van 00:40 vermeldt een wachtcode die begint met W-.",
+          "appId": "files",
+          "itemId": "d1"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "De wachtcode van 00:40 is bekend. De foto van de dienstbalie is zojuist verschenen in de app Foto's.",
+      "prompt": "Naast welk voorwerp hangt het W-3-label op die foto?",
+      "accepted": [
+        "regenjas",
+        "gele regenjas",
+        "gele regenjas met witte strepen",
+        "regenjas met witte strepen",
+        "regenjack",
+        "geel regenjack",
+        "oliejas",
+        "gele oliejas",
+        "raincoat",
+        "rain coat",
+        "yellow raincoat",
+        "yellow raincoat with white stripes",
+        "raincoat with white stripes",
+        "rain jacket",
+        "yellow rain jacket",
+        "rain jacket with white stripes",
+        "yellow rain jacket with white stripes",
+        "slicker",
+        "yellow slicker"
+      ],
+      "nearMisses": [
+        {
+          "answer": "dienstlogboek",
+          "reply": "Het dienstlogboek ligt onder het label. Kijk naar het grote voorwerp direct links naast het W-3-label."
+        },
+        {
+          "answer": "zaklamp",
+          "reply": "De zaklamp staat in de linkerhoek van de foto. Kijk naar het grote voorwerp direct links naast het W-3-label."
+        },
+        {
+          "answer": "waterfles",
+          "reply": "De waterfles staat in de rechterhoek van de foto. Kijk naar het grote voorwerp direct links naast het W-3-label."
+        },
+        {
+          "answer": "label W-1",
+          "reply": "Het andere label hangt erboven. Kijk naar het grote voorwerp direct links naast het W-3-label."
+        }
+      ],
+      "correctReply": "Juist, het W-3-label hangt naast een regenjas. Dit voorwerp zegt niet wie hem om middernacht droeg.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-marcus",
+            "label": "Bericht van Chauffeur Marcus"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Bekijk in de app Foto's de foto van de dienstbalie.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de foto van de dienstbalie en zoek het W-3-label.",
+          "appId": "photos",
+          "itemId": "p12"
+        },
+        {
+          "level": 3,
+          "text": "Het voorwerp dat je zoekt draag je in de regen; het hangt direct links naast het W-3-label.",
+          "appId": "photos",
+          "itemId": "p12"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "mediaOnly": true,
+      "context": "Het voorwerp naast het W-3-label is bekend. Het gesprek met Chauffeur Marcus is zojuist verschenen, met een bijgevoegde foto.",
+      "prompt": "Hoe laat geeft de klok aan op de foto die Chauffeur Marcus stuurde?",
+      "accepted": [
+        "00:55",
+        "0:55",
+        "00.55",
+        "0055",
+        "12:55",
+        "vijf voor een",
+        "vijf voor één",
+        "twaalf uur vijfenvijftig",
+        "0.55",
+        "00h55",
+        "0h55",
+        "12.55 AM",
+        "1255",
+        "1255 AM",
+        "1255AM",
+        "12:55 AM",
+        "12:55AM",
+        "five minutes to one",
+        "five to one",
+        "five to one am",
+        "twelve fifty five",
+        "twelve fifty five am",
+        "twelve fifty-five",
+        "twelve fifty-five am"
+      ],
+      "nearMisses": [
+        {
+          "answer": "01:02",
+          "reply": "Dat is het tijdstip waarop het bericht is verstuurd. Kijk naar de klok op de foto."
+        },
+        {
+          "answer": "1:02",
+          "reply": "Dat is het tijdstip waarop het bericht is verstuurd. Kijk naar de klok op de foto."
+        },
+        {
+          "answer": "01:02",
+          "reply": "Dat is het tijdstip waarop het bericht is verstuurd. Kijk naar de klok op de foto."
+        },
+        {
+          "answer": "00:40",
+          "reply": "Dat is het tijdstip van de veerbel. Kijk naar de klok op de foto die Chauffeur Marcus stuurde."
+        },
+        {
+          "answer": "12:40",
+          "reply": "Dat is het tijdstip van de veerbel. Kijk naar de klok op de foto die Chauffeur Marcus stuurde."
+        },
+        {
+          "answer": "00:40",
+          "reply": "Dat is het tijdstip van de veerbel. Kijk naar de klok op de foto die Chauffeur Marcus stuurde."
+        }
+      ],
+      "correctReply": "Juist, de klok op de foto die Chauffeur Marcus stuurde geeft 00:55 aan. Dit tijdstip zegt niet wie de veerboot bestuurde.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Video van de veerbrug"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lees het gesprek met Chauffeur Marcus in Berichten.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Open de bijgevoegde foto in het gesprek met Chauffeur Marcus.",
+          "appId": "messages",
+          "itemId": "c-marcus"
+        },
+        {
+          "level": 3,
+          "text": "De grote wijzer staat precies op de 11 en de kleine wijzer staat bij de 1.",
+          "appId": "messages",
+          "itemId": "c-marcus"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "mediaOnly": true,
+      "context": "Het tijdstip op de klok op de foto van Chauffeur Marcus is bekend. De video van de veerbrug is zojuist verschenen in de app Foto's.",
+      "prompt": "Welk tijdstip toont de tijdstempel wanneer de eerste vrachtwagen in de video verschijnt?",
+      "accepted": [
+        "00:41",
+        "0:41",
+        "00.41",
+        "0041",
+        "00:41:01",
+        "12:41",
+        "twaalf uur eenenveertig",
+        "negentien voor een",
+        "0.41",
+        "00h41",
+        "0h41",
+        "12.41 AM",
+        "1241",
+        "1241 AM",
+        "1241AM",
+        "12:41 AM",
+        "12:41:01 AM",
+        "12:41AM",
+        "twelve forty one",
+        "twelve forty one am",
+        "twelve forty-one",
+        "twelve forty-one am"
+      ],
+      "nearMisses": [
+        {
+          "answer": "00:40",
+          "reply": "Dat is de minuut waarin de opname begon. Kijk verder tot de vrachtwagen in beeld komt."
+        },
+        {
+          "answer": "12:40",
+          "reply": "Dat is de minuut waarin de opname begon. Kijk verder tot de vrachtwagen in beeld komt."
+        },
+        {
+          "answer": "00:40",
+          "reply": "Dat is de minuut waarin de opname begon. Kijk verder tot de vrachtwagen in beeld komt."
+        },
+        {
+          "answer": "00:40:55",
+          "reply": "Dat is de minuut waarin de opname begon. Kijk verder tot de vrachtwagen in beeld komt."
+        },
+        {
+          "answer": "00:55",
+          "reply": "Dat is de tijd op de klok van het busstation. Kijk naar de tijdstempel van de video."
+        },
+        {
+          "answer": "12:55",
+          "reply": "Dat is de tijd op de klok van het busstation. Kijk naar de tijdstempel van de video."
+        },
+        {
+          "answer": "00:55",
+          "reply": "Dat is de tijd op de klok van het busstation. Kijk naar de tijdstempel van de video."
+        }
+      ],
+      "correctReply": "Juist, de eerste vrachtwagen verschijnt op tijdstempel 00:41. Dit tijdstip zegt niet wie de vrachtwagen op de veerboot liet.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "voiceMemos.r5",
+            "label": "Nieuwe voicemail"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Bekijk de video van de veerbrug in de app Foto's.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de video van de veerbrug en kijk tot het einde van de opname.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "De vrachtwagen verschijnt in de zevende seconde van de opname.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "Het tijdstip waarop de vrachtwagen in de video verschijnt is bekend. Er is zojuist een nieuwe voicemail verschenen in Dictafoon.",
+      "prompt": "De nieuwe voicemail noemt een ontmoetingsplek voor de levering. Waar is dat?",
+      "accepted": [
+        "zandbank",
+        "bij de zandbank",
+        "op de zandbank",
+        "zandbank aan de rivier",
+        "zandplaat",
+        "bij de zandplaat",
+        "sandbank",
+        "the sandbank",
+        "at the sandbank",
+        "riverside sandbank",
+        "the riverside sandbank",
+        "sandbar",
+        "the sandbar",
+        "at the sandbar",
+        "sand bar",
+        "riverside sandbar"
+      ],
+      "nearMisses": [
+        {
+          "answer": "veersteiger",
+          "reply": "De veersteiger is een andere plek. Luister nog eens naar de zin over de ontmoetingsplek in de voicemail."
+        }
+      ],
+      "correctReply": "Juist, de voicemail noemt de zandbank als ontmoetingsplek voor de levering. Deze plek zegt niet van wie W-3 is.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p15",
+            "label": "Foto van het dienstrooster"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Luister naar de nieuwe voicemail in Dictafoon.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Open de voicemail van Dennis.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        },
+        {
+          "level": 3,
+          "text": "De ontmoetingsplek voor de levering wordt genoemd in de derde zin van de voicemail.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "context": "De ontmoetingsplek voor de levering is bekend. De foto van het dienstrooster is zojuist verschenen in de app Foto's.",
+      "prompt": "Welke naam staat op het rooster naast code W-3?",
+      "accepted": [
+        "Gordon",
+        "Gordon Hayes",
+        "kapitein Gordon Hayes",
+        "kapitein Gordon",
+        "kapitein Hayes",
+        "meneer Hayes",
+        "Hayes",
+        "meneer Gordon Hayes",
+        "Captain Gordon Hayes",
+        "Captain Gordon",
+        "Captain Hayes",
+        "Mr. Gordon",
+        "Mr. Hayes",
+        "Mr. Gordon Hayes"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Frank Tully",
+          "reply": "Dat is de regel van W-1. Zoek de regel van W-3."
+        },
+        {
+          "answer": "Frank",
+          "reply": "Dat is de regel van W-1. Zoek de regel van W-3."
+        },
+        {
+          "answer": "Wes Dalton",
+          "reply": "Dat is de regel van W-2. Zoek de regel van W-3."
+        },
+        {
+          "answer": "Wes",
+          "reply": "Dat is de regel van W-2. Zoek de regel van W-3."
+        }
+      ],
+      "correctReply": "Juist, op het rooster staat code W-3 naast Gordon Hayes. Deze naam sluit de keten van feiten op de telefoon.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Bekijk in de app Foto's de foto van het dienstrooster.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de foto van het dienstrooster en zoek de regel van W-3.",
+          "appId": "photos",
+          "itemId": "p15"
+        },
+        {
+          "level": 3,
+          "text": "De regel van W-3 staat in de derde rij van de tabel.",
+          "appId": "photos",
+          "itemId": "p15"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Dat klopt niet. Bekijk de feiten op de telefoon nog eens.",
+    "Komt niet overeen. Lees het item dat je net opende nog eens door.",
+    "Dat klopt niet. Het feit dat je zoekt staat nog op de telefoon.",
+    "Komt niet overeen. Controleer de tijden en getallen op de telefoon nog eens."
+  ],
+  "finalePrompt": "Dat zijn alle feiten op de telefoon. Wie heeft op basis van die feiten de nachtelijke vrachtovertocht uitgevoerd?",
+  "phone": {
+    "ownerName": "Nora Brandt",
+    "clock": "07:30",
+    "today": "2026-03-21",
+    "wallpaperColor": "#2E4A66",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#4A7BA6",
+        "symbol": "ferry.fill",
+        "caption": "Veersteiger Hollins Crossing",
+        "imageFile": "p02.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 3,
+        "markedDays": [
+          13,
+          14,
+          15,
+          21
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Berichten",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "Nog geen berichten",
+        "placeholderCaption": "Nora's berichten",
+        "badgeCount": 2
+      },
+      {
+        "id": "photos",
+        "name": "Foto's",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "Nog geen foto's",
+        "placeholderCaption": "Foto's op de telefoon",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notities",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nog geen notities",
+        "placeholderCaption": "Nora's notities",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Dictafoon",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nog geen opnames",
+        "placeholderCaption": "Opnames en voicemails",
+        "badgeCount": 0
+      },
+      {
+        "id": "bank",
+        "name": "Bank",
+        "symbol": "building.columns.fill",
+        "color": "#007AFF",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nog geen transacties",
+        "placeholderCaption": "Nora's afschrift",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "Mail",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nog geen mail",
+        "placeholderCaption": "Nora's mail",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "Agenda",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nog geen afspraken",
+        "placeholderCaption": "Nora's agenda",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "Bestanden",
+        "symbol": "folder.fill",
+        "color": "#8E8E93",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nog geen bestanden",
+        "placeholderCaption": "Met toegangscode beveiligde bestanden",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-mom",
+      "name": "Mama",
+      "color": "#C97B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-10T07:12",
+          "text": "Nora, mama woont op Millrace Street 18. Kom eens langs om te eten als je tijd hebt."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-10T07:20",
+          "text": "Oké mama. Ik kom dit weekend langs. Voor mijn eten tijdens de nachtdienst zorg ik zelf wel."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-14T17:02",
+          "text": "Vergeet vannacht niet te eten tijdens je dienst, lieverd."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-14T17:09",
+          "text": "Ja, ik heb mijn lunchtrommel bij me, mama."
+        }
+      ]
+    },
+    {
+      "id": "c-gordon",
+      "name": "Gordon Hayes",
+      "color": "#7BC95A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-13T09:15",
+          "text": "De vaardienstregeling blijft deze week hetzelfde. Nora, maak je geen zorgen."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T09:22",
+          "text": "Oké. Op de ochtend van 14 maart is er de vrachtovertocht van Tessa."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-14T19:00",
+          "text": "Het regent vannacht. Nora, controleer de veerbrug voor de laatste overtocht."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-14T19:06",
+          "text": "Oké. Ik ben klaar met controleren."
+        }
+      ]
+    },
+    {
+      "id": "c-victor",
+      "name": "Victor Shaw",
+      "color": "#C95A7B",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-14T22:10",
+          "text": "Waarom is het tarief voor motoren zo hoog? Ik maak deze overtocht zo vaak."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-14T22:14",
+          "text": "Het tarief staat op het prijsbord bij het loket. Kijkt u even."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-14T22:16",
+          "text": "Die prijs accepteer ik niet."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-14T22:20",
+          "text": "Ik reken precies de aangegeven prijs. Neemt u de laatste overtocht, meneer."
+        }
+      ]
+    },
+    {
+      "id": "c-tessa",
+      "name": "Tessa Marlow",
+      "color": "#B45AC9",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-13T09:02",
+          "text": "Ik heb de vrachtaangifte gestuurd, mevrouw. Mijn vrachtwagen staat te wachten op het terrein."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T09:10",
+          "text": "Ontvangen. Op de ochtend van 14 maart gaat de vrachtwagen mee met de eerste veerboot."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T16:40",
+          "text": "Ik heb het vrachtgeld betaald, mevrouw."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T16:47",
+          "text": "Oké. Zet je vrachtwagen wel op tijd in het magazijn."
+        }
+      ]
+    },
+    {
+      "id": "c-frank",
+      "name": "Frank Tully",
+      "color": "#5A7BC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-13T20:14",
+          "text": "De motor van de veerboot draait prima. Morgennacht heb jij motordienst."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T20:20",
+          "text": "Oké. Als er iets is, bel me in de dienstruimte."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-14T23:20",
+          "text": "Ik ga naar de werkplaats aan de overkant om de generator te repareren. Wes blijft op de steiger."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-14T23:26",
+          "text": "Oké. Ik heb het in het dienstlogboek gezet."
+        }
+      ]
+    },
+    {
+      "id": "c-landing",
+      "name": "Veersteiger Hollins Crossing",
+      "color": "#5AC9B4",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-12T08:00",
+          "text": "Wes: De veerbrug is glad door de regen. Iedereen rustig aan."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-12T08:05",
+          "text": "Goed. Ik zal passagiers eraan herinneren rustig over de veerbrug te lopen."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-13T16:30",
+          "text": "Rhoda: Op de ochtend van 14 maart is er de vrachtovertocht van Tessa."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-14T17:45",
+          "text": "Gordon: Het regent tijdens de dienst vannacht. Zet hem op, allemaal."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-14T17:50",
+          "text": "Oké. Ik begin mijn dienst om 18:00."
+        }
+      ]
+    },
+    {
+      "id": "c-rhoda",
+      "name": "Mevr. Dunn",
+      "color": "#C9A65A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-11T10:00",
+          "text": "Nora, deze week heb jij de nachtdienst op zaterdag."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-11T10:06",
+          "text": "Ja, mevrouw. Mag ik ruilen met Wes?"
+        },
+        {
+          "from": "them",
+          "time": "2026-03-11T10:12",
+          "text": "Wes staat samen met jou als reserve ingeroosterd. Jij houdt de hoofddienst."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-11T10:18",
+          "text": "Oké. Ik maak mijn lunchtrommel klaar."
+        }
+      ]
+    },
+    {
+      "id": "c-marcus",
+      "name": "Chauffeur Marcus",
+      "color": "#8A6BC9",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-03-13T15:40",
+          "text": "Mevrouw Brandt, de bus zit vannacht propvol passagiers."
+        },
+        {
+          "from": "me",
+          "time": "2026-03-13T15:47",
+          "text": "Oké. Rij voorzichtig."
+        },
+        {
+          "from": "them",
+          "time": "2026-03-15T01:02",
+          "text": "Ik zag Victor vannacht bij het busstation. Ik heb een foto gemaakt en die hierheen gestuurd.",
+          "imageFile": "chat01.jpg"
+        }
+      ],
+      "availableAfterQuestion": 8
+    }
+  ],
+  "photos": [
+    {
+      "id": "p15",
+      "fileName": "IMG_5201.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2026-03-08T09:00",
+      "location": "Dienstruimte",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Bord in de dienstruimte",
+      "description": "Het dienstrooster van de veersteiger heeft vier regels: Nora Brandt W-4, Frank Tully W-1, Gordon Hayes W-3, Wes Dalton W-2.",
+      "availableAfterQuestion": 11
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_5210.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2026-03-09T19:15",
+      "location": "Nora's huis",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Avondeten",
+      "description": "Een familiediner van vijf kleine gerechten op een rond serveerbord."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_5220.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2026-03-10T06:50",
+      "location": "Veersteiger",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Rivier in de ochtend",
+      "description": "De rivier in de ochtend met in de verte een veerboot en vroeg zonlicht."
+    },
+    {
+      "id": "p18",
+      "fileName": "IMG_5230.HEIC",
+      "imageFile": "p18.jpg",
+      "takenAt": "2026-03-10T08:30",
+      "location": "Dienstruimte",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Dienstlogboek",
+      "description": "In het dienstlogboek staan: nachtdienst om 18:00, overdracht om 06:00, inspectie van de veerbrug en registratie na elke overtocht."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_5241.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2026-03-11T09:12",
+      "location": "Kaartjesloket",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Kaartjesrollen bij het loket",
+      "description": "Drie kaartjesrollen en een kaartjesstempel bij het kaartjesloket."
+    },
+    {
+      "id": "p17",
+      "fileName": "IMG_5255.HEIC",
+      "imageFile": "p17.jpg",
+      "takenAt": "2026-03-11T17:45",
+      "location": "Veersteiger",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Middagveerboot",
+      "description": "De veerboot vertrekt 's middags van de steiger op de rivier."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_5263.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2026-03-12T17:30",
+      "location": "Dienstruimte",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Spullen in de dienstruimte",
+      "description": "Een gele regenjas met witte strepen aan een haak in de dienstruimte."
+    },
+    {
+      "id": "p16",
+      "fileName": "IMG_5270.HEIC",
+      "imageFile": "p16.jpg",
+      "takenAt": "2026-03-12T12:10",
+      "location": "Veersteiger",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Kat op de veersteiger",
+      "description": "Een kat die op de veersteiger ligt."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_5280.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2026-03-13T07:20",
+      "location": "Veersteiger",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Aanmerende veerboot",
+      "description": "De veerboot meert overdag aan op de rivier."
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_5288.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2026-03-13T08:25",
+      "location": "Kaartjesloket",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Papieren bij het kaartjesloket",
+      "description": "De vrachtaangifte vermeldt aangiftedatum 13 maart 2026, vrachteigenaar Tessa Marlow, landbouwproducten, alle papieren ontvangen."
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_5295.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2026-03-13T13:05",
+      "location": "Machinekamer",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Monitor in de machinekamer",
+      "description": "Het meterscherm van de veerbootmotor toont het getal 418."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_5302.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2026-03-14T16:40",
+      "location": "Wachtterrein",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Vrachtwagen op het wachtterrein",
+      "description": "Een vrachtwagen met kratten op het wachtterrein, kenteken 6HTP 271.",
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_5310.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2026-03-14T18:10",
+      "location": "Dienstruimte",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Dienstbureau bij aanvang dienst",
+      "description": "Een lunchtrommel op het dienstbureau bij het begin van de nachtdienst."
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_5318.HEIC",
+      "imageFile": "p12.jpg",
+      "takenAt": "2026-03-14T19:20",
+      "location": "Dienstruimte",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Dienstbureau",
+      "description": "Op het dienstbureau liggen drie wachtlabels W-1, W-2, W-3, een dienstlogboek, een zaklamp, een waterfles en een gele regenjas met witte strepen direct links van het label W-3.",
+      "availableAfterQuestion": 7
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_5325.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2026-03-14T20:30",
+      "location": "Werkplaats aan de overkant",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Reparatiewerkplaats",
+      "description": "Een generator in de reparatiewerkplaats aan de overkant."
+    },
+    {
+      "id": "p01",
+      "fileName": "IMG_5333.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-03-14T21:35",
+      "location": "Dienstruimte",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Vaarschema",
+      "description": "Het vaarschema vermeldt: eerste overtocht 05:30, middagovertocht 12:00, namiddagovertocht 18:00, laatste overtocht 22:30."
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_5340.HEIC",
+      "imageFile": "p11.jpg",
+      "takenAt": "2026-03-14T23:40",
+      "location": "Veerbrug",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Regen op de veerbrug",
+      "description": "Regen die 's nachts op de veerbrug valt."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_5347.HEIC",
+      "imageFile": "p13.jpg",
+      "takenAt": "2026-03-15T05:55",
+      "location": "Dienstruimte",
+      "color": "#4A7BA6",
+      "symbol": "ferry.fill",
+      "caption": "Dienstbureau 's ochtends",
+      "description": "Droge, netjes op een rij gelegde kaartjesstrookjes op het dienstbureau, met de naam Victor Shaw erop."
+    }
+  ],
+  "videos": [
+    {
+      "id": "v02",
+      "fileName": "VID_2010.MOV",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2026-03-13T15:00",
+      "durationSec": 8,
+      "location": "Veersteiger",
+      "caption": "Camera veersteiger",
+      "description": "De camera van de veersteiger legt overdag het aanmeren van de veerboot vast, tijdstempel 13 maart 2026 15:00."
+    },
+    {
+      "id": "v01",
+      "fileName": "VID_2021.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2026-03-15T00:40",
+      "durationSec": 8,
+      "location": "Veerbrug",
+      "caption": "Camera veerbrug",
+      "description": "Nachtcamera bij de veerbrug. Het eerste beeld toont alleen de veerbrug en de veerboot. Op tijdstempel 00:41:01 rijdt een vrachtwagen met kratten de veerboot op, en naast de vrachtwagen staat iemand in een gele regenjas met witte strepen.",
+      "availableAfterQuestion": 9
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Niet vergeten",
+      "modifiedAt": "2026-03-08T08:00",
+      "body": "Toegangscode app Bestanden: huisnummer van mama, daarna de dag van Ivy's verjaardag.\nNachtdienst begint om 18:00.\nLunchtrommel gaat op het dienstbureau."
+    },
+    {
+      "id": "n2",
+      "title": "Dienst 14 maart",
+      "modifiedAt": "2026-03-14T18:05",
+      "body": "Veerboot nachtdienst 14 maart: F-07.\nReserveveerboot: F-03.\nDienst begint om 18:00."
+    },
+    {
+      "id": "n3",
+      "title": "Kratten geteld 14 maart",
+      "modifiedAt": "2026-03-14T23:08",
+      "body": "Op het wachtterrein 126 kratten geteld.\nKlaar met tellen om 23:08.\nDe hele dienst regen."
+    },
+    {
+      "id": "n4",
+      "title": "Kaartgeld nachtdienst",
+      "modifiedAt": "2026-03-12T21:00",
+      "body": "Motorkaartje: $4 per stuk.\nNachtdienst verkocht 30 motorkaartjes.\nTotaal $120."
+    },
+    {
+      "id": "n5",
+      "title": "Maaltijdgeld dienst",
+      "modifiedAt": "2026-03-10T12:00",
+      "body": "Maaltijdgeld dienst: 6 personen, $7 per persoon.\nTotaal $42.\nNa de dienst eerlijk verdelen."
+    },
+    {
+      "id": "n6",
+      "title": "Taken bij regen",
+      "modifiedAt": "2026-03-11T18:00",
+      "body": "Controleer de veerbrug vóór de laatste overtocht.\nZeg passagiers dat ze langzaam over de veerbrug lopen.\nVeeg na de dienst het dienstbureau droog."
+    },
+    {
+      "id": "n7",
+      "title": "Werkrooster",
+      "modifiedAt": "2026-03-09T08:00",
+      "body": "Nora: kaartverkoop nachtdienst.\nWes: helpen bij de steiger en veerbrug.\nFrank: dienst bij de veerbootmotor.\nGordon: veerboot varen volgens rooster."
+    },
+    {
+      "id": "n8",
+      "title": "Huishoudelijke klusjes",
+      "modifiedAt": "2026-03-10T20:00",
+      "body": "Ivy heeft zaterdagmiddag tekenles.\nMeer boodschappen halen voor mama.\nLunchtrommel afwassen na de nachtdienst."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Tessa Marlow",
+      "address": "tessa@marlowfarms.example",
+      "to": "Nora Brandt",
+      "subject": "Vrachtaangifte, 84 kratten",
+      "time": "2026-03-13T09:00",
+      "unread": false,
+      "body": "Nora,\nIk geef 84 kratten landbouwproducten aan voor de ochtendovertocht op 14 maart.\nMijn vrachtwagen staat te wachten op het wachtterrein.\nIk betaal de vrachtkosten in twee termijnen.\nTessa. Tel. (555) 013-2714.",
+      "attachments": [
+        {
+          "name": "vrachtaangifte.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "from": "Riverbend Savings",
+      "address": "notices@riverbendsavings.example",
+      "to": "Nora Brandt",
+      "subject": "Bericht spaarrente",
+      "time": "2026-03-11T09:00",
+      "unread": false,
+      "body": "Geachte klant,\nRiverbend Savings maakt de rente bekend voor sparen met een looptijd van 6 maanden.\nMeer informatie bij de servicebalie.",
+      "attachments": []
+    },
+    {
+      "id": "m3",
+      "from": "Mevr. Dunn",
+      "address": "rdunn@hollinslanding.example",
+      "to": "Nora Brandt",
+      "subject": "Dienstrooster deze week",
+      "time": "2026-03-11T10:30",
+      "unread": false,
+      "body": "Nora,\nDeze week heb jij de zaterdagnachtdienst.\nWes is je reserve bij de veerbrug.\nRhoda.",
+      "attachments": []
+    },
+    {
+      "id": "m4",
+      "from": "Harlan Fuel Supply",
+      "address": "billing@harlanfuel.example",
+      "to": "Nora Brandt",
+      "subject": "Brandstoffactuur maart",
+      "time": "2026-03-12T08:00",
+      "unread": false,
+      "body": "Geachte veersteiger,\nBijgevoegd vindt u de brandstoffactuur van maart.\nGelieve binnen een week te betalen.\nHarlan Fuel Supply.",
+      "attachments": []
+    },
+    {
+      "id": "m5",
+      "from": "Eastbank Repair Workshop",
+      "address": "service@eastbankworks.example",
+      "to": "Nora Brandt",
+      "subject": "Reparatiebon generator",
+      "time": "2026-03-15T02:30",
+      "unread": false,
+      "body": "Geachte veersteiger,\nMonteur Frank Tully heeft de generator in de werkplaats gerepareerd van 23:50 op 14 maart tot 01:10 op 15 maart.\nDe generator draait weer normaal.\nEastbank Workshop.",
+      "attachments": []
+    },
+    {
+      "id": "m6",
+      "from": "Magazijn Hollins Crossing",
+      "address": "dispatch@hollinswarehouse.example",
+      "to": "Nora Brandt",
+      "subject": "Vrachtwagen is het magazijn binnengereden",
+      "time": "2026-03-14T23:15",
+      "unread": true,
+      "body": "Hallo Nora,\nDe vrachtwagen van vrachteigenaar Tessa Marlow is om 23:15 het magazijn binnengereden.\nDe lading is volledig in het magazijn gelost.\nMagazijn Hollins Crossing.",
+      "attachments": []
+    }
+  ],
+  "bank": {
+    "bankName": "Riverbend Savings",
+    "accountName": "Nora Brandt",
+    "accountNumber": "7315",
+    "balance": 8928,
+    "transactions": [
+      {
+        "id": "t-tickets-4",
+        "direction": "in",
+        "counterparty": "Kaartverkoop ochtenddienst",
+        "memo": "KAARTVERKOOP OCHTENDDIENST",
+        "amount": 196,
+        "date": "2026-03-15",
+        "status": "completed"
+      },
+      {
+        "id": "t-rope",
+        "direction": "out",
+        "counterparty": "Leverancier meertouwen",
+        "memo": "AANKOOP MEERTOUWEN",
+        "amount": 1400,
+        "date": "2026-03-14",
+        "status": "declined"
+      },
+      {
+        "id": "t-gas",
+        "direction": "out",
+        "counterparty": "Harlan Tankstation",
+        "memo": "BRANDSTOF VOERTUIG STEIGER",
+        "amount": 90,
+        "date": "2026-03-14",
+        "status": "completed"
+      },
+      {
+        "id": "t-water",
+        "direction": "out",
+        "counterparty": "Watervoorziening Hollins Crossing",
+        "memo": "WATERREKENING STEIGER",
+        "amount": 108,
+        "date": "2026-03-14",
+        "status": "completed"
+      },
+      {
+        "id": "t-tickets-3",
+        "direction": "in",
+        "counterparty": "Kaartverkoop nachtdienst",
+        "memo": "KAARTVERKOOP NACHTDIENST",
+        "amount": 144,
+        "date": "2026-03-14",
+        "status": "completed"
+      },
+      {
+        "id": "t-dock-fee",
+        "direction": "out",
+        "counterparty": "Beheerkantoor veersteiger",
+        "memo": "LIGGELD STEIGER MAART",
+        "amount": 900,
+        "date": "2026-03-13",
+        "status": "completed"
+      },
+      {
+        "id": "t-tessa-2",
+        "direction": "in",
+        "counterparty": "Tessa Marlow",
+        "memo": "VRACHTKOSTEN TERMIJN TWEE",
+        "amount": 1360,
+        "date": "2026-03-13",
+        "status": "completed"
+      },
+      {
+        "id": "t-tessa-1",
+        "direction": "in",
+        "counterparty": "Tessa Marlow",
+        "memo": "VRACHTKOSTEN TERMIJN EEN",
+        "amount": 840,
+        "date": "2026-03-13",
+        "status": "completed"
+      },
+      {
+        "id": "t-repair",
+        "direction": "out",
+        "counterparty": "Eastbank Repair Workshop",
+        "memo": "REPARATIE GENERATOR",
+        "amount": 640,
+        "date": "2026-03-10",
+        "status": "completed"
+      },
+      {
+        "id": "t-tickets-2",
+        "direction": "in",
+        "counterparty": "Kaartverkoop dagdienst",
+        "memo": "KAARTVERKOOP DAGDIENST",
+        "amount": 490,
+        "date": "2026-03-09",
+        "status": "completed"
+      },
+      {
+        "id": "t-fuel",
+        "direction": "out",
+        "counterparty": "Harlan Fuel Supply",
+        "memo": "BRANDSTOF VEERBOOT",
+        "amount": 1960,
+        "date": "2026-03-07",
+        "status": "completed"
+      },
+      {
+        "id": "t-tickets-1",
+        "direction": "in",
+        "counterparty": "Kaartverkoop nachtdienst",
+        "memo": "KAARTVERKOOP NACHTDIENST",
+        "amount": 120,
+        "date": "2026-03-06",
+        "status": "completed"
+      },
+      {
+        "id": "t-crew-pay",
+        "direction": "out",
+        "counterparty": "Ploeg nachtdienst",
+        "memo": "LOON NACHTDIENST",
+        "amount": 2200,
+        "date": "2026-03-05",
+        "status": "completed"
+      },
+      {
+        "id": "t-groceries",
+        "direction": "out",
+        "counterparty": "Hartley's Grocery",
+        "memo": "BOODSCHAPPEN VOOR MAMA",
+        "amount": 76,
+        "date": "2026-03-03",
+        "status": "completed"
+      },
+      {
+        "id": "t-electric",
+        "direction": "out",
+        "counterparty": "Elektriciteit Hollins Crossing",
+        "memo": "ELEKTRICITEITSREKENING FEBRUARI",
+        "amount": 248,
+        "date": "2026-03-02",
+        "status": "completed"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Steigeroverleg, begin van de week",
+      "start": "2026-03-09T08:00",
+      "allDay": false,
+      "color": "#4A7BA6",
+      "end": "2026-03-09T09:00",
+      "location": "Dienstruimte"
+    },
+    {
+      "id": "e2",
+      "title": "Onderhoud veerboot",
+      "start": "2026-03-10T13:00",
+      "allDay": false,
+      "color": "#4A7BA6",
+      "end": "2026-03-10T15:00",
+      "location": "Veersteiger",
+      "note": "Motorcontrole"
+    },
+    {
+      "id": "e3",
+      "title": "Vrachtaangifte ophalen",
+      "start": "2026-03-13T09:00",
+      "allDay": false,
+      "color": "#4A7BA6",
+      "end": "2026-03-13T09:30",
+      "location": "Kaartjesloket",
+      "note": "Lading van Tessa"
+    },
+    {
+      "id": "e4",
+      "title": "Ochtendovertocht vracht",
+      "start": "2026-03-14T05:30",
+      "allDay": false,
+      "color": "#4A7BA6",
+      "end": "2026-03-14T06:30",
+      "location": "Veersteiger",
+      "note": "Vrachtwagen van Tessa"
+    },
+    {
+      "id": "e5",
+      "title": "Begin nachtdienst",
+      "start": "2026-03-14T18:00",
+      "allDay": false,
+      "color": "#4A7BA6",
+      "end": "2026-03-14T18:15",
+      "location": "Dienstruimte"
+    },
+    {
+      "id": "e6",
+      "title": "Overdracht ochtenddienst",
+      "start": "2026-03-15T06:00",
+      "allDay": false,
+      "color": "#4A7BA6",
+      "end": "2026-03-15T06:30",
+      "location": "Dienstruimte"
+    },
+    {
+      "id": "e7",
+      "title": "Marktboodschappen voor mama",
+      "start": "2026-03-16T07:00",
+      "allDay": false,
+      "color": "#4A7BA6",
+      "end": "2026-03-16T08:00",
+      "location": "Hollins Crossing Markt"
+    },
+    {
+      "id": "e8",
+      "title": "Inspectie veerbrug",
+      "start": "2026-03-17T16:00",
+      "allDay": false,
+      "color": "#4A7BA6",
+      "end": "2026-03-17T17:00",
+      "location": "Veerbrug"
+    },
+    {
+      "id": "e9",
+      "title": "Veiligheidsoverleg steiger",
+      "start": "2026-03-19T08:00",
+      "allDay": false,
+      "color": "#4A7BA6",
+      "end": "2026-03-19T09:30",
+      "location": "Dienstruimte"
+    },
+    {
+      "id": "e10",
+      "title": "Verjaardag Ivy",
+      "start": "2026-06-09",
+      "allDay": true,
+      "color": "#4A7BA6",
+      "location": "Huis van Nora",
+      "note": "Ivy wordt 9"
+    },
+    {
+      "id": "e11",
+      "title": "Maaltijdgeld dienst betalen",
+      "start": "2026-03-15T12:00",
+      "allDay": false,
+      "color": "#4A7BA6",
+      "end": "2026-03-15T12:30",
+      "location": "Dienstruimte"
+    },
+    {
+      "id": "e12",
+      "title": "Ivy ophalen van tekenles",
+      "start": "2026-03-21T16:00",
+      "allDay": false,
+      "color": "#4A7BA6",
+      "end": "2026-03-21T16:30",
+      "location": "Buurtkunstcentrum"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r6",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-12T07:40",
+      "durationSec": 16,
+      "audioFile": "r6.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Mama",
+          "text": "Nora, met mama."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Mama",
+          "text": "Vergeet niet te eten tijdens je nachtdienst, lieverd."
+        },
+        {
+          "t": 4.1,
+          "speaker": "Mama",
+          "text": "Ik heb wat soep thuis voor je neergezet."
+        },
+        {
+          "t": 6.0,
+          "speaker": "Mama",
+          "text": "Kom dit weekend bij me eten."
+        },
+        {
+          "t": 8.0,
+          "speaker": "Mama",
+          "text": "Ik maak stoofvlees."
+        },
+        {
+          "t": 9.5,
+          "speaker": "Mama",
+          "text": "Neem kleine Ivy mee, hè."
+        },
+        {
+          "t": 11.4,
+          "speaker": "Mama",
+          "text": "Als het regent, rustig aan."
+        },
+        {
+          "t": 13.1,
+          "speaker": "Mama",
+          "text": "Ik verwacht je dit weekend."
+        }
+      ],
+      "caller": "Mama"
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-13T17:05",
+      "durationSec": 16,
+      "audioFile": "r4.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Tessa Marlow",
+          "text": "Mevrouw Brandt, met Tessa."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Tessa Marlow",
+          "text": "Ik bevestig dat de lading volledig is aangegeven."
+        },
+        {
+          "t": 3.9,
+          "speaker": "Tessa Marlow",
+          "text": "Ik heb de vrachtkosten betaald, mevrouw."
+        },
+        {
+          "t": 5.5,
+          "speaker": "Tessa Marlow",
+          "text": "Mijn vrachtwagen staat te wachten op het wachtterrein."
+        },
+        {
+          "t": 7.4,
+          "speaker": "Tessa Marlow",
+          "text": "Morgenochtend gaat de vrachtwagen mee met de eerste veerboot."
+        },
+        {
+          "t": 9.1,
+          "speaker": "Tessa Marlow",
+          "text": "Mijn lading is landbouwproducten."
+        },
+        {
+          "t": 10.6,
+          "speaker": "Tessa Marlow",
+          "text": "Wilt u de papieren voor me nakijken?"
+        },
+        {
+          "t": 12.0,
+          "speaker": "Tessa Marlow",
+          "text": "Heel erg bedankt."
+        },
+        {
+          "t": 13.5,
+          "speaker": "Tessa Marlow",
+          "text": "Ik kom morgen vroeg langs bij de steiger."
+        }
+      ],
+      "caller": "Tessa Marlow"
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-14T22:25",
+      "durationSec": 16,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Victor Shaw",
+          "text": "Mevrouw Brandt, met Victor."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Victor Shaw",
+          "text": "Het tarief voor motoren is te hoog."
+        },
+        {
+          "t": 3.7,
+          "speaker": "Victor Shaw",
+          "text": "Ik maak deze overtocht zo vaak."
+        },
+        {
+          "t": 5.2,
+          "speaker": "Victor Shaw",
+          "text": "Kijkt u nog eens naar het tarief voor me?"
+        },
+        {
+          "t": 6.6,
+          "speaker": "Victor Shaw",
+          "text": "Ik neem nu de laatste overtocht."
+        },
+        {
+          "t": 8.0,
+          "speaker": "Victor Shaw",
+          "text": "Ik moet nog naar het busstation."
+        },
+        {
+          "t": 9.5,
+          "speaker": "Victor Shaw",
+          "text": "Bel me terug."
+        },
+        {
+          "t": 10.8,
+          "speaker": "Victor Shaw",
+          "text": "Ik wacht bij het kaartjesloket."
+        },
+        {
+          "t": 12.2,
+          "speaker": "Victor Shaw",
+          "text": "Het giet, mevrouw."
+        },
+        {
+          "t": 13.5,
+          "speaker": "Victor Shaw",
+          "text": "Ik ga naar huis, mevrouw."
+        }
+      ],
+      "caller": "Victor Shaw"
+    },
+    {
+      "id": "r1",
+      "kind": "memo",
+      "recordedAt": "2026-03-15T00:20",
+      "durationSec": 19,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.3,
+          "speaker": "Nora Brandt",
+          "text": "Klaar met kratten tellen op het wachtterrein."
+        },
+        {
+          "t": 2.9,
+          "speaker": "Nora Brandt",
+          "text": "De hele nachtdienst regen."
+        },
+        {
+          "t": 5.2,
+          "speaker": "Nora Brandt",
+          "text": "De veerbrug is glad, passagiers lopen langzaam."
+        },
+        {
+          "t": 8.4,
+          "speaker": "Nora Brandt",
+          "text": "De lunchtrommel staat nog op het dienstbureau."
+        },
+        {
+          "t": 10.6,
+          "speaker": "Nora Brandt",
+          "text": "De tweede telefoon ligt in het kluisje."
+        },
+        {
+          "t": 13.1,
+          "speaker": "Nora Brandt",
+          "text": "Morgenochtend is de dienstoverdracht om zes uur."
+        },
+        {
+          "t": 16.0,
+          "speaker": "Nora Brandt",
+          "text": "Vergeet niet na elke overtocht te noteren."
+        }
+      ],
+      "title": "Diensttaken, nacht van 14 maart"
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-15T00:47",
+      "durationSec": 15,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Wes Dalton",
+          "text": "Mevrouw Brandt, met Wes."
+        },
+        {
+          "t": 2.3,
+          "speaker": "Wes Dalton",
+          "text": "De scheepsbel ging om twintig voor één."
+        },
+        {
+          "t": 4.2,
+          "speaker": "Wes Dalton",
+          "text": "Ik sta bovenaan de veerbrug."
+        },
+        {
+          "t": 5.8,
+          "speaker": "Wes Dalton",
+          "text": "Het giet, mevrouw."
+        },
+        {
+          "t": 7.4,
+          "speaker": "Wes Dalton",
+          "text": "Ik heb u gebeld, maar u nam niet op."
+        },
+        {
+          "t": 9.1,
+          "speaker": "Wes Dalton",
+          "text": "Ik ga terug naar de dienstruimte."
+        },
+        {
+          "t": 10.4,
+          "speaker": "Wes Dalton",
+          "text": "Morgenochtend draag ik de dienst over."
+        },
+        {
+          "t": 12.1,
+          "speaker": "Wes Dalton",
+          "text": "Als u dit hoort, bel me terug."
+        }
+      ],
+      "caller": "Wes Dalton"
+    },
+    {
+      "id": "r5",
+      "kind": "voicemail",
+      "recordedAt": "2026-03-16T09:15",
+      "durationSec": 15,
+      "audioFile": "r5.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Dennis Cole",
+          "text": "Mevrouw Brandt, met Dennis."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Dennis Cole",
+          "text": "Meneer Hayes bood me een paar kratten goederen aan."
+        },
+        {
+          "t": 4.0,
+          "speaker": "Dennis Cole",
+          "text": "Meneer Hayes heeft afgesproken om morgennacht te leveren bij de zandbank."
+        },
+        {
+          "t": 5.9,
+          "speaker": "Dennis Cole",
+          "text": "Ik bel even om het na te gaan."
+        },
+        {
+          "t": 7.5,
+          "speaker": "Dennis Cole",
+          "text": "Ik koop goederen om door te verkopen."
+        },
+        {
+          "t": 9.1,
+          "speaker": "Dennis Cole",
+          "text": "De prijs van meneer Hayes is lager dan die van de steiger."
+        },
+        {
+          "t": 10.9,
+          "speaker": "Dennis Cole",
+          "text": "Het leek me vreemd, dus ik bel u even."
+        },
+        {
+          "t": 12.7,
+          "speaker": "Dennis Cole",
+          "text": "Bel me terug, mevrouw."
+        }
+      ],
+      "caller": "Dennis Cole",
+      "availableAfterQuestion": 10
+    }
+  ],
+  "files": {
+    "passcode": "1809",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "Brandstoflog 14 mrt.pdf",
+        "type": "pdf",
+        "date": "2026-03-14",
+        "size": "82 KB",
+        "textBody": "BRANDSTOFLOG — NACHT VAN 14 maart 2026\n21:50  W-1  uit\n22:05  W-2  in\n00:40  W-3  motor aan\n02:10  W-3  motor uit",
+        "description": "Log van wachtcodes en draaitijden van de motor voor de nacht van 14 maart."
+      },
+      {
+        "id": "d2",
+        "name": "Vrachtaangifte 13 mrt.pdf",
+        "type": "pdf",
+        "date": "2026-03-13",
+        "size": "94 KB",
+        "textBody": "VRACHTAANGIFTE\nDatum aangifte: 13 maart 2026\nVrachteigenaar: Tessa Marlow\nKratten: 84\nLading: landbouwproducten\nOntvanger papieren: Nora Brandt",
+        "description": "Vrachtaangifte van vrachteigenaar Tessa."
+      },
+      {
+        "id": "d3",
+        "name": "Log kaartstrookjes 14 mrt.txt",
+        "type": "text",
+        "date": "2026-03-14",
+        "size": "11 KB",
+        "textBody": "LOG KAARTSTROOKJES — 14 maart 2026\nTK-8810  verkocht\nTK-8811  verkocht\nTK-8812  verkocht\nTK-8813  niet verkocht",
+        "description": "Log van de nummers van kaartstrookjes op 14 maart."
+      },
+      {
+        "id": "d4",
+        "name": "Inventaris kratten 15 mrt.txt",
+        "type": "text",
+        "date": "2026-03-15",
+        "size": "10 KB",
+        "textBody": "INVENTARIS KRATTEN — OCHTEND VAN 15 maart 2026\nLege kratten terug op terrein: 42 kratten\nBeschadigde kratten: 6 kratten\nInventaris geregistreerd.",
+        "description": "Inventarisbon kratten, ochtend van 15 maart."
+      },
+      {
+        "id": "d5",
+        "name": "Reglement veersteiger.pdf",
+        "type": "pdf",
+        "date": "2026-01-05",
+        "size": "110 KB",
+        "textBody": "REGLEMENT VEERSTEIGER\nDe veerboot vaart uitsluitend volgens de gepubliceerde dienstregeling.\nVracht die met de veerboot overvaart, moet een vrachtaangifte hebben.\nDienstploegen registreren na elke overtocht.",
+        "description": "Bedrijfsregels van de veersteiger."
+      }
+    ]
+  },
+  "suspects": [
+    {
+      "id": "gordon",
+      "name": "Gordon Hayes",
+      "role": "Kapitein",
+      "color": "#7BC95A",
+      "symbol": "ferry.fill"
+    },
+    {
+      "id": "victor",
+      "name": "Victor Shaw",
+      "role": "Passagier",
+      "color": "#C95A7B",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "frank",
+      "name": "Frank Tully",
+      "role": "Monteur veerboot",
+      "color": "#5A7BC9",
+      "symbol": "wrench.fill"
+    },
+    {
+      "id": "tessa",
+      "name": "Tessa Marlow",
+      "role": "Eigenaar landbouwproducten",
+      "color": "#B45AC9",
+      "symbol": "bag.fill"
+    }
+  ],
+  "culpritId": "gordon",
+  "ending": {
+    "truth": [
+      "Op 13 maart gaf Tessa 84 kratten aan en betaalde ze het volledige vrachttarief van $2,200, zoals vastgelegd in de vrachtaangifte en het afschrift. Volgens de dienstregeling vertrok de laatste overtocht om 22:30, maar de bel van de veerboot luidde om 00:40.",
+      "In de nacht van 14 maart telde Nora 126 kratten op het wachtterrein, 42 meer dan de 84 aangegeven kratten. Het brandstoflogboek vermeldt dat wachtcode W-3 de motor om 00:40 startte en om 02:10 uitzette.",
+      "De camera bij de oprit van de veerboot legt vast hoe de vrachtwagen om 00:41 aan boord rijdt, met naast de vrachtwagen iemand in een gele regenjas met witte strepen. De foto van de dienstbalie toont het W-3-label naast die regenjas.",
+      "Victor maakte om 22:10 ruzie over een kaartje, maar de foto van chauffeur Marcus toont de klok van het busstation op 00:55. Frank repareerde van 23:50 tot 01:10 de generator in de werkplaats aan de overkant, en Tessa's aangegeven vrachtwagen reed om 23:15 het magazijn binnen.",
+      "Op het dienstrooster staat code W-3 naast Gordon Hayes, en uit de voicemail van Dennis blijkt dat Gordon aanbood vracht buiten de ladinglijst om te vervoeren en een levering bij de zandbank regelde. Nora kwam op de ochtend van 21 maart veilig thuis.",
+      "Bedankt dat je deze hele telefoon hebt doorgelezen. De lunchtrommel op de dienstbalie heeft Nora vanochtend mee naar huis genomen om af te wassen."
+    ],
+    "wrongVerdictNote": "Verkeerde persoon. Vergelijk het brandstoflogboek nog eens met het dienstrooster, en vergelijk de tijd op de klok in de foto van chauffeur Marcus met het tijdstip waarop de vrachtwagen in de video aan boord van de veerboot reed."
+  }
+}

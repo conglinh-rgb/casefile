@@ -1,0 +1,2075 @@
+{
+  "id": "cold-storage",
+  "title": "시즌 끝의 냉동창고",
+  "language": "ko",
+  "voices": {
+    "Ben Ortiz": {
+      "gender": "male"
+    },
+    "Daniel Hale": {
+      "gender": "male"
+    },
+    "Frank Moretti": {
+      "gender": "male"
+    },
+    "Holly Nakamura": {
+      "gender": "female"
+    },
+    "Megan": {
+      "gender": "female"
+    },
+    "엄마": {
+      "gender": "female"
+    }
+  },
+  "narrator": {
+    "name": "Claire Whitmore",
+    "role": "보험 조사관",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "title",
+      "text": "16개월 후",
+      "subtitle": "B실 새우 로트 파일이 재조사된다"
+    },
+    {
+      "type": "document",
+      "title": "손해 사정 결과",
+      "kind": "report",
+      "imageFile": "intro_findings.jpg",
+      "body": "CALDER MUTUAL INSURANCE – 화물 사정부\n손해 사정 결과\n날짜: 2025년 6월 6일\n\n피보험자: Northpoint Seafood Company.\n물품: 냉동실 B에 보관된 냉동 새우 로트, 2024년 11월 13일 출하.\n\n사고 내용: 2024년 11월 15일 구매자가 해당 로트의 인수를 거부함. 2024년 11월 12일 저녁 근무 온도 기록에는 오후 11시 -18.2 °C로 기록됨.\n\n근무자: 창고 관리인 Hale 씨, 2024년 11월 12일 저녁 근무 단독 근무.\n\n결론: 2024년 11월 12일 저녁 근무 중 근무자가 보관 온도를 유지하지 못해 창고 온도가 상승함. 책임은 근무자에게 있음.\n\n첨부 서류: 저녁 근무 온도 기록, 구매자의 인수 거부 서한, Hale 씨 휴대폰 백업(2024년 12월 2일 압수, 미추출). 파일 종결 시 휴대폰은 당사자에게 반환됨.",
+      "stamp": "종결 처리"
+    },
+    {
+      "type": "text",
+      "text": "그 결론 때문에 Hale 씨는 일자리를 잃었다. 나는 Calder Mutual Insurance의 조사관 Claire Whitmore. 오늘 아침 이 파일의 재조사를 배정받았다."
+    },
+    {
+      "type": "text",
+      "text": "결론서에 분명히 적혀 있다. Hale 씨 휴대폰 백업은 한 번도 추출되지 않았다고. 대충 훑어봤을 뿐인데도, 그날 저녁 찍힌 온도 화면 사진이 기록과 맞지 않는다."
+    },
+    {
+      "type": "text",
+      "text": "새 증거 없이는 경찰이 이 사건을 다시 열지 않을 것이다. 내게 필요한 건 위로가 아니라 진실이다."
+    },
+    {
+      "type": "text",
+      "text": "나는 창고 사무실에서 종이 서류를 대조하고 있다. 휴대폰에서 데이터를 찾아 줘. 한 번에 한 질문씩."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "어떤 순서로 찾으면 되죠?",
+          "replies": [
+            "2024년 11월 12일 저녁 근무의 시간 순서대로. 질문 하나에 사실 하나, 휴대폰에 나온 그대로 읽어 줘."
+          ]
+        },
+        {
+          "text": "좋아요, 한 번에 하나씩 물어보세요.",
+          "replies": [
+            "2024년 11월 12일 저녁 근무의 시간 순서대로 물을게. 질문 하나에 사실 하나, 휴대폰에 나온 그대로 읽어 줘."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Hale 씨의 장화는 앞코가 찢어져 케이블 타이로 묶여 있었다. 그날 저녁 근무 내내 그 장화를 신고 있었다."
+    },
+    {
+      "type": "text",
+      "text": "첫 번째 일은 간단하다. 사진 앱을 열고 2024년 11월 12일 저녁에 찍은 온도 화면 사진을 봐 줘."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "휴대폰에 사진 앱이 열려 있다. 2024년 11월 12일 저녁의 온도 화면 사진이 휴대폰의 가장 최근 사진이다.",
+      "prompt": "그 사진 속 온도 화면에는 몇 도가 표시되어 있나?",
+      "accepted": [
+        "-22.5",
+        "-22.5°C",
+        "-22.5도",
+        "영하 22.5도",
+        "영하 22.5",
+        "마이너스 22.5",
+        "마이너스 22.5도",
+        "섭씨 영하 22.5도",
+        "-22.5 C",
+        "-22.5 degrees",
+        "-22.5 degrees C",
+        "-22.5 celsius",
+        "-22.5 degrees celsius",
+        "minus 22.5",
+        "minus 22.5 degrees",
+        "22.5 below zero",
+        "22.5 degrees below zero",
+        "minus 22 point 5",
+        "minus twenty-two point five"
+      ],
+      "nearMisses": [
+        {
+          "answer": "-18.2",
+          "reply": "사진 속 화면에 그 숫자는 없어. 화면 가운데의 큰 숫자를 봐."
+        },
+        {
+          "answer": "-22.4",
+          "reply": "거의 맞았어. 화면의 소수점 아래 숫자를 다시 읽어 봐."
+        }
+      ],
+      "correctReply": "맞아, 사진 속 화면은 영하 22.5도를 보여 줘. 하지만 이 숫자만으로는 누가 창고 기록을 조작했는지 알 수 없어.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "사진 앱에서 2024년 11월 12일 저녁의 온도 화면 사진을 확인해.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "온도 화면 사진을 열고 화면 가운데를 확대해.",
+          "appId": "photos",
+          "itemId": "p01"
+        },
+        {
+          "level": 3,
+          "text": "화면 가운데 큰 숫자의 소수점 아래는 5야.",
+          "appId": "photos",
+          "itemId": "p01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "화면의 온도를 확인했다. Hale 씨의 메모에 B실의 로트 이야기가 있다.",
+      "prompt": "B실 로트에는 어떤 코드가 붙어 있나?",
+      "accepted": [
+        "TS-2409",
+        "TS2409",
+        "ts 2409",
+        "코드 TS-2409",
+        "로트 TS-2409",
+        "code TS-2409",
+        "lot TS-2409"
+      ],
+      "nearMisses": [
+        {
+          "answer": "TS-2403",
+          "reply": "그건 A실 로트야. B실 로트를 찾아."
+        }
+      ],
+      "correctReply": "맞아, B실 로트의 코드는 TS-2409야. 하지만 이 코드만으로는 상자가 몇 개 남았는지 알 수 없어.",
+      "unlocks": {
+        "apps": [
+          "calendar"
+        ],
+        "items": [
+          {
+            "id": "photos.p03",
+            "label": "팔레트 라벨 사진"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "상자 수량 확인에 관한 메모를 읽어 봐.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "11월 12일의 상자 수량 메모를 열어.",
+          "appId": "notes",
+          "itemId": "n2"
+        },
+        {
+          "level": 3,
+          "text": "코드는 TS로 시작하고 B실 줄에 있어.",
+          "appId": "notes",
+          "itemId": "n2"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "mediaOnly": true,
+      "context": "캘린더에는 11월 13일 구매자에게 로트를 출하한다고 되어 있다. 방금 사진 앱에 팔레트 라벨 사진이 나타났다.",
+      "prompt": "사진 속 앞쪽 팔레트 라벨에 인쇄된 로트 코드는?",
+      "accepted": [
+        "TS-2311",
+        "TS2311",
+        "ts 2311",
+        "코드 TS-2311",
+        "로트 TS-2311",
+        "code TS-2311",
+        "lot TS-2311"
+      ],
+      "nearMisses": [
+        {
+          "answer": "TS-2409",
+          "reply": "그건 뒤쪽 팔레트 라벨이야. 앞쪽 팔레트 라벨을 읽어."
+        }
+      ],
+      "correctReply": "맞아, 앞쪽 팔레트 라벨에는 TS-2311이 인쇄돼 있어. 하지만 이 코드만으로는 누가 라벨을 붙였는지 알 수 없어.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "사진 앱에서 창고 안 팔레트 두 개가 찍힌 사진을 확인해.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "팔레트 라벨 사진을 열고 앞쪽 팔레트를 확대해.",
+          "appId": "photos",
+          "itemId": "p03"
+        },
+        {
+          "level": 3,
+          "text": "앞쪽 라벨의 코드는 TS-23으로 시작해.",
+          "appId": "photos",
+          "itemId": "p03"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "앞쪽 팔레트 라벨의 로트 코드를 확인했다. 은행 거래 내역에 Hale 씨의 11월 급여와 야간 근무 수당이 있다.",
+      "prompt": "11월 급여와 야간 근무 수당을 합하면 얼마인가?",
+      "accepted": [
+        "3800",
+        "3,800",
+        "$3,800",
+        "$3800",
+        "3800달러",
+        "3,800달러",
+        "삼천팔백 달러",
+        "3.8k",
+        "3800 dollars",
+        "3800 usd",
+        "thirty-eight hundred",
+        "three thousand eight hundred"
+      ],
+      "nearMisses": [
+        {
+          "answer": "3200",
+          "reply": "그건 급여야. 야간 근무 수당을 더해."
+        },
+        {
+          "answer": "600",
+          "reply": "그건 야간 근무 수당이야. 급여를 더해."
+        }
+      ],
+      "correctReply": "맞아, 급여와 수당을 합하면 $3,800이야. 하지만 이 금액만으로는 누가 라벨을 바꿔 붙였는지 알 수 없어.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "은행 거래 내역에서 회사가 입금한 내역을 찾아.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "야간 근무 수당은 11월 6일 거래에 있어.",
+          "appId": "bank",
+          "itemId": "t-allowance"
+        },
+        {
+          "level": 3,
+          "text": "$3,200과 $600을 더해.",
+          "appId": "bank",
+          "itemId": "t-allowance"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "급여와 수당을 합산했다. 음성 메모에 11월 12일 저녁 Moretti 씨가 남긴 음성 메시지가 있다.",
+      "prompt": "Moretti 씨는 창고 문 경보가 몇 시에 울렸다고 하나?",
+      "accepted": [
+        "오후 9:40",
+        "9:40",
+        "21:40",
+        "오후 9시 40분",
+        "9시 40분",
+        "밤 9시 40분",
+        "저녁 9시 40분",
+        "10시 20분 전",
+        "9:40 pm",
+        "940 pm",
+        "940",
+        "9:40pm",
+        "2140",
+        "9.40 pm",
+        "nine forty",
+        "nine forty pm",
+        "nine forty in the evening",
+        "9:40 in the evening",
+        "twenty to ten",
+        "twenty to ten pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "오후 9:46",
+          "reply": "그건 음성 메시지가 녹음된 시각이야. Moretti 씨가 말하는 경보 시각을 들어 봐."
+        }
+      ],
+      "correctReply": "맞아, Moretti 씨는 창고 문 경보가 오후 9시 40분에 울렸다고 해. 하지만 이 시각만으로는 창고 안에 누가 있었는지 알 수 없어.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "음성 메모의 음성 메시지를 들어 봐.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "11월 12일 저녁 Moretti 씨의 음성 메시지를 열어.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "경보가 울린 시각은 음성 메시지의 두 번째 문장에 나와.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "창고 문 경보 시각을 확인했다. 공급업체 이메일에는 TS-2409 로트의 납품 상자 수가, Hale 씨의 메모에는 B실에서 센 상자 수가 있다.",
+      "prompt": "B실에서 사라진 상자는 몇 개인가?",
+      "accepted": [
+        "54",
+        "54개",
+        "54상자",
+        "오십사",
+        "오십사 개",
+        "54 cartons",
+        "fifty-four",
+        "fifty-four cartons"
+      ],
+      "nearMisses": [
+        {
+          "answer": "1186",
+          "reply": "그건 센 수량이야. 납품 수량에서 빼."
+        },
+        {
+          "answer": "1240",
+          "reply": "그건 납품 수량이야. 거기서 센 수량을 빼."
+        }
+      ],
+      "correctReply": "맞아, B실은 54상자가 부족해. 하지만 이 부족분만으로는 누가 상자를 가져갔는지 알 수 없어.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "공급업체 이메일과 상자 수량 메모를 읽어 봐.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "공급업체 이메일에는 납품 상자 수가, 상자 수량 메모에는 센 상자 수가 있어.",
+          "appId": "mail",
+          "itemId": "m1"
+        },
+        {
+          "level": 3,
+          "text": "1240에서 1186을 빼.",
+          "appId": "mail",
+          "itemId": "m1"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "사라진 상자 수를 확인했다. 파일 앱이 열려 있고, 암호는 휴대폰에 이미 있는 두 조각으로 이루어져 있다.",
+      "prompt": "온도 기록에 기록된 장치 코드는?",
+      "accepted": [
+        "NL-07",
+        "NL07",
+        "nl 07",
+        "장치 NL-07",
+        "device NL-07"
+      ],
+      "nearMisses": [
+        {
+          "answer": "NL-09",
+          "reply": "그건 백업 장치야. 기록의 수치를 측정한 장치를 찾아."
+        }
+      ],
+      "correctReply": "맞아, 온도 기록에는 장치 코드 NL-07이 기록돼 있어. 하지만 이 코드만으로는 누구의 장치인지 알 수 없어.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p12",
+            "label": "검수대 사진"
+          },
+          {
+            "id": "mail.m4",
+            "label": "교육 출석 명단 이메일"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "파일 앱을 열어. 암호는 Hale 씨 아내의 메시지에 나온 집 번지수와 캘린더의 기일로 만들어져.",
+          "appId": "files"
+        },
+        {
+          "level": 2,
+          "text": "파일 앱에서 B실 온도 기록을 열어.",
+          "appId": "files",
+          "itemId": "d1"
+        },
+        {
+          "level": 3,
+          "text": "장치 코드는 기록 첫 줄에 있고 NL-0으로 시작해.",
+          "appId": "files",
+          "itemId": "d1"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "온도를 기록한 기기 코드를 확보했다. 사진 앱에 검수대 사진이 새로 나타났다.",
+      "prompt": "사진에서 라벨 프린터 바로 오른쪽에 있는 물건은 무엇인가?",
+      "accepted": [
+        "도장",
+        "빨간 도장",
+        "검수 도장",
+        "스탬프",
+        "빨간 스탬프",
+        "검사 도장",
+        "a stamp",
+        "stamp",
+        "a red stamp",
+        "red stamp",
+        "an inspection stamp"
+      ],
+      "nearMisses": [
+        {
+          "answer": "라벨 롤",
+          "reply": "라벨 롤은 더 오른쪽에 있다. 라벨 프린터 바로 오른쪽에 있는 물건을 보라."
+        },
+        {
+          "answer": "공책",
+          "reply": "공책은 사진 아래쪽에 있다. 라벨 프린터 바로 오른쪽에 있는 물건을 보라."
+        },
+        {
+          "answer": "펜",
+          "reply": "펜은 사진 아래쪽에 있다. 라벨 프린터 바로 오른쪽에 있는 물건을 보라."
+        }
+      ],
+      "correctReply": "정답. 라벨 프린터 바로 오른쪽에 있는 물건은 도장이다. 하지만 이 물건만으로는 누가 사용했는지 알 수 없다.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-kyle",
+            "label": "배차 담당의 메시지"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "사진 앱에서 검수대 사진을 확인하라.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "검수대 사진을 열고 라벨 프린터를 찾아라.",
+          "appId": "photos",
+          "itemId": "p12"
+        },
+        {
+          "level": 3,
+          "text": "찾는 물건은 나무 손잡이가 달려 있고 라벨 프린터 바로 옆에 있다.",
+          "appId": "photos",
+          "itemId": "p12"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "mediaOnly": true,
+      "context": "라벨 프린터 옆의 물건을 확인했다. 배차 담당과의 대화가 나타났고, 사진 한 장이 첨부되어 있다.",
+      "prompt": "배차 담당이 보낸 사진 속 시계는 몇 시를 가리키고 있는가?",
+      "accepted": [
+        "오후 10:45",
+        "10:45",
+        "22:45",
+        "1045",
+        "2245",
+        "오후 10시 45분",
+        "10시 45분",
+        "11시 15분 전",
+        "10:45 pm",
+        "1045 pm",
+        "10:45pm",
+        "10.45 pm",
+        "quarter to eleven",
+        "a quarter to eleven",
+        "quarter to eleven pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "오후 10:47",
+          "reply": "그건 메시지를 보낸 시각이다. 사진 속 시계를 보라."
+        },
+        {
+          "answer": "오후 9:40",
+          "reply": "그건 창고 문 경보가 울린 시각이다. 배차 담당이 보낸 사진 속 시계를 보라."
+        }
+      ],
+      "correctReply": "정답. 배차 담당의 사진 속 시계는 오후 10:45를 가리킨다. 하지만 이 시각만으로는 누가 창고 안에 있었는지 알 수 없다.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "창고 카메라 영상"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "메시지 앱에서 배차 담당과의 대화를 읽어라.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "배차 담당과의 대화에 첨부된 사진을 열어라.",
+          "appId": "messages",
+          "itemId": "c-kyle"
+        },
+        {
+          "level": 3,
+          "text": "분침은 정확히 9를, 시침은 11 근처를 가리키고 있다.",
+          "appId": "messages",
+          "itemId": "c-kyle"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "mediaOnly": true,
+      "context": "배차 담당의 사진 속 시계 시각을 확인했다. 사진 앱에 창고 카메라 영상이 새로 나타났다.",
+      "prompt": "영상에 첫 번째 사람이 나타나는 타임스탬프는 몇 시인가?",
+      "accepted": [
+        "오후 10:51",
+        "10:51",
+        "22:51",
+        "1051",
+        "2251",
+        "10:51:02",
+        "22:51:02",
+        "오후 10시 51분",
+        "10:51 pm",
+        "1051 pm",
+        "10:51pm",
+        "10:51:02 pm",
+        "ten fifty-one",
+        "ten fifty one pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "오후 10:50",
+          "reply": "그건 녹화가 시작된 시각이다. 누군가 화면에 들어올 때까지 계속 지켜보라."
+        },
+        {
+          "answer": "오후 10:45",
+          "reply": "그건 요금소 시계의 시각이다. 영상의 타임스탬프를 보라."
+        }
+      ],
+      "correctReply": "정답. 첫 번째 사람은 타임스탬프 오후 10:51에 나타난다. 하지만 이 시각만으로는 그 사람이 누구인지 알 수 없다.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "voiceMemos.r5",
+            "label": "새 음성 메시지"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "사진 앱에서 창고 카메라 영상을 확인하라.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "창고 카메라 영상을 열고 끝까지 보라.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "사람은 영상 5초 지점에 나타난다.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "영상에 사람이 나타난 시각을 확인했다. 음성 메모에 새 음성 메시지가 나타났다.",
+      "prompt": "새 음성 메시지에서 언급된 배송 접선 장소는 어디인가?",
+      "accepted": [
+        "수산시장",
+        "어시장",
+        "Pier 9 수산시장",
+        "Pier 9 어시장",
+        "Pier 9",
+        "9번 부두",
+        "9번 부두 수산시장",
+        "9번 부두 어시장",
+        "fish market",
+        "the fish market",
+        "at the fish market",
+        "pier 9 fish market",
+        "the pier 9 fish market",
+        "pier nine",
+        "pier nine fish market"
+      ],
+      "nearMisses": [
+        {
+          "answer": "냉동 창고",
+          "reply": "냉동 창고는 다른 장소다. 음성 메시지에서 배송 접선 장소를 다시 들어 보라."
+        }
+      ],
+      "correctReply": "정답. 음성 메시지는 배송 접선 장소로 Pier 9 수산시장을 언급한다. 하지만 이 장소만으로는 NL-07 기기가 누구의 것인지 알 수 없다.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p15",
+            "label": "배정표 사진"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "음성 메모에서 새 음성 메시지를 들어라.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Ben Ortiz의 음성 메시지를 열어라.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        },
+        {
+          "level": 3,
+          "text": "배송 접선 장소는 음성 메시지의 세 번째 문장에서 언급된다.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "context": "배송 접선 장소를 확인했다. 사진 앱에 배정표 사진이 새로 나타났다.",
+      "prompt": "배정표에서 NL-07 기기는 누구의 이름 옆에 적혀 있는가?",
+      "accepted": [
+        "Gwen",
+        "Gwen Mercer",
+        "Mercer",
+        "그웬",
+        "그웬 머서",
+        "머서",
+        "Ms Mercer",
+        "Ms. Mercer",
+        "Miss Mercer"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Holly Nakamura",
+          "reply": "그건 NL-05 기기의 줄이다. NL-07 기기의 줄을 찾아라."
+        },
+        {
+          "answer": "Daniel Hale",
+          "reply": "그건 NL-03 기기의 줄이다. NL-07 기기의 줄을 찾아라."
+        }
+      ],
+      "correctReply": "정답. 배정표에는 NL-07 기기가 Gwen이라는 이름 옆에 적혀 있다. 이 이름으로 휴대폰 속 사실들의 고리가 완성된다.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "사진 앱에서 기기 배정표 사진을 확인하라.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "배정표 사진을 열고 NL-07 기기의 줄을 찾아라.",
+          "appId": "photos",
+          "itemId": "p15"
+        },
+        {
+          "level": 3,
+          "text": "NL-07 기기의 줄은 배정표의 세 번째 행에 있다.",
+          "appId": "photos",
+          "itemId": "p15"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "틀렸다. 휴대폰 속 사실들을 다시 살펴보라.",
+    "맞지 않는다. 방금 연 항목을 다시 읽어 보라.",
+    "틀렸다. 필요한 사실은 아직 휴대폰 안에 있다.",
+    "맞지 않는다. 휴대폰 속 시각과 숫자를 다시 확인하라."
+  ],
+  "finalePrompt": "휴대폰에 충분한 사실이 모였다. 그 사실들에 따르면, 로트의 라벨을 바꿔 붙인 사람은 누구인가?",
+  "phone": {
+    "ownerName": "Daniel Hale",
+    "clock": "09:05",
+    "today": "2026-03-16",
+    "wallpaperColor": "#2E4A63",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#4A6B8A",
+        "symbol": "snowflake",
+        "caption": "냉장실 B",
+        "imageFile": "p02.jpg"
+      },
+      "calendar": {
+        "year": 2024,
+        "month": 11,
+        "markedDays": [
+          9,
+          12,
+          13
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "메시지",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "아직 메시지 없음",
+        "placeholderCaption": "Daniel의 메시지",
+        "badgeCount": 2
+      },
+      {
+        "id": "photos",
+        "name": "사진",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "아직 사진 없음",
+        "placeholderCaption": "휴대폰 속 사진",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "메모",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "아직 메모 없음",
+        "placeholderCaption": "Daniel의 메모",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "음성 메모",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "아직 녹음 없음",
+        "placeholderCaption": "녹음 및 음성 메시지",
+        "badgeCount": 0
+      },
+      {
+        "id": "bank",
+        "name": "은행",
+        "symbol": "building.columns.fill",
+        "color": "#007AFF",
+        "unlockedAtStart": false,
+        "emptyMessage": "아직 거래 내역 없음",
+        "placeholderCaption": "Daniel의 거래 내역서",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "메일",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "아직 이메일 없음",
+        "placeholderCaption": "Daniel의 이메일",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "캘린더",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": false,
+        "emptyMessage": "아직 일정 없음",
+        "placeholderCaption": "Daniel의 캘린더",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "파일",
+        "symbol": "folder.fill",
+        "color": "#8E8E93",
+        "unlockedAtStart": false,
+        "emptyMessage": "아직 파일 없음",
+        "placeholderCaption": "암호로 보호된 파일",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-megan",
+      "name": "Megan (아내)",
+      "color": "#C97B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2024-11-06T07:12",
+          "text": "여보, 엄마 집은 Wharf Lane 45번지야. 이번 주말에 찾아뵙자."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-06T07:20",
+          "text": "응. 나 이번 주 내내 저녁 근무야."
+        },
+        {
+          "from": "them",
+          "time": "2024-11-12T18:02",
+          "text": "아버님 약 10알 남았어. 잊지 말고 더 사 와."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-12T18:09",
+          "text": "응, 내일 살게. 아버지는 하루에 2알 드셔."
+        }
+      ]
+    },
+    {
+      "id": "c-mom",
+      "name": "엄마",
+      "color": "#A65AC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2024-11-09T08:00",
+          "text": "Daniel, 오늘 할아버지 기일이야. 일찍 들어올 수 있니?"
+        },
+        {
+          "from": "me",
+          "time": "2024-11-09T08:10",
+          "text": "근무 전에 집에 들를게요, 엄마. 걱정 마세요."
+        }
+      ]
+    },
+    {
+      "id": "c-gwen",
+      "name": "Gwen Mercer",
+      "color": "#5AC98A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2024-11-11T09:15",
+          "text": "Daniel, 내일 오후 9시에 B실 온도 확인할게."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-11T09:22",
+          "text": "알겠어. 온도 기록지는 책상 위에 둘게."
+        },
+        {
+          "from": "them",
+          "time": "2024-11-12T19:00",
+          "text": "오늘 밤엔 좀 일찍 확인할게. 넌 평소대로 일하면 돼."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-12T19:06",
+          "text": "알겠어. 끝나면 기록지에 적어 줘."
+        }
+      ]
+    },
+    {
+      "id": "c-curtis",
+      "name": "Curtis",
+      "color": "#C95A5A",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2024-11-11T20:14",
+          "text": "Daniel, 내일 저녁 운행 내가 해. 팔레트 좀 일찍 쌓아 줘."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-11T20:20",
+          "text": "일찍 쌓으면 창고 문이 오래 열려 있어야 해. 약속한 시간에 맞춰 와."
+        },
+        {
+          "from": "them",
+          "time": "2024-11-11T20:25",
+          "text": "나 장거리 뛰는데, 조금만 늦어도 항구 게이트에서 묶여."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-11T20:31",
+          "text": "일부 먼저 쌓아 둘게. 나머지는 너 도착하면 쌓을게."
+        }
+      ]
+    },
+    {
+      "id": "c-frank",
+      "name": "Frank Moretti",
+      "color": "#5A7BC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2024-11-12T17:40",
+          "text": "Daniel, 오늘 밤 나는 교육받으러 가네. 저녁 근무는 자네 혼자야."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-12T17:47",
+          "text": "네, 알겠습니다. 온도는 빠짐없이 기록하겠습니다."
+        },
+        {
+          "from": "them",
+          "time": "2024-11-13T07:15",
+          "text": "오늘 아침 고객이 로트에 문제가 있다고 신고했네. 기록은 그대로 보존하게."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-13T07:22",
+          "text": "네. 창고 안의 모든 걸 손대지 않고 그대로 두겠습니다."
+        }
+      ]
+    },
+    {
+      "id": "c-holly",
+      "name": "Holly Nakamura",
+      "color": "#C9B45A",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2024-11-12T16:30",
+          "text": "Daniel, B실 로트 서류 작업 다 끝냈어."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-12T16:38",
+          "text": "알겠어. 로트 코드 한 번 더 확인해 줘."
+        },
+        {
+          "from": "them",
+          "time": "2024-11-12T16:44",
+          "text": "확인했어. 로트 코드가 영수증이랑 일치해."
+        }
+      ]
+    },
+    {
+      "id": "c-group",
+      "name": "Northpoint 냉동 창고",
+      "color": "#5AC9B4",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2024-11-12T17:35",
+          "text": "Frank: Holly는 오후 5:30에 퇴근했어. Daniel은 오늘 밤 야간 근무야."
+        },
+        {
+          "from": "them",
+          "time": "2024-11-12T20:05",
+          "text": "Curtis: 창고 마당에서 팔레트 쌓는 중이야."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-12T20:12",
+          "text": "알겠어. 끝나면 창고 문 좀 닫아줘."
+        },
+        {
+          "from": "them",
+          "time": "2024-11-12T20:40",
+          "text": "Curtis: 다 쌓았어, 저녁 운행 나간다."
+        }
+      ]
+    },
+    {
+      "id": "c-kyle",
+      "name": "Kyle (배차 담당)",
+      "color": "#8A5AC9",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2024-11-11T15:40",
+          "text": "Daniel, 내일 저녁 운행은 Curtis 트럭이 맡아."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-11T15:47",
+          "text": "알겠어. Curtis한테 약속대로 제시간에 오라고 할게."
+        },
+        {
+          "from": "them",
+          "time": "2024-11-12T22:47",
+          "text": "Curtis 트럭이 톨게이트 지나가는 거 사진 찍어서 보냈어. 톨게이트는 창고에서 차로 40분 거리야.",
+          "imageFile": "chat01.jpg"
+        }
+      ],
+      "availableAfterQuestion": 8
+    }
+  ],
+  "photos": [
+    {
+      "id": "p15",
+      "fileName": "IMG_5101.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2024-11-04T09:00",
+      "location": "창고 사무실",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "사무실에 걸린 게시판",
+      "description": "기기 배정 게시판에 네 줄이 적혀 있다: Daniel Hale NL-03, Holly Nakamura NL-05, Gwen Mercer NL-07, Frank Moretti NL-09.",
+      "availableAfterQuestion": 11
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_5110.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2024-11-08T08:25",
+      "location": "창고 사무실",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "납품 서류",
+      "description": "납품 영수증. 날짜 2024년 11월 8일, 납품자 Gus Ferrell, 인수자 Daniel Hale, 물품 전량 인수."
+    },
+    {
+      "id": "p17",
+      "fileName": "IMG_5118.HEIC",
+      "imageFile": "p17.jpg",
+      "takenAt": "2024-11-09T06:40",
+      "location": "항구",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "아침 항구",
+      "description": "새벽녘 부두를 따라 정박한 어선들, 고요한 항구."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_5125.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2024-11-09T19:10",
+      "location": "Daniel의 집",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "저녁 식사",
+      "description": "나무 식탁 위 가족 저녁 식사: 로스트 치킨, 으깬 감자, 그린빈, 샐러드, 빵 바구니."
+    },
+    {
+      "id": "p18",
+      "fileName": "IMG_5132.HEIC",
+      "imageFile": "p18.jpg",
+      "takenAt": "2024-11-10T08:00",
+      "location": "창고 사무실",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "근무 일지",
+      "description": "근무 일지에는 야간 근무가 오후 6:00부터 오전 6:00까지이며, 매시간 창고 문 점검, 일지에 온도 기록, 오전 6:00 교대 인계라고 적혀 있다."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_5140.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2024-11-10T10:15",
+      "location": "냉동 창고",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "창고 안 상자들",
+      "description": "냉동 창고에 줄지어 쌓인 흰색 상자들."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_5148.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2024-11-10T17:20",
+      "location": "창고 마당",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "창고 마당의 작업화",
+      "description": "찢어진 초록색 작업화를 흰색 케이블 타이로 묶어 놓았다."
+    },
+    {
+      "id": "p16",
+      "fileName": "IMG_5155.HEIC",
+      "imageFile": "p16.jpg",
+      "takenAt": "2024-11-11T12:00",
+      "location": "창고 마당",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "창고 마당의 고양이",
+      "description": "창고 마당 상자 옆에 누워 있는 고양이."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_5163.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2024-11-11T14:30",
+      "location": "창고 마당",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "창고 마당의 지게차",
+      "description": "창고 마당에서 상자를 들어 올리는 주황색 지게차."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_5170.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2024-11-11T16:00",
+      "location": "B 냉동실",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "냉동 창고의 팔레트",
+      "description": "B 냉동실에 쌓인 상자 팔레트 세 개."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_5177.HEIC",
+      "imageFile": "p13.jpg",
+      "takenAt": "2024-11-11T18:20",
+      "location": "냉동 창고",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "냉동 창고의 새우",
+      "description": "분홍빛 주황색 냉동 새우 클로즈업."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_5184.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2024-11-12T09:10",
+      "location": "B 냉동실",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "창고의 증발기",
+      "description": "아랫면에 성에가 낀 창고 증발기."
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_5191.HEIC",
+      "imageFile": "p11.jpg",
+      "takenAt": "2024-11-12T13:30",
+      "location": "B 냉동실",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "냉동 창고 문",
+      "description": "꽉 닫힌 연회색 냉동 창고 문."
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_5198.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2024-11-12T15:45",
+      "location": "냉동 창고",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "핸드 파렛트 트럭",
+      "description": "상자 팔레트를 들어 올린 빨간색 핸드 파렛트 트럭."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_5205.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2024-11-12T17:50",
+      "location": "B 냉동실",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "창고의 팔레트",
+      "description": "냉동 창고의 상자 팔레트 두 개. 앞쪽 팔레트 라벨에는 TS-2311, 뒤쪽 팔레트 라벨에는 TS-2409가 인쇄되어 있다.",
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_5212.HEIC",
+      "imageFile": "p12.jpg",
+      "takenAt": "2024-11-12T18:20",
+      "location": "검수대",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "작업 책상",
+      "description": "검수대 위에 라벨 프린터가 있고, 라벨 프린터 바로 오른쪽에 나무 손잡이 수동 도장, 라벨 롤, 공책, 펜이 놓여 있다.",
+      "availableAfterQuestion": 7
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_5219.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2024-11-12T20:30",
+      "location": "창고 마당",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "저녁의 냉동 창고",
+      "description": "저녁 무렵 냉동 창고 하역장: 빨간색 핸드 파렛트 트럭과 쌓인 상자들, 뒤로 창고 조명이 켜져 있다."
+    },
+    {
+      "id": "p01",
+      "fileName": "IMG_5226.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2024-11-12T22:47",
+      "location": "B 냉동실",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "냉동 창고의 화면",
+      "description": "B 냉동실 온도 화면에 -22.5 °C가 표시되어 있고, 그 아래로 상자들이 줄지어 있다."
+    }
+  ],
+  "videos": [
+    {
+      "id": "v02",
+      "fileName": "VID_2010.MOV",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2024-11-11T15:00",
+      "durationSec": 8,
+      "location": "창고 마당",
+      "caption": "창고 마당 카메라",
+      "description": "낮 시간 창고 마당 카메라에 한 사람이 트럭에 상자를 싣는 모습이 찍혔다. 타임스탬프 2024년 11월 11일 오후 3:00."
+    },
+    {
+      "id": "v01",
+      "fileName": "VID_2022.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2024-11-12T22:50",
+      "durationSec": 8,
+      "location": "B 냉동실",
+      "caption": "냉동 창고 카메라",
+      "description": "야간 냉동 창고 카메라. 첫 프레임에는 창고 문과 상자 팔레트만 보인다. 타임스탬프 오후 10:51:02에 흰색 모자와 가로 줄무늬 노란 셔츠 차림의 사람이 라벨 롤을 들고 걸어 나온다.",
+      "availableAfterQuestion": 9
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "기억할 것",
+      "modifiedAt": "2024-11-03T08:00",
+      "body": "파일 앱 비밀번호: 엄마 집 번지수, 그다음 할아버지 기일.\n매시간 창고 문 점검.\n교대 인계 때 일지에 온도 기록."
+    },
+    {
+      "id": "n2",
+      "title": "11월 12일 상자 수량",
+      "modifiedAt": "2024-11-12T21:58",
+      "body": "B실: 로트 TS-2409 상자 1186개 확인.\nA실: 로트 TS-2403 상자 940개 확인.\n오후 9:58에 집계 완료."
+    },
+    {
+      "id": "n3",
+      "title": "제상 일정",
+      "modifiedAt": "2024-11-05T09:00",
+      "body": "증발기는 매일 저녁 오후 9:40에 제상한다.\n제상 중에는 창고 문 경보가 울린다.\n제상 후 근무 일지에 기록할 것."
+    },
+    {
+      "id": "n4",
+      "title": "작업화",
+      "modifiedAt": "2024-11-10T17:30",
+      "body": "작업화 앞코가 찢어짐.\n케이블 타이로 묶어서 이번 시즌 끝날 때까지 버티기.\n월급 들어오면 새 작업화 사기."
+    },
+    {
+      "id": "n5",
+      "title": "아빠 약",
+      "modifiedAt": "2024-11-03T09:00",
+      "body": "11월 3일에 28정짜리 한 상자 구입.\n아빠는 11월 4일부터 하루 2정 복용.\n11월 17일까지 먹을 수 있음."
+    },
+    {
+      "id": "n6",
+      "title": "출하 준비",
+      "modifiedAt": "2024-11-12T17:00",
+      "body": "B실 로트 출하에는 회사 냉동 트럭을 사용.\n싣기 전에 상자 봉인 확인.\n여분 타이 챙기기."
+    },
+    {
+      "id": "n7",
+      "title": "근무 일정",
+      "modifiedAt": "2024-11-06T08:00",
+      "body": "Daniel: B실 야간 근무.\nCurtis: 운행별로 냉동 트럭 운전.\nHolly: 출하 서류 준비."
+    },
+    {
+      "id": "n8",
+      "title": "집안일",
+      "modifiedAt": "2024-11-07T20:00",
+      "body": "토요일 오후 아이 과외 수업.\n엄마 장 더 봐드리기.\n집 앞 현관 지붕 고치기."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Gus Ferrell",
+      "address": "gus@ferrellseafood.example",
+      "to": "Daniel Hale",
+      "subject": "로트 TS-2409 납품 영수증",
+      "time": "2024-11-08T08:40",
+      "unread": false,
+      "body": "Daniel 씨께,\n오늘 아침 로트 TS-2409 상자 1240개를 납품했습니다.\n총액 $62,000, 회사에서 결제 완료했습니다.\nGus Ferrell. 전화 (555) 013-8421.",
+      "attachments": [
+        {
+          "name": "receipt.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "from": "구매자",
+      "address": "purchasing@harborfoods.example",
+      "to": "Daniel Hale",
+      "subject": "로트 반품 통지",
+      "time": "2024-11-15T09:00",
+      "unread": false,
+      "body": "귀사께,\n11월 13일에 납품된 로트가 반품 처리되었습니다.\n온도 기록에 11월 12일 오후 11:00에 -18.2도로 나타나 있습니다.\n보관 절차를 재점검해 주시기 바랍니다.",
+      "attachments": []
+    },
+    {
+      "id": "m3",
+      "from": "Calder Federal",
+      "address": "notices@calderfederal.example",
+      "to": "Daniel Hale",
+      "subject": "예금 금리 안내",
+      "time": "2024-11-07T09:00",
+      "unread": false,
+      "body": "고객님께,\nCalder Federal에서 6개월 만기 예금 금리를 안내해 드립니다.\n자세한 내용은 창구에서 확인하십시오.",
+      "attachments": []
+    },
+    {
+      "id": "m4",
+      "from": "직업 훈련 센터",
+      "address": "training@harborvocational.example",
+      "to": "Daniel Hale",
+      "subject": "11월 12일 교육 참석자 명단",
+      "time": "2024-11-13T08:00",
+      "unread": true,
+      "body": "귀사께,\n11월 12일 냉동 창고 안전 교육 수업 참석자 명단에 Frank Moretti가 포함되어 있습니다.\n수업은 센터에서 오후 6:00부터 오후 10:00까지 진행되었습니다.\n직업 훈련 센터.",
+      "attachments": [],
+      "availableAfterQuestion": 7
+    },
+    {
+      "id": "m5",
+      "from": "Northpoint Seafood Company",
+      "address": "hr@northpoint.example",
+      "to": "Daniel Hale",
+      "subject": "로트 조사 안내",
+      "time": "2024-11-18T08:00",
+      "unread": false,
+      "body": "냉동 창고 직원 여러분께,\n회사에서 11월 13일 반품된 로트를 조사하고 있습니다.\n직원들은 기록과 관련 서류를 그대로 보존하시기 바랍니다.",
+      "attachments": []
+    },
+    {
+      "id": "m6",
+      "from": "Calder Power & Light",
+      "address": "billing@calderpower.example",
+      "to": "Daniel Hale",
+      "subject": "11월 전기 요금 안내",
+      "time": "2024-11-10T09:00",
+      "unread": false,
+      "body": "고객님께,\n귀 가구의 11월 전기 요금은 $145입니다.\n11월 20일 전까지 납부해 주십시오.",
+      "attachments": []
+    }
+  ],
+  "bank": {
+    "bankName": "Calder Federal",
+    "accountName": "Daniel Hale",
+    "accountNumber": "7315",
+    "balance": 9640,
+    "transactions": [
+      {
+        "id": "t-paperwork",
+        "direction": "out",
+        "counterparty": "서류 수수료",
+        "memo": "서류 수수료",
+        "amount": 150,
+        "date": "2024-12-02",
+        "status": "completed"
+      },
+      {
+        "id": "t-fishsale",
+        "direction": "in",
+        "counterparty": "소매 고객",
+        "memo": "훈제 생선 판매",
+        "amount": 250,
+        "date": "2024-11-20",
+        "status": "completed"
+      },
+      {
+        "id": "t-meds2",
+        "direction": "out",
+        "counterparty": "Fairview 약국",
+        "memo": "아빠 약값",
+        "amount": 120,
+        "date": "2024-11-18",
+        "status": "completed"
+      },
+      {
+        "id": "t-reimburse",
+        "direction": "in",
+        "counterparty": "Northpoint Seafood Company",
+        "memo": "경비 환급",
+        "amount": 400,
+        "date": "2024-11-15",
+        "status": "completed"
+      },
+      {
+        "id": "t-declined",
+        "direction": "out",
+        "counterparty": "현금 인출",
+        "memo": "현금 인출",
+        "amount": 6500,
+        "date": "2024-11-13",
+        "status": "declined"
+      },
+      {
+        "id": "t-meal",
+        "direction": "out",
+        "counterparty": "야간 근무 구내식당",
+        "memo": "야간 근무 식대",
+        "amount": 30,
+        "date": "2024-11-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-water",
+        "direction": "out",
+        "counterparty": "Calder Water Works",
+        "memo": "수도 요금",
+        "amount": 48,
+        "date": "2024-11-11",
+        "status": "completed"
+      },
+      {
+        "id": "t-repair",
+        "direction": "out",
+        "counterparty": "수리점",
+        "memo": "자동차 수리",
+        "amount": 280,
+        "date": "2024-11-10",
+        "status": "completed"
+      },
+      {
+        "id": "t-megan",
+        "direction": "in",
+        "counterparty": "Megan Hale",
+        "memo": "MEGAN 송금",
+        "amount": 650,
+        "date": "2024-11-09",
+        "status": "completed"
+      },
+      {
+        "id": "t-gas",
+        "direction": "out",
+        "counterparty": "Dockside Gas",
+        "memo": "주유",
+        "amount": 55,
+        "date": "2024-11-08",
+        "status": "completed"
+      },
+      {
+        "id": "t-tuition",
+        "direction": "out",
+        "counterparty": "아이 학교",
+        "memo": "학교 수업료",
+        "amount": 3800,
+        "date": "2024-11-07",
+        "status": "completed"
+      },
+      {
+        "id": "t-allowance",
+        "direction": "in",
+        "counterparty": "Northpoint Seafood Company",
+        "memo": "야간 근무 수당",
+        "amount": 600,
+        "date": "2024-11-06",
+        "status": "completed"
+      },
+      {
+        "id": "t-salary",
+        "direction": "in",
+        "counterparty": "Northpoint Seafood Company",
+        "memo": "10월 급여",
+        "amount": 3200,
+        "date": "2024-11-05",
+        "status": "completed"
+      },
+      {
+        "id": "t-meds",
+        "direction": "out",
+        "counterparty": "Fairview 약국",
+        "memo": "아버지 약값",
+        "amount": 120,
+        "date": "2024-11-03",
+        "status": "completed"
+      },
+      {
+        "id": "t-electric",
+        "direction": "out",
+        "counterparty": "Calder Power & Light",
+        "memo": "10월 전기 요금",
+        "amount": 145,
+        "date": "2024-11-02",
+        "status": "completed"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "아버지 약 사기",
+      "start": "2024-11-03T09:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-11-03T09:30",
+      "location": "Fairview 약국",
+      "note": "28정 한 통"
+    },
+    {
+      "id": "e2",
+      "title": "월급 입금",
+      "start": "2024-11-05T10:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-11-05T10:30",
+      "location": "회사"
+    },
+    {
+      "id": "e3",
+      "title": "Gus Ferrell에게서 물품 입고",
+      "start": "2024-11-08T08:10",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-11-08T09:00",
+      "location": "냉동 창고"
+    },
+    {
+      "id": "e4",
+      "title": "할아버지 기일",
+      "start": "2024-11-09",
+      "allDay": true,
+      "color": "#4A6B8A",
+      "location": "엄마 집"
+    },
+    {
+      "id": "e5",
+      "title": "1차 출하",
+      "start": "2024-11-11T15:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-11-11T16:00",
+      "location": "창고 마당"
+    },
+    {
+      "id": "e6",
+      "title": "B실 야간 근무",
+      "start": "2024-11-12T18:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-11-13T06:00",
+      "location": "냉동실 B",
+      "note": "혼자 근무"
+    },
+    {
+      "id": "e7",
+      "title": "TS-2409 로트 구매자에게 출하",
+      "start": "2024-11-13T06:30",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-11-13T07:30",
+      "location": "창고 마당"
+    },
+    {
+      "id": "e8",
+      "title": "로트 검수 회의",
+      "start": "2024-11-14T09:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-11-14T10:00",
+      "location": "창고 사무실"
+    },
+    {
+      "id": "e9",
+      "title": "아버지 약 떨어지는 날",
+      "start": "2024-11-17",
+      "allDay": true,
+      "color": "#4A6B8A",
+      "location": "아버지 집",
+      "note": "28정 한 통이 오늘까지"
+    },
+    {
+      "id": "e10",
+      "title": "로트 관련 고객 문의 전화",
+      "start": "2024-11-20T09:30",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-11-20T10:00",
+      "location": "창고 사무실"
+    },
+    {
+      "id": "e11",
+      "title": "수사용으로 휴대폰 제출",
+      "start": "2024-12-02T09:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-12-02T10:00",
+      "location": "창고 사무실"
+    },
+    {
+      "id": "e12",
+      "title": "휴대폰 반환",
+      "start": "2025-06-15T09:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2025-06-15T10:00",
+      "location": "창고 사무실",
+      "note": "사건 종결"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r6",
+      "kind": "voicemail",
+      "recordedAt": "2024-11-09T07:40",
+      "durationSec": 16,
+      "audioFile": "r6.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "엄마",
+          "text": "Daniel, 엄마야."
+        },
+        {
+          "t": 2.1,
+          "speaker": "엄마",
+          "text": "오늘 할아버지 기일이잖니."
+        },
+        {
+          "t": 3.8,
+          "speaker": "엄마",
+          "text": "일찍 들어와서 엄마랑 저녁 먹자."
+        },
+        {
+          "t": 5.7,
+          "speaker": "엄마",
+          "text": "생선 차우더 끓이고 있어."
+        },
+        {
+          "t": 7.4,
+          "speaker": "엄마",
+          "text": "아버지는 약 꼬박꼬박 잘 드시고 계셔."
+        },
+        {
+          "t": 9.3,
+          "speaker": "엄마",
+          "text": "애도 꼭 데리고 오고."
+        },
+        {
+          "t": 11.0,
+          "speaker": "엄마",
+          "text": "날 추우니까 옷 하나 더 껴입어."
+        },
+        {
+          "t": 13.0,
+          "speaker": "엄마",
+          "text": "엄마 집에서 기다릴게."
+        }
+      ],
+      "caller": "엄마"
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "recordedAt": "2024-11-10T16:05",
+      "durationSec": 22,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Megan",
+          "text": "Daniel, 나 Megan이야."
+        },
+        {
+          "t": 3.2,
+          "speaker": "Megan",
+          "text": "어머님 드릴 장 봐 왔어."
+        },
+        {
+          "t": 5.8,
+          "speaker": "Megan",
+          "text": "애 토요일 오후에 과외 있어."
+        },
+        {
+          "t": 8.2,
+          "speaker": "Megan",
+          "text": "야간 근무 중에 밥 꼭 챙겨 먹어."
+        },
+        {
+          "t": 11.2,
+          "speaker": "Megan",
+          "text": "저녁 냉장고에 넣어 놨어."
+        },
+        {
+          "t": 13.4,
+          "speaker": "Megan",
+          "text": "아버님 약 거의 다 떨어졌어."
+        },
+        {
+          "t": 16.2,
+          "speaker": "Megan",
+          "text": "아버님 약 더 사다 드리는 거 잊지 마."
+        },
+        {
+          "t": 18.8,
+          "speaker": "Megan",
+          "text": "내일 아침에 들어올 때까지 기다릴게."
+        }
+      ],
+      "caller": "Megan"
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "recordedAt": "2024-11-12T17:10",
+      "durationSec": 15,
+      "audioFile": "r4.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Holly Nakamura",
+          "text": "Daniel, Holly예요."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Holly Nakamura",
+          "text": "B실 로트 서류 작업 끝냈어요."
+        },
+        {
+          "t": 4.0,
+          "speaker": "Holly Nakamura",
+          "text": "로트 코드 다시 한 번 확인했어요."
+        },
+        {
+          "t": 5.7,
+          "speaker": "Holly Nakamura",
+          "text": "로트 코드가 인수증이랑 일치해요."
+        },
+        {
+          "t": 7.2,
+          "speaker": "Holly Nakamura",
+          "text": "저는 5시 30분에 퇴근했어요."
+        },
+        {
+          "t": 8.7,
+          "speaker": "Holly Nakamura",
+          "text": "서류는 작업 책상 위에 두고 왔어요."
+        },
+        {
+          "t": 10.4,
+          "speaker": "Holly Nakamura",
+          "text": "원본은 내일 회사에 제출할게요."
+        },
+        {
+          "t": 12.2,
+          "speaker": "Holly Nakamura",
+          "text": "필요한 거 있으면 전화 주세요."
+        }
+      ],
+      "caller": "Holly Nakamura"
+    },
+    {
+      "id": "r1",
+      "kind": "memo",
+      "recordedAt": "2024-11-12T21:15",
+      "durationSec": 15,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.3,
+          "speaker": "Daniel Hale",
+          "text": "저녁 9시에 창고 문 점검 마칠 것."
+        },
+        {
+          "t": 2.3,
+          "speaker": "Daniel Hale",
+          "text": "저녁 10시에 B실 박스 수량 셀 것."
+        },
+        {
+          "t": 4.3,
+          "speaker": "Daniel Hale",
+          "text": "증발기 제상은 9시 40분."
+        },
+        {
+          "t": 6.2,
+          "speaker": "Daniel Hale",
+          "text": "제상 중에는 창고 문 경보가 울림."
+        },
+        {
+          "t": 8.0,
+          "speaker": "Daniel Hale",
+          "text": "내일 아침 6시 근무 교대."
+        },
+        {
+          "t": 10.0,
+          "speaker": "Daniel Hale",
+          "text": "냉동 트럭은 아침 6시 30분 출발."
+        },
+        {
+          "t": 11.9,
+          "speaker": "Daniel Hale",
+          "text": "퇴근 전에 일지에 온도 기록할 것."
+        }
+      ],
+      "title": "11월 12일 저녁 근무 업무"
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "recordedAt": "2024-11-12T21:46",
+      "durationSec": 16,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Frank Moretti",
+          "text": "Daniel, Frank일세."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Frank Moretti",
+          "text": "저녁 9시 40분에 창고 문 경보가 울렸네."
+        },
+        {
+          "t": 4.5,
+          "speaker": "Frank Moretti",
+          "text": "증발기가 제상 중이라 경보가 울리는 거야."
+        },
+        {
+          "t": 6.4,
+          "speaker": "Frank Moretti",
+          "text": "근무 일지에 좀 적어 두게."
+        },
+        {
+          "t": 8.3,
+          "speaker": "Frank Moretti",
+          "text": "난 지금 교육 수업 중이네."
+        },
+        {
+          "t": 9.9,
+          "speaker": "Frank Moretti",
+          "text": "내일 아침엔 사무실로 돌아갈 거야."
+        },
+        {
+          "t": 11.6,
+          "speaker": "Frank Moretti",
+          "text": "기록은 있는 그대로 두게, Daniel."
+        },
+        {
+          "t": 13.2,
+          "speaker": "Frank Moretti",
+          "text": "급한 일 생기면 전화하게."
+        }
+      ],
+      "caller": "Frank Moretti"
+    },
+    {
+      "id": "r5",
+      "kind": "voicemail",
+      "recordedAt": "2024-11-20T09:30",
+      "durationSec": 25,
+      "audioFile": "r5.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Ben Ortiz",
+          "text": "Daniel, Ben이야."
+        },
+        {
+          "t": 3.0,
+          "speaker": "Ben Ortiz",
+          "text": "Gwen이 나한테 새우 몇 박스를 팔겠다더라."
+        },
+        {
+          "t": 5.9,
+          "speaker": "Ben Ortiz",
+          "text": "Gwen이 내일 저녁에 9번 부두 수산시장에서 넘겨주기로 했어."
+        },
+        {
+          "t": 9.7,
+          "speaker": "Ben Ortiz",
+          "text": "확실히 하려고 다시 전화할게."
+        },
+        {
+          "t": 11.8,
+          "speaker": "Ben Ortiz",
+          "text": "난 시즌 끝물에 새우 사다가 되팔거든."
+        },
+        {
+          "t": 14.8,
+          "speaker": "Ben Ortiz",
+          "text": "Gwen이 부른 값이 회사 가격보다 싸."
+        },
+        {
+          "t": 18.6,
+          "speaker": "Ben Ortiz",
+          "text": "좀 이상해서 너한테 물어보려고 전화했어."
+        },
+        {
+          "t": 21.3,
+          "speaker": "Ben Ortiz",
+          "text": "전화 좀 줘."
+        }
+      ],
+      "caller": "Ben Ortiz",
+      "availableAfterQuestion": 10
+    }
+  ],
+  "files": {
+    "passcode": "4509",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "B실 온도 일지.pdf",
+        "type": "pdf",
+        "date": "2024-11-12",
+        "size": "92 KB",
+        "textBody": "B실 온도 일지 — 2024년 11월 12일\n기록 장치: NL-07\n예비 장치: NL-09\n오후 9:30  -22.4도\n오후 10:00  -22.6도\n오후 10:30  -22.4도\n오후 11:00  -18.2도\n오후 11:30  -22.6도\n오전 12:00  -22.4도",
+        "description": "11월 12일 B실 온도 일지."
+      },
+      {
+        "id": "d2",
+        "name": "로트 인수증 11-08.pdf",
+        "type": "pdf",
+        "date": "2024-11-08",
+        "size": "88 KB",
+        "textBody": "납품 인수증\n납품일: 2024년 11월 8일\n로트: TS-2409\n박스 수: 1240\n납품자: Gus Ferrell\n인수자: Daniel Hale",
+        "description": "11월 8일 납품 인수증."
+      },
+      {
+        "id": "d3",
+        "name": "야간 근무 온도 확인서.pdf",
+        "type": "pdf",
+        "date": "2024-11-12",
+        "size": "76 KB",
+        "textBody": "야간 근무 온도 확인서\n날짜: 2024년 11월 12일\n장치: NL-07\n오후 11:00 기록 온도: -18.2도\n서명: 야간 근무자",
+        "description": "11월 12일 야간 근무 온도 확인서."
+      },
+      {
+        "id": "d4",
+        "name": "냉동 창고 규정.txt",
+        "type": "text",
+        "date": "2024-10-01",
+        "size": "14 KB",
+        "textBody": "냉동 창고 규정\n증발기는 매일 저녁 오후 9:40에 제상한다.\n제상 중에는 창고 문 경보가 울린다.\n근무자는 30분마다 온도를 기록한다.",
+        "description": "냉동 창고 운영 규정."
+      },
+      {
+        "id": "d5",
+        "name": "수산물 가격표.txt",
+        "type": "text",
+        "date": "2024-11-01",
+        "size": "11 KB",
+        "textBody": "수산물 가격표\n냉동 새우 1등급: 파운드당 $9.50\n냉동 새우 2등급: 파운드당 $7\n11월 말까지 가격 변동 없음.",
+        "description": "회사 수산물 가격표."
+      }
+    ]
+  },
+  "suspects": [
+    {
+      "id": "gwen",
+      "name": "Gwen Mercer",
+      "role": "품질 검수원",
+      "color": "#5AC98A",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "curtis",
+      "name": "Curtis Doyle",
+      "role": "냉동 트럭 기사",
+      "color": "#C95A5A",
+      "symbol": "car.fill"
+    },
+    {
+      "id": "frank",
+      "name": "Frank Moretti",
+      "role": "창고 반장",
+      "color": "#5A7BC9",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "holly",
+      "name": "Holly Nakamura",
+      "role": "서류 담당 직원",
+      "color": "#C9B45A",
+      "symbol": "doc.fill"
+    }
+  ],
+  "culpritId": "gwen",
+  "ending": {
+    "truth": [
+      "2024년 11월 8일, 창고는 TS-2409 로트 1240박스를 입고했고, 이는 파일 앱의 인수증과 공급업체 메일에 기록되어 있다. 며칠 뒤 Gwen은 실제 박스를 장부 외로 빼돌려 팔기 위해 구 로트 TS-2311 박스에 TS-2409 라벨을 붙였다.",
+      "11월 12일 저녁, Hale 씨는 B실에서 1186박스를 셌다. 납품된 1240박스보다 54박스가 모자랐다. 오후 10시 47분의 온도 화면 사진은 -22.5도를 보여 주지만, 온도 일지에는 오후 11시에 -18.2도로 기록되어 있다.",
+      "11월 12일 밤, 창고 카메라에는 흰 모자에 가로 줄무늬 노란 셔츠를 입은 사람이 타임스탬프 오후 10시 51분에 라벨 롤을 들고 나가는 모습이 찍혔다. 검수대 사진에는 검수 책상 위의 라벨 프린터와 도장이 보인다.",
+      "Curtis는 창고에서 차로 40분 거리인 톨게이트를 오후 10시 45분에 통과했다. 교육 센터 명단에 따르면 Moretti 씨는 11월 12일 저녁 교육 수업에 있었고, 창고 단체 메시지에 따르면 Holly는 오후 5시 30분에 퇴근했다.",
+      "장치 배정표에는 Gwen의 이름 옆에 NL-07 장치가 적혀 있고, Ben Ortiz의 음성 메시지에는 Gwen이 장부 외 새우를 팔겠다며 9번 부두 수산시장에서 넘기기로 약속한 내용이 담겨 있다. 이 새로운 사실들로 종결된 사건이 재수사된다.",
+      "이 휴대폰을 끝까지 읽어 주셔서 감사합니다. 케이블 타이로 묶은 Hale 씨의 장화는 아직도 창고 마당 한구석에 놓여 있다."
+    ],
+    "wrongVerdictNote": "범인이 아닙니다. 온도 일지를 장치 배정표와 대조하고, 톨게이트 시계의 시각과 영상에 인물이 나타나는 시각을 비교해 보세요."
+  }
+}

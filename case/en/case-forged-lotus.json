@@ -1,0 +1,2362 @@
+{
+  "id": "forged-lotus",
+  "title": "The Forged Lotus",
+  "language": "en",
+  "voices": {
+    "Dana": {"gender": "female"},
+    "Deputy Mayor": {"gender": "male"},
+    "Julian": {"gender": "male"},
+    "Mrs. Tate": {"gender": "female"},
+    "Nora": {"gender": "female"},
+    "Owen": {"gender": "male"},
+    "Vivian": {"gender": "female"}
+  },
+  "narrator": {
+    "name": "Nora Locke",
+    "role": "Law student, Dana's younger sister",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "news",
+      "channel": "Larkhaven Evening News",
+      "headline": "Restorer dies in fall at Ashcroft Gallery, night before record auction",
+      "videoFile": "intro_news.mp4",
+      "posterFile": "intro_news_poster.jpg",
+      "durationSec": 24,
+      "lines": [
+        {
+          "t": 0.5,
+          "speaker": "Anchor",
+          "text": "Tonight in Larkhaven: a woman has died at Ashcroft Gallery on Quay Street."
+        },
+        {
+          "t": 5.0,
+          "speaker": "Anchor",
+          "text": "Thirty-one-year-old art restorer Dana Locke was found at the foot of a mezzanine railing at 11:42 PM on Saturday."
+        },
+        {
+          "t": 11.5,
+          "speaker": "Anchor",
+          "text": "Beside her lay a rolling scaffold. Police have ruled it an accidental fall from the scaffold during the gallery's VIP preview."
+        },
+        {
+          "t": 18.0,
+          "speaker": "Anchor",
+          "text": "The gallery's record auction, led by the masterpiece Lotus Pond, has been postponed to next Sunday."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "December 6, a little before midnight. My sister Dana was found dead at the gallery where she worked as a restorer. Three days later, December 9, the police gave me her phone."
+    },
+    {
+      "type": "calls",
+      "contact": "Inspector Frank Doyle, Larkhaven police",
+      "attempts": 2,
+      "answered": true,
+      "answeredBy": "Inspector Doyle",
+      "thoughts": [
+        "10:10 PM, December 9. The first call went unanswered.",
+        "The inspector who closed the file. Tonight he finally picks up."
+      ],
+      "audioFile": "intro_call.m4a",
+      "lines": [
+        {
+          "t": 0.4,
+          "speaker": "Inspector Doyle",
+          "text": "Larkhaven police, Doyle speaking."
+        },
+        {
+          "t": 3.2,
+          "speaker": "Nora",
+          "text": "Inspector, it's Nora Locke. Dana's sister. I have her phone and I have questions."
+        },
+        {
+          "t": 8.0,
+          "speaker": "Inspector Doyle",
+          "text": "Miss Locke, the file is closed. The scaffold was dragged under the railing, she climbed it to reach something, and she fell."
+        },
+        {
+          "t": 15.0,
+          "speaker": "Nora",
+          "text": "Dana was terrified of heights. She would not climb a kitchen stool."
+        },
+        {
+          "t": 19.5,
+          "speaker": "Inspector Doyle",
+          "text": "People surprise us. We found no one on the cameras, no sign of a struggle."
+        },
+        {
+          "t": 25.0,
+          "speaker": "Nora",
+          "text": "No one on the cameras. Convenient."
+        },
+        {
+          "t": 28.5,
+          "speaker": "Inspector Doyle",
+          "text": "Read her phone if it helps you grieve, Miss Locke. It will not change the ruling."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "I'm Nora Locke. I study law. Dana did not fall off a scaffold. She never climbed one. Someone put her there."
+    },
+    {
+      "type": "lockscreen",
+      "time": "22:40",
+      "date": "Tue, Dec 9",
+      "wallpaperColor": "#3A1F2B",
+      "notifications": [
+        {
+          "app": "Messages",
+          "title": "Walt Pruitt",
+          "body": "I'm so sorry. I should have said something that night.",
+          "time": "Dec 8, 10:15 PM"
+        },
+        {
+          "app": "Calendar",
+          "title": "Auction, Lot 14 Lotus Pond",
+          "body": "Postponed to Sun, December 14, 10:00 AM",
+          "time": "Now"
+        },
+        {
+          "app": "Mail",
+          "title": "Larkhaven Police",
+          "body": "Case closed: accidental fall.",
+          "time": "Dec 8, 4:30 PM"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Her last message to me, 9:49 PM that night: 'Can't talk. Lot 14 is wrong. Will explain tomorrow.' Then nothing. The auction is back on in five days. If Lot 14 is wrong, I want to know before someone sells it."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "A fake? Under a restorer's own eyes?",
+          "replies": [
+            "That's what the message says. Dana restored the real Lotus Pond two years ago and she kept notes on everything she did. Start there."
+          ]
+        },
+        {
+          "text": "I'll read every minute of it. You may not like what's there.",
+          "replies": [
+            "I need the truth, not comfort. Read the times as carefully as she kept them: she was exact about everything."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Dana left her phone with an open Notes app. Start with her own restoration log for Lotus Pond and find what she hid on the real painting."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "context": "Dana's phone opens on Notes. She kept a log of the 2023 restoration of Lotus Pond.",
+      "prompt": "In her restoration log, what code did Dana hide on the real painting?",
+      "accepted": [
+        "DL·23",
+        "DL23",
+        "DL-23",
+        "DL 23",
+        "dl.23",
+        "DL•23",
+        "DL/23",
+        "D.L. 23",
+        "D L 23",
+        "DL_23",
+        "DL – 23",
+        "DL, 23"
+      ],
+      "nearMisses": [
+        {
+          "answer": "1962",
+          "reply": "That's the year the master painted it. Look for what Dana added herself."
+        },
+        {
+          "answer": "ET62",
+          "reply": "Those look like the master's initials. Look for what Dana added herself."
+        }
+      ],
+      "correctReply": "Correct: DL·23, a micro signature under the lotus stem, visible only under UV. If it is on the real painting, any copy will be missing it.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p05",
+            "label": "UV photo of Lot 14"
+          },
+          {
+            "id": "photos.p06",
+            "label": "UV photo of the 2023 restoration"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Restorers write down every intervention. Open the Notes app.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "One of her notes is a log of the Lotus Pond job. Open it and read how she marked her work.",
+          "appId": "notes",
+          "itemId": "n1"
+        },
+        {
+          "level": 3,
+          "text": "Look for the line about something she added beneath the lotus stem that only shows under ultraviolet light.",
+          "appId": "notes",
+          "itemId": "n1"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Two UV photos are now on the phone: one taken in 2023, one on the night of the preview. Compare what glows beneath the stem.",
+      "prompt": "In Dana's UV photo of the auction piece, is her mark visible under the lotus stem?",
+      "accepted": [
+        "no",
+        "nope",
+        "not visible",
+        "no it isn't",
+        "no, it is not",
+        "it is not",
+        "there is no mark",
+        "absent",
+        "missing",
+        "nothing",
+        "no mark"
+      ],
+      "nearMisses": [
+        {
+          "answer": "yes",
+          "reply": "Look at the stem again, and compare with the 2023 photo. Does anything glow there?"
+        }
+      ],
+      "correctReply": "Correct: no mark. Under UV the stem of the auction piece is bare. The painting on the wall that night is not the one Dana restored.",
+      "unlocks": {
+        "apps": [
+          "messages"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Dana took photographs under ultraviolet light on two different dates. Compare them.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "One UV photo is from the preview night. The other is from 2023. Look only at the stem.",
+          "appId": "photos",
+          "itemId": "p05"
+        },
+        {
+          "level": 3,
+          "text": "The December 6 UV photo, taken at 9:28 PM in Hall 2, shows the area under the lotus stem. Is there any lettering?",
+          "appId": "photos",
+          "itemId": "p05"
+        }
+      ],
+      "mediaOnly": true
+    },
+    {
+      "id": "q3",
+      "context": "The painting on the wall is not Dana's restoration. Someone vouched for it on paper, and Dana's phone has the gallery owner's messages.",
+      "prompt": "Who certified the auction piece as authentic?",
+      "accepted": [
+        "Vivian",
+        "Vivian Sloane",
+        "Sloane",
+        "Ms Sloane",
+        "Ms. Sloane",
+        "Miss Sloane",
+        "V. Sloane",
+        "the appraiser",
+        "the auction house appraiser",
+        "appraiser"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Julian",
+          "reply": "Mr. Ashcroft owns the gallery, he didn't sign the certificate. Who did?"
+        },
+        {
+          "answer": "Dana",
+          "reply": "Dana restored the real painting, she didn't certify this one."
+        }
+      ],
+      "correctReply": "Correct: Vivian Sloane, the auction house appraiser, signed Lot 14's certificate on the morning of the preview.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": [
+          {
+            "id": "photos.p12",
+            "label": "Photo of a bank letter"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "The gallery owner texted her about paperwork on the day of the preview.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Open the thread with the gallery owner and read the morning of December 6.",
+          "appId": "messages",
+          "itemId": "c-julian"
+        },
+        {
+          "level": 3,
+          "text": "Mr. Ashcroft's 8:30 AM message on December 6 names the person who signed Lot 14's certificate.",
+          "appId": "messages",
+          "itemId": "c-julian"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "Dana recorded herself arguing in the corridor that evening. The recording carries its own timestamp.",
+      "prompt": "At what time did Dana's recording of the argument with Mrs. Tate start?",
+      "accepted": [
+        "20:10",
+        "2010",
+        "20.10",
+        "8:10 pm",
+        "8:10pm",
+        "8:10 PM",
+        "810pm",
+        "8.10 pm",
+        "8:10",
+        "20:10:00",
+        "8 10 pm",
+        "10 past 8",
+        "ten past eight",
+        "ten after eight",
+        "8:10 in the evening",
+        "twenty ten"
+      ],
+      "nearMisses": [
+        {
+          "answer": "21:30",
+          "reply": "That's another memo, made after the argument. Find the one with Mrs. Tate's voice."
+        },
+        {
+          "answer": "9:30 pm",
+          "reply": "That's another memo, made after the argument. Find the one with Mrs. Tate's voice."
+        },
+        {
+          "answer": "20:00",
+          "reply": "The doors opened at 7:30 PM. Read the timestamp on the recording itself."
+        },
+        {
+          "answer": "8:00 pm",
+          "reply": "The doors opened at 7:30 PM. Read the timestamp on the recording itself."
+        }
+      ],
+      "correctReply": "Correct: 8:10 PM. Mrs. Tate, the master's daughter, was angry about the painting, but the argument ended with her leaving.",
+      "unlocks": {
+        "apps": [
+          "calendar"
+        ],
+        "items": [
+          {
+            "id": "photos.p09",
+            "label": "Photo sent by Mrs. Tate"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Dana used the phone as a recorder that evening.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "There are two evening memos from Dana. One has a second voice in it.",
+          "appId": "voiceMemos",
+          "itemId": "r1"
+        },
+        {
+          "level": 3,
+          "text": "The recording with Mrs. Tate: read the time it was made, not the time in the conversation.",
+          "appId": "voiceMemos",
+          "itemId": "r1"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "Mrs. Tate said she had somewhere to be right after the argument. Dana's calendar and a photo might back her up.",
+      "prompt": "Where did Mrs. Tate go right after the argument?",
+      "accepted": [
+        "St. Brigid's Chapel",
+        "St Brigids Chapel",
+        "Saint Brigid's Chapel",
+        "Saint Brigids Chapel",
+        "St. Brigid's",
+        "St Brigids",
+        "Saint Brigids",
+        "Brigid's Chapel",
+        "Brigids Chapel",
+        "the chapel",
+        "a chapel",
+        "chapel",
+        "her father's memorial",
+        "memorial service",
+        "the memorial service",
+        "her father's memorial service",
+        "her father's death anniversary",
+        "St. Brigid's memorial service"
+      ],
+      "nearMisses": [
+        {
+          "answer": "home",
+          "reply": "Not home. She said she had a service to attend. Where?"
+        },
+        {
+          "answer": "the gallery",
+          "reply": "She left the gallery. Where was she going?"
+        }
+      ],
+      "correctReply": "Correct: the memorial service for her father at St. Brigid's Chapel, 9:00 PM-11:30 PM. A photo from the chapel places her there at 9:05 PM.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": [
+          {
+            "id": "photos.p10",
+            "label": "Photo of Owen at a station"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "The recording ends with her naming a place. Check it against Dana's schedule.",
+          "appId": "calendar"
+        },
+        {
+          "level": 2,
+          "text": "Dana marked an evening service on December 6 that she was invited to but could not attend.",
+          "appId": "calendar",
+          "itemId": "e6"
+        },
+        {
+          "level": 3,
+          "text": "The calendar entry for December 6, 9:00 PM, names the chapel. Her photo from 9:05 PM shows the same banner.",
+          "appId": "photos",
+          "itemId": "p09"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "Owen promised on the phone to explain himself. He texted that he was leaving the city. A forwarded ticket in Dana's mail should say how.",
+      "prompt": "Which train did Owen Pike board on December 6?",
+      "accepted": [
+        "MR1",
+        "MR 1",
+        "mr1",
+        "Train MR1",
+        "the MR1",
+        "MR1 train",
+        "MR1 to Marrow Ridge",
+        "MR1 Larkhaven - Marrow Ridge",
+        "MR1 night train",
+        "MR-1"
+      ],
+      "nearMisses": [
+        {
+          "answer": "MR3",
+          "reply": "That's a different Marrow Ridge service. Read the ticket exactly."
+        },
+        {
+          "answer": "LH1",
+          "reply": "Wrong train code. The e-ticket gives it."
+        }
+      ],
+      "correctReply": "Correct: MR1, departing Larkhaven for Marrow Ridge at 9:35 PM. The platform photo at 9:20 PM puts Owen there. He made the copy, but he was a long way from the gallery when Dana died.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Owen sent Dana a document before he left.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "A railway e-ticket was forwarded to Dana at 7:52 PM on December 6.",
+          "appId": "mail",
+          "itemId": "m-ticket"
+        },
+        {
+          "level": 3,
+          "text": "Read the train code on the e-ticket. His platform photo shows the same board at 9:20 PM.",
+          "appId": "mail",
+          "itemId": "m-ticket"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "Dana's mail from Marlow Trading mentions an 'offer' in an attached letter. Her bank statement shows what actually happened to it.",
+      "prompt": "How much did Marlow Trading offer Dana?",
+      "accepted": [
+        "50000",
+        "50,000",
+        "$50,000",
+        "50k",
+        "$50k",
+        "50,000 dollars",
+        "50k dollars",
+        "50 thousand",
+        "fifty thousand",
+        "50 grand",
+        "fifty grand",
+        "fifty thousand dollars"
+      ],
+      "nearMisses": [
+        {
+          "answer": "5000",
+          "reply": "One zero short. Read the incoming transfer."
+        },
+        {
+          "answer": "500000",
+          "reply": "One zero too many. Read the incoming transfer."
+        }
+      ],
+      "correctReply": "Correct: $50,000 came in on December 4, and Dana sent it all back on December 5. Someone wanted her quiet badly enough to pay more than ten months of a restorer's salary.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Mezzanine camera export"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Money moved in and out of her account in the days before the preview.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "Two matching transfers, one in and one out, on consecutive days. They involve the firm that wrote to her.",
+          "appId": "bank",
+          "itemId": "t-in-mw"
+        },
+        {
+          "level": 3,
+          "text": "Open the December 4 incoming transfer from Marlow Trading and read the amount.",
+          "appId": "bank",
+          "itemId": "t-in-mw"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "context": "The police say the cameras show no one. Dana's phone holds a copy of the mezzanine camera export.",
+      "prompt": "In the mezzanine camera export, which clock time appears twice?",
+      "accepted": [
+        "21:47",
+        "2147",
+        "21.47",
+        "9:47 pm",
+        "9:47pm",
+        "9:47 PM",
+        "947pm",
+        "9.47 pm",
+        "9:47",
+        "21:47:00",
+        "9 47 pm",
+        "nine forty-seven",
+        "nine forty seven"
+      ],
+      "nearMisses": [
+        {
+          "answer": "21:48",
+          "reply": "Count the seconds on the overlay. Does 21:48 ever show?"
+        },
+        {
+          "answer": "9:48 pm",
+          "reply": "Count the seconds on the overlay. Does 21:48 ever show?"
+        },
+        {
+          "answer": "21:46",
+          "reply": "The clip does not begin before 21:47. Watch the overlay again."
+        },
+        {
+          "answer": "9:46 pm",
+          "reply": "The clip does not begin before 21:47. Watch the overlay again."
+        }
+      ],
+      "correctReply": "Correct: 21:47 (9:47 PM). The overlay counts to 21:47:05 and goes back to 21:47:00, with the same pigeon on the sill in the same pose. A real clock does not do that. The feed was replaying an earlier minute, so whoever was in front of it that night was never recorded.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-walt",
+            "label": "Messages from the guard Walt"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Videos live next to the photos.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open the mezzanine camera clip and watch the overlay in the corner for the whole twelve seconds.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "Watch the seconds counter and the bird on the sill. Something goes back to where it started.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ],
+      "mediaOnly": true
+    },
+    {
+      "id": "q9",
+      "context": "Someone told the guard to walk away from his post that night. He has texted Dana's phone to apologise.",
+      "prompt": "How much did the guard say he was paid to 'go for a walk'?",
+      "accepted": [
+        "2000",
+        "2,000",
+        "$2,000",
+        "2k",
+        "$2k",
+        "2,000 dollars",
+        "2k dollars",
+        "2 grand",
+        "two grand",
+        "two thousand",
+        "two thousand dollars"
+      ],
+      "nearMisses": [
+        {
+          "answer": "4000",
+          "reply": "The other $2,000 was only a promise. Read what he actually received."
+        },
+        {
+          "answer": "200",
+          "reply": "Too small. Read his text again."
+        }
+      ],
+      "correctReply": "Correct: $2,000, an envelope in his locker and a note: walk from 9:45 PM to 11:30 PM. That matches the feed freezing at 9:47 PM. Walt did not see who paid him, and that is no alibi for the person who did.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "The guard's guilt came out in text, days later.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Walt Pruitt texted Dana's number on December 8, apologising to someone he knows can't answer.",
+          "appId": "messages",
+          "itemId": "c-walt"
+        },
+        {
+          "level": 3,
+          "text": "Read the envelope paragraph of Walt's first message: it names the amount and the walking hours.",
+          "appId": "messages",
+          "itemId": "c-walt"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "context": "The Files app asks for a passcode. Dana left herself a reminder of how she built it from two years.",
+      "prompt": "What four digits open the Files app?",
+      "accepted": [
+        "6223",
+        "62 23",
+        "62-23",
+        "62·23",
+        "six two two three",
+        "6-2-2-3",
+        "6 2 2 3",
+        "passcode 6223",
+        "code 6223",
+        "62.23",
+        "62/23",
+        "6223."
+      ],
+      "nearMisses": [
+        {
+          "answer": "2362",
+          "reply": "Old year first, new year second."
+        },
+        {
+          "answer": "1962 2023",
+          "reply": "Short form: last two digits of each year."
+        }
+      ],
+      "correctReply": "Correct: 6223. The painting's year gives 62, her restoration year gives 23. The Files app is open.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "She wrote the clue down in her own words. It only appears once the Files lock is on the phone.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "Open the note about the Files lock, then find each year it asks for.",
+          "appId": "notes",
+          "itemId": "n3"
+        },
+        {
+          "level": 3,
+          "text": "One year is in her restoration log, the other on the catalogue cover and in the auction mail. Two digits each, older first.",
+          "appId": "notes",
+          "itemId": "n3"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "Dana's smartwatch exported her heart-rate log for the night of the preview, and it sits in the Files app.",
+      "prompt": "At what time does Dana's heart rate spike and then stop?",
+      "accepted": [
+        "22:52",
+        "2252",
+        "22.52",
+        "10:52 pm",
+        "10:52pm",
+        "10:52 PM",
+        "1052pm",
+        "10.52 pm",
+        "10:52",
+        "22:52:00",
+        "10 52 pm",
+        "ten fifty-two",
+        "ten fifty two"
+      ],
+      "nearMisses": [
+        {
+          "answer": "22:53",
+          "reply": "That is the first minute with no pulse at all. The spike came a minute before."
+        },
+        {
+          "answer": "10:53 pm",
+          "reply": "That is the first minute with no pulse at all. The spike came a minute before."
+        },
+        {
+          "answer": "22:51",
+          "reply": "That's only the start of the rise. Find the highest reading."
+        },
+        {
+          "answer": "10:51 pm",
+          "reply": "That's only the start of the rise. Find the highest reading."
+        }
+      ],
+      "correctReply": "Correct: 10:52 PM. The heart rate jumps to 171 and the watch records a fall; in the next minute it reads nothing. That is when Dana died, not when she was 'found' at 11:42 PM.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "mail.m-taxi",
+            "label": "Mail with a taxi receipt"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Her watch kept a log.",
+          "appId": "files"
+        },
+        {
+          "level": 2,
+          "text": "Open the watch export, a plain CSV with times and readings.",
+          "appId": "files",
+          "itemId": "d1"
+        },
+        {
+          "level": 3,
+          "text": "Find the highest reading and the first row with no pulse after it. Give the minute of the spike.",
+          "appId": "files",
+          "itemId": "d1"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "context": "After the death, one of the suspects emailed the gallery to claim expenses and swore she left at 10:30 PM. She pasted her taxi receipt into the message.",
+      "prompt": "What pickup time is printed on Vivian's taxi receipt?",
+      "accepted": [
+        "23:18",
+        "2318",
+        "23.18",
+        "11:18 pm",
+        "11:18pm",
+        "11:18 PM",
+        "1118pm",
+        "11.18 pm",
+        "11:18",
+        "23:18:00",
+        "11 18 pm",
+        "eighteen past eleven",
+        "eleven eighteen"
+      ],
+      "nearMisses": [
+        {
+          "answer": "22:30",
+          "reply": "That's the time she claims. Read the receipt itself."
+        },
+        {
+          "answer": "10:30 pm",
+          "reply": "That's the time she claims. Read the receipt itself."
+        },
+        {
+          "answer": "23:11",
+          "reply": "That is another document's time. Read the receipt itself."
+        },
+        {
+          "answer": "11:11 pm",
+          "reply": "That is another document's time. Read the receipt itself."
+        }
+      ],
+      "correctReply": "Correct: 11:18 PM. She swore she left at 10:30 PM, but her own receipt shows a pickup 48 minutes later, from the Larkhaven Grand Hotel and not from the gallery.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p15",
+            "label": "Photo of a parking ticket"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "An expense email arrived the morning after.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "The message from Vivian to the gallery coordinator, December 7, carries a pasted receipt.",
+          "appId": "mail",
+          "itemId": "m-taxi"
+        },
+        {
+          "level": 3,
+          "text": "In the receipt block at the bottom of Vivian's email, read the pickup line.",
+          "appId": "mail",
+          "itemId": "m-taxi"
+        }
+      ]
+    },
+    {
+      "id": "q13",
+      "context": "The guard also found something in the garage barrier lane and photographed it. Match its plate against the VIP parking list in Dana's mail.",
+      "prompt": "What exit time is printed on the parking ticket?",
+      "accepted": [
+        "23:11",
+        "2311",
+        "23.11",
+        "11:11 pm",
+        "11:11pm",
+        "11:11 PM",
+        "1111pm",
+        "11.11 pm",
+        "11:11",
+        "23:11:00",
+        "11 11 pm",
+        "eleven eleven pm",
+        "eleven eleven"
+      ],
+      "nearMisses": [
+        {
+          "answer": "23:18",
+          "reply": "That's the taxi pickup, not the ticket. Read the ticket again."
+        },
+        {
+          "answer": "11:18 pm",
+          "reply": "That's the taxi pickup, not the ticket. Read the ticket again."
+        },
+        {
+          "answer": "19:02",
+          "reply": "That is the entry time. You want the exit."
+        },
+        {
+          "answer": "7:02 pm",
+          "reply": "That is the entry time. You want the exit."
+        }
+      ],
+      "correctReply": "Correct: 11:11 PM. The ticket carries Vivian's plate. She drove out of the garage at 11:11 PM, then took a taxi seven minutes later, while a woman lay dead on the mezzanine above it.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "voiceMemos.r5",
+            "label": "New voicemail from Owen"
+          },
+          {
+            "id": "photos.p16",
+            "label": "Photo of a storage unit"
+          },
+          {
+            "id": "messages.c-vivian",
+            "label": "Messages from Vivian"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "A photo of a ticket was added after the guard's confession.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "The photo of the barrier-lane ticket. Compare its plate with the VIP list in the mail.",
+          "appId": "photos",
+          "itemId": "p15"
+        },
+        {
+          "level": 3,
+          "text": "Two times are printed on the ticket: entry and exit. Give the exit, to the minute.",
+          "appId": "photos",
+          "itemId": "p15"
+        }
+      ],
+      "mediaOnly": true
+    },
+    {
+      "id": "q14",
+      "context": "Dana's watch stopped at 10:52 PM. The garage ticket lets you count how long the person whose car it was stayed on.",
+      "prompt": "How many minutes was Vivian still in the building after Dana's heart stopped, up to the garage exit?",
+      "accepted": [
+        "19",
+        "19 minutes",
+        "nineteen",
+        "19 min",
+        "19 mins",
+        "nineteen minutes",
+        "19m",
+        "nineteen mins"
+      ],
+      "nearMisses": [
+        {
+          "answer": "18",
+          "reply": "Count both ends the same way: 10:52 PM to 11:11 PM."
+        },
+        {
+          "answer": "29",
+          "reply": "Check the subtraction: 11:11 PM minus 10:52 PM."
+        }
+      ],
+      "correctReply": "Correct: 19 minutes. Time enough to drag a 40 kg rolling scaffold from the east wall of Hall 1, set it under the railing, and walk down to her car. And her 10:31 PM voicemail shows she was still inside when she said she was 'home'.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "voiceMemos.r6",
+            "label": "Voicemail from Vivian"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "The answer is a subtraction between two documents you have already read.",
+          "appId": "files"
+        },
+        {
+          "level": 2,
+          "text": "Take the watch's time from the heart-rate export and the exit time from the parking ticket.",
+          "appId": "photos",
+          "itemId": "p15"
+        },
+        {
+          "level": 3,
+          "text": "11:11 PM minus 10:52 PM.",
+          "appId": "files",
+          "itemId": "d1"
+        }
+      ]
+    },
+    {
+      "id": "q15",
+      "context": "One file left: a scan of Owen's own payment notebook, which Dana copied on December 5. It lists every 'study' he painted for Marlow Trading.",
+      "prompt": "How many forgeries had Vivian certified through Marlow Trading before this one?",
+      "accepted": [
+        "3",
+        "three",
+        "3 forgeries",
+        "three forgeries",
+        "3 paintings",
+        "three paintings",
+        "3 works",
+        "three earlier",
+        "3 before",
+        "three before",
+        "3 fakes",
+        "three fakes"
+      ],
+      "nearMisses": [
+        {
+          "answer": "4",
+          "reply": "That count includes Lot 14. The question asks about the ones before it."
+        },
+        {
+          "answer": "2",
+          "reply": "One more. Read down the ledger again."
+        }
+      ],
+      "correctReply": "Correct: three earlier forgeries, each with a $15,000 payment to O.P., each certified by Vivian Sloane, plus Lot 14 as the fourth. That is the whole case.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Owen's money trail is in the Files app.",
+          "appId": "files"
+        },
+        {
+          "level": 2,
+          "text": "Open the Marlow ledger, a scan of Owen's notebook, and read the 'Certified by' column.",
+          "appId": "files",
+          "itemId": "d2"
+        },
+        {
+          "level": 3,
+          "text": "Count the lines marked as already sold. The last line, Lot 14, is this auction and is not counted.",
+          "appId": "files",
+          "itemId": "d2"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Not right. Read the item again; Dana wrote down exactly what she saw.",
+    "Doesn't match. Check the times and numbers on the phone once more.",
+    "Not it. The fact you need is on the phone already.",
+    "Close, but not exact. Re-read the source slowly."
+  ],
+  "finalePrompt": "That's every fact on Dana's phone. Three people had a motive that night, but only one lied about when she left. Who killed Dana Locke?",
+  "phone": {
+    "ownerName": "Dana Locke",
+    "clock": "22:40",
+    "today": "2025-12-09",
+    "wallpaperColor": "#3A1F2B",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#8B2E3C",
+        "symbol": "sparkles",
+        "caption": "Lotus Pond",
+        "imageFile": "p01.jpg"
+      },
+      "calendar": {
+        "year": 2025,
+        "month": 12,
+        "markedDays": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          14
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Messages",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": false,
+        "emptyMessage": "No messages yet",
+        "placeholderCaption": "Dana's messages",
+        "badgeCount": 0
+      },
+      {
+        "id": "photos",
+        "name": "Photos",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "No photos yet",
+        "placeholderCaption": "Photos on the phone",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notes",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": true,
+        "emptyMessage": "No notes yet",
+        "placeholderCaption": "Dana's notes",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Voice Memos",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "No recordings yet",
+        "placeholderCaption": "Recordings and voicemails",
+        "badgeCount": 0
+      },
+      {
+        "id": "bank",
+        "name": "Bank",
+        "symbol": "building.columns.fill",
+        "color": "#007AFF",
+        "unlockedAtStart": false,
+        "emptyMessage": "No transactions yet",
+        "placeholderCaption": "Dana's statement",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "Mail",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "No mail yet",
+        "placeholderCaption": "Dana's mail",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "Calendar",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": false,
+        "emptyMessage": "No events yet",
+        "placeholderCaption": "Dana's calendar",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "Files",
+        "symbol": "folder.fill",
+        "color": "#8E8E93",
+        "unlockedAtStart": false,
+        "emptyMessage": "No files yet",
+        "placeholderCaption": "Passcode-protected files",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-nora",
+      "name": "Nora (sister)",
+      "color": "#E8749A",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2025-12-01T20:14",
+          "text": "Did you eat? Don't live on instant noodles again."
+        },
+        {
+          "from": "me",
+          "time": "2025-12-01T20:20",
+          "text": "I had soup. Stop mothering me, you're the younger one."
+        },
+        {
+          "from": "them",
+          "time": "2025-12-04T18:30",
+          "text": "Last exam done! Celebrate on Sunday?"
+        },
+        {
+          "from": "me",
+          "time": "2025-12-04T18:33",
+          "text": "After the auction. Sunday night, I'll make lasagna."
+        },
+        {
+          "from": "them",
+          "time": "2025-12-05T22:02",
+          "text": "Dana, you sound strange lately. Is it work?"
+        },
+        {
+          "from": "me",
+          "time": "2025-12-05T22:10",
+          "text": "Something doesn't add up at the gallery. I'll tell you when I'm sure."
+        },
+        {
+          "from": "them",
+          "time": "2025-12-06T17:50",
+          "text": "Big night! Break a leg!"
+        },
+        {
+          "from": "me",
+          "time": "2025-12-06T17:53",
+          "text": "Don't say that near me. I'll be on the ground floor all night. The mezzanine bulb is out and I'm not going up there, you know how I am with heights."
+        },
+        {
+          "from": "me",
+          "time": "2025-12-06T21:49",
+          "text": "Can't talk. Lot 14 is wrong. Will explain tomorrow. Love you."
+        },
+        {
+          "from": "them",
+          "time": "2025-12-06T23:05",
+          "text": "Dana, you said eleven. Where are you?"
+        },
+        {
+          "from": "them",
+          "time": "2025-12-06T23:31",
+          "text": "Please pick up."
+        }
+      ]
+    },
+    {
+      "id": "c-julian",
+      "name": "Julian Ashcroft (gallery owner)",
+      "color": "#C9A34A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2025-11-30T09:12",
+          "text": "Dana, the insurer's valuation for Lot 14 is in your mail. Check my sums."
+        },
+        {
+          "from": "me",
+          "time": "2025-11-30T09:40",
+          "text": "Mr. Ashcroft, shall I run one more full UV sweep before the sign-off?"
+        },
+        {
+          "from": "them",
+          "time": "2025-11-30T09:44",
+          "text": "No time. The certificate will do."
+        },
+        {
+          "from": "them",
+          "time": "2025-12-03T16:20",
+          "text": "The insurer wants a restorer's statement for the file. Just sign where I tell you."
+        },
+        {
+          "from": "them",
+          "time": "2025-12-06T08:30",
+          "text": "Lot 14 certificate is in. Vivian signed it this morning. Put it beside the painting before doors open."
+        },
+        {
+          "from": "me",
+          "time": "2025-12-06T08:41",
+          "text": "Understood."
+        },
+        {
+          "from": "me",
+          "time": "2025-12-06T20:55",
+          "text": "Mr. Ashcroft, something about Lot 14 is bothering me. May I check it under UV tonight?"
+        },
+        {
+          "from": "them",
+          "time": "2025-12-06T20:58",
+          "text": "Fine, but quietly. No scenes with the Deputy Mayor here. We talk after the toast."
+        },
+        {
+          "from": "them",
+          "time": "2025-12-06T22:34",
+          "text": "Leaving with the Deputy Mayor for the Regency Hotel, back around 11:30 PM. Nobody touches Lot 14 until I'm back."
+        }
+      ]
+    },
+    {
+      "id": "c-eleanor",
+      "name": "Mrs. Eleanor Tate",
+      "color": "#8A6E9A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2025-12-05T15:20",
+          "text": "Ms. Locke, I ask you once more. My father painted Lotus Pond for our family. It was never sold."
+        },
+        {
+          "from": "me",
+          "time": "2025-12-05T15:42",
+          "text": "Mrs. Tate, I'm only the restorer. Come to the gallery and I'll show you what I can."
+        },
+        {
+          "from": "them",
+          "time": "2025-12-06T20:24",
+          "text": "I should not have raised my voice in front of your guests. Forgive an old woman."
+        },
+        {
+          "from": "me",
+          "time": "2025-12-06T20:31",
+          "text": "Please don't apologise. I understand."
+        },
+        {
+          "from": "them",
+          "time": "2025-12-06T21:08",
+          "text": "I am at the ceremony. Our family is in the first row. You can see us."
+        },
+        {
+          "from": "them",
+          "time": "2025-12-06T22:56",
+          "text": "The hymns are still going and I cannot step out. I will stay until the last bell. We will talk tomorrow."
+        }
+      ]
+    },
+    {
+      "id": "c-owen",
+      "name": "Owen Pike",
+      "color": "#4FA3A0",
+      "unread": false,
+      "messages": [
+        {
+          "from": "me",
+          "time": "2025-12-03T10:05",
+          "text": "Owen, could I come by your studio on Friday? A question about varnish ageing."
+        },
+        {
+          "from": "them",
+          "time": "2025-12-03T10:30",
+          "text": "Of course. Mind the mess."
+        },
+        {
+          "from": "me",
+          "time": "2025-12-05T17:40",
+          "text": "Thank you for letting me scan your notebook today. I'm not accusing you. I need to know who commissioned the lotus studies."
+        },
+        {
+          "from": "them",
+          "time": "2025-12-05T17:52",
+          "text": "Marlow Trading. 'Studies of Edmund Tate.' I painted what was asked and was paid."
+        },
+        {
+          "from": "me",
+          "time": "2025-12-06T19:48",
+          "text": "Are you at the preview tonight? I have something to ask about the lotus."
+        },
+        {
+          "from": "them",
+          "time": "2025-12-06T19:50",
+          "text": "Can't. Leaving town tonight, my mother is ill. I'll call from the train."
+        },
+        {
+          "from": "me",
+          "time": "2025-12-06T21:36",
+          "text": "I just put Lot 14 under UV. There is no DL·23. It's yours, Owen. Why?"
+        },
+        {
+          "from": "them",
+          "time": "2025-12-06T21:37",
+          "text": "The train just pulled out. Please do nothing tonight. Let me call you from Alder Junction."
+        }
+      ]
+    },
+    {
+      "id": "c-holly",
+      "name": "Holly (gallery coordinator)",
+      "color": "#6AA5D9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2025-12-06T18:05",
+          "text": "Doors 7:30 PM, toast 10:15 PM. Walt has the gate and garage tonight, 6:00 PM to 6:00 AM."
+        },
+        {
+          "from": "them",
+          "time": "2025-12-06T22:35",
+          "text": "Mr. Ashcroft just left with the Deputy Mayor, Regency Hotel. Caterers pack up at 11:00 PM."
+        },
+        {
+          "from": "me",
+          "time": "2025-12-06T22:36",
+          "text": "Thanks, Holly."
+        }
+      ]
+    },
+    {
+      "id": "c-walt",
+      "name": "Walt Pruitt",
+      "color": "#7E7E86",
+      "unread": false,
+      "availableAfterQuestion": 8,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2025-12-08T22:15",
+          "text": "I know this number is still on. I'm so sorry. I should have said something that night."
+        },
+        {
+          "from": "them",
+          "time": "2025-12-08T22:16",
+          "text": "On Saturday at 6:30 PM I found an envelope in my locker with $2,000 and a printed note: 'Walk. 9:45 PM to 11:30 PM. $2,000 more after.' I took it. I told myself it was a joke from the bosses."
+        },
+        {
+          "from": "them",
+          "time": "2025-12-08T22:17",
+          "text": "I walked to the diner on Mill Lane and sat there until 11:30 PM. Rosa knows me. When I came back at 11:40 PM they said you were on the floor. I swear I never touched you. The other $2,000 never came."
+        },
+        {
+          "from": "them",
+          "time": "2025-12-09T08:48",
+          "text": "In the barrier-lane bin I found a garage ticket from that night. I'm leaving it as a photo for you. It is the only thing I could keep."
+        }
+      ]
+    },
+    {
+      "id": "c-vivian",
+      "name": "Vivian Sloane",
+      "color": "#C84B5B",
+      "unread": false,
+      "availableAfterQuestion": 13,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2025-12-04T11:02",
+          "text": "Dana, lovely work on Lotus Pond. The surface is flawless."
+        },
+        {
+          "from": "me",
+          "time": "2025-12-04T11:20",
+          "text": "Thank you, Ms. Sloane."
+        },
+        {
+          "from": "them",
+          "time": "2025-12-05T10:15",
+          "text": "A client of mine would like to retain you for consulting. Please think about it generously."
+        },
+        {
+          "from": "me",
+          "time": "2025-12-06T21:41",
+          "text": "Ms. Sloane, Lot 14 has no DL·23 under the stem. It is not the painting I restored. I'm telling Mr. Ashcroft tonight."
+        },
+        {
+          "from": "them",
+          "time": "2025-12-06T21:44",
+          "text": "Say nothing to anyone. Give me until the toast ends. I will explain everything."
+        },
+        {
+          "from": "them",
+          "time": "2025-12-06T22:29",
+          "text": "Heading home now. We'll settle this tomorrow."
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "p01",
+      "fileName": "IMG_4402.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2025-12-03T11:20",
+      "location": "Ashcroft Gallery, Hall 2",
+      "color": "#8B2E3C",
+      "symbol": "photo.fill",
+      "caption": "Lotus Pond in daylight",
+      "description": "The oil painting Lotus Pond, 120 x 90 cm: one large pink lotus in bloom with dark green leaves on a deep red-brown ground, gilded lotus seeds. A brass plate on the frame reads: Edmund Tate, Lotus Pond, Lot 14."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_0931.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2023-11-14T15:40",
+      "location": "Restoration studio",
+      "color": "#6A5D7B",
+      "symbol": "person.fill",
+      "caption": "Dana at work, 2023",
+      "description": "Dana in cotton gloves and a head loupe, cleaning the varnished surface with a swab. A taped sheet on the bench reads: LOTUS POND, RESTORATION, OCT-DEC 2023."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_0940.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2023-11-20T11:05",
+      "location": "Restoration studio",
+      "color": "#6A5D7B",
+      "symbol": "photo.fill",
+      "caption": "Detail of the lotus stem",
+      "description": "Close-up under raking light of the curved lotus stem and lower leaf: flaked paint being consolidated, a cotton swab and a small ruler in frame. No lettering is visible in plain light."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_4388.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2025-11-25T10:05",
+      "location": "Gallery office",
+      "color": "#B8862E",
+      "symbol": "book.closed.fill",
+      "caption": "Auction catalogue cover",
+      "description": "The Harlow & Pryce Auction House catalogue cover: LOTUS POND, Edmund Tate, 1962. Lot 14, estimate $960,000. Auction: Sunday, December 7, 2025, 10:00 AM."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_4431.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2025-12-06T21:28",
+      "location": "Ashcroft Gallery, Hall 2",
+      "color": "#4B2E8B",
+      "symbol": "sparkles",
+      "caption": "UV sweep, Lot 14",
+      "description": "UV photograph of the painting on the wall, taken with a handheld UV lamp: the varnish glows violet, the lotus petals pale pink. The lotus stem and the area beneath it are uniformly dark violet. There is no lettering, no signature and no bright mark anywhere under the stem. A ruler is held at the lower edge for scale.",
+      "availableAfterQuestion": 1
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_1204.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2023-12-18T17:50",
+      "location": "Restoration studio",
+      "color": "#4B2E8B",
+      "symbol": "sparkles",
+      "caption": "UV photo, 2023 restoration",
+      "description": "UV photograph of the real painting just after restoration, with the same lamp and ruler: under the lotus stem a small bright blue-white mark reads DL·23.",
+      "availableAfterQuestion": 1
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_4415.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2025-12-05T17:20",
+      "location": "Gallery mezzanine",
+      "color": "#5E6B7C",
+      "symbol": "photo.fill",
+      "caption": "Mezzanine railing",
+      "description": "A steel and glass railing along the mezzanine, with the ground-floor hall about 4 metres below. Dana's sticky note on the glass reads: bulb out, ask Holly, do not use the stool."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_4396.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2025-12-04T10:30",
+      "location": "Gallery Hall 1",
+      "color": "#5E6B7C",
+      "symbol": "photo.fill",
+      "caption": "Rolling scaffold in Hall 1",
+      "description": "A rolling aluminium scaffold parked against the east wall of Hall 1 on the ground floor, wheels locked. A red tag on the frame reads: INSPECTED DEC 4, DO NOT MOVE. The mezzanine is on the far side of the hall."
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_4440.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2025-12-06T21:05",
+      "location": "St. Brigid's Chapel",
+      "color": "#B84A3C",
+      "symbol": "building.2.fill",
+      "caption": "Photo sent by Mrs. Tate",
+      "description": "Rows of relatives seated in front of a chapel altar with candles and flowers. Mrs. Tate in a dark coat sits in the first row. A banner above the altar reads: Memorial service for Edmund Tate, December 6, 9:00 PM. The phone clock overlay reads 9:05 PM.",
+      "availableAfterQuestion": 4
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_4442.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2025-12-06T21:20",
+      "location": "Larkhaven Central station",
+      "color": "#2E4A66",
+      "symbol": "ticket.fill",
+      "caption": "Owen on the platform",
+      "description": "Owen Pike with a rucksack on the platform. The departure board behind him reads: MR1, MARROW RIDGE, 9:35 PM, PLATFORM 5. The station clock beside it reads 9:20 PM.",
+      "availableAfterQuestion": 5
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_4355.HEIC",
+      "imageFile": "p11.jpg",
+      "takenAt": "2025-11-28T16:00",
+      "location": "Mrs. Tate's house",
+      "color": "#8A6E9A",
+      "symbol": "person.fill",
+      "caption": "Mrs. Tate with her father's portrait",
+      "description": "An elderly woman in a plum-coloured dress holds a framed black-and-white portrait of her father, the painter Edmund Tate, a white-haired man with a brush in his hand."
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_4401.HEIC",
+      "imageFile": "p12.jpg",
+      "takenAt": "2025-12-05T09:10",
+      "location": "Gallery office",
+      "color": "#C9A34A",
+      "symbol": "doc.text.fill",
+      "caption": "Bank letter in the printer tray",
+      "description": "A printed letter from Riverbend Capital Bank to Julian Ashcroft, Ashcroft Gallery: FINAL NOTICE, loan of $1,800,000 overdue 62 days, repay in full by December 14, 2025.",
+      "availableAfterQuestion": 3
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_4425.HEIC",
+      "imageFile": "p13.jpg",
+      "takenAt": "2025-12-06T18:55",
+      "location": "Guard booth",
+      "color": "#7E7E86",
+      "symbol": "shield.lefthalf.filled",
+      "caption": "Guard booth",
+      "description": "The guard booth by the staff entrance: a monitor wall with four camera feeds, one labelled MEZZ CAM 4, a DVR cabinet, a thermos and Walt's cap on the desk."
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_4439.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2025-12-06T22:15",
+      "location": "Gallery Hall 1",
+      "color": "#C9A34A",
+      "symbol": "sparkles",
+      "caption": "Toast at the preview",
+      "description": "Champagne flutes raised in Hall 1. Julian and an older man in a dark suit, the Deputy Mayor, clink glasses in the centre. At the left edge a woman in a red dress watches. A clock on the wall reads 10:15 PM."
+    },
+    {
+      "id": "p15",
+      "fileName": "IMG_4501.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2025-12-09T08:50",
+      "location": "Gallery garage barrier lane",
+      "color": "#5E6B7C",
+      "symbol": "parkingsign",
+      "caption": "Garage ticket from the bin",
+      "description": "A crumpled printed parking ticket: ENTRY DEC 6 19:02, EXIT DEC 6 23:11, PLATE 6LQV 418, bay VIP 4.",
+      "availableAfterQuestion": 12
+    },
+    {
+      "id": "p16",
+      "fileName": "IMG_4460.HEIC",
+      "imageFile": "p16.jpg",
+      "takenAt": "2025-12-07T11:30",
+      "location": "SafeBox Storage, Millbrook",
+      "color": "#5E6B7C",
+      "symbol": "lock.fill",
+      "caption": "Storage unit B-17",
+      "description": "A roll-up storage door painted grey with a padlock and a stencilled label: UNIT B-17. A sticker above reads SafeBox Storage, Millbrook.",
+      "availableAfterQuestion": 13
+    },
+    {
+      "id": "p17",
+      "fileName": "IMG_0902.HEIC",
+      "imageFile": "p17.jpg",
+      "takenAt": "2023-10-20T09:15",
+      "location": "Restoration studio",
+      "color": "#6A5D7B",
+      "symbol": "hammer.fill",
+      "caption": "Restoration tools",
+      "description": "A bench with fine brushes, a jar of varnish, tins of pigment, a UV torch and a magnifying loupe."
+    },
+    {
+      "id": "p18",
+      "fileName": "IMG_0007.HEIC",
+      "imageFile": "p18.jpg",
+      "takenAt": "2004-06-12T10:00",
+      "location": "Larkhaven riverside",
+      "color": "#E8749A",
+      "symbol": "heart.fill",
+      "caption": "Dana and Nora as children",
+      "description": "Two girls on the riverbank: a ten-year-old with a bob and a toddler in an oversized sun hat, both laughing."
+    }
+  ],
+  "videos": [
+    {
+      "id": "v01",
+      "fileName": "VID_0647.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2025-12-06T21:47",
+      "durationSec": 12,
+      "location": "Mezzanine camera 4",
+      "caption": "Mezzanine camera export",
+      "description": "Static shot of the mezzanine corridor from above: railing, a window with a pigeon on the sill. The overlay clock in the corner begins at 21:47:00 and counts to 21:47:05, then reads 21:47:00 again and counts to 21:47:05 a second time. The pigeon is in the same pose each time. No one walks through the frame.",
+      "availableAfterQuestion": 7,
+      "color": "#1F2630",
+      "symbol": "video.fill"
+    },
+    {
+      "id": "v02",
+      "fileName": "VID_0652.MOV",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2025-12-06T22:15",
+      "durationSec": 10,
+      "location": "Gallery Hall 1",
+      "caption": "The toast",
+      "description": "Handheld clip of the toast in Hall 1. Julian and the Deputy Mayor clink glasses; guests applaud. A woman in a red dress at the left edge raises her glass and glances at her watch. Dana stands near the stair, looking at her phone. Overlay: 10:15 PM.",
+      "color": "#1F2630",
+      "symbol": "video.fill"
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Lotus Pond restoration log",
+      "modifiedAt": "2023-12-18T18:30",
+      "body": "LOTUS POND - Edmund Tate - oil on panel, 120 x 90\nClient: Ashcroft Gallery\nWork: Oct to Dec 2023\n\n- Cleaned yellowed varnish, reattached flaking paint at lower leaf\n- Consolidated gilt on the lotus seeds\n- Stem: inpainted 3 cm of cracked paint\n\nMy mark: I put a micro signature under the lotus stem, DL·23, in UV-reactive pigment. Invisible in daylight. A lamp shows it at once.\nIf the work is ever copied, a copy cannot have it, because nobody but me knows it is there.\n\nSigned off December 18, 2023. - Dana"
+    },
+    {
+      "id": "n2",
+      "title": "Lot 14 - to do before preview",
+      "modifiedAt": "2025-12-06T08:55",
+      "body": "- Put certificate beside painting\n- Check spotlight angle\n- 9:30 PM alone: UV sweep of Lot 14 (Julian said fine)\n- Holly: change the mezzanine bulb\n- Call Nora at 11:00 PM, tell her I'll be late"
+    },
+    {
+      "id": "n3",
+      "title": "Files lock",
+      "modifiedAt": "2025-11-02T21:12",
+      "body": "The Files folder code, so I stop forgetting it:\nthe year the master painted it, then the year I saved it.\nLast two digits of each. Old before new.",
+      "availableAfterQuestion": 9
+    },
+    {
+      "id": "n4",
+      "title": "Reminders",
+      "modifiedAt": "2025-12-05T17:30",
+      "body": "- Mezzanine bulb: ask Holly. Do NOT get on the stool. Vertigo is not a joke.\n- Mom's anniversary gift\n- Lasagna: sausage, ricotta, basil\n- Return the $50,000 to Marlow, tonight, no tricks"
+    },
+    {
+      "id": "n5",
+      "title": "Reading list",
+      "modifiedAt": "2025-10-12T20:00",
+      "body": "Painters of the Riverbend school\nThe master's letters, vol. 2\nSomething light for after the auction"
+    }
+  ],
+  "mail": [
+    {
+      "id": "m-catalogue",
+      "from": "Harlow & Pryce Auction House",
+      "address": "catalogue@harlowpryce.example",
+      "to": "Dana Locke",
+      "subject": "Proof: Lot 14 entry",
+      "time": "2025-11-25T09:30",
+      "unread": false,
+      "body": "Dear Ms. Locke,\nFor your records, the catalogue proof for Lot 14:\n\nLOTUS POND\nEdmund Tate, 1962\nOil on panel, 120 x 90 cm\nEstimate: $960,000\nProvenance: Ashcroft Gallery\nCertificate of authenticity: signed by the auction house appraiser (to be attached on sale day)\n\nHarlow & Pryce Auction House",
+      "attachments": [
+        {
+          "name": "lot14-proof.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m-ticket",
+      "from": "Owen Pike",
+      "address": "owen.pike@artcollege.example",
+      "to": "Dana Locke",
+      "subject": "Fwd: Your e-ticket MR1",
+      "time": "2025-12-06T19:52",
+      "unread": false,
+      "body": "So you stop texting me tonight, here is proof. I'm out of the city.\n\n---------- Forwarded ----------\nNorthern Rail e-ticket\nTrain: MR1\nRoute: Larkhaven - Marrow Ridge\nDeparture: December 6, 2025 9:35 PM\nCar 4, seat 12\nPassenger: Owen Pike",
+      "attachments": [
+        {
+          "name": "eticket-mr1.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m-insurance",
+      "from": "Beacon Mutual Insurance",
+      "address": "claims@beaconmutual.example",
+      "to": "Dana Locke",
+      "subject": "Policy renewal: Ashcroft Gallery",
+      "time": "2025-12-02T10:00",
+      "unread": false,
+      "body": "Dear Ms. Locke,\nAs the gallery's nominated restorer, please note policy LH-0412 covers genuine works of art on the premises against theft and damage up to the declared value. Works found not to be authentic are excluded and any claim made on them is void.\n\nBeacon Mutual Insurance",
+      "attachments": []
+    },
+    {
+      "id": "m-marlow",
+      "from": "Marlow Trading",
+      "address": "info@marlow-trading.example",
+      "to": "Dana Locke",
+      "subject": "A confidential engagement",
+      "time": "2025-12-04T10:30",
+      "unread": false,
+      "body": "Dear Ms. Locke,\nWe are an art-advisory trading company and have admired your work. We would like to retain you as a consultant, with discretion appreciated on both sides. Our terms are in the attached letter. Funds will be sent to your account today.\n\nMarlow Trading",
+      "attachments": [
+        {
+          "name": "terms.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m-event",
+      "from": "Ashcroft Gallery",
+      "address": "events@ashcroftgallery.example",
+      "to": "Dana Locke",
+      "subject": "Preview night: run of show",
+      "time": "2025-12-04T08:00",
+      "unread": false,
+      "body": "Sat, December 6\n6:00 PM team briefing\n7:30 PM doors open\n8:30 PM Deputy Mayor arrives\n10:15 PM toast\n11:00 PM guests depart\nGate and garage: Walt, 6:00 PM-6:00 AM.\nHolly has the radios.",
+      "attachments": []
+    },
+    {
+      "id": "m-parking",
+      "from": "Ashcroft Gallery",
+      "address": "events@ashcroftgallery.example",
+      "to": "Dana Locke",
+      "subject": "VIP bay list, December 6",
+      "time": "2025-12-05T12:00",
+      "unread": false,
+      "body": "VIP garage bays for Saturday:\nBay 1: Deputy Mayor (official car 2DRP 020)\nBay 2: Mr. Julian Ashcroft, 5TWN 308\nBay 3: Mrs. Eleanor Tate (not driving)\nBay 4: Ms. Vivian Sloane, 6LQV 418\nPlease keep the barrier clear.",
+      "attachments": []
+    },
+    {
+      "id": "m-police",
+      "from": "Larkhaven Police",
+      "address": "larkhaven@police.example",
+      "to": "Dana Locke",
+      "subject": "Case closure: accidental fall",
+      "time": "2025-12-08T16:30",
+      "unread": false,
+      "body": "To the family of Dana Locke,\nPreliminary findings: accidental fall from a rolling scaffold at the gallery mezzanine on the evening of December 6, between approximately 10:30 PM and 11:30 PM. No third party observed on camera. The case is closed.\nInsp. Frank Doyle",
+      "attachments": []
+    },
+    {
+      "id": "m-taxi",
+      "from": "Vivian Sloane",
+      "address": "vivian.sloane@harlowpryce.example",
+      "to": "Holly (Ashcroft Gallery)",
+      "subject": "Taxi expense, Saturday",
+      "time": "2025-12-07T09:12",
+      "unread": false,
+      "body": "Holly, please reimburse my taxi from Saturday night. As I told the officers, I left at 10:30 PM sharp and went straight home.\n\nReceipt (pasted from app):\nYellowfin Cab, Trip 7731\nPickup: 23:18, Larkhaven Grand Hotel, 1 Bridge Street\nDropoff: Millbrook\nFare: $24\n\nVivian",
+      "attachments": [
+        {
+          "name": "receipt-7731.pdf",
+          "type": "pdf"
+        }
+      ],
+      "availableAfterQuestion": 11
+    }
+  ],
+  "bank": {
+    "bankName": "Larkhaven Savings Bank",
+    "accountName": "Dana Locke",
+    "accountNumber": "6881",
+    "balance": 14350,
+    "transactions": [
+      {
+        "id": "t-out-mw",
+        "direction": "out",
+        "counterparty": "Marlow Trading",
+        "memo": "RETURNED - NO CONSULTING",
+        "amount": 50000,
+        "date": "2025-12-05",
+        "status": "completed"
+      },
+      {
+        "id": "t-in-mw",
+        "direction": "in",
+        "counterparty": "Marlow Trading",
+        "memo": "CONSULTING FEE - DL",
+        "amount": 50000,
+        "date": "2025-12-04",
+        "status": "completed"
+      },
+      {
+        "id": "t-salary",
+        "direction": "in",
+        "counterparty": "Ashcroft Gallery",
+        "memo": "SALARY NOV",
+        "amount": 4800,
+        "date": "2025-12-01",
+        "status": "completed"
+      },
+      {
+        "id": "t-rent",
+        "direction": "out",
+        "counterparty": "Larkhaven Homes",
+        "memo": "RENT DEC",
+        "amount": 1900,
+        "date": "2025-12-01",
+        "status": "completed"
+      },
+      {
+        "id": "t-tools",
+        "direction": "out",
+        "counterparty": "Artisan Supplies Co.",
+        "memo": "VARNISH AND PIGMENT",
+        "amount": 640,
+        "date": "2025-11-20",
+        "status": "completed"
+      },
+      {
+        "id": "t-nora",
+        "direction": "out",
+        "counterparty": "Nora Locke",
+        "memo": "TUITION SHARE",
+        "amount": 1000,
+        "date": "2025-11-15",
+        "status": "completed"
+      },
+      {
+        "id": "t-bonus",
+        "direction": "in",
+        "counterparty": "Ashcroft Gallery",
+        "memo": "RESTORATION FEE 2023 FINAL",
+        "amount": 12000,
+        "date": "2023-12-20",
+        "status": "completed"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Insurance walk-through",
+      "start": "2025-12-03T14:00",
+      "end": "2025-12-03T15:00",
+      "allDay": false,
+      "location": "Hall 2",
+      "color": "#4A7BA6"
+    },
+    {
+      "id": "e2",
+      "title": "Call back: Marlow Trading",
+      "start": "2025-12-04T16:00",
+      "end": "2025-12-04T16:15",
+      "allDay": false,
+      "location": null,
+      "color": "#C84B5B",
+      "note": "They sent money. Say no."
+    },
+    {
+      "id": "e3",
+      "title": "Visit Owen's studio",
+      "start": "2025-12-05T09:30",
+      "end": "2025-12-05T11:00",
+      "allDay": false,
+      "location": "Art College, Studio 3",
+      "color": "#4FA3A0",
+      "note": "Ask about varnish ageing. Scan notebook?"
+    },
+    {
+      "id": "e4",
+      "title": "Team briefing",
+      "start": "2025-12-06T18:00",
+      "end": "2025-12-06T19:00",
+      "allDay": false,
+      "location": "Ashcroft Gallery",
+      "color": "#4A7BA6"
+    },
+    {
+      "id": "e5",
+      "title": "VIP preview: Lot 14 Lotus Pond",
+      "start": "2025-12-06T19:30",
+      "end": "2025-12-06T23:00",
+      "allDay": false,
+      "location": "Ashcroft Gallery",
+      "color": "#C9A34A",
+      "note": "Deputy Mayor arrives 8:30 PM. Toast 10:15 PM."
+    },
+    {
+      "id": "e6",
+      "title": "Tate family memorial service",
+      "start": "2025-12-06T21:00",
+      "end": "2025-12-06T23:30",
+      "allDay": false,
+      "location": "St. Brigid's Chapel",
+      "color": "#8A6E9A",
+      "note": "Mrs. Tate invited me. Can't go, working."
+    },
+    {
+      "id": "e7",
+      "title": "UV sweep of Lot 14",
+      "start": "2025-12-06T21:30",
+      "end": "2025-12-06T21:45",
+      "allDay": false,
+      "location": "Hall 2",
+      "color": "#4B2E8B",
+      "note": "Alone. Julian said fine."
+    },
+    {
+      "id": "e8",
+      "title": "Auction, Lot 14",
+      "start": "2025-12-07T10:00",
+      "end": "2025-12-07T13:00",
+      "allDay": false,
+      "location": "Harlow & Pryce Auction House",
+      "color": "#C9A34A"
+    },
+    {
+      "id": "e9",
+      "title": "Dinner with Nora",
+      "start": "2025-12-07T19:00",
+      "end": "2025-12-07T21:00",
+      "allDay": false,
+      "location": "Home",
+      "color": "#E8749A",
+      "note": "Lasagna!"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r1",
+      "kind": "memo",
+      "title": "Memo 8:10 PM",
+      "recordedAt": "2025-12-06T20:10",
+      "durationSec": 47,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.4,
+          "speaker": "Dana",
+          "text": "Recording this, just in case."
+        },
+        {
+          "t": 3.5,
+          "speaker": "Dana",
+          "text": "Mrs. Tate, please keep your voice down. The guests are right through there."
+        },
+        {
+          "t": 8.5,
+          "speaker": "Mrs. Tate",
+          "text": "My father painted that lotus for our family. Sixty years it hung in our house. Your gallery has no right."
+        },
+        {
+          "t": 16.0,
+          "speaker": "Dana",
+          "text": "I'm only the restorer. The ownership papers aren't mine to discuss."
+        },
+        {
+          "t": 21.5,
+          "speaker": "Mrs. Tate",
+          "text": "Then who? Mr. Ashcroft hides behind the Deputy Mayor. Tonight of all nights I stand here like a beggar."
+        },
+        {
+          "t": 29.0,
+          "speaker": "Dana",
+          "text": "Come to the gallery tomorrow before the auction. I'll show you the condition report."
+        },
+        {
+          "t": 35.0,
+          "speaker": "Mrs. Tate",
+          "text": "Tomorrow is too late. Never mind. It is my father's death anniversary, and the ceremony at St. Brigid's Chapel starts at nine. I'm going to pray for him."
+        },
+        {
+          "t": 44.0,
+          "speaker": "Dana",
+          "text": "Go. I'm sorry for your loss."
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "kind": "memo",
+      "title": "Memo 9:30 PM",
+      "recordedAt": "2025-12-06T21:30",
+      "durationSec": 31,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.5,
+          "speaker": "Dana",
+          "text": "Saturday, nine thirty p.m., Hall 2. UV lamp on Lot 14."
+        },
+        {
+          "t": 6.0,
+          "speaker": "Dana",
+          "text": "The paint age is right. The gilt is right. Even the crack by the lower leaf is right."
+        },
+        {
+          "t": 13.0,
+          "speaker": "Dana",
+          "text": "But the stem is clean. Nothing. No D L, no twenty-three."
+        },
+        {
+          "t": 19.0,
+          "speaker": "Dana",
+          "text": "That's not the painting I restored. It's not ours."
+        },
+        {
+          "t": 25.0,
+          "speaker": "Dana",
+          "text": "Somebody copied it, and copied it beautifully. I need to know who signed it off."
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "title": "Voicemail from Julian",
+      "recordedAt": "2025-12-06T22:58",
+      "durationSec": 28,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.5,
+          "speaker": "Julian",
+          "text": "Dana, it's Julian. I'm at the Regency Hotel. The Deputy Mayor wants one more drink and I cannot leave him."
+        },
+        {
+          "t": 7.0,
+          "speaker": "Deputy Mayor",
+          "text": "[faint, over piano] Mr. Ashcroft, your champagne is getting warm!"
+        },
+        {
+          "t": 11.0,
+          "speaker": "Julian",
+          "text": "Put the Lot 14 certificate beside the painting before the eight o'clock walk-through."
+        },
+        {
+          "t": 17.5,
+          "speaker": "Julian",
+          "text": "And please, no trouble tonight. Not tonight."
+        },
+        {
+          "t": 23.0,
+          "speaker": "Julian",
+          "text": "I'll be back at half past eleven. Call me."
+        }
+      ],
+      "caller": "Julian Ashcroft"
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "title": "Voicemail from Nora",
+      "recordedAt": "2025-12-06T23:05",
+      "durationSec": 18,
+      "audioFile": "r4.m4a",
+      "transcript": [
+        {
+          "t": 0.5,
+          "speaker": "Nora",
+          "text": "Dana, it's me. You said eleven and it's past eleven."
+        },
+        {
+          "t": 5.0,
+          "speaker": "Nora",
+          "text": "Pick up, okay? I made too much pasta."
+        },
+        {
+          "t": 10.0,
+          "speaker": "Nora",
+          "text": "Call me. Please."
+        }
+      ],
+      "caller": "Nora"
+    },
+    {
+      "id": "r5",
+      "kind": "voicemail",
+      "title": "Voicemail from Owen",
+      "recordedAt": "2025-12-07T07:12",
+      "durationSec": 36,
+      "audioFile": "r5.m4a",
+      "transcript": [
+        {
+          "t": 0.5,
+          "speaker": "Owen",
+          "text": "Dana, it's Owen. I'm at my mother's in Marrow Ridge. I didn't sleep."
+        },
+        {
+          "t": 6.0,
+          "speaker": "Owen",
+          "text": "I only painted it, I swear I didn't know where it was going."
+        },
+        {
+          "t": 11.5,
+          "speaker": "Owen",
+          "text": "Ms. Sloane from the auction house asked me for studies of the master. She never said they'd be sold."
+        },
+        {
+          "t": 19.0,
+          "speaker": "Owen",
+          "text": "Marlow paid me $15,000 each time. Lot 14 was the fourth."
+        },
+        {
+          "t": 26.0,
+          "speaker": "Owen",
+          "text": "I'll be back in Larkhaven Monday. Call me and I'll tell the police myself."
+        }
+      ],
+      "caller": "Owen Pike",
+      "availableAfterQuestion": 13
+    },
+    {
+      "id": "r6",
+      "kind": "voicemail",
+      "title": "Voicemail from Vivian",
+      "recordedAt": "2025-12-06T22:31",
+      "durationSec": 17,
+      "audioFile": "r6.m4a",
+      "transcript": [
+        {
+          "t": 0.5,
+          "speaker": "Vivian",
+          "text": "Dana, it's me."
+        },
+        {
+          "t": 2.8,
+          "speaker": "Vivian",
+          "text": "I'm up on the mezzanine, by the east railing. Come up. Five minutes, just us."
+        },
+        {
+          "t": 10.0,
+          "speaker": "Vivian",
+          "text": "We settle this tonight."
+        }
+      ],
+      "caller": "Vivian Sloane",
+      "availableAfterQuestion": 14
+    }
+  ],
+  "files": {
+    "passcode": "6223",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "health_export.csv",
+        "type": "text",
+        "date": "2025-12-06",
+        "size": "6 KB",
+        "textBody": "DANA LOCKE - WATCH EXPORT\nSaturday December 6, 2025\ntime,heart_rate_bpm,note\n21:30,88,\n22:00,86,\n22:30,85,\n22:40,79,\n22:44,81,\n22:46,80,\n22:48,82,\n22:50,84,\n22:51,96,\n22:52,171,FALL DETECTED\n22:53,0,NO PULSE SIGNAL\n22:54,0,NO PULSE SIGNAL\n22:55,0,NO PULSE SIGNAL",
+        "description": "Heart-rate export from Dana's watch for the evening of December 6.",
+        "color": "#FF3B30",
+        "symbol": "heart.text.square.fill"
+      },
+      {
+        "id": "d2",
+        "name": "marlow-ledger.txt",
+        "type": "text",
+        "date": "2025-12-05",
+        "size": "3 KB",
+        "textBody": "MARLOW TRADING - 'STUDY' PAYMENTS\n(scan of O. Pike's notebook, copied by Dana on December 5)\n\nNo | Work copied | Sold at | Certified by | Paid to O.P.\n1 | Riverside at Dawn, 1958 | Harlow & Pryce, March 2023 | Vivian Sloane | $15,000\n2 | Girls by the Bridge, 1955 | Harlow & Pryce, Nov 2023 | Vivian Sloane | $15,000\n3 | Chapel in Rain, 1960 | Harlow & Pryce, Sep 2024 | Vivian Sloane | $15,000\n4 | Lotus Pond, 1962 (Lot 14, this auction) | Harlow & Pryce, December 7, 2025 | Vivian Sloane | $15,000 advance, paid November 20",
+        "description": "Owen's payment notebook, scanned by Dana.",
+        "color": "#C9A34A",
+        "symbol": "tablecells.fill"
+      },
+      {
+        "id": "d3",
+        "name": "condition-report-2023.pdf",
+        "type": "pdf",
+        "date": "2023-12-18",
+        "size": "410 KB",
+        "textBody": "CONDITION REPORT, LOTUS POND\nMaster: Edmund Tate. Dated on reverse: 1962.\nRestoration completed December 18, 2023 by D. Locke.\nIdentification mark applied, UV-reactive, lower stem. Photograph on file.",
+        "description": "Dana's 2023 condition report.",
+        "color": "#8B2E3C",
+        "symbol": "doc.text.fill"
+      },
+      {
+        "id": "d4",
+        "name": "mezz-cam4-dvr-guide.pdf",
+        "type": "pdf",
+        "date": "2025-09-12",
+        "size": "220 KB",
+        "textBody": "MEZZ CAM 4 / DVR QUICK GUIDE\nLive: shows the current scene and the current clock.\nReplay: plays recorded footage back through the live output. The overlay clock shows the time of the recording.\nExport: saves the selected range as a file.",
+        "description": "Quick guide for the DVR in the guard booth.",
+        "color": "#7E7E86",
+        "symbol": "doc.fill"
+      },
+      {
+        "id": "d5",
+        "name": "staff-roster-dec-06.pdf",
+        "type": "pdf",
+        "date": "2025-12-04",
+        "size": "90 KB",
+        "textBody": "STAFF ROSTER, PREVIEW NIGHT December 6\nHolly: floor coordinator 5:30 PM-12:00 AM\nDana: restorer, Hall 2, ground floor 6:00 PM-11:00 PM\nWalt: gate and garage, 6:00 PM-6:00 AM\nCaterers: 6:30 PM-11:00 PM",
+        "description": "Staff for the preview night.",
+        "color": "#4A7BA6",
+        "symbol": "list.bullet"
+      },
+      {
+        "id": "d6",
+        "name": "lasagna-recipe.txt",
+        "type": "text",
+        "date": "2025-11-30",
+        "size": "1 KB",
+        "textBody": "Lasagna for two: 250 g sausage, 1 tbsp tomato paste, 1 tsp sugar, garlic, onion, ricotta. Serve with basil and a green salad.",
+        "description": "A recipe.",
+        "color": "#E8B04A",
+        "symbol": "fork.knife"
+      }
+    ]
+  },
+  "suspects": [
+    {
+      "id": "julian",
+      "name": "Julian Ashcroft",
+      "role": "Gallery owner",
+      "color": "#C9A34A",
+      "symbol": "building.columns.fill",
+      "imageFile": "s-julian.jpg"
+    },
+    {
+      "id": "vivian",
+      "name": "Vivian Sloane",
+      "role": "Auction house appraiser",
+      "color": "#C84B5B",
+      "symbol": "signature",
+      "imageFile": "s-vivian.jpg"
+    },
+    {
+      "id": "owen",
+      "name": "Owen Pike",
+      "role": "Art-college lecturer",
+      "color": "#4FA3A0",
+      "symbol": "pencil.line",
+      "imageFile": "s-owen.jpg"
+    },
+    {
+      "id": "eleanor",
+      "name": "Mrs. Eleanor Tate",
+      "role": "The master's daughter",
+      "color": "#8A6E9A",
+      "symbol": "person.fill",
+      "imageFile": "s-eleanor.jpg"
+    },
+    {
+      "id": "walt",
+      "name": "Walt Pruitt",
+      "role": "Security guard",
+      "color": "#7E7E86",
+      "symbol": "shield.lefthalf.filled",
+      "imageFile": "s-walt.jpg"
+    }
+  ],
+  "culpritId": "vivian",
+  "ending": {
+    "truth": [
+      "In 2023 Dana restored the real Lotus Pond (painted 1962) and hid DL·23 under the lotus stem. Her UV photograph at 9:28 PM on December 6 showed no mark: Lot 14 was a copy. The certificate that vouched for it had been signed that morning by the auction appraiser, Vivian Sloane.",
+      "Julian Ashcroft looked guilty: a $1.8 million loan overdue 62 days and an insured masterpiece. But the policy excludes fakes, and he needed the sale to go through, so exposure ruined him. He left at 10:34 PM with the Deputy Mayor and his voicemail at 10:58 PM was recorded in the Regency Hotel with the Deputy Mayor audible. Mrs. Tate argued with Dana at 8:10 PM, then sat in the front pew at St. Brigid's Chapel from 9:00 PM, her photo at 9:05 PM and her 10:56 PM text proving it.",
+      "Owen Pike painted the copy for Marlow Trading, $15,000 a time, but he boarded the MR1 at 9:35 PM (platform photo 9:20 PM) and phoned from Marrow Ridge. Guard Walt Pruitt took $2,000 to walk away from 9:45 PM to 11:30 PM, and the mezzanine feed shows 9:47 PM twice with the same pigeon: the DVR was replaying a recorded minute. Walt sat in a diner and never saw who paid him.",
+      "Vivian told Dana at 10:29 PM she was heading home, and told the police she left at 10:30 PM. But at 10:31 PM she left Dana a voicemail from the mezzanine. Dana's watch spiked to 171 and stopped at 10:52 PM. Vivian's garage ticket shows exit 11:11 PM and her taxi receipt shows pickup 11:18 PM at the Larkhaven Grand Hotel, not the gallery. That is 19 minutes in the building after Dana died, enough to drag the Hall 1 scaffold, which Dana's photo shows tagged DO NOT MOVE, under the railing.",
+      "Dana's $50,000 from Marlow, which she returned on December 5, was a bribe to keep her quiet. Owen's notebook shows three earlier forgeries, each certified by Vivian, each paid $15,000, and Lot 14 was the fourth. The real Lotus Pond was in Vivian's storage unit B-17, and Owen testifies. Dana feared heights and her own notes say never to use the stool.",
+      "The auction is cancelled. Vivian is arrested, the real painting is recovered, and Dana's DL·23 glows under the stem. Thank you for reading every minute of Dana's phone."
+    ],
+    "wrongVerdictNote": "Wrong person. Compare Vivian's claim that she left at 10:30 PM with Dana's watch stopping at 10:52 PM and the garage exit time on the ticket from the barrier lane."
+  }
+}

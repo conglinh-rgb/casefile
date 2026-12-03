@@ -1,0 +1,2131 @@
+{
+  "id": "ebike-repair-shop",
+  "title": "E-Bisiklet Tamir Dükkânı",
+  "language": "tr",
+  "voices": {
+    "Brian Keane": {
+      "gender": "male"
+    },
+    "Carl Dixon": {
+      "gender": "male"
+    },
+    "Derek": {
+      "gender": "male"
+    },
+    "Gabe Thornton": {
+      "gender": "male"
+    },
+    "Marnie Sutter": {
+      "gender": "female"
+    },
+    "Annem": {
+      "gender": "female"
+    }
+  },
+  "narrator": {
+    "name": "Laura Thornton",
+    "role": "Gabe Thornton'ın eşi",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "calls",
+      "contact": "Gabe",
+      "attempts": 7,
+      "answered": false,
+      "thoughts": [
+        "22.15. Muhtemelen hâlâ depoda aküleri sayıyordur.",
+        "22.50. Çaldı da çaldı. Kimse açmadı.",
+        "00.10. Veranda ışığını açık bıraktım, bisikletinin sesini bekliyorum.",
+        "01.30. Hâlâ çalıyor. Telefonun şarjı bitmemiş.",
+        "05.20. Henüz aydınlık değil. Aramaya devam ediyorum.",
+        "06.35. Aküleri müşteriye teslim edeceğini söylediği saat çoktan geçti.",
+        "07.15. Dükkânı açıp yeniden arıyorum. Telefon masanın çekmecesinin içinde çalıyor, sonra sesli mesaja düşüyor."
+      ],
+      "audioFile": "intro_calls.m4a",
+      "lines": [
+        {
+          "t": 9.0,
+          "speaker": "Sesli Mesaj",
+          "text": "Aramanız sesli mesaja yönlendiriliyor."
+        },
+        {
+          "t": 12.8,
+          "speaker": "Sesli Mesaj",
+          "text": "Lütfen bip sesinden sonra mesajınızı bırakın."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Saat 07.15'teki o aramada telefon tam dükkânın masa çekmecesinin içinde çaldı. Gabe'in telefonu oradaydı ama Gabe yoktu."
+    },
+    {
+      "type": "text",
+      "text": "Ben Laura Thornton, Gabe'in eşiyim. 20 Ocak akşamı Gabe, depodaki aküleri yeniden sayıp eve geleceğini yazmıştı. O gece eve hiç gelmedi."
+    },
+    {
+      "type": "text",
+      "text": "Eastside polisi, bir müşteri kendisini kusurlu akü sattığı için suçlayınca Gabe'in kaçtığı sonucuna vardı. Ben inanmıyorum: 21 Ocak sabahı saat 6.30'da bir müşteriye akü teslimatı yapacaktı."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Polis telefona baktı mı?",
+          "replies": [
+            "Bildirdim ve telefonu gösterdim. Kayda geçirdiler ama kimse tamamını okumadı."
+          ]
+        },
+        {
+          "text": "Başka bir şey var mı?",
+          "replies": [
+            "Polise bildirdim. Kayda geçirdiler ama bu telefonu kimse baştan sona okumadı."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Sabahtan akşama pazarda satış yapıyorum ve telefondaki küçük yazıları okuyamıyorum. Aile dışından birinin bunları benim için okumasına ihtiyacım var; tek seferde tek soru soracağım."
+    },
+    {
+      "type": "text",
+      "text": "Teselli değil, gerçeği istiyorum. Yanılıyorsam bunu söylemekten çekinme."
+    },
+    {
+      "type": "text",
+      "text": "Küçük Tess'in bisiklet zili hâlâ dükkânın duvarında asılı. Gabe herkese onu indirmemelerini söylemişti."
+    },
+    {
+      "type": "text",
+      "text": "İlk görev küçük: Fotoğraflar uygulamasını açıp 20 Ocak akşamı çekilmiş dükkân içi fotoğrafına bak."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "Telefonda Fotoğraflar uygulaması açık. 20 Ocak akşamına ait dükkân içi fotoğrafı, telefondaki en yeni fotoğraf.",
+      "prompt": "O fotoğraftaki duvar saati kaçı gösteriyor?",
+      "accepted": [
+        "20:47",
+        "2047",
+        "20.47",
+        "20 47",
+        "8:47",
+        "8.47",
+        "20.47'yi gösteriyor",
+        "yirmi kırk yedi",
+        "sekiz kırk yedi",
+        "8:47 PM",
+        "8:47pm",
+        "8:47 p.m.",
+        "8.47 pm",
+        "8 47 pm",
+        "eight forty-seven",
+        "eight forty seven",
+        "20 hours 47"
+      ],
+      "nearMisses": [
+        {
+          "answer": "20:52",
+          "reply": "Bu, telefonun fotoğrafa bastığı saat. Karedeki saatin ibrelerine bak."
+        },
+        {
+          "answer": "20:45",
+          "reply": "Yaklaştın. Yelkovan 45 işaretini biraz geçmiş."
+        },
+        {
+          "answer": "20:44",
+          "reply": "Yaklaştın. Yelkovan 45 işaretini biraz geçmiş."
+        },
+        {
+          "answer": "20:43",
+          "reply": "Yaklaştın. 12'den başlayarak saat yönünde dakika çizgilerini say; yelkovan 45 işaretini geçmiş."
+        }
+      ],
+      "correctReply": "Doğru, fotoğraftaki saat 20.47'yi gösteriyor. Bu saat, o sırada dükkânda kimin olduğunu henüz söylemiyor.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Fotoğraflar uygulamasına, 20 Ocak akşamına ait dükkân içi fotoğrafına bak.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Dükkân fotoğrafını açıp karenin üst kısmını yakınlaştır.",
+          "appId": "photos",
+          "itemId": "p01"
+        },
+        {
+          "level": 3,
+          "text": "Akrep 9'a, yelkovan 10'a yakın. Saati bu iki ibreden oku.",
+          "appId": "photos",
+          "itemId": "p01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Dükkân saatini öğrendin. Gabe'in notlarında depodaki ayrı bir akü partisinden söz ediliyor.",
+      "prompt": "Depodaki yeni akü partisi hangi kodla kayıtlı?",
+      "accepted": [
+        "LP-26",
+        "LP26",
+        "lp 26",
+        "parti LP-26",
+        "parti LP26",
+        "lot LP-26",
+        "lot LP26"
+      ],
+      "nearMisses": [
+        {
+          "answer": "LP-19",
+          "reply": "Bu eski akü partisi. Yeni partiyi ara."
+        }
+      ],
+      "correctReply": "Doğru, yeni akü partisinin kodu LP-26. Bu kod, kaç akü kaldığını henüz söylemiyor.",
+      "unlocks": {
+        "apps": [
+          "calendar"
+        ],
+        "items": [
+          {
+            "id": "photos.p03",
+            "label": "Akü teslimat aracının fotoğrafı"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Akü sayımıyla ilgili notları oku.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "20 Ocak tarihli akü sayım notunu aç.",
+          "appId": "notes",
+          "itemId": "n2"
+        },
+        {
+          "level": 3,
+          "text": "Kod LP ile başlıyor ve yeni akü partisi satırında yer alıyor.",
+          "appId": "notes",
+          "itemId": "n2"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "mediaOnly": true,
+      "context": "Takvimde 21 Ocak sabahı Marnie'ye akü teslimatı görünüyor. Teslimat aracının fotoğrafı Fotoğraflar uygulamasında yeni belirdi.",
+      "prompt": "O fotoğraftaki aracın plakası nedir?",
+      "accepted": [
+        "6HTV 482",
+        "6HTV482",
+        "6htv-482",
+        "plaka 6HTV 482",
+        "plate 6HTV 482",
+        "license plate 6HTV 482"
+      ],
+      "nearMisses": [
+        {
+          "answer": "482",
+          "reply": "Plakanın başı eksik. Plakanın tamamını oku."
+        },
+        {
+          "answer": "6HTV 428",
+          "reply": "Son iki rakamın yeri değişmiş. Plakayı yeniden oku."
+        }
+      ],
+      "correctReply": "Doğru, fotoğraftaki plaka 6HTV 482. Bu plaka, aracı 20 Ocak akşamı kimin kullandığını henüz söylemiyor.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Fotoğraflar uygulamasında, avludaki akü kamyonunun fotoğrafına bak.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Teslimat aracı fotoğrafını açıp aracın alt kısmını yakınlaştır.",
+          "appId": "photos",
+          "itemId": "p03"
+        },
+        {
+          "level": 3,
+          "text": "Plaka 6 rakamıyla başlıyor, ardından üç harf ve üç rakam geliyor.",
+          "appId": "photos",
+          "itemId": "p03"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "Teslimat aracının plakasını biliyorsun. Hesap özetinde Marnie'nin teslimat tarihinden önce yaptığı iki ödeme görünüyor.",
+      "prompt": "Marnie'nin yaptığı iki ödeme toplam ne tutuyor?",
+      "accepted": [
+        "12000",
+        "12.000",
+        "$12,000",
+        "$12.000",
+        "12 bin",
+        "12 bin dolar",
+        "12000 dolar",
+        "12.000 dolar",
+        "on iki bin",
+        "12,000",
+        "12k",
+        "$12k",
+        "12 grand",
+        "twelve thousand",
+        "12000 dollars",
+        "12,000 dollars",
+        "12000 usd"
+      ],
+      "nearMisses": [
+        {
+          "answer": "$9,000",
+          "reply": "Bu ikinci ödeme. Kaporayı da ekle."
+        },
+        {
+          "answer": "$3,000",
+          "reply": "Bu kapora. İkinci ödemeyi de ekle."
+        }
+      ],
+      "correctReply": "Doğru, iki ödeme toplam $12,000 ediyor. Bu tutar, aküleri kimin aldığını henüz söylemiyor.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Banka hesap özetine bak ve Marnie'den gelen ödemeleri bul.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "Marnie'nin ikinci ödemesi 17 Ocak tarihli işlemde.",
+          "appId": "bank",
+          "itemId": "t-marnie-2"
+        },
+        {
+          "level": 3,
+          "text": "$3,000 ile $9,000'ı topla.",
+          "appId": "bank",
+          "itemId": "t-marnie-2"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "Marnie'nin ödemeleri toplandı. Ses Kaydedici'de Brian'dan 20 Ocak akşamına ait bir sesli mesaj var.",
+      "prompt": "Brian dükkânın kapısına saat kaçta vardığını söylüyor?",
+      "accepted": [
+        "21:10",
+        "2110",
+        "21.10",
+        "21 10",
+        "9:10",
+        "9.10",
+        "dokuz on",
+        "yirmi bir on",
+        "21.10'da",
+        "9:10 PM",
+        "9:10pm",
+        "9:10 p.m.",
+        "9 10 pm",
+        "nine ten",
+        "nine ten pm",
+        "ten past nine",
+        "ten past nine pm",
+        "21 hours 10"
+      ],
+      "nearMisses": [
+        {
+          "answer": "21:00",
+          "reply": "Yaklaştın. Brian'ın kapıya vardığı saati söylediği cümleyi yeniden dinle."
+        }
+      ],
+      "correctReply": "Doğru, Brian dükkânın kapısına 21.10'da vardığını söylüyor. Bu saat, depoda kimin olduğunu henüz söylemiyor.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Ses Kaydedici'deki sesli mesajları dinle.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Brian'ın 20 Ocak akşamına ait sesli mesajını aç.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "Brian kapıya vardığı saati sesli mesajın ikinci cümlesinde söylüyor.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "Brian'ın dükkân kapısına vardığı saati biliyorsun. Tedarikçinin e-postasında teslim edilen LP-26 akü sayısı, Gabe'in notunda ise depoda sayılan akü sayısı yazıyor.",
+      "prompt": "Depodan kaç akü eksik?",
+      "accepted": [
+        "23",
+        "23 akü",
+        "yirmi üç",
+        "23 batteries",
+        "twenty-three",
+        "twenty three"
+      ],
+      "nearMisses": [
+        {
+          "answer": "97",
+          "reply": "Bu sayılan akü sayısı. Bunu teslim edilen sayıdan çıkar."
+        },
+        {
+          "answer": "120",
+          "reply": "Bu teslim edilen sayı. Sayılan akü sayısını bundan çıkar."
+        }
+      ],
+      "correctReply": "Doğru, depoda 23 akü eksik. Bu eksik, aküleri kimin aldığını henüz söylemiyor.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Tedarikçinin e-postasını ve akü sayım notunu oku.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Tedarikçinin e-postası teslim edilen akü sayısını veriyor. Akü sayım notu ise sayılan akü sayısını veriyor.",
+          "appId": "mail",
+          "itemId": "m1"
+        },
+        {
+          "level": 3,
+          "text": "120 eksi 97'yi hesapla.",
+          "appId": "mail",
+          "itemId": "m1"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "Eksik akü sayısı belli. Dosyalar uygulaması açık; parolası telefonda zaten bulunan iki parçadan oluşuyor.",
+      "prompt": "Kapı kaydına göre saat 21.20'de depoya hangi kart giriş yapmış?",
+      "accepted": [
+        "ST-03",
+        "ST03",
+        "st 03",
+        "kart ST-03",
+        "badge ST-03"
+      ],
+      "nearMisses": [
+        {
+          "answer": "ST-02",
+          "reply": "Bu, 20.15'te çıkan kart. 21.20'deki girişi bul."
+        },
+        {
+          "answer": "ST-01",
+          "reply": "Bu kartın akşam girişi yok. 21.20'deki girişi bul."
+        }
+      ],
+      "correctReply": "Doğru, kapı kaydına göre 21.20'de depoya ST-03 kartı giriş yapmış. Bu kart kodu, kartın kime ait olduğunu henüz söylemiyor.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p12",
+            "label": "Dükkân masasının fotoğrafı"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Dosyalar uygulamasını aç. Parola, Annem'in mesajındaki kapı numarası ile Takvim'deki doğum gününün birleşiminden oluşuyor.",
+          "appId": "files"
+        },
+        {
+          "level": 2,
+          "text": "Dosyalar uygulamasında 20 Ocak tarihli depo kapısı kaydını aç.",
+          "appId": "files",
+          "itemId": "d1"
+        },
+        {
+          "level": 3,
+          "text": "21.20 satırında ST-0 ile başlayan bir kart kodu kayıtlı.",
+          "appId": "files",
+          "itemId": "d1"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "21:20'de depoya giren rozet koduna sahipsiniz. Dükkân masasının fotoğrafı Fotoğraflar uygulamasında yeni belirdi.",
+      "prompt": "Bu fotoğrafta ST-03 rozeti hangi nesnenin yanında?",
+      "accepted": [
+        "kask",
+        "yeşil kask",
+        "yeşil beyaz kask",
+        "yeşil-beyaz kask",
+        "güvenlik kaskı",
+        "yeşil çizgili kask",
+        "beyaz çizgili yeşil kask",
+        "çizgili kask",
+        "motosiklet kaskı",
+        "bisiklet kaskı",
+        "koruyucu kask",
+        "baret",
+        "yeşil beyaz baret",
+        "helmet",
+        "a helmet",
+        "green helmet",
+        "green and white helmet",
+        "green-and-white helmet",
+        "safety helmet",
+        "green striped helmet",
+        "green helmet with white stripes",
+        "green and white striped helmet",
+        "striped helmet",
+        "motorcycle helmet",
+        "bike helmet",
+        "hard hat",
+        "green and white hard hat"
+      ],
+      "nearMisses": [
+        {
+          "answer": "defter",
+          "reply": "Defter rozetten daha uzakta. ST-03 rozetinin hemen solundaki büyük nesneye bakın."
+        },
+        {
+          "answer": "su şişesi",
+          "reply": "Su şişesi fotoğrafın sağ köşesinde. ST-03 rozetinin hemen solundaki büyük nesneye bakın."
+        },
+        {
+          "answer": "ST-01 rozeti",
+          "reply": "Diğer rozet yukarıda. ST-03 rozetinin hemen solundaki büyük nesneye bakın."
+        }
+      ],
+      "correctReply": "Doğru, ST-03 rozeti bir kaskın yanında duruyor. Bu eşya, 20 Ocak akşamı onu kimin taktığını henüz söylemiyor.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-brian",
+            "label": "Brian'dan mesaj"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Fotoğraflar uygulamasına, dükkân masasının fotoğrafına bakın.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Dükkân masası fotoğrafını açın ve ST-03 rozetini bulun.",
+          "appId": "photos",
+          "itemId": "p12"
+        },
+        {
+          "level": 3,
+          "text": "Aradığınız eşya bir baş giysisi ve ST-03 rozetinin hemen solunda.",
+          "appId": "photos",
+          "itemId": "p12"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "mediaOnly": true,
+      "context": "ST-03 rozetinin yanındaki eşyayı biliyorsunuz. Brian'ın yazışması, ekli bir fotoğrafla birlikte yeni belirdi.",
+      "prompt": "Brian'ın gönderdiği fotoğraftaki saat kaçı gösteriyor?",
+      "accepted": [
+        "20:40",
+        "2040",
+        "20.40",
+        "20 40",
+        "8:40",
+        "8:40 PM",
+        "20:40'ı",
+        "sekiz kırk",
+        "dokuza yirmi var",
+        "dokuza 20 var",
+        "akşam 8:40",
+        "8:40pm",
+        "8:40 p.m.",
+        "8 40 pm",
+        "eight forty",
+        "twenty to nine",
+        "twenty minutes to nine",
+        "20 hours 40"
+      ],
+      "nearMisses": [
+        {
+          "answer": "20:44",
+          "reply": "Bu mesajın gönderildiği saat. Fotoğraftaki saate bakın."
+        },
+        {
+          "answer": "20:47",
+          "reply": "Bu dükkândaki saat. Brian'ın gönderdiği fotoğraftaki saate bakın."
+        }
+      ],
+      "correctReply": "Doğru, Brian'ın fotoğrafındaki saat 20:40'ı gösteriyor. Bu saat, depoya kimin girdiğini henüz söylemiyor.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Depo kapısı videosu"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Mesajlar'da Brian'ın yazışmasını okuyun.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Brian'ın yazışmasındaki ekli fotoğrafı açın.",
+          "appId": "messages",
+          "itemId": "c-brian"
+        },
+        {
+          "level": 3,
+          "text": "Yelkovan tam 8'i gösteriyor, akrep ise 9'a yakın.",
+          "appId": "messages",
+          "itemId": "c-brian"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "mediaOnly": true,
+      "context": "Brian'ın fotoğrafındaki saati biliyorsunuz. Depo kapısı videosu Fotoğraflar uygulamasında yeni belirdi.",
+      "prompt": "Videoda ilk kişi göründüğünde zaman damgası kaç?",
+      "accepted": [
+        "21:31",
+        "2131",
+        "21:31:01",
+        "213101",
+        "21.31",
+        "21 31",
+        "9:31 PM",
+        "9:31",
+        "dokuz otuz bir",
+        "9:31pm",
+        "9:31 p.m.",
+        "21 hours 31",
+        "nine thirty-one",
+        "nine thirty one"
+      ],
+      "nearMisses": [
+        {
+          "answer": "21:30",
+          "reply": "Bu, klibin başladığı dakika. Biri kadraja girene kadar izlemeye devam edin."
+        },
+        {
+          "answer": "21:20",
+          "reply": "Bu, kapı kaydındaki saat. Videodaki zaman damgasına bakın."
+        }
+      ],
+      "correctReply": "Doğru, ilk kişi 21:31 zaman damgasında görünüyor. Bu saat, o kişinin kim olduğunu henüz söylemiyor.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "voiceMemos.r5",
+            "label": "Yeni sesli mesaj"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Fotoğraflar uygulamasındaki depo kapısı videosunu izleyin.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Depo kapısı videosunu açın ve klibin sonuna kadar izleyin.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "Kişi klibin yedinci saniyesinde görünüyor.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "Videoda kişinin göründüğü saati biliyorsunuz. Ses Kaydedici'de yeni bir sesli mesaj belirdi.",
+      "prompt": "Yeni sesli mesaj, akü teslimi için bir buluşma yerinden söz ediyor. Neresi?",
+      "accepted": [
+        "gece pazarı",
+        "gece pazarında",
+        "doğu yakası gece pazarı",
+        "eastside gece pazarı",
+        "night market",
+        "the night market",
+        "at the night market",
+        "eastside night market"
+      ],
+      "nearMisses": [
+        {
+          "answer": "dükkân deposu",
+          "reply": "Dükkân deposu başka bir yer. Sesli mesajdaki teslim cümlesini yeniden dinleyin."
+        }
+      ],
+      "correctReply": "Doğru, sesli mesaj akü teslim yeri olarak gece pazarını söylüyor. Bu yer, ST-03 rozetinin kime ait olduğunu henüz söylemiyor.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p15",
+            "label": "Personel panosu fotoğrafı"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Ses Kaydedici'deki yeni sesli mesajı dinleyin.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Derek'in sesli mesajını açın.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        },
+        {
+          "level": 3,
+          "text": "Teslim yeri sesli mesajın üçüncü cümlesinde geçiyor.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "context": "Akü teslim yerini biliyorsunuz. Personel panosunun fotoğrafı Fotoğraflar uygulamasında yeni belirdi.",
+      "prompt": "Personel panosu ST-03 rozetinin yanında kimin adını gösteriyor?",
+      "accepted": [
+        "Travis",
+        "Travis Lowell",
+        "Lowell",
+        "Bay Lowell",
+        "Bay Travis",
+        "Bay Travis Lowell",
+        "travis l",
+        "Mr. Lowell",
+        "Mr. Travis",
+        "Mr. Travis Lowell"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Gabe Thornton",
+          "reply": "Bu ST-01 rozeti satırı. ST-03 rozeti satırını bulun."
+        },
+        {
+          "answer": "Laura Thornton",
+          "reply": "Bu ST-02 rozeti satırı. ST-03 rozeti satırını bulun."
+        }
+      ],
+      "correctReply": "Doğru, personel panosu ST-03 rozetinin yanında Travis Lowell adını gösteriyor. Bu isim, telefondaki olgular zincirini tamamlıyor.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Fotoğraflar uygulamasına, personel panosunun fotoğrafına bakın.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Personel panosu fotoğrafını açın ve ST-03 rozeti satırını bulun.",
+          "appId": "photos",
+          "itemId": "p15"
+        },
+        {
+          "level": 3,
+          "text": "ST-03 rozeti satırı panonun üçüncü sırasında.",
+          "appId": "photos",
+          "itemId": "p15"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Yanlış. Telefondaki bilgileri gözden geçirin.",
+    "Uyuşmuyor. Az önce açtığınız öğeyi yeniden okumayı deneyin.",
+    "Yanlış. İhtiyacınız olan bilgi hâlâ telefonda.",
+    "Uyuşmuyor. Telefondaki saatleri ve sayıları yeniden kontrol edin."
+  ],
+  "finalePrompt": "Telefon yeterince bilgi verdi. Bu bilgilere dayanarak dükkânın akülerini kim aldı?",
+  "phone": {
+    "ownerName": "Gabe Thornton",
+    "clock": "08:15",
+    "today": "2026-01-25",
+    "wallpaperColor": "#3B4A5C",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#4A6B8A",
+        "symbol": "bicycle",
+        "caption": "Küçük Tess'in bisikleti",
+        "imageFile": "p04.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 1,
+        "markedDays": [
+          12,
+          20,
+          21,
+          25
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Mesajlar",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "Mesaj yok",
+        "placeholderCaption": "Gabe'in mesajları",
+        "badgeCount": 2
+      },
+      {
+        "id": "photos",
+        "name": "Fotoğraflar",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "Fotoğraf yok",
+        "placeholderCaption": "Telefondaki fotoğraflar",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notlar",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "Not yok",
+        "placeholderCaption": "Gabe'in notları",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Ses Kaydedici",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "Kayıt yok",
+        "placeholderCaption": "Kayıtlar ve sesli mesaj",
+        "badgeCount": 0
+      },
+      {
+        "id": "bank",
+        "name": "Banka",
+        "symbol": "building.columns.fill",
+        "color": "#007AFF",
+        "unlockedAtStart": false,
+        "emptyMessage": "İşlem yok",
+        "placeholderCaption": "Gabe'in hesap özeti",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "Mail",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "Mail yok",
+        "placeholderCaption": "Gabe'in mailleri",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "Takvim",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": false,
+        "emptyMessage": "Etkinlik yok",
+        "placeholderCaption": "Gabe'in takvimi",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "Dosyalar",
+        "symbol": "folder.fill",
+        "color": "#8E8E93",
+        "unlockedAtStart": false,
+        "emptyMessage": "Dosya yok",
+        "placeholderCaption": "Parolayla korunan dosyalar",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-mom",
+      "name": "Annem",
+      "color": "#C97B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-01-14T07:12",
+          "text": "Gabe, Larkspur Street 18 numaradayım. Vaktin olunca gel, birlikte yemek yiyelim."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-14T07:20",
+          "text": "Tamam anne. Bu hafta sonu uğrarım. Tess'in bisiklet zilini dükkâna astım."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-20T18:02",
+          "text": "10 hapım kaldı. Bana daha almayı unutma."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-20T18:09",
+          "text": "Evet, yarın alırım. Her gün 2 hapını almayı unutma anne."
+        }
+      ]
+    },
+    {
+      "id": "c-laura",
+      "name": "Eşim Laura",
+      "color": "#5A7BC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-01-19T20:14",
+          "text": "Yarın bütün gün pazarda satış yapacağım. Bu gece eve geç gelirim."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-19T20:20",
+          "text": "Tamam. Akşama kadar dükkânda olacağım. Yemeğini buzdolabında bıraktım."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-20T19:31",
+          "text": "Eve geldim. Yemek yedin mi?"
+        },
+        {
+          "from": "me",
+          "time": "2026-01-20T19:40",
+          "text": "Yedim. Depodaki aküleri bir daha sayıp eve geleceğim."
+        }
+      ]
+    },
+    {
+      "id": "c-carl",
+      "name": "Carl Dixon",
+      "color": "#C95A7B",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-01-19T18:40",
+          "text": "Gabe, bana değiştirdiğin akü çok zayıf çalışıyor. Bisiklet yolun ortasında kapanıyor."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-19T18:52",
+          "text": "Bisikleti dükkâna getir, senin için tekrar kontrol edeyim."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-19T18:55",
+          "text": "Şimdiden uyarıyorum: Bu düzelmezse seni polise şikâyet ederim."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-19T19:03",
+          "text": "Sen bisikleti getir yeter. Gözünün önünde kontrol edeceğim."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-20T19:50",
+          "text": "Biraz önce dükkândaydım ama kontrolü bitirmemiştin. Yarın tekrar uğrayacağım."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-20T19:57",
+          "text": "Yarın gel, senin için iyice kontrol edeyim."
+        }
+      ]
+    },
+    {
+      "id": "c-travis",
+      "name": "Travis Lowell",
+      "color": "#7BC95A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-01-17T09:15",
+          "text": "Bu akü teslimatı için aracı ben ayarlarım. Merak etme."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-17T09:22",
+          "text": "Tamam. Aküleri 21 Ocak sabahı 6:30'da Marnie'ye teslim et."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-20T19:00",
+          "text": "Yarın 6:30, Marnie'ye teslimat, araç bende. Sen erkenden dinlen."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-20T19:06",
+          "text": "Tamam. Çıkmadan önce akü kasasını kontrol etmeyi unutma."
+        }
+      ]
+    },
+    {
+      "id": "c-marnie",
+      "name": "Marnie Sutter",
+      "color": "#B45AC9",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-01-13T09:02",
+          "text": "Kaporayı gönderdim. Sipariş 30 yeni akü."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-13T09:10",
+          "text": "Ulaştı. Fiyat tanesi $600, toplam $18,000."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-17T14:20",
+          "text": "Biraz daha gönderdim. Kalanını teslimatta öderim."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-20T20:05",
+          "text": "Yarın sabah 6:30'da bakkalda aküleri teslim alacağım. Lütfen zamanında getirin."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-20T20:12",
+          "text": "Tamam, araç 6:30'da yanınızda olur."
+        }
+      ]
+    },
+    {
+      "id": "c-group",
+      "name": "Thornton's E-Bike Repair",
+      "color": "#5AC9B4",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-01-15T08:00",
+          "text": "Travis: Yeni aküler geldi Gabe. Depoya istifledim."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-15T08:05",
+          "text": "Tamam. Lütfen benim için tekrar say."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-16T16:30",
+          "text": "Brian: Bu öğleden sonra perakende müşterilere akü teslimatını bitirdim."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-19T17:45",
+          "text": "Travis: Bu hafta akü teslimat programı biraz yoğun. Dayanın arkadaşlar."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-19T17:50",
+          "text": "Tamam. Yorulan olursa bana erkenden söylesin."
+        }
+      ]
+    },
+    {
+      "id": "c-brian",
+      "name": "Brian Keane",
+      "color": "#C9A65A",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-01-17T15:40",
+          "text": "Gabe, aküleri araca yüklemeyi bitirdim."
+        },
+        {
+          "from": "me",
+          "time": "2026-01-17T15:47",
+          "text": "Tamam. Yavaş sür."
+        },
+        {
+          "from": "them",
+          "time": "2026-01-20T20:44",
+          "text": "Bu akşam otogarda Carl'ı gördüm. Çektiğim fotoğraf burada.",
+          "imageFile": "chat01.jpg"
+        }
+      ],
+      "availableAfterQuestion": 8
+    }
+  ],
+  "photos": [
+    {
+      "id": "p15",
+      "fileName": "IMG_5201.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2026-01-10T09:00",
+      "location": "Dükkân masası",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Dükkânda asılı pano",
+      "description": "Dükkân personel panosunda üç satır var: Gabe Thornton ST-01, Laura Thornton ST-02, Travis Lowell ST-03.",
+      "availableAfterQuestion": 11
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_5210.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2026-01-12T08:25",
+      "location": "Dükkân masası",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Akü teslimat evrakları",
+      "description": "Akü teslimat makbuzunda tarih 12 Ocak 2026, teslim eden Walt Brennan, teslim alan Gabe Thornton, mallar eksiksiz teslim alındı yazıyor."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_5230.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2026-01-14T19:15",
+      "location": "Gabe'in evi",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Akşam yemeği",
+      "description": "Yuvarlak tabaklarda beş yemekten oluşan bir aile sofrası."
+    },
+    {
+      "id": "p18",
+      "fileName": "IMG_5222.HEIC",
+      "imageFile": "p18.jpg",
+      "takenAt": "2026-01-14T08:30",
+      "location": "Dükkân masası",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Tamir iş kaydı",
+      "description": "Tamir kaydında bisikletlerin saat 7'den itibaren kabul edildiği, saat 18'den önce teslim edildiği, akü bekleyen bisikletlerin B bölgesine konduğu ve bisiklet kabul edilirken şasi numarasının kaydedildiği yazıyor."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_5241.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2026-01-15T06:50",
+      "location": "Pazar",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Sabah pazarı",
+      "description": "Tente kaplı tezgâhların ve sergilenen bisikletlerin olduğu sabah pazarı."
+    },
+    {
+      "id": "p17",
+      "fileName": "IMG_5255.HEIC",
+      "imageFile": "p17.jpg",
+      "takenAt": "2026-01-15T17:45",
+      "location": "Nehir kenarı iskele",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Öğleden sonra nehir kenarı iskele",
+      "description": "Öğleden sonra nehirde ahşap tekneler, sakin bir nehir kenarı iskelesi."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_5263.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2026-01-16T09:12",
+      "location": "Dükkân deposu",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Depodaki akü kasaları",
+      "description": "Üst üste dizilmiş, üzerlerinde 48V yazan altı e-bisiklet akü kasası."
+    },
+    {
+      "id": "p16",
+      "fileName": "IMG_5270.HEIC",
+      "imageFile": "p16.jpg",
+      "takenAt": "2026-01-16T12:10",
+      "location": "Dükkân avlusu",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Dükkân avlusundaki kedi",
+      "description": "Dükkân avlusunda bir akünün yanında yatan bir kedi."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_5288.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2026-01-17T17:30",
+      "location": "Dükkân avlusu",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Dükkân avlusundaki araç",
+      "description": "Dükkân avlusunda bir skuter; selesinde yeşil-beyaz çizgili bir kask duruyor."
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_5280.HEIC",
+      "imageFile": "p11.jpg",
+      "takenAt": "2026-01-17T15:40",
+      "location": "Dükkânın önü",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Sokakta yağmur",
+      "description": "Dükkânın önündeki sokağa yağmur yağıyor, yakında park etmiş bir e-bisiklet var."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_5295.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2026-01-18T07:05",
+      "location": "Gabe'in evi",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Küçük Tess'in bisikleti",
+      "description": "Gidonunda küçük sarı bir zil bulunan küçük Tess'in bisikleti."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_5302.HEIC",
+      "imageFile": "p13.jpg",
+      "takenAt": "2026-01-18T11:30",
+      "location": "Dükkân deposu",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Depodaki akü",
+      "description": "Depodaki 48V e-bisiklet aküsünün yakın çekimi."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_5310.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2026-01-19T07:20",
+      "location": "Dükkânın önü",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Dükkânın cephesi",
+      "description": "E-bisiklet tamir dükkânının tabelası ve önünde duran bir e-bisikletle birlikte cephesi."
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_5318.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2026-01-19T13:05",
+      "location": "Dükkân masası",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Akü ölçer ekranı",
+      "description": "Akü voltaj ölçer 48.2V gösteriyor."
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_5325.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2026-01-19T16:45",
+      "location": "Dükkân deposu",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Depo rafı",
+      "description": "Üç katta akülerin dizildiği bir depo rafı."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_5333.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2026-01-20T16:40",
+      "location": "Dükkân avlusu",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Avludaki akü kamyoneti",
+      "description": "Dükkân avlusunda akü yüklü küçük bir kamyonet, plaka 6HTV 482.",
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_5340.HEIC",
+      "imageFile": "p12.jpg",
+      "takenAt": "2026-01-20T18:20",
+      "location": "Dükkân masası",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Dükkân masası",
+      "description": "Dükkân masasında ST-01, ST-02, ST-03 yazan üç personel kimliği, bir defter, bir su şişesi ve ST-03 kimliğinin hemen solunda yeşil-beyaz çizgili bir kask var.",
+      "availableAfterQuestion": 7
+    },
+    {
+      "id": "p01",
+      "fileName": "IMG_5347.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-01-20T20:52",
+      "location": "Dükkânın içi",
+      "color": "#4A6B8A",
+      "symbol": "wrench.and.screwdriver.fill",
+      "caption": "Akşam dükkânın içi",
+      "description": "Raflarda akülerin durduğu akşam vakti dükkân; duvar saati 20:47'yi gösteriyor ve duvarda küçük bir bisiklet zili asılı."
+    }
+  ],
+  "videos": [
+    {
+      "id": "v02",
+      "fileName": "VID_2020.MOV",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2026-01-17T15:00",
+      "durationSec": 8,
+      "location": "Dükkân avlusu",
+      "caption": "Dükkân avlusu kamerası",
+      "description": "Gündüz çekilen dükkân avlusu kamerası, bir kişinin küçük bir kamyonete akü yüklediğini kaydediyor, zaman damgası 01/17/2026 15:00."
+    },
+    {
+      "id": "v01",
+      "fileName": "VID_2031.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2026-01-20T21:30",
+      "durationSec": 8,
+      "location": "Depo kapısı",
+      "caption": "Depo kapısı kamerası",
+      "description": "Gece çekilen depo kapısı kamerası. İlk karede yalnızca depo kapısı ve aküler görünüyor. 21:31:01 zaman damgasında yeşil-beyaz çizgili kask takan bir kişi elinde bir akü taşıyarak dışarı çıkıyor.",
+      "availableAfterQuestion": 9
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Hatırlanacaklar",
+      "modifiedAt": "2026-01-10T08:00",
+      "body": "Dosyalar uygulaması şifresi: Annem'in ev numarası, ardından Tess'in doğum günü.\nBisikletleri saat 7'den itibaren kabul et.\nTess'in bisiklet zili dükkânın duvarında asılı."
+    },
+    {
+      "id": "n2",
+      "title": "20 Ocak akü sayımı",
+      "modifiedAt": "2026-01-20T21:05",
+      "body": "Yeni akü stoku: LP-26 partisi 97 adet sayıldı.\nEski akü stoku: LP-19 partisi 45 adet sayıldı.\nSayımı 21:05'te bitirdim."
+    },
+    {
+      "id": "n3",
+      "title": "Eski aküler",
+      "modifiedAt": "2026-01-16T09:30",
+      "body": "Değişim bekleyen eski aküler: 45 adet, tanesi 9 lb.\nToplam 405 lb.\nDepoda kapının yanına istiflendi."
+    },
+    {
+      "id": "n4",
+      "title": "Siparişler",
+      "modifiedAt": "2026-01-19T10:00",
+      "body": "Marnie: 30 akü, teslimat 21 Ocak sabahı.\nPerakende müşteri: 8 akü, teslimat 23 Ocak.\nBakkal: 10 adet için fiyat istedi, kesinleşmedi."
+    },
+    {
+      "id": "n5",
+      "title": "Annemin ilacı",
+      "modifiedAt": "2026-01-11T09:00",
+      "body": "11 Ocak'ta 30 haplık bir kutu aldım.\nAnnem günde 2 hap alıyor.\n25 Ocak'ta bitiyor."
+    },
+    {
+      "id": "n6",
+      "title": "Akü teslimat hazırlığı",
+      "modifiedAt": "2026-01-20T17:00",
+      "body": "Dükkân aracı Marnie'ye akü teslimatı için kullanılıyor.\nÇıkmadan önce akü kasasını kontrol et.\nKasanın tabanına sünger döşe.\nYedek bağlama kayışları getir."
+    },
+    {
+      "id": "n7",
+      "title": "Çalışma programı",
+      "modifiedAt": "2026-01-13T08:00",
+      "body": "Travis: bisikletleri tamir etmek ve akü teslimat aracına bakmak.\nBrian: aküleri sefer başına teslim etmek.\nLaura: satış ve defter tutmak."
+    },
+    {
+      "id": "n8",
+      "title": "Ev işleri",
+      "modifiedAt": "2026-01-15T20:00",
+      "body": "Tess'in cumartesi öğleden sonra resim dersi var.\nAnnem için biraz daha pirinç al.\nTess'in bisiklet zili dükkân duvarında kalacak."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Walt Brennan",
+      "address": "walt@voltlinesupply.example",
+      "to": "Gabe Thornton",
+      "subject": "LP-26 akü partisi teslimat makbuzu",
+      "time": "2026-01-12T08:40",
+      "unread": false,
+      "body": "Sayın Gabe,\nBu sabah LP-26 partisinden 120 akü teslim ettim.\nToplam $51,000. $15,000 kaparoyu zaten havale etmiştiniz.\nKalan tutarı eksiksiz aldım.\nWalt. Tel: (555) 017-1542.",
+      "attachments": [
+        {
+          "name": "battery-receipt.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "from": "Marnie Sutter",
+      "address": "marnie@sutterscorner.example",
+      "to": "Gabe Thornton",
+      "subject": "30 akü sipariş onayı",
+      "time": "2026-01-13T10:15",
+      "unread": false,
+      "body": "Gabe,\n30 aküyü tanesi $600'dan sipariş ettiğimi onaylıyorum.\nToplam $18,000. İki taksitle ödeyeceğim.\nMarnie.",
+      "attachments": []
+    },
+    {
+      "id": "m3",
+      "from": "Calder Federal",
+      "address": "notices@calderfederal.example",
+      "to": "Gabe Thornton",
+      "subject": "Tasarruf faiz oranı bildirimi",
+      "time": "2026-01-15T09:00",
+      "unread": false,
+      "body": "Sayın müşterimiz,\nCalder Federal 6 aylık vadeli tasarruf faiz oranını duyurur.\nAyrıntılar hizmet gişesinde mevcuttur.",
+      "attachments": []
+    },
+    {
+      "id": "m4",
+      "from": "Ron Beckett",
+      "address": "ron@eastsideproperties.example",
+      "to": "Gabe Thornton",
+      "subject": "1. çeyrek işyeri kirası",
+      "time": "2026-01-14T08:00",
+      "unread": false,
+      "body": "Sayın Gabe,\n1. çeyrek işyeri kirası $6,000.\nLütfen bu hafta bana havale edin.\nRon.",
+      "attachments": []
+    },
+    {
+      "id": "m5",
+      "from": "Walt Brennan",
+      "address": "walt@voltlinesupply.example",
+      "to": "Gabe Thornton",
+      "subject": "Kış akü fiyat listesi",
+      "time": "2026-01-19T07:30",
+      "unread": false,
+      "body": "Sayın Gabe,\nKış akü fiyat listesini gönderiyorum.\nYeni partinin fiyatı ay sonuna kadar aynı kalacak.\nWalt.",
+      "attachments": []
+    },
+    {
+      "id": "m6",
+      "from": "Greenfield Grocery",
+      "address": "info@greenfieldgrocery.example",
+      "to": "Gabe Thornton",
+      "subject": "Kış akü fiyat talebi",
+      "time": "2026-01-20T10:00",
+      "unread": true,
+      "body": "Merhaba bisiklet dükkânı,\nBakkal kış için 10 akünün fiyatını soruyor.\nLütfen bize bir teklif gönderin.\nBakkal sahibi.",
+      "attachments": []
+    }
+  ],
+  "bank": {
+    "bankName": "Calder Federal",
+    "accountName": "Gabe Thornton",
+    "accountNumber": "7154",
+    "balance": 21220,
+    "transactions": [
+      {
+        "id": "t-spare",
+        "direction": "out",
+        "counterparty": "Akü satıcısı",
+        "memo": "YEDEK AKÜ ALIMI",
+        "amount": 5500,
+        "date": "2026-01-20",
+        "status": "declined"
+      },
+      {
+        "id": "t-fuel",
+        "direction": "out",
+        "counterparty": "Ridgeway Benzin İstasyonu",
+        "memo": "AKÜ TESLİMAT ARACI YAKIT",
+        "amount": 60,
+        "date": "2026-01-20",
+        "status": "completed"
+      },
+      {
+        "id": "t-water",
+        "direction": "out",
+        "counterparty": "Kestrel City Water",
+        "memo": "SU FATURASI",
+        "amount": 85,
+        "date": "2026-01-19",
+        "status": "completed"
+      },
+      {
+        "id": "t-retail-2",
+        "direction": "in",
+        "counterparty": "Dükkâna gelen müşteri",
+        "memo": "PERAKENDE BİSİKLET TAMİRİ",
+        "amount": 325,
+        "date": "2026-01-19",
+        "status": "completed"
+      },
+      {
+        "id": "t-parts",
+        "direction": "out",
+        "counterparty": "Eastside Parts Supply",
+        "memo": "PARÇA ALIMI",
+        "amount": 3800,
+        "date": "2026-01-17",
+        "status": "completed"
+      },
+      {
+        "id": "t-marnie-2",
+        "direction": "in",
+        "counterparty": "Marnie Sutter",
+        "memo": "30 AKÜ İÇİN EK HAVALE",
+        "amount": 9000,
+        "date": "2026-01-17",
+        "status": "completed"
+      },
+      {
+        "id": "t-retail-1",
+        "direction": "in",
+        "counterparty": "Dükkâna gelen müşteri",
+        "memo": "PERAKENDE AKÜ SATIŞI",
+        "amount": 2400,
+        "date": "2026-01-16",
+        "status": "completed"
+      },
+      {
+        "id": "t-rent",
+        "direction": "out",
+        "counterparty": "Ron Beckett",
+        "memo": "1. ÇEYREK İŞYERİ KİRASI",
+        "amount": 6000,
+        "date": "2026-01-15",
+        "status": "completed"
+      },
+      {
+        "id": "t-vehicle",
+        "direction": "out",
+        "counterparty": "Brian Keane",
+        "memo": "AKÜ TESLİMAT ARACI ÜCRETİ",
+        "amount": 280,
+        "date": "2026-01-15",
+        "status": "completed"
+      },
+      {
+        "id": "t-salary",
+        "direction": "out",
+        "counterparty": "Travis Lowell",
+        "memo": "ARALIK MAAŞI",
+        "amount": 2850,
+        "date": "2026-01-14",
+        "status": "completed"
+      },
+      {
+        "id": "t-battery-2",
+        "direction": "out",
+        "counterparty": "Walt Brennan",
+        "memo": "LP26 AKÜ SON ÖDEME",
+        "amount": 36000,
+        "date": "2026-01-13",
+        "status": "completed"
+      },
+      {
+        "id": "t-marnie-1",
+        "direction": "in",
+        "counterparty": "Marnie Sutter",
+        "memo": "30 AKÜ KAPARO",
+        "amount": 3000,
+        "date": "2026-01-13",
+        "status": "completed"
+      },
+      {
+        "id": "t-battery-dep",
+        "direction": "out",
+        "counterparty": "Walt Brennan",
+        "memo": "AKÜ DEPOZİTO LP26",
+        "amount": 15000,
+        "date": "2026-01-11",
+        "status": "completed"
+      },
+      {
+        "id": "t-medicine",
+        "direction": "out",
+        "counterparty": "Larkin Eczanesi",
+        "memo": "ANNEM İÇİN İLAÇ",
+        "amount": 42,
+        "date": "2026-01-11",
+        "status": "completed"
+      },
+      {
+        "id": "t-electric",
+        "direction": "out",
+        "counterparty": "Kestrel City Power",
+        "memo": "ARALIK ELEKTRİK FATURASI",
+        "amount": 215,
+        "date": "2026-01-10",
+        "status": "completed"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Annem için ilaç al",
+      "start": "2026-01-11T09:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2026-01-11T09:30",
+      "location": "Larkin Eczanesi",
+      "note": "30 haplık kutu"
+    },
+    {
+      "id": "e2",
+      "title": "Yeni akülerin teslim alınması",
+      "start": "2026-01-12T08:20",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2026-01-12T09:00",
+      "location": "Bisiklet dükkânı",
+      "note": "Walt Brennan teslim edecek"
+    },
+    {
+      "id": "e3",
+      "title": "Çalışanların maaşlarını öde",
+      "start": "2026-01-14T10:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2026-01-14T10:30",
+      "location": "Dükkân masası"
+    },
+    {
+      "id": "e4",
+      "title": "Parçaları teslim al",
+      "start": "2026-01-17T09:12",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2026-01-17T10:00",
+      "location": "Dükkân deposu"
+    },
+    {
+      "id": "e5",
+      "title": "Marnie'ye akü teslimatı, 1. parti",
+      "start": "2026-01-17T15:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2026-01-17T16:00",
+      "location": "Marnie'nin bakkalı"
+    },
+    {
+      "id": "e6",
+      "title": "Parça pazarı turu",
+      "start": "2026-01-19T06:30",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2026-01-19T08:00",
+      "location": "Eastside Pazarı"
+    },
+    {
+      "id": "e7",
+      "title": "Marnie ile görüntülü görüşme",
+      "start": "2026-01-20T20:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2026-01-20T20:15",
+      "location": "Dükkânın içinde",
+      "note": "Akü teslimat saatini kesinleştir"
+    },
+    {
+      "id": "e8",
+      "title": "Marnie'ye akü teslimatı",
+      "start": "2026-01-21T06:30",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2026-01-21T07:30",
+      "location": "Marnie'nin bakkalı",
+      "note": "30 akü"
+    },
+    {
+      "id": "e9",
+      "title": "Annemin ilacı bitiyor",
+      "start": "2026-01-25",
+      "allDay": true,
+      "color": "#4A6B8A",
+      "location": "Annemin evi",
+      "note": "30 haplık kutu bugüne kadar yetiyor"
+    },
+    {
+      "id": "e10",
+      "title": "E-bisiklet fuarı",
+      "start": "2026-01-28T08:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2026-01-28T11:00",
+      "location": "Fuar merkezi"
+    },
+    {
+      "id": "e11",
+      "title": "Tess'i okula götür",
+      "start": "2026-01-20T07:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2026-01-20T07:15",
+      "location": "Tess'in okulu"
+    },
+    {
+      "id": "e12",
+      "title": "Küçük Tess'in doğum günü",
+      "start": "2026-09-09",
+      "allDay": true,
+      "color": "#4A6B8A",
+      "location": "Gabe'in evi",
+      "note": "Tess 9 yaşına giriyor"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r6",
+      "kind": "voicemail",
+      "recordedAt": "2026-01-17T07:40",
+      "durationSec": 16,
+      "audioFile": "r6.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Annem",
+          "text": "Gabe, ben annen."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Annem",
+          "text": "İlacım neredeyse bitti."
+        },
+        {
+          "t": 4.0,
+          "speaker": "Annem",
+          "text": "Bana biraz daha almayı unutma."
+        },
+        {
+          "t": 5.7,
+          "speaker": "Annem",
+          "text": "Tess'in bisikleti artık gayet iyi gidiyor."
+        },
+        {
+          "t": 7.7,
+          "speaker": "Annem",
+          "text": "Bisikleti pencerenin yanına bıraktım."
+        },
+        {
+          "t": 9.5,
+          "speaker": "Annem",
+          "text": "Bu hafta sonu yemeğe bana gel."
+        },
+        {
+          "t": 11.5,
+          "speaker": "Annem",
+          "text": "Tavuklu şehriye çorbası yapıyorum."
+        },
+        {
+          "t": 12.9,
+          "speaker": "Annem",
+          "text": "Küçük Tess'i de getirmeyi unutma."
+        }
+      ],
+      "caller": "Annem"
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "recordedAt": "2026-01-17T16:05",
+      "durationSec": 23,
+      "audioFile": "r4.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Marnie Sutter",
+          "text": "Gabe, ben Marnie."
+        },
+        {
+          "t": 3.2,
+          "speaker": "Marnie Sutter",
+          "text": "Otuz akülük siparişi onaylıyorum."
+        },
+        {
+          "t": 6.4,
+          "speaker": "Marnie Sutter",
+          "text": "Biraz daha para gönderdim."
+        },
+        {
+          "t": 9.1,
+          "speaker": "Marnie Sutter",
+          "text": "Kalanını aküler teslim edilince ödeyeceğim."
+        },
+        {
+          "t": 12.1,
+          "speaker": "Marnie Sutter",
+          "text": "Dükkânım sabah altıda açılıyor."
+        },
+        {
+          "t": 14.8,
+          "speaker": "Marnie Sutter",
+          "text": "Lütfen akülerin erken teslim edilmesini sağlayın."
+        },
+        {
+          "t": 17.2,
+          "speaker": "Marnie Sutter",
+          "text": "Müşterilerim kışlık akülerle ilgili çok soruyor."
+        },
+        {
+          "t": 20.0,
+          "speaker": "Marnie Sutter",
+          "text": "Çok teşekkür ederim."
+        }
+      ],
+      "caller": "Marnie Sutter"
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "recordedAt": "2026-01-19T20:15",
+      "durationSec": 16,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Carl Dixon",
+          "text": "Gabe, ben Carl."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Carl Dixon",
+          "text": "Benim için değiştirdiğin akü çok zayıf."
+        },
+        {
+          "t": 3.9,
+          "speaker": "Carl Dixon",
+          "text": "Bisiklet yolun yarısında duruyor."
+        },
+        {
+          "t": 5.6,
+          "speaker": "Carl Dixon",
+          "text": "Yarın bisikleti dükkâna getireceğim."
+        },
+        {
+          "t": 7.1,
+          "speaker": "Carl Dixon",
+          "text": "Gözümün önünde kontrol et."
+        },
+        {
+          "t": 8.6,
+          "speaker": "Carl Dixon",
+          "text": "Düzelmezse seni polise şikâyet ederim."
+        },
+        {
+          "t": 10.3,
+          "speaker": "Carl Dixon",
+          "text": "Şimdiden söylüyorum."
+        },
+        {
+          "t": 11.8,
+          "speaker": "Carl Dixon",
+          "text": "Beni geri ara."
+        },
+        {
+          "t": 13.3,
+          "speaker": "Carl Dixon",
+          "text": "Cevabını bekliyorum."
+        }
+      ],
+      "caller": "Carl Dixon"
+    },
+    {
+      "id": "r1",
+      "kind": "memo",
+      "recordedAt": "2026-01-20T20:30",
+      "durationSec": 22,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.3,
+          "speaker": "Gabe Thornton",
+          "text": "Akü bekleyen bisikletlerin kontrolünü akşam yedide bitirdim."
+        },
+        {
+          "t": 3.8,
+          "speaker": "Gabe Thornton",
+          "text": "Tess'in bisiklet zili dükkânın duvarında asılı."
+        },
+        {
+          "t": 6.9,
+          "speaker": "Gabe Thornton",
+          "text": "Aküleri yarın altı buçukta Marnie'ye teslim et."
+        },
+        {
+          "t": 10.0,
+          "speaker": "Gabe Thornton",
+          "text": "Akü kasasının içi sünger kaplı."
+        },
+        {
+          "t": 12.4,
+          "speaker": "Gabe Thornton",
+          "text": "Akü bekleyen bisikletler B bölgesine konur."
+        },
+        {
+          "t": 15.2,
+          "speaker": "Gabe Thornton",
+          "text": "Yarın annem için daha fazla ilaç al."
+        },
+        {
+          "t": 18.0,
+          "speaker": "Gabe Thornton",
+          "text": "Çıkmadan önce depo kapısını kilitlemeyi unutma."
+        }
+      ],
+      "title": "Dükkân işleri, 20 Ocak akşamı"
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "recordedAt": "2026-01-20T21:11",
+      "durationSec": 16,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Brian Keane",
+          "text": "Gabe, ben Brian."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Brian Keane",
+          "text": "Dükkân kapısına akşam dokuzu on geçe ulaştım."
+        },
+        {
+          "t": 4.2,
+          "speaker": "Brian Keane",
+          "text": "Kapı dışarıdan kilitliydi ve seslendiğimde kimse cevap vermedi."
+        },
+        {
+          "t": 6.2,
+          "speaker": "Brian Keane",
+          "text": "Önce ben çıkıyorum; yarın erkenden uğrarım."
+        },
+        {
+          "t": 7.9,
+          "speaker": "Brian Keane",
+          "text": "Aracı bir süre kapının dışında bıraktım."
+        },
+        {
+          "t": 9.5,
+          "speaker": "Brian Keane",
+          "text": "Depo zifiri karanlıktı, ortalıkta kimse yoktu."
+        },
+        {
+          "t": 11.5,
+          "speaker": "Brian Keane",
+          "text": "Yarın saat beşte dükkâna uğrarım."
+        },
+        {
+          "t": 13.0,
+          "speaker": "Brian Keane",
+          "text": "Bunu duyarsan lütfen beni geri ara."
+        }
+      ],
+      "caller": "Brian Keane"
+    },
+    {
+      "id": "r5",
+      "kind": "voicemail",
+      "recordedAt": "2026-01-22T09:30",
+      "durationSec": 15,
+      "audioFile": "r5.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Derek",
+          "text": "Gabe, ben Derek."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Derek",
+          "text": "Travis bana yeni aküler önerdi."
+        },
+        {
+          "t": 3.9,
+          "speaker": "Derek",
+          "text": "Travis yarın akşam gece pazarında teslimat ayarladı."
+        },
+        {
+          "t": 5.8,
+          "speaker": "Derek",
+          "text": "Emin olmak için arıyorum."
+        },
+        {
+          "t": 7.4,
+          "speaker": "Derek",
+          "text": "Kış için satmak üzere akü alıyorum."
+        },
+        {
+          "t": 8.9,
+          "speaker": "Derek",
+          "text": "Travis'in fiyatı dükkânınkinden daha ucuz."
+        },
+        {
+          "t": 10.8,
+          "speaker": "Derek",
+          "text": "Tuhaf geldi, o yüzden sana sormak için arıyorum."
+        },
+        {
+          "t": 12.5,
+          "speaker": "Derek",
+          "text": "Lütfen beni geri ara."
+        }
+      ],
+      "caller": "Derek",
+      "availableAfterQuestion": 10
+    }
+  ],
+  "files": {
+    "passcode": "1809",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "Depo kapısı kaydı 20 Ocak.pdf",
+        "type": "pdf",
+        "date": "2026-01-20",
+        "size": "84 KB",
+        "textBody": "DEPO KAPISI KAYDI — 20 Ocak 2026\n20:15  ST-02  çıkış\n21:20  ST-03  giriş\n22:05  ST-03  çıkış",
+        "description": "Personel rozetlerinin 20 Ocak'taki giriş ve çıkış saatlerinin kaydı."
+      },
+      {
+        "id": "d2",
+        "name": "Akü makbuzu 12 Ocak.pdf",
+        "type": "pdf",
+        "date": "2026-01-12",
+        "size": "96 KB",
+        "textBody": "AKÜ TESLİMAT MAKBUZU\nTeslimat tarihi: 12 Ocak 2026\nAkü partisi: LP-26\nAdet: 120\nToplam: $51,000\nTeslim eden: Walt Brennan\nTeslim alan: Gabe Thornton",
+        "description": "12 Ocak akü teslimat makbuzu."
+      },
+      {
+        "id": "d3",
+        "name": "Mekân kira sözleşmesi.pdf",
+        "type": "pdf",
+        "date": "2025-12-20",
+        "size": "120 KB",
+        "textBody": "MEKÂN KİRA SÖZLEŞMESİ\nKiraya veren: Ron Beckett\nKiracı: Gabe Thornton\nKira: Üç ayda bir $6,000\nSüre: 12 ay",
+        "description": "Dükkânın mekân kira sözleşmesi."
+      },
+      {
+        "id": "d4",
+        "name": "Kış akü fiyat listesi.txt",
+        "type": "text",
+        "date": "2026-01-19",
+        "size": "12 KB",
+        "textBody": "KIŞ AKÜ FİYAT LİSTESİ\nYeni 48V akü: tanesi $600\nEski 48V akü takası: tanesi $225\nFiyatlar Ocak sonuna kadar değişmeyecektir.",
+        "description": "Dükkânın kış akü fiyat listesi."
+      },
+      {
+        "id": "d5",
+        "name": "Garanti defteri.txt",
+        "type": "text",
+        "date": "2026-01-18",
+        "size": "9 KB",
+        "textBody": "GARANTİ DEFTERİ\nYeni aküler 12 ay garantilidir.\nGaranti kapsamındaki bisikleti teslim alırken şasi numarasını kaydedin.\nGaranti servisi bekleyen bisikletler B bölgesine konur.",
+        "description": "Dükkânın garanti politikası defteri."
+      }
+    ]
+  },
+  "suspects": [
+    {
+      "id": "travis",
+      "name": "Travis Lowell",
+      "role": "Dükkân yardımcı tamircisi",
+      "color": "#7BC95A",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "carl",
+      "name": "Carl Dixon",
+      "role": "Şikâyetçi müşteri",
+      "color": "#C95A7B",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "marnie",
+      "name": "Marnie Sutter",
+      "role": "Akü alıcısı",
+      "color": "#B45AC9",
+      "symbol": "bag.fill"
+    },
+    {
+      "id": "brian",
+      "name": "Brian Keane",
+      "role": "Akü teslimat şoförü",
+      "color": "#C9A65A",
+      "symbol": "car.fill"
+    }
+  ],
+  "culpritId": "travis",
+  "ending": {
+    "truth": [
+      "12 Ocak'ta dükkân, LP-26 partisinden 120 akü teslim aldı; bu, Dosyalar uygulamasındaki makbuzda ve tedarikçinin e-postasında kayıtlıdır. Sonraki haftalarda Travis yeni aküleri zayıflamış eski akülerle değiştirdi ve yenileri kayıt dışı olarak özelce sattı.",
+      "20 Ocak akşamı Gabe, duvar saati 20:47'yi gösterirken dükkânın içinde bir fotoğraf çekti ve depoda 97 yeni akü saydığını not etti; bu, teslim edilen 120 aküden 23 eksikti. Gabe, akü sayımını denkleştirmek için dükkândan tedarikçinin deposuna gitti ve telefonunu dükkân masasının çekmecesinde unuttu.",
+      "20 Ocak gecesi kapı kaydına göre ST-03 rozeti 21:20'de depoya girmiş ve 22:05'te çıkmıştır. Depo kapısı kamerası, 21:31 zaman damgasında yeşil-beyaz çizgili kasklı bir kişinin bir akü taşıyarak çıktığını kaydetti; dükkân masasındaki fotoğrafta ST-03 rozeti o kaskın yanında duruyor.",
+      "Carl, 20 Ocak akşamı dükkândan erken ayrıldı; Brian'ın gönderdiği fotoğraf otobüs garajı saatini 20:40 olarak gösteriyor. Marnie $12,000'lık depozitonun tamamını ödemişti ve 20 Ocak akşamı saat 20:00'de Gabe'i görüntülü aradı; Brian ise 21:10'da dükkân kapısına ulaştı ve kapıyı dışarıdan kilitli buldu.",
+      "Personel panosunda ST-03 rozeti Travis Lowell adının yanında yazıyor ve Derek'in sesli mesajı, Travis'in gece pazarında teslimat ayarlayarak kayıt dışı akü teklif ettiğini gösteriyor. Gabe 25 Ocak sabahı eve sağ salim ulaştı.",
+      "Bu telefonu sonuna kadar incelediğiniz için teşekkürler. Küçük Tess'in bisiklet zili hâlâ dükkânın duvarında asılı ve Gabe bu sabah da dükkânı açmadan önce zili bir kez daha sildi."
+    ],
+    "wrongVerdictNote": "Yanlış kişi. Depo kapısı kaydını personel panosuyla tekrar karşılaştırın, ayrıca Brian'ın gönderdiği fotoğraftaki saatle rozetin giriş saatini kıyaslayın."
+  }
+}

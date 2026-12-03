@@ -1,0 +1,2036 @@
+{
+  "id": "county-library",
+  "title": "De bibliotheek van het district",
+  "language": "nl",
+  "voices": {
+    "Carl Mercer": {
+      "gender": "male"
+    },
+    "Frank Doyle": {
+      "gender": "male"
+    },
+    "Ivy": {
+      "gender": "female"
+    },
+    "Naomi": {
+      "gender": "female"
+    },
+    "Priya Shah": {
+      "gender": "female"
+    },
+    "Walter Bishop": {
+      "gender": "male"
+    }
+  },
+  "narrator": null,
+  "intro": [
+    {
+      "type": "title",
+      "text": "De bibliotheek van het district",
+      "subtitle": "18 mei 2026. Een kopie van de telefoon van de bibliothecaris zeldzame boeken is opnieuw geopend voor controle."
+    },
+    {
+      "type": "document",
+      "title": "Rapport vermist document",
+      "kind": "report",
+      "imageFile": "intro_report.jpg",
+      "stamp": "NIET SLUITEND",
+      "body": "Fenwick County Library, kluis zeldzame boeken. Nr.: RB-07.\nOpgesteld op 10 mei 2026, tijdens de inventaris van de zeldzame boeken.\n1. Telresultaat: 121 delen in de kasten.\n2. Ontbrekend uit de kast: Fen River Gazetteer, 1 exemplaar, donkerrode kaft. Locatie: een lege plek in de kast met zeldzame boeken, gefotografeerd op de inventarisdag.\n3. Eerste conclusie van de bibliotheek: de stagiair heeft het zoekgemaakt bij het opruimen van de kluis.\n4. Oordeel van de Erfgoedcommissie van het district: niet ondertekend. Verzoekt om vóór elke conclusie een kopie van de telefoongegevens van de verantwoordelijke bibliothecaris van de kluis te controleren.\n5. De politie van Fenwick is ingelicht. De politie wacht op de resultaten van de controle.\n6. Persoon die de kopie controleert: een buitenstaander, uitgenodigd op 18 mei 2026.\nInventaristeam (getekend). Erfgoedcommissie van het district (niet getekend).\nBijgevoegd geeltje: In de bureaula van de bibliothecaris liggen nog handgeschreven uitleenkaarten uit 1998. Niemand heeft het hart gehad ze weg te gooien."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "Bij de inventaris van 10 mei 2026 bleek de Fen River Gazetteer niet meer in de kast met zeldzame boeken te staan; de eerste conclusie was dat de stagiair het had zoekgemaakt. Dit is een kopie van de telefoon van de bibliothecaris van de kluis, Naomi Ellis, opnieuw geopend voor controle. De telefoon staat open in de app Foto's: de foto van de kast met zeldzame boeken van de inventarisdag is de nieuwste foto op de telefoon.",
+      "prompt": "Welke code staat op het etiket van de lege plek in de kast op die foto?",
+      "accepted": [
+        "SH-1962",
+        "SH1962",
+        "sh 1962",
+        "1962",
+        "code SH-1962",
+        "etiket SH-1962",
+        "label SH-1962"
+      ],
+      "nearMisses": [
+        {
+          "answer": "SH-1961",
+          "reply": "Dat is het etiket van de plek links. Kijk naar het etiket van de lege plek."
+        },
+        {
+          "answer": "SH-1963",
+          "reply": "Dat is het etiket van de plek rechts. Kijk naar het etiket van de lege plek."
+        }
+      ],
+      "correctReply": "Klopt, op het etiket van de lege plek staat SH-1962. Deze code vertelt ons nog niet waar het boek is gebleven.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Bekijk de app Foto's, de foto van de kast met zeldzame boeken van de inventarisdag.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de foto van de kast met zeldzame boeken en zoom in op de rij etiketten onder de lege plek.",
+          "appId": "photos",
+          "itemId": "p01"
+        },
+        {
+          "level": 3,
+          "text": "Het etiket dat je zoekt zit tussen de etiketten SH-1961 en SH-1963.",
+          "appId": "photos",
+          "itemId": "p01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Je hebt de code van de lege plek in de kast. De inventarisnotitie van de bibliothecaris noemt één bepaald zeldzaam boek.",
+      "prompt": "Wat is de registratiecode van het zeldzame boek in de inventarisnotitie?",
+      "accepted": [
+        "BK-14",
+        "BK14",
+        "bk 14",
+        "14",
+        "code BK-14"
+      ],
+      "nearMisses": [
+        {
+          "answer": "BK-09",
+          "reply": "Dat is de code van een ander boek in de notitie. Zoek het ontbrekende zeldzame boek."
+        },
+        {
+          "answer": "BK-21",
+          "reply": "Dat is de code van een ander boek in de notitie. Zoek het ontbrekende zeldzame boek."
+        }
+      ],
+      "correctReply": "Klopt, de registratiecode van het zeldzame boek is BK-14. Deze code vertelt ons nog niet wie het boek heeft geleend.",
+      "unlocks": {
+        "apps": [
+          "calendar"
+        ],
+        "items": [
+          {
+            "id": "photos.p03",
+            "label": "Foto uitleenkaart"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lees de notities over de inventaris van de zeldzame boeken.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "Open de inventarisnotitie van de zeldzame boeken.",
+          "appId": "notes",
+          "itemId": "n2"
+        },
+        {
+          "level": 3,
+          "text": "De registratiecode begint met BK en staat op de regel van het zeldzame boek.",
+          "appId": "notes",
+          "itemId": "n2"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "mediaOnly": true,
+      "context": "De agenda laat zien dat de bibliothecaris op 14 oktober dienst had aan de uitleenbalie. De foto van de uitleenkaart is net verschenen in de app Foto's.",
+      "prompt": "Welke datum staat er op de inleverstempel op de uitleenkaart op die foto?",
+      "accepted": [
+        "28-10-2025",
+        "28/10/2025",
+        "28.10.2025",
+        "28-10",
+        "28/10",
+        "28 oktober 2025",
+        "28 oktober",
+        "28 okt",
+        "10/28/2025",
+        "10-28-2025",
+        "10.28.2025",
+        "10/28",
+        "10-28",
+        "October 28, 2025",
+        "October 28 2025",
+        "28 October 2025",
+        "October 28",
+        "Oct 28",
+        "Oct 28, 2025",
+        "28 October"
+      ],
+      "nearMisses": [
+        {
+          "answer": "10/14/2025",
+          "reply": "Dat is de uitleendatum. Kijk naar de regel met de inleverdatum."
+        },
+        {
+          "answer": "10/21/2025",
+          "reply": "Dat is de verlengingsregel. Kijk naar de regel met de inleverdatum."
+        }
+      ],
+      "correctReply": "Klopt, op de inleverstempel staat 28 oktober 2025. Deze datum vertelt ons nog niet of het boek is teruggebracht.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Bekijk de app Foto's, de foto van de uitleenkaart.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de foto van de uitleenkaart en zoom in op het midden van de kaart.",
+          "appId": "photos",
+          "itemId": "p03"
+        },
+        {
+          "level": 3,
+          "text": "De inleverdatum ligt twee weken na de uitleendatum.",
+          "appId": "photos",
+          "itemId": "p03"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "Je hebt de inleverdatum. Het afschrift toont twee betalingen van de bibliothecaris voor het herstellen van een boekkaft.",
+      "prompt": "Hoeveel bedragen de twee betalingen voor het herstel van de boekkaft samen?",
+      "accepted": [
+        "1200",
+        "1.200",
+        "$1.200",
+        "$1,200",
+        "1,2k",
+        "twaalfhonderd",
+        "duizend tweehonderd",
+        "1200 dollar",
+        "1,200",
+        "1.2k",
+        "1.2 thousand",
+        "twelve hundred",
+        "one thousand two hundred",
+        "1200 dollars",
+        "1,200 dollars"
+      ],
+      "nearMisses": [
+        {
+          "answer": "450",
+          "reply": "Dat is de aanbetaling voor het kaftherstel. Tel de andere betaling erbij op."
+        },
+        {
+          "answer": "750",
+          "reply": "Dat is de laatste betaling. Tel de aanbetaling erbij op."
+        }
+      ],
+      "correctReply": "Klopt, de twee betalingen voor het kaftherstel bedragen samen $1,200. Dit bedrag vertelt ons nog niet wie het boek heeft meegenomen.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Bekijk het bankafschrift en zoek de betalingen voor het herstel van de boekkaft.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "De laatste betaling staat in de transactie van 27 september.",
+          "appId": "bank",
+          "itemId": "t-cover-2"
+        },
+        {
+          "level": 3,
+          "text": "Tel $450 en $750 bij elkaar op.",
+          "appId": "bank",
+          "itemId": "t-cover-2"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "Het totaal voor het kaftherstel is bekend. In Dictafoon staat een voicemail van de bewaker van de middag van de inleverdatum.",
+      "prompt": "Hoe laat zegt de bewaker dat hij de inleverbak heeft geopend?",
+      "accepted": [
+        "16:40",
+        "16.40",
+        "1640",
+        "4:40",
+        "twintig voor vijf",
+        "16:40 uur",
+        "4:40 pm",
+        "4:40pm",
+        "forty minutes past four",
+        "4:40 p.m.",
+        "twenty to five"
+      ],
+      "nearMisses": [
+        {
+          "answer": "16:30",
+          "reply": "Bijna. Luister nog eens naar de zin waarin de bewaker zegt hoe laat hij de bak opende."
+        }
+      ],
+      "correctReply": "Klopt, de bewaker zegt dat hij de inleverbak om 16:40 heeft geopend. Dit tijdstip vertelt ons nog niet wie het boek in de bak heeft gelegd.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Luister naar de voicemails in Dictafoon.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Open de voicemail van de bewaker van de middag van de inleverdatum.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "De bewaker noemt het tijdstip waarop hij de bak opende in de tweede zin van de voicemail.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "Je weet hoe laat de inleverbak werd geopend. De e-mail van het bibliotheeksysteem geeft het aantal aanmaningen, en de notitie van de bibliothecaris het aantal boeken dat na de herinnering is teruggebracht.",
+      "prompt": "Hoeveel boeken waren na de herinnering nog te laat?",
+      "accepted": [
+        "17",
+        "17 boeken",
+        "zeventien",
+        "zeventien boeken",
+        "17 books",
+        "seventeen",
+        "seventeen books"
+      ],
+      "nearMisses": [
+        {
+          "answer": "36",
+          "reply": "Dat is het aantal aanmaningen. Trek het aantal na de herinnering teruggebrachte boeken ervan af."
+        },
+        {
+          "answer": "19",
+          "reply": "Dat is het aantal dat na de herinnering is teruggebracht. Trek het af van het aantal aanmaningen."
+        }
+      ],
+      "correctReply": "Klopt, na de herinnering waren nog 17 boeken te laat. Dit aantal vertelt ons nog niet waar het zeldzame boek is.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lees de e-mail van het bibliotheeksysteem en de inventarisnotitie.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "De systeemmail geeft het aantal aanmaningen. De inventarisnotitie geeft het aantal dat na de herinnering is teruggebracht.",
+          "appId": "mail",
+          "itemId": "m1"
+        },
+        {
+          "level": 3,
+          "text": "Trek 19 af van 36.",
+          "appId": "mail",
+          "itemId": "m1"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "Je weet hoeveel boeken nog te laat zijn. De app Bestanden is open; de toegangscode bestaat uit twee stukjes die al op de telefoon zijn gevonden.",
+      "prompt": "Welke lenerspas heeft volgens het uitleenregister op 14 oktober BK-14 geleend?",
+      "accepted": [
+        "LC-318",
+        "LC318",
+        "lc 318",
+        "318",
+        "pas LC-318",
+        "lenerspas LC-318",
+        "card LC-318"
+      ],
+      "nearMisses": [
+        {
+          "answer": "LC-104",
+          "reply": "Met die pas is een ander boek geleend. Zoek de regel van BK-14."
+        },
+        {
+          "answer": "LC-267",
+          "reply": "Met die pas is een ander boek geleend. Zoek de regel van BK-14."
+        }
+      ],
+      "correctReply": "Klopt, volgens het register is BK-14 geleend met pas LC-318. Deze code vertelt ons nog niet van wie de pas is.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p12",
+            "label": "Foto inleverbak"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Open de app Bestanden. De toegangscode combineert de dag waarop de kluis met zeldzame boeken openging (in Agenda) en het nummer van de leeszaal (in Berichten).",
+          "appId": "files"
+        },
+        {
+          "level": 2,
+          "text": "Open het uitleenregister van oktober in de app Bestanden.",
+          "appId": "files",
+          "itemId": "d1"
+        },
+        {
+          "level": 3,
+          "text": "Op de regel van BK-14 staat een pascode die begint met LC-3.",
+          "appId": "files",
+          "itemId": "d1"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "Je hebt de code van de pas waarmee BK-14 is geleend. De foto van de inleverbak is net verschenen in de app Foto's.",
+      "prompt": "Welk vreemd voorwerp ligt er op het boek in de inleverbak?",
+      "accepted": [
+        "bronzen bladbladwijzer",
+        "bronzen bladclip",
+        "bladvormige bladwijzer",
+        "bronzen bladwijzer",
+        "bladwijzer",
+        "bladclip",
+        "bronzen blad",
+        "blad",
+        "gedroogd blad",
+        "blaadje",
+        "bronze leaf bookmark",
+        "bronze leaf bookmark clip",
+        "bronze leaf clip",
+        "leaf bookmark",
+        "leaf-shaped bookmark",
+        "bronze bookmark",
+        "leaf bookmark clip",
+        "leaf clip",
+        "bronze leaf",
+        "bookmark",
+        "leaf",
+        "dried leaf",
+        "pressed leaf",
+        "brown leaf",
+        "yellow leaf",
+        "dry leaf"
+      ],
+      "nearMisses": [
+        {
+          "answer": "potlood",
+          "reply": "Het potlood ligt in de linkerhoek van de foto. Kijk naar het voorwerp dat op het boek ligt."
+        },
+        {
+          "answer": "envelop",
+          "reply": "De envelop ligt in de rechterhoek van de foto. Kijk naar het voorwerp dat op het boek ligt."
+        }
+      ],
+      "correctReply": "Klopt, het vreemde voorwerp op het boek is een bronzen bladwijzerclip in de vorm van een blad. Dit voorwerp vertelt ons nog niet wie het boek in de bak heeft gelegd.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-guard",
+            "label": "Berichten van de bewaker"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Bekijk de app Foto's, de foto van de inleverbak.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de foto van de inleverbak en kijk naar het boek midden in beeld.",
+          "appId": "photos",
+          "itemId": "p12"
+        },
+        {
+          "level": 3,
+          "text": "Het voorwerp dat je zoekt is een bladvormige boekclip die recht op de kaft van het boek ligt.",
+          "appId": "photos",
+          "itemId": "p12"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "mediaOnly": true,
+      "context": "Je weet welk vreemd voorwerp er in de inleverbak lag. Het gesprek met de bewaker is net verschenen, met een foto als bijlage.",
+      "prompt": "Hoe laat is het op de klok op de foto die de bewaker stuurde?",
+      "accepted": [
+        "15:10",
+        "3:10",
+        "15.10",
+        "tien over drie",
+        "10 over 3",
+        "3:10 pm",
+        "3:10pm",
+        "ten past three"
+      ],
+      "nearMisses": [
+        {
+          "answer": "15:14",
+          "reply": "Dat is het tijdstip waarop het bericht is verstuurd. Kijk naar de klok op de foto."
+        },
+        {
+          "answer": "16:40",
+          "reply": "Dat is het tijdstip waarop de inleverbak werd geopend. Kijk naar de klok op de foto die de bewaker stuurde."
+        }
+      ],
+      "correctReply": "Klopt, de klok op de foto van de bewaker staat op 15:10. Dit tijdstip zegt ons nog niet wie het zeldzame boek heeft geleend.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Video van de inleverbalie"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lees het gesprek met de bewaker in Berichten.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Open de foto die als bijlage in het gesprek met de bewaker zit.",
+          "appId": "messages",
+          "itemId": "c-guard"
+        },
+        {
+          "level": 3,
+          "text": "De grote wijzer staat precies op de 2 en de kleine wijzer net voorbij de 3.",
+          "appId": "messages",
+          "itemId": "c-guard"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "mediaOnly": true,
+      "context": "Je weet hoe laat de klok op de foto van de bewaker aangaf. De video van de inleverbalie is net verschenen in de app Foto's.",
+      "prompt": "Wat is de tijdcode op het moment dat de eerste persoon in de video verschijnt?",
+      "accepted": [
+        "16:37",
+        "16:37:01",
+        "16.37",
+        "4:37",
+        "4:37 pm",
+        "4:37pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "16:36",
+          "reply": "Dat is de minuut waarin de opname begint. Blijf kijken tot er iemand in beeld stapt."
+        },
+        {
+          "answer": "16:40",
+          "reply": "Dat is het tijdstip waarop de bewaker de bak opende. Kijk naar de tijdcode in de video."
+        }
+      ],
+      "correctReply": "Klopt, de eerste persoon verschijnt op tijdcode 16:37. Dit tijdstip zegt ons nog niet wie die persoon is.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "voiceMemos.r5",
+            "label": "Nieuw voicemailbericht"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Bekijk de video van de inleverbalie in de app Foto's.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de video van de inleverbalie en kijk tot het einde van de opname.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "De persoon verschijnt in de zevende seconde van de opname.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "Je weet wanneer de persoon in de video verschijnt. Er is net een nieuw voicemailbericht verschenen in Dictafoon.",
+      "prompt": "In het nieuwe voicemailbericht wordt een plek genoemd om het boek over te dragen. Waar is dat?",
+      "accepted": [
+        "schoolhek",
+        "bij het schoolhek",
+        "hek van de school",
+        "schoolpoort",
+        "bij de schoolpoort",
+        "poort van de school",
+        "school gate",
+        "the school gate",
+        "at the school gate"
+      ],
+      "nearMisses": [
+        {
+          "answer": "bibliotheek",
+          "reply": "De bibliotheek is een andere plek. Luister nog eens naar de zin over de overdracht in het voicemailbericht."
+        }
+      ],
+      "correctReply": "Klopt, in het voicemailbericht wordt het schoolhek genoemd als overdrachtsplek. Deze plek zegt ons nog niet van wie pas LC-318 is.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p15",
+            "label": "Foto van de lenerspassen"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Luister naar het nieuwe voicemailbericht in Dictafoon.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Open het voicemailbericht van de opkoper van tweedehands boeken.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        },
+        {
+          "level": 3,
+          "text": "De overdrachtsplek wordt genoemd in de derde zin van het voicemailbericht.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "context": "Je weet waar de overdracht plaatsvindt. De foto van de lenerspassen is net verschenen in de app Foto's.",
+      "prompt": "Welke naam staat er op lenerspas LC-318?",
+      "accepted": [
+        "Julian Marsh",
+        "Julian",
+        "Marsh",
+        "meneer Marsh",
+        "dhr. Marsh",
+        "meneer Julian Marsh",
+        "Mr. Marsh",
+        "Mr Julian Marsh",
+        "Mr. Julian Marsh"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Walter Bishop",
+          "reply": "Dat is pas LC-104. Zoek pas LC-318."
+        },
+        {
+          "answer": "Margaret Quinn",
+          "reply": "Dat is pas LC-267. Zoek pas LC-318."
+        }
+      ],
+      "correctReply": "Klopt, op pas LC-318 staat de naam Julian Marsh. Met deze naam is de bewijsketen op de telefoon rond.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Kijk in de app Foto's, bij de foto van de lenerspassen.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de foto van de lenerspassen en zoek pas LC-318.",
+          "appId": "photos",
+          "itemId": "p15"
+        },
+        {
+          "level": 3,
+          "text": "Pas LC-318 staat in de tweede rij van de tabel.",
+          "appId": "photos",
+          "itemId": "p15"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Niet juist. Bekijk het bewijs op de telefoon nog eens.",
+    "Dat klopt niet. Lees het item dat je net hebt geopend nog eens.",
+    "Niet juist. Het bewijs dat je nodig hebt staat nog op de telefoon.",
+    "Dat klopt niet. Controleer de datums en codes op de telefoon opnieuw."
+  ],
+  "finalePrompt": "Je hebt nu genoeg bewijs op de telefoon. Wie heeft op basis daarvan het zeldzame boek van de bibliotheek meegenomen?",
+  "phone": {
+    "ownerName": "Naomi Ellis",
+    "clock": "08:00",
+    "today": "2026-05-18",
+    "wallpaperColor": "#5C4A35",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#8A6D4B",
+        "symbol": "books.vertical.fill",
+        "caption": "Leeszaal van de bibliotheek",
+        "imageFile": "p02.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 5,
+        "markedDays": [
+          10,
+          18
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Berichten",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "Nog geen berichten",
+        "placeholderCaption": "Berichten van Naomi",
+        "badgeCount": 2
+      },
+      {
+        "id": "photos",
+        "name": "Foto's",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "Nog geen foto's",
+        "placeholderCaption": "Foto's op de telefoon",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notities",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nog geen notities",
+        "placeholderCaption": "Notities van Naomi",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Dictafoon",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nog geen opnames",
+        "placeholderCaption": "Opnames en voicemailberichten",
+        "badgeCount": 0
+      },
+      {
+        "id": "bank",
+        "name": "Bank",
+        "symbol": "building.columns.fill",
+        "color": "#007AFF",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nog geen transacties",
+        "placeholderCaption": "Afschrift van Naomi",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "Priyal",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nog geen e-mail",
+        "placeholderCaption": "E-mail van Naomi",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "Agenda",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nog geen afspraken",
+        "placeholderCaption": "Agenda van Naomi",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "Bestanden",
+        "symbol": "folder.fill",
+        "color": "#8E8E93",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nog geen bestanden",
+        "placeholderCaption": "Met toegangscode beveiligde bestanden",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-julian",
+      "name": "Julian Marsh",
+      "color": "#5A7BC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2025-10-13T09:12",
+          "text": "Mevrouw Ellis, morgen kom ik de Fen River Gazetteer lenen voor mijn onderzoek."
+        },
+        {
+          "from": "me",
+          "time": "2025-10-13T09:20",
+          "text": "Oké. Dat boek ligt in de kluis voor zeldzame boeken, dus neem je lenerspas mee."
+        },
+        {
+          "from": "them",
+          "time": "2025-10-20T15:02",
+          "text": "Mevrouw Ellis, ik ben nog niet uitgelezen. Mag ik nog een paar dagen?"
+        },
+        {
+          "from": "me",
+          "time": "2025-10-20T15:12",
+          "text": "Ik heb de verlenging voor je genoteerd. Vergeet niet het op tijd terug te brengen."
+        }
+      ]
+    },
+    {
+      "id": "c-priya",
+      "name": "Priya Shah",
+      "color": "#C95A7B",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2025-10-24T08:15",
+          "text": "Mevrouw Ellis, vanochtend heb ik boeken teruggezet in de kluis voor zeldzame boeken."
+        },
+        {
+          "from": "me",
+          "time": "2025-10-24T08:22",
+          "text": "Oké. Zet ze terug volgens de code op de plankLabels."
+        },
+        {
+          "from": "them",
+          "time": "2025-10-27T16:05",
+          "text": "Mevrouw Ellis, morgenmiddag heb ik een training."
+        },
+        {
+          "from": "me",
+          "time": "2025-10-27T16:12",
+          "text": "Oké. Ga jij maar naar de training, ik controleer de kluis voor zeldzame boeken zelf."
+        }
+      ]
+    },
+    {
+      "id": "c-walter",
+      "name": "Walter Bishop",
+      "color": "#7BC95A",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2025-10-12T10:05",
+          "text": "Mevrouw Ellis, ik leen het boek over plaatselijke geschiedenis om thuis te lezen."
+        },
+        {
+          "from": "me",
+          "time": "2025-10-12T10:14",
+          "text": "Natuurlijk. Vergeet niet het voor de inleverdatum terug te brengen."
+        },
+        {
+          "from": "them",
+          "time": "2025-10-21T09:30",
+          "text": "Ik heb dat boek gisteren teruggebracht. Kunt u dat voor me nakijken?"
+        },
+        {
+          "from": "me",
+          "time": "2025-10-21T09:38",
+          "text": "Ja, ik heb de inlevering geregistreerd."
+        }
+      ]
+    },
+    {
+      "id": "c-dana",
+      "name": "Dana Kowalski",
+      "color": "#B45AC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2025-10-06T07:45",
+          "text": "Mevrouw Ellis, leeszaal nr. 08 is vandaag open tot 17.00 uur."
+        },
+        {
+          "from": "me",
+          "time": "2025-10-06T07:52",
+          "text": "Oké. Jij hebt vanmiddag de leiding over de kinderafdeling."
+        },
+        {
+          "from": "them",
+          "time": "2025-10-28T14:20",
+          "text": "Mevrouw Ellis, vanmiddag lees ik verhaaltjes voor aan de kinderen in de kinderafdeling."
+        },
+        {
+          "from": "me",
+          "time": "2025-10-28T14:27",
+          "text": "Oké. Blijf in de kinderafdeling tot het einde van je dienst."
+        }
+      ]
+    },
+    {
+      "id": "c-staff",
+      "name": "Bibliotheekpersoneel",
+      "color": "#5AC9B4",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2025-10-08T08:00",
+          "text": "Dana: De kinderafdeling heeft meer kleine stoeltjes nodig."
+        },
+        {
+          "from": "me",
+          "time": "2025-10-08T08:06",
+          "text": "Oké. Ik zet het in het inkoopboek."
+        },
+        {
+          "from": "them",
+          "time": "2025-10-15T17:10",
+          "text": "Priya: Ik ben klaar met het terugzetten van de afdeling geschiedenis, mevrouw Ellis."
+        },
+        {
+          "from": "them",
+          "time": "2025-10-22T17:20",
+          "text": "Frank: Het bibliotheekhek gaat zoals gewoonlijk om 17.30 uur dicht."
+        },
+        {
+          "from": "me",
+          "time": "2025-10-22T17:26",
+          "text": "Oké. Wie later vertrekt, laat het de bewaker weten."
+        }
+      ]
+    },
+    {
+      "id": "c-ivy",
+      "name": "Ivy",
+      "color": "#C9A65A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2025-10-05T19:12",
+          "text": "Mam, ik kom dit weekend thuis eten."
+        },
+        {
+          "from": "me",
+          "time": "2025-10-05T19:20",
+          "text": "Oké. Ik maak kippensoep met noedels."
+        },
+        {
+          "from": "them",
+          "time": "2025-10-19T20:05",
+          "text": "Vergeet je medicijnen niet op tijd te nemen, mam."
+        },
+        {
+          "from": "me",
+          "time": "2025-10-19T20:12",
+          "text": "Doe ik. Maak je geen zorgen, concentreer je maar op je studie."
+        }
+      ]
+    },
+    {
+      "id": "c-guard",
+      "name": "Frank Doyle",
+      "color": "#8E8E93",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2025-10-20T17:32",
+          "text": "Mevrouw Ellis, het bibliotheekhek is dicht."
+        },
+        {
+          "from": "me",
+          "time": "2025-10-20T17:40",
+          "text": "Oké. Dank je, Frank."
+        },
+        {
+          "from": "them",
+          "time": "2025-10-28T15:14",
+          "text": "Deze heb ik vanmiddag bij de deur van het trainingslokaal genomen.",
+          "imageFile": "chat01.jpg"
+        }
+      ],
+      "availableAfterQuestion": 8
+    }
+  ],
+  "photos": [
+    {
+      "id": "p04",
+      "fileName": "IMG_5101.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2025-09-10T09:00",
+      "location": "Bureau van de bibliothecaris",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Oude kaarten in de la",
+      "description": "Een handgeschreven uitleenkaart uit 1998, met lege gelinieerde regels eronder."
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_5108.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2025-09-12T08:30",
+      "location": "Bibliotheekhek",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Bibliotheekhek in de ochtend",
+      "description": "Het hek van de bibliotheek met een bord met de tekst FENWICK COUNTY LIBRARY en een schuin leien dak."
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_5115.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2025-09-15T10:20",
+      "location": "Catalogusruimte",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Kaartcatalogus",
+      "description": "Een houten kaartcatalogus met twaalf kleine laatjes."
+    },
+    {
+      "id": "p15",
+      "fileName": "IMG_5122.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2025-09-18T09:40",
+      "location": "Uitleenbalie",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Passenbord bij de balie",
+      "description": "Een bord met lenerspassen met vier regels: Walter Bishop LC-104, Julian Marsh LC-318, Margaret Quinn LC-267, Owen Pike LC-402.",
+      "availableAfterQuestion": 11
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_5130.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2025-09-20T15:00",
+      "location": "Boekenmagazijn",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Kasten in het magazijn",
+      "description": "Twee lange rijen boekenkasten in het magazijn van de bibliotheek."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_5138.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2025-09-25T08:45",
+      "location": "Leeszaal",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Leeszaal in de ochtend",
+      "description": "Een leeszaal met boekenkasten achterin en drie leestafels vooraan."
+    },
+    {
+      "id": "p18",
+      "fileName": "IMG_5145.HEIC",
+      "imageFile": "p18.jpg",
+      "takenAt": "2025-09-28T07:50",
+      "location": "Bureau van de bibliothecaris",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Leesroosterboek",
+      "description": "Een leesrooster met de openingstijden van de leeszaal in de ochtend en de middag."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_5152.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2025-10-02T09:15",
+      "location": "Kinderafdeling",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Leeshoek voor kinderen",
+      "description": "Een leeshoek voor kinderen met vier kleurrijke boeken en een rond kleed."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_5160.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2025-10-05T16:20",
+      "location": "Bureau van de bibliothecaris",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Werkplek",
+      "description": "Het bureau van de bibliothecaris met twee boeken en een kop thee."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_5167.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2025-10-07T11:00",
+      "location": "Boekreparatietafel",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Boekomslag in reparatie",
+      "description": "Een oude rode boekomslag wordt op de tafel gerepareerd."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_5174.HEIC",
+      "imageFile": "p13.jpg",
+      "takenAt": "2025-10-09T10:10",
+      "location": "Kluis voor zeldzame boeken",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Boekomslag in de kluis voor zeldzame boeken",
+      "description": "De donkerrode omslag van de Fen River Gazetteer in de kluis voor zeldzame boeken."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_5181.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2025-10-11T17:05",
+      "location": "Leeszaal",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Stoel in de leeszaal",
+      "description": "Een houten stoel in de leeszaal, met daarop een blauwe wollen sjaal met witte strepen."
+    },
+    {
+      "id": "p17",
+      "fileName": "IMG_5188.HEIC",
+      "imageFile": "p17.jpg",
+      "takenAt": "2025-10-13T17:40",
+      "location": "Voor de bibliotheek",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Straat voor de bibliotheek",
+      "description": "De straat voor de bibliotheek in de middag, met aan weerszijden een rij lage houten huizen."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_5195.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2025-10-14T09:35",
+      "location": "Uitleenbalie",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Uitleenkaart op de balie",
+      "description": "Een uitleenkaart met uitleendatum 14 oktober 2025, inleverdatum 28 oktober 2025, verlenging 21 oktober 2025 en een stempel UITGELEEND.",
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "p16",
+      "fileName": "IMG_5202.HEIC",
+      "imageFile": "p16.jpg",
+      "takenAt": "2025-10-16T12:10",
+      "location": "Binnenplaats van de bibliotheek",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Kat op de binnenplaats van de bibliotheek",
+      "description": "Een kat die naast twee boeken ligt op de binnenplaats van de bibliotheek."
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_5210.HEIC",
+      "imageFile": "p11.jpg",
+      "takenAt": "2025-10-20T15:30",
+      "location": "Leeszaal",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Regen buiten het raam",
+      "description": "Regen valt buiten het raam van de leeszaal."
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_5218.HEIC",
+      "imageFile": "p12.jpg",
+      "takenAt": "2025-10-28T16:45",
+      "location": "Inleverbalie",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Inleverbak",
+      "description": "In de inleverbak ligt één boek met een blauwe kaft, met een bronzen bladvormige bladwijzerclip op de kaft, en ernaast een potlood en een envelop.",
+      "availableAfterQuestion": 7
+    },
+    {
+      "id": "p01",
+      "fileName": "IMG_5226.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-05-10T09:20",
+      "location": "Kluis voor zeldzame boeken",
+      "color": "#8A6D4B",
+      "symbol": "books.vertical.fill",
+      "caption": "Plank met zeldzame boeken op inventarisdag",
+      "description": "Op de plank met zeldzame boeken is één plek leeg; op het etiket onder de lege plek staat SH-1962, en op de twee etiketten ernaast staan SH-1961 en SH-1963."
+    }
+  ],
+  "videos": [
+    {
+      "id": "v02",
+      "fileName": "VID_3010.MOV",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2025-10-28T16:30",
+      "durationSec": 8,
+      "location": "Kinderafdeling",
+      "caption": "Camera kinderafdeling",
+      "description": "De camera van de kinderafdeling toont een medewerker die voorleest aan vier kleine kinderen, tijdstempel 28-10-2025 16:30."
+    },
+    {
+      "id": "v01",
+      "fileName": "VID_3020.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2025-10-28T16:36",
+      "durationSec": 8,
+      "location": "Inleverbalie",
+      "caption": "Camera inleverbalie",
+      "description": "Camera bij de inleverbalie. Het eerste beeld toont alleen de balie en de inleverbak. Op tijdstempel 16:37:01 loopt iemand met een blauwe wollen sjaal met witte strepen binnen, met een boek met een blauwe kaft in de hand, en gooit het in de inleverbak.",
+      "availableAfterQuestion": 9
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Niet vergeten",
+      "modifiedAt": "2025-09-13T08:00",
+      "body": "Toegangscode Bestanden-app: de dag waarop de kluis voor zeldzame boeken openging, daarna het nummer van de leeszaal.\nDe kluis voor zeldzame boeken gaat volgens rooster open.\nDe handgeschreven kaarten uit 1998 liggen in de lade."
+    },
+    {
+      "id": "n2",
+      "title": "Inventaris zeldzame boeken",
+      "modifiedAt": "2026-05-10T10:30",
+      "body": "De telling in de kluis kwam uit op 121 delen.\nHet ontbrekende zeldzame boek heeft registratiecode BK-14.\nNa de herinneringen zijn er 19 boeken teruggebracht."
+    },
+    {
+      "id": "n3",
+      "title": "Reparatie boekomslag",
+      "modifiedAt": "2025-09-27T11:00",
+      "body": "De omslag van de Fen River Gazetteer is gerepareerd.\nDe rug heeft nog een klein scheurtje in de onderhoek.\nLaat de lijm een dag drogen."
+    },
+    {
+      "id": "n4",
+      "title": "Leesclub",
+      "modifiedAt": "2025-09-25T09:00",
+      "body": "De leesclub komt op donderdagmiddag bijeen.\nWe lezen één hoofdstuk per bijeenkomst.\nThee klaarzetten voor de oudere lezers."
+    },
+    {
+      "id": "n5",
+      "title": "Huishouden",
+      "modifiedAt": "2025-10-05T20:00",
+      "body": "Schoolgeld Ivy: $450.\nIn het weekend boodschappen doen.\nElke avond 1 pil innemen."
+    },
+    {
+      "id": "n6",
+      "title": "Dienstrooster",
+      "modifiedAt": "2025-10-06T08:00",
+      "body": "Dana: 's middags de kinderafdeling.\nPriya: 's ochtends boeken terugzetten.\nFrank: bibliotheekpoort."
+    },
+    {
+      "id": "n7",
+      "title": "Inleverherinneringen",
+      "modifiedAt": "2025-10-24T09:00",
+      "body": "Herinneringen sturen naar lezers die te laat zijn.\nNoteren hoeveel boeken er na de herinnering zijn teruggebracht.\nGeen namen in dit notitieboek schrijven."
+    },
+    {
+      "id": "n8",
+      "title": "Nieuwe boeken",
+      "modifiedAt": "2025-10-02T10:00",
+      "body": "Er zijn 24 nieuwe kinderboeken binnengekomen.\nIn de kinderafdeling plaatsen.\nEerst etiketteren voordat ze op de planken gaan."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Bibliotheeksysteem",
+      "address": "system@fenwicklibrary.example",
+      "to": "Naomi",
+      "subject": "Aanmaningen oktober",
+      "time": "2025-10-29T08:00",
+      "unread": false,
+      "body": "Beste bibliothecaris,\nHet systeem heeft in oktober 36 aanmaningen verstuurd.\nWilt u laten nagaan hoeveel boeken er na de herinneringen zijn teruggebracht?\nBibliotheeksysteem.",
+      "attachments": []
+    },
+    {
+      "id": "m2",
+      "from": "Harlan Bindery",
+      "address": "bindery@harlanbindery.example",
+      "to": "Naomi",
+      "subject": "Factuur reparatie boekomslag",
+      "time": "2025-09-27T12:00",
+      "unread": false,
+      "body": "Beste Naomi,\nWe hebben de reparatie van de omslag van de Fen River Gazetteer afgerond.\nU hebt in twee termijnen volledig betaald.\nHarlan Bindery. Telefoon (555) 010-2743.",
+      "attachments": []
+    },
+    {
+      "id": "m3",
+      "from": "Trainingscentrum",
+      "address": "training@staffcenter.example",
+      "to": "Naomi",
+      "subject": "Trainingsrooster november",
+      "time": "2025-10-26T09:00",
+      "unread": false,
+      "body": "Beste bibliotheek,\nHet centrum stuurt u het trainingsrooster voor november voor het personeel.\nDe details vindt u in de bijlage.\nTrainingscentrum.",
+      "attachments": [
+        {
+          "name": "trainingsrooster.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "from": "Walter Bishop",
+      "address": "walter@readers.example",
+      "to": "Naomi",
+      "subject": "Vraag over boeken over lokale geschiedenis",
+      "time": "2025-10-09T10:00",
+      "unread": false,
+      "body": "Geachte mevrouw Ellis,\nIk wil graag meer weten over de boeken over lokale geschiedenis van de bibliotheek.\nHet boek dat ik nu leen, breng ik op tijd terug.\nWalter Bishop.",
+      "attachments": []
+    },
+    {
+      "id": "m5",
+      "from": "Bibliotheekbestuur",
+      "address": "board@fenwicklibrary.example",
+      "to": "Naomi",
+      "subject": "Inventaris kluis zeldzame boeken",
+      "time": "2026-05-08T08:30",
+      "unread": true,
+      "body": "Beste Naomi,\nHet bestuur verzoekt om een inventarisatie van de kluis voor zeldzame boeken op 10 mei 2026.\nGelieve het uitleenregister van oktober 2025 te controleren.\nBibliotheekbestuur.",
+      "attachments": []
+    },
+    {
+      "id": "m6",
+      "from": "Fen River Publishing House",
+      "address": "books@fenriverpress.example",
+      "to": "Naomi",
+      "subject": "Catalogus nieuwe boeken",
+      "time": "2025-10-15T09:30",
+      "unread": false,
+      "body": "Beste bibliotheek,\nDe uitgeverij stuurt u haar catalogus met nieuwe boeken voor het vierde kwartaal.\nDe bibliotheek kan extra kinderboeken bestellen.\nFen River Publishing House.",
+      "attachments": []
+    }
+  ],
+  "bank": {
+    "bankName": "Fenwick Federal",
+    "accountName": "Naomi Ellis",
+    "accountNumber": "7318",
+    "balance": 6420,
+    "transactions": [
+      {
+        "id": "t-donation",
+        "direction": "out",
+        "counterparty": "Kinderboekenfonds",
+        "memo": "DONATIE KINDERBOEKEN",
+        "amount": 75,
+        "date": "2025-11-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-salary-11",
+        "direction": "in",
+        "counterparty": "Fenwick County Library",
+        "memo": "SALARIS NOVEMBER",
+        "amount": 3800,
+        "date": "2025-11-05",
+        "status": "completed"
+      },
+      {
+        "id": "t-declined",
+        "direction": "out",
+        "counterparty": "Pageturner Used Books",
+        "memo": "AANKOOP TWEEDEHANDS BOEK",
+        "amount": 900,
+        "date": "2025-10-25",
+        "status": "declined"
+      },
+      {
+        "id": "t-bus",
+        "direction": "out",
+        "counterparty": "Fenwick Transit",
+        "memo": "BUSABONNEMENT",
+        "amount": 45,
+        "date": "2025-10-22",
+        "status": "completed"
+      },
+      {
+        "id": "t-pharmacy",
+        "direction": "out",
+        "counterparty": "Maple Street Apotheek",
+        "memo": "AANKOOP MEDICIJNEN",
+        "amount": 38,
+        "date": "2025-10-18",
+        "status": "completed"
+      },
+      {
+        "id": "t-interest",
+        "direction": "in",
+        "counterparty": "Fenwick Federal",
+        "memo": "SPAARRENTE",
+        "amount": 12,
+        "date": "2025-10-15",
+        "status": "completed"
+      },
+      {
+        "id": "t-water",
+        "direction": "out",
+        "counterparty": "Waterbedrijf Fenwick",
+        "memo": "WATERREKENING",
+        "amount": 54,
+        "date": "2025-10-10",
+        "status": "completed"
+      },
+      {
+        "id": "t-tuition",
+        "direction": "out",
+        "counterparty": "School van Ivy",
+        "memo": "SCHOOLGELD",
+        "amount": 450,
+        "date": "2025-10-06",
+        "status": "completed"
+      },
+      {
+        "id": "t-advance",
+        "direction": "in",
+        "counterparty": "Vakbond bibliotheekpersoneel",
+        "memo": "VOORSCHOT",
+        "amount": 1200,
+        "date": "2025-10-03",
+        "status": "completed"
+      },
+      {
+        "id": "t-cover-2",
+        "direction": "out",
+        "counterparty": "Harlan Bindery",
+        "memo": "SLOTBETALING REPARATIE BOEKOMSLAG",
+        "amount": 750,
+        "date": "2025-09-27",
+        "status": "completed"
+      },
+      {
+        "id": "t-cover-1",
+        "direction": "out",
+        "counterparty": "Harlan Bindery",
+        "memo": "AANBETALING REPARATIE BOEKOMSLAG",
+        "amount": 450,
+        "date": "2025-09-20",
+        "status": "completed"
+      },
+      {
+        "id": "t-grocery",
+        "direction": "out",
+        "counterparty": "Fenwick Grocery",
+        "memo": "BOODSCHAPPEN",
+        "amount": 95,
+        "date": "2025-09-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-electric",
+        "direction": "out",
+        "counterparty": "Fenwick Electric",
+        "memo": "ELEKTRICITEITSREKENING",
+        "amount": 85,
+        "date": "2025-09-08",
+        "status": "completed"
+      },
+      {
+        "id": "t-salary-9",
+        "direction": "in",
+        "counterparty": "Fenwick County Library",
+        "memo": "SALARIS SEPTEMBER",
+        "amount": 3800,
+        "date": "2025-09-05",
+        "status": "completed"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Kluis zeldzame boeken gaat open",
+      "start": "2025-09-14T08:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2025-09-14T09:00",
+      "location": "Kluis voor zeldzame boeken"
+    },
+    {
+      "id": "e2",
+      "title": "Gerepareerd boek ophalen",
+      "start": "2025-09-20T10:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2025-09-20T11:00",
+      "location": "Uitleenbalie"
+    },
+    {
+      "id": "e3",
+      "title": "Bijeenkomst leesclub",
+      "start": "2025-09-25T15:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2025-09-25T16:30",
+      "location": "Leeszaal"
+    },
+    {
+      "id": "e4",
+      "title": "Kinderafdeling",
+      "start": "2025-10-02T14:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2025-10-02T16:00",
+      "location": "Kinderafdeling"
+    },
+    {
+      "id": "e5",
+      "title": "Boekomslag controleren",
+      "start": "2025-10-07T09:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2025-10-07T10:00",
+      "location": "Boekreparatietafel"
+    },
+    {
+      "id": "e6",
+      "title": "Dienst leeszaal",
+      "start": "2025-10-11T08:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2025-10-11T11:30",
+      "location": "Leeszaal"
+    },
+    {
+      "id": "e7",
+      "title": "Dienst uitleenbalie",
+      "start": "2025-10-14T08:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2025-10-14T11:30",
+      "location": "Uitleenbalie"
+    },
+    {
+      "id": "e8",
+      "title": "Schoolgroep verwelkomen",
+      "start": "2025-10-16T09:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2025-10-16T10:30",
+      "location": "Kinderafdeling"
+    },
+    {
+      "id": "e9",
+      "title": "Briefing",
+      "start": "2025-10-20T08:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2025-10-20T09:00",
+      "location": "Vergaderruimte"
+    },
+    {
+      "id": "e10",
+      "title": "Magazijn opruimen",
+      "start": "2025-10-24T08:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2025-10-24T11:00",
+      "location": "Boekenmagazijn"
+    },
+    {
+      "id": "e11",
+      "title": "Inventaris zeldzame boeken",
+      "start": "2026-05-10T08:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2026-05-10T11:00",
+      "location": "Kluis voor zeldzame boeken"
+    },
+    {
+      "id": "e12",
+      "title": "Afspraak met de inspecteurs",
+      "start": "2026-05-18T08:00",
+      "allDay": false,
+      "color": "#8A6D4B",
+      "end": "2026-05-18T09:00",
+      "location": "Vergaderruimte"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r6",
+      "kind": "voicemail",
+      "recordedAt": "2025-10-05T19:30",
+      "durationSec": 16,
+      "audioFile": "r6.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Ivy",
+          "text": "Mam, met Ivy."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Ivy",
+          "text": "Ik kom dit weekend thuis eten."
+        },
+        {
+          "t": 3.6,
+          "speaker": "Ivy",
+          "text": "Mam, maak je kippensoep met noedels?"
+        },
+        {
+          "t": 5.4,
+          "speaker": "Ivy",
+          "text": "Ik neem ook wat fruit mee."
+        },
+        {
+          "t": 6.7,
+          "speaker": "Ivy",
+          "text": "Vergeet je medicijnen niet op tijd in te nemen."
+        },
+        {
+          "t": 8.1,
+          "speaker": "Ivy",
+          "text": "Ik ben klaar met studeren, mam."
+        },
+        {
+          "t": 9.4,
+          "speaker": "Ivy",
+          "text": "Bel me terug, mam."
+        },
+        {
+          "t": 10.8,
+          "speaker": "Ivy",
+          "text": "Ik hou zoveel van je, mam."
+        },
+        {
+          "t": 12.2,
+          "speaker": "Ivy",
+          "text": "Ik kom dit weekend vroeg naar huis."
+        },
+        {
+          "t": 13.6,
+          "speaker": "Ivy",
+          "text": "Pas goed op je gezondheid, mam."
+        }
+      ],
+      "caller": "Ivy"
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "recordedAt": "2025-10-21T09:45",
+      "durationSec": 18,
+      "audioFile": "r4.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Walter Bishop",
+          "text": "Mevrouw Ellis, met Walter."
+        },
+        {
+          "t": 2.4,
+          "speaker": "Walter Bishop",
+          "text": "Ik heb het boek gisteren teruggebracht."
+        },
+        {
+          "t": 4.2,
+          "speaker": "Walter Bishop",
+          "text": "Wilt u het voor me nakijken?"
+        },
+        {
+          "t": 5.7,
+          "speaker": "Walter Bishop",
+          "text": "Ik heb het boek bij de inleverbalie achtergelaten."
+        },
+        {
+          "t": 7.4,
+          "speaker": "Walter Bishop",
+          "text": "De kaft van het boek is nog heel."
+        },
+        {
+          "t": 9.1,
+          "speaker": "Walter Bishop",
+          "text": "Heel erg bedankt."
+        },
+        {
+          "t": 10.5,
+          "speaker": "Walter Bishop",
+          "text": "Ik kom volgende week langs bij de bibliotheek."
+        },
+        {
+          "t": 12.1,
+          "speaker": "Walter Bishop",
+          "text": "Bel me alsjeblieft terug."
+        },
+        {
+          "t": 13.6,
+          "speaker": "Walter Bishop",
+          "text": "Ik lees graag geschiedenisboeken."
+        },
+        {
+          "t": 15.2,
+          "speaker": "Walter Bishop",
+          "text": "Het is zo stil in onze bibliotheek."
+        }
+      ],
+      "caller": "Walter Bishop"
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "recordedAt": "2025-10-24T17:05",
+      "durationSec": 16,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Priya Shah",
+          "text": "Mevrouw Ellis, met Priya."
+        },
+        {
+          "t": 2.3,
+          "speaker": "Priya Shah",
+          "text": "Ik ben vanochtend klaar met het inruimen van de boeken."
+        },
+        {
+          "t": 3.9,
+          "speaker": "Priya Shah",
+          "text": "De afdeling geschiedenis is helemaal opgeruimd."
+        },
+        {
+          "t": 5.4,
+          "speaker": "Priya Shah",
+          "text": "Morgen heb ik een training."
+        },
+        {
+          "t": 6.8,
+          "speaker": "Priya Shah",
+          "text": "Ik wil graag mijn middagdienst ruilen."
+        },
+        {
+          "t": 8.3,
+          "speaker": "Priya Shah",
+          "text": "Wilt u er even naar kijken?"
+        },
+        {
+          "t": 9.5,
+          "speaker": "Priya Shah",
+          "text": "Heel erg bedankt."
+        },
+        {
+          "t": 10.9,
+          "speaker": "Priya Shah",
+          "text": "Belt u me alstublieft terug."
+        },
+        {
+          "t": 12.1,
+          "speaker": "Priya Shah",
+          "text": "Ik leer heel veel in de bibliotheek."
+        },
+        {
+          "t": 13.9,
+          "speaker": "Priya Shah",
+          "text": "Morgen kom ik vroeg om u te helpen."
+        }
+      ],
+      "caller": "Priya Shah"
+    },
+    {
+      "id": "r1",
+      "kind": "memo",
+      "recordedAt": "2025-10-14T11:40",
+      "durationSec": 15,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.3,
+          "speaker": "Naomi",
+          "text": "De kluis met zeldzame boeken is vanochtend volgens schema geopend."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Naomi",
+          "text": "De Fen River Gazetteer is uitgeleend."
+        },
+        {
+          "t": 4.1,
+          "speaker": "Naomi",
+          "text": "De uitleenkaart zit in het boekvakje."
+        },
+        {
+          "t": 5.6,
+          "speaker": "Naomi",
+          "text": "De kaft heeft nog een kleine scheur."
+        },
+        {
+          "t": 7.4,
+          "speaker": "Naomi",
+          "text": "De leeszaal is open tot vijf uur 's middags."
+        },
+        {
+          "t": 9.1,
+          "speaker": "Naomi",
+          "text": "Vanmiddag dienst aan de uitleenbalie."
+        },
+        {
+          "t": 10.7,
+          "speaker": "Naomi",
+          "text": "Vergeet de kaartcatalogus niet af te sluiten."
+        },
+        {
+          "t": 12.2,
+          "speaker": "Naomi",
+          "text": "Houd de kaarten van negentienachtennegentig apart."
+        }
+      ],
+      "title": "Taken kluis zeldzame boeken"
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "recordedAt": "2025-10-28T16:42",
+      "durationSec": 15,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Frank Doyle",
+          "text": "Mevrouw Ellis, met Frank."
+        },
+        {
+          "t": 2.3,
+          "speaker": "Frank Doyle",
+          "text": "Ik heb de inleverbak om twintig voor vijf 's middags geopend."
+        },
+        {
+          "t": 4.8,
+          "speaker": "Frank Doyle",
+          "text": "Er zat één boek met een blauwe kaft in de bak."
+        },
+        {
+          "t": 6.5,
+          "speaker": "Frank Doyle",
+          "text": "Ik heb de bak bij de inleverbalie achtergelaten."
+        },
+        {
+          "t": 8.1,
+          "speaker": "Frank Doyle",
+          "text": "Het hek van de bibliotheek gaat zo dicht."
+        },
+        {
+          "t": 9.5,
+          "speaker": "Frank Doyle",
+          "text": "Ik heb de binnenplaats gecontroleerd."
+        },
+        {
+          "t": 11.0,
+          "speaker": "Frank Doyle",
+          "text": "Bel terug zodra je dit hoort."
+        },
+        {
+          "t": 12.6,
+          "speaker": "Frank Doyle",
+          "text": "Ik ga na mijn dienst naar huis."
+        }
+      ],
+      "caller": "Frank Doyle"
+    },
+    {
+      "id": "r5",
+      "kind": "voicemail",
+      "recordedAt": "2025-11-02T10:15",
+      "durationSec": 15,
+      "audioFile": "r5.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Carl Mercer",
+          "text": "Mevrouw Ellis, met Carl."
+        },
+        {
+          "t": 2.3,
+          "speaker": "Carl Mercer",
+          "text": "Julian heeft me een exemplaar van de Fen River Gazetteer aangeboden."
+        },
+        {
+          "t": 4.5,
+          "speaker": "Carl Mercer",
+          "text": "Julian wil het morgenavond bij het schoolhek overdragen."
+        },
+        {
+          "t": 6.4,
+          "speaker": "Carl Mercer",
+          "text": "Ik bel even om het na te gaan."
+        },
+        {
+          "t": 7.9,
+          "speaker": "Carl Mercer",
+          "text": "Ik koop tweedehands boeken op om door te verkopen."
+        },
+        {
+          "t": 9.5,
+          "speaker": "Carl Mercer",
+          "text": "De prijs die Julian vraagt, ligt onder de marktprijs."
+        },
+        {
+          "t": 11.4,
+          "speaker": "Carl Mercer",
+          "text": "Het leek me vreemd, dus ik bel u om het te vragen."
+        },
+        {
+          "t": 13.0,
+          "speaker": "Carl Mercer",
+          "text": "Belt u me alstublieft terug."
+        }
+      ],
+      "caller": "Carl Mercer",
+      "availableAfterQuestion": 10
+    }
+  ],
+  "files": {
+    "passcode": "1408",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "Uitleenregister oktober.pdf",
+        "type": "pdf",
+        "date": "2025-10-31",
+        "size": "92 KB",
+        "textBody": "UITLEENREGISTER — OKTOBER 2025\n12 okt  LC-104  BK-09  ingeleverd 20 okt\n14 okt  LC-318  BK-14  ingeleverd —\n16 okt  LC-267  BK-21  ingeleverd 22 okt\n18 okt  LC-402  BK-05  ingeleverd 25 okt",
+        "description": "Register met kaartcodes en boekcodes van oktober."
+      },
+      {
+        "id": "d2",
+        "name": "Inventarisrapport kluis zeldzame boeken.pdf",
+        "type": "pdf",
+        "date": "2026-05-10",
+        "size": "110 KB",
+        "textBody": "INVENTARISRAPPORT KLUIS ZELDZAME BOEKEN\nInventarisdatum: 10 mei 2026\nGetelde banden: 121\nBand BK-14 staat niet op de plank.\nGeïnventariseerd door: Naomi Ellis",
+        "description": "Inventarisrapport van de kluis met zeldzame boeken."
+      },
+      {
+        "id": "d3",
+        "name": "Uitleenregels.txt",
+        "type": "text",
+        "date": "2025-09-01",
+        "size": "10 KB",
+        "textBody": "UITLEENREGELS\nZeldzame boeken mogen maximaal 14 dagen worden geleend.\nVerlengingen worden op de uitleenkaart genoteerd.\nIngeleverde boeken gaan in de inleverbak.",
+        "description": "De uitleenregels van de bibliotheek."
+      },
+      {
+        "id": "d4",
+        "name": "Factuur kaftreparatie.pdf",
+        "type": "pdf",
+        "date": "2025-09-27",
+        "size": "88 KB",
+        "textBody": "FACTUUR REPARATIE BOEKKAFT\nBoek: Fen River Gazetteer\nAanbetaling: $450\nRestbedrag: $750\nHarlan Bindery",
+        "description": "Factuur voor de reparatie van de kaft van het zeldzame boek."
+      },
+      {
+        "id": "d5",
+        "name": "Openingstijden leeszaal.txt",
+        "type": "text",
+        "date": "2025-10-01",
+        "size": "8 KB",
+        "textBody": "OPENINGSTIJDEN LEESZAAL\nOchtend: 7:30 tot 11:30\nMiddag: 14:00 tot 17:00\nDe kinderzaal gaat 's middags open.",
+        "description": "De openingstijden van de leeszaal van de bibliotheek."
+      }
+    ]
+  },
+  "suspects": [
+    {
+      "id": "julian",
+      "name": "Julian Marsh",
+      "role": "Lener",
+      "color": "#5A7BC9",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "priya",
+      "name": "Priya Shah",
+      "role": "Stagiaire",
+      "color": "#C95A7B",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "walter",
+      "name": "Walter Bishop",
+      "role": "Boekenverzamelaar",
+      "color": "#7BC95A",
+      "symbol": "book.fill"
+    },
+    {
+      "id": "dana",
+      "name": "Dana Kowalski",
+      "role": "Medewerker die boeken terugzet",
+      "color": "#B45AC9",
+      "symbol": "person.fill"
+    }
+  ],
+  "culpritId": "julian",
+  "ending": {
+    "truth": [
+      "Volgens het uitleenregister leende kaart LC-318 op 14 oktober 2025 de Fen River Gazetteer, code BK-14, en op de uitleenkaart staat als inleverdatum 28 oktober 2025. Het boek is in het register nooit als ingeleverd genoteerd.",
+      "Op de middag van 28 oktober 2025 legde de camera bij de inleverbalie om 16:37 vast hoe iemand met een blauwe wollen sjaal met witte strepen een boek met een blauwe kaft in de bak deed; de bewaker opende de bak om 16:40. De foto van de inleverbak toont het boek met de blauwe kaft en een bronzen bladwijzerclip in de vorm van een blad, niet het zeldzame boek.",
+      "De foto die de bewaker stuurde, toont de klok in de trainingsruimte op 15:10, waarmee de stagiaire op de middag van de inleverdatum in de trainingsruimte was. Volgens het register leverde de kaart van de verzamelaar het boek in op 20 oktober, en de camera in de kinderzaal filmde om 16:30 de medewerker die boeken terugzet terwijl die verhalen voorlas aan de kinderen.",
+      "De voicemail van de opkoper van tweedehands boeken laat zien dat Julian de Fen River Gazetteer te koop aanbood en een overdracht bij het schoolhek regelde. Op het lezerspassenbord staat kaart LC-318 naast de naam Julian Marsh, wat overeenkomt met de uitleenregel van BK-14 in het register.",
+      "Na de kruiscontrole werd het zeldzame boek teruggehaald bij de opkoper van tweedehands boeken. De eerste conclusie over de stagiaire werd ingetrokken.",
+      "Zaak gesloten: de Fen River Gazetteer keert terug op de plank met zeldzame boeken en de naam van de stagiaire wordt uit het vermissingsrapport geschrapt. De handgeschreven uitleenkaarten uit 1998 liggen nog altijd in de bureaulade van de bibliothecaresse."
+    ],
+    "wrongVerdictNote": "Verkeerde persoon. Vergelijk het uitleenregister met het lezerspassenbord, en vergelijk de tijd op de klok in de foto van de bewaker met het tijdstip waarop de persoon in de video verschijnt."
+  }
+}

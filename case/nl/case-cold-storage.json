@@ -1,0 +1,2073 @@
+{
+  "id": "cold-storage",
+  "title": "Koelhuis aan het einde van het seizoen",
+  "language": "nl",
+  "voices": {
+    "Ben Ortiz": {
+      "gender": "male"
+    },
+    "Daniel Hale": {
+      "gender": "male"
+    },
+    "Frank Moretti": {
+      "gender": "male"
+    },
+    "Holly Nakamura": {
+      "gender": "female"
+    },
+    "Megan": {
+      "gender": "female"
+    },
+    "Mama": {
+      "gender": "female"
+    }
+  },
+  "narrator": {
+    "name": "Claire Whitmore",
+    "role": "Verzekeringsonderzoeker",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "title",
+      "text": "Zestien maanden later",
+      "subtitle": "Het dossier van de garnalenpartij uit Ruimte B wordt heropend"
+    },
+    {
+      "type": "document",
+      "title": "Bevindingen schadevaststelling",
+      "kind": "report",
+      "imageFile": "intro_findings.jpg",
+      "body": "CALDER MUTUAL INSURANCE – AFDELING VRACHTEXPERTISE\nBEVINDINGEN SCHADEVASTSTELLING\nDatum: 6 juni 2025\n\nVerzekerde partij: Northpoint Seafood Company.\nGoederen: partij diepvriesgarnalen opgeslagen in koelruimte B, verzonden op 13 november 2024.\n\nIncident: op 15 november 2024 weigerde de koper de partij in ontvangst te nemen. Het temperatuurlogboek van de avonddienst van 12 november 2024 vermeldt -18,2 °C om 23:00 uur.\n\nDienstdoende: de heer Hale, magazijnbeheerder, alleen dienstdoend tijdens de avonddienst van 12 november 2024.\n\nBevindingen: het magazijn is tijdens de avonddienst van 12 november 2024 opgewarmd doordat de dienstdoende de opslagtemperatuur niet heeft gehandhaafd. De schuld ligt bij de dienstdoende.\n\nBij het dossier gevoegde documenten: temperatuurlogboek avonddienst; afwijzingsbrief van de koper; back-up van de telefoon van de heer Hale (in beslag genomen op 2 december 2024, niet uitgelezen). Telefoon bij sluiting van het dossier teruggegeven aan de betrokkene.",
+      "stamp": "DOSSIER GESLOTEN"
+    },
+    {
+      "type": "text",
+      "text": "Die bevinding kostte de heer Hale zijn baan. Ik ben Claire Whitmore, onderzoeker bij Calder Mutual Insurance, en vanochtend kreeg ik de opdracht het dossier te heropenen."
+    },
+    {
+      "type": "text",
+      "text": "De bevindingen zeggen het duidelijk: de back-up van de telefoon van de heer Hale is nooit uitgelezen. Ik heb hem alleen vluchtig doorgekeken, en nu al klopt de foto van het temperatuurscherm van die avond niet met het logboek."
+    },
+    {
+      "type": "text",
+      "text": "De politie heropent deze zaak niet zonder nieuw bewijs. Ik heb de waarheid nodig, geen troost."
+    },
+    {
+      "type": "text",
+      "text": "Ik controleer de papieren dossiers op het magazijnkantoor. Haal jij de gegevens van de telefoon, één vraag tegelijk."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "In welke volgorde moet ik ze ophalen?",
+          "replies": [
+            "Volgens de tijdlijn van de avonddienst van 12 november 2024. Eén vraag, één feit, precies zoals het op de telefoon staat."
+          ]
+        },
+        {
+          "text": "Goed, stel maar één vraag tegelijk.",
+          "replies": [
+            "Ik vraag volgens de tijdlijn van de avonddienst van 12 november 2024. Eén vraag, één feit, precies zoals het op de telefoon staat."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "De laarzen van de heer Hale hadden een gescheurde neus, opgelapt met een tiewrap. Hij droeg diezelfde laarzen die avond de hele dienst."
+    },
+    {
+      "type": "text",
+      "text": "De eerste taak is klein: open de app Foto's en bekijk de foto van het temperatuurscherm van de avond van 12 november 2024."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "De telefoon staat open op de app Foto's. De foto van het temperatuurscherm van de avond van 12 november 2024 is de meest recente foto op de telefoon.",
+      "prompt": "Wat toont het temperatuurscherm op die foto?",
+      "accepted": [
+        "-22,5",
+        "-22.5",
+        "-22,5°C",
+        "-22,5 graden",
+        "min 22,5",
+        "min 22,5 graden",
+        "22,5 graden onder nul",
+        "min tweeëntwintig komma vijf",
+        "-22.5°C",
+        "-22.5 C",
+        "-22.5 degrees",
+        "-22.5 degrees C",
+        "-22.5 celsius",
+        "-22.5 degrees celsius",
+        "minus 22.5",
+        "minus 22.5 degrees",
+        "22.5 below zero",
+        "22.5 degrees below zero",
+        "minus 22 point 5",
+        "minus twenty-two point five"
+      ],
+      "nearMisses": [
+        {
+          "answer": "-18.2",
+          "reply": "Dat getal staat niet op het scherm op de foto. Kijk naar het grote getal midden op het scherm."
+        },
+        {
+          "answer": "-22.4",
+          "reply": "Bijna. Lees het cijfer achter de komma op het scherm nog eens."
+        }
+      ],
+      "correctReply": "Klopt, het scherm op de foto toont -22,5 graden. Dit getal zegt niet wie de magazijngegevens heeft aangepast.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Kijk in de app Foto's, bij de foto van het temperatuurscherm van de avond van 12 november 2024.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de foto van het temperatuurscherm en zoom in op het midden van het beeld.",
+          "appId": "photos",
+          "itemId": "p01"
+        },
+        {
+          "level": 3,
+          "text": "Het grote getal midden op het scherm heeft een 5 achter de komma.",
+          "appId": "photos",
+          "itemId": "p01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "De temperatuur op het scherm hebben we. De notitie van de heer Hale noemt een partij in Ruimte B.",
+      "prompt": "Met welke code is de partij in Ruimte B gelabeld?",
+      "accepted": [
+        "TS-2409",
+        "TS2409",
+        "ts 2409",
+        "code TS-2409",
+        "partij TS-2409",
+        "lot TS-2409"
+      ],
+      "nearMisses": [
+        {
+          "answer": "TS-2403",
+          "reply": "Dat is de partij in Ruimte A. Zoek de partij in Ruimte B."
+        }
+      ],
+      "correctReply": "Klopt, de partij in Ruimte B is gelabeld met TS-2409. Deze code zegt niet hoeveel dozen er nog over zijn.",
+      "unlocks": {
+        "apps": [
+          "calendar"
+        ],
+        "items": [
+          {
+            "id": "photos.p03",
+            "label": "Foto palletlabel"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lees de notities over het tellen van dozen.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "Open de notitie over de dozentelling van 12 november.",
+          "appId": "notes",
+          "itemId": "n2"
+        },
+        {
+          "level": 3,
+          "text": "De code begint met TS en staat op de regel van Ruimte B.",
+          "appId": "notes",
+          "itemId": "n2"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "mediaOnly": true,
+      "context": "De agenda toont een verzending van de partij naar de koper op 13 november. Er is net een foto van een palletlabel verschenen in de app Foto's.",
+      "prompt": "Welke partijcode staat op het label van de voorste pallet op de foto?",
+      "accepted": [
+        "TS-2311",
+        "TS2311",
+        "ts 2311",
+        "code TS-2311",
+        "partij TS-2311",
+        "lot TS-2311"
+      ],
+      "nearMisses": [
+        {
+          "answer": "TS-2409",
+          "reply": "Dat is het label op de achterste pallet. Lees het label van de voorste pallet."
+        }
+      ],
+      "correctReply": "Klopt, op het label van de voorste pallet staat TS-2311. Deze code zegt niet wie het label heeft opgeplakt.",
+      "unlocks": {
+        "apps": [
+          "bank"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Kijk in de app Foto's, bij de foto van twee pallets in het magazijn.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de foto van het palletlabel en zoom in op de voorste pallet.",
+          "appId": "photos",
+          "itemId": "p03"
+        },
+        {
+          "level": 3,
+          "text": "De code op het voorste label begint met TS-23.",
+          "appId": "photos",
+          "itemId": "p03"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "De partijcode op het voorste palletlabel hebben we. Het bankafschrift toont het salaris en de nachtdiensttoeslag van de heer Hale voor november.",
+      "prompt": "Hoeveel zijn het salaris en de nachtdiensttoeslag van november samen?",
+      "accepted": [
+        "3800",
+        "3.800",
+        "$3.800",
+        "$3800",
+        "3800 dollar",
+        "3,8k",
+        "drieduizend achthonderd",
+        "achtendertighonderd",
+        "3,800",
+        "$3,800",
+        "3.8k",
+        "3800 dollars",
+        "3800 usd",
+        "thirty-eight hundred",
+        "three thousand eight hundred"
+      ],
+      "nearMisses": [
+        {
+          "answer": "3200",
+          "reply": "Dat is het salaris. Tel de nachtdiensttoeslag erbij op."
+        },
+        {
+          "answer": "600",
+          "reply": "Dat is de nachtdiensttoeslag. Tel het salaris erbij op."
+        }
+      ],
+      "correctReply": "Klopt, salaris en toeslag zijn samen $3.800. Dit bedrag zegt niet wie het label opnieuw heeft opgeplakt.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Kijk op het bankafschrift en zoek naar stortingen van het bedrijf.",
+          "appId": "bank"
+        },
+        {
+          "level": 2,
+          "text": "De nachtdiensttoeslag staat bij de transactie van 6 november.",
+          "appId": "bank",
+          "itemId": "t-allowance"
+        },
+        {
+          "level": 3,
+          "text": "Tel $3.200 en $600 bij elkaar op.",
+          "appId": "bank",
+          "itemId": "t-allowance"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "Salaris en toeslag zijn opgeteld. In Dictafoon staat een voicemail van de heer Moretti van de avond van 12 november.",
+      "prompt": "Hoe laat ging volgens de heer Moretti het deuralarm van het magazijn af?",
+      "accepted": [
+        "21:40",
+        "2140",
+        "21.40",
+        "21:40 uur",
+        "9:40",
+        "9.40",
+        "twintig voor tien",
+        "tien voor half tien",
+        "9:40 pm",
+        "940 pm",
+        "940",
+        "9:40pm",
+        "9.40 pm",
+        "nine forty",
+        "nine forty pm",
+        "nine forty in the evening",
+        "9:40 in the evening",
+        "twenty to ten",
+        "twenty to ten pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "21:46",
+          "reply": "Dat is het tijdstip waarop de voicemail is opgenomen. Luister naar het tijdstip waarop het alarm volgens de heer Moretti afging."
+        }
+      ],
+      "correctReply": "Klopt, volgens de heer Moretti ging het deuralarm van het magazijn om 21:40 uur af. Dit tijdstip zegt niet wie er in het magazijn was.",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Luister naar de voicemails in Dictafoon.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Open de voicemail van de heer Moretti van de avond van 12 november.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "Het tijdstip van het alarm wordt in de tweede zin van de voicemail genoemd.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "Het tijdstip van het deuralarm hebben we. De e-mail van de leverancier vermeldt het aantal geleverde dozen van partij TS-2409, en de notitie van de heer Hale het aantal getelde dozen in Ruimte B.",
+      "prompt": "Hoeveel dozen ontbreken er in Ruimte B?",
+      "accepted": [
+        "54",
+        "54 dozen",
+        "vierenvijftig",
+        "vierenvijftig dozen",
+        "54 cartons",
+        "fifty-four",
+        "fifty-four cartons"
+      ],
+      "nearMisses": [
+        {
+          "answer": "1186",
+          "reply": "Dat is het getelde aantal. Trek het af van het geleverde aantal."
+        },
+        {
+          "answer": "1240",
+          "reply": "Dat is het geleverde aantal. Trek het getelde aantal ervan af."
+        }
+      ],
+      "correctReply": "Klopt, in Ruimte B ontbreken 54 dozen. Dit tekort zegt niet wie de dozen heeft meegenomen.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lees de e-mail van de leverancier en de notitie over de dozentelling.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "De e-mail van de leverancier vermeldt het geleverde aantal dozen. De notitie over de dozentelling vermeldt het getelde aantal.",
+          "appId": "mail",
+          "itemId": "m1"
+        },
+        {
+          "level": 3,
+          "text": "Trek 1186 af van 1240.",
+          "appId": "mail",
+          "itemId": "m1"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "Het aantal ontbrekende dozen hebben we. De app Bestanden is open, en de toegangscode bestaat uit twee stukjes die al op de telefoon staan.",
+      "prompt": "Welke apparaatcode staat in het temperatuurlogboek?",
+      "accepted": [
+        "NL-07",
+        "NL07",
+        "nl 07",
+        "apparaat NL-07",
+        "device NL-07"
+      ],
+      "nearMisses": [
+        {
+          "answer": "NL-09",
+          "reply": "Dat is het reserveapparaat. Zoek het apparaat dat de metingen in het logboek heeft vastgelegd."
+        }
+      ],
+      "correctReply": "Klopt, het temperatuurlogboek vermeldt apparaatcode NL-07. Deze code zegt niet van wie het apparaat is.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p12",
+            "label": "Foto inspectietabel"
+          },
+          {
+            "id": "mail.m4",
+            "label": "E-mail presentielijst training"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Open de app Bestanden. De toegangscode bestaat uit het huisnummer in het bericht van de vrouw van de heer Hale en de herdenkingsdag in de Agenda.",
+          "appId": "files"
+        },
+        {
+          "level": 2,
+          "text": "Open het temperatuurlogboek van Ruimte B in de app Bestanden.",
+          "appId": "files",
+          "itemId": "d1"
+        },
+        {
+          "level": 3,
+          "text": "De apparaatcode staat op de eerste regel van het logboek en begint met NL-0.",
+          "appId": "files",
+          "itemId": "d1"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "De apparaatcode die de temperatuur registreerde is gevonden. De foto van de inspectietafel staat nu in de app Foto's.",
+      "prompt": "Welk voorwerp ligt direct rechts naast de labelprinter op de foto?",
+      "accepted": [
+        "stempel",
+        "rode stempel",
+        "inspectiestempel",
+        "een stempel",
+        "keurstempel",
+        "a stamp",
+        "stamp",
+        "a red stamp",
+        "red stamp",
+        "an inspection stamp"
+      ],
+      "nearMisses": [
+        {
+          "answer": "labelrol",
+          "reply": "De labelrol ligt verder naar rechts. Kijk naar het voorwerp direct rechts naast de labelprinter."
+        },
+        {
+          "answer": "notitieboek",
+          "reply": "Het notitieboek ligt onderaan de foto. Kijk naar het voorwerp direct rechts naast de labelprinter."
+        },
+        {
+          "answer": "pen",
+          "reply": "De pen ligt onderaan de foto. Kijk naar het voorwerp direct rechts naast de labelprinter."
+        }
+      ],
+      "correctReply": "Klopt, het voorwerp direct rechts naast de labelprinter is een stempel. Dit voorwerp zegt niet wie het heeft gebruikt.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-kyle",
+            "label": "Berichten van de planner"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Kijk in de app Foto's, bij de foto van de inspectietafel.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de foto van de inspectietafel en zoek de labelprinter.",
+          "appId": "photos",
+          "itemId": "p12"
+        },
+        {
+          "level": 3,
+          "text": "Het voorwerp dat je zoekt heeft een houten handvat en ligt direct naast de labelprinter.",
+          "appId": "photos",
+          "itemId": "p12"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "mediaOnly": true,
+      "context": "Het voorwerp naast de labelprinter is gevonden. Het gesprek met de planner is verschenen, met één bijgevoegde foto.",
+      "prompt": "Hoe laat geeft de klok aan op de foto die de planner stuurde?",
+      "accepted": [
+        "22:45",
+        "2245",
+        "22.45",
+        "10:45",
+        "10:45 's avonds",
+        "kwart voor elf",
+        "kwart voor elf 's avonds",
+        "10:45 pm",
+        "1045 pm",
+        "1045",
+        "10:45pm",
+        "10.45 pm",
+        "quarter to eleven",
+        "a quarter to eleven",
+        "quarter to eleven pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "22:47",
+          "reply": "Dat is het tijdstip waarop het bericht is verstuurd. Kijk naar de klok op de foto."
+        },
+        {
+          "answer": "21:40",
+          "reply": "Dat is het tijdstip van het deuralarm van het magazijn. Kijk naar de klok op de foto die de planner stuurde."
+        }
+      ],
+      "correctReply": "Klopt, de klok op de foto van de planner geeft 22:45 aan. Dit tijdstip zegt niet wie er in het magazijn was.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Camerabeelden magazijn"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lees het gesprek met de planner in Berichten.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Open de bijgevoegde foto in het gesprek met de planner.",
+          "appId": "messages",
+          "itemId": "c-kyle"
+        },
+        {
+          "level": 3,
+          "text": "De grote wijzer staat precies op de 9, de kleine wijzer staat bijna op de 11.",
+          "appId": "messages",
+          "itemId": "c-kyle"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "mediaOnly": true,
+      "context": "De tijd op de klok in de foto van de planner is gevonden. De camerabeelden van het magazijn staan nu in de app Foto's.",
+      "prompt": "Wat is de tijdcode op het moment dat de eerste persoon in beeld verschijnt?",
+      "accepted": [
+        "22:51",
+        "2251",
+        "22.51",
+        "22:51:02",
+        "10:51",
+        "10:51 's avonds",
+        "negen voor elf",
+        "10:51 pm",
+        "1051 pm",
+        "1051",
+        "10:51pm",
+        "10:51:02",
+        "10:51:02 pm",
+        "ten fifty-one",
+        "ten fifty one pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "22:50",
+          "reply": "Dat is de minuut waarop de opname begint. Blijf kijken tot er iemand in beeld stapt."
+        },
+        {
+          "answer": "22:45",
+          "reply": "Dat is de tijd op de klok van het tolstation. Kijk naar de tijdcode in de video."
+        }
+      ],
+      "correctReply": "Klopt, de eerste persoon verschijnt op tijdcode 22:51. Dit tijdstip zegt niet wie die persoon is.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "voiceMemos.r5",
+            "label": "Nieuw voicemailbericht"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Bekijk de camerabeelden van het magazijn in de app Foto's.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de camerabeelden van het magazijn en kijk de clip tot het einde.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "De persoon verschijnt in de vijfde seconde van de clip.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "context": "Het tijdstip waarop de persoon in beeld verschijnt is gevonden. Er staat nu een nieuw voicemailbericht in Dictafoon.",
+      "prompt": "In het nieuwe voicemailbericht wordt een ontmoetingsplek voor een levering genoemd. Waar is dat?",
+      "accepted": [
+        "vismarkt",
+        "bij de vismarkt",
+        "op de vismarkt",
+        "vismarkt pier 9",
+        "pier 9 vismarkt",
+        "pier 9",
+        "pier negen",
+        "fish market",
+        "the fish market",
+        "at the fish market",
+        "pier 9 fish market",
+        "the pier 9 fish market",
+        "pier nine",
+        "pier nine fish market"
+      ],
+      "nearMisses": [
+        {
+          "answer": "koelhuis",
+          "reply": "Het koelhuis is een andere plek. Luister nog eens naar de ontmoetingsplek voor de levering in het voicemailbericht."
+        }
+      ],
+      "correctReply": "Klopt, in het voicemailbericht wordt de vismarkt op Pier 9 genoemd als ontmoetingsplek voor de levering. Deze plek zegt niet van wie apparaat NL-07 is.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p15",
+            "label": "Foto van het toewijzingsbord"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Luister naar het nieuwe voicemailbericht in Dictafoon.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Open het voicemailbericht van Ben Ortiz.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        },
+        {
+          "level": 3,
+          "text": "De ontmoetingsplek voor de levering wordt genoemd in de derde zin van het voicemailbericht.",
+          "appId": "voiceMemos",
+          "itemId": "r5"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "context": "De ontmoetingsplek voor de levering is gevonden. De foto van het toewijzingsbord staat nu in de app Foto's.",
+      "prompt": "Naast wiens naam staat apparaat NL-07 op het toewijzingsbord?",
+      "accepted": [
+        "Gwen",
+        "Gwen Mercer",
+        "Mercer",
+        "mevrouw Mercer",
+        "mevr. Mercer",
+        "Ms Mercer",
+        "Ms. Mercer",
+        "Miss Mercer"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Holly Nakamura",
+          "reply": "Dat is de regel van apparaat NL-05. Zoek de regel van apparaat NL-07."
+        },
+        {
+          "answer": "Daniel Hale",
+          "reply": "Dat is de regel van apparaat NL-03. Zoek de regel van apparaat NL-07."
+        }
+      ],
+      "correctReply": "Klopt, op het toewijzingsbord staat apparaat NL-07 naast de naam Gwen. Met deze naam is de reeks feiten op de telefoon rond.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Kijk in de app Foto's, bij de foto van het toewijzingsbord voor apparaten.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de foto van het toewijzingsbord en zoek de regel van apparaat NL-07.",
+          "appId": "photos",
+          "itemId": "p15"
+        },
+        {
+          "level": 3,
+          "text": "De regel van apparaat NL-07 staat in de derde rij van het bord.",
+          "appId": "photos",
+          "itemId": "p15"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Niet juist. Bekijk de feiten op de telefoon nog eens.",
+    "Dat klopt niet. Lees het item dat je net hebt geopend nog eens.",
+    "Niet juist. Het feit dat je zoekt staat nog op de telefoon.",
+    "Dat klopt niet. Controleer de tijden en nummers op de telefoon nog eens."
+  ],
+  "finalePrompt": "Er staan genoeg feiten op de telefoon. Wie heeft volgens die feiten de partij opnieuw gelabeld?",
+  "phone": {
+    "ownerName": "Daniel Hale",
+    "clock": "09:05",
+    "today": "2026-03-16",
+    "wallpaperColor": "#2E4A63",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#4A6B8A",
+        "symbol": "snowflake",
+        "caption": "Koelcel B",
+        "imageFile": "p02.jpg"
+      },
+      "calendar": {
+        "year": 2024,
+        "month": 11,
+        "markedDays": [
+          9,
+          12,
+          13
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Berichten",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "Nog geen berichten",
+        "placeholderCaption": "Berichten van Daniel",
+        "badgeCount": 2
+      },
+      {
+        "id": "photos",
+        "name": "Foto's",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "Nog geen foto's",
+        "placeholderCaption": "Foto's op de telefoon",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notities",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nog geen notities",
+        "placeholderCaption": "Notities van Daniel",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Dictafoon",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nog geen opnames",
+        "placeholderCaption": "Opnames en voicemailberichten",
+        "badgeCount": 0
+      },
+      {
+        "id": "bank",
+        "name": "Bank",
+        "symbol": "building.columns.fill",
+        "color": "#007AFF",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nog geen transacties",
+        "placeholderCaption": "Afschrift van Daniel",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "Mail",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nog geen e-mails",
+        "placeholderCaption": "E-mail van Daniel",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "Agenda",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nog geen afspraken",
+        "placeholderCaption": "Agenda van Daniel",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "Bestanden",
+        "symbol": "folder.fill",
+        "color": "#8E8E93",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nog geen bestanden",
+        "placeholderCaption": "Met toegangscode beveiligde bestanden",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-megan",
+      "name": "Megan (vrouw)",
+      "color": "#C97B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2024-11-06T07:12",
+          "text": "Schat, mama woont op Wharf Lane nummer 45. Laten we dit weekend bij haar langsgaan."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-06T07:20",
+          "text": "Ja. Ik heb deze hele week avonddienst."
+        },
+        {
+          "from": "them",
+          "time": "2024-11-12T18:02",
+          "text": "Papa heeft nog 10 pillen over. Denk eraan nieuwe te kopen."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-12T18:09",
+          "text": "Ja, ik koop ze morgen. Papa neemt er 2 per dag."
+        }
+      ]
+    },
+    {
+      "id": "c-mom",
+      "name": "Mama",
+      "color": "#A65AC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2024-11-09T08:00",
+          "text": "Daniel, vandaag is de herdenkingsdag van opa. Kun je vroeg thuiskomen?"
+        },
+        {
+          "from": "me",
+          "time": "2024-11-09T08:10",
+          "text": "Ik ben voor mijn dienst thuis, mam, maak je geen zorgen."
+        }
+      ]
+    },
+    {
+      "id": "c-gwen",
+      "name": "Gwen Mercer",
+      "color": "#5AC98A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2024-11-11T09:15",
+          "text": "Daniel, morgen controleer ik om 21:00 de temperatuur van cel B."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-11T09:22",
+          "text": "Oké. Ik leg het temperatuurlogboek op het bureau."
+        },
+        {
+          "from": "them",
+          "time": "2024-11-12T19:00",
+          "text": "Vanavond controleer ik iets eerder. Jij werkt gewoon door zoals altijd."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-12T19:06",
+          "text": "Oké. Wil je het in het logboek zetten als je klaar bent?"
+        }
+      ]
+    },
+    {
+      "id": "c-curtis",
+      "name": "Curtis",
+      "color": "#C95A5A",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2024-11-11T20:14",
+          "text": "Daniel, morgen rijd ik de avondrit. Wil je de pallets alvast vroeg stapelen?"
+        },
+        {
+          "from": "me",
+          "time": "2024-11-11T20:20",
+          "text": "Als ik vroeg stapel, staat de magazijndeur lang open. Kom gewoon op tijd zoals afgesproken."
+        },
+        {
+          "from": "them",
+          "time": "2024-11-11T20:25",
+          "text": "Ik rijd lange afstanden, als ik wat laat ben sta ik vast bij de havenpoort."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-11T20:31",
+          "text": "Ik stapel alvast een deel. De rest stapel ik als je er bent."
+        }
+      ]
+    },
+    {
+      "id": "c-frank",
+      "name": "Frank Moretti",
+      "color": "#5A7BC9",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2024-11-12T17:40",
+          "text": "Daniel, vanavond ga ik naar een training. Je draait de avonddienst alleen."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-12T17:47",
+          "text": "Ja, meneer. Ik registreer de temperatuur volledig."
+        },
+        {
+          "from": "them",
+          "time": "2024-11-13T07:15",
+          "text": "Vanochtend meldde een klant een probleem met de partij. Laat de registraties zoals ze zijn."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-13T07:22",
+          "text": "Ja. Ik laat alles in het magazijn onaangeroerd."
+        }
+      ]
+    },
+    {
+      "id": "c-holly",
+      "name": "Holly Nakamura",
+      "color": "#C9B45A",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2024-11-12T16:30",
+          "text": "Daniel, ik heb de papieren voor de partij uit cel B afgerond."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-12T16:38",
+          "text": "Oké. Wil je de partijcode nog even voor me controleren?"
+        },
+        {
+          "from": "them",
+          "time": "2024-11-12T16:44",
+          "text": "Ik heb het gecheckt. De partijcode komt overeen met de bon."
+        }
+      ]
+    },
+    {
+      "id": "c-group",
+      "name": "Northpoint Koelhuis",
+      "color": "#5AC9B4",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2024-11-12T17:35",
+          "text": "Frank: Holly is om 17:30 naar huis gegaan. Daniel heeft vanavond avonddienst."
+        },
+        {
+          "from": "them",
+          "time": "2024-11-12T20:05",
+          "text": "Curtis: Ik sta pallets te stapelen op het magazijnterrein."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-12T20:12",
+          "text": "Oké. Als je klaar bent, doe je dan de magazijndeur voor me dicht?"
+        },
+        {
+          "from": "them",
+          "time": "2024-11-12T20:40",
+          "text": "Curtis: Klaar met stapelen, ik vertrek voor de avondrit."
+        }
+      ]
+    },
+    {
+      "id": "c-kyle",
+      "name": "Kyle (planner)",
+      "color": "#8A5AC9",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2024-11-11T15:40",
+          "text": "Daniel, de vrachtwagen van Curtis rijdt morgen de avondrit."
+        },
+        {
+          "from": "me",
+          "time": "2024-11-11T15:47",
+          "text": "Oké. Ik zeg tegen Curtis dat hij op tijd moet komen, zoals afgesproken."
+        },
+        {
+          "from": "them",
+          "time": "2024-11-12T22:47",
+          "text": "De vrachtwagen van Curtis is langs het tolstation gereden, ik heb een foto gemaakt en hierheen gestuurd. Het station ligt 40 minuten rijden van het magazijn.",
+          "imageFile": "chat01.jpg"
+        }
+      ],
+      "availableAfterQuestion": 8
+    }
+  ],
+  "photos": [
+    {
+      "id": "p15",
+      "fileName": "IMG_5101.HEIC",
+      "imageFile": "p15.jpg",
+      "takenAt": "2024-11-04T09:00",
+      "location": "Magazijnkantoor",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Bord in het kantoor",
+      "description": "Het toewijzingsbord voor apparaten heeft vier regels: Daniel Hale NL-03, Holly Nakamura NL-05, Gwen Mercer NL-07, Frank Moretti NL-09.",
+      "availableAfterQuestion": 11
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_5110.HEIC",
+      "imageFile": "p10.jpg",
+      "takenAt": "2024-11-08T08:25",
+      "location": "Magazijnkantoor",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Leveringspapieren",
+      "description": "De leveringsbon is gedateerd 8 november 2024, geleverd door Gus Ferrell, ontvangen door Daniel Hale, goederen volledig ontvangen."
+    },
+    {
+      "id": "p17",
+      "fileName": "IMG_5118.HEIC",
+      "imageFile": "p17.jpg",
+      "takenAt": "2024-11-09T06:40",
+      "location": "Haven",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Haven in de ochtend",
+      "description": "Vissersboten aangemeerd langs de kades bij zonsopgang, een stille haven."
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_5125.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2024-11-09T19:10",
+      "location": "Huis van Daniel",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Avondeten",
+      "description": "Een gezinsdiner op een houten tafel: gebraden kip, aardappelpuree, sperziebonen, een salade en een mandje broodjes."
+    },
+    {
+      "id": "p18",
+      "fileName": "IMG_5132.HEIC",
+      "imageFile": "p18.jpg",
+      "takenAt": "2024-11-10T08:00",
+      "location": "Magazijnkantoor",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Dienstlogboek",
+      "description": "Het dienstlogboek vermeldt de avonddienst van 18:00 tot 06:00, elk uur de magazijndeur controleren, de temperatuur in het logboek noteren en de dienstoverdracht om 06:00."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_5140.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2024-11-10T10:15",
+      "location": "Koelhuis",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Dozen in het magazijn",
+      "description": "Witte dozen in rijen gestapeld in het koelhuis."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_5148.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2024-11-10T17:20",
+      "location": "Magazijnterrein",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Laarzen op het magazijnterrein",
+      "description": "Gescheurde groene werklaarzen, gerepareerd met een wit tiewrap."
+    },
+    {
+      "id": "p16",
+      "fileName": "IMG_5155.HEIC",
+      "imageFile": "p16.jpg",
+      "takenAt": "2024-11-11T12:00",
+      "location": "Magazijnterrein",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Kat op het magazijnterrein",
+      "description": "Een kat die naast dozen ligt op het magazijnterrein."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_5163.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2024-11-11T14:30",
+      "location": "Magazijnterrein",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Heftruck op het magazijnterrein",
+      "description": "Een oranje heftruck die een doos optilt op het magazijnterrein."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_5170.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2024-11-11T16:00",
+      "location": "Koelcel B",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Pallets in het koelhuis",
+      "description": "Drie pallets met dozen gestapeld in koelcel B."
+    },
+    {
+      "id": "p13",
+      "fileName": "IMG_5177.HEIC",
+      "imageFile": "p13.jpg",
+      "takenAt": "2024-11-11T18:20",
+      "location": "Koelhuis",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Garnalen in het koelhuis",
+      "description": "Close-up van roze-oranje diepvriesgarnalen."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_5184.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2024-11-12T09:10",
+      "location": "Koelcel B",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Verdamper in het magazijn",
+      "description": "De verdamper in het magazijn met rijp aan de onderkant."
+    },
+    {
+      "id": "p11",
+      "fileName": "IMG_5191.HEIC",
+      "imageFile": "p11.jpg",
+      "takenAt": "2024-11-12T13:30",
+      "location": "Koelcel B",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Koelhuisdeur",
+      "description": "Een lichtgrijze koelhuisdeur, stevig gesloten."
+    },
+    {
+      "id": "p14",
+      "fileName": "IMG_5198.HEIC",
+      "imageFile": "p14.jpg",
+      "takenAt": "2024-11-12T15:45",
+      "location": "Koelhuis",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Palletwagen",
+      "description": "Een rode handpalletwagen die een pallet met dozen optilt."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_5205.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2024-11-12T17:50",
+      "location": "Koelcel B",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Pallet in het magazijn",
+      "description": "Twee pallets met dozen in het koelhuis. Op het etiket van de voorste pallet staat TS-2311, op het etiket van de achterste pallet staat TS-2409.",
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "p12",
+      "fileName": "IMG_5212.HEIC",
+      "imageFile": "p12.jpg",
+      "takenAt": "2024-11-12T18:20",
+      "location": "Inspectietafel",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Werkbureau",
+      "description": "Op de inspectietafel staan een etiketprinter, een handstempel met houten handvat direct rechts naast de etiketprinter, een etiketrol, een notitieboekje en een pen.",
+      "availableAfterQuestion": 7
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_5219.HEIC",
+      "imageFile": "p09.jpg",
+      "takenAt": "2024-11-12T20:30",
+      "location": "Magazijnterrein",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Koelhuis 's avonds",
+      "description": "Avond bij het laadperron van het koelhuis: een rode palletwagen en gestapelde dozen, met de magazijnverlichting aan op de achtergrond."
+    },
+    {
+      "id": "p01",
+      "fileName": "IMG_5226.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2024-11-12T22:47",
+      "location": "Koelcel B",
+      "color": "#4A6B8A",
+      "symbol": "snowflake",
+      "caption": "Scherm in het koelhuis",
+      "description": "Het temperatuurscherm van koelcel B toont -22.5 °C, met een rij dozen eronder."
+    }
+  ],
+  "videos": [
+    {
+      "id": "v02",
+      "fileName": "VID_2010.MOV",
+      "videoFile": "v02.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2024-11-11T15:00",
+      "durationSec": 8,
+      "location": "Magazijnterrein",
+      "caption": "Camera magazijnterrein",
+      "description": "De camera op het magazijnterrein legt overdag vast hoe iemand dozen in een vrachtwagen laadt, tijdstempel 11 november 2024 15:00."
+    },
+    {
+      "id": "v01",
+      "fileName": "VID_2022.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2024-11-12T22:50",
+      "durationSec": 8,
+      "location": "Koelcel B",
+      "caption": "Koelhuiscamera",
+      "description": "Koelhuiscamera 's nachts. Het eerste beeld toont alleen de magazijndeur en pallets met dozen. Op tijdstempel 22:51:02 stapt iemand met een witte pet en een geel shirt met horizontale strepen naar buiten, met een etiketrol in de hand.",
+      "availableAfterQuestion": 9
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Niet vergeten",
+      "modifiedAt": "2024-11-03T08:00",
+      "body": "Toegangscode Bestanden-app: huisnummer van Mama, dan de herdenkingsdag van opa.\nElk uur de magazijndeur controleren.\nBij dienstoverdracht de temperatuur in het logboek noteren."
+    },
+    {
+      "id": "n2",
+      "title": "Dozentelling 12 november",
+      "modifiedAt": "2024-11-12T21:58",
+      "body": "Cel B: partij TS-2409 geteld: 1186 dozen.\nCel A: partij TS-2403 geteld: 940 dozen.\nTelling klaar om 21:58."
+    },
+    {
+      "id": "n3",
+      "title": "Ontdooischema",
+      "modifiedAt": "2024-11-05T09:00",
+      "body": "De verdamper ontdooit elke avond om 21:40.\nTijdens het ontdooien gaat het alarm van de magazijndeur af.\nNa het ontdooien noteren in het dienstlogboek."
+    },
+    {
+      "id": "n4",
+      "title": "Laarzen",
+      "modifiedAt": "2024-11-10T17:30",
+      "body": "Laarzen gescheurd bij de neus.\nGerepareerd met een tiewrap, het moet maar tot het eind van dit seizoen.\nNieuwe laarzen kopen als ik betaald krijg."
+    },
+    {
+      "id": "n5",
+      "title": "Medicijnen van papa",
+      "modifiedAt": "2024-11-03T09:00",
+      "body": "Op 3 november een doosje met 28 pillen gekocht.\nPapa neemt 2 pillen per dag, vanaf 4 november.\nGenoeg tot 17 november."
+    },
+    {
+      "id": "n6",
+      "title": "Voorbereiding zending",
+      "modifiedAt": "2024-11-12T17:00",
+      "body": "De koelwagen van het bedrijf wordt gebruikt om de partij uit cel B te verzenden.\nVoor het laden de verzegeling van de dozen controleren.\nReservetiewraps meenemen."
+    },
+    {
+      "id": "n7",
+      "title": "Werkrooster",
+      "modifiedAt": "2024-11-06T08:00",
+      "body": "Daniel: avonddienst in cel B.\nCurtis: per rit de koelwagen rijden.\nHolly: verzendpapieren voorbereiden."
+    },
+    {
+      "id": "n8",
+      "title": "Klusjes",
+      "modifiedAt": "2024-11-07T20:00",
+      "body": "Bijles van het kind zaterdagmiddag.\nMeer boodschappen halen voor Mama.\nHet afdakje van de veranda voor het huis repareren."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Gus Ferrell",
+      "address": "gus@ferrellseafood.example",
+      "to": "Daniel Hale",
+      "subject": "Leveringsbon voor partij TS-2409",
+      "time": "2024-11-08T08:40",
+      "unread": false,
+      "body": "Beste Daniel,\nVanochtend heb ik 1240 dozen van partij TS-2409 geleverd.\nTotaal $62,000, het bedrijf heeft betaald.\nGus Ferrell. Tel. (555) 013-8421.",
+      "attachments": [
+        {
+          "name": "bon.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "from": "Koper",
+      "address": "purchasing@harborfoods.example",
+      "to": "Daniel Hale",
+      "subject": "Kennisgeving afkeuring partij",
+      "time": "2024-11-15T09:00",
+      "unread": false,
+      "body": "Geacht bedrijf,\nDe partij die op 13 november is geleverd, is afgekeurd.\nHet temperatuurlogboek toont -18.2 graden om 23:00 op 12 november.\nGelieve uw opslagproces opnieuw te onderzoeken.",
+      "attachments": []
+    },
+    {
+      "id": "m3",
+      "from": "Calder Federal",
+      "address": "notices@calderfederal.example",
+      "to": "Daniel Hale",
+      "subject": "Mededeling spaarrente",
+      "time": "2024-11-07T09:00",
+      "unread": false,
+      "body": "Geachte klant,\nCalder Federal maakt de spaarrente voor de looptijd van 6 maanden bekend.\nMeer informatie aan de balie.",
+      "attachments": []
+    },
+    {
+      "id": "m4",
+      "from": "Beroepsopleidingscentrum",
+      "address": "training@harborvocational.example",
+      "to": "Daniel Hale",
+      "subject": "Deelnemerslijst training 12 november",
+      "time": "2024-11-13T08:00",
+      "unread": true,
+      "body": "Geacht bedrijf,\nDe deelnemerslijst van de veiligheidstraining koelhuizen op 12 november vermeldt Frank Moretti.\nDe les duurde van 18:00 tot 22:00 in het centrum.\nBeroepsopleidingscentrum.",
+      "attachments": [],
+      "availableAfterQuestion": 7
+    },
+    {
+      "id": "m5",
+      "from": "Northpoint Seafood Company",
+      "address": "hr@northpoint.example",
+      "to": "Daniel Hale",
+      "subject": "Kennisgeving onderzoek partij",
+      "time": "2024-11-18T08:00",
+      "unread": false,
+      "body": "Geachte medewerkers van het koelhuis,\nHet bedrijf onderzoekt de partij die op 13 november is afgekeurd.\nMedewerkers dienen de registraties en bijbehorende documenten ongewijzigd te bewaren.",
+      "attachments": []
+    },
+    {
+      "id": "m6",
+      "from": "Calder Power & Light",
+      "address": "billing@calderpower.example",
+      "to": "Daniel Hale",
+      "subject": "Elektriciteitsrekening november",
+      "time": "2024-11-10T09:00",
+      "unread": false,
+      "body": "Geachte klant,\nDe elektriciteitsrekening van het huishouden voor november bedraagt $145.\nGelieve vóór 20 november te betalen.",
+      "attachments": []
+    }
+  ],
+  "bank": {
+    "bankName": "Calder Federal",
+    "accountName": "Daniel Hale",
+    "accountNumber": "7315",
+    "balance": 9640,
+    "transactions": [
+      {
+        "id": "t-paperwork",
+        "direction": "out",
+        "counterparty": "Administratiekosten",
+        "memo": "ADMINISTRATIEKOSTEN",
+        "amount": 150,
+        "date": "2024-12-02",
+        "status": "completed"
+      },
+      {
+        "id": "t-fishsale",
+        "direction": "in",
+        "counterparty": "Particuliere klant",
+        "memo": "VERKOOP GEROOKTE VIS",
+        "amount": 250,
+        "date": "2024-11-20",
+        "status": "completed"
+      },
+      {
+        "id": "t-meds2",
+        "direction": "out",
+        "counterparty": "Fairview Apotheek",
+        "memo": "MEDICIJNEN PAPA",
+        "amount": 120,
+        "date": "2024-11-18",
+        "status": "completed"
+      },
+      {
+        "id": "t-reimburse",
+        "direction": "in",
+        "counterparty": "Northpoint Seafood Company",
+        "memo": "ONKOSTENVERGOEDING",
+        "amount": 400,
+        "date": "2024-11-15",
+        "status": "completed"
+      },
+      {
+        "id": "t-declined",
+        "direction": "out",
+        "counterparty": "Contante opname",
+        "memo": "CONTANTE OPNAME",
+        "amount": 6500,
+        "date": "2024-11-13",
+        "status": "declined"
+      },
+      {
+        "id": "t-meal",
+        "direction": "out",
+        "counterparty": "Kantine nachtdienst",
+        "memo": "MAALTIJD NACHTDIENST",
+        "amount": 30,
+        "date": "2024-11-12",
+        "status": "completed"
+      },
+      {
+        "id": "t-water",
+        "direction": "out",
+        "counterparty": "Calder Water Works",
+        "memo": "WATERREKENING",
+        "amount": 48,
+        "date": "2024-11-11",
+        "status": "completed"
+      },
+      {
+        "id": "t-repair",
+        "direction": "out",
+        "counterparty": "Reparatiewerkplaats",
+        "memo": "AUTOREPARATIE",
+        "amount": 280,
+        "date": "2024-11-10",
+        "status": "completed"
+      },
+      {
+        "id": "t-megan",
+        "direction": "in",
+        "counterparty": "Megan Hale",
+        "memo": "OVERBOEKING VAN MEGAN",
+        "amount": 650,
+        "date": "2024-11-09",
+        "status": "completed"
+      },
+      {
+        "id": "t-gas",
+        "direction": "out",
+        "counterparty": "Dockside Gas",
+        "memo": "BENZINE",
+        "amount": 55,
+        "date": "2024-11-08",
+        "status": "completed"
+      },
+      {
+        "id": "t-tuition",
+        "direction": "out",
+        "counterparty": "School van kind",
+        "memo": "SCHOOLGELD",
+        "amount": 3800,
+        "date": "2024-11-07",
+        "status": "completed"
+      },
+      {
+        "id": "t-allowance",
+        "direction": "in",
+        "counterparty": "Northpoint Seafood Company",
+        "memo": "NACHTDIENSTTOESLAG",
+        "amount": 600,
+        "date": "2024-11-06",
+        "status": "completed"
+      },
+      {
+        "id": "t-salary",
+        "direction": "in",
+        "counterparty": "Northpoint Seafood Company",
+        "memo": "SALARIS OKTOBER",
+        "amount": 3200,
+        "date": "2024-11-05",
+        "status": "completed"
+      },
+      {
+        "id": "t-meds",
+        "direction": "out",
+        "counterparty": "Fairview Apotheek",
+        "memo": "MEDICIJNEN VOOR PAPA",
+        "amount": 120,
+        "date": "2024-11-03",
+        "status": "completed"
+      },
+      {
+        "id": "t-electric",
+        "direction": "out",
+        "counterparty": "Calder Power & Light",
+        "memo": "STROOMREKENING OKTOBER",
+        "amount": 145,
+        "date": "2024-11-02",
+        "status": "completed"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Medicijnen voor papa kopen",
+      "start": "2024-11-03T09:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-11-03T09:30",
+      "location": "Fairview Apotheek",
+      "note": "Doosje van 28 pillen"
+    },
+    {
+      "id": "e2",
+      "title": "Salaris ontvangen",
+      "start": "2024-11-05T10:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-11-05T10:30",
+      "location": "Bedrijf"
+    },
+    {
+      "id": "e3",
+      "title": "Goederen ontvangen van Gus Ferrell",
+      "start": "2024-11-08T08:10",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-11-08T09:00",
+      "location": "Koelhuis"
+    },
+    {
+      "id": "e4",
+      "title": "Herdenkingsdag opa",
+      "start": "2024-11-09",
+      "allDay": true,
+      "color": "#4A6B8A",
+      "location": "Huis van mama"
+    },
+    {
+      "id": "e5",
+      "title": "Zending partij 1",
+      "start": "2024-11-11T15:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-11-11T16:00",
+      "location": "Magazijnterrein"
+    },
+    {
+      "id": "e6",
+      "title": "Avonddienst Ruimte B",
+      "start": "2024-11-12T18:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-11-13T06:00",
+      "location": "Koelcel B",
+      "note": "Alleen dienst"
+    },
+    {
+      "id": "e7",
+      "title": "Partij TS-2409 naar de koper verzenden",
+      "start": "2024-11-13T06:30",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-11-13T07:30",
+      "location": "Magazijnterrein"
+    },
+    {
+      "id": "e8",
+      "title": "Overleg partijinspectie",
+      "start": "2024-11-14T09:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-11-14T10:00",
+      "location": "Magazijnkantoor"
+    },
+    {
+      "id": "e9",
+      "title": "Medicijnen van papa raken op",
+      "start": "2024-11-17",
+      "allDay": true,
+      "color": "#4A6B8A",
+      "location": "Huis van papa",
+      "note": "Doosje van 28 pillen is op tot vandaag"
+    },
+    {
+      "id": "e10",
+      "title": "Klant belt over de partij",
+      "start": "2024-11-20T09:30",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-11-20T10:00",
+      "location": "Magazijnkantoor"
+    },
+    {
+      "id": "e11",
+      "title": "Telefoon inleveren voor onderzoek",
+      "start": "2024-12-02T09:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2024-12-02T10:00",
+      "location": "Magazijnkantoor"
+    },
+    {
+      "id": "e12",
+      "title": "Telefoon teruggegeven",
+      "start": "2025-06-15T09:00",
+      "allDay": false,
+      "color": "#4A6B8A",
+      "end": "2025-06-15T10:00",
+      "location": "Magazijnkantoor",
+      "note": "Dossier gesloten"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r6",
+      "kind": "voicemail",
+      "recordedAt": "2024-11-09T07:40",
+      "durationSec": 16,
+      "audioFile": "r6.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Mama",
+          "text": "Daniel, met mama."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Mama",
+          "text": "Vandaag is de herdenkingsdag van opa."
+        },
+        {
+          "t": 3.8,
+          "speaker": "Mama",
+          "text": "Kom vroeg naar huis en eet met me mee."
+        },
+        {
+          "t": 5.7,
+          "speaker": "Mama",
+          "text": "Ik maak vissoep."
+        },
+        {
+          "t": 7.4,
+          "speaker": "Mama",
+          "text": "Je vader neemt zijn medicijnen trouw in."
+        },
+        {
+          "t": 9.3,
+          "speaker": "Mama",
+          "text": "Vergeet niet de kleine mee te nemen."
+        },
+        {
+          "t": 11.0,
+          "speaker": "Mama",
+          "text": "Het is koud, trek een extra laagje aan."
+        },
+        {
+          "t": 13.0,
+          "speaker": "Mama",
+          "text": "Mama wacht thuis op je."
+        }
+      ],
+      "caller": "Mama"
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "recordedAt": "2024-11-10T16:05",
+      "durationSec": 22,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Megan",
+          "text": "Daniel, met Megan."
+        },
+        {
+          "t": 3.2,
+          "speaker": "Megan",
+          "text": "Ik heb boodschappen gedaan voor mama."
+        },
+        {
+          "t": 5.8,
+          "speaker": "Megan",
+          "text": "De kleine heeft zaterdagmiddag bijles."
+        },
+        {
+          "t": 8.2,
+          "speaker": "Megan",
+          "text": "Vergeet niet te eten tijdens je avonddienst."
+        },
+        {
+          "t": 11.2,
+          "speaker": "Megan",
+          "text": "Ik heb eten in de koelkast gezet."
+        },
+        {
+          "t": 13.4,
+          "speaker": "Megan",
+          "text": "Papa's medicijnen zijn bijna op."
+        },
+        {
+          "t": 16.2,
+          "speaker": "Megan",
+          "text": "Denk eraan nieuwe te kopen voor papa."
+        },
+        {
+          "t": 18.8,
+          "speaker": "Megan",
+          "text": "Ik wacht morgenochtend op je als je thuiskomt."
+        }
+      ],
+      "caller": "Megan"
+    },
+    {
+      "id": "r4",
+      "kind": "voicemail",
+      "recordedAt": "2024-11-12T17:10",
+      "durationSec": 15,
+      "audioFile": "r4.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Holly Nakamura",
+          "text": "Daniel, met Holly."
+        },
+        {
+          "t": 2.2,
+          "speaker": "Holly Nakamura",
+          "text": "Ik heb de papieren voor de partij in Ruimte B af."
+        },
+        {
+          "t": 4.0,
+          "speaker": "Holly Nakamura",
+          "text": "Ik heb de partijcode nog eens gecontroleerd."
+        },
+        {
+          "t": 5.7,
+          "speaker": "Holly Nakamura",
+          "text": "De partijcode komt overeen met de ontvangstbon."
+        },
+        {
+          "t": 7.2,
+          "speaker": "Holly Nakamura",
+          "text": "Ik ben om half zes vertrokken."
+        },
+        {
+          "t": 8.7,
+          "speaker": "Holly Nakamura",
+          "text": "Ik heb de papieren op het werkbureau gelegd."
+        },
+        {
+          "t": 10.4,
+          "speaker": "Holly Nakamura",
+          "text": "Morgen lever ik het origineel in bij het bedrijf."
+        },
+        {
+          "t": 12.2,
+          "speaker": "Holly Nakamura",
+          "text": "Bel me als je iets nodig hebt."
+        }
+      ],
+      "caller": "Holly Nakamura"
+    },
+    {
+      "id": "r1",
+      "kind": "memo",
+      "recordedAt": "2024-11-12T21:15",
+      "durationSec": 15,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.3,
+          "speaker": "Daniel Hale",
+          "text": "Om negen uur 's avonds de magazijndeur controleren."
+        },
+        {
+          "t": 2.3,
+          "speaker": "Daniel Hale",
+          "text": "Om tien uur 's avonds de dozen in Ruimte B tellen."
+        },
+        {
+          "t": 4.3,
+          "speaker": "Daniel Hale",
+          "text": "De verdamper ontdooit om twintig voor tien."
+        },
+        {
+          "t": 6.2,
+          "speaker": "Daniel Hale",
+          "text": "Het alarm van de magazijndeur gaat af tijdens het ontdooien."
+        },
+        {
+          "t": 8.0,
+          "speaker": "Daniel Hale",
+          "text": "Dienstoverdracht morgenochtend om zes uur."
+        },
+        {
+          "t": 10.0,
+          "speaker": "Daniel Hale",
+          "text": "De koelwagen vertrekt om half zeven 's ochtends."
+        },
+        {
+          "t": 11.9,
+          "speaker": "Daniel Hale",
+          "text": "Noteer de temperatuur in het logboek voor je weggaat."
+        }
+      ],
+      "title": "Dienstaken, avond van 12 november"
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "recordedAt": "2024-11-12T21:46",
+      "durationSec": 16,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Frank Moretti",
+          "text": "Daniel, met Frank."
+        },
+        {
+          "t": 2.1,
+          "speaker": "Frank Moretti",
+          "text": "Het alarm van de magazijndeur ging om twintig voor tien 's avonds af."
+        },
+        {
+          "t": 4.5,
+          "speaker": "Frank Moretti",
+          "text": "Het alarm gaat af omdat de verdamper aan het ontdooien is."
+        },
+        {
+          "t": 6.4,
+          "speaker": "Frank Moretti",
+          "text": "Zet het even voor me in het dienstlogboek."
+        },
+        {
+          "t": 8.3,
+          "speaker": "Frank Moretti",
+          "text": "Ik zit op de cursus."
+        },
+        {
+          "t": 9.9,
+          "speaker": "Frank Moretti",
+          "text": "Morgenochtend ben ik weer op kantoor."
+        },
+        {
+          "t": 11.6,
+          "speaker": "Frank Moretti",
+          "text": "Laat de gegevens zoals ze zijn, Daniel."
+        },
+        {
+          "t": 13.2,
+          "speaker": "Frank Moretti",
+          "text": "Bel me als er iets dringends is."
+        }
+      ],
+      "caller": "Frank Moretti"
+    },
+    {
+      "id": "r5",
+      "kind": "voicemail",
+      "recordedAt": "2024-11-20T09:30",
+      "durationSec": 25,
+      "audioFile": "r5.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Ben Ortiz",
+          "text": "Daniel, met Ben."
+        },
+        {
+          "t": 3.0,
+          "speaker": "Ben Ortiz",
+          "text": "Gwen heeft me een paar dozen garnalen aangeboden."
+        },
+        {
+          "t": 5.9,
+          "speaker": "Ben Ortiz",
+          "text": "Gwen wil morgenavond leveren op de vismarkt bij Pier 9."
+        },
+        {
+          "t": 9.7,
+          "speaker": "Ben Ortiz",
+          "text": "Ik bel nog even terug om het zeker te weten."
+        },
+        {
+          "t": 11.8,
+          "speaker": "Ben Ortiz",
+          "text": "Ik koop aan het eind van het seizoen garnalen om door te verkopen."
+        },
+        {
+          "t": 14.8,
+          "speaker": "Ben Ortiz",
+          "text": "De prijs die Gwen noemde is lager dan die van het bedrijf."
+        },
+        {
+          "t": 18.6,
+          "speaker": "Ben Ortiz",
+          "text": "Het leek me vreemd, dus ik bel jou even."
+        },
+        {
+          "t": 21.3,
+          "speaker": "Ben Ortiz",
+          "text": "Bel me alsjeblieft terug."
+        }
+      ],
+      "caller": "Ben Ortiz",
+      "availableAfterQuestion": 10
+    }
+  ],
+  "files": {
+    "passcode": "4509",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "Temperatuurlogboek Ruimte B.pdf",
+        "type": "pdf",
+        "date": "2024-11-12",
+        "size": "92 KB",
+        "textBody": "TEMPERATUURLOGBOEK RUIMTE B — 12 november 2024\nRegistratieapparaat: NL-07\nReserveapparaat: NL-09\n21:30  -22,4 graden\n22:00  -22,6 graden\n22:30  -22,4 graden\n23:00  -18,2 graden\n23:30  -22,6 graden\n00:00  -22,4 graden",
+        "description": "Temperatuurlogboek van Ruimte B voor 12 november."
+      },
+      {
+        "id": "d2",
+        "name": "Ontvangstbon partij 11-08.pdf",
+        "type": "pdf",
+        "date": "2024-11-08",
+        "size": "88 KB",
+        "textBody": "ONTVANGSTBON LEVERING\nLeverdatum: 8 november 2024\nPartij: TS-2409\nDozen: 1240\nGeleverd door: Gus Ferrell\nOntvangen door: Daniel Hale",
+        "description": "Ontvangstbon van de levering van 8 november."
+      },
+      {
+        "id": "d3",
+        "name": "Temperatuurbriefje avonddienst.pdf",
+        "type": "pdf",
+        "date": "2024-11-12",
+        "size": "76 KB",
+        "textBody": "TEMPERATUURCONTROLEBRIEFJE AVONDDIENST\nDatum: 12 november 2024\nApparaat: NL-07\nGenoteerde temperatuur om 23:00: -18,2 graden\nOndertekend door: avonddienst",
+        "description": "Temperatuurcontrolebriefje van de avonddienst van 12 november."
+      },
+      {
+        "id": "d4",
+        "name": "Regels koelhuis.txt",
+        "type": "text",
+        "date": "2024-10-01",
+        "size": "14 KB",
+        "textBody": "REGELS KOELHUIS\nDe verdamper ontdooit elke avond om 21:40.\nHet alarm van de magazijndeur gaat af tijdens het ontdooien.\nMedewerkers van dienst noteren elke 30 minuten de temperatuur.",
+        "description": "Bedrijfsregels van het koelhuis."
+      },
+      {
+        "id": "d5",
+        "name": "Prijslijst zeevruchten.txt",
+        "type": "text",
+        "date": "2024-11-01",
+        "size": "11 KB",
+        "textBody": "PRIJSLIJST ZEEVRUCHTEN\nDiepvriesgarnalen klasse één: $9.50 per lb\nDiepvriesgarnalen klasse twee: $7 per lb\nPrijzen ongewijzigd tot eind november.",
+        "description": "De prijslijst voor zeevruchten van het bedrijf."
+      }
+    ]
+  },
+  "suspects": [
+    {
+      "id": "gwen",
+      "name": "Gwen Mercer",
+      "role": "Kwaliteitscontroleur",
+      "color": "#5AC98A",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "curtis",
+      "name": "Curtis Doyle",
+      "role": "Chauffeur koelwagen",
+      "color": "#C95A5A",
+      "symbol": "car.fill"
+    },
+    {
+      "id": "frank",
+      "name": "Frank Moretti",
+      "role": "Magazijnchef",
+      "color": "#5A7BC9",
+      "symbol": "person.fill"
+    },
+    {
+      "id": "holly",
+      "name": "Holly Nakamura",
+      "role": "Administratief medewerker",
+      "color": "#C9B45A",
+      "symbol": "doc.fill"
+    }
+  ],
+  "culpritId": "gwen",
+  "ending": {
+    "truth": [
+      "Op 8 november 2024 ontving het magazijn 1240 dozen van partij TS-2409, vastgelegd in de ontvangstbon in de app Bestanden en in de e-mail van de leverancier. Dagen later plakte Gwen het etiket TS-2409 op dozen van de oude partij TS-2311, om de echte dozen zwart te kunnen verkopen.",
+      "Op de avond van 12 november telde meneer Hale 1186 dozen in Ruimte B, 54 minder dan de 1240 die geleverd waren. De foto van het temperatuurscherm om 22:47 toont -22,5 graden, terwijl het temperatuurlogboek om 23:00 -18,2 graden vermeldt.",
+      "In de nacht van 12 november legde de magazijncamera om 22:51 iemand vast met een witte pet en een geel shirt met horizontale strepen, die een etiketrol naar buiten droeg. De foto van de inspectietafel toont de etikettenprinter en de stempel op het inspectiebureau.",
+      "Curtis passeerde om 22:45 het tolstation, dat 40 minuten rijden van het magazijn ligt. Volgens de lijst van het opleidingscentrum zat meneer Moretti op de avond van 12 november op de cursus, en volgens het groepsbericht van het magazijn vertrok Holly om 17:30.",
+      "Op het toewijzingsbord staat apparaat NL-07 naast de naam van Gwen, en uit de voicemail van Ben Ortiz blijkt dat Gwen zwart garnalen aanbood en een levering regelde op de vismarkt bij Pier 9. Het oude dossier wordt met deze nieuwe feiten heropend.",
+      "Bedankt dat je deze hele telefoon hebt doorgenomen. De met tie-wraps vastgemaakte laarzen van meneer Hale staan nog altijd in de hoek van het magazijnterrein."
+    ],
+    "wrongVerdictNote": "Niet de juiste persoon. Vergelijk het temperatuurlogboek met het toewijzingsbord van de apparaten, en vergelijk de tijd op de klok van het tolstation met het moment waarop de persoon in de video verschijnt."
+  }
+}

@@ -1,0 +1,1249 @@
+{
+  "id": "vanishing-ring",
+  "title": "De verdwenen ring",
+  "language": "nl",
+  "voices": {
+    "Grace": {
+      "gender": "female"
+    },
+    "Logan": {
+      "gender": "male"
+    },
+    "Nora": {
+      "gender": "female"
+    },
+    "Verpleegkundige Dana": {
+      "gender": "female"
+    }
+  },
+  "narrator": {
+    "name": "Grace Holloway",
+    "role": "De bruid",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "calls",
+      "contact": "Nora Keane – Brindle Bay Haven Kliniek",
+      "attempts": 3,
+      "answered": true,
+      "answeredBy": "Verpleegkundige Dana",
+      "thoughts": [
+        "06:52, 16 mei. Nora's telefoon schakelt twee keer door naar de voicemail.",
+        "Drie uur voor zonsopgang werd ze opgenomen in de kliniek: verdoofd, nauwelijks ademend.",
+        "07:05. Derde poging."
+      ],
+      "audioFile": "intro_call.m4a",
+      "lines": [
+        {
+          "t": 0.4,
+          "speaker": "Verpleegkundige Dana",
+          "text": "Brindle Bay Harbor Clinic, nachtafdeling. Wie belt er naar deze telefoon?"
+        },
+        {
+          "t": 4.0,
+          "speaker": "Grace",
+          "text": "Met Grace, een vriendin van Nora. Is ze wakker? Alsjeblieft, hoe gaat het met haar?"
+        },
+        {
+          "t": 7.8,
+          "speaker": "Verpleegkundige Dana",
+          "text": "Ze slaapt. De dokter heeft sterke kalmeringsmiddelen in haar bloed gevonden. Iemand heeft ze in haar thee gedaan."
+        },
+        {
+          "t": 14.0,
+          "speaker": "Grace",
+          "text": "In haar thee... en de ring is weg uit de suite."
+        },
+        {
+          "t": 17.6,
+          "speaker": "Verpleegkundige Dana",
+          "text": "De resortmanager was hier net. Iedereen zegt dat zij de enige in die kamer was."
+        },
+        {
+          "t": 23.0,
+          "speaker": "Grace",
+          "text": "Bewaar haar telefoon goed. Binnen het uur leest iemand hem voor me door."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Mijn naam is Grace Holloway. Over negen uur hoor ik te trouwen. In plaats daarvan zit ik nu voor een kliniekkamer."
+    },
+    {
+      "type": "text",
+      "text": "Gisteravond is oma's jaden ring, die ik bij de ceremonie zou dragen, verdwenen uit de bruidssuite. Suite 204 was op slot. De enige die binnen was, was mijn getuige, Nora Keane."
+    },
+    {
+      "type": "text",
+      "text": "Ze vonden Nora om 21:00 in diepe slaap. Volgens de artsen heeft iemand slaappillen in haar thee gedaan. De resortmanager blijft het woord 'dief' over haar fluisteren."
+    },
+    {
+      "type": "text",
+      "text": "Nora zou voor mij door het vuur gaan. Zij heeft dit niet gedaan. Maar haar telefoon is de enige getuige die we hebben."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Hoe weet ik dat de telefoon de waarheid vertelt?",
+          "replies": [
+            "Telefoons registreren exacte tijden: foto's, berichten, opnames. Mensen liegen, tijdstempels niet."
+          ]
+        },
+        {
+          "text": "Ik bekijk alles. Waar begin ik?",
+          "replies": [
+            "Goed. Elk uur en elke minuut telt, dus lees alles zorgvuldig."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Het is 07:10 op zaterdag 16 mei. De ceremonie begint om 16:00. Nora heeft gisteravond een foto van de ring gemaakt."
+    },
+    {
+      "type": "text",
+      "text": "Begin daar: open de app Foto's en zoek de foto van de ring op de kaptafel."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "mediaOnly": true,
+      "context": "De telefoon staat open op de app Foto's. Nora fotografeerde de ring op de kaptafel in de suite, de avond voor de bruiloft.",
+      "prompt": "Hoe laat fotografeerde Nora de ring op de kaptafel?",
+      "accepted": [
+        "19:34",
+        "1934",
+        "19.34",
+        "19 34",
+        "7:34 's avonds",
+        "7:34",
+        "7:34 pm",
+        "7:34pm",
+        "734 pm",
+        "734pm",
+        "7.34 pm",
+        "7 34 pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "19:30",
+          "reply": "Bijna, maar de foto heeft een exacte minuut. Lees de tijdstempel."
+        },
+        {
+          "answer": "20:18",
+          "reply": "Dat is veel later. Zoek de foto van de ring in het blauwe doosje."
+        }
+      ],
+      "correctReply": "Klopt, 19:34. Op dat moment lag de ring nog in het blauwe fluwelen doosje op de kaptafel. Misschien staat in Nora's notities wie er die avond nog meer aan het werk was.",
+      "unlocks": {
+        "apps": [
+          "notes"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Open de app Foto's en zoek het ringdoosje.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de foto van de ring in het blauwe doosje op de kaptafel en kijk wanneer die is gemaakt.",
+          "appId": "photos",
+          "itemId": "p01"
+        },
+        {
+          "level": 3,
+          "text": "De tijd ligt tussen 19:30 en 19:40.",
+          "appId": "photos",
+          "itemId": "p01"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Nora's notities zijn open. Nu de thee: Nora werd gedrogeerd, dus iemand heeft haar het kopje gegeven.",
+      "prompt": "Wie bracht Nora de thee?",
+      "accepted": [
+        "Miles",
+        "Miles Draper",
+        "Draper",
+        "de fotograaf",
+        "fotograaf",
+        "Miles de fotograaf",
+        "de trouwfotograaf",
+        "trouwfotograaf",
+        "Draper Miles",
+        "Mr Miles",
+        "Mr Draper",
+        "Mr. Miles",
+        "Mr. Draper",
+        "the photographer",
+        "photographer",
+        "Miles the photographer",
+        "the wedding photographer",
+        "wedding photographer"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Hazel",
+          "reply": "Hazel leende de sleutelkaart, maar ze bracht geen thee. Lees Nora's bericht aan Grace."
+        },
+        {
+          "answer": "Logan",
+          "reply": "Logan was ergens anders herrie aan het maken. Wie bracht volgens Nora haar thee?"
+        }
+      ],
+      "correctReply": "Klopt: Miles, de fotograaf, bracht rond 19:55 de thee. Eén lief gebaar, en daarna was Nora compleet van de wereld. Blijf bij het schema: wanneer moest alles precies gebeuren?",
+      "unlocks": {
+        "apps": [
+          "mail"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lees Nora's chat met Grace van de avond van 15 mei.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Open de chat met Grace en lees Nora's bericht van 19:57.",
+          "appId": "messages",
+          "itemId": "c-grace"
+        },
+        {
+          "level": 3,
+          "text": "Nora schrijft: 'Miles bracht me thee, zo lief'. Haar bericht noemt de voornaam.",
+          "appId": "messages",
+          "itemId": "c-grace"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "context": "Nora heeft een notitie met het schema van de fotograaf voor de dag voor de bruiloft.",
+      "prompt": "Hoe laat gaat de zon onder volgens de notitie met de shotlist?",
+      "accepted": [
+        "18:21",
+        "1821",
+        "18.21",
+        "18 21",
+        "6:21 's avonds",
+        "6:21",
+        "6:21 pm",
+        "6:21pm",
+        "621 pm",
+        "621pm",
+        "6.21 pm",
+        "6 21 pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "17:50",
+          "reply": "Dan begint Miles met de golden hour-opnames. Zoek de regel met zonsondergang."
+        },
+        {
+          "answer": "18:30",
+          "reply": "Dan eindigt de shoot. Zoek de regel met zonsondergang."
+        }
+      ],
+      "correctReply": "Klopt, de zon ging onder om 18:21. Onthoud dat; de lucht wordt later belangrijk. Nora's Dictafoon-opnames staan nu open.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Kijk in de app Notities.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "Open de notitie met de titel 'Shotlist (van Miles)'.",
+          "appId": "notes",
+          "itemId": "n1"
+        },
+        {
+          "level": 3,
+          "text": "De regel met zonsondergang staat direct onder de regel met golden hour.",
+          "appId": "notes",
+          "itemId": "n1"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "Tobias, de bloemist, was chagrijnig over zijn factuur. De mail van de resortbeveiliging zou moeten laten zien wanneer hij vertrok.",
+      "prompt": "Hoe laat vertrok de bloemist via de poort van het resort?",
+      "accepted": [
+        "19:45",
+        "1945",
+        "19.45",
+        "19 45",
+        "7:45 's avonds",
+        "7:45",
+        "kwart voor acht",
+        "7:45 pm",
+        "7:45pm",
+        "745 pm",
+        "745pm",
+        "7.45 pm",
+        "7 45 pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "17:42",
+          "reply": "Toen kwam hij aan. Zoek de regel waarop hij vertrok."
+        },
+        {
+          "answer": "21:10",
+          "reply": "Dat is de cateringwagen, niet de bloemist."
+        }
+      ],
+      "correctReply": "Klopt, het busje van de bloemist vertrok om 19:45, vóór de thee en vóór de ring verdween. Tobias is vrijgepleit. Er staat een video in Foto's.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "videos.v01",
+            "label": "Hazels bloemenvideo"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Zoek in de app Mail naar het poortlogboek.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Open de mail van de resortbeveiliging 'Poortlogboek, 15 mei' en zoek het busje van de bloemist.",
+          "appId": "mail",
+          "itemId": "m-gate"
+        },
+        {
+          "level": 3,
+          "text": "De bloemist staat vermeld als Tobias Marsh, bloemenbusje, richting UIT.",
+          "appId": "mail",
+          "itemId": "m-gate"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "mediaOnly": true,
+      "context": "Hazel, de weddingplanner, had Nora's sleutelkaart tien minuten. Ze zegt dat ze de bloemenbogen in de zaal aan het filmen was.",
+      "prompt": "Hoe laat begint Hazels bloemenvideo?",
+      "accepted": [
+        "20:20",
+        "2020",
+        "20.20",
+        "20 20",
+        "8:20 's avonds",
+        "8:20",
+        "8:20 pm",
+        "8:20pm",
+        "820 pm",
+        "820pm",
+        "8.20 pm",
+        "8 20 pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "20:00",
+          "reply": "Toen gaf ze de sleutelkaart terug. De video begint later."
+        },
+        {
+          "answer": "20:45",
+          "reply": "Toen stopte ze volgens haar met filmen. Lees de klok aan het begin van de video."
+        }
+      ],
+      "correctReply": "Klopt, de video begint om 20:20. Hazel stond in de zaal, op camera, terwijl de ring werd gestolen. Er is een nieuwe chat verschenen in Berichten.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-logan-bar",
+            "label": "Chat met Logan"
+          },
+          {
+            "id": "photos.p07",
+            "label": "Bonnetje van de bar"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Open de video in de app Foto's.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 2,
+          "text": "Bekijk de video en lees de tijdstempel linksboven in beeld.",
+          "appId": "photos",
+          "itemId": "v01"
+        },
+        {
+          "level": 3,
+          "text": "In het eerste beeld staat 05/15/2026 20:20:00.",
+          "appId": "photos",
+          "itemId": "v01"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "Logan had ruzie over geld. Hij sprak om 20:24 een voicemail in voor Nora, en er is een foto van een bonnetje opgedoken.",
+      "prompt": "Waar was Logan toen hij de voicemail insprak?",
+      "accepted": [
+        "bar",
+        "resortbar",
+        "in de bar",
+        "aan de bar",
+        "in de resortbar",
+        "hotelbar",
+        "bar van het resort",
+        "Gullcrest-bar",
+        "the bar",
+        "resort bar",
+        "the resort bar",
+        "at the bar",
+        "in the bar",
+        "at the resort bar",
+        "in the resort bar",
+        "the hotel bar",
+        "hotel bar",
+        "bar at the resort",
+        "the bar at the resort",
+        "Gullcrest Resort Bar",
+        "Gullcrest bar",
+        "the Gullcrest bar"
+      ],
+      "nearMisses": [
+        {
+          "answer": "suite",
+          "reply": "Logan was niet in de buurt van Nora's suite. Luister naar de muziek en lees het bonnetje."
+        },
+        {
+          "answer": "zaal",
+          "reply": "Hazel was in de zaal. Logan zat ergens waar het luidruchtiger was."
+        }
+      ],
+      "correctReply": "Klopt, Logan zat in de bar van het resort. De voicemail en het bonnetje van 20:31 plaatsen hem allebei daar. Logan is vrijgepleit. Er is nog één foto verschenen.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p09",
+            "label": "Miles' zonsondergangfoto"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Luister naar Logans voicemail in Dictafoon.",
+          "appId": "voiceMemos"
+        },
+        {
+          "level": 2,
+          "text": "Open Logans voicemail van 20:24 en lees wat hij over de muziek zegt.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        },
+        {
+          "level": 3,
+          "text": "Hij zegt het in de tweede regel: hij zit in de ... van het resort.",
+          "appId": "voiceMemos",
+          "itemId": "r2"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "mediaOnly": true,
+      "context": "Om 20:25 plaatste Miles een foto 'live zonsondergang bij de baai' in de groepschat. Nora heeft hem op haar telefoon opgeslagen.",
+      "prompt": "Wanneer werd Miles' foto 'live zonsondergang' echt gemaakt?",
+      "accepted": [
+        "18:22",
+        "1822",
+        "18.22",
+        "18 22",
+        "6:22 's avonds",
+        "6:22",
+        "6:22 pm",
+        "6:22pm",
+        "622 pm",
+        "622pm",
+        "6.22 pm",
+        "6 22 pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "20:25",
+          "reply": "Toen heeft hij hem VERSTUURD. Lees wanneer de foto is gemaakt."
+        },
+        {
+          "answer": "18:21",
+          "reply": "Dat is de zonsondergang. Lees de eigen tijdstempel van de foto."
+        }
+      ],
+      "correctReply": "Klopt, de foto is om 18:22 gemaakt, twee uur voordat Miles hem 'live' noemde. Hij verzon een alibi voor 20:25. Er is een nieuwe chat verschenen.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-miles",
+            "label": "Chat met Miles"
+          },
+          {
+            "id": "photos.p10",
+            "label": "Miles' foto uit de repetitiereeks"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Bekijk de foto's die Miles stuurde.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open Miles' zonsondergangfoto en kijk wanneer die is gemaakt.",
+          "appId": "photos",
+          "itemId": "p09"
+        },
+        {
+          "level": 3,
+          "text": "Het opnametijdstip ligt een paar minuten na zonsondergang (18:21).",
+          "appId": "photos",
+          "itemId": "p09"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "mediaOnly": true,
+      "context": "Om 23:40 stuurde Miles Nora 'repetitiefoto's'. Eén ervan hoorde niet in de reeks te zitten.",
+      "prompt": "Welke kleur heeft de cameraband op de spiegelfoto van 20:18?",
+      "accepted": [
+        "oranje",
+        "oranje band",
+        "de band is oranje",
+        "het is oranje",
+        "fel oranje",
+        "feloranje",
+        "oranje cameraband",
+        "mandarijn",
+        "orange",
+        "orange strap",
+        "an orange strap",
+        "the strap is orange",
+        "it's orange",
+        "it is orange",
+        "bright orange",
+        "orange colour",
+        "orange color",
+        "a bright orange strap",
+        "tangerine"
+      ],
+      "nearMisses": [
+        {
+          "answer": "rood",
+          "reply": "Niet rood. Zoom in op de band die in de spiegel weerspiegelt."
+        },
+        {
+          "answer": "zwart",
+          "reply": "De spiegel toont iets dat veel feller is dan zwart."
+        }
+      ],
+      "correctReply": "Klopt, oranje. De oranje band van Miles weerspiegelt om 20:18 in de spiegel boven de lege kaptafel. Dat is de laatste aanwijzing op de telefoon.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Bekijk de foto die Miles in zijn chat stuurde.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Open de foto van 20:18 van de kaptafel in de suite en kijk in de spiegel.",
+          "appId": "photos",
+          "itemId": "p10"
+        },
+        {
+          "level": 3,
+          "text": "In de weerspiegeling hangt een band, in de kleur van een mandarijn.",
+          "appId": "photos",
+          "itemId": "p10"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Niet goed. Bekijk de feiten op de telefoon nog eens.",
+    "Klopt niet. Lees het item dat je net hebt geopend nog eens.",
+    "Niet goed. Het feit dat je nodig hebt staat nog op de telefoon.",
+    "Klopt niet. Controleer de tijden en namen op de telefoon nog eens."
+  ],
+  "finalePrompt": "Dat zijn alle feiten op Nora's telefoon. Afgaand op die feiten: wie heeft de ring meegenomen?",
+  "phone": {
+    "ownerName": "Nora Keane",
+    "clock": "07:10",
+    "today": "2026-05-16",
+    "wallpaperColor": "#6B3A52",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#E87BA6",
+        "symbol": "person.2.fill",
+        "caption": "Nora en Grace",
+        "imageFile": "p04.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 5,
+        "markedDays": [
+          15,
+          16
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Berichten",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "Nog niets hier",
+        "placeholderCaption": "Nora's berichten",
+        "badgeCount": 3
+      },
+      {
+        "id": "photos",
+        "name": "Foto's",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "Nog niets hier",
+        "placeholderCaption": "Foto's op de telefoon",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notities",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nog niets hier",
+        "placeholderCaption": "Nora's notities",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Dictafoon",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nog niets hier",
+        "placeholderCaption": "Opnames en voicemails",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "Mail",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nog niets hier",
+        "placeholderCaption": "Nora's mail",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-grace",
+      "name": "Grace (bruid)",
+      "color": "#E87BA6",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-05-15T17:20",
+          "text": "Nora, vanavond wordt perfect. Laat me niet huilen vóór de repetitie!"
+        },
+        {
+          "from": "me",
+          "time": "2026-05-15T17:24",
+          "text": "Doe ik niet. Ik heb tissues en de sleutelkaart."
+        },
+        {
+          "from": "me",
+          "time": "2026-05-15T18:50",
+          "text": "Miles vroeg me hoeveel oma's ring waard is. Rare vraag voor een fotograaf."
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T18:53",
+          "text": "Ach, negeer hem. Hij is geobsedeerd door details. Hou de ring achter slot in de suite."
+        },
+        {
+          "from": "me",
+          "time": "2026-05-15T19:34",
+          "text": "Ring ligt in het blauwe doosje op de kaptafel. Suite 204 is op slot."
+        },
+        {
+          "from": "me",
+          "time": "2026-05-15T19:57",
+          "text": "Miles bracht me thee, zo lief. Kamille, voor mijn zenuwen."
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T20:00",
+          "text": "Aww, drink maar leeg. Het repetitiediner is voorbij, rust lekker uit."
+        },
+        {
+          "from": "me",
+          "time": "2026-05-15T20:14",
+          "text": "zo slaperuig, ga ff 5 min liggn"
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T20:20",
+          "text": "Nora? Gaat het? Allemaal typfouten!"
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T21:05",
+          "text": "NORA, WAAR BEN JE? Hazel zegt dat het ringdoosje leeg is!!"
+        },
+        {
+          "from": "them",
+          "time": "2026-05-16T06:52",
+          "text": "Bel me zodra je wakker bent. Ik sta bij de deur van de kliniek."
+        }
+      ]
+    },
+    {
+      "id": "c-crew",
+      "name": "Bruiloftsteam 💍",
+      "color": "#F2A13C",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-05-15T17:45",
+          "text": "Golden hour begint over 5 minuten. Miles, jij bent!"
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T19:02",
+          "text": "Repetitiediner op het terras, allemaal! Neem je trek mee."
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T20:25",
+          "text": "LIVE vanaf de baai op dit moment! Golden hour gaat nooit vervelen."
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T20:25",
+          "text": "(foto)",
+          "imageFile": "p09.jpg"
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T20:27",
+          "text": "Prachtig!!"
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T20:31",
+          "text": "Wacht, de zon is toch al lang onder?"
+        }
+      ]
+    },
+    {
+      "id": "c-hazel",
+      "name": "Hazel (weddingplanner)",
+      "color": "#5AC9B4",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-05-15T19:50",
+          "text": "Nora, mag ik je sleutelkaart 10 minuten lenen? Ik moet de bloemen naar de zaal brengen."
+        },
+        {
+          "from": "me",
+          "time": "2026-05-15T19:52",
+          "text": "Tuurlijk. Hij ligt op het tafeltje bij de deur."
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T20:00",
+          "text": "Kaart ligt weer op je tafeltje. Dank je, je bent mijn redder!"
+        },
+        {
+          "from": "me",
+          "time": "2026-05-15T20:02",
+          "text": "Top, bedankt!"
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T21:00",
+          "text": "Nora, ik klopte, geen antwoord. Ik ben met de reservekaart naar binnen gegaan. Het ringdoosje is LEEG."
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T21:03",
+          "text": "Ik bel nu meteen Grace en de beveiliging."
+        }
+      ]
+    },
+    {
+      "id": "c-mom",
+      "name": "Mam",
+      "color": "#C97B5A",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-05-14T21:10",
+          "text": "Nora, vergeet de sjaal voor Grace' moeder niet."
+        },
+        {
+          "from": "me",
+          "time": "2026-05-14T21:15",
+          "text": "Ingepakt, mam. Hou van je."
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T12:30",
+          "text": "Eet wat voordat je gaat rondrennen, lieverd."
+        }
+      ]
+    },
+    {
+      "id": "c-logan-bar",
+      "name": "Logan (neef van bruidegom)",
+      "color": "#C95A5A",
+      "unread": true,
+      "availableAfterQuestion": 5,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-05-15T19:10",
+          "text": "De bruidegom van je vriendin wil me geen $3,000 lenen. FAMILIE! Praat met hem."
+        },
+        {
+          "from": "me",
+          "time": "2026-05-15T19:13",
+          "text": "Logan, niet vanavond. Alsjeblieft."
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T19:14",
+          "text": "Prima. Ik ga naar de bar. Blijf niet op me wachten."
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T20:35",
+          "text": "Sorry dat ik schreeuwde. Mijn voicemail gehad? Nee, ik heb er een voor je ingesproken."
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T20:36",
+          "text": "Bonnetje, voor als je niet gelooft dat ik hier al sinds acht uur zit.",
+          "imageFile": "p07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "c-miles",
+      "name": "Miles (fotograaf)",
+      "color": "#E8761A",
+      "unread": true,
+      "availableAfterQuestion": 7,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-05-15T19:52",
+          "text": "Thee komt eraan. Kamille, voor je zenuwen."
+        },
+        {
+          "from": "me",
+          "time": "2026-05-15T19:56",
+          "text": "Dank je, Miles. Je bent een schat."
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T23:40",
+          "text": "Je repetitiefoto's, zoals beloofd!"
+        },
+        {
+          "from": "them",
+          "time": "2026-05-15T23:40",
+          "text": "(reeks 7)",
+          "imageFile": "p10.jpg"
+        },
+        {
+          "from": "them",
+          "time": "2026-05-16T07:15",
+          "text": "Verwijder de reeks, mijn fout, verkeerde map."
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "p01",
+      "fileName": "IMG_6012.HEIC",
+      "imageFile": "p01.jpg",
+      "takenAt": "2026-05-15T19:34",
+      "location": "Suite 204",
+      "color": "#6B8DB5",
+      "symbol": "sparkles",
+      "caption": "Ringdoosje",
+      "description": "Foto van 19:34 van een open blauw fluwelen ringdoosje op de kaptafel in de suite. De jade erfstukring ligt erin. Achter de kaptafel hangt de spiegel van Suite 204."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_6003.HEIC",
+      "imageFile": "p02.jpg",
+      "takenAt": "2026-05-15T19:01",
+      "location": "Terras",
+      "color": "#C99A5A",
+      "symbol": "photo.fill",
+      "caption": "Repetitietafel",
+      "description": "De lange tafel voor het repetitiediner op het terras aan de baai om 19:01, gedekt met glazen windlichten, witte bloemen en naamkaartjes."
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_5987.HEIC",
+      "imageFile": "p03.jpg",
+      "takenAt": "2026-05-15T17:15",
+      "location": "Gang",
+      "color": "#8E8E93",
+      "symbol": "person.badge.key.fill",
+      "caption": "Deur van de suite",
+      "description": "De deur van de suite met een messing bordje 'Suite 204' en een sleutelkaartlezer ernaast."
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_5990.HEIC",
+      "imageFile": "p04.jpg",
+      "takenAt": "2026-05-15T17:30",
+      "location": "Suite 204",
+      "color": "#E87BA6",
+      "symbol": "person.2.fill",
+      "caption": "Nora en Grace",
+      "description": "Selfie van Nora en bruid Grace in bijpassende badjassen, lachend, voor het raam van de bruidssuite."
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_6020.HEIC",
+      "imageFile": "p05.jpg",
+      "takenAt": "2026-05-15T19:15",
+      "location": "Zaal",
+      "color": "#7BC95A",
+      "symbol": "leaf.fill",
+      "caption": "Bloemenbogen",
+      "description": "Twee hoge wit-roze bloemenbogen die in de ceremoniezaal worden opgebouwd, met ladders en emmers aan hun voet."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_6001.HEIC",
+      "imageFile": "p06.jpg",
+      "takenAt": "2026-05-15T19:05",
+      "location": "Terras",
+      "color": "#E8761A",
+      "symbol": "camera.fill",
+      "caption": "Groepsfoto",
+      "description": "Groepsfoto van Grace, de bruidegom, Hazel, Logan, Nora en Miles. Miles draagt zijn camera aan een feloranje band om zijn nek."
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_6044.HEIC",
+      "imageFile": "p07.jpg",
+      "takenAt": "2026-05-15T20:31",
+      "location": "Resortbar",
+      "color": "#C95A5A",
+      "symbol": "doc.text.fill",
+      "caption": "Barbonnetje",
+      "description": "Een geprint barbonnetje met 'Gullcrest Resort Bar, 05/15/2026, 20:31': drie biertjes en een bordje pinda's, tafel op naam van LOGAN.",
+      "availableAfterQuestion": 5
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_6015.HEIC",
+      "imageFile": "p08.jpg",
+      "takenAt": "2026-05-15T18:05",
+      "location": "Steiger aan de baai",
+      "color": "#E89A3C",
+      "symbol": "water.waves",
+      "caption": "Baai tijdens golden hour",
+      "description": "Nora's foto van de baai vanaf de steiger om 18:05: oranje zon laag boven het water, een houten boot aan de linkerkant."
+    },
+    {
+      "id": "p09",
+      "fileName": "DSC_8841.JPG",
+      "imageFile": "p09.jpg",
+      "takenAt": "2026-05-15T18:22",
+      "location": "Steiger aan de baai",
+      "color": "#E89A3C",
+      "symbol": "water.waves",
+      "caption": "Miles' 'live'-foto",
+      "description": "Baai tijdens golden hour, de zon raakt net de horizon, een houten boot aan de linkerkant. Genomen om 18:22 op 15 mei; opgeslagen uit de groepschat waar Miles hem om 20:25 stuurde.",
+      "availableAfterQuestion": 6
+    },
+    {
+      "id": "p10",
+      "fileName": "DSC_8867.JPG",
+      "imageFile": "p10.jpg",
+      "takenAt": "2026-05-15T20:18",
+      "location": "Suite 204",
+      "color": "#E8761A",
+      "symbol": "camera.fill",
+      "caption": "Repetitiereeks #7",
+      "description": "Genomen om 20:18 in Suite 204: de kaptafel is leeg, geen ringdoosje, en de spiegel weerspiegelt een camera aan een feloranje band.",
+      "availableAfterQuestion": 7
+    }
+  ],
+  "videos": [
+    {
+      "id": "v01",
+      "fileName": "VID_6030.MOV",
+      "videoFile": "v01.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2026-05-15T20:20",
+      "durationSec": 8,
+      "location": "Zaal",
+      "caption": "Bloemenbogen",
+      "description": "Hazels video van de bloemenbogen in de zaal. In beeld staat 05/15/2026 20:20:00 op het eerste frame, lopend tot 20:20:08. Hazels stem zegt dat ze de laatste linten aanbrengt.",
+      "availableAfterQuestion": 4
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Shotlist (van Miles)",
+      "modifiedAt": "2026-05-15T09:00",
+      "body": "Shotlist 15 mei:\n17:50 Golden hour begint, steiger aan de baai.\nZonsondergang 18:21.\n18:30 Golden hour eindigt.\n19:00 Repetitiediner, terras.\nGroepsfoto om 19:05."
+    },
+    {
+      "id": "n2",
+      "title": "Checklist suite",
+      "modifiedAt": "2026-05-15T17:20",
+      "body": "Sleutelkaart Suite 204: alleen IK.\nRingdoosje op de kaptafel, blauw fluweel.\nDeur alleen op de klink als ik in de gang ben.\nRingdoosje nooit onbewaakt laten."
+    },
+    {
+      "id": "n3",
+      "title": "To-do bruidsmeisje",
+      "modifiedAt": "2026-05-14T22:00",
+      "body": "Sluier van Grace ophalen.\nBloemenbogen checken met Hazel.\nTissues voor de geloften.\nLachen voor de camera van Miles."
+    },
+    {
+      "id": "n4",
+      "title": "Opzet toost",
+      "modifiedAt": "2026-05-13T23:30",
+      "body": "Grace, jij hebt de enige gevonden die om jouw grappen lacht.\nOp de bruid, op de bruidegom, op voor altijd."
+    }
+  ],
+  "mail": [
+    {
+      "id": "m-gate",
+      "from": "Beveiliging Gullcrest Resort",
+      "address": "security@gullcrest-resort.example",
+      "to": "Nora Keane",
+      "subject": "Poortlogboek, 15 mei",
+      "time": "2026-05-16T06:30",
+      "unread": true,
+      "body": "Poortlogboek, vrijdag 15 mei:\n17:42 IN bloemenbus, Tobias Marsh\n18:50 IN cateringwagen\n19:45 UIT bloemenbus, Tobias Marsh\n21:10 UIT cateringwagen\nNa 19:45 zijn tot 21:10 geen andere voertuigen de poort gepasseerd.",
+      "attachments": [
+        {
+          "name": "gate-log-15-05.pdf",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "m-tobias",
+      "from": "Tobias Marsh",
+      "address": "tobias@marshflowers.example",
+      "to": "Nora Keane",
+      "subject": "Tweede herinnering: onbetaalde bloemenfactuur",
+      "time": "2026-05-14T18:00",
+      "body": "Nora,\nIk heb het nu drie keer gevraagd. De factuur van $2,400 voor de bogen is nog steeds niet betaald.\nIk lever morgen, maar ik blijf GEEN minuut langer dan nodig.\nTobias.",
+      "attachments": []
+    },
+    {
+      "id": "m-venue",
+      "from": "Hazel Brandt",
+      "address": "hazel@brandtevents.example",
+      "to": "Nora Keane",
+      "subject": "Draaiboek, vrijdag 15 mei",
+      "time": "2026-05-15T08:00",
+      "body": "Draaiboek:\n19:00 Repetitiediner, terras.\n20:20 Bloemenbogen geplaatst in de zaal (ik film de voortgang voor Grace).\n21:00 Even kijken bij de bruidssuite.\nHazel.",
+      "attachments": []
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r1",
+      "kind": "memo",
+      "title": "Memo aan mezelf",
+      "recordedAt": "2026-05-15T20:11",
+      "durationSec": 17,
+      "audioFile": "r1.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Nora",
+          "text": "Oké... notitie voor mezelf. De ring ligt veilig in het blauwe doosje."
+        },
+        {
+          "t": 5.0,
+          "speaker": "Nora",
+          "text": "Ik heb de deur op de klink laten staan toen ik de thee van Miles ging aanpakken."
+        },
+        {
+          "t": 9.6,
+          "speaker": "Nora",
+          "text": "Waarom ben ik zo... slaperig? De kamer... draait een beetje."
+        },
+        {
+          "t": 14.0,
+          "speaker": "Nora",
+          "text": "Vijf minuutjes maar. Heel even."
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "caller": "Logan Pike",
+      "recordedAt": "2026-05-15T20:24",
+      "durationSec": 15,
+      "audioFile": "r2.m4a",
+      "transcript": [
+        {
+          "t": 0.5,
+          "speaker": "Logan",
+          "text": "Nora, met Logan. Neem op!"
+        },
+        {
+          "t": 2.8,
+          "speaker": "Logan",
+          "text": "Ik zit aan de bar van het resort, de band is te luid, dus luister."
+        },
+        {
+          "t": 7.0,
+          "speaker": "Logan",
+          "text": "Ik ging vanavond te ver, met dat geschreeuw over die lening."
+        },
+        {
+          "t": 11.2,
+          "speaker": "Logan",
+          "text": "Zeg Grace dat het me spijt. Ik betaal het terug, echt waar. Bel me."
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "kind": "voicemail",
+      "caller": "Grace Holloway",
+      "recordedAt": "2026-05-16T06:50",
+      "durationSec": 18,
+      "audioFile": "r3.m4a",
+      "transcript": [
+        {
+          "t": 0.6,
+          "speaker": "Grace",
+          "text": "Nora, ik ben het. Ik sta buiten bij de kliniek."
+        },
+        {
+          "t": 3.4,
+          "speaker": "Grace",
+          "text": "Ze zeggen dat iemand pillen in je thee heeft gedaan. Ik weet dat jij het niet was."
+        },
+        {
+          "t": 8.4,
+          "speaker": "Grace",
+          "text": "Iedereen denkt dat jij de ring hebt gepakt. Die ring kan me niets schelen, jij wel."
+        },
+        {
+          "t": 14.0,
+          "speaker": "Grace",
+          "text": "De ceremonie is om vier uur. Word wakker. Alsjeblieft."
+        }
+      ]
+    }
+  ],
+  "suspects": [
+    {
+      "id": "logan",
+      "name": "Logan Pike",
+      "role": "Neef van de bruidegom",
+      "color": "#C95A5A",
+      "symbol": "person.fill",
+      "imageFile": "s-logan.jpg"
+    },
+    {
+      "id": "hazel",
+      "name": "Hazel Brandt",
+      "role": "Weddingplanner",
+      "color": "#5AC9B4",
+      "symbol": "pencil.and.list.clipboard",
+      "imageFile": "s-hazel.jpg"
+    },
+    {
+      "id": "miles",
+      "name": "Miles Draper",
+      "role": "Trouwfotograaf",
+      "color": "#E8761A",
+      "symbol": "camera.fill",
+      "imageFile": "s-miles.jpg"
+    },
+    {
+      "id": "tobias",
+      "name": "Tobias Marsh",
+      "role": "Bloemist van het resort",
+      "color": "#7BC95A",
+      "symbol": "leaf.fill",
+      "imageFile": "s-tobias.jpg"
+    }
+  ],
+  "culpritId": "miles",
+  "ending": {
+    "truth": [
+      "Om 19:34 fotografeerde Nora de erfstukring in het blauwe doosje op de kaptafel. Rond 19:55 bracht Miles haar 'kamillethee voor de zenuwen'. Daar zaten fijngemalen slaappillen in. Om 20:11 klonk haar memo al lallend, en om 20:14 appte ze 'zo slaaaperig'.",
+      "Nora had de deur op de klink laten staan om de thee van Miles aan te pakken. Om 20:18 liep Miles weer naar binnen, pakte de ring en fotografeerde per ongeluk de lege kaptafel. Zijn oranje camerariem hangt in de spiegel op die foto.",
+      "Om 20:25 plaatste Miles een 'live zonsondergang'-foto in de groepschat. Volgens de EXIF-gegevens was die om 18:22 genomen, vlak na de zonsondergang van 18:21 op zijn eigen shotlijst. Het moest een alibi zijn, en de gasten merkten dat de zon allang onder was.",
+      "De afleidingen hebben allemaal een alibi. Tobias vertrok om 19:45 via het hek. Hazel leverde om 20:00 de sleutelkaart in en filmde vanaf 20:20 de bogen. Logan schreeuwde over zijn schuld, maar zijn voicemail van 20:24 en het bonnetje van de bar van 20:31 plaatsen hem aan de bar van het resort.",
+      "Om 23:40 stuurde Miles Nora zijn 'repetitiefoto's'. Daar zat per ongeluk de spiegelfoto tussen. De politie vond de ring bij een pandjeshuis in Brindle Bay, beleend op Miles' identiteitsbewijs om een schuld van $18,000 bij een geldschieter af te lossen. Nora werd 's middags wakker en liep om 16:00 met Grace naar het altaar.",
+      "Bedankt dat je Nora's telefoon zo zorgvuldig hebt doorzocht. De ring zit weer om Grace' vinger."
+    ],
+    "wrongVerdictNote": "Verkeerde persoon. Vergelijk wanneer Miles' 'live' zonsondergangfoto echt is genomen met de zonsondergang om 18:21, en bekijk de riem op de spiegelfoto van 20:18."
+  }
+}
