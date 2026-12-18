@@ -1,0 +1,1279 @@
+{
+  "id": "empty-register",
+  "title": "The Empty Register",
+  "language": "fr",
+  "voices": {
+    "Emily": {
+      "gender": "female"
+    },
+    "Nina": {
+      "gender": "female"
+    },
+    "Derek": {
+      "gender": "male"
+    },
+    "Carl": {
+      "gender": "male"
+    },
+    "Tasha": {
+      "gender": "female"
+    },
+    "Emma": {
+      "gender": "female"
+    }
+  },
+  "narrator": {
+    "name": "Nina Carter",
+    "role": "La grande sœur d’Emily",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "title",
+      "text": "The Empty Register",
+      "subtitle": "2026-11-26"
+    },
+    {
+      "type": "text",
+      "text": "Jeudi de Thanksgiving, le matin, devant un supermarché d’East Briar, Ohio. Le parking est presque vide. Hier soir, quelqu’un a braqué la caisse 4 juste avant la fermeture."
+    },
+    {
+      "type": "text",
+      "text": "C’est le magasin de ma sœur Emily. Personne n’a été blessé, Dieu merci. Mais le directeur affirme que le voleur a emporté l’argent de la collecte de fin d’année en plus de la caisse. Il a dit à la police qu’Emily avait forcément laissé l’enveloppe des dons là où le voleur pouvait la trouver."
+    },
+    {
+      "type": "calls",
+      "contact": "Emily (ma sœur)",
+      "attempts": 2,
+      "answered": true,
+      "answeredBy": "Emily",
+      "thoughts": [
+        "9 h 12. Le téléphone d’Emily. Direct la messagerie.",
+        "9 h 15. Je réessaie. Elle décroche."
+      ],
+      "lines": [
+        {
+          "t": 0.6,
+          "speaker": "Emily",
+          "text": "Nina ? Je suis toujours au magasin. Ils ont trouvé l’enveloppe dans le sac de Derek, et maintenant il prétend que c’est moi qui l’y ai mise."
+        },
+        {
+          "t": 6.0,
+          "speaker": "Nina",
+          "text": "C’est vrai ?"
+        },
+        {
+          "t": 7.5,
+          "speaker": "Emily",
+          "text": "Non ! Il a signé pour la prendre au bureau à dix-huit heures. J’ai la copie jaune. Regarde tout, s’il te plaît."
+        }
+      ]
+    },
+    {
+      "type": "lockscreen",
+      "time": "09:30",
+      "date": "Jeudi 26 novembre",
+      "wallpaperColor": "#253B39",
+      "notifications": [
+        {
+          "app": "Mail",
+          "title": "RH de Briar Market",
+          "body": "Suspension en attente d’un examen indépendant",
+          "time": "07:20"
+        },
+        {
+          "app": "Messages",
+          "title": "Carl Hudson (sécurité)",
+          "body": "L’agent m’a demandé d’envoyer ma déclaration écrite au dossier d’examen.",
+          "time": "08:17"
+        },
+        {
+          "app": "Messages",
+          "title": "Nina (sœur)",
+          "body": "J’arrive. Ne signe rien que tu ne comprennes pas.",
+          "time": "Hier"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Ce matin, la police a retrouvé l’enveloppe scellée dans le propre sac de Derek. Il dit maintenant qu’Emily l’y a glissée après le braquage pour le piéger. Elle a été suspendue, et elle économise pour entrer en école d’infirmières. Elle m’a confié son téléphone pour que vous puissiez lire ses messages et consulter les documents que le magasin a transmis à l’agent venu sur place."
+    },
+    {
+      "type": "text",
+      "text": "L’agent détient les preuves originales. Nous travaillons sur la copie de l’examen, pas sur les systèmes en direct du magasin. Les documents du dossier utilisent le code d’examen 6841. Ne devinez pas, s’il vous plaît. Si elle a fait une erreur, je préfère l’apprendre de vous plutôt que de Derek."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Combien manque-t-il ?",
+          "replies": [
+            "Le rapport de Derek additionne l’argent de la collecte et celui de la caisse. Commencez par la photo du comptage des dons d’Emily."
+          ]
+        },
+        {
+          "text": "Que devient le voleur ?",
+          "replies": [
+            "La police enquête séparément sur le braquage. Je veux savoir si l’enveloppe de la collecte se trouvait à la caisse au moment des faits."
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "context": "Emily et Emma ont terminé le comptage avant le braquage.",
+      "prompt": "Quelle somme en espèces ont-elles collectée pour la collecte de Thanksgiving ?",
+      "accepted": [
+        "4 860 $",
+        "4 860 dollars",
+        "4 860",
+        "4860 $",
+        "4860$",
+        "$4,860",
+        "4860",
+        "4,860",
+        "$4860",
+        "4860 dollars"
+      ],
+      "nearMisses": [
+        {
+          "answer": "315",
+          "reply": "C’est l’argent de la caisse, pas le total des dons."
+        }
+      ],
+      "correctReply": "C’est la somme collectée, pas la somme volée. Suivons-la.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": [
+          {
+            "id": "messages.c-derek",
+            "label": "Derek Miles"
+          },
+          {
+            "id": "photos.p02",
+            "label": "Enveloppe de dons scellée"
+          },
+          {
+            "id": "photos.p03",
+            "label": "Reçu de transfert du bureau"
+          },
+          {
+            "id": "videos.v01",
+            "label": "Remise au bureau (copie de sécurité)"
+          },
+          {
+            "id": "voiceMemos.r1",
+            "label": "Le mot d’Emily après la remise"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Consultez le comptage de la collecte dans Notes.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "Trouvez la note du comptage final.",
+          "appId": "notes",
+          "itemId": "n1"
+        },
+        {
+          "level": 3,
+          "text": "Emma confirme quatre mille huit cent soixante dollars dans la conversation.",
+          "appId": "messages",
+          "itemId": "c-emma"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Emily assure que les dons avaient quitté la caisse 4 avant l’incident.",
+      "prompt": "À quelle heure Derek a-t-il signé le reçu de transfert du bureau des espèces ?",
+      "accepted": [
+        "18 h 12",
+        "18h12",
+        "18:12",
+        "18 12",
+        "6 h 12 du soir",
+        "6h12",
+        "6:12 PM",
+        "6:12",
+        "1812",
+        "6 12 pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "18 h 19",
+          "reply": "C’est le message de confirmation, envoyé plus tard, pas le transfert signé."
+        }
+      ],
+      "correctReply": "L’enveloppe a changé de mains. Le reçu et la caméra documentent le même événement.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p04",
+            "label": "Rapprochement de la caisse"
+          },
+          {
+            "id": "mail.m2",
+            "label": "Rapprochement de la caisse 4 — 25 novembre"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Cherchez la preuve d’une remise.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Lisez le reçu de transfert signé.",
+          "appId": "photos",
+          "itemId": "p03"
+        },
+        {
+          "level": 3,
+          "text": "Le mémo d’Emily dit que Derek a signé à six heures douze.",
+          "appId": "voiceMemos",
+          "itemId": "r1"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "context": "La caisse et la collecte avaient des registres séparés.",
+      "prompt": "Combien d’argent manquait réellement à la caisse 4 ?",
+      "accepted": [
+        "315 $",
+        "315 dollars",
+        "315$",
+        "315,00 $",
+        "$315",
+        "315",
+        "$315.00"
+      ],
+      "nearMisses": [
+        {
+          "answer": "4860",
+          "reply": "Ce montant appartient à la collecte."
+        },
+        {
+          "answer": "5175",
+          "reply": "C’est la perte totale déclarée, tous montants confondus."
+        }
+      ],
+      "correctReply": "C’est le déficit de la caisse enregistreuse. Gardez-le séparé des dons.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-tasha",
+            "label": "Tasha Greene (cliente)"
+          },
+          {
+            "id": "videos.v02",
+            "label": "Extrait du braquage (copie de sécurité)"
+          },
+          {
+            "id": "voiceMemos.r2",
+            "label": "Message vocal de Tasha"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Consultez le rapprochement de la caisse.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Comparez l’espèce attendue et l’espèce comptée.",
+          "appId": "mail",
+          "itemId": "m2"
+        },
+        {
+          "level": 3,
+          "text": "Le solde attendu était de 315 $ et le solde compté était de zéro.",
+          "appId": "photos",
+          "itemId": "p04"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "Le témoignage de la cliente et la caméra couvrent le braquage.",
+      "prompt": "Quelle zone est restée fermée et n’a jamais été visitée par le voleur ?",
+      "accepted": [
+        "Le bureau des espèces",
+        "Bureau des espèces",
+        "le bureau",
+        "bureau",
+        "Le bureau",
+        "Cash office",
+        "the cash office",
+        "office",
+        "the office",
+        "cash-office"
+      ],
+      "nearMisses": [
+        {
+          "answer": "caisse 4",
+          "reply": "C’est bien là que le braquage a eu lieu."
+        }
+      ],
+      "correctReply": "Les documents montrent deux lieux différents. Il reste à expliquer ce qu’est devenue l’enveloppe.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": [
+          {
+            "id": "photos.p06",
+            "label": "Récapitulatif de service"
+          },
+          {
+            "id": "photos.p07",
+            "label": "Récapitulatif de la perte déclarée"
+          },
+          {
+            "id": "notes.n4",
+            "label": "Notes d’examen"
+          },
+          {
+            "id": "mail.m3",
+            "label": "Rapport de perte soumis"
+          },
+          {
+            "id": "mail.m5",
+            "label": "Suspension en attente d’un examen indépendant"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Regardez le témoignage de la cliente.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Lisez ce que Tasha a vu depuis la file.",
+          "appId": "messages",
+          "itemId": "c-tasha"
+        },
+        {
+          "level": 3,
+          "text": "La porte du bureau reste fermée pendant tout l’extrait de la caisse.",
+          "appId": "photos",
+          "itemId": "v02"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "Le rapport du directeur a maintenant été communiqué.",
+      "prompt": "Quelle perte totale Derek a-t-il déclarée en additionnant la caisse et les dons ?",
+      "accepted": [
+        "5 175 $",
+        "5 175 dollars",
+        "5 175",
+        "5175 $",
+        "5175$",
+        "$5,175",
+        "5175",
+        "5,175",
+        "$5175",
+        "5175 dollars"
+      ],
+      "nearMisses": [
+        {
+          "answer": "315",
+          "reply": "Le rapport inclut les deux montants."
+        }
+      ],
+      "correctReply": "Son rapport additionne les deux montants et affirme qu’ils se trouvaient tous les deux à la caisse 4.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lisez le rapport d’incident.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Cherchez le total plutôt que l’une ou l’autre des lignes.",
+          "appId": "mail",
+          "itemId": "m3"
+        },
+        {
+          "level": 3,
+          "text": "Le rapport additionne 315 $ et 4 860 $.",
+          "appId": "photos",
+          "itemId": "p07"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "La remise a eu lieu après le départ d’une employée.",
+      "prompt": "Qui avait pointé la sortie avant la remise de 18 h 12 ?",
+      "accepted": [
+        "Emma Ruiz",
+        "Emma",
+        "Ruiz"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Derek",
+          "reply": "Il était encore en service et a signé pour l’enveloppe."
+        }
+      ],
+      "correctReply": "Emma avait fini son service à ce moment-là. Cela ne prouve pas où est passée l’enveloppe, mais cela aide à établir qui l’a eue entre les mains.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-carl",
+            "label": "Carl Hudson (sécurité)"
+          },
+          {
+            "id": "photos.p08",
+            "label": "Enveloppe retrouvée"
+          },
+          {
+            "id": "photos.p09",
+            "label": "Détail du sceau"
+          },
+          {
+            "id": "mail.m4",
+            "label": "Procès-verbal de récupération — copie d’examen"
+          },
+          {
+            "id": "voiceMemos.r3",
+            "label": "Déclaration complémentaire de Carl"
+          },
+          {
+            "id": "mail.m6",
+            "label": "Déclaration de sécurité signée"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Regardez les messages de la deuxième compteuse.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Regardez le dernier message avant le transfert.",
+          "appId": "messages",
+          "itemId": "c-emma"
+        },
+        {
+          "level": 3,
+          "text": "Le récapitulatif de service indique qu’Emma est partie à 17 h 52.",
+          "appId": "photos",
+          "itemId": "p06"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "L’enveloppe retrouvée figure maintenant dans le dossier.",
+      "prompt": "Quel code de sceau relie l’enveloppe de dons d’origine à celle qui a été retrouvée ?",
+      "accepted": [
+        "G-804",
+        "G804",
+        "G 804",
+        "g-804"
+      ],
+      "nearMisses": [
+        {
+          "answer": "6841",
+          "reply": "C’est le code du dossier d’examen, pas celui du sceau."
+        }
+      ],
+      "correctReply": "Le même sceau intact relie le comptage, la remise et la récupération.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "mail.m7",
+            "label": "Rapprochement des pertes — corrigé"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Comparez l’enveloppe d’origine avec la photo de la preuve.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Lisez le sceau bleu sur l’enveloppe d’origine.",
+          "appId": "photos",
+          "itemId": "p02"
+        },
+        {
+          "level": 3,
+          "text": "Le procès-verbal de récupération donne le même identifiant : G-804.",
+          "appId": "photos",
+          "itemId": "p09"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "context": "L’employé de la sécurité était présent lors de la récupération de l’enveloppe.",
+      "prompt": "Dans le sac personnel de qui se trouvait l’enveloppe de dons confirmée ?",
+      "accepted": [
+        "Derek Miles",
+        "Derek",
+        "Miles",
+        "Le sac de Derek",
+        "Sac de Derek",
+        "Derek’s bag",
+        "Derek's bag"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Carl",
+          "reply": "Carl a assisté à la récupération, mais le sac appartenait à quelqu’un d’autre."
+        }
+      ],
+      "correctReply": "Les preuves de récupération relient l’enveloppe intacte à la personne qui a signé pour elle. C’est plus parlant que son seul titre.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lisez la déclaration de sécurité signée.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Trouvez à qui appartenait le sac personnel que les agents ont ouvert avant l’ouverture du magasin.",
+          "appId": "mail",
+          "itemId": "m6"
+        },
+        {
+          "level": 3,
+          "text": "Carl et le procès-verbal de récupération de la police désignent tous deux Derek Miles.",
+          "appId": "voiceMemos",
+          "itemId": "r3"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "context": "Le rapprochement indépendant est maintenant terminé.",
+      "prompt": "Quelle part de la perte déclarée a été réellement retrouvée intacte ?",
+      "accepted": [
+        "4 860 $",
+        "4 860 dollars",
+        "4 860",
+        "4860 $",
+        "4860$",
+        "$4,860",
+        "4860",
+        "4,860",
+        "$4860",
+        "4860 dollars"
+      ],
+      "nearMisses": [
+        {
+          "answer": "5175",
+          "reply": "C’est le total déclaré à l’origine."
+        },
+        {
+          "answer": "315",
+          "reply": "C’est la perte réelle et distincte du braquage."
+        }
+      ],
+      "correctReply": "Exactement. Le braquage a vidé une seule caisse. Les dons retrouvés n’en ont jamais été volés. Dites-moi maintenant qui a déposé le faux rapport combiné.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Séparez la perte avérée de la caisse des dons retrouvés.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Le rapprochement corrigé liste trois montants.",
+          "appId": "mail",
+          "itemId": "m7"
+        },
+        {
+          "level": 3,
+          "text": "L’argent retrouvé correspond au comptage complet de la collecte, 4 860 $.",
+          "appId": "mail",
+          "itemId": "m4"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Cela ne correspond pas encore aux preuves.",
+    "Vérifiez bien la source ; il y a une différence entre une affirmation et un fait confirmé.",
+    "Comparons à nouveau les documents avant de nous arrêter sur une réponse."
+  ],
+  "finalePrompt": "Qui a faussement déclaré que l’enveloppe retrouvée de la collecte avait été volée à la caisse 4 ?",
+  "phone": {
+    "ownerName": "Emily Carter",
+    "clock": "09:30",
+    "today": "2026-11-26",
+    "wallpaperColor": "#253B39",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#253B39",
+        "symbol": "photo.fill",
+        "caption": "Comptage des dons signé",
+        "imageFile": "p01_fr.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 11,
+        "markedDays": [
+          26
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Messages",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "Rien pour l’instant",
+        "placeholderCaption": "Conversations",
+        "badgeCount": 0
+      },
+      {
+        "id": "photos",
+        "name": "Photos",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "Rien pour l’instant",
+        "placeholderCaption": "Photos et vidéos",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notes",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": true,
+        "emptyMessage": "Rien pour l’instant",
+        "placeholderCaption": "Notes",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Dictaphone",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "Rien pour l’instant",
+        "placeholderCaption": "Enregistrements et messages vocaux",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "Mail",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": true,
+        "emptyMessage": "Rien pour l’instant",
+        "placeholderCaption": "Mail",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "Calendrier",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": true,
+        "emptyMessage": "Rien pour l’instant",
+        "placeholderCaption": "Calendrier",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "Fichiers",
+        "symbol": "folder.fill",
+        "color": "#8E8E93",
+        "unlockedAtStart": false,
+        "emptyMessage": "Rien pour l’instant",
+        "placeholderCaption": "Documents du dossier",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-nina",
+      "name": "Nina (sœur)",
+      "color": "#597B87",
+      "unread": false,
+      "messages": [
+        {
+          "from": "me",
+          "time": "2026-11-25T15:41",
+          "text": "Tu peux prendre la pâte à tarte en rentrant ? On est débordés."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-25T15:43",
+          "text": "C’est déjà fait. Maman dit de rentrer avant dix heures pour une fois."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-25T20:55",
+          "text": "La police est là. Ça va. Derek m’accuse pour l’argent de la collecte."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-25T20:56",
+          "text": "J’arrive. Ne signe rien que tu ne comprennes pas."
+        }
+      ]
+    },
+    {
+      "id": "c-emma",
+      "name": "Emma Ruiz",
+      "color": "#A56C60",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-11-25T17:49",
+          "text": "J’ai compté les derniers billets avec toi. 4 860 $ pile. Bon courage pour la fermeture."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-25T17:51",
+          "text": "Merci. Je l’ai scellée. G-804. Je la porte au bureau dès que la caisse 4 est couverte."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-25T17:53",
+          "text": "Je viens de pointer ma sortie. Mamie m’attend sur le parking. Écris-moi si tu as besoin."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-25T18:17",
+          "text": "Derek a signé le transfert au bureau. Tout est en ordre."
+        }
+      ]
+    },
+    {
+      "id": "c-derek",
+      "name": "Derek Miles",
+      "color": "#778D68",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-11-25T18:19",
+          "text": "J’ai le sac. J’ai signé le transfert. Merci de l’avoir compté."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-25T18:20",
+          "text": "Merci. Je retourne à la quatre."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-25T20:41",
+          "text": "Ta caisse est en déficit et le sac de la collecte a disparu. Je rédige le rapport d’incident."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-25T20:42",
+          "text": "Tu as signé pour l’enveloppe au bureau. Elle n’était pas à ma caisse."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-25T20:43",
+          "text": "Laisse la police s’en occuper."
+        }
+      ],
+      "availableAfterQuestion": 1
+    },
+    {
+      "id": "c-tasha",
+      "name": "Tasha Greene (cliente)",
+      "color": "#8980A6",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-11-25T21:12",
+          "text": "Emily, je suis désolée. J’étais derrière l’homme à la caisse 4. Je l’ai vu prendre l’argent du tiroir. Je ne l’ai jamais vu passer la porte du bureau."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-25T21:13",
+          "text": "Ce n’était pas le type qui a crié sur Derek à propos d’un remboursement, un certain Jake. Il est parti en trombe vers 19 h 40. Le voleur était plus petit et portait un sweat gris à capuche."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-25T21:15",
+          "text": "Tu pourrais le dire à l’agent ?"
+        },
+        {
+          "from": "them",
+          "time": "2026-11-25T21:18",
+          "text": "C’est déjà fait. Ils ont pris mon nom."
+        }
+      ],
+      "availableAfterQuestion": 3
+    },
+    {
+      "id": "c-carl",
+      "name": "Carl Hudson (sécurité)",
+      "color": "#9C825F",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-11-26T08:17",
+          "text": "L’agent m’a demandé d’envoyer ma déclaration écrite au dossier d’examen. J’ai assisté à la remise au bureau et j’ai regardé la caméra. Je laisse les horodatages parler d’eux-mêmes."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-26T08:19",
+          "text": "Merci d’avoir vérifié."
+        }
+      ],
+      "availableAfterQuestion": 6
+    }
+  ],
+  "photos": [
+    {
+      "id": "p01",
+      "fileName": "IMG_P01.HEIC",
+      "imageFile": "p01_fr.jpg",
+      "takenAt": "2026-11-25T17:47",
+      "location": "Salle de pause de Briar Market",
+      "color": "#597B87",
+      "symbol": "photo.fill",
+      "caption": "Comptage des dons signé",
+      "description": "Gros plan d’une feuille de comptage blanc cassé sur une table de salle de pause. Texte français parfaitement lisible : « COLLECTE DE THANKSGIVING — 25 NOV 2026 » ; « TOTAL EN ESPÈCES : $4,860.00 » ; « Compté par Emily Carter / Emma Ruiz » ; « 17 h 47 ». Deux signatures manuscrites. Aucun autre texte lisible inventé."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_P02.HEIC",
+      "imageFile": "p02_en.jpg",
+      "takenAt": "2026-11-25T17:51",
+      "location": "Comptoir d’accueil de Briar Market",
+      "color": "#A56C60",
+      "symbol": "photo.fill",
+      "caption": "Enveloppe de dons scellée",
+      "description": "Une grande enveloppe de dons beige avec une étiquette bleue d’inviolabilité portant « G-804 ». À côté de l’étiquette, texte noir manuscrit : « THANKSGIVING FOOD DRIVE ». L’enveloppe est fermée.",
+      "availableAfterQuestion": 1
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_P03.HEIC",
+      "imageFile": "p03_fr.jpg",
+      "takenAt": "2026-11-25T18:12",
+      "location": "Bureau des espèces",
+      "color": "#778D68",
+      "symbol": "photo.fill",
+      "caption": "Reçu de transfert du bureau",
+      "description": "Gros plan d’un reçu de transfert autocopiant. Texte français exact : « BRIAR MARKET — REÇU DE TRANSFERT » ; « 25 NOV 2026 18 h 12 » ; « COLLECTE / $4,860.00 / SCEAU G-804 » ; « Transféré par Emily Carter » ; « Reçu par Derek Miles ». Deux signatures.",
+      "availableAfterQuestion": 1
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_P04.HEIC",
+      "imageFile": "p04_fr.jpg",
+      "takenAt": "2026-11-25T20:46",
+      "location": "Caisse 4",
+      "color": "#8980A6",
+      "symbol": "photo.fill",
+      "caption": "Rapprochement de la caisse",
+      "description": "Rapport de rapprochement imprimé : « CAISSE 4 / 25 NOV 2026 » ; « Total attendu du tiroir $315.00 » ; « Total réel du tiroir $0.00 » ; « Déficit en espèces $315.00 ». Aucun montant caritatif n’apparaît.",
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_P05.HEIC",
+      "imageFile": "p05_en.jpg",
+      "takenAt": "2026-11-25T15:10",
+      "location": "Hall de Briar Market",
+      "color": "#9C825F",
+      "symbol": "photo.fill",
+      "caption": "Présentoir de la collecte de Thanksgiving",
+      "description": "Un modeste hall de supermarché avec des boîtes de conserve collectées pour la charité, des citrouilles en papier et une pancarte écrite à la main en anglais « GIVE WHAT YOU CAN ». Un chariot de courses à côté du présentoir."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_P06.HEIC",
+      "imageFile": "p06_fr.jpg",
+      "takenAt": "2026-11-25T18:02",
+      "location": "Salle de pause de Briar Market",
+      "color": "#68778A",
+      "symbol": "photo.fill",
+      "caption": "Récapitulatif de service",
+      "description": "Impression de l’écran de la pointeuse : « EMMA RUIZ — SORTIE 17 h 52 » ; « EMILY CARTER — EN SERVICE » ; « DEREK MILES — EN SERVICE ». Date : « 25 NOV 2026 ».",
+      "availableAfterQuestion": 4
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_P07.HEIC",
+      "imageFile": "p07_fr.jpg",
+      "takenAt": "2026-11-25T21:04",
+      "location": "Bureau de la sécurité",
+      "color": "#597B87",
+      "symbol": "photo.fill",
+      "caption": "Récapitulatif de la perte déclarée",
+      "description": "Rapport d’incident imprimé signé par Derek Miles. Texte français : « Perte du tiroir-caisse $315.00 » ; « Enveloppe de la collecte $4,860.00 » ; « Perte totale déclarée $5,175.00 » ; « Lieu des deux montants : caisse 4. » Le pied de page indique « Soumis à 20 h 49, 25 NOV 2026 ».",
+      "availableAfterQuestion": 4
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_P08.HEIC",
+      "imageFile": "p08_en.jpg",
+      "takenAt": "2026-11-26T08:02",
+      "location": "Salle des scellés de la police (supplément au dossier)",
+      "color": "#A56C60",
+      "symbol": "photo.fill",
+      "caption": "Enveloppe retrouvée",
+      "description": "Photo de preuve autorisée de l’enveloppe beige intacte retrouvée. Étiquette de sécurité bleue visible « G-804 » ; fiche de preuve simple « RECOVERED PROPERTY / BRIAR MARKET / NOV 26 ». Le contenu n’est pas visible.",
+      "availableAfterQuestion": 6
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_P09.HEIC",
+      "imageFile": "p09_en.jpg",
+      "takenAt": "2026-11-26T08:04",
+      "location": "Salle des scellés de la police (supplément au dossier)",
+      "color": "#778D68",
+      "symbol": "photo.fill",
+      "caption": "Détail du sceau",
+      "description": "Photo plus rapprochée de l’étiquette bleue distinctive intacte marquée « G-804 » ; correspond à p02. Aucun identifiant personnel ni adresse réels.",
+      "availableAfterQuestion": 6
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_P10.HEIC",
+      "imageFile": "p10_en.jpg",
+      "takenAt": "2026-11-25T17:08",
+      "location": "Salle du personnel de Briar Market",
+      "color": "#8980A6",
+      "symbol": "photo.fill",
+      "caption": "Formulaires scolaires",
+      "description": "La brochure du cursus d’infirmière d’Emily, un café et un badge d’employée de supermarché. Texte visible sur la brochure : « NURSING PROGRAM / APPLICATION CHECKLIST ». Un détail personnel sans valeur de preuve."
+    }
+  ],
+  "videos": [
+    {
+      "id": "v01",
+      "fileName": "VID_V01.MOV",
+      "videoFile": "v01_en.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2026-11-25T18:12",
+      "durationSec": 12,
+      "location": "Entrée du bureau des espèces",
+      "caption": "Remise au bureau (copie de sécurité)",
+      "description": "Caméra de sécurité fixe, incrustation « NOV 25 2026 6:12 PM ». Emily remet à Derek une enveloppe beige à étiquette bleue. Tous deux signent un reçu sur le comptoir. Derek garde l’enveloppe. Le court extrait est continu. On ne voit pas l’intérieur de l’enveloppe.",
+      "color": "#2B3441",
+      "symbol": "video.fill",
+      "availableAfterQuestion": 1
+    },
+    {
+      "id": "v02",
+      "fileName": "VID_V02.MOV",
+      "videoFile": "v02_en.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2026-11-25T20:24",
+      "durationSec": 12,
+      "location": "Caisse 4",
+      "caption": "Extrait du braquage (copie de sécurité)",
+      "description": "Images continues en plan large de la caméra de caisse, incrustation « NOV 25 2026 8:24 PM ». Une caissière effrayée se tient à l’écart d’une caisse ouverte ; une personne prend l’argent du tiroir et quitte le champ. Aucune des deux n’entre dans la porte du bureau des espèces, visible fermée dans le plan large. La violence reste hors champ ; aucune arme visible.",
+      "color": "#2B3441",
+      "symbol": "video.fill",
+      "availableAfterQuestion": 3
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Totaux de la collecte",
+      "modifiedAt": "2026-11-25T17:48",
+      "body": "Comptage final : 4 860 $. Sceau G-804. Emma a compté avec moi. Faire signer le transfert à Derek avant de retourner à la caisse 4."
+    },
+    {
+      "id": "n2",
+      "title": "Courses de Thanksgiving",
+      "modifiedAt": "2026-11-24T18:12",
+      "body": "Pâte à tarte\nSauce aux airelles\nCidre pétillant de Maman\nPetits pains en plus pour Nina"
+    },
+    {
+      "id": "n3",
+      "title": "Rappels de fermeture",
+      "modifiedAt": "2026-11-25T10:20",
+      "body": "Caisse 4 — rapprocher le tiroir à la fermeture. L’argent de la collecte va séparément au bureau des espèces. Garder la copie signée du transfert."
+    },
+    {
+      "id": "n4",
+      "title": "Notes d’examen",
+      "modifiedAt": "2026-11-26T07:40",
+      "body": "L’agent nous a autorisés à partager les documents du magasin liés à ma suspension. Code d’export du dossier : 6841. Ne touchez pas aux fichiers originaux.",
+      "availableAfterQuestion": 4
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Équipe communautaire de Briar Market",
+      "address": "community@briar-market.example",
+      "to": "Emily Carter",
+      "subject": "Procédures de la collecte de Thanksgiving",
+      "time": "2026-11-24T11:10",
+      "body": "L’enveloppe de la collecte doit être comptée par deux employés et transférée au bureau des espèces avec la signature du destinataire. Ne mélangez jamais les dons et l’argent des caisses. Le compte des dons est rapproché séparément après les fêtes.",
+      "unread": false,
+      "attachments": []
+    },
+    {
+      "id": "m2",
+      "from": "Caisses de Briar Market (POS)",
+      "address": "register@briar-market.example",
+      "to": "Emily Carter",
+      "subject": "Rapprochement de la caisse 4 — 25 novembre",
+      "time": "2026-11-25T20:46",
+      "body": "Caisse 4 / fermeture de service. Espèces attendues : 315,00 $. Espèces comptées : 0,00 $. Déficit en espèces : 315,00 $. Les fonds de la collecte sont exclus du rapprochement du POS.",
+      "unread": true,
+      "attachments": [],
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "m3",
+      "from": "Examen des incidents du magasin",
+      "address": "review@briar-market.example",
+      "to": "Emily Carter",
+      "subject": "Rapport de perte soumis",
+      "time": "2026-11-25T20:49",
+      "body": "Derek Miles a soumis une perte combinée de 5 175,00 $ : 315,00 $ en espèces de caisse et 4 860,00 $ de dons de la collecte. Lieu déclaré au moment du vol : caisse 4 pour les deux montants.",
+      "unread": true,
+      "attachments": [],
+      "availableAfterQuestion": 4
+    },
+    {
+      "id": "m4",
+      "from": "Coordinateur de l’examen indépendant",
+      "address": "review-coordinator@briar-market.example",
+      "to": "Emily Carter",
+      "subject": "Procès-verbal de récupération — copie d’examen",
+      "time": "2026-11-26T08:08",
+      "body": "Copié du supplément au dossier de police avec l’autorisation de l’agent : avant l’ouverture du magasin, les agents ont fouillé les sacs de tout le personnel de fermeture. L’étiquette de sécurité G-804 a été retrouvée intacte dans le sac personnel de Derek Miles. Le sac a été identifié par Derek et consigné en sa présence. L’argent a été compté avec un second agent : 4 860,00 $. Il s’agit d’une récupération distincte du braquage de la caisse.",
+      "unread": true,
+      "attachments": [],
+      "availableAfterQuestion": 6
+    },
+    {
+      "id": "m5",
+      "from": "RH de Briar Market",
+      "address": "hr@briar-market.example",
+      "to": "Emily Carter",
+      "subject": "Suspension en attente d’un examen indépendant",
+      "time": "2026-11-26T07:20",
+      "body": "La suspension temporaire d’Emily n’est pas une constatation de faute. Conservez les documents et envoyez toute correction au coordinateur de l’examen indépendant. L’enquête sur le braquage reste distincte du rapprochement des dons.",
+      "unread": true,
+      "attachments": [],
+      "availableAfterQuestion": 4
+    },
+    {
+      "id": "m6",
+      "from": "Carl Hudson",
+      "address": "security@briar-market.example",
+      "to": "Emily Carter",
+      "subject": "Déclaration de sécurité signée",
+      "time": "2026-11-26T08:20",
+      "body": "J’ai assisté au transfert signé à Derek à 18 h 12. Après le braquage, l’agent intervenu a examiné les images du bureau et des caisses. À 7 h 58 le lendemain matin, avant l’ouverture du magasin, les agents ont fouillé les sacs de tous les employés du service de fermeture. On a demandé à Derek d’ouvrir son sac personnel. J’étais présent quand ils ont trouvé l’enveloppe de la collecte à sceau bleu et compté l’argent. Elle était intacte. Le sceau portait G-804. Derek a alors dit qu’Emily avait dû la glisser dans son sac après le braquage. Je ne peux pas dire quelles étaient les intentions de Derek, mais son rapport de perte était inexact. Signé : Carl Hudson, 8 h 20, 26 novembre.",
+      "unread": true,
+      "attachments": [],
+      "availableAfterQuestion": 6
+    },
+    {
+      "id": "m7",
+      "from": "Coordinateur de l’examen indépendant",
+      "address": "review-coordinator@briar-market.example",
+      "to": "Emily Carter",
+      "subject": "Rapprochement des pertes — corrigé",
+      "time": "2026-11-26T09:05",
+      "body": "Perte déclarée : 5 175,00 $. Perte de caisse vérifiée : 315,00 $. Argent de la collecte retrouvé et vérifié : 4 860,00 $. Le reçu de transfert et la caméra du bureau placent l’enveloppe scellée sous la garde de Derek Miles à 18 h 12, plus de deux heures avant le braquage ; elle n’a donc pas pu être glissée dans son sac après coup. Aucune preuve que l’argent de la collecte se trouvait dans la caisse au moment du braquage. La fausse déclaration sera examinée séparément. Aucune conclusion sur l’identité du véritable voleur.",
+      "unread": true,
+      "attachments": [],
+      "availableAfterQuestion": 7
+    }
+  ],
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Comptage de la collecte",
+      "start": "2026-11-25T17:30",
+      "end": "2026-11-25T17:50",
+      "location": "Salle de pause de Briar Market",
+      "note": "Compter avec Emma et photographier le formulaire.",
+      "allDay": false,
+      "color": "#638CA7"
+    },
+    {
+      "id": "e2",
+      "title": "Dîner de Thanksgiving chez Maman",
+      "start": "2026-11-26T15:00",
+      "end": "2026-11-26T19:00",
+      "location": "Maison de famille",
+      "note": "Apporter la tarte et des petits pains en plus.",
+      "allDay": false,
+      "color": "#638CA7"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r1",
+      "kind": "memo",
+      "title": "Le mot d’Emily après la remise",
+      "recordedAt": "2026-11-25T18:16",
+      "durationSec": 12,
+      "transcript": [
+        {
+          "t": 0.4,
+          "speaker": "Emily",
+          "text": "Derek a signé à six heures douze. Le sac est sous sa garde. J’ai gardé la copie jaune parce que je sais à quel point la fermeture est chaotique avant Thanksgiving."
+        }
+      ],
+      "availableAfterQuestion": 1
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "title": "Message vocal de Tasha",
+      "recordedAt": "2026-11-25T21:15",
+      "durationSec": 15,
+      "transcript": [
+        {
+          "t": 0.4,
+          "speaker": "Tasha",
+          "text": "C’est Tasha Greene, de la caisse quatre. J’ai dit à l’agent ce que j’ai vu. La personne a pris l’argent du tiroir. Je regardais droit vers la porte du bureau et elle est restée fermée."
+        }
+      ],
+      "caller": "Tasha",
+      "availableAfterQuestion": 3
+    },
+    {
+      "id": "r3",
+      "kind": "memo",
+      "title": "Déclaration complémentaire de Carl",
+      "recordedAt": "2026-11-26T08:23",
+      "durationSec": 19,
+      "transcript": [
+        {
+          "t": 0.4,
+          "speaker": "Carl",
+          "text": "La police m’a demandé ce qu’était devenu le sac de la collecte. J’ai vu Derek le recevoir au bureau des espèces. Ce matin, les agents ont fouillé nos sacs avant l’ouverture, et j’ai reconnu la même enveloppe scellée dans le sien. J’étais présent pour l’inventaire de la récupération."
+        }
+      ],
+      "availableAfterQuestion": 6
+    }
+  ],
+  "suspects": [
+    {
+      "id": "emma",
+      "name": "Emma Ruiz",
+      "role": "Caissière et seconde compteuse",
+      "color": "#597B87",
+      "symbol": "person.fill",
+      "imageFile": "s-emma.jpg"
+    },
+    {
+      "id": "carl",
+      "name": "Carl Hudson",
+      "role": "Employé de la sécurité du magasin",
+      "color": "#A56C60",
+      "symbol": "person.fill",
+      "imageFile": "s-carl.jpg"
+    },
+    {
+      "id": "derek",
+      "name": "Derek Miles",
+      "role": "Directeur du magasin",
+      "color": "#778D68",
+      "symbol": "person.fill",
+      "imageFile": "s-derek.jpg"
+    },
+    {
+      "id": "jake",
+      "name": "Jake Miller",
+      "role": "Client qui s’est disputé avec le personnel",
+      "color": "#8980A6",
+      "symbol": "person.fill",
+      "imageFile": "s-jake.jpg"
+    }
+  ],
+  "culpritId": "derek",
+  "ending": {
+    "truth": [
+      "Emily et Emma ont compté 4 860 $ et les ont scellés sous le code G-804. Le reçu, la caméra et le propre message de Derek établissent qu’il a pris l’enveloppe au bureau des espèces à 18 h 12.",
+      "Le braquage de 20 h 24 était un incident distinct. Le déficit de la caisse était de 315 $. Le témoignage de Tasha et la caméra de caisse montrent que personne n’est entré dans le bureau.",
+      "Derek a soumis un rapport de perte combiné de 5 175 $ et a décrit les deux montants comme se trouvant à la caisse 4, contredisant son propre transfert signé. Emma avait déjà pointé sa sortie avant la remise.",
+      "Quand les agents ont fouillé les sacs du personnel de fermeture le lendemain matin, l’enveloppe intacte G-804 et ses 4 860 $ ont été trouvées dans le sac personnel de Derek. Il a affirmé qu’Emily l’y avait glissée après le braquage, mais il avait signé pour la prendre à 18 h 12, plus de deux heures plus tôt. Le procès-verbal de récupération et la déclaration signée de Carl corroborent les preuves.",
+      "Ces documents conduisent à conclure que Derek a gardé l’argent de la charité et l’a faussement imputé au braquage. Le braquage lui-même reste une enquête distincte ; nous ne pouvons pas déterminer l’identité du voleur à partir de ces documents. Après examen du rapprochement corrigé, les RH ont levé la suspension d’Emily. La collecte a reçu son argent, et Emily a enfin pu s’asseoir à table pour le dîner de Thanksgiving en famille."
+    ],
+    "wrongVerdictNote": "Cette personne ne relie pas les trois pièces : le reçu signé du bureau des espèces, le faux rapport de perte combiné et le sceau retrouvé G-804."
+  },
+  "files": {
+    "passcode": "6841",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "review-summary.txt",
+        "type": "text",
+        "date": "2026-11-26",
+        "size": "2 KB",
+        "description": "Page de garde de l’examen indépendant de l’incident",
+        "textBody": "Copie d’examen, fournie avec le consentement d’Emily Carter. Les enregistrements, reçus et biens retrouvés originaux restent auprès des dépositaires compétents. Ce dossier est une copie de commodité, pas un substitut aux originaux. Le braquage de la caisse et le manque de la collecte doivent être évalués séparément.",
+        "color": "#697B85",
+        "symbol": "doc.text.fill"
+      },
+      {
+        "id": "d2",
+        "name": "cash-office-transfer.txt",
+        "type": "text",
+        "date": "2026-11-25",
+        "size": "2 KB",
+        "description": "Reçu de transfert du bureau transcrit",
+        "textBody": "25 NOV 2026 — 18 h 12\nEspèces de la collecte : 4 860,00 $\nSceau : G-804\nTransféré par : Emily Carter\nReçu par : Derek Miles\nTranscrit d’après p03, recoupé avec la caméra du bureau v01.",
+        "color": "#697B85",
+        "symbol": "doc.text.fill"
+      }
+    ]
+  }
+}

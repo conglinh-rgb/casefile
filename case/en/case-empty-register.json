@@ -1,0 +1,1249 @@
+{
+  "id": "empty-register",
+  "title": "The Empty Register",
+  "language": "en",
+  "voices": {
+    "Emily": {
+      "gender": "female"
+    },
+    "Nina": {
+      "gender": "female"
+    },
+    "Derek": {
+      "gender": "male"
+    },
+    "Carl": {
+      "gender": "male"
+    },
+    "Tasha": {
+      "gender": "female"
+    },
+    "Emma": {
+      "gender": "female"
+    }
+  },
+  "narrator": {
+    "name": "Nina Carter",
+    "role": "Emily’s older sister",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "title",
+      "text": "The Empty Register",
+      "subtitle": "2026-11-26"
+    },
+    {
+      "type": "text",
+      "text": "Thanksgiving morning, outside a grocery store in East Briar, Ohio. The parking lot is almost empty. Last night someone held up Lane 4 just before closing."
+    },
+    {
+      "type": "text",
+      "text": "That's my sister Emily's store. Nobody was hurt, thank God. But the manager says the robber took the money from the holiday food drive as well as the register. He told police Emily must have left the donation envelope where the robber could find it."
+    },
+    {
+      "type": "calls",
+      "contact": "Emily (my sister)",
+      "attempts": 2,
+      "answered": true,
+      "answeredBy": "Emily",
+      "thoughts": [
+        "9:12 AM. Emily’s phone. Straight to voicemail.",
+        "9:15 AM. Again. She picks up."
+      ],
+      "lines": [
+        {
+          "t": 0.6,
+          "speaker": "Emily",
+          "text": "Nina? I’m still at the store. They found the envelope in Derek’s bag, and now he’s saying I put it there."
+        },
+        {
+          "t": 6.0,
+          "speaker": "Nina",
+          "text": "Did you?"
+        },
+        {
+          "t": 7.5,
+          "speaker": "Emily",
+          "text": "No! He signed for it in the office at six. I have the yellow copy. Just look at everything, please."
+        }
+      ]
+    },
+    {
+      "type": "lockscreen",
+      "time": "09:30",
+      "date": "Thursday, November 26",
+      "wallpaperColor": "#253B39",
+      "notifications": [
+        {
+          "app": "Mail",
+          "title": "Briar Market HR",
+          "body": "Suspension pending independent review",
+          "time": "07:20"
+        },
+        {
+          "app": "Messages",
+          "title": "Carl Hudson (security)",
+          "body": "The officer asked me to send my written statement to the review file.",
+          "time": "08:17"
+        },
+        {
+          "app": "Messages",
+          "title": "Nina (sister)",
+          "body": "I’m on my way. Don’t sign anything you don’t understand.",
+          "time": "Yesterday"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "This morning the police found the sealed envelope in Derek’s own bag. Now he says Emily slipped it in there after the robbery to frame him. She’s been suspended, and she’s been saving for nursing school. She gave me her phone so you can see her messages and the records the store shared with the responding officer."
+    },
+    {
+      "type": "text",
+      "text": "The officer has the original evidence. We're working from the review copy, not the store's live systems. The case documents use the review code 6841. Please don't guess. If she made a mistake, I'd rather hear it from you than from Derek."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "How much is missing?",
+          "replies": [
+            "Derek's report combines the food-drive money and the register cash. Start with Emily's photo of the donation count."
+          ]
+        },
+        {
+          "text": "What happened to the robber?",
+          "replies": [
+            "The police are investigating the robbery separately. I want to know whether the charity envelope was ever at the register when it happened."
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "context": "Emily and Emma finished the count before the robbery.",
+      "prompt": "How much cash did they collect for the Thanksgiving food drive?",
+      "accepted": [
+        "$4,860",
+        "4860",
+        "4,860",
+        "$4860",
+        "4860 dollars"
+      ],
+      "nearMisses": [
+        {
+          "answer": "315",
+          "reply": "That is the register cash, not the donation total."
+        }
+      ],
+      "correctReply": "That is the amount collected, not the amount stolen. Let’s follow it.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": [
+          {
+            "id": "messages.c-derek",
+            "label": "Derek Miles"
+          },
+          {
+            "id": "photos.p02",
+            "label": "Sealed donation envelope"
+          },
+          {
+            "id": "photos.p03",
+            "label": "Office transfer receipt"
+          },
+          {
+            "id": "videos.v01",
+            "label": "Office handoff (security copy)"
+          },
+          {
+            "id": "voiceMemos.r1",
+            "label": "Emily’s note after the handoff"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Check the food-drive count in Notes.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "Find the final count entry.",
+          "appId": "notes",
+          "itemId": "n1"
+        },
+        {
+          "level": 3,
+          "text": "Emma confirms four thousand eight hundred sixty dollars in the chat.",
+          "appId": "messages",
+          "itemId": "c-emma"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Emily insists the donations left Lane 4 before the incident.",
+      "prompt": "At what time did Derek sign the cash-office transfer receipt?",
+      "accepted": [
+        "6:12 PM",
+        "6:12",
+        "18:12",
+        "1812",
+        "6 12 pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "6:19 PM",
+          "reply": "That is the later confirmation message, not the signed transfer."
+        }
+      ],
+      "correctReply": "The envelope changed custody. The receipt and the camera document the same event.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p04",
+            "label": "Drawer reconciliation"
+          },
+          {
+            "id": "mail.m2",
+            "label": "Lane 4 reconciliation — November 25"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Look for proof of a handoff.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Read the signed transfer receipt.",
+          "appId": "photos",
+          "itemId": "p03"
+        },
+        {
+          "level": 3,
+          "text": "Emily’s memo says Derek signed at twelve after six.",
+          "appId": "voiceMemos",
+          "itemId": "r1"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "context": "The register and the fundraiser had separate ledgers.",
+      "prompt": "How much cash was actually missing from Lane 4?",
+      "accepted": [
+        "$315",
+        "315",
+        "315 dollars",
+        "$315.00"
+      ],
+      "nearMisses": [
+        {
+          "answer": "4860",
+          "reply": "That amount belongs to the fundraiser."
+        },
+        {
+          "answer": "5175",
+          "reply": "That is the combined reported loss."
+        }
+      ],
+      "correctReply": "That is the POS shortage. Keep it separate from the donations.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-tasha",
+            "label": "Tasha Greene (customer)"
+          },
+          {
+            "id": "videos.v02",
+            "label": "Robbery excerpt (security copy)"
+          },
+          {
+            "id": "voiceMemos.r2",
+            "label": "Tasha’s voicemail"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Check the register reconciliation.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Compare expected cash and counted cash.",
+          "appId": "mail",
+          "itemId": "m2"
+        },
+        {
+          "level": 3,
+          "text": "The expected balance was $315 and the counted balance was zero.",
+          "appId": "photos",
+          "itemId": "p04"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "The customer’s account and the camera cover the robbery.",
+      "prompt": "Which area stayed closed and was never entered by the robber?",
+      "accepted": [
+        "Cash office",
+        "the cash office",
+        "office",
+        "the office",
+        "cash-office"
+      ],
+      "nearMisses": [
+        {
+          "answer": "lane 4",
+          "reply": "That is where the robbery did occur."
+        }
+      ],
+      "correctReply": "The records show two different locations. We still need to account for the envelope.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": [
+          {
+            "id": "photos.p06",
+            "label": "Shift summary"
+          },
+          {
+            "id": "photos.p07",
+            "label": "Reported loss summary"
+          },
+          {
+            "id": "notes.n4",
+            "label": "Review notes"
+          },
+          {
+            "id": "mail.m3",
+            "label": "Submitted loss report"
+          },
+          {
+            "id": "mail.m5",
+            "label": "Suspension pending independent review"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Look at the customer’s statement.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Read what Tasha saw from the line.",
+          "appId": "messages",
+          "itemId": "c-tasha"
+        },
+        {
+          "level": 3,
+          "text": "The office door stays closed throughout the checkout clip.",
+          "appId": "photos",
+          "itemId": "v02"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "The manager’s report has now been shared.",
+      "prompt": "What total loss did Derek report after combining the register and donations?",
+      "accepted": [
+        "$5,175",
+        "5175",
+        "5,175",
+        "$5175",
+        "5175 dollars"
+      ],
+      "nearMisses": [
+        {
+          "answer": "315",
+          "reply": "The report includes both amounts."
+        }
+      ],
+      "correctReply": "His report combines the two amounts and claims they were both at Lane 4.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Read the incident report.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Look for the total rather than either separate line.",
+          "appId": "mail",
+          "itemId": "m3"
+        },
+        {
+          "level": 3,
+          "text": "The report adds $315 and $4,860.",
+          "appId": "photos",
+          "itemId": "p07"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "The handoff happened after one employee had already clocked out.",
+      "prompt": "Who had signed out before the 6:12 PM handoff?",
+      "accepted": [
+        "Emma Ruiz",
+        "Emma",
+        "Ruiz"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Derek",
+          "reply": "He was still on duty and signed for the envelope."
+        }
+      ],
+      "correctReply": "Emma was off shift by then. That does not prove where the envelope went, but it helps establish who handled it.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-carl",
+            "label": "Carl Hudson (security)"
+          },
+          {
+            "id": "photos.p08",
+            "label": "Recovered envelope"
+          },
+          {
+            "id": "photos.p09",
+            "label": "Seal detail"
+          },
+          {
+            "id": "mail.m4",
+            "label": "Recovery record — review copy"
+          },
+          {
+            "id": "voiceMemos.r3",
+            "label": "Carl’s supplemental statement"
+          },
+          {
+            "id": "mail.m6",
+            "label": "Signed security statement"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Check the second counter’s messages.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Look at the last message before the transfer.",
+          "appId": "messages",
+          "itemId": "c-emma"
+        },
+        {
+          "level": 3,
+          "text": "The shift summary says Emma was out at 5:52 PM.",
+          "appId": "photos",
+          "itemId": "p06"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "The recovered envelope now appears in the case file.",
+      "prompt": "Which seal code matches the original donation envelope to the recovered one?",
+      "accepted": [
+        "G-804",
+        "G804",
+        "G 804",
+        "g-804"
+      ],
+      "nearMisses": [
+        {
+          "answer": "6841",
+          "reply": "That is the review folder code, not the seal."
+        }
+      ],
+      "correctReply": "The same intact seal connects the count, handoff and recovery.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "mail.m7",
+            "label": "Loss reconciliation — corrected"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Compare the original envelope with the evidence photo.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Read the blue seal on the original envelope.",
+          "appId": "photos",
+          "itemId": "p02"
+        },
+        {
+          "level": 3,
+          "text": "The recovery record gives the same identifier: G-804.",
+          "appId": "photos",
+          "itemId": "p09"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "context": "The security employee was present when the envelope was recovered.",
+      "prompt": "Whose personal bag contained the confirmed donation envelope?",
+      "accepted": [
+        "Derek Miles",
+        "Derek",
+        "Miles",
+        "Derek’s bag",
+        "Derek's bag"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Carl",
+          "reply": "Carl witnessed the recovery, but the bag belonged to someone else."
+        }
+      ],
+      "correctReply": "The recovery evidence links the intact envelope to the person who signed for it. That is stronger than his title alone.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Read the signed security statement.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Find whose personal bag the officers opened before the store opened.",
+          "appId": "mail",
+          "itemId": "m6"
+        },
+        {
+          "level": 3,
+          "text": "Carl and the police recovery record both identify Derek Miles.",
+          "appId": "voiceMemos",
+          "itemId": "r3"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "context": "The independent reconciliation is now complete.",
+      "prompt": "How much of the reported loss was actually recovered intact?",
+      "accepted": [
+        "$4,860",
+        "4860",
+        "4,860",
+        "$4860",
+        "4860 dollars"
+      ],
+      "nearMisses": [
+        {
+          "answer": "5175",
+          "reply": "That is the original reported total."
+        },
+        {
+          "answer": "315",
+          "reply": "That is the separate actual robbery loss."
+        }
+      ],
+      "correctReply": "Exactly. The robbery emptied one register. The recovered donations were never stolen from it. Now tell me who filed the false combined report.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Separate the verified drawer loss from the recovered donations.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "The corrected reconciliation lists three figures.",
+          "appId": "mail",
+          "itemId": "m7"
+        },
+        {
+          "level": 3,
+          "text": "The recovered money equals the full food-drive count, $4,860.",
+          "appId": "mail",
+          "itemId": "m4"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "That doesn't line up with the evidence yet.",
+    "Check the source carefully; there is a difference between a claim and a confirmed fact.",
+    "Let's compare the records again before we settle on an answer."
+  ],
+  "finalePrompt": "Who falsely reported the recovered food-drive envelope as stolen from Lane 4?",
+  "phone": {
+    "ownerName": "Emily Carter",
+    "clock": "09:30",
+    "today": "2026-11-26",
+    "wallpaperColor": "#253B39",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#253B39",
+        "symbol": "photo.fill",
+        "caption": "Signed donation count",
+        "imageFile": "p01_en.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 11,
+        "markedDays": [
+          26
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Messages",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "No items yet",
+        "placeholderCaption": "Conversations",
+        "badgeCount": 0
+      },
+      {
+        "id": "photos",
+        "name": "Photos",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "No items yet",
+        "placeholderCaption": "Photos and video clips",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notes",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": true,
+        "emptyMessage": "No items yet",
+        "placeholderCaption": "Notes",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Voice Memos",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "No items yet",
+        "placeholderCaption": "Recordings and voicemails",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "Mail",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": true,
+        "emptyMessage": "No items yet",
+        "placeholderCaption": "Mail",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "Calendar",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": true,
+        "emptyMessage": "No items yet",
+        "placeholderCaption": "Calendar",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "Files",
+        "symbol": "folder.fill",
+        "color": "#8E8E93",
+        "unlockedAtStart": false,
+        "emptyMessage": "No items yet",
+        "placeholderCaption": "Case documents",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-nina",
+      "name": "Nina (sister)",
+      "color": "#597B87",
+      "unread": false,
+      "messages": [
+        {
+          "from": "me",
+          "time": "2026-11-25T15:41",
+          "text": "Can you grab the pie crust on your way home? We’re slammed."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-25T15:43",
+          "text": "Already did. Mom says come home before ten for once."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-25T20:55",
+          "text": "Police are here. I’m okay. Derek’s blaming me for the food drive money."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-25T20:56",
+          "text": "I’m on my way. Don’t sign anything you don’t understand."
+        }
+      ]
+    },
+    {
+      "id": "c-emma",
+      "name": "Emma Ruiz",
+      "color": "#A56C60",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-11-25T17:49",
+          "text": "Counted the last bills with you. $4,860 exactly. Good luck with the close."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-25T17:51",
+          "text": "Thanks. I sealed it. G-804. I’ll take it to the office as soon as Lane 4 is covered."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-25T17:53",
+          "text": "I just clocked out. Grandma’s waiting in the lot. Text me if you need me."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-25T18:17",
+          "text": "Derek signed the office transfer. All set."
+        }
+      ]
+    },
+    {
+      "id": "c-derek",
+      "name": "Derek Miles",
+      "color": "#778D68",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-11-25T18:19",
+          "text": "Got the bag. I signed the transfer. Thanks for counting it."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-25T18:20",
+          "text": "Thanks. I’m back on four."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-25T20:41",
+          "text": "Your lane is short and the food drive bag is missing. I’m writing the incident report."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-25T20:42",
+          "text": "You signed for it in the office. It wasn’t at my register."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-25T20:43",
+          "text": "Let the police deal with it."
+        }
+      ],
+      "availableAfterQuestion": 1
+    },
+    {
+      "id": "c-tasha",
+      "name": "Tasha Greene (customer)",
+      "color": "#8980A6",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-11-25T21:12",
+          "text": "Emily, I’m sorry. I was behind the man at Lane 4. I saw him take the drawer cash. I never saw him go through the office door."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-25T21:13",
+          "text": "It wasn’t the guy who yelled at Derek about a refund, Jake something. He stormed out around 7:40. The robber was shorter and wore a gray hoodie."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-25T21:15",
+          "text": "Could you tell the officer that?"
+        },
+        {
+          "from": "them",
+          "time": "2026-11-25T21:18",
+          "text": "Already did. They took my name."
+        }
+      ],
+      "availableAfterQuestion": 3
+    },
+    {
+      "id": "c-carl",
+      "name": "Carl Hudson (security)",
+      "color": "#9C825F",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-11-26T08:17",
+          "text": "The officer asked me to send my written statement to the review file. I watched the office handoff and reviewed the camera. I’ll let the timestamps speak for themselves."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-26T08:19",
+          "text": "Thank you for checking it."
+        }
+      ],
+      "availableAfterQuestion": 6
+    }
+  ],
+  "photos": [
+    {
+      "id": "p01",
+      "fileName": "IMG_P01.HEIC",
+      "imageFile": "p01_en.jpg",
+      "takenAt": "2026-11-25T17:47",
+      "location": "Briar Market break room",
+      "color": "#597B87",
+      "symbol": "photo.fill",
+      "caption": "Signed donation count",
+      "description": "Close-up of an off-white count sheet on a break-room table. Clearly legible English text: \"THANKSGIVING FOOD DRIVE — NOV 25, 2026\"; \"CASH TOTAL: $4,860.00\"; \"Counted by Emily Carter / Emma Ruiz\"; \"5:47 PM\". Two handwritten signatures. No other legible invented text."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_P02.HEIC",
+      "imageFile": "p02_en.jpg",
+      "takenAt": "2026-11-25T17:51",
+      "location": "Briar Market checkout desk",
+      "color": "#A56C60",
+      "symbol": "photo.fill",
+      "caption": "Sealed donation envelope",
+      "description": "A large tan donation envelope with a blue tamper-evident label reading \"G-804\". Beside the label, black handwritten text: \"THANKSGIVING FOOD DRIVE\". The envelope is closed.",
+      "availableAfterQuestion": 1
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_P03.HEIC",
+      "imageFile": "p03_en.jpg",
+      "takenAt": "2026-11-25T18:12",
+      "location": "Cash office",
+      "color": "#778D68",
+      "symbol": "photo.fill",
+      "caption": "Office transfer receipt",
+      "description": "Close-up of carbonless transfer receipt. Exact English text: \"BRIAR MARKET — TRANSFER RECEIPT\"; \"NOV 25, 2026 6:12 PM\"; \"FOOD DRIVE / $4,860.00 / SEAL G-804\"; \"Transferred by Emily Carter\"; \"Received by Derek Miles\". Two signatures.",
+      "availableAfterQuestion": 1
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_P04.HEIC",
+      "imageFile": "p04_en.jpg",
+      "takenAt": "2026-11-25T20:46",
+      "location": "Lane 4",
+      "color": "#8980A6",
+      "symbol": "photo.fill",
+      "caption": "Drawer reconciliation",
+      "description": "Printed reconciliation report: \"LANE 4 / NOV 25, 2026\"; \"Expected drawer total $315.00\"; \"Actual drawer total $0.00\"; \"Cash shortage $315.00\". No charity amount appears.",
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_P05.HEIC",
+      "imageFile": "p05_en.jpg",
+      "takenAt": "2026-11-25T15:10",
+      "location": "Briar Market lobby",
+      "color": "#9C825F",
+      "symbol": "photo.fill",
+      "caption": "Thanksgiving food drive display",
+      "description": "A modest grocery store lobby with cans of food collected for charity, paper pumpkins, and a hand-lettered English sign \"GIVE WHAT YOU CAN\". A shopping cart beside the display."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_P06.HEIC",
+      "imageFile": "p06_en.jpg",
+      "takenAt": "2026-11-25T18:02",
+      "location": "Briar Market break room",
+      "color": "#68778A",
+      "symbol": "photo.fill",
+      "caption": "Shift summary",
+      "description": "Time clock screen print: \"EMMA RUIZ — OUT 5:52 PM\"; \"EMILY CARTER — ON DUTY\"; \"DEREK MILES — ON DUTY\". Date: \"NOV 25, 2026\".",
+      "availableAfterQuestion": 4
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_P07.HEIC",
+      "imageFile": "p07_en.jpg",
+      "takenAt": "2026-11-25T21:04",
+      "location": "Security office",
+      "color": "#597B87",
+      "symbol": "photo.fill",
+      "caption": "Reported loss summary",
+      "description": "Printed incident report signed by Derek Miles. English text: \"Cash drawer loss $315.00\"; \"Food drive envelope $4,860.00\"; \"Total reported loss $5,175.00\"; \"Location of both amounts: Lane 4.\" The footer reads \"Submitted 8:49 PM, NOV 25, 2026\".",
+      "availableAfterQuestion": 4
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_P08.HEIC",
+      "imageFile": "p08_en.jpg",
+      "takenAt": "2026-11-26T08:02",
+      "location": "Police evidence room (case supplement)",
+      "color": "#A56C60",
+      "symbol": "photo.fill",
+      "caption": "Recovered envelope",
+      "description": "Authorized evidence photo of the recovered intact tan envelope. Visible blue security label \"G-804\"; plain evidence card \"RECOVERED PROPERTY / BRIAR MARKET / NOV 26\". Contents are not visible.",
+      "availableAfterQuestion": 6
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_P09.HEIC",
+      "imageFile": "p09_en.jpg",
+      "takenAt": "2026-11-26T08:04",
+      "location": "Police evidence room (case supplement)",
+      "color": "#778D68",
+      "symbol": "photo.fill",
+      "caption": "Seal detail",
+      "description": "Closer photograph of intact distinctive blue label marked \"G-804\"; matches p02. No actual personal identifiers or addresses.",
+      "availableAfterQuestion": 6
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_P10.HEIC",
+      "imageFile": "p10_en.jpg",
+      "takenAt": "2026-11-25T17:08",
+      "location": "Briar Market staff room",
+      "color": "#8980A6",
+      "symbol": "photo.fill",
+      "caption": "School forms",
+      "description": "Emily’s nursing program brochure, coffee and a grocery employee badge. Text visible on the brochure: \"NURSING PROGRAM / APPLICATION CHECKLIST\". A non-evidentiary personal detail."
+    }
+  ],
+  "videos": [
+    {
+      "id": "v01",
+      "fileName": "VID_V01.MOV",
+      "videoFile": "v01_en.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2026-11-25T18:12",
+      "durationSec": 12,
+      "location": "Cash office entrance",
+      "caption": "Office handoff (security copy)",
+      "description": "Fixed security camera, overlay \"NOV 25 2026 6:12 PM\". Emily hands Derek a tan envelope with a blue label. Both sign a receipt on the counter. Derek retains the envelope. The short clip is continuous. No view inside the envelope.",
+      "color": "#2B3441",
+      "symbol": "video.fill",
+      "availableAfterQuestion": 1
+    },
+    {
+      "id": "v02",
+      "fileName": "VID_V02.MOV",
+      "videoFile": "v02_en.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2026-11-25T20:24",
+      "durationSec": 12,
+      "location": "Lane 4",
+      "caption": "Robbery excerpt (security copy)",
+      "description": "Continuous wide checkout camera footage, overlay \"NOV 25 2026 8:24 PM\". A frightened cashier stands away from an open register; a person takes the drawer cash and leaves the shot. Neither enters the cash-office door, which is visible closed in the wide shot. Keep the violence off-screen; no visible weapon.",
+      "color": "#2B3441",
+      "symbol": "video.fill",
+      "availableAfterQuestion": 3
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Food drive totals",
+      "modifiedAt": "2026-11-25T17:48",
+      "body": "Final count: $4,860. Seal G-804. Emma counted with me. Get Derek to sign the transfer before heading back to Lane 4."
+    },
+    {
+      "id": "n2",
+      "title": "Thanksgiving groceries",
+      "modifiedAt": "2026-11-24T18:12",
+      "body": "Pie crust\nCranberry sauce\nMom’s sparkling cider\nExtra rolls for Nina"
+    },
+    {
+      "id": "n3",
+      "title": "Closing reminders",
+      "modifiedAt": "2026-11-25T10:20",
+      "body": "Lane 4 — reconcile drawer at close. Food drive cash goes separately to the cash office. Keep the signed transfer copy."
+    },
+    {
+      "id": "n4",
+      "title": "Review notes",
+      "modifiedAt": "2026-11-26T07:40",
+      "body": "The officer gave us permission to share the store records relevant to my suspension. Case folder export code: 6841. Leave the original files alone.",
+      "availableAfterQuestion": 4
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Briar Market Community Team",
+      "address": "community@briar-market.example",
+      "to": "Emily Carter",
+      "subject": "Thanksgiving food drive procedures",
+      "time": "2026-11-24T11:10",
+      "body": "The food-drive envelope must be counted by two employees and transferred to the cash office with the recipient’s signature. Never mix donations with register cash. The donation account is reconciled separately after the holiday.",
+      "unread": false,
+      "attachments": []
+    },
+    {
+      "id": "m2",
+      "from": "Briar Market POS",
+      "address": "register@briar-market.example",
+      "to": "Emily Carter",
+      "subject": "Lane 4 reconciliation — November 25",
+      "time": "2026-11-25T20:46",
+      "body": "Lane 4 / shift close. Expected cash: $315.00. Counted cash: $0.00. Cash shortage: $315.00. Food-drive funds are excluded from POS reconciliation.",
+      "unread": true,
+      "attachments": [],
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "m3",
+      "from": "Store incident review",
+      "address": "review@briar-market.example",
+      "to": "Emily Carter",
+      "subject": "Submitted loss report",
+      "time": "2026-11-25T20:49",
+      "body": "Derek Miles submitted a combined loss of $5,175.00: $315.00 in register cash and $4,860.00 in food-drive contributions. Claimed location at time of theft: Lane 4 for both amounts.",
+      "unread": true,
+      "attachments": [],
+      "availableAfterQuestion": 4
+    },
+    {
+      "id": "m4",
+      "from": "Independent Review Coordinator",
+      "address": "review-coordinator@briar-market.example",
+      "to": "Emily Carter",
+      "subject": "Recovery record — review copy",
+      "time": "2026-11-26T08:08",
+      "body": "Copied from the police case supplement with the officer’s permission: before the store opened, officers checked the bags of all closing staff. Security label G-804 was recovered intact from Derek Miles’s personal bag. The bag was identified by Derek and logged in his presence. The cash was counted with a second officer: $4,860.00. This is a separate recovery from the register robbery.",
+      "unread": true,
+      "attachments": [],
+      "availableAfterQuestion": 6
+    },
+    {
+      "id": "m5",
+      "from": "Briar Market HR",
+      "address": "hr@briar-market.example",
+      "to": "Emily Carter",
+      "subject": "Suspension pending independent review",
+      "time": "2026-11-26T07:20",
+      "body": "Emily’s temporary suspension is not a finding of wrongdoing. Preserve the records and send any corrections to the independent review coordinator. The robbery inquiry remains separate from the donation reconciliation.",
+      "unread": true,
+      "attachments": [],
+      "availableAfterQuestion": 4
+    },
+    {
+      "id": "m6",
+      "from": "Carl Hudson",
+      "address": "security@briar-market.example",
+      "to": "Emily Carter",
+      "subject": "Signed security statement",
+      "time": "2026-11-26T08:20",
+      "body": "I witnessed the signed transfer to Derek at 6:12 PM. After the robbery, the responding officer reviewed the office and checkout footage. At 7:58 AM the next morning, before the store opened, officers checked the bags of every employee who worked the closing shift. Derek was asked to open his personal bag. I was present when they found the blue-sealed fundraiser envelope and counted the money. It was intact. The seal read G-804. Derek then said Emily must have slipped it into his bag after the robbery. I cannot say what Derek intended, but his loss report was inaccurate. Signed: Carl Hudson, 8:20 AM, November 26.",
+      "unread": true,
+      "attachments": [],
+      "availableAfterQuestion": 6
+    },
+    {
+      "id": "m7",
+      "from": "Independent Review Coordinator",
+      "address": "review-coordinator@briar-market.example",
+      "to": "Emily Carter",
+      "subject": "Loss reconciliation — corrected",
+      "time": "2026-11-26T09:05",
+      "body": "Reported loss: $5,175.00. Verified register loss: $315.00. Verified fundraiser money recovered: $4,860.00. The transfer receipt and office camera place the sealed envelope in Derek Miles’s custody at 6:12 PM, more than two hours before the robbery, so it could not have been slipped into his bag afterwards. No evidence that fundraiser money was in the register when the robbery occurred. The false statement will be assessed separately. No conclusion on the identity of the actual robber.",
+      "unread": true,
+      "attachments": [],
+      "availableAfterQuestion": 7
+    }
+  ],
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Food-drive count",
+      "start": "2026-11-25T17:30",
+      "end": "2026-11-25T17:50",
+      "location": "Briar Market break room",
+      "note": "Count with Emma and take a photo of the form.",
+      "allDay": false,
+      "color": "#638CA7"
+    },
+    {
+      "id": "e2",
+      "title": "Thanksgiving dinner at Mom’s",
+      "start": "2026-11-26T15:00",
+      "end": "2026-11-26T19:00",
+      "location": "Family home",
+      "note": "Bring pie and extra rolls.",
+      "allDay": false,
+      "color": "#638CA7"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r1",
+      "kind": "memo",
+      "title": "Emily’s note after the handoff",
+      "recordedAt": "2026-11-25T18:16",
+      "durationSec": 12,
+      "transcript": [
+        {
+          "t": 0.4,
+          "speaker": "Emily",
+          "text": "Derek signed at twelve after six. The bag is in his custody. I kept the yellow copy because I know how chaotic closing gets before Thanksgiving."
+        }
+      ],
+      "availableAfterQuestion": 1
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "title": "Tasha’s voicemail",
+      "recordedAt": "2026-11-25T21:15",
+      "durationSec": 15,
+      "transcript": [
+        {
+          "t": 0.4,
+          "speaker": "Tasha",
+          "text": "It’s Tasha Greene, from Lane Four. I told the officer what I saw. The person took the drawer cash. I was looking directly at the office door and it stayed closed."
+        }
+      ],
+      "caller": "Tasha",
+      "availableAfterQuestion": 3
+    },
+    {
+      "id": "r3",
+      "kind": "memo",
+      "title": "Carl’s supplemental statement",
+      "recordedAt": "2026-11-26T08:23",
+      "durationSec": 19,
+      "transcript": [
+        {
+          "t": 0.4,
+          "speaker": "Carl",
+          "text": "The police asked what happened to the food-drive bag. I saw Derek receive it at the cash office. This morning the officers checked our bags before opening, and I recognized the same sealed envelope in his. I was present for the recovery inventory."
+        }
+      ],
+      "availableAfterQuestion": 6
+    }
+  ],
+  "suspects": [
+    {
+      "id": "emma",
+      "name": "Emma Ruiz",
+      "role": "Cashier and second counter",
+      "color": "#597B87",
+      "symbol": "person.fill",
+      "imageFile": "s-emma.jpg"
+    },
+    {
+      "id": "carl",
+      "name": "Carl Hudson",
+      "role": "Store security employee",
+      "color": "#A56C60",
+      "symbol": "person.fill",
+      "imageFile": "s-carl.jpg"
+    },
+    {
+      "id": "derek",
+      "name": "Derek Miles",
+      "role": "Store manager",
+      "color": "#778D68",
+      "symbol": "person.fill",
+      "imageFile": "s-derek.jpg"
+    },
+    {
+      "id": "jake",
+      "name": "Jake Miller",
+      "role": "Customer who argued with staff",
+      "color": "#8980A6",
+      "symbol": "person.fill",
+      "imageFile": "s-jake.jpg"
+    }
+  ],
+  "culpritId": "derek",
+  "ending": {
+    "truth": [
+      "Emily and Emma counted $4,860 and sealed it as G-804. The receipt, the camera and Derek’s own text establish that he accepted the envelope in the cash office at 6:12 PM.",
+      "The robbery at 8:24 PM was a separate incident. The register shortage was $315. Tasha’s account and the checkout camera show the office was not entered.",
+      "Derek submitted a combined $5,175 loss report and described both amounts as being at Lane 4, contradicting his own signed transfer. Emma had already clocked out before the handoff.",
+      "When officers checked the closing staff’s bags the next morning, the intact envelope G-804 and its full $4,860 were found in Derek’s personal bag. He claimed Emily had slipped it in after the robbery, but he had signed for it at 6:12 PM, more than two hours earlier. The recovery record and Carl’s signed statement corroborate the evidence.",
+      "These records support the conclusion that Derek retained the charity money and falsely attributed it to the robbery. The robbery itself remains a separate investigation; we cannot determine the robber’s identity from these records. After reviewing the corrected reconciliation, HR lifted Emily’s suspension. The food drive received its money and Emily finally sat down for Thanksgiving dinner with her family."
+    ],
+    "wrongVerdictNote": "That person does not connect all three records: the signed cash-office receipt, the false combined loss report and the recovered seal G-804."
+  },
+  "files": {
+    "passcode": "6841",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "review-summary.txt",
+        "type": "text",
+        "date": "2026-11-26",
+        "size": "2 KB",
+        "description": "Independent incident-review cover sheet",
+        "textBody": "Review copy, provided with Emily Carter’s consent. Original recordings, receipts and recovered property remain with the appropriate custodians. This folder is a convenience copy, not a substitute for originals. The register robbery and food-drive shortage must be evaluated separately.",
+        "color": "#697B85",
+        "symbol": "doc.text.fill"
+      },
+      {
+        "id": "d2",
+        "name": "cash-office-transfer.txt",
+        "type": "text",
+        "date": "2026-11-25",
+        "size": "2 KB",
+        "description": "Transcribed office transfer receipt",
+        "textBody": "NOV 25, 2026 — 6:12 PM\nFood drive cash: $4,860.00\nSeal: G-804\nTransferred by: Emily Carter\nReceived by: Derek Miles\nTranscribed from p03, cross-checked against office camera v01.",
+        "color": "#697B85",
+        "symbol": "doc.text.fill"
+      }
+    ]
+  }
+}

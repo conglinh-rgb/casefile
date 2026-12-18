@@ -1,0 +1,1291 @@
+{
+  "id": "empty-register",
+  "title": "The Empty Register",
+  "language": "nl",
+  "voices": {
+    "Emily": {
+      "gender": "female"
+    },
+    "Nina": {
+      "gender": "female"
+    },
+    "Derek": {
+      "gender": "male"
+    },
+    "Carl": {
+      "gender": "male"
+    },
+    "Tasha": {
+      "gender": "female"
+    },
+    "Emma": {
+      "gender": "female"
+    }
+  },
+  "narrator": {
+    "name": "Nina Carter",
+    "role": "Emily’s oudere zus",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "title",
+      "text": "The Empty Register",
+      "subtitle": "2026-11-26"
+    },
+    {
+      "type": "text",
+      "text": "Thanksgivingochtend, voor een supermarkt in East Briar, Ohio. De parkeerplaats is bijna leeg. Gisteravond werd vlak voor sluitingstijd Kassa 4 overvallen."
+    },
+    {
+      "type": "text",
+      "text": "Dat is de winkel van mijn zus Emily. Gelukkig is niemand gewond geraakt. Maar de manager zegt dat de overvaller naast de kassa ook het geld van de feestdagenactie heeft meegenomen. Hij heeft de politie verteld dat Emily de donatie-envelop wel ergens moet hebben laten liggen waar de overvaller hem kon vinden."
+    },
+    {
+      "type": "calls",
+      "contact": "Emily (mijn zus)",
+      "attempts": 2,
+      "answered": true,
+      "answeredBy": "Emily",
+      "thoughts": [
+        "9:12 uur. Emily’s telefoon. Direct voicemail.",
+        "9:15 uur. Nog een keer. Ze neemt op."
+      ],
+      "lines": [
+        {
+          "t": 0.6,
+          "speaker": "Emily",
+          "text": "Nina? Ik ben nog in de winkel. Ze hebben de envelop in Dereks tas gevonden, en nu zegt hij dat ik hem daar heb neergelegd."
+        },
+        {
+          "t": 6.0,
+          "speaker": "Nina",
+          "text": "Heb je dat gedaan?"
+        },
+        {
+          "t": 7.5,
+          "speaker": "Emily",
+          "text": "Nee! Hij heeft er om zes uur in het kantoor voor getekend. Ik heb het gele doorslagje. Kijk alsjeblieft alles na."
+        }
+      ]
+    },
+    {
+      "type": "lockscreen",
+      "time": "09:30",
+      "date": "Donderdag 26 november",
+      "wallpaperColor": "#253B39",
+      "notifications": [
+        {
+          "app": "Mail",
+          "title": "Briar Market HR",
+          "body": "Schorsing in afwachting van onafhankelijke beoordeling",
+          "time": "07:20"
+        },
+        {
+          "app": "Berichten",
+          "title": "Carl Hudson (beveiliging)",
+          "body": "De agent vroeg me mijn schriftelijke verklaring naar het onderzoeksdossier te sturen.",
+          "time": "08:17"
+        },
+        {
+          "app": "Berichten",
+          "title": "Nina (zus)",
+          "body": "Ik ben onderweg. Teken niets wat je niet begrijpt.",
+          "time": "Gisteren"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Vanochtend vond de politie de verzegelde envelop in Dereks eigen tas. Nu zegt hij dat Emily hem na de overval daar heeft ingestopt om hem erin te luizen. Ze is geschorst en ze spaart voor de verpleegkundeopleiding. Ze gaf me haar telefoon, zodat jij haar berichten kunt zien en de gegevens die de winkel met de agent heeft gedeeld."
+    },
+    {
+      "type": "text",
+      "text": "De agent heeft het originele bewijsmateriaal. Wij werken met de beoordelingskopie, niet met de live systemen van de winkel. De dossierstukken gebruiken de beoordelingscode 6841. Gok alsjeblieft niet. Als zij een fout heeft gemaakt, hoor ik dat liever van jou dan van Derek."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Hoeveel ontbreekt er?",
+          "replies": [
+            "Dereks melding telt het geld van de actie en het kassageld bij elkaar op. Begin met Emily’s foto van de donatietelling."
+          ]
+        },
+        {
+          "text": "Wat is er met de overvaller gebeurd?",
+          "replies": [
+            "De politie onderzoekt de overval apart. Ik wil weten of de envelop met het goede doel tijdens de overval ooit bij de kassa was."
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "context": "Emily en Emma hadden de telling vóór de overval afgerond.",
+      "prompt": "Hoeveel geld hebben ze opgehaald voor de Thanksgiving-voedselactie?",
+      "accepted": [
+        "$4.860",
+        "4.860",
+        "$4860",
+        "4860 dollar",
+        "4.860 dollar",
+        "vierduizend achthonderdzestig",
+        "vierduizend achthonderdzestig dollar",
+        "$4,860",
+        "4860",
+        "4,860",
+        "4860 dollars"
+      ],
+      "nearMisses": [
+        {
+          "answer": "315",
+          "reply": "Dat is het kassageld, niet het totaal van de donaties."
+        }
+      ],
+      "correctReply": "Dat is het opgehaalde bedrag, niet het gestolen bedrag. Laten we het volgen.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": [
+          {
+            "id": "messages.c-derek",
+            "label": "Derek Miles"
+          },
+          {
+            "id": "photos.p02",
+            "label": "Verzegelde donatie-envelop"
+          },
+          {
+            "id": "photos.p03",
+            "label": "Overdrachtsbon kantoor"
+          },
+          {
+            "id": "videos.v01",
+            "label": "Kantoorafgifte (beveiligingskopie)"
+          },
+          {
+            "id": "voiceMemos.r1",
+            "label": "Emily’s notitie na de afgifte"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Kijk bij Notities naar de telling van de voedselactie.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "Zoek de notitie met de eindtelling.",
+          "appId": "notes",
+          "itemId": "n1"
+        },
+        {
+          "level": 3,
+          "text": "Emma bevestigt in de chat vierduizend achthonderdzestig dollar.",
+          "appId": "messages",
+          "itemId": "c-emma"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Emily houdt vol dat de donaties Kassa 4 vóór het incident hadden verlaten.",
+      "prompt": "Hoe laat heeft Derek de overdrachtsbon van het kassierskantoor ondertekend?",
+      "accepted": [
+        "18:12",
+        "18.12",
+        "18:12 uur",
+        "18.12 uur",
+        "1812",
+        "12 over 6",
+        "12 over zes",
+        "6:12 uur",
+        "6.12 uur",
+        "6:12 PM",
+        "6:12",
+        "6 12 pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "18:19",
+          "reply": "Dat is het latere bevestigingsbericht, niet de ondertekende overdracht."
+        }
+      ],
+      "correctReply": "De envelop is van hand gewisseld. De bon en de camera leggen dezelfde gebeurtenis vast.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p04",
+            "label": "Kassa-afsluiting"
+          },
+          {
+            "id": "mail.m2",
+            "label": "Kassa 4 afsluiting — 25 november"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Zoek bewijs van een overdracht.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Lees de ondertekende overdrachtsbon.",
+          "appId": "photos",
+          "itemId": "p03"
+        },
+        {
+          "level": 3,
+          "text": "In Emily’s memo staat dat Derek om twaalf over zes tekende.",
+          "appId": "voiceMemos",
+          "itemId": "r1"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "context": "De kassa en de actie hadden aparte boekhoudingen.",
+      "prompt": "Hoeveel geld ontbrak er werkelijk uit Kassa 4?",
+      "accepted": [
+        "$315",
+        "315",
+        "315 dollar",
+        "$315,00",
+        "$315.00",
+        "driehonderdvijftien",
+        "driehonderdvijftien dollar",
+        "315 dollars"
+      ],
+      "nearMisses": [
+        {
+          "answer": "4860",
+          "reply": "Dat bedrag hoort bij de actie."
+        },
+        {
+          "answer": "5175",
+          "reply": "Dat is het gecombineerde gemelde verlies."
+        }
+      ],
+      "correctReply": "Dat is het kassatekort. Houd het gescheiden van de donaties.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-tasha",
+            "label": "Tasha Greene (klant)"
+          },
+          {
+            "id": "videos.v02",
+            "label": "Overvalfragment (beveiligingskopie)"
+          },
+          {
+            "id": "voiceMemos.r2",
+            "label": "Tasha’s voicemail"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Kijk naar de kassa-afsluiting.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Vergelijk het verwachte met het getelde geld.",
+          "appId": "mail",
+          "itemId": "m2"
+        },
+        {
+          "level": 3,
+          "text": "Het verwachte saldo was $315 en het getelde saldo nul.",
+          "appId": "photos",
+          "itemId": "p04"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "Het verhaal van de klant en de camera dekken de overval.",
+      "prompt": "Welke ruimte bleef gesloten en werd nooit door de overvaller betreden?",
+      "accepted": [
+        "Kassierskantoor",
+        "het kassierskantoor",
+        "kantoor",
+        "het kantoor",
+        "kassakantoor",
+        "het kassakantoor",
+        "geldkantoor",
+        "het geldkantoor",
+        "kassa kantoor",
+        "Cash office",
+        "the cash office",
+        "office",
+        "the office",
+        "cash-office"
+      ],
+      "nearMisses": [
+        {
+          "answer": "kassa 4",
+          "reply": "Daar vond de overval juist plaats."
+        }
+      ],
+      "correctReply": "De gegevens tonen twee verschillende plekken. We moeten de envelop nog verantwoorden.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": [
+          {
+            "id": "photos.p06",
+            "label": "Dienstoverzicht"
+          },
+          {
+            "id": "photos.p07",
+            "label": "Samenvatting gemeld verlies"
+          },
+          {
+            "id": "notes.n4",
+            "label": "Beoordelingsnotities"
+          },
+          {
+            "id": "mail.m3",
+            "label": "Ingediende verliesmelding"
+          },
+          {
+            "id": "mail.m5",
+            "label": "Schorsing in afwachting van onafhankelijke beoordeling"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lees de verklaring van de klant.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Lees wat Tasha vanuit de rij zag.",
+          "appId": "messages",
+          "itemId": "c-tasha"
+        },
+        {
+          "level": 3,
+          "text": "De kantoordeur blijft het hele kassafragment dicht.",
+          "appId": "photos",
+          "itemId": "v02"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "Het rapport van de manager is nu gedeeld.",
+      "prompt": "Welk totaalverlies meldde Derek nadat hij kassa en donaties had samengevoegd?",
+      "accepted": [
+        "$5.175",
+        "5.175",
+        "$5175",
+        "5175 dollar",
+        "5.175 dollar",
+        "vijfduizend honderdvijfenzeventig",
+        "vijfduizend honderdvijfenzeventig dollar",
+        "$5,175",
+        "5175",
+        "5,175",
+        "5175 dollars"
+      ],
+      "nearMisses": [
+        {
+          "answer": "315",
+          "reply": "In het rapport staan beide bedragen."
+        }
+      ],
+      "correctReply": "Zijn rapport voegt de twee bedragen samen en beweert dat ze allebei bij Kassa 4 waren.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lees het incidentrapport.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Zoek het totaal, niet een van de aparte regels.",
+          "appId": "mail",
+          "itemId": "m3"
+        },
+        {
+          "level": 3,
+          "text": "Het rapport telt $315 en $4,860 bij elkaar op.",
+          "appId": "photos",
+          "itemId": "p07"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "De afgifte vond plaats nadat één medewerker al had uitgeklokt.",
+      "prompt": "Wie had zich uitgeklokt vóór de afgifte van 6:12 PM?",
+      "accepted": [
+        "Emma Ruiz",
+        "Emma",
+        "Ruiz"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Derek",
+          "reply": "Hij was nog aan het werk en tekende voor de envelop."
+        }
+      ],
+      "correctReply": "Emma was toen al klaar met haar dienst. Dat bewijst niet waar de envelop heen ging, maar het helpt vaststellen wie hem heeft gehanteerd.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-carl",
+            "label": "Carl Hudson (beveiliging)"
+          },
+          {
+            "id": "photos.p08",
+            "label": "Teruggevonden envelop"
+          },
+          {
+            "id": "photos.p09",
+            "label": "Detail van het zegel"
+          },
+          {
+            "id": "mail.m4",
+            "label": "Terugvondstrapport — beoordelingskopie"
+          },
+          {
+            "id": "voiceMemos.r3",
+            "label": "Carls aanvullende verklaring"
+          },
+          {
+            "id": "mail.m6",
+            "label": "Ondertekende beveiligingsverklaring"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Bekijk de berichten van de tweede teller.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Kijk naar het laatste bericht vóór de overdracht.",
+          "appId": "messages",
+          "itemId": "c-emma"
+        },
+        {
+          "level": 3,
+          "text": "Het dienstoverzicht zegt dat Emma om 5:52 PM uitklokte.",
+          "appId": "photos",
+          "itemId": "p06"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "De teruggevonden envelop staat nu in het dossier.",
+      "prompt": "Welke zegelcode koppelt de originele donatie-envelop aan de teruggevonden envelop?",
+      "accepted": [
+        "G-804",
+        "G804",
+        "G 804",
+        "g-804"
+      ],
+      "nearMisses": [
+        {
+          "answer": "6841",
+          "reply": "Dat is de code van de beoordelingsmap, niet van het zegel."
+        }
+      ],
+      "correctReply": "Hetzelfde intacte zegel verbindt de telling, de afgifte en de terugvondst.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "mail.m7",
+            "label": "Verliesafstemming — gecorrigeerd"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Vergelijk de originele envelop met de bewijsfoto.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Lees het blauwe zegel op de originele envelop.",
+          "appId": "photos",
+          "itemId": "p02"
+        },
+        {
+          "level": 3,
+          "text": "Het terugvondstrapport geeft dezelfde code: G-804.",
+          "appId": "photos",
+          "itemId": "p09"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "context": "De beveiligingsmedewerker was erbij toen de envelop werd teruggevonden.",
+      "prompt": "In wiens persoonlijke tas zat de bevestigde donatie-envelop?",
+      "accepted": [
+        "Derek Miles",
+        "Derek",
+        "Miles",
+        "Dereks tas",
+        "de tas van Derek",
+        "Derek’s tas",
+        "Derek's tas",
+        "Derek’s bag",
+        "Derek's bag"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Carl",
+          "reply": "Carl was getuige van de terugvondst, maar de tas was van iemand anders."
+        }
+      ],
+      "correctReply": "Het terugvondstbewijs koppelt de intacte envelop aan degene die ervoor tekende. Dat is sterker dan alleen zijn functie.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Lees de ondertekende beveiligingsverklaring.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Zoek wiens persoonlijke tas de agenten openden vóór de winkel openging.",
+          "appId": "mail",
+          "itemId": "m6"
+        },
+        {
+          "level": 3,
+          "text": "Carl en het politierapport over de terugvondst noemen allebei Derek Miles.",
+          "appId": "voiceMemos",
+          "itemId": "r3"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "context": "De onafhankelijke afstemming is nu afgerond.",
+      "prompt": "Hoeveel van het gemelde verlies is daadwerkelijk intact teruggevonden?",
+      "accepted": [
+        "$4.860",
+        "4.860",
+        "$4860",
+        "4860 dollar",
+        "4.860 dollar",
+        "vierduizend achthonderdzestig",
+        "vierduizend achthonderdzestig dollar",
+        "$4,860",
+        "4860",
+        "4,860",
+        "4860 dollars"
+      ],
+      "nearMisses": [
+        {
+          "answer": "5175",
+          "reply": "Dat is het oorspronkelijk gemelde totaal."
+        },
+        {
+          "answer": "315",
+          "reply": "Dat is het aparte werkelijke verlies bij de overval."
+        }
+      ],
+      "correctReply": "Precies. De overval leegde één kassa. De teruggevonden donaties zijn daar nooit uit gestolen. Vertel me nu wie de valse gecombineerde melding heeft ingediend.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Scheid het geverifieerde kassaverlies van de teruggevonden donaties.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "De gecorrigeerde afstemming noemt drie bedragen.",
+          "appId": "mail",
+          "itemId": "m7"
+        },
+        {
+          "level": 3,
+          "text": "Het teruggevonden geld is gelijk aan de volledige telling van de voedselactie, $4,860.",
+          "appId": "mail",
+          "itemId": "m4"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Dat klopt nog niet met het bewijs.",
+    "Controleer de bron goed; er is een verschil tussen een bewering en een bevestigd feit.",
+    "Laten we de gegevens nog eens vergelijken voordat we een antwoord kiezen."
+  ],
+  "finalePrompt": "Wie heeft de teruggevonden envelop van de voedselactie valselijk als gestolen uit Kassa 4 gemeld?",
+  "phone": {
+    "ownerName": "Emily Carter",
+    "clock": "09:30",
+    "today": "2026-11-26",
+    "wallpaperColor": "#253B39",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#253B39",
+        "symbol": "photo.fill",
+        "caption": "Ondertekende donatietelling",
+        "imageFile": "p01_nl.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 11,
+        "markedDays": [
+          26
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Berichten",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "Nog geen berichten",
+        "placeholderCaption": "Gesprekken",
+        "badgeCount": 0
+      },
+      {
+        "id": "photos",
+        "name": "Foto's",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "Nog geen foto's",
+        "placeholderCaption": "Foto's en videoclips",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notities",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": true,
+        "emptyMessage": "Nog geen notities",
+        "placeholderCaption": "Notities",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Dictafoon",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nog geen opnames",
+        "placeholderCaption": "Opnames en voicemails",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "Mail",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": true,
+        "emptyMessage": "Nog geen mail",
+        "placeholderCaption": "Mail",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "Agenda",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": true,
+        "emptyMessage": "Nog geen afspraken",
+        "placeholderCaption": "Agenda",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "Bestanden",
+        "symbol": "folder.fill",
+        "color": "#8E8E93",
+        "unlockedAtStart": false,
+        "emptyMessage": "Nog geen bestanden",
+        "placeholderCaption": "Dossierstukken",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-nina",
+      "name": "Nina (zus)",
+      "color": "#597B87",
+      "unread": false,
+      "messages": [
+        {
+          "from": "me",
+          "time": "2026-11-25T15:41",
+          "text": "Kun je de taartbodem meenemen op weg naar huis? Het is hier een gekkenhuis."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-25T15:43",
+          "text": "Heb ik al. Mama zegt dat je voor één keer vóór tienen thuis moet zijn."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-25T20:55",
+          "text": "Politie is hier. Ik ben ok. Derek geeft mij de schuld van het geld van de voedselactie."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-25T20:56",
+          "text": "Ik ben onderweg. Teken niets wat je niet begrijpt."
+        }
+      ]
+    },
+    {
+      "id": "c-emma",
+      "name": "Emma Ruiz",
+      "color": "#A56C60",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-11-25T17:49",
+          "text": "Ik heb de laatste biljetten met je geteld. Precies $4,860. Succes met afsluiten."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-25T17:51",
+          "text": "Bedankt. Ik heb hem verzegeld. G-804. Ik breng hem naar het kantoor zodra Kassa 4 gedekt is."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-25T17:53",
+          "text": "Ik heb net uitgeklokt. Oma wacht op de parkeerplaats. App me als je me nodig hebt."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-25T18:17",
+          "text": "Derek heeft de kantooroverdracht getekend. Alles geregeld."
+        }
+      ]
+    },
+    {
+      "id": "c-derek",
+      "name": "Derek Miles",
+      "color": "#778D68",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-11-25T18:19",
+          "text": "Ik heb de tas. Ik heb de overdracht getekend. Bedankt dat je hem geteld hebt."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-25T18:20",
+          "text": "Bedankt. Ik ben terug op vier."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-25T20:41",
+          "text": "Jouw kassa heeft een tekort en de tas van de voedselactie is weg. Ik schrijf het incidentrapport."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-25T20:42",
+          "text": "Je hebt er in het kantoor voor getekend. Hij lag niet bij mijn kassa."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-25T20:43",
+          "text": "Laat de politie het maar uitzoeken."
+        }
+      ],
+      "availableAfterQuestion": 1
+    },
+    {
+      "id": "c-tasha",
+      "name": "Tasha Greene (klant)",
+      "color": "#8980A6",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-11-25T21:12",
+          "text": "Emily, het spijt me. Ik stond achter de man bij Kassa 4. Ik zag hem het geld uit de la pakken. Ik heb hem nooit door de kantoordeur zien gaan."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-25T21:13",
+          "text": "Het was niet die man die Derek de huid vol schold over een terugbetaling, Jake zoiets. Die stormde rond 7:40 weg. De overvaller was kleiner en droeg een grijze hoodie."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-25T21:15",
+          "text": "Kun je dat aan de agent vertellen?"
+        },
+        {
+          "from": "them",
+          "time": "2026-11-25T21:18",
+          "text": "Heb ik al gedaan. Ze hebben mijn naam genoteerd."
+        }
+      ],
+      "availableAfterQuestion": 3
+    },
+    {
+      "id": "c-carl",
+      "name": "Carl Hudson (beveiliging)",
+      "color": "#9C825F",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-11-26T08:17",
+          "text": "De agent vroeg me mijn schriftelijke verklaring naar het onderzoeksdossier te sturen. Ik zag de afgifte in het kantoor en bekeek de camerabeelden. De tijdstempels spreken voor zich."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-26T08:19",
+          "text": "Bedankt dat je het hebt nagekeken."
+        }
+      ],
+      "availableAfterQuestion": 6
+    }
+  ],
+  "photos": [
+    {
+      "id": "p01",
+      "fileName": "IMG_P01.HEIC",
+      "imageFile": "p01_nl.jpg",
+      "takenAt": "2026-11-25T17:47",
+      "location": "Pauzeruimte van Briar Market",
+      "color": "#597B87",
+      "symbol": "photo.fill",
+      "caption": "Ondertekende donatietelling",
+      "description": "Close-up van een gebroken witte telstaat op een tafel in de pauzeruimte. Duidelijk leesbare Nederlandse tekst: \"THANKSGIVING-VOEDSELACTIE — 25 NOV 2026\"; \"TOTAAL CONTANT: $4,860.00\"; \"Geteld door Emily Carter / Emma Ruiz\"; \"17:47\". Twee handgeschreven handtekeningen. Verder geen leesbare verzonnen tekst."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_P02.HEIC",
+      "imageFile": "p02_en.jpg",
+      "takenAt": "2026-11-25T17:51",
+      "location": "Kassabalie van Briar Market",
+      "color": "#A56C60",
+      "symbol": "photo.fill",
+      "caption": "Verzegelde donatie-envelop",
+      "description": "Een grote bruine donatie-envelop met een blauw sabotagebestendig label met de tekst \"G-804\". Naast het label staat zwarte handgeschreven tekst: \"THANKSGIVING FOOD DRIVE\". De envelop is gesloten.",
+      "availableAfterQuestion": 1
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_P03.HEIC",
+      "imageFile": "p03_nl.jpg",
+      "takenAt": "2026-11-25T18:12",
+      "location": "Kassierskantoor",
+      "color": "#778D68",
+      "symbol": "photo.fill",
+      "caption": "Overdrachtsbon kantoor",
+      "description": "Close-up van een doorschrijfbon voor de overdracht. Exacte Nederlandse tekst: \"BRIAR MARKET — OVERDRACHTSBON\"; \"25 NOV 2026 18:12\"; \"VOEDSELACTIE / $4,860.00 / ZEGEL G-804\"; \"Overgedragen door Emily Carter\"; \"Ontvangen door Derek Miles\". Twee handtekeningen.",
+      "availableAfterQuestion": 1
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_P04.HEIC",
+      "imageFile": "p04_nl.jpg",
+      "takenAt": "2026-11-25T20:46",
+      "location": "Kassa 4",
+      "color": "#8980A6",
+      "symbol": "photo.fill",
+      "caption": "Kassa-afsluiting",
+      "description": "Afgedrukt afsluitrapport: \"KASSA 4 / 25 NOV 2026\"; \"Verwacht totaal lade $315.00\"; \"Werkelijk totaal lade $0.00\"; \"Kastekort $315.00\". Er staat geen bedrag voor het goede doel op.",
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_P05.HEIC",
+      "imageFile": "p05_en.jpg",
+      "takenAt": "2026-11-25T15:10",
+      "location": "Lobby van Briar Market",
+      "color": "#9C825F",
+      "symbol": "photo.fill",
+      "caption": "Thanksgiving-voedselactiestand",
+      "description": "Een bescheiden supermarktlobby met blikken eten die voor het goede doel zijn verzameld, papieren pompoenen en een met de hand geletterd Engels bord \"GIVE WHAT YOU CAN\". Naast de stand staat een winkelwagen."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_P06.HEIC",
+      "imageFile": "p06_nl.jpg",
+      "takenAt": "2026-11-25T18:02",
+      "location": "Pauzeruimte van Briar Market",
+      "color": "#68778A",
+      "symbol": "photo.fill",
+      "caption": "Dienstoverzicht",
+      "description": "Afdruk van het prikklokscherm: \"EMMA RUIZ — UIT 17:52\"; \"EMILY CARTER — IN DIENST\"; \"DEREK MILES — IN DIENST\". Datum: \"25 NOV 2026\".",
+      "availableAfterQuestion": 4
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_P07.HEIC",
+      "imageFile": "p07_nl.jpg",
+      "takenAt": "2026-11-25T21:04",
+      "location": "Beveiligingskantoor",
+      "color": "#597B87",
+      "symbol": "photo.fill",
+      "caption": "Samenvatting gemeld verlies",
+      "description": "Afgedrukt incidentrapport, ondertekend door Derek Miles. Nederlandse tekst: \"Verlies kassalade $315.00\"; \"Envelop voedselactie $4,860.00\"; \"Totaal gemeld verlies $5,175.00\"; \"Locatie van beide bedragen: Kassa 4.\" In de voettekst staat \"Ingediend 20:49, 25 NOV 2026\".",
+      "availableAfterQuestion": 4
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_P08.HEIC",
+      "imageFile": "p08_en.jpg",
+      "takenAt": "2026-11-26T08:02",
+      "location": "Politie-bewijskamer (dossieraanvulling)",
+      "color": "#A56C60",
+      "symbol": "photo.fill",
+      "caption": "Teruggevonden envelop",
+      "description": "Geautoriseerde bewijsfoto van de teruggevonden intacte bruine envelop. Zichtbaar blauw beveiligingslabel \"G-804\"; effen bewijskaartje \"RECOVERED PROPERTY / BRIAR MARKET / NOV 26\". De inhoud is niet zichtbaar.",
+      "availableAfterQuestion": 6
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_P09.HEIC",
+      "imageFile": "p09_en.jpg",
+      "takenAt": "2026-11-26T08:04",
+      "location": "Politie-bewijskamer (dossieraanvulling)",
+      "color": "#778D68",
+      "symbol": "photo.fill",
+      "caption": "Detail van het zegel",
+      "description": "Nadere foto van het intacte, kenmerkende blauwe label met de tekst \"G-804\"; komt overeen met p02. Geen echte persoonlijke gegevens of adressen.",
+      "availableAfterQuestion": 6
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_P10.HEIC",
+      "imageFile": "p10_en.jpg",
+      "takenAt": "2026-11-25T17:08",
+      "location": "Personeelsruimte van Briar Market",
+      "color": "#8980A6",
+      "symbol": "photo.fill",
+      "caption": "Schoolformulieren",
+      "description": "Emily’s brochure van de verpleegkundeopleiding, koffie en een personeelspas van een supermarkt. Zichtbare tekst op de brochure: \"NURSING PROGRAM / APPLICATION CHECKLIST\". Een persoonlijk detail zonder bewijswaarde."
+    }
+  ],
+  "videos": [
+    {
+      "id": "v01",
+      "fileName": "VID_V01.MOV",
+      "videoFile": "v01_en.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2026-11-25T18:12",
+      "durationSec": 12,
+      "location": "Ingang kassierskantoor",
+      "caption": "Kantoorafgifte (beveiligingskopie)",
+      "description": "Vaste beveiligingscamera, overlay \"NOV 25 2026 6:12 PM\". Emily geeft Derek een bruine envelop met een blauw label. Beiden tekenen een bon op de balie. Derek houdt de envelop. De korte clip is ononderbroken. Geen zicht in de envelop.",
+      "color": "#2B3441",
+      "symbol": "video.fill",
+      "availableAfterQuestion": 1
+    },
+    {
+      "id": "v02",
+      "fileName": "VID_V02.MOV",
+      "videoFile": "v02_en.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2026-11-25T20:24",
+      "durationSec": 12,
+      "location": "Kassa 4",
+      "caption": "Overvalfragment (beveiligingskopie)",
+      "description": "Ononderbroken groothoekbeeld van de kassacamera, overlay \"NOV 25 2026 8:24 PM\". Een doodsbange kassière staat weg van een open kassa; iemand pakt het geld uit de lade en verlaat het beeld. Niemand gaat de deur van het kassierskantoor in, die gesloten in het groothoekbeeld te zien is. Geweld blijft buiten beeld; geen zichtbaar wapen.",
+      "color": "#2B3441",
+      "symbol": "video.fill",
+      "availableAfterQuestion": 3
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Totalen voedselactie",
+      "modifiedAt": "2026-11-25T17:48",
+      "body": "Eindtelling: $4,860. Zegel G-804. Emma heeft met me geteld. Laat Derek de overdracht tekenen voordat ik terug naar Kassa 4 ga."
+    },
+    {
+      "id": "n2",
+      "title": "Thanksgiving-boodschappen",
+      "modifiedAt": "2026-11-24T18:12",
+      "body": "Taartbodem\nCranberrysaus\nMama’s mousserende appelcider\nExtra broodjes voor Nina"
+    },
+    {
+      "id": "n3",
+      "title": "Sluitingsherinneringen",
+      "modifiedAt": "2026-11-25T10:20",
+      "body": "Kassa 4 — lade afstemmen bij sluiting. Geld van de voedselactie gaat apart naar het kassierskantoor. Bewaar het getekende doorslagje van de overdracht."
+    },
+    {
+      "id": "n4",
+      "title": "Beoordelingsnotities",
+      "modifiedAt": "2026-11-26T07:40",
+      "body": "De agent gaf toestemming om de winkelgegevens te delen die relevant zijn voor mijn schorsing. Exportcode dossiermap: 6841. Blijf van de originele bestanden af.",
+      "availableAfterQuestion": 4
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Briar Market Gemeenschapsteam",
+      "address": "community@briar-market.example",
+      "to": "Emily Carter",
+      "subject": "Procedures Thanksgiving-voedselactie",
+      "time": "2026-11-24T11:10",
+      "body": "De envelop van de voedselactie moet door twee medewerkers worden geteld en met de handtekening van de ontvanger naar het kassierskantoor worden overgedragen. Meng donaties nooit met kassageld. De donatierekening wordt na de feestdagen apart afgestemd.",
+      "unread": false,
+      "attachments": []
+    },
+    {
+      "id": "m2",
+      "from": "Briar Market POS",
+      "address": "register@briar-market.example",
+      "to": "Emily Carter",
+      "subject": "Kassa 4 afsluiting — 25 november",
+      "time": "2026-11-25T20:46",
+      "body": "Kassa 4 / dienstafsluiting. Verwacht contant: $315.00. Geteld contant: $0.00. Kastekort: $315.00. Gelden van de voedselactie zijn uitgesloten van de POS-afstemming.",
+      "unread": true,
+      "attachments": [],
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "m3",
+      "from": "Incidentbeoordeling winkel",
+      "address": "review@briar-market.example",
+      "to": "Emily Carter",
+      "subject": "Ingediende verliesmelding",
+      "time": "2026-11-25T20:49",
+      "body": "Derek Miles diende een gecombineerd verlies van $5,175.00 in: $315.00 aan kassageld en $4,860.00 aan bijdragen voor de voedselactie. Opgegeven locatie ten tijde van de diefstal: Kassa 4 voor beide bedragen.",
+      "unread": true,
+      "attachments": [],
+      "availableAfterQuestion": 4
+    },
+    {
+      "id": "m4",
+      "from": "Coördinator onafhankelijke beoordeling",
+      "address": "review-coordinator@briar-market.example",
+      "to": "Emily Carter",
+      "subject": "Terugvondstrapport — beoordelingskopie",
+      "time": "2026-11-26T08:08",
+      "body": "Overgenomen uit de dossieraanvulling van de politie met toestemming van de agent: vóór de winkel openging controleerden agenten de tassen van alle medewerkers van de sluitingsdienst. Beveiligingslabel G-804 werd intact teruggevonden in de persoonlijke tas van Derek Miles. De tas werd door Derek aangewezen en in zijn bijzijn geregistreerd. Het geld werd samen met een tweede agent geteld: $4,860.00. Dit is een aparte terugvondst, los van de kassaoverval.",
+      "unread": true,
+      "attachments": [],
+      "availableAfterQuestion": 6
+    },
+    {
+      "id": "m5",
+      "from": "Briar Market HR",
+      "address": "hr@briar-market.example",
+      "to": "Emily Carter",
+      "subject": "Schorsing in afwachting van onafhankelijke beoordeling",
+      "time": "2026-11-26T07:20",
+      "body": "Emily’s tijdelijke schorsing is geen vaststelling van wangedrag. Bewaar de gegevens en stuur eventuele correcties naar de coördinator van de onafhankelijke beoordeling. Het onderzoek naar de overval blijft los staan van de afstemming van de donaties.",
+      "unread": true,
+      "attachments": [],
+      "availableAfterQuestion": 4
+    },
+    {
+      "id": "m6",
+      "from": "Carl Hudson",
+      "address": "security@briar-market.example",
+      "to": "Emily Carter",
+      "subject": "Ondertekende beveiligingsverklaring",
+      "time": "2026-11-26T08:20",
+      "body": "Ik was getuige van de ondertekende overdracht aan Derek om 6:12 PM. Na de overval bekeek de agent die ter plaatse kwam de beelden van het kantoor en de kassa. De volgende ochtend om 7:58 uur, vóór de winkel openging, controleerden agenten de tassen van elke medewerker die de sluitingsdienst had gedraaid. Derek werd gevraagd zijn persoonlijke tas te openen. Ik was erbij toen ze de envelop van de inzamelactie met het blauwe zegel vonden en het geld telden. Het was intact. Het zegel luidde G-804. Daarna zei Derek dat Emily de envelop na de overval in zijn tas moest hebben gestopt. Ik kan niet zeggen wat Derek van plan was, maar zijn verliesmelding was onjuist. Ondertekend: Carl Hudson, 8:20 uur, 26 november.",
+      "unread": true,
+      "attachments": [],
+      "availableAfterQuestion": 6
+    },
+    {
+      "id": "m7",
+      "from": "Coördinator onafhankelijke beoordeling",
+      "address": "review-coordinator@briar-market.example",
+      "to": "Emily Carter",
+      "subject": "Verliesafstemming — gecorrigeerd",
+      "time": "2026-11-26T09:05",
+      "body": "Gemeld verlies: $5,175.00. Geverifieerd kassaverlies: $315.00. Geverifieerd teruggevonden geld van de inzamelactie: $4,860.00. De overdrachtsbon en de kantoorcamera plaatsen de verzegelde envelop om 6:12 PM in de bewaring van Derek Miles, ruim twee uur vóór de overval, dus hij kan er daarna niet in zijn tas zijn gestopt. Geen bewijs dat er geld van de inzamelactie in de kassa zat toen de overval plaatsvond. De valse verklaring wordt apart beoordeeld. Geen conclusie over de identiteit van de werkelijke overvaller.",
+      "unread": true,
+      "attachments": [],
+      "availableAfterQuestion": 7
+    }
+  ],
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Telling voedselactie",
+      "start": "2026-11-25T17:30",
+      "end": "2026-11-25T17:50",
+      "location": "Pauzeruimte van Briar Market",
+      "note": "Tel met Emma en maak een foto van het formulier.",
+      "allDay": false,
+      "color": "#638CA7"
+    },
+    {
+      "id": "e2",
+      "title": "Thanksgiving-diner bij mama",
+      "start": "2026-11-26T15:00",
+      "end": "2026-11-26T19:00",
+      "location": "Ouderlijk huis",
+      "note": "Neem taart en extra broodjes mee.",
+      "allDay": false,
+      "color": "#638CA7"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r1",
+      "kind": "memo",
+      "title": "Emily’s notitie na de afgifte",
+      "recordedAt": "2026-11-25T18:16",
+      "durationSec": 12,
+      "transcript": [
+        {
+          "t": 0.4,
+          "speaker": "Emily",
+          "text": "Derek tekende om twaalf over zes. De tas is in zijn bewaring. Ik heb het gele doorslagje bewaard, want ik weet hoe chaotisch het sluiten vlak voor Thanksgiving is."
+        }
+      ],
+      "availableAfterQuestion": 1
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "title": "Tasha’s voicemail",
+      "recordedAt": "2026-11-25T21:15",
+      "durationSec": 15,
+      "transcript": [
+        {
+          "t": 0.4,
+          "speaker": "Tasha",
+          "text": "Met Tasha Greene, van Kassa Vier. Ik heb de agent verteld wat ik zag. De persoon pakte het geld uit de lade. Ik keek recht naar de kantoordeur en die bleef dicht."
+        }
+      ],
+      "caller": "Tasha",
+      "availableAfterQuestion": 3
+    },
+    {
+      "id": "r3",
+      "kind": "memo",
+      "title": "Carls aanvullende verklaring",
+      "recordedAt": "2026-11-26T08:23",
+      "durationSec": 19,
+      "transcript": [
+        {
+          "t": 0.4,
+          "speaker": "Carl",
+          "text": "De politie vroeg wat er met de tas van de voedselactie is gebeurd. Ik zag Derek hem ontvangen bij het kassierskantoor. Vanochtend controleerden de agenten onze tassen voor opening, en ik herkende dezelfde verzegelde envelop in de zijne. Ik was erbij tijdens de inventaris van de terugvondst."
+        }
+      ],
+      "availableAfterQuestion": 6
+    }
+  ],
+  "suspects": [
+    {
+      "id": "emma",
+      "name": "Emma Ruiz",
+      "role": "Kassière en tweede teller",
+      "color": "#597B87",
+      "symbol": "person.fill",
+      "imageFile": "s-emma.jpg"
+    },
+    {
+      "id": "carl",
+      "name": "Carl Hudson",
+      "role": "Beveiligingsmedewerker van de winkel",
+      "color": "#A56C60",
+      "symbol": "person.fill",
+      "imageFile": "s-carl.jpg"
+    },
+    {
+      "id": "derek",
+      "name": "Derek Miles",
+      "role": "Winkelmanager",
+      "color": "#778D68",
+      "symbol": "person.fill",
+      "imageFile": "s-derek.jpg"
+    },
+    {
+      "id": "jake",
+      "name": "Jake Miller",
+      "role": "Klant die ruzie had met personeel",
+      "color": "#8980A6",
+      "symbol": "person.fill",
+      "imageFile": "s-jake.jpg"
+    }
+  ],
+  "culpritId": "derek",
+  "ending": {
+    "truth": [
+      "Emily en Emma telden $4,860 en verzegelden het als G-804. De bon, de camera en Dereks eigen bericht tonen aan dat hij de envelop om 6:12 PM in het kassierskantoor in ontvangst nam.",
+      "De overval om 8:24 PM was een apart incident. Het kassatekort was $315. Tasha’s verhaal en de kassacamera tonen dat het kantoor niet werd betreden.",
+      "Derek diende een gecombineerde verliesmelding van $5,175 in en beschreef beide bedragen als aanwezig bij Kassa 4, in strijd met zijn eigen getekende overdracht. Emma had al uitgeklokt vóór de afgifte.",
+      "Toen agenten de volgende ochtend de tassen van het sluitingspersoneel controleerden, werden de intacte envelop G-804 en de volledige $4,860 in Dereks persoonlijke tas gevonden. Hij beweerde dat Emily hem na de overval had ingestopt, maar hij had er om 6:12 PM voor getekend, ruim twee uur eerder. Het terugvondstrapport en Carls getekende verklaring bevestigen het bewijs.",
+      "Deze gegevens ondersteunen de conclusie dat Derek het geld voor het goede doel achterhield en het valselijk aan de overval toeschreef. De overval zelf blijft een apart onderzoek; de identiteit van de overvaller kunnen we uit deze gegevens niet bepalen. Na bestudering van de gecorrigeerde afstemming hief HR Emily’s schorsing op. De voedselactie kreeg haar geld en Emily ging eindelijk aan tafel voor het Thanksgiving-diner met haar familie."
+    ],
+    "wrongVerdictNote": "Die persoon verbindt niet alle drie de gegevens: de ondertekende bon van het kassierskantoor, de valse gecombineerde verliesmelding en het teruggevonden zegel G-804."
+  },
+  "files": {
+    "passcode": "6841",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "review-summary.txt",
+        "type": "text",
+        "date": "2026-11-26",
+        "size": "2 KB",
+        "description": "Voorblad van de onafhankelijke incidentbeoordeling",
+        "textBody": "Beoordelingskopie, verstrekt met toestemming van Emily Carter. Originele opnames, bonnen en teruggevonden eigendommen blijven bij de bevoegde bewaarders. Deze map is een gemaksafschrift, geen vervanging van de originelen. De kassaoverval en het tekort van de voedselactie moeten apart worden beoordeeld.",
+        "color": "#697B85",
+        "symbol": "doc.text.fill"
+      },
+      {
+        "id": "d2",
+        "name": "cash-office-transfer.txt",
+        "type": "text",
+        "date": "2026-11-25",
+        "size": "2 KB",
+        "description": "Overgetypte overdrachtsbon van het kantoor",
+        "textBody": "25 NOV 2026 — 6:12 PM\nContant geld voedselactie: $4,860.00\nZegel: G-804\nOvergedragen door: Emily Carter\nOntvangen door: Derek Miles\nOvergetypt van p03, gecontroleerd met kantoorcamera v01.",
+        "color": "#697B85",
+        "symbol": "doc.text.fill"
+      }
+    ]
+  }
+}

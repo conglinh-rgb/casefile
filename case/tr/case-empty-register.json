@@ -1,0 +1,1283 @@
+{
+  "id": "empty-register",
+  "title": "The Empty Register",
+  "language": "tr",
+  "voices": {
+    "Emily": {
+      "gender": "female"
+    },
+    "Nina": {
+      "gender": "female"
+    },
+    "Derek": {
+      "gender": "male"
+    },
+    "Carl": {
+      "gender": "male"
+    },
+    "Tasha": {
+      "gender": "female"
+    },
+    "Emma": {
+      "gender": "female"
+    }
+  },
+  "narrator": {
+    "name": "Nina Carter",
+    "role": "Emily’nin ablası",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "title",
+      "text": "The Empty Register",
+      "subtitle": "2026-11-26"
+    },
+    {
+      "type": "text",
+      "text": "Şükran Günü sabahı, Ohio’nun East Briar kasabasında bir marketin önü. Otopark neredeyse boş. Dün gece, kapanıştan hemen önce biri 4. kasaya silahlı soygun düzenledi."
+    },
+    {
+      "type": "text",
+      "text": "Burası kız kardeşim Emily’nin çalıştığı market. Neyse ki kimse yaralanmadı. Ama müdür, soyguncunun kasanın yanı sıra bayram bağış kampanyasının parasını da götürdüğünü söylüyor. Polise, Emily’nin bağış zarfını soyguncunun bulabileceği bir yerde bırakmış olması gerektiğini söylemiş."
+    },
+    {
+      "type": "calls",
+      "contact": "Emily (kız kardeşim)",
+      "attempts": 2,
+      "answered": true,
+      "answeredBy": "Emily",
+      "thoughts": [
+        "09.12. Emily’nin telefonu. Doğrudan sesli mesaja düştü.",
+        "09.15. Yine aradım. Açtı."
+      ],
+      "lines": [
+        {
+          "t": 0.6,
+          "speaker": "Emily",
+          "text": "Nina? Hâlâ marketteyim. Zarfı Derek’in çantasında bulmuşlar, şimdi de onu ben koymuşum diyor."
+        },
+        {
+          "t": 6.0,
+          "speaker": "Nina",
+          "text": "Sen mi koydun?"
+        },
+        {
+          "t": 7.5,
+          "speaker": "Emily",
+          "text": "Hayır! Altıda ofiste imzayı o attı. Sarı kopya bende. Lütfen her şeye bir bak."
+        }
+      ]
+    },
+    {
+      "type": "lockscreen",
+      "time": "09:30",
+      "date": "Perşembe, 26 Kasım",
+      "wallpaperColor": "#253B39",
+      "notifications": [
+        {
+          "app": "Posta",
+          "title": "Briar Market İK",
+          "body": "Bağımsız inceleme bitene kadar uzaklaştırma",
+          "time": "07:20"
+        },
+        {
+          "app": "Mesajlar",
+          "title": "Carl Hudson (güvenlik)",
+          "body": "Memur, yazılı ifademi inceleme dosyasına göndermemi istedi.",
+          "time": "08:17"
+        },
+        {
+          "app": "Mesajlar",
+          "title": "Nina (kız kardeşim)",
+          "body": "Yoldayım. Anlamadığın hiçbir şeyi imzalama.",
+          "time": "Dün"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Bu sabah polis, mühürlü zarfı Derek’in kendi çantasında buldu. Şimdi Derek, Emily’nin soygundan sonra onu suçlu göstermek için çantaya koyduğunu söylüyor. Emily uzaklaştırıldı; hemşirelik okulu için para biriktiriyordu. Bana telefonunu verdi; böylece mesajlarını ve mağazanın olaya bakan memurla paylaştığı kayıtları görebilirsin."
+    },
+    {
+      "type": "text",
+      "text": "Asıl kanıtlar memurda. Biz mağazanın canlı sistemleriyle değil, inceleme kopyasıyla çalışıyoruz. Dosya belgelerinin inceleme kodu 6841. Lütfen tahmin yürütme. Emily bir hata yaptıysa bunu Derek’ten değil, senden duymak isterim."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Ne kadar para eksik?",
+          "replies": [
+            "Derek’in raporu bağış parasıyla kasadaki nakdi birleştiriyor. Önce Emily’nin bağış sayımı fotoğrafına bak."
+          ]
+        },
+        {
+          "text": "Soyguncuya ne oldu?",
+          "replies": [
+            "Polis soygunu ayrı olarak soruşturuyor. Ben, soygun sırasında hayır zarfının kasada olup olmadığını öğrenmek istiyorum."
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "context": "Emily ve Emma sayımı soygundan önce bitirdi.",
+      "prompt": "Şükran Günü bağış kampanyası için toplam ne kadar nakit topladılar?",
+      "accepted": [
+        "4.860 $",
+        "4.860 dolar",
+        "4860 $",
+        "4.860",
+        "dört bin sekiz yüz altmış dolar",
+        "$4,860",
+        "4860",
+        "4,860",
+        "$4860",
+        "4860 dollars"
+      ],
+      "nearMisses": [
+        {
+          "answer": "315",
+          "reply": "Bu kasadaki nakit, bağış toplamı değil."
+        }
+      ],
+      "correctReply": "Bu toplanan tutar, çalınan tutar değil. Peşinden gidelim.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": [
+          {
+            "id": "messages.c-derek",
+            "label": "Derek Miles"
+          },
+          {
+            "id": "photos.p02",
+            "label": "Mühürlü bağış zarfı"
+          },
+          {
+            "id": "photos.p03",
+            "label": "Ofis devir makbuzu"
+          },
+          {
+            "id": "videos.v01",
+            "label": "Ofis devri (güvenlik kopyası)"
+          },
+          {
+            "id": "voiceMemos.r1",
+            "label": "Emily’nin devirden sonraki notu"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Notlar’daki bağış sayımına bak.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "Son sayım kaydını bul.",
+          "appId": "notes",
+          "itemId": "n1"
+        },
+        {
+          "level": 3,
+          "text": "Emma, sohbette dört bin sekiz yüz altmış doları doğruluyor.",
+          "appId": "messages",
+          "itemId": "c-emma"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Emily, bağışların olaydan önce 4. kasadan çıktığında ısrar ediyor.",
+      "prompt": "Derek, kasa ofisi devir makbuzunu saat kaçta imzaladı?",
+      "accepted": [
+        "18.12",
+        "18:12",
+        "akşam 6:12",
+        "6:12 akşam",
+        "altıyı on iki geçe",
+        "6 12",
+        "6:12 PM",
+        "6:12",
+        "1812",
+        "6 12 pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "18.19",
+          "reply": "Bu, sonradan gelen onay mesajı; imzalı devir değil."
+        }
+      ],
+      "correctReply": "Zarfın sorumlusu değişti. Makbuz ve kamera aynı olayı belgeliyor.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p04",
+            "label": "Çekmece mutabakatı"
+          },
+          {
+            "id": "mail.m2",
+            "label": "4. Kasa mutabakatı — 25 Kasım"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Bir devir kanıtı ara.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "İmzalı devir makbuzunu oku.",
+          "appId": "photos",
+          "itemId": "p03"
+        },
+        {
+          "level": 3,
+          "text": "Emily’nin notu, Derek’in altıyı on iki geçe imzaladığını söylüyor.",
+          "appId": "voiceMemos",
+          "itemId": "r1"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "context": "Kasanın ve bağış kampanyasının ayrı defterleri vardı.",
+      "prompt": "4. kasadan gerçekte ne kadar nakit eksikti?",
+      "accepted": [
+        "315 $",
+        "315 dolar",
+        "315,00 $",
+        "üç yüz on beş dolar",
+        "$315",
+        "315",
+        "315 dollars",
+        "$315.00"
+      ],
+      "nearMisses": [
+        {
+          "answer": "4860",
+          "reply": "Bu tutar bağış kampanyasına ait."
+        },
+        {
+          "answer": "5175",
+          "reply": "Bu, bildirilen toplam kayıp."
+        }
+      ],
+      "correctReply": "Bu, POS sistemindeki açık. Bağışlardan ayrı tut.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-tasha",
+            "label": "Tasha Greene (müşteri)"
+          },
+          {
+            "id": "videos.v02",
+            "label": "Soygundan kesit (güvenlik kopyası)"
+          },
+          {
+            "id": "voiceMemos.r2",
+            "label": "Tasha’nın sesli mesajı"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Kasa mutabakatına bak.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Beklenen nakitle sayılan nakdi karşılaştır.",
+          "appId": "mail",
+          "itemId": "m2"
+        },
+        {
+          "level": 3,
+          "text": "Beklenen bakiye 315 $, sayılan bakiye sıfırdı.",
+          "appId": "photos",
+          "itemId": "p04"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "Müşterinin anlattıkları ve kamera soygunu kapsıyor.",
+      "prompt": "Hangi bölüm kapalı kaldı ve soyguncu tarafından hiç girilmedi?",
+      "accepted": [
+        "Kasa ofisi",
+        "kasa ofisi",
+        "ofis",
+        "Ofis",
+        "para ofisi",
+        "kasa odası",
+        "Cash office",
+        "the cash office",
+        "office",
+        "the office",
+        "cash-office"
+      ],
+      "nearMisses": [
+        {
+          "answer": "4. kasa",
+          "reply": "Soygun tam olarak orada oldu."
+        }
+      ],
+      "correctReply": "Kayıtlar iki ayrı yer gösteriyor. Zarfın hesabını hâlâ vermemiz gerek.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": [
+          {
+            "id": "photos.p06",
+            "label": "Vardiya özeti"
+          },
+          {
+            "id": "photos.p07",
+            "label": "Bildirilen kayıp özeti"
+          },
+          {
+            "id": "notes.n4",
+            "label": "İnceleme notları"
+          },
+          {
+            "id": "mail.m3",
+            "label": "Sunulan kayıp raporu"
+          },
+          {
+            "id": "mail.m5",
+            "label": "Bağımsız inceleme bitene kadar uzaklaştırma"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Müşterinin ifadesine bak.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Tasha’nın kuyruktan ne gördüğünü oku.",
+          "appId": "messages",
+          "itemId": "c-tasha"
+        },
+        {
+          "level": 3,
+          "text": "Kasa klibi boyunca ofis kapısı kapalı kalıyor.",
+          "appId": "photos",
+          "itemId": "v02"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "Müdürün raporu artık paylaşıldı.",
+      "prompt": "Derek, kasa ve bağışları birleştirdikten sonra toplam ne kadar kayıp bildirdi?",
+      "accepted": [
+        "5.175 $",
+        "5.175 dolar",
+        "5.175",
+        "5175 $",
+        "beş bin yüz yetmiş beş dolar",
+        "$5,175",
+        "5175",
+        "5,175",
+        "$5175",
+        "5175 dollars"
+      ],
+      "nearMisses": [
+        {
+          "answer": "315",
+          "reply": "Rapor her iki tutarı da içeriyor."
+        }
+      ],
+      "correctReply": "Raporu iki tutarı birleştiriyor ve ikisinin de 4. kasada olduğunu iddia ediyor.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Olay raporunu oku.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Ayrı satırlara değil, toplama bak.",
+          "appId": "mail",
+          "itemId": "m3"
+        },
+        {
+          "level": 3,
+          "text": "Rapor 315 $ ile 4.860 $’ı topluyor.",
+          "appId": "photos",
+          "itemId": "p07"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "Devir olduğunda bir çalışan çoktan çıkış yapmıştı.",
+      "prompt": "18.12’deki devirden önce kim çıkış yaptı?",
+      "accepted": [
+        "Emma Ruiz",
+        "Emma",
+        "Ruiz"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Derek",
+          "reply": "Hâlâ görevdeydi ve zarf için imza attı."
+        }
+      ],
+      "correctReply": "Emma o saatte mesaiden çıkmıştı. Bu, zarfın nereye gittiğini kanıtlamıyor ama kimin elinden geçtiğini belirlemeye yardım ediyor.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-carl",
+            "label": "Carl Hudson (güvenlik)"
+          },
+          {
+            "id": "photos.p08",
+            "label": "Bulunan zarf"
+          },
+          {
+            "id": "photos.p09",
+            "label": "Mühür ayrıntısı"
+          },
+          {
+            "id": "mail.m4",
+            "label": "Kurtarma kaydı — inceleme kopyası"
+          },
+          {
+            "id": "voiceMemos.r3",
+            "label": "Carl’ın ek ifadesi"
+          },
+          {
+            "id": "mail.m6",
+            "label": "İmzalı güvenlik ifadesi"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "İkinci sayımcının mesajlarına bak.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Devirden önceki son mesaja bak.",
+          "appId": "messages",
+          "itemId": "c-emma"
+        },
+        {
+          "level": 3,
+          "text": "Vardiya özeti, Emma’nın 17.52’de çıktığını söylüyor.",
+          "appId": "photos",
+          "itemId": "p06"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "Bulunan zarf artık dosyada görünüyor.",
+      "prompt": "Hangi mühür kodu, asıl bağış zarfını bulunanla eşleştiriyor?",
+      "accepted": [
+        "G-804",
+        "G804",
+        "G 804",
+        "g-804"
+      ],
+      "nearMisses": [
+        {
+          "answer": "6841",
+          "reply": "Bu, inceleme klasörünün kodu, mühür değil."
+        }
+      ],
+      "correctReply": "Aynı sağlam mühür; sayımı, devri ve bulunmayı birbirine bağlıyor.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "mail.m7",
+            "label": "Kayıp mutabakatı — düzeltilmiş"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Asıl zarfı kanıt fotoğrafıyla karşılaştır.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "Asıl zarfın üzerindeki mavi mühürü oku.",
+          "appId": "photos",
+          "itemId": "p02"
+        },
+        {
+          "level": 3,
+          "text": "Kurtarma kaydı aynı kodu veriyor: G-804.",
+          "appId": "photos",
+          "itemId": "p09"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "context": "Zarf bulunduğunda güvenlik çalışanı oradaydı.",
+      "prompt": "Doğrulanmış bağış zarfı kimin kişisel çantasından çıktı?",
+      "accepted": [
+        "Derek Miles",
+        "Derek",
+        "Miles",
+        "Derek’in çantası",
+        "Derek'in çantası",
+        "Derek’in çantasından",
+        "Derek'in çantasından",
+        "Derek’s bag",
+        "Derek's bag"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Carl",
+          "reply": "Carl zarfın bulunmasına tanık oldu ama çanta başkasına aitti."
+        }
+      ],
+      "correctReply": "Kurtarma kanıtı, sağlam zarfı imzayı atan kişiye bağlıyor. Bu, tek başına unvanından daha güçlü.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "İmzalı güvenlik ifadesini oku.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Memurların market açılmadan önce kimin kişisel çantasını açtığını bul.",
+          "appId": "mail",
+          "itemId": "m6"
+        },
+        {
+          "level": 3,
+          "text": "Carl ve polisin kurtarma kaydı, ikisi de Derek Miles’ı gösteriyor.",
+          "appId": "voiceMemos",
+          "itemId": "r3"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "context": "Bağımsız mutabakat artık tamamlandı.",
+      "prompt": "Bildirilen kaybın ne kadarı gerçekte sağlam olarak bulundu?",
+      "accepted": [
+        "4.860 $",
+        "4.860 dolar",
+        "4860 $",
+        "4.860",
+        "dört bin sekiz yüz altmış dolar",
+        "$4,860",
+        "4860",
+        "4,860",
+        "$4860",
+        "4860 dollars"
+      ],
+      "nearMisses": [
+        {
+          "answer": "5175",
+          "reply": "Bu, ilk bildirilen toplam."
+        },
+        {
+          "answer": "315",
+          "reply": "Bu, ayrı olan gerçek soygun kaybı."
+        }
+      ],
+      "correctReply": "Aynen öyle. Soygun tek bir kasayı boşalttı. Bulunan bağışlar o kasadan hiç çalınmadı. Şimdi bana sahte birleşik raporu kimin verdiğini söyle.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "Doğrulanmış çekmece kaybını bulunan bağışlardan ayır.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "Düzeltilmiş mutabakat üç rakam listeliyor.",
+          "appId": "mail",
+          "itemId": "m7"
+        },
+        {
+          "level": 3,
+          "text": "Bulunan para, bağış sayımının tamamına eşit: 4.860 $.",
+          "appId": "mail",
+          "itemId": "m4"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "Bu henüz kanıtlarla örtüşmüyor.",
+    "Kaynağı dikkatle kontrol et; iddia ile doğrulanmış gerçek arasında fark var.",
+    "Karar vermeden önce kayıtları bir kez daha karşılaştıralım."
+  ],
+  "finalePrompt": "Bulunan bağış zarfını 4. kasadan çalınmış diye sahte biçimde kim bildirdi?",
+  "phone": {
+    "ownerName": "Emily Carter",
+    "clock": "09:30",
+    "today": "2026-11-26",
+    "wallpaperColor": "#253B39",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#253B39",
+        "symbol": "photo.fill",
+        "caption": "İmzalı bağış sayımı",
+        "imageFile": "p01_tr.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 11,
+        "markedDays": [
+          26
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "Mesajlar",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "Henüz öğe yok",
+        "placeholderCaption": "Sohbetler",
+        "badgeCount": 0
+      },
+      {
+        "id": "photos",
+        "name": "Fotoğraflar",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "Henüz öğe yok",
+        "placeholderCaption": "Fotoğraflar ve video klipler",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "Notlar",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": true,
+        "emptyMessage": "Henüz öğe yok",
+        "placeholderCaption": "Notlar",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "Sesli Notlar",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "Henüz öğe yok",
+        "placeholderCaption": "Kayıtlar ve sesli mesajlar",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "Posta",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": true,
+        "emptyMessage": "Henüz öğe yok",
+        "placeholderCaption": "Posta",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "Takvim",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": true,
+        "emptyMessage": "Henüz öğe yok",
+        "placeholderCaption": "Takvim",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "Dosyalar",
+        "symbol": "folder.fill",
+        "color": "#8E8E93",
+        "unlockedAtStart": false,
+        "emptyMessage": "Henüz öğe yok",
+        "placeholderCaption": "Dosya belgeleri",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-nina",
+      "name": "Nina (kız kardeşim)",
+      "color": "#597B87",
+      "unread": false,
+      "messages": [
+        {
+          "from": "me",
+          "time": "2026-11-25T15:41",
+          "text": "Eve gelirken pasta hamurunu alabilir misin? Çok yoğunuz."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-25T15:43",
+          "text": "Çoktan aldım. Annem bu sefer ona kadar eve gel diyor."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-25T20:55",
+          "text": "Polis burada. İyiyim. Derek bağış parası için beni suçluyor."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-25T20:56",
+          "text": "Yoldayım. Anlamadığın hiçbir şeyi imzalama."
+        }
+      ]
+    },
+    {
+      "id": "c-emma",
+      "name": "Emma Ruiz",
+      "color": "#A56C60",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-11-25T17:49",
+          "text": "Son banknotları seninle saydım. Tam 4.860 $. Kapanışta kolay gelsin."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-25T17:51",
+          "text": "Sağ ol. Mühürledim. G-804. 4. kasaya biri bakar bakmaz ofise götüreceğim."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-25T17:53",
+          "text": "Az önce çıkış yaptım. Babaanne otoparkta bekliyor. İhtiyacın olursa yaz."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-25T18:17",
+          "text": "Derek ofis devrini imzaladı. Tamam."
+        }
+      ]
+    },
+    {
+      "id": "c-derek",
+      "name": "Derek Miles",
+      "color": "#778D68",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-11-25T18:19",
+          "text": "Çantayı aldım. Devri imzaladım. Saydığın için sağ ol."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-25T18:20",
+          "text": "Sağ ol. 4. kasaya geri dönüyorum."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-25T20:41",
+          "text": "Senin kasan eksik ve bağış çantası kayıp. Olay raporunu yazıyorum."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-25T20:42",
+          "text": "Ofiste zarfı sen imzayla aldın. Benim kasamda değildi."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-25T20:43",
+          "text": "Polis halletsin."
+        }
+      ],
+      "availableAfterQuestion": 1
+    },
+    {
+      "id": "c-tasha",
+      "name": "Tasha Greene (müşteri)",
+      "color": "#8980A6",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-11-25T21:12",
+          "text": "Emily, çok üzgünüm. 4. kasada adamın arkasındaydım. Çekmecedeki parayı aldığını gördüm. Ofis kapısından içeri girdiğini hiç görmedim."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-25T21:13",
+          "text": "Derek’le iade yüzünden tartışan adam değildi, Jake bir şey. 7.40 civarı öfkeyle çıktı. Soyguncu daha kısaydı ve gri kapüşonlu giymişti."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-25T21:15",
+          "text": "Bunu memura söyleyebilir misin?"
+        },
+        {
+          "from": "them",
+          "time": "2026-11-25T21:18",
+          "text": "Zaten söyledim. Adımı aldılar."
+        }
+      ],
+      "availableAfterQuestion": 3
+    },
+    {
+      "id": "c-carl",
+      "name": "Carl Hudson (güvenlik)",
+      "color": "#9C825F",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-11-26T08:17",
+          "text": "Memur, yazılı ifademi inceleme dosyasına göndermemi istedi. Ofis devrini izledim ve kamerayı inceledim. Zaman damgaları kendi adına konuşsun."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-26T08:19",
+          "text": "İncelediğin için sağ ol."
+        }
+      ],
+      "availableAfterQuestion": 6
+    }
+  ],
+  "photos": [
+    {
+      "id": "p01",
+      "fileName": "IMG_P01.HEIC",
+      "imageFile": "p01_tr.jpg",
+      "takenAt": "2026-11-25T17:47",
+      "location": "Briar Market dinlenme odası",
+      "color": "#597B87",
+      "symbol": "photo.fill",
+      "caption": "İmzalı bağış sayımı",
+      "description": "Dinlenme odasındaki bir masanın üzerinde kırık beyaz renkli sayım kâğıdının yakın çekimi. Okunaklı Türkçe metin: \"ŞÜKRAN GÜNÜ BAĞIŞ KAMPANYASI — 25 KASIM 2026\"; \"NAKİT TOPLAM: $4,860.00\"; \"Sayanlar: Emily Carter / Emma Ruiz\"; \"17.47\". İki el yazısı imza. Başka okunaklı uydurma metin yok."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_P02.HEIC",
+      "imageFile": "p02_en.jpg",
+      "takenAt": "2026-11-25T17:51",
+      "location": "Briar Market kasa masası",
+      "color": "#A56C60",
+      "symbol": "photo.fill",
+      "caption": "Mühürlü bağış zarfı",
+      "description": "Üzerinde \"G-804\" yazan mavi, kurcalamaya karşı etiketli büyük bir kahverengi bağış zarfı. Etiketin yanında siyah el yazısıyla: \"THANKSGIVING FOOD DRIVE\". Zarf kapalı.",
+      "availableAfterQuestion": 1
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_P03.HEIC",
+      "imageFile": "p03_tr.jpg",
+      "takenAt": "2026-11-25T18:12",
+      "location": "Kasa ofisi",
+      "color": "#778D68",
+      "symbol": "photo.fill",
+      "caption": "Ofis devir makbuzu",
+      "description": "Karbonsuz devir makbuzunun yakın çekimi. Metin: \"BRIAR MARKET — DEVİR MAKBUZU\"; \"25 KASIM 2026 18.12\"; \"BAĞIŞ KAMPANYASI / $4,860.00 / MÜHÜR G-804\"; \"Devreden: Emily Carter\"; \"Teslim alan: Derek Miles\". İki imza.",
+      "availableAfterQuestion": 1
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_P04.HEIC",
+      "imageFile": "p04_tr.jpg",
+      "takenAt": "2026-11-25T20:46",
+      "location": "4. Kasa",
+      "color": "#8980A6",
+      "symbol": "photo.fill",
+      "caption": "Çekmece mutabakatı",
+      "description": "Basılı mutabakat raporu: \"4. KASA / 25 KASIM 2026\"; \"Beklenen çekmece toplamı $315.00\"; \"Gerçek çekmece toplamı $0.00\"; \"Nakit açığı $315.00\". Hiçbir bağış tutarı görünmüyor.",
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_P05.HEIC",
+      "imageFile": "p05_en.jpg",
+      "takenAt": "2026-11-25T15:10",
+      "location": "Briar Market girişi",
+      "color": "#9C825F",
+      "symbol": "photo.fill",
+      "caption": "Şükran Günü bağış kampanyası standı",
+      "description": "Hayır için toplanmış konserve kutuları, kâğıt balkabakları ve elle yazılmış \"GIVE WHAT YOU CAN\" tabelası olan mütevazı bir market girişi. Standın yanında bir alışveriş arabası."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_P06.HEIC",
+      "imageFile": "p06_tr.jpg",
+      "takenAt": "2026-11-25T18:02",
+      "location": "Briar Market dinlenme odası",
+      "color": "#68778A",
+      "symbol": "photo.fill",
+      "caption": "Vardiya özeti",
+      "description": "Mesai saati ekranı çıktısı: \"EMMA RUIZ — ÇIKIŞ 17.52\"; \"EMILY CARTER — GÖREVDE\"; \"DEREK MILES — GÖREVDE\". Tarih: \"25 KASIM 2026\".",
+      "availableAfterQuestion": 4
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_P07.HEIC",
+      "imageFile": "p07_tr.jpg",
+      "takenAt": "2026-11-25T21:04",
+      "location": "Güvenlik ofisi",
+      "color": "#597B87",
+      "symbol": "photo.fill",
+      "caption": "Bildirilen kayıp özeti",
+      "description": "Derek Miles’ın imzaladığı basılı olay raporu. Metin: \"Kasa çekmecesi kaybı $315.00\"; \"Bağış zarfı $4,860.00\"; \"Bildirilen toplam kayıp $5,175.00\"; \"İki tutarın yeri: 4. Kasa.\" Alt bilgi: \"Gönderildi 20.49, 25 KASIM 2026\".",
+      "availableAfterQuestion": 4
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_P08.HEIC",
+      "imageFile": "p08_en.jpg",
+      "takenAt": "2026-11-26T08:02",
+      "location": "Polis delil odası (dava eki)",
+      "color": "#A56C60",
+      "symbol": "photo.fill",
+      "caption": "Bulunan zarf",
+      "description": "Bulunan sağlam kahverengi zarfın yetkili delil fotoğrafı. Mavi güvenlik etiketi \"G-804\" görünüyor; sade delil kartı \"RECOVERED PROPERTY / BRIAR MARKET / NOV 26\". İçindekiler görünmüyor.",
+      "availableAfterQuestion": 6
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_P09.HEIC",
+      "imageFile": "p09_en.jpg",
+      "takenAt": "2026-11-26T08:04",
+      "location": "Polis delil odası (dava eki)",
+      "color": "#778D68",
+      "symbol": "photo.fill",
+      "caption": "Mühür ayrıntısı",
+      "description": "\"G-804\" yazan sağlam, ayırt edici mavi etiketin daha yakın fotoğrafı; p02 ile eşleşiyor. Gerçek kişisel kimlik bilgisi veya adres yok.",
+      "availableAfterQuestion": 6
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_P10.HEIC",
+      "imageFile": "p10_en.jpg",
+      "takenAt": "2026-11-25T17:08",
+      "location": "Briar Market personel odası",
+      "color": "#8980A6",
+      "symbol": "photo.fill",
+      "caption": "Okul formları",
+      "description": "Emily’nin hemşirelik programı broşürü, kahve ve bir market çalışanı kimlik kartı. Broşürdeki görünür metin: \"NURSING PROGRAM / APPLICATION CHECKLIST\". Delil niteliği taşımayan kişisel bir ayrıntı."
+    }
+  ],
+  "videos": [
+    {
+      "id": "v01",
+      "fileName": "VID_V01.MOV",
+      "videoFile": "v01_en.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2026-11-25T18:12",
+      "durationSec": 12,
+      "location": "Kasa ofisi girişi",
+      "caption": "Ofis devri (güvenlik kopyası)",
+      "description": "Sabit güvenlik kamerası, üst yazı \"NOV 25 2026 6:12 PM\". Emily, Derek’e mavi etiketli kahverengi bir zarf uzatıyor. İkisi de tezgâhtaki makbuzu imzalıyor. Derek zarfı yanında tutuyor. Kısa klip kesintisiz. Zarfın içi görünmüyor.",
+      "color": "#2B3441",
+      "symbol": "video.fill",
+      "availableAfterQuestion": 1
+    },
+    {
+      "id": "v02",
+      "fileName": "VID_V02.MOV",
+      "videoFile": "v02_en.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2026-11-25T20:24",
+      "durationSec": 12,
+      "location": "4. Kasa",
+      "caption": "Soygundan kesit (güvenlik kopyası)",
+      "description": "Kesintisiz geniş açılı kasa kamerası görüntüsü, üst yazı \"NOV 25 2026 8:24 PM\". Korkmuş bir kasiyer açık bir kasadan uzak duruyor; biri çekmecedeki parayı alıp kadrajdan çıkıyor. İkisi de, geniş planda kapalı görünen kasa ofisi kapısından girmiyor. Şiddet kadraj dışında; görünür silah yok.",
+      "color": "#2B3441",
+      "symbol": "video.fill",
+      "availableAfterQuestion": 3
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Bağış kampanyası toplamları",
+      "modifiedAt": "2026-11-25T17:48",
+      "body": "Son sayım: $4,860. Mühür G-804. Emma benimle saydı. 4. kasaya dönmeden önce Derek’e devri imzalat."
+    },
+    {
+      "id": "n2",
+      "title": "Şükran Günü alışverişi",
+      "modifiedAt": "2026-11-24T18:12",
+      "body": "Pasta hamuru\nKızılcık sosu\nAnnemin gazlı elma suyu\nNina için fazladan ekmek"
+    },
+    {
+      "id": "n3",
+      "title": "Kapanış hatırlatmaları",
+      "modifiedAt": "2026-11-25T10:20",
+      "body": "4. kasa — kapanışta çekmeceyi say. Bağış parası ayrıca kasa ofisine gider. İmzalı devir kopyasını sakla."
+    },
+    {
+      "id": "n4",
+      "title": "İnceleme notları",
+      "modifiedAt": "2026-11-26T07:40",
+      "body": "Memur, uzaklaştırmamla ilgili mağaza kayıtlarını paylaşmamıza izin verdi. Dosya klasörü dışa aktarma kodu: 6841. Asıl dosyalara dokunma.",
+      "availableAfterQuestion": 4
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Briar Market Topluluk Ekibi",
+      "address": "community@briar-market.example",
+      "to": "Emily Carter",
+      "subject": "Şükran Günü bağış kampanyası prosedürleri",
+      "time": "2026-11-24T11:10",
+      "body": "Bağış zarfı iki çalışan tarafından sayılmalı ve alıcının imzasıyla kasa ofisine devredilmelidir. Bağışları asla kasa nakdiyle karıştırmayın. Bağış hesabı bayramdan sonra ayrıca mutabakata bağlanır.",
+      "unread": false,
+      "attachments": []
+    },
+    {
+      "id": "m2",
+      "from": "Briar Market POS",
+      "address": "register@briar-market.example",
+      "to": "Emily Carter",
+      "subject": "4. Kasa mutabakatı — 25 Kasım",
+      "time": "2026-11-25T20:46",
+      "body": "4. Kasa / vardiya kapanışı. Beklenen nakit: $315.00. Sayılan nakit: $0.00. Nakit açığı: $315.00. Bağış kampanyası fonları POS mutabakatının dışındadır.",
+      "unread": true,
+      "attachments": [],
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "m3",
+      "from": "Mağaza olay incelemesi",
+      "address": "review@briar-market.example",
+      "to": "Emily Carter",
+      "subject": "Sunulan kayıp raporu",
+      "time": "2026-11-25T20:49",
+      "body": "Derek Miles, toplam $5,175.00 tutarında birleşik kayıp bildirdi: $315.00 kasa nakdi ve $4,860.00 bağış kampanyası katkıları. Hırsızlık anında iddia edilen yer: her iki tutar için de 4. Kasa.",
+      "unread": true,
+      "attachments": [],
+      "availableAfterQuestion": 4
+    },
+    {
+      "id": "m4",
+      "from": "Bağımsız İnceleme Koordinatörü",
+      "address": "review-coordinator@briar-market.example",
+      "to": "Emily Carter",
+      "subject": "Kurtarma kaydı — inceleme kopyası",
+      "time": "2026-11-26T08:08",
+      "body": "Memurun izniyle polis dava ekinden kopyalanmıştır: market açılmadan önce memurlar kapanış çalışanlarının tüm çantalarını kontrol etti. G-804 güvenlik etiketi, Derek Miles’ın kişisel çantasında sağlam olarak bulundu. Çanta Derek tarafından tanındı ve onun huzurunda kayda geçirildi. Para ikinci bir memurla sayıldı: $4,860.00. Bu, kasa soygunundan ayrı bir kurtarmadır.",
+      "unread": true,
+      "attachments": [],
+      "availableAfterQuestion": 6
+    },
+    {
+      "id": "m5",
+      "from": "Briar Market İK",
+      "address": "hr@briar-market.example",
+      "to": "Emily Carter",
+      "subject": "Bağımsız inceleme bitene kadar uzaklaştırma",
+      "time": "2026-11-26T07:20",
+      "body": "Emily’nin geçici uzaklaştırması bir suç bulgusu değildir. Kayıtları koruyun ve düzeltmeleri bağımsız inceleme koordinatörüne gönderin. Soygun soruşturması bağış mutabakatından ayrı yürütülmektedir.",
+      "unread": true,
+      "attachments": [],
+      "availableAfterQuestion": 4
+    },
+    {
+      "id": "m6",
+      "from": "Carl Hudson",
+      "address": "security@briar-market.example",
+      "to": "Emily Carter",
+      "subject": "İmzalı güvenlik ifadesi",
+      "time": "2026-11-26T08:20",
+      "body": "Derek’e yapılan imzalı devre saat 18.12’de tanık oldum. Soygundan sonra olaya bakan memur ofis ve kasa kamera kayıtlarını inceledi. Ertesi sabah 7.58’de, market açılmadan önce, memurlar kapanış vardiyasında çalışan her çalışanın çantasını kontrol etti. Derek’ten kişisel çantasını açması istendi. Mavi mühürlü bağış zarfı bulunduğunda ve para sayıldığında oradaydım. Zarf sağlamdı. Mühürde G-804 yazıyordu. Derek ardından, Emily’nin onu soygundan sonra çantasına gizlice koymuş olması gerektiğini söyledi. Derek’in niyetini bilemem ama kayıp raporu doğru değildi. İmza: Carl Hudson, 8.20, 26 Kasım.",
+      "unread": true,
+      "attachments": [],
+      "availableAfterQuestion": 6
+    },
+    {
+      "id": "m7",
+      "from": "Bağımsız İnceleme Koordinatörü",
+      "address": "review-coordinator@briar-market.example",
+      "to": "Emily Carter",
+      "subject": "Kayıp mutabakatı — düzeltilmiş",
+      "time": "2026-11-26T09:05",
+      "body": "Bildirilen kayıp: $5,175.00. Doğrulanan kasa kaybı: $315.00. Doğrulanan, geri bulunan bağış parası: $4,860.00. Devir makbuzu ve ofis kamerası, mühürlü zarfı saat 18.12’de, yani soygundan iki saatten fazla önce, Derek Miles’ın zimmetine yerleştiriyor; dolayısıyla sonradan çantasına gizlice konması mümkün değil. Soygun sırasında bağış parasının kasada olduğuna dair kanıt yok. Sahte beyan ayrıca değerlendirilecek. Gerçek soyguncunun kimliği hakkında sonuca varılmadı.",
+      "unread": true,
+      "attachments": [],
+      "availableAfterQuestion": 7
+    }
+  ],
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "Bağış sayımı",
+      "start": "2026-11-25T17:30",
+      "end": "2026-11-25T17:50",
+      "location": "Briar Market dinlenme odası",
+      "note": "Emma ile say ve formun fotoğrafını çek.",
+      "allDay": false,
+      "color": "#638CA7"
+    },
+    {
+      "id": "e2",
+      "title": "Annemde Şükran Günü yemeği",
+      "start": "2026-11-26T15:00",
+      "end": "2026-11-26T19:00",
+      "location": "Aile evi",
+      "note": "Pasta ve fazladan ekmek getir.",
+      "allDay": false,
+      "color": "#638CA7"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r1",
+      "kind": "memo",
+      "title": "Emily’nin devirden sonraki notu",
+      "recordedAt": "2026-11-25T18:16",
+      "durationSec": 12,
+      "transcript": [
+        {
+          "t": 0.4,
+          "speaker": "Emily",
+          "text": "Derek altıyı on iki geçe imzaladı. Çanta artık onun zimmetinde. Sarı kopyayı ben aldım; Şükran Günü öncesi kapanışın ne kadar karmaşık olduğunu biliyorum."
+        }
+      ],
+      "availableAfterQuestion": 1
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "title": "Tasha’nın sesli mesajı",
+      "recordedAt": "2026-11-25T21:15",
+      "durationSec": 15,
+      "transcript": [
+        {
+          "t": 0.4,
+          "speaker": "Tasha",
+          "text": "Ben Tasha Greene, Dördüncü Kasa’dan. Gördüğümü memura anlattım. Kişi çekmecedeki parayı aldı. Tam ofis kapısına bakıyordum ve kapalı kaldı."
+        }
+      ],
+      "caller": "Tasha",
+      "availableAfterQuestion": 3
+    },
+    {
+      "id": "r3",
+      "kind": "memo",
+      "title": "Carl’ın ek ifadesi",
+      "recordedAt": "2026-11-26T08:23",
+      "durationSec": 19,
+      "transcript": [
+        {
+          "t": 0.4,
+          "speaker": "Carl",
+          "text": "Polis bağış çantasına ne olduğunu sordu. Derek’in onu kasa ofisinde teslim aldığını gördüm. Bu sabah memurlar market açılmadan önce çantalarımızı kontrol etti ve aynı mühürlü zarfı onunkinin içinde tanıdım. Kurtarma envanterinde bulundum."
+        }
+      ],
+      "availableAfterQuestion": 6
+    }
+  ],
+  "suspects": [
+    {
+      "id": "emma",
+      "name": "Emma Ruiz",
+      "role": "Kasiyer ve ikinci sayımcı",
+      "color": "#597B87",
+      "symbol": "person.fill",
+      "imageFile": "s-emma.jpg"
+    },
+    {
+      "id": "carl",
+      "name": "Carl Hudson",
+      "role": "Mağaza güvenlik görevlisi",
+      "color": "#A56C60",
+      "symbol": "person.fill",
+      "imageFile": "s-carl.jpg"
+    },
+    {
+      "id": "derek",
+      "name": "Derek Miles",
+      "role": "Mağaza müdürü",
+      "color": "#778D68",
+      "symbol": "person.fill",
+      "imageFile": "s-derek.jpg"
+    },
+    {
+      "id": "jake",
+      "name": "Jake Miller",
+      "role": "Personelle tartışan müşteri",
+      "color": "#8980A6",
+      "symbol": "person.fill",
+      "imageFile": "s-jake.jpg"
+    }
+  ],
+  "culpritId": "derek",
+  "ending": {
+    "truth": [
+      "Emily ve Emma $4,860’ı saydı ve G-804 olarak mühürledi. Makbuz, kamera ve Derek’in kendi mesajı, zarfı saat 18.12’de kasa ofisinde teslim aldığını ortaya koyuyor.",
+      "Saat 20.24’teki soygun ayrı bir olaydı. Kasa açığı $315’tı. Tasha’nın anlattıkları ve kasa kamerası, ofise girilmediğini gösteriyor.",
+      "Derek, toplam $5,175’lik birleşik bir kayıp raporu verdi ve iki tutarın da 4. kasada olduğunu söyledi; bu, kendi imzaladığı devirle çelişiyor. Emma devirden önce çoktan çıkış yapmıştı.",
+      "Ertesi sabah memurlar kapanıştaki çalışanların çantalarını kontrol ettiğinde, G-804 sağlam zarfı ve içindeki $4,860’ın tamamı Derek’in kişisel çantasında bulundu. Emily’nin onu soygundan sonra çantaya gizlice koyduğunu iddia etti ama zarfı iki saatten fazla önce, 18.12’de imzayla teslim almıştı. Kurtarma kaydı ve Carl’ın imzalı ifadesi kanıtları doğruluyor.",
+      "Bu kayıtlar, Derek’in hayır parasını kendinde tuttuğu ve bunu yalan yere soygunun üzerine attığı sonucunu destekliyor. Soygunun kendisi ayrı bir soruşturma olarak sürüyor; bu kayıtlardan soyguncunun kimliğini belirleyemiyoruz. Düzeltilmiş mutabakatı inceledikten sonra İK, Emily’nin uzaklaştırmasını kaldırdı. Bağış kampanyası parasına kavuştu ve Emily nihayet ailesiyle Şükran Günü yemeğine oturdu."
+    ],
+    "wrongVerdictNote": "Bu kişi üç kaydı birden birbirine bağlamıyor: imzalı kasa ofisi makbuzu, sahte birleşik kayıp raporu ve bulunan G-804 mühürü."
+  },
+  "files": {
+    "passcode": "6841",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "review-summary.txt",
+        "type": "text",
+        "date": "2026-11-26",
+        "size": "2 KB",
+        "description": "Bağımsız olay incelemesi kapak sayfası",
+        "textBody": "Emily Carter’ın onayıyla sağlanan inceleme kopyası. Asıl kayıtlar, makbuzlar ve bulunan eşya ilgili sorumlularda kalmaktadır. Bu klasör bir kolaylık kopyasıdır, asılların yerini tutmaz. Kasa soygunu ile bağış kampanyası açığı ayrı değerlendirilmelidir.",
+        "color": "#697B85",
+        "symbol": "doc.text.fill"
+      },
+      {
+        "id": "d2",
+        "name": "cash-office-transfer.txt",
+        "type": "text",
+        "date": "2026-11-25",
+        "size": "2 KB",
+        "description": "Yazıya geçirilmiş ofis devir makbuzu",
+        "textBody": "25 KASIM 2026 — 18.12\nBağış kampanyası nakdi: $4,860.00\nMühür: G-804\nDevreden: Emily Carter\nTeslim alan: Derek Miles\np03’ten yazıya geçirildi, v01 ofis kamerasıyla çapraz kontrol edildi.",
+        "color": "#697B85",
+        "symbol": "doc.text.fill"
+      }
+    ]
+  }
+}

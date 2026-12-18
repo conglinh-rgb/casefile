@@ -1,0 +1,1287 @@
+{
+  "id": "empty-register",
+  "title": "The Empty Register",
+  "language": "ko",
+  "voices": {
+    "Emily": {
+      "gender": "female"
+    },
+    "Nina": {
+      "gender": "female"
+    },
+    "Derek": {
+      "gender": "male"
+    },
+    "Carl": {
+      "gender": "male"
+    },
+    "Tasha": {
+      "gender": "female"
+    },
+    "Emma": {
+      "gender": "female"
+    }
+  },
+  "narrator": {
+    "name": "Nina Carter",
+    "role": "Emily의 언니",
+    "avatarSymbol": "person.fill"
+  },
+  "intro": [
+    {
+      "type": "title",
+      "text": "The Empty Register",
+      "subtitle": "2026년 11월 26일"
+    },
+    {
+      "type": "text",
+      "text": "추수감사절 아침, 오하이오주 East Briar의 한 식료품점 앞. 주차장은 거의 비어 있다. 어젯밤 문 닫기 직전에 누군가 4번 계산대를 털었다."
+    },
+    {
+      "type": "text",
+      "text": "내 동생 Emily가 일하는 가게다. 다행히 다친 사람은 없다. 하지만 매니저는 강도가 금전등록기 돈뿐 아니라 명절 푸드 드라이브 모금액까지 가져갔다고 한다. 그는 경찰에게 Emily가 기부금 봉투를 강도가 찾을 수 있는 곳에 두었을 거라고 말했다."
+    },
+    {
+      "type": "calls",
+      "contact": "Emily (내 동생)",
+      "attempts": 2,
+      "answered": true,
+      "answeredBy": "Emily",
+      "thoughts": [
+        "오전 9:12. Emily의 휴대폰. 바로 음성사서함.",
+        "오전 9:15. 다시 건다. 받았다."
+      ],
+      "lines": [
+        {
+          "t": 0.6,
+          "speaker": "Emily",
+          "text": "Nina? 나 아직 가게야. Derek의 가방에서 봉투가 나왔는데, 이제는 내가 거기 넣었다고 해."
+        },
+        {
+          "t": 6.0,
+          "speaker": "Nina",
+          "text": "네가 그랬어?"
+        },
+        {
+          "t": 7.5,
+          "speaker": "Emily",
+          "text": "아니야! 그 사람이 6시에 사무실에서 서명하고 받아 갔어. 노란색 사본도 내가 갖고 있어. 제발 전부 한번 봐줘."
+        }
+      ]
+    },
+    {
+      "type": "lockscreen",
+      "time": "09:30",
+      "date": "11월 26일 목요일",
+      "wallpaperColor": "#253B39",
+      "notifications": [
+        {
+          "app": "메일",
+          "title": "Briar Market 인사팀",
+          "body": "독립 검토 때까지 정직 처분",
+          "time": "07:20"
+        },
+        {
+          "app": "메시지",
+          "title": "Carl Hudson (경비)",
+          "body": "경찰관이 내 진술서를 검토 파일로 보내 달라고 했다.",
+          "time": "08:17"
+        },
+        {
+          "app": "메시지",
+          "title": "Nina (언니)",
+          "body": "가는 중이야. 이해 안 되는 건 아무것도 서명하지 마.",
+          "time": "어제"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "오늘 아침 경찰이 Derek 본인의 가방에서 봉인된 봉투를 찾았다. 그는 이제 Emily가 강도 사건 뒤에 자신을 모함하려고 그 안에 몰래 넣었다고 말한다. Emily는 정직 처분을 받았고, 간호학교 입학을 위해 돈을 모으던 중이다. 동생은 내게 휴대폰을 넘겼다. 동생의 메시지와, 가게가 출동한 경찰관과 공유한 기록을 볼 수 있다."
+    },
+    {
+      "type": "text",
+      "text": "경찰관이 원본 증거를 갖고 있다. 우리는 가게의 실시간 시스템이 아니라 검토용 사본으로 작업한다. 사건 문서의 검토 코드는 6841이다. 짐작으로 답하지 마라. 동생이 실수했다면 Derek이 아니라 네게서 듣고 싶다."
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "얼마가 없어진 거야?",
+          "replies": [
+            "Derek의 보고서는 푸드 드라이브 모금액과 금전등록기 현금을 합쳐 놓았다. Emily가 찍은 모금액 집계 사진부터 보자."
+          ]
+        },
+        {
+          "text": "강도는 어떻게 됐어?",
+          "replies": [
+            "강도 사건은 경찰이 따로 수사 중이다. 나는 그 일이 벌어질 때 자선 봉투가 계산대에 있었는지가 알고 싶다."
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "context": "Emily와 Emma는 강도 사건 전에 집계를 마쳤다.",
+      "prompt": "추수감사절 푸드 드라이브로 모인 현금은 얼마인가?",
+      "accepted": [
+        "4,860달러",
+        "4860달러",
+        "4,860 달러",
+        "4860 달러",
+        "$ 4,860",
+        "사천팔백육십 달러",
+        "$4,860",
+        "4860",
+        "4,860",
+        "$4860",
+        "4860 dollars"
+      ],
+      "nearMisses": [
+        {
+          "answer": "315",
+          "reply": "그건 금전등록기 현금이지, 기부금 총액이 아니다."
+        }
+      ],
+      "correctReply": "이건 모인 금액이지, 도난당한 금액이 아니다. 따라가 보자.",
+      "unlocks": {
+        "apps": [
+          "voiceMemos"
+        ],
+        "items": [
+          {
+            "id": "messages.c-derek",
+            "label": "Derek Miles"
+          },
+          {
+            "id": "photos.p02",
+            "label": "봉인된 기부금 봉투"
+          },
+          {
+            "id": "photos.p03",
+            "label": "사무실 인계 영수증"
+          },
+          {
+            "id": "videos.v01",
+            "label": "사무실 인계 장면 (보안 영상 사본)"
+          },
+          {
+            "id": "voiceMemos.r1",
+            "label": "인계 직후 Emily의 메모"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "메모에서 푸드 드라이브 집계를 확인하라.",
+          "appId": "notes"
+        },
+        {
+          "level": 2,
+          "text": "최종 집계 항목을 찾아라.",
+          "appId": "notes",
+          "itemId": "n1"
+        },
+        {
+          "level": 3,
+          "text": "Emma가 채팅에서 4천8백60달러라고 확인해 준다.",
+          "appId": "messages",
+          "itemId": "c-emma"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Emily는 기부금이 사건 전에 4번 계산대를 떠났다고 주장한다.",
+      "prompt": "Derek은 현금 사무실 인계 영수증에 몇 시에 서명했는가?",
+      "accepted": [
+        "오후 6:12",
+        "오후 6시 12분",
+        "6시 12분",
+        "저녁 6시 12분",
+        "18시 12분",
+        "오후 6시12분",
+        "6:12 PM",
+        "6:12",
+        "18:12",
+        "1812",
+        "6 12 pm"
+      ],
+      "nearMisses": [
+        {
+          "answer": "오후 6:19",
+          "reply": "그건 나중에 온 확인 메시지이지, 서명된 인계가 아니다."
+        }
+      ],
+      "correctReply": "봉투의 보관자가 바뀌었다. 영수증과 카메라가 같은 일을 기록하고 있다.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "photos.p04",
+            "label": "계산대 정산"
+          },
+          {
+            "id": "mail.m2",
+            "label": "4번 계산대 정산 — 11월 25일"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "인계의 증거를 찾아라.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "서명된 인계 영수증을 읽어라.",
+          "appId": "photos",
+          "itemId": "p03"
+        },
+        {
+          "level": 3,
+          "text": "Emily의 메모에 Derek이 6시 12분에 서명했다고 나온다.",
+          "appId": "voiceMemos",
+          "itemId": "r1"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "context": "금전등록기와 모금은 장부가 따로였다.",
+      "prompt": "4번 계산대에서 실제로 없어진 현금은 얼마인가?",
+      "accepted": [
+        "315달러",
+        "315 달러",
+        "$ 315",
+        "315.00달러",
+        "$315",
+        "315",
+        "315 dollars",
+        "$315.00"
+      ],
+      "nearMisses": [
+        {
+          "answer": "4860",
+          "reply": "그 금액은 모금 쪽 돈이다."
+        },
+        {
+          "answer": "5175",
+          "reply": "그건 합산해서 보고된 손실액이다."
+        }
+      ],
+      "correctReply": "그건 POS 부족액이다. 기부금과는 따로 두어라.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-tasha",
+            "label": "Tasha Greene (손님)"
+          },
+          {
+            "id": "videos.v02",
+            "label": "강도 장면 발췌 (보안 영상 사본)"
+          },
+          {
+            "id": "voiceMemos.r2",
+            "label": "Tasha의 음성 메시지"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "계산대 정산 내역을 확인하라.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "예상 현금과 실제 집계 현금을 비교하라.",
+          "appId": "mail",
+          "itemId": "m2"
+        },
+        {
+          "level": 3,
+          "text": "예상 잔액은 315달러였고 집계된 잔액은 0이었다.",
+          "appId": "photos",
+          "itemId": "p04"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "손님의 진술과 카메라가 강도 사건을 보여 준다.",
+      "prompt": "계속 닫혀 있었고 강도가 한 번도 들어가지 않은 곳은 어디인가?",
+      "accepted": [
+        "현금 사무실",
+        "현금사무실",
+        "사무실",
+        "캐시 오피스",
+        "금전 사무실",
+        "현금 출납실",
+        "Cash office",
+        "the cash office",
+        "office",
+        "the office",
+        "cash-office"
+      ],
+      "nearMisses": [
+        {
+          "answer": "4번 계산대",
+          "reply": "강도 사건이 실제로 일어난 곳은 거기다."
+        }
+      ],
+      "correctReply": "기록에는 서로 다른 두 장소가 나온다. 봉투의 행방은 아직 설명해야 한다.",
+      "unlocks": {
+        "apps": [
+          "files"
+        ],
+        "items": [
+          {
+            "id": "photos.p06",
+            "label": "근무 요약"
+          },
+          {
+            "id": "photos.p07",
+            "label": "보고된 손실 요약"
+          },
+          {
+            "id": "notes.n4",
+            "label": "검토 메모"
+          },
+          {
+            "id": "mail.m3",
+            "label": "제출된 손실 보고서"
+          },
+          {
+            "id": "mail.m5",
+            "label": "독립 검토 때까지 정직 처분"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "손님의 진술을 보라.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "Tasha가 줄에서 본 것을 읽어라.",
+          "appId": "messages",
+          "itemId": "c-tasha"
+        },
+        {
+          "level": 3,
+          "text": "계산 영상 내내 사무실 문은 닫혀 있다.",
+          "appId": "photos",
+          "itemId": "v02"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "context": "매니저의 보고서가 공유되었다.",
+      "prompt": "Derek은 금전등록기 현금과 기부금을 합쳐 총 얼마의 손실을 보고했는가?",
+      "accepted": [
+        "5,175달러",
+        "5175달러",
+        "5,175 달러",
+        "5175 달러",
+        "$ 5,175",
+        "$5,175",
+        "5175",
+        "5,175",
+        "$5175",
+        "5175 dollars"
+      ],
+      "nearMisses": [
+        {
+          "answer": "315",
+          "reply": "보고서에는 두 금액이 모두 들어 있다."
+        }
+      ],
+      "correctReply": "그의 보고서는 두 금액을 합치고, 둘 다 4번 계산대에 있었다고 주장한다.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "사건 보고서를 읽어라.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "각각의 항목이 아니라 합계를 찾아라.",
+          "appId": "mail",
+          "itemId": "m3"
+        },
+        {
+          "level": 3,
+          "text": "보고서는 315달러와 4,860달러를 더한다.",
+          "appId": "photos",
+          "itemId": "p07"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "context": "한 직원이 이미 퇴근한 뒤에 인계가 이루어졌다.",
+      "prompt": "6시 12분 인계 전에 퇴근 처리한 사람은 누구인가?",
+      "accepted": [
+        "엠마",
+        "엠마 루이스",
+        "엠마 루이즈",
+        "Emma Ruiz",
+        "Emma",
+        "Ruiz"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Derek",
+          "reply": "그는 아직 근무 중이었고 봉투에 서명했다."
+        }
+      ],
+      "correctReply": "Emma는 그때 이미 근무를 마쳤다. 봉투의 행방을 증명하진 못하지만, 누가 만졌는지 가리는 데 도움이 된다.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "messages.c-carl",
+            "label": "Carl Hudson (경비)"
+          },
+          {
+            "id": "photos.p08",
+            "label": "회수된 봉투"
+          },
+          {
+            "id": "photos.p09",
+            "label": "봉인 세부"
+          },
+          {
+            "id": "mail.m4",
+            "label": "회수 기록 — 검토 사본"
+          },
+          {
+            "id": "voiceMemos.r3",
+            "label": "Carl의 추가 진술"
+          },
+          {
+            "id": "mail.m6",
+            "label": "서명된 보안 진술서"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "두 번째 계산원의 메시지를 확인하라.",
+          "appId": "messages"
+        },
+        {
+          "level": 2,
+          "text": "인계 전 마지막 메시지를 보라.",
+          "appId": "messages",
+          "itemId": "c-emma"
+        },
+        {
+          "level": 3,
+          "text": "근무 요약에 Emma가 오후 5:52에 퇴근했다고 나온다.",
+          "appId": "photos",
+          "itemId": "p06"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "context": "회수된 봉투가 이제 사건 파일에 나온다.",
+      "prompt": "처음 기부금 봉투와 회수된 봉투가 같다는 것을 보여 주는 봉인 코드는 무엇인가?",
+      "accepted": [
+        "G-804",
+        "G804",
+        "G 804",
+        "g-804"
+      ],
+      "nearMisses": [
+        {
+          "answer": "6841",
+          "reply": "그건 검토 폴더 코드이지, 봉인이 아니다."
+        }
+      ],
+      "correctReply": "훼손되지 않은 같은 봉인이 집계, 인계, 회수를 하나로 잇는다.",
+      "unlocks": {
+        "apps": [],
+        "items": [
+          {
+            "id": "mail.m7",
+            "label": "손실 정산 — 정정본"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "원본 봉투와 증거 사진을 비교하라.",
+          "appId": "photos"
+        },
+        {
+          "level": 2,
+          "text": "원본 봉투의 파란 봉인을 읽어라.",
+          "appId": "photos",
+          "itemId": "p02"
+        },
+        {
+          "level": 3,
+          "text": "회수 기록에도 같은 식별 번호 G-804가 나온다.",
+          "appId": "photos",
+          "itemId": "p09"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "context": "봉투가 회수될 때 경비 직원이 현장에 있었다.",
+      "prompt": "확인된 기부금 봉투가 들어 있던 개인 가방은 누구의 것인가?",
+      "accepted": [
+        "Derek의 가방",
+        "Derek 가방",
+        "데릭",
+        "Derek Miles",
+        "Derek",
+        "Miles",
+        "Derek’s bag",
+        "Derek's bag"
+      ],
+      "nearMisses": [
+        {
+          "answer": "Carl",
+          "reply": "Carl은 회수 현장에 있었지만, 그 가방은 다른 사람의 것이다."
+        }
+      ],
+      "correctReply": "회수 증거는 훼손되지 않은 봉투를 서명하고 받은 사람과 연결한다. 직함만으로 보는 것보다 훨씬 강력하다.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "서명된 보안 진술서를 읽어라.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "가게가 열리기 전에 경찰관들이 누구의 개인 가방을 열었는지 찾아라.",
+          "appId": "mail",
+          "itemId": "m6"
+        },
+        {
+          "level": 3,
+          "text": "Carl과 경찰 회수 기록 모두 Derek Miles를 지목한다.",
+          "appId": "voiceMemos",
+          "itemId": "r3"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "context": "독립 정산이 이제 끝났다.",
+      "prompt": "보고된 손실 중 실제로 온전히 회수된 금액은 얼마인가?",
+      "accepted": [
+        "4,860달러",
+        "4860달러",
+        "4,860 달러",
+        "4860 달러",
+        "$ 4,860",
+        "$4,860",
+        "4860",
+        "4,860",
+        "$4860",
+        "4860 dollars"
+      ],
+      "nearMisses": [
+        {
+          "answer": "5175",
+          "reply": "그건 처음 보고된 총액이다."
+        },
+        {
+          "answer": "315",
+          "reply": "그건 따로 있는 실제 강도 피해액이다."
+        }
+      ],
+      "correctReply": "맞다. 강도는 금전등록기 하나를 털었다. 회수된 기부금은 애초에 거기서 도난당한 적이 없다. 이제 허위 합산 보고서를 낸 사람이 누구인지 말해라.",
+      "unlocks": {
+        "apps": [],
+        "items": []
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": "확인된 계산대 손실과 회수된 기부금을 구분하라.",
+          "appId": "mail"
+        },
+        {
+          "level": 2,
+          "text": "정정된 정산서에 세 가지 금액이 나온다.",
+          "appId": "mail",
+          "itemId": "m7"
+        },
+        {
+          "level": 3,
+          "text": "회수된 돈은 푸드 드라이브 집계 전액, 4,860달러와 같다.",
+          "appId": "mail",
+          "itemId": "m4"
+        }
+      ]
+    }
+  ],
+  "wrongReplies": [
+    "아직 증거와 맞지 않는다.",
+    "출처를 꼼꼼히 확인하라. 주장과 확인된 사실은 다르다.",
+    "답을 정하기 전에 기록을 다시 비교해 보자."
+  ],
+  "finalePrompt": "회수된 푸드 드라이브 봉투가 4번 계산대에서 도난당했다고 허위로 보고한 사람은 누구인가?",
+  "phone": {
+    "ownerName": "Emily Carter",
+    "clock": "09:30",
+    "today": "2026-11-26",
+    "wallpaperColor": "#253B39",
+    "wallpaperFile": "wallpaper.webp",
+    "widgets": {
+      "photo": {
+        "color": "#253B39",
+        "symbol": "photo.fill",
+        "caption": "서명된 기부금 집계표",
+        "imageFile": "p01_ko.jpg"
+      },
+      "calendar": {
+        "year": 2026,
+        "month": 11,
+        "markedDays": [
+          26
+        ]
+      }
+    },
+    "apps": [
+      {
+        "id": "messages",
+        "name": "메시지",
+        "symbol": "message.fill",
+        "color": "#34C759",
+        "unlockedAtStart": true,
+        "emptyMessage": "아직 메시지가 없습니다",
+        "placeholderCaption": "대화",
+        "badgeCount": 0
+      },
+      {
+        "id": "photos",
+        "name": "사진",
+        "symbol": "photo.fill",
+        "color": "#FF9500",
+        "unlockedAtStart": true,
+        "emptyMessage": "아직 사진이 없습니다",
+        "placeholderCaption": "사진과 영상",
+        "badgeCount": 0
+      },
+      {
+        "id": "notes",
+        "name": "메모",
+        "symbol": "note.text",
+        "color": "#FFCC00",
+        "unlockedAtStart": true,
+        "emptyMessage": "아직 메모가 없습니다",
+        "placeholderCaption": "메모",
+        "badgeCount": 0
+      },
+      {
+        "id": "voiceMemos",
+        "name": "음성 메모",
+        "symbol": "waveform",
+        "color": "#FF3B30",
+        "unlockedAtStart": false,
+        "emptyMessage": "아직 음성 메모가 없습니다",
+        "placeholderCaption": "녹음과 음성 메시지",
+        "badgeCount": 0
+      },
+      {
+        "id": "mail",
+        "name": "메일",
+        "symbol": "envelope.fill",
+        "color": "#5856D6",
+        "unlockedAtStart": true,
+        "emptyMessage": "아직 메일이 없습니다",
+        "placeholderCaption": "메일",
+        "badgeCount": 0
+      },
+      {
+        "id": "calendar",
+        "name": "캘린더",
+        "symbol": "calendar",
+        "color": "#FF2D55",
+        "unlockedAtStart": true,
+        "emptyMessage": "아직 일정이 없습니다",
+        "placeholderCaption": "캘린더",
+        "badgeCount": 0
+      },
+      {
+        "id": "files",
+        "name": "파일",
+        "symbol": "folder.fill",
+        "color": "#8E8E93",
+        "unlockedAtStart": false,
+        "emptyMessage": "아직 파일이 없습니다",
+        "placeholderCaption": "사건 문서",
+        "badgeCount": 0
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "c-nina",
+      "name": "Nina (언니)",
+      "color": "#597B87",
+      "unread": false,
+      "messages": [
+        {
+          "from": "me",
+          "time": "2026-11-25T15:41",
+          "text": "파이 크러스트 퇴근길에 좀 사다 줄래? 너무 정신없어."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-25T15:43",
+          "text": "벌써 샀지. 엄마가 오늘은 열 시 전에 들어오래."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-25T20:55",
+          "text": "경찰이 왔어. 난 괜찮아. Derek이 푸드 드라이브 돈을 내 탓으로 몰고 있어."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-25T20:56",
+          "text": "가는 중이야. 이해 안 되는 건 아무것도 서명하지 마."
+        }
+      ]
+    },
+    {
+      "id": "c-emma",
+      "name": "Emma Ruiz",
+      "color": "#A56C60",
+      "unread": false,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-11-25T17:49",
+          "text": "마지막 지폐까지 같이 셌어. 딱 $4,860. 마감 잘해."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-25T17:51",
+          "text": "고마워. 봉인했어. G-804. 4번 계산대 교대되는 대로 사무실에 갖다 놓을게."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-25T17:53",
+          "text": "나 방금 퇴근 찍었어. 할머니가 주차장에서 기다리셔. 필요하면 문자해."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-25T18:17",
+          "text": "Derek이 사무실 인계에 서명했어. 다 끝났어."
+        }
+      ]
+    },
+    {
+      "id": "c-derek",
+      "name": "Derek Miles",
+      "color": "#778D68",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-11-25T18:19",
+          "text": "가방 받았어. 인계에 서명했다. 세어 줘서 고마워."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-25T18:20",
+          "text": "고마워요. 전 다시 4번으로 갈게요."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-25T20:41",
+          "text": "네 계산대 현금이 모자라고 푸드 드라이브 가방이 없어졌어. 사건 보고서를 쓰는 중이야."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-25T20:42",
+          "text": "사무실에서 서명하고 받아 가셨잖아요. 제 계산대에는 없었어요."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-25T20:43",
+          "text": "경찰한테 맡겨."
+        }
+      ],
+      "availableAfterQuestion": 1
+    },
+    {
+      "id": "c-tasha",
+      "name": "Tasha Greene (손님)",
+      "color": "#8980A6",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-11-25T21:12",
+          "text": "Emily, 미안해요. 나는 4번 계산대에서 그 남자 바로 뒤에 있었어요. 서랍 현금을 가져가는 걸 봤어요. 사무실 문으로 들어가는 건 못 봤고요."
+        },
+        {
+          "from": "them",
+          "time": "2026-11-25T21:13",
+          "text": "Derek에게 환불 문제로 소리 지른 사람, Jake 뭐라는 사람은 아니었어요. 7시 40분쯤 씩씩거리며 나갔거든요. 강도는 키가 더 작았고 회색 후드를 입고 있었어요."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-25T21:15",
+          "text": "경찰관에게 그 말 해 주실 수 있어요?"
+        },
+        {
+          "from": "them",
+          "time": "2026-11-25T21:18",
+          "text": "벌써 했어요. 제 이름도 받아 갔고요."
+        }
+      ],
+      "availableAfterQuestion": 3
+    },
+    {
+      "id": "c-carl",
+      "name": "Carl Hudson (경비)",
+      "color": "#9C825F",
+      "unread": true,
+      "messages": [
+        {
+          "from": "them",
+          "time": "2026-11-26T08:17",
+          "text": "경찰관이 내 진술서를 검토 파일로 보내 달라고 했다. 나는 사무실 인계를 지켜봤고 카메라도 확인했다. 타임스탬프가 말해 줄 것이다."
+        },
+        {
+          "from": "me",
+          "time": "2026-11-26T08:19",
+          "text": "확인해 주셔서 감사합니다."
+        }
+      ],
+      "availableAfterQuestion": 6
+    }
+  ],
+  "photos": [
+    {
+      "id": "p01",
+      "fileName": "IMG_P01.HEIC",
+      "imageFile": "p01_ko.jpg",
+      "takenAt": "2026-11-25T17:47",
+      "location": "Briar Market 휴게실",
+      "color": "#597B87",
+      "symbol": "photo.fill",
+      "caption": "서명된 기부금 집계표",
+      "description": "휴게실 탁자 위의 미색 집계표 클로즈업. 선명하게 읽히는 한국어 문구: \"추수감사절 푸드 드라이브 — 2026년 11월 25일\"; \"현금 합계: $4,860.00\"; \"집계: Emily Carter / Emma Ruiz\"; \"오후 5:47\". 손글씨 서명 두 개. 그 밖에 지어낸 글자는 없다."
+    },
+    {
+      "id": "p02",
+      "fileName": "IMG_P02.HEIC",
+      "imageFile": "p02_en.jpg",
+      "takenAt": "2026-11-25T17:51",
+      "location": "Briar Market 계산대 데스크",
+      "color": "#A56C60",
+      "symbol": "photo.fill",
+      "caption": "봉인된 기부금 봉투",
+      "description": "파란 훼손 방지 라벨에 \"G-804\"라고 적힌 큼직한 황갈색 기부금 봉투. 라벨 옆에 검은 손글씨로 \"THANKSGIVING FOOD DRIVE\". 봉투는 닫혀 있다.",
+      "availableAfterQuestion": 1
+    },
+    {
+      "id": "p03",
+      "fileName": "IMG_P03.HEIC",
+      "imageFile": "p03_ko.jpg",
+      "takenAt": "2026-11-25T18:12",
+      "location": "현금 사무실",
+      "color": "#778D68",
+      "symbol": "photo.fill",
+      "caption": "사무실 인계 영수증",
+      "description": "먹지 인계 영수증 클로즈업. 한국어 문구: \"BRIAR MARKET — 인계 영수증\"; \"2026년 11월 25일 오후 6:12\"; \"푸드 드라이브 / $4,860.00 / 봉인 G-804\"; \"인계자 Emily Carter\"; \"인수자 Derek Miles\". 서명 두 개.",
+      "availableAfterQuestion": 1
+    },
+    {
+      "id": "p04",
+      "fileName": "IMG_P04.HEIC",
+      "imageFile": "p04_ko.jpg",
+      "takenAt": "2026-11-25T20:46",
+      "location": "4번 계산대",
+      "color": "#8980A6",
+      "symbol": "photo.fill",
+      "caption": "계산대 정산",
+      "description": "출력된 정산 보고서: \"4번 계산대 / 2026년 11월 25일\"; \"예상 서랍 합계 $315.00\"; \"실제 서랍 합계 $0.00\"; \"현금 부족액 $315.00\". 기부금 금액은 나오지 않는다.",
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "p05",
+      "fileName": "IMG_P05.HEIC",
+      "imageFile": "p05_en.jpg",
+      "takenAt": "2026-11-25T15:10",
+      "location": "Briar Market 로비",
+      "color": "#9C825F",
+      "symbol": "photo.fill",
+      "caption": "추수감사절 푸드 드라이브 진열대",
+      "description": "자선용으로 모은 통조림, 종이 호박, 손글씨 영어 표지판 \"GIVE WHAT YOU CAN\"이 놓인 소박한 식료품점 로비. 진열대 옆에 쇼핑 카트가 있다."
+    },
+    {
+      "id": "p06",
+      "fileName": "IMG_P06.HEIC",
+      "imageFile": "p06_ko.jpg",
+      "takenAt": "2026-11-25T18:02",
+      "location": "Briar Market 휴게실",
+      "color": "#68778A",
+      "symbol": "photo.fill",
+      "caption": "근무 요약",
+      "description": "근태 기록기 화면 출력: \"EMMA RUIZ — 퇴근 오후 5:52\"; \"EMILY CARTER — 근무 중\"; \"DEREK MILES — 근무 중\". 날짜: \"2026년 11월 25일\".",
+      "availableAfterQuestion": 4
+    },
+    {
+      "id": "p07",
+      "fileName": "IMG_P07.HEIC",
+      "imageFile": "p07_ko.jpg",
+      "takenAt": "2026-11-25T21:04",
+      "location": "경비실",
+      "color": "#597B87",
+      "symbol": "photo.fill",
+      "caption": "보고된 손실 요약",
+      "description": "Derek Miles가 서명한 출력 사건 보고서. 한국어 문구: \"금전 서랍 손실 $315.00\"; \"푸드 드라이브 봉투 $4,860.00\"; \"보고된 총 손실 $5,175.00\"; \"두 금액의 위치: 4번 계산대.\" 하단에는 \"제출 2026년 11월 25일 오후 8:49\"라고 적혀 있다.",
+      "availableAfterQuestion": 4
+    },
+    {
+      "id": "p08",
+      "fileName": "IMG_P08.HEIC",
+      "imageFile": "p08_en.jpg",
+      "takenAt": "2026-11-26T08:02",
+      "location": "경찰 증거실 (사건 보충 자료)",
+      "color": "#A56C60",
+      "symbol": "photo.fill",
+      "caption": "회수된 봉투",
+      "description": "회수된 훼손 없는 황갈색 봉투의 공식 증거 사진. 파란 보안 라벨 \"G-804\"가 보인다. 단순한 증거 카드 \"RECOVERED PROPERTY / BRIAR MARKET / NOV 26\". 내용물은 보이지 않는다.",
+      "availableAfterQuestion": 6
+    },
+    {
+      "id": "p09",
+      "fileName": "IMG_P09.HEIC",
+      "imageFile": "p09_en.jpg",
+      "takenAt": "2026-11-26T08:04",
+      "location": "경찰 증거실 (사건 보충 자료)",
+      "color": "#778D68",
+      "symbol": "photo.fill",
+      "caption": "봉인 세부",
+      "description": "\"G-804\"가 적힌 독특한 파란 라벨이 훼손 없이 붙어 있는 근접 사진. p02와 일치한다. 실제 개인 식별 정보나 주소는 없다.",
+      "availableAfterQuestion": 6
+    },
+    {
+      "id": "p10",
+      "fileName": "IMG_P10.HEIC",
+      "imageFile": "p10_en.jpg",
+      "takenAt": "2026-11-25T17:08",
+      "location": "Briar Market 직원 휴게실",
+      "color": "#8980A6",
+      "symbol": "photo.fill",
+      "caption": "학교 서류",
+      "description": "Emily의 간호학과 안내 책자, 커피, 식료품점 직원 명찰. 책자에 보이는 글자: \"NURSING PROGRAM / APPLICATION CHECKLIST\". 증거와 무관한 개인적 세부 사항."
+    }
+  ],
+  "videos": [
+    {
+      "id": "v01",
+      "fileName": "VID_V01.MOV",
+      "videoFile": "v01_en.mp4",
+      "posterFile": "v01_poster.jpg",
+      "recordedAt": "2026-11-25T18:12",
+      "durationSec": 12,
+      "location": "현금 사무실 입구",
+      "caption": "사무실 인계 (보안 영상 사본)",
+      "description": "고정 보안 카메라, 화면 표시 \"NOV 25 2026 6:12 PM\". Emily가 파란 라벨이 붙은 황갈색 봉투를 Derek에게 건넨다. 둘은 카운터에서 영수증에 서명한다. Derek이 봉투를 가져간다. 짧은 영상은 끊김 없이 이어진다. 봉투 안은 보이지 않는다.",
+      "color": "#2B3441",
+      "symbol": "video.fill",
+      "availableAfterQuestion": 1
+    },
+    {
+      "id": "v02",
+      "fileName": "VID_V02.MOV",
+      "videoFile": "v02_en.mp4",
+      "posterFile": "v02_poster.jpg",
+      "recordedAt": "2026-11-25T20:24",
+      "durationSec": 12,
+      "location": "4번 계산대",
+      "caption": "강도 장면 발췌 (보안 영상 사본)",
+      "description": "끊김 없는 넓은 계산대 카메라 영상, 화면 표시 \"NOV 25 2026 8:24 PM\". 겁먹은 계산원이 열린 금전등록기에서 물러서 있고, 한 사람이 서랍 현금을 가져가 화면 밖으로 나간다. 둘 다 현금 사무실 문으로 들어가지 않으며, 그 문은 넓은 화면에 닫힌 채 보인다. 폭력 장면은 화면 밖에 두며 흉기는 보이지 않는다.",
+      "color": "#2B3441",
+      "symbol": "video.fill",
+      "availableAfterQuestion": 3
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "푸드 드라이브 집계",
+      "modifiedAt": "2026-11-25T17:48",
+      "body": "최종 집계: $4,860. 봉인 G-804. Emma가 같이 셌다. 4번 계산대로 돌아가기 전에 Derek에게 인계 서명을 받을 것."
+    },
+    {
+      "id": "n2",
+      "title": "추수감사절 장보기",
+      "modifiedAt": "2026-11-24T18:12",
+      "body": "파이 크러스트\n크랜베리 소스\n엄마가 좋아하는 스파클링 사이다\nNina 줄 롤빵 추가"
+    },
+    {
+      "id": "n3",
+      "title": "마감 알림",
+      "modifiedAt": "2026-11-25T10:20",
+      "body": "4번 계산대 — 마감 때 서랍 정산. 푸드 드라이브 현금은 따로 현금 사무실로. 서명된 인계 사본 보관."
+    },
+    {
+      "id": "n4",
+      "title": "검토 메모",
+      "modifiedAt": "2026-11-26T07:40",
+      "body": "경찰관이 내 정직 처분과 관련된 가게 기록을 공유해도 좋다고 허락했다. 사건 폴더 내보내기 코드: 6841. 원본 파일은 건드리지 말 것.",
+      "availableAfterQuestion": 4
+    }
+  ],
+  "mail": [
+    {
+      "id": "m1",
+      "from": "Briar Market 커뮤니티팀",
+      "address": "community@briar-market.example",
+      "to": "Emily Carter",
+      "subject": "추수감사절 푸드 드라이브 절차",
+      "time": "2026-11-24T11:10",
+      "body": "푸드 드라이브 봉투는 직원 두 명이 함께 세고, 받는 사람의 서명을 받아 현금 사무실로 인계해야 한다. 기부금을 금전등록기 현금과 절대 섞지 말 것. 기부 계좌는 연휴 이후 따로 정산한다.",
+      "unread": false,
+      "attachments": []
+    },
+    {
+      "id": "m2",
+      "from": "Briar Market POS",
+      "address": "register@briar-market.example",
+      "to": "Emily Carter",
+      "subject": "4번 계산대 정산 — 11월 25일",
+      "time": "2026-11-25T20:46",
+      "body": "4번 계산대 / 교대 마감. 예상 현금: $315.00. 집계된 현금: $0.00. 현금 부족액: $315.00. 푸드 드라이브 자금은 POS 정산에서 제외된다.",
+      "unread": true,
+      "attachments": [],
+      "availableAfterQuestion": 2
+    },
+    {
+      "id": "m3",
+      "from": "매장 사건 검토",
+      "address": "review@briar-market.example",
+      "to": "Emily Carter",
+      "subject": "제출된 손실 보고서",
+      "time": "2026-11-25T20:49",
+      "body": "Derek Miles가 합산 손실 $5,175.00을 제출했다: 금전등록기 현금 $315.00, 푸드 드라이브 기부금 $4,860.00. 도난 당시 위치로 주장된 곳: 두 금액 모두 4번 계산대.",
+      "unread": true,
+      "attachments": [],
+      "availableAfterQuestion": 4
+    },
+    {
+      "id": "m4",
+      "from": "독립 검토 담당자",
+      "address": "review-coordinator@briar-market.example",
+      "to": "Emily Carter",
+      "subject": "회수 기록 — 검토 사본",
+      "time": "2026-11-26T08:08",
+      "body": "경찰 사건 보충 자료를 경찰관의 허락을 받아 옮겨 적음: 개점 전에 경찰관들이 마감 근무 직원 전원의 가방을 확인했다. 보안 라벨 G-804가 Derek Miles의 개인 가방에서 훼손 없이 회수되었다. 가방은 Derek이 직접 본인 것임을 확인했고 그가 보는 앞에서 기록되었다. 두 번째 경찰관과 함께 현금을 센 결과 $4,860.00이었다. 이는 금전등록기 강도 사건과는 별개의 회수이다.",
+      "unread": true,
+      "attachments": [],
+      "availableAfterQuestion": 6
+    },
+    {
+      "id": "m5",
+      "from": "Briar Market 인사팀",
+      "address": "hr@briar-market.example",
+      "to": "Emily Carter",
+      "subject": "독립 검토 때까지 정직 처분",
+      "time": "2026-11-26T07:20",
+      "body": "Emily의 임시 정직은 위법 행위가 있었다는 판단이 아니다. 기록을 보존하고 정정할 내용은 독립 검토 담당자에게 보내라. 강도 사건 조사는 기부금 정산과 별개로 진행된다.",
+      "unread": true,
+      "attachments": [],
+      "availableAfterQuestion": 4
+    },
+    {
+      "id": "m6",
+      "from": "Carl Hudson",
+      "address": "security@briar-market.example",
+      "to": "Emily Carter",
+      "subject": "서명된 보안 진술서",
+      "time": "2026-11-26T08:20",
+      "body": "나는 오후 6시 12분에 Derek에게 인계하는 서명 장면을 목격했다. 강도 사건 후 출동한 경찰관이 사무실과 계산대 영상을 검토했다. 다음 날 오전 7시 58분, 개점 전에 경찰관들이 마감 근무를 선 직원 전원의 가방을 확인했다. Derek은 본인의 개인 가방을 열라는 요청을 받았다. 파란 봉인이 된 모금 봉투를 발견하고 돈을 세는 자리에 나도 있었다. 봉투는 훼손되지 않았다. 봉인에는 G-804라고 적혀 있었다. 그러자 Derek은 Emily가 강도 사건 뒤에 그의 가방에 몰래 넣었을 거라고 말했다. Derek의 의도는 말할 수 없지만, 그의 손실 보고서는 부정확했다. 서명: Carl Hudson, 11월 26일 오전 8:20.",
+      "unread": true,
+      "attachments": [],
+      "availableAfterQuestion": 6
+    },
+    {
+      "id": "m7",
+      "from": "독립 검토 담당자",
+      "address": "review-coordinator@briar-market.example",
+      "to": "Emily Carter",
+      "subject": "손실 정산 — 정정본",
+      "time": "2026-11-26T09:05",
+      "body": "보고된 손실: $5,175.00. 확인된 금전등록기 손실: $315.00. 확인된 회수 모금액: $4,860.00. 인계 영수증과 사무실 카메라는 봉인된 봉투가 오후 6시 12분, 강도 사건보다 두 시간 넘게 앞서 Derek Miles의 보관 아래 있었음을 보여 주므로, 그 뒤에 그의 가방에 몰래 넣어졌을 수 없다. 강도 발생 당시 모금액이 금전등록기에 있었다는 증거는 없다. 허위 진술은 별도로 평가한다. 실제 강도의 신원에 관한 결론은 없다.",
+      "unread": true,
+      "attachments": [],
+      "availableAfterQuestion": 7
+    }
+  ],
+  "calendar": [
+    {
+      "id": "e1",
+      "title": "푸드 드라이브 집계",
+      "start": "2026-11-25T17:30",
+      "end": "2026-11-25T17:50",
+      "location": "Briar Market 휴게실",
+      "note": "Emma와 함께 세고 양식 사진을 찍을 것.",
+      "allDay": false,
+      "color": "#638CA7"
+    },
+    {
+      "id": "e2",
+      "title": "엄마 집 추수감사절 저녁",
+      "start": "2026-11-26T15:00",
+      "end": "2026-11-26T19:00",
+      "location": "가족 집",
+      "note": "파이와 롤빵 추가분을 가져갈 것.",
+      "allDay": false,
+      "color": "#638CA7"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "r1",
+      "kind": "memo",
+      "title": "인계 직후 Emily의 메모",
+      "recordedAt": "2026-11-25T18:16",
+      "durationSec": 12,
+      "transcript": [
+        {
+          "t": 0.4,
+          "speaker": "Emily",
+          "text": "Derek이 6시 12분에 서명했다. 가방은 그 사람 보관이다. 추수감사절 전 마감이 얼마나 정신없는지 아니까 노란 사본은 내가 챙겼다."
+        }
+      ],
+      "availableAfterQuestion": 1
+    },
+    {
+      "id": "r2",
+      "kind": "voicemail",
+      "title": "Tasha의 음성 메시지",
+      "recordedAt": "2026-11-25T21:15",
+      "durationSec": 15,
+      "transcript": [
+        {
+          "t": 0.4,
+          "speaker": "Tasha",
+          "text": "4번 계산대에 있던 Tasha Greene예요. 제가 본 걸 경찰관에게 말했어요. 그 사람은 서랍 현금을 가져갔어요. 저는 사무실 문을 똑바로 보고 있었는데 계속 닫혀 있었어요."
+        }
+      ],
+      "caller": "Tasha",
+      "availableAfterQuestion": 3
+    },
+    {
+      "id": "r3",
+      "kind": "memo",
+      "title": "Carl의 추가 진술",
+      "recordedAt": "2026-11-26T08:23",
+      "durationSec": 19,
+      "transcript": [
+        {
+          "t": 0.4,
+          "speaker": "Carl",
+          "text": "경찰이 푸드 드라이브 가방이 어떻게 됐냐고 물었다. 나는 Derek이 현금 사무실에서 그걸 받는 걸 봤다. 오늘 아침 개점 전에 경찰관들이 우리 가방을 확인했고, 그의 가방에서 같은 봉인 봉투를 알아봤다. 나는 회수 목록 작성 때 현장에 있었다."
+        }
+      ],
+      "availableAfterQuestion": 6
+    }
+  ],
+  "suspects": [
+    {
+      "id": "emma",
+      "name": "Emma Ruiz",
+      "role": "계산원이자 두 번째 집계자",
+      "color": "#597B87",
+      "symbol": "person.fill",
+      "imageFile": "s-emma.jpg"
+    },
+    {
+      "id": "carl",
+      "name": "Carl Hudson",
+      "role": "매장 경비 직원",
+      "color": "#A56C60",
+      "symbol": "person.fill",
+      "imageFile": "s-carl.jpg"
+    },
+    {
+      "id": "derek",
+      "name": "Derek Miles",
+      "role": "매장 매니저",
+      "color": "#778D68",
+      "symbol": "person.fill",
+      "imageFile": "s-derek.jpg"
+    },
+    {
+      "id": "jake",
+      "name": "Jake Miller",
+      "role": "직원과 언쟁을 벌인 손님",
+      "color": "#8980A6",
+      "symbol": "person.fill",
+      "imageFile": "s-jake.jpg"
+    }
+  ],
+  "culpritId": "derek",
+  "ending": {
+    "truth": [
+      "Emily와 Emma는 $4,860을 세어 G-804로 봉인했다. 영수증, 카메라, 그리고 Derek 본인의 문자는 그가 오후 6시 12분에 현금 사무실에서 봉투를 받았음을 입증한다.",
+      "오후 8시 24분의 강도는 별개의 사건이었다. 금전등록기 부족액은 $315였다. Tasha의 진술과 계산대 카메라는 사무실에 아무도 들어가지 않았음을 보여 준다.",
+      "Derek은 합산 손실 $5,175를 보고하고 두 금액 모두 4번 계산대에 있었다고 적어, 자신이 서명한 인계 기록과 모순되었다. Emma는 인계 전에 이미 퇴근한 뒤였다.",
+      "다음 날 아침 경찰관들이 마감 직원들의 가방을 확인했을 때, 훼손되지 않은 봉투 G-804와 $4,860 전액이 Derek의 개인 가방에서 나왔다. 그는 Emily가 강도 사건 뒤에 몰래 넣었다고 주장했지만, 그는 두 시간 넘게 앞선 오후 6시 12분에 이미 그 봉투를 서명하고 받았다. 회수 기록과 Carl의 서명 진술이 증거를 뒷받침한다.",
+      "이 기록들은 Derek이 자선 기금을 챙기고 그것을 강도 피해로 허위 귀속시켰다는 결론을 뒷받침한다. 강도 사건 자체는 별도 수사로 남아 있으며, 이 기록만으로는 강도의 신원을 알 수 없다. 정정된 정산서를 검토한 뒤 인사팀은 Emily의 정직을 해제했다. 푸드 드라이브는 모금액을 돌려받았고, Emily는 마침내 가족과 함께 추수감사절 저녁 식탁에 앉았다."
+    ],
+    "wrongVerdictNote": "그 사람은 서명된 현금 사무실 영수증, 허위 합산 손실 보고서, 회수된 봉인 G-804 세 가지 기록을 모두 연결하지 못한다."
+  },
+  "files": {
+    "passcode": "6841",
+    "documents": [
+      {
+        "id": "d1",
+        "name": "review-summary.txt",
+        "type": "text",
+        "date": "2026-11-26",
+        "size": "2 KB",
+        "description": "독립 사건 검토 표지",
+        "textBody": "Emily Carter의 동의를 받아 제공된 검토용 사본. 원본 녹화물, 영수증, 회수된 물품은 해당 보관자에게 남아 있다. 이 폴더는 편의를 위한 사본이며 원본을 대체하지 않는다. 금전등록기 강도 사건과 푸드 드라이브 부족분은 따로 평가해야 한다.",
+        "color": "#697B85",
+        "symbol": "doc.text.fill"
+      },
+      {
+        "id": "d2",
+        "name": "cash-office-transfer.txt",
+        "type": "text",
+        "date": "2026-11-25",
+        "size": "2 KB",
+        "description": "옮겨 적은 사무실 인계 영수증",
+        "textBody": "2026년 11월 25일 — 오후 6:12\n푸드 드라이브 현금: $4,860.00\n봉인: G-804\n인계자: Emily Carter\n인수자: Derek Miles\np03에서 옮겨 적음, 사무실 카메라 v01과 대조 확인.",
+        "color": "#697B85",
+        "symbol": "doc.text.fill"
+      }
+    ]
+  }
+}
